@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Jellyseerr वा Ombi जस्ता एपहरू जोड्नुहोस्। कसले अनुरोध गर्न सक्छ र स्वीकृतिहरू यहाँ छन्:",
+	"settings.requestApps.whoLink": "प्रयोगकर्ता र पहुँच › अनुरोधहरू",
+	"settings.requestApps.howTitle": "कसरी जोड्ने",
+	"settings.requestApps.how": "अनुरोध एपमा, यो सर्भरको ठेगाना र API की सहित HolyArrs लाई Sonarr वा Radarr सर्भरको रूपमा थप्नुहोस्। त्यसपछि त्यसका अनुरोधहरू अरू जस्तै HolyArrs मा आउँछन्।",
+	"settings.requestApps.keyLink": "API कीहरूमा API की लिनुहोस् ›",
+	"settings.downloadApps.intro": "डाउनलोड र इन्डेक्सर एपहरू एक पटक, डाउनलोडहरूमा सेट गरिन्छन्।",
+	"settings.downloadApps.downloaders": "डाउनलोडरहरू",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd र अन्य डाउनलोड एपहरू",
+	"settings.downloadApps.indexers": "इन्डेक्सरहरू",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett र HolyArrs ले खोज्ने साइटहरू"
+}

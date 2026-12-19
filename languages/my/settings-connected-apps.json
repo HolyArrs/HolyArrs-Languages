@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Jellyseerr သို့မဟုတ် Ombi ကဲ့သို့ app များကို ချိတ်ပါ။ မည်သူတောင်းဆိုနိုင်သည်နှင့် ခွင့်ပြုချက်များသည် ဤနေရာတွင်ရှိသည်:",
+	"settings.requestApps.whoLink": "အသုံးပြုသူများနှင့် ဝင်ခွင့် › တောင်းဆိုမှုများ",
+	"settings.requestApps.howTitle": "တစ်ခုကို ဘယ်လိုချိတ်မလဲ",
+	"settings.requestApps.how": "တောင်းဆိုမှု app ထဲတွင် HolyArrs ကို ဤဆာဗာ၏လိပ်စာနှင့် API key ဖြင့် Sonarr သို့မဟုတ် Radarr ဆာဗာအဖြစ် ထည့်ပါ။ ထို့နောက် ၎င်း၏တောင်းဆိုမှုများသည် အခြားတောင်းဆိုမှုများကဲ့သို့ HolyArrs သို့ ရောက်လာပါမည်။",
+	"settings.requestApps.keyLink": "API Keys တွင် API key ရယူရန် ›",
+	"settings.downloadApps.intro": "ဒေါင်းလုဒ်နှင့် indexer app များကို ဒေါင်းလုဒ်များတွင် တစ်ကြိမ်တည်း သတ်မှတ်သည်။",
+	"settings.downloadApps.downloaders": "Downloader များ",
+	"settings.downloadApps.downloadersWhat": "qBittorrent၊ SABnzbd နှင့် အခြားဒေါင်းလုဒ် app များ",
+	"settings.downloadApps.indexers": "Indexer များ",
+	"settings.downloadApps.indexersWhat": "Prowlarr၊ Jackett နှင့် HolyArrs ရှာဖွေသော site များ"
+}

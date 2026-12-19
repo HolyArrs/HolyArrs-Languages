@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Koppel apps soos Jellyseerr of Ombi. Wie kan versoek en goedkeurings is in",
+	"settings.requestApps.whoLink": "Gebruikers en toegang › Versoeke",
+	"settings.requestApps.howTitle": "Hoe om een te koppel",
+	"settings.requestApps.how": "Voeg HolyArrs in die versoek-app by as 'n Sonarr- of Radarr-bediener met hierdie bediener se adres en 'n API-sleutel. Sy versoeke kom dan in HolyArrs aan soos enige ander.",
+	"settings.requestApps.keyLink": "Kry 'n API-sleutel in API-sleutels ›",
+	"settings.downloadApps.intro": "Aflaai- en indekseerder-apps word een keer opgestel, in Aflaaie.",
+	"settings.downloadApps.downloaders": "Aflaaiers",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd en ander aflaai-apps",
+	"settings.downloadApps.indexers": "Indekseerders",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett en die webwerwe wat HolyArrs deursoek"
+}

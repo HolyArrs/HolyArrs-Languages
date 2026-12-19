@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Jellyseerr அல்லது Ombi போன்ற ஆப்களை இணையுங்கள். யார் கோரலாம், ஒப்புதல்கள் ஆகியவை இங்கே உள்ளன:",
+	"settings.requestApps.whoLink": "பயனர்கள், அணுகல் → கோரிக்கைகள்",
+	"settings.requestApps.howTitle": "ஒன்றை இணைப்பது எப்படி",
+	"settings.requestApps.how": "கோரிக்கை ஆப்பில், இந்தச் சேவையகத்தின் முகவரி, API சாவியுடன் HolyArrs ஐ Sonarr அல்லது Radarr சேவையகமாகச் சேருங்கள். அதன் பிறகு அதன் கோரிக்கைகள் மற்றவை போலவே HolyArrs இல் வந்து சேரும்.",
+	"settings.requestApps.keyLink": "API சாவிகளில் ஒரு API சாவியைப் பெறு →",
+	"settings.downloadApps.intro": "பதிவிறக்க, இண்டெக்சர் ஆப்கள் பதிவிறக்கங்கள் பகுதியில் ஒருமுறை அமைக்கப்படும்.",
+	"settings.downloadApps.downloaders": "பதிவிறக்கிகள்",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd, பிற பதிவிறக்க ஆப்கள்",
+	"settings.downloadApps.indexers": "இண்டெக்சர்கள்",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett, HolyArrs தேடும் தளங்கள்"
+}

@@ -1,0 +1,5 @@
+{
+	"settings.cleanup.noLibraries": "Încă nicio bibliotecă",
+	"settings.cleanup.noLibrariesText": "Adaugă mai întâi o bibliotecă, apoi setează regulile de curățare.",
+	"settings.cleanup.addLibrary": "Adaugă bibliotecă"
+}

@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Jellyseerr లేదా Ombi వంటి యాప్‌లను కనెక్ట్ చేయండి. ఎవరు రిక్వెస్ట్ చేయవచ్చు, ఆమోదాలు ఇక్కడ ఉన్నాయి:",
+	"settings.requestApps.whoLink": "యూజర్లు & యాక్సెస్ › రిక్వెస్ట్‌లు",
+	"settings.requestApps.howTitle": "ఒకదాన్ని ఎలా కనెక్ట్ చేయాలి",
+	"settings.requestApps.how": "రిక్వెస్ట్ యాప్‌లో, ఈ సర్వర్ అడ్రస్, ఒక API కీతో HolyArrsను Sonarr లేదా Radarr సర్వర్‌గా జోడించండి. దాని రిక్వెస్ట్‌లు తర్వాత ఇతరవాటిలాగే HolyArrsకు వస్తాయి.",
+	"settings.requestApps.keyLink": "API కీలు లో API కీ పొందండి ›",
+	"settings.downloadApps.intro": "డౌన్‌లోడ్, ఇండెక్సర్ యాప్‌లు ఒకసారి, డౌన్‌లోడ్‌లలో సెట్ అవుతాయి.",
+	"settings.downloadApps.downloaders": "డౌన్‌లోడర్‌లు",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd, ఇతర డౌన్‌లోడ్ యాప్‌లు",
+	"settings.downloadApps.indexers": "ఇండెక్సర్‌లు",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett, HolyArrs వెతికే సైట్‌లు"
+}

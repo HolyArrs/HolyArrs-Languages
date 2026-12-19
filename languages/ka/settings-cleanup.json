@@ -1,0 +1,5 @@
+{
+	"settings.cleanup.noLibraries": "ჯერ ბიბლიოთეკები არ არის",
+	"settings.cleanup.noLibrariesText": "ჯერ დაამატეთ ბიბლიოთეკა, შემდეგ დააყენეთ გასუფთავების წესები.",
+	"settings.cleanup.addLibrary": "ბიბლიოთეკის დამატება"
+}

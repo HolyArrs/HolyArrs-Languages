@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Jellyseerr ਜਾਂ Ombi ਵਰਗੀਆਂ ਐਪਾਂ ਜੋੜੋ। ਕੌਣ ਬੇਨਤੀ ਕਰ ਸਕਦਾ ਹੈ ਅਤੇ ਮਨਜ਼ੂਰੀਆਂ ਇੱਥੇ ਹਨ:",
+	"settings.requestApps.whoLink": "ਵਰਤੋਂਕਾਰ ਅਤੇ ਪਹੁੰਚ › ਬੇਨਤੀਆਂ",
+	"settings.requestApps.howTitle": "ਇੱਕ ਨੂੰ ਕਿਵੇਂ ਜੋੜੀਏ",
+	"settings.requestApps.how": "ਬੇਨਤੀ ਐਪ ਵਿੱਚ, ਇਸ ਸਰਵਰ ਦੇ ਪਤੇ ਅਤੇ ਇੱਕ API ਕੁੰਜੀ ਨਾਲ HolyArrs ਨੂੰ Sonarr ਜਾਂ Radarr ਸਰਵਰ ਵਜੋਂ ਜੋੜੋ। ਫਿਰ ਇਸਦੀਆਂ ਬੇਨਤੀਆਂ ਹੋਰਾਂ ਵਾਂਗ HolyArrs ਵਿੱਚ ਆਉਂਦੀਆਂ ਹਨ।",
+	"settings.requestApps.keyLink": "API ਕੁੰਜੀਆਂ ਵਿੱਚ API ਕੁੰਜੀ ਲਓ ›",
+	"settings.downloadApps.intro": "ਡਾਊਨਲੋਡ ਅਤੇ ਇੰਡੈਕਸਰ ਐਪਾਂ ਇੱਕ ਵਾਰ, ਡਾਊਨਲੋਡ ਵਿੱਚ ਸੈੱਟ ਹੁੰਦੀਆਂ ਹਨ।",
+	"settings.downloadApps.downloaders": "ਡਾਊਨਲੋਡਰ",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd ਅਤੇ ਹੋਰ ਡਾਊਨਲੋਡ ਐਪਾਂ",
+	"settings.downloadApps.indexers": "ਇੰਡੈਕਸਰ",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett ਅਤੇ ਸਾਈਟਾਂ ਜੋ HolyArrs ਖੋਜਦਾ ਹੈ"
+}

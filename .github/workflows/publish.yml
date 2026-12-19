@@ -1,0 +1,211 @@
+# Builds the language packs for one HolyArrs version, adds them to the signed
+# languages.json and uploads them to R2 bucket holyarrs-languages
+# (https://api.holyarrs.com/addons/languages/). A published pack never changes.
+#
+# Two jobs, so the app build never shares a runner with a secret:
+#   build  no environment, no secrets: lays languages/ over the HolyArrs source
+#          at app_ref, checks them and packs one file per language.
+#   sign   holds the key. Runs only this repo's scripts on the built files.
+name: HolyArrs Languages - Publish
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: HolyArrs version the packs are for (for example 1.4.0), or resign to re-sign the list after a key change
+        required: true
+      app_ref:
+        description: HolyArrs release tag, or a full commit on main or a release branch. Empty only with version resign
+        default: ""
+      dry_run:
+        description: Build, sign and check only. Nothing is uploaded
+        type: boolean
+        default: true
+      allow_missing:
+        description: Publish even when some lines are not translated (they show in English)
+        type: boolean
+        default: false
+      replace_unreleased:
+        description: Re-sign every pack of this app version, allowed only while HolyArrs hasn't released it
+        default: ""
+      live_url:
+        description: Live site to compare against
+        default: https://api.holyarrs.com/addons/languages/
+
+permissions:
+  contents: read
+
+# One list change at a time, so two runs never sign the same counter.
+concurrency:
+  group: language-lists
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && inputs.version != 'resign'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      sums: ${{ steps.pack.outputs.sums }}
+    steps:
+      - name: Get this repo
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          path: list
+          persist-credentials: false
+      - name: Check the inputs
+        id: check
+        env:
+          IN_VERSION: ${{ inputs.version }}
+          IN_REF: ${{ inputs.app_ref }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [[ "$IN_VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$ ]] || { echo "bad version"; exit 1; }
+          on_branch() { [[ "$(gh api "repos/HolyArrs/HolyArrs/compare/$1...$2" --jq .status 2>/dev/null || true)" =~ ^(ahead|identical)$ ]]; }
+          if [[ "$IN_REF" =~ ^[0-9a-f]{40}$ ]]; then
+            ok=
+            for b in main $(gh api "repos/HolyArrs/HolyArrs/git/matching-refs/heads/release/" --jq '.[].ref | ltrimstr("refs/heads/")'); do
+              if on_branch "$IN_REF" "$b"; then ok=1; break; fi
+            done
+            [ -n "$ok" ] || { echo "commit $IN_REF is not on main or a release branch"; exit 1; }
+            SHA=$IN_REF
+          else
+            [[ "$IN_REF" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "app_ref must be a release tag or a full commit"; exit 1; }
+            SHA=$(git ls-remote https://github.com/HolyArrs/HolyArrs "refs/tags/$IN_REF^{}" | cut -f1)
+            [ -n "$SHA" ] || SHA=$(git ls-remote https://github.com/HolyArrs/HolyArrs "refs/tags/$IN_REF" | cut -f1)
+            [[ "$SHA" =~ ^[0-9a-f]{40}$ ]] || { echo "tag $IN_REF not found"; exit 1; }
+          fi
+          echo "app_sha=$SHA" >> "$GITHUB_OUTPUT"
+      - name: Get the HolyArrs source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: HolyArrs/HolyArrs
+          ref: ${{ steps.check.outputs.app_sha }}
+          path: holyarrs
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: "24.22.1"
+      - name: Build the packs
+        id: pack
+        env:
+          VERSION: ${{ inputs.version }}
+          ALLOW: ${{ inputs.allow_missing && 'allow-missing' || '' }}
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund --prefix holyarrs/app/frontend
+          bash list/.github/scripts/build.sh "$PWD/holyarrs" "$VERSION" "$ALLOW"
+          cd holyarrs/app/frontend/lang-out
+          echo "sums=$(sha256sum -- *.json | sha256sum | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: lang-out
+          path: holyarrs/app/frontend/lang-out
+          if-no-files-found: error
+          retention-days: 3
+
+  sign:
+    needs: build
+    # Also runs for resign, where the build job is skipped.
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' && (needs.build.result == 'success' || inputs.version == 'resign') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: language-signing
+      deployment: false   # keep the key protected, no public deployment record
+    permissions:
+      # write: the run pushes state/lists.json to the published branch after a successful upload.
+      # Nothing is ever pushed to main.
+      contents: write
+    steps:
+      - name: Check the live address
+        env:
+          IN_LIVE: ${{ inputs.live_url }}
+        run: '[[ "$IN_LIVE" =~ ^https://[A-Za-z0-9.-]+(/[A-Za-z0-9._-]+)*/$ ]] || { echo "bad live url"; exit 1; }'
+      - name: Get this repo
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          path: list
+          persist-credentials: false
+      - name: Get the published record
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: published
+          path: pub
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        if: inputs.version != 'resign'
+        with:
+          name: lang-out
+          path: ${{ runner.temp }}/built
+      - name: Check the built files
+        if: inputs.version != 'resign'
+        env:
+          SUMS: ${{ needs.build.outputs.sums }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          cd "$RUNNER_TEMP/built"
+          [ "$(sha256sum -- *.json | sha256sum | cut -d' ' -f1)" = "$SUMS" ] || { echo "built files changed"; exit 1; }
+          python3 - "$VERSION" *.json <<'PY'
+          import json, sys
+          bad = [f for f in sys.argv[2:] if json.load(open(f, encoding="utf-8"))["app"] != sys.argv[1]]
+          sys.exit(f"not for {sys.argv[1]}: {bad}" if bad else 0)
+          PY
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Install the signing library
+        run: python3 -m pip install --disable-pip-version-check "cryptography==44.0.2"
+      - name: Write the signing key to a private temp file
+        env:
+          LANGUAGE_SIGNING_KEY: ${{ secrets.LANGUAGE_SIGNING_KEY }}
+        run: |
+          umask 077
+          mkdir -p "$RUNNER_TEMP/sk"
+          if [ -z "$LANGUAGE_SIGNING_KEY" ]; then echo "::error::LANGUAGE_SIGNING_KEY is not set in the language-signing environment"; exit 1; fi
+          printf '%s\n' "$LANGUAGE_SIGNING_KEY" > "$RUNNER_TEMP/sk/language-signing.key"
+      - name: Sign
+        env:
+          LIVE_URL: ${{ inputs.live_url }}
+          REPLACE: ${{ inputs.replace_unreleased }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          OUT="$RUNNER_TEMP/site"
+          KEY="$RUNNER_TEMP/sk/language-signing.key"
+          bash list/.github/scripts/live.sh seed "$OUT"
+          bash list/.github/scripts/live.sh trust "$OUT" pub/state/lists.json
+          if [ "$VERSION" = resign ]; then
+            python3 list/.github/scripts/languages.py resign --key "$KEY" --out "$OUT"
+          else
+            python3 list/.github/scripts/languages.py sign --built "$RUNNER_TEMP/built" --key "$KEY" \
+              --live-url "$LIVE_URL" --replace-unreleased "$REPLACE" --out "$OUT"
+          fi
+      - name: Remove the signing key
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/sk/language-signing.key" ]; then shred -u "$RUNNER_TEMP/sk/language-signing.key"; fi
+          rm -rf "$RUNNER_TEMP/sk"
+      - name: Upload to holyarrs-languages
+        if: ${{ !inputs.dry_run }}
+        env:
+          REPLACE_UNRELEASED: ${{ inputs.replace_unreleased }}
+          LANGUAGES_AWS_ACCESS_KEY_ID: ${{ secrets.R2_LANGUAGES_ACCESS_KEY_ID }}
+          LANGUAGES_AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_LANGUAGES_SECRET_ACCESS_KEY }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+        run: bash list/.github/scripts/live.sh upload "$RUNNER_TEMP/site"
+      - name: Check the live site
+        if: ${{ !inputs.dry_run }}
+        run: bash list/.github/scripts/live.sh check "$RUNNER_TEMP/site"
+      - name: Record the signed state
+        if: ${{ !inputs.dry_run }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          bash list/.github/scripts/live.sh record "$RUNNER_TEMP/site" pub/state/lists.json
+          cd pub
+          git add state/lists.json
+          if git diff --cached --quiet; then echo "record unchanged"; exit 0; fi
+          git -c user.name=CoderLuii -c user.email=ship@coderluii.dev commit -m "Record signed lists from ${GITHUB_SHA}"
+          git -c user.name=CoderLuii -c user.email=ship@coderluii.dev pull --rebase "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" published
+          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:published

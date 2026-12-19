@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Prijunkite programas, pvz., Jellyseerr ar Ombi. Kas gali užsakyti ir patvirtinimai nustatomi skiltyje",
+	"settings.requestApps.whoLink": "Naudotojai ir prieiga › Užsakymai",
+	"settings.requestApps.howTitle": "Kaip prijungti",
+	"settings.requestApps.how": "Užsakymų programoje pridėkite HolyArrs kaip Sonarr arba Radarr serverį su šio serverio adresu ir API raktu. Tada jos užsakymai pateks į HolyArrs kaip ir visi kiti.",
+	"settings.requestApps.keyLink": "Gaukite API raktą skiltyje API raktai ›",
+	"settings.downloadApps.intro": "Atsisiuntimo ir indeksavimo programos nustatomos vieną kartą, skiltyje Atsisiuntimai.",
+	"settings.downloadApps.downloaders": "Atsisiuntimo programos",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd ir kitos atsisiuntimo programos",
+	"settings.downloadApps.indexers": "Indeksatoriai",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett ir svetainės, kuriose ieško HolyArrs"
+}

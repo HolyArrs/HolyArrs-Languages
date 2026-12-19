@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Συνδέστε εφαρμογές όπως Jellyseerr ή Ombi. Ποιος μπορεί να κάνει αιτήματα και οι εγκρίσεις βρίσκονται στο",
+	"settings.requestApps.whoLink": "Χρήστες και πρόσβαση › Αιτήματα",
+	"settings.requestApps.howTitle": "Πώς να συνδέσετε μία",
+	"settings.requestApps.how": "Στην εφαρμογή αιτημάτων, προσθέστε το HolyArrs ως διακομιστή Sonarr ή Radarr με τη διεύθυνση αυτού του διακομιστή και ένα κλειδί API. Τα αιτήματά της φτάνουν μετά στο HolyArrs όπως όλα τα άλλα.",
+	"settings.requestApps.keyLink": "Πάρτε κλειδί API από τα Κλειδιά API ›",
+	"settings.downloadApps.intro": "Οι εφαρμογές λήψης και ευρετηρίων ρυθμίζονται μία φορά, στις Λήψεις.",
+	"settings.downloadApps.downloaders": "Προγράμματα λήψης",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd και άλλες εφαρμογές λήψης",
+	"settings.downloadApps.indexers": "Ευρετήρια",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett και οι ιστότοποι όπου ψάχνει το HolyArrs"
+}

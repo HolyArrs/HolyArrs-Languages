@@ -1,0 +1,5 @@
+{
+	"settings.cleanup.noLibraries": "Oraindik ez dago liburutegirik",
+	"settings.cleanup.noLibrariesText": "Gehitu liburutegi bat lehenengo, eta ezarri gero zer garbitu behar den arauak.",
+	"settings.cleanup.addLibrary": "Gehitu liburutegia"
+}

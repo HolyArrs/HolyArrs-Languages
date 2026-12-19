@@ -1,0 +1,43 @@
+name: New language or translation fix
+description: Ask for a language HolyArrs doesn't have, or report a wrong or missing line.
+title: "[Language]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search the open issues first. You can also send the fix yourself:
+        see [the guide](https://github.com/HolyArrs/HolyArrs-Languages/blob/main/docs/making-languages.md).
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What do you need?
+      options:
+        - A new language
+        - A wrong translation
+        - A line still in English
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      description: For example Spanish (Spain), or Icelandic.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: For a fix, the text you see, where you see it, and what it should say. For a new language, anything we should know.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: HolyArrs version
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - label: I speak this language and can check the translation

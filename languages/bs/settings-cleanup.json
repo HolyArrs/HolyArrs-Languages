@@ -1,0 +1,5 @@
+{
+	"settings.cleanup.noLibraries": "Još nema biblioteka",
+	"settings.cleanup.noLibrariesText": "Prvo dodajte biblioteku, zatim postavite pravila šta čistiti.",
+	"settings.cleanup.addLibrary": "Dodaj biblioteku"
+}

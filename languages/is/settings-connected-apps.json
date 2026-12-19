@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Tengdu forrit eins og Jellyseerr eða Ombi. Hver má biðja um og samþykktir eru í",
+	"settings.requestApps.whoLink": "Notendur og aðgangur › Beiðnir",
+	"settings.requestApps.howTitle": "Hvernig á að tengja eitt",
+	"settings.requestApps.how": "Í beiðnaforritinu skaltu bæta HolyArrs við sem Sonarr- eða Radarr-þjóni með vistfangi þessa þjóns og API-lykli. Beiðnir þess lenda þá í HolyArrs eins og allar aðrar.",
+	"settings.requestApps.keyLink": "Fáðu API-lykil í API-lyklum ›",
+	"settings.downloadApps.intro": "Niðurhals- og leitarvélaforrit eru sett upp einu sinni, í Niðurhali.",
+	"settings.downloadApps.downloaders": "Niðurhalarar",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd og önnur niðurhalsforrit",
+	"settings.downloadApps.indexers": "Leitarvélar",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett og síðurnar sem HolyArrs leitar á"
+}

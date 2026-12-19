@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Jellyseerr, Ombi зэрэг аппыг холбоно уу. Хэн хүсэлт гаргах болон зөвшөөрлийг энд тохируулна:",
+	"settings.requestApps.whoLink": "Хэрэглэгч ба хандалт › Хүсэлт",
+	"settings.requestApps.howTitle": "Хэрхэн холбох вэ",
+	"settings.requestApps.how": "Хүсэлтийн апп дээр HolyArrs-ийг энэ серверийн хаяг болон API түлхүүрээр Sonarr эсвэл Radarr сервер болгон нэмнэ үү. Тэгвэл түүний хүсэлтүүд бусадтай адил HolyArrs-д орж ирнэ.",
+	"settings.requestApps.keyLink": "API түлхүүрийг API түлхүүрүүд хэсгээс авна уу ›",
+	"settings.downloadApps.intro": "Татах болон индексжүүлэгч аппуудыг Татан авалт хэсэгт нэг удаа тохируулна.",
+	"settings.downloadApps.downloaders": "Татагчид",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd болон бусад татах апп",
+	"settings.downloadApps.indexers": "Индексжүүлэгчид",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett болон HolyArrs-ийн хайдаг сайтууд"
+}

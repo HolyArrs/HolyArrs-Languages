@@ -1,0 +1,867 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 11467" width="440" height="11467" role="img" aria-label="Plugins you can install: العربية by CoderLuii, version 1.4.5; Հայերեն by CoderLuii, version 1.4.5; Azərbaycan by CoderLuii, version 1.4.5; বাংলা by CoderLuii, version 1.4.5; Euskara by CoderLuii, version 1.4.5; Bosanski by CoderLuii, version 1.4.5; Português (Brasil) by CoderLuii, version 1.4.5; Български by CoderLuii, version 1.4.5; မြန်မာ by CoderLuii, version 1.4.5; Français canadien by CoderLuii, version 1.4.5; Català by CoderLuii, version 1.4.5; Hrvatski by CoderLuii, version 1.4.5; Čeština by CoderLuii, version 1.4.5; Dansk by CoderLuii, version 1.4.5; Nederlands by CoderLuii, version 1.4.5; Eesti by CoderLuii, version 1.4.5; Português europeu by CoderLuii, version 1.4.5; Filipino by CoderLuii, version 1.4.5; Suomi by CoderLuii, version 1.4.5; Français by CoderLuii, version 1.4.5; Galego by CoderLuii, version 1.4.5; Ქართული by CoderLuii, version 1.4.5; Deutsch by CoderLuii, version 1.4.5; Ελληνικά by CoderLuii, version 1.4.5; ગુજરાતી by CoderLuii, version 1.4.5; עברית by CoderLuii, version 1.4.5; हिन्दी by CoderLuii, version 1.4.5; Magyar by CoderLuii, version 1.4.5; Íslenska by CoderLuii, version 1.4.5; Indonesia by CoderLuii, version 1.4.5; Italiano by CoderLuii, version 1.4.5; 日本語 by CoderLuii, version 1.4.5; ಕನ್ನಡ by CoderLuii, version 1.4.5; Қазақ тілі by CoderLuii, version 1.4.5; ខ្មែរ by CoderLuii, version 1.4.5; 한국어 by CoderLuii, version 1.4.5; Español latinoamericano by CoderLuii, version 1.4.5; Latviešu by CoderLuii, version 1.4.5; Lietuvių by CoderLuii, version 1.4.5; Македонски by CoderLuii, version 1.4.5; Melayu by CoderLuii, version 1.4.5; മലയാളം by CoderLuii, version 1.4.5; मराठी by CoderLuii, version 1.4.5; Монгол by CoderLuii, version 1.4.5; नेपाली by CoderLuii, version 1.4.5; Norsk bokmål by CoderLuii, version 1.4.5; پښتو by CoderLuii, version 1.4.5; فارسی by CoderLuii, version 1.4.5; Polski by CoderLuii, version 1.4.5; ਪੰਜਾਬੀ by CoderLuii, version 1.4.5; Română by CoderLuii, version 1.4.5; Русский by CoderLuii, version 1.4.5; Српски by CoderLuii, version 1.4.5; 简体中文 by CoderLuii, version 1.4.5; සිංහල by CoderLuii, version 1.4.5; Slovenčina by CoderLuii, version 1.4.5; Slovenščina by CoderLuii, version 1.4.5; Español by CoderLuii, version 1.4.5; Kiswahili by CoderLuii, version 1.4.5; Svenska by CoderLuii, version 1.4.5; தமிழ் by CoderLuii, version 1.4.5; తెలుగు by CoderLuii, version 1.4.5; ไทย by CoderLuii, version 1.4.5; 繁體中文 by CoderLuii, version 1.4.5; Türkçe by CoderLuii, version 1.4.5; Українська by CoderLuii, version 1.4.5; اردو by CoderLuii, version 1.4.5; O‘zbek by CoderLuii, version 1.4.5; Tiếng Việt by CoderLuii, version 1.4.5; Cymraeg by CoderLuii, version 1.4.5; IsiZulu by CoderLuii, version 1.4.5">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,"Noto Sans",Ubuntu,sans-serif}.nm{font-size:19px;font-weight:600}.d{font-size:16px}.v{font-size:13px;font-weight:700}.i{font-size:15px;font-weight:700}@media (prefers-reduced-motion:no-preference){.r{animation:in .3s steps(3,end) backwards}}@keyframes in{from{opacity:.4;transform:translateY(6px)}}</style>
+<defs><path id="p46" d="M10 0H1.7V-16.7H10Z"/><path id="p49" d="M18.3 -62.5Q18.3 -64.4 17.2 -65.5Q16 -66.7 14.2 -66.7Q12.3 -66.7 11.1 -65.5Q10 -64.4 10 -62.5V-58.3H1.7V-66.7H5.8Q7.7 -66.7 8.9 -67.8Q10 -69 10 -70.8V-75H14.2Q16 -75 17.2 -76.1Q18.3 -77.3 18.3 -79.2V-83.3H26.7V0H18.3Z"/><path id="p52" d="M43.3 -12.5Q43.3 -14.4 42.2 -15.5Q41 -16.7 39.2 -16.7H1.7V-33.3H5.8Q7.7 -33.3 8.9 -34.5Q10 -35.6 10 -37.5V-50H14.2Q16 -50 17.2 -51.1Q18.3 -52.3 18.3 -54.2V-58.3H22.5Q24.4 -58.3 25.5 -59.5Q26.7 -60.6 26.7 -62.5V-75H30.8Q32.7 -75 33.9 -76.1Q35 -77.3 35 -79.2V-83.3H51.7V0H43.3ZM43.3 -70.8Q43.3 -72.7 42.2 -73.9Q41 -75 39.2 -75Q37.3 -75 36.1 -73.9Q35 -72.7 35 -70.8V-58.3H30.8Q29 -58.3 27.8 -57.2Q26.7 -56 26.7 -54.2V-50H22.5Q20.6 -50 19.5 -48.9Q18.3 -47.7 18.3 -45.8V-33.3H14.2Q12.3 -33.3 11.1 -32.2Q10 -31 10 -29.2Q10 -27.3 11.1 -26.1Q12.3 -25 14.2 -25H39.2Q41 -25 42.2 -26.1Q43.3 -27.3 43.3 -29.2Z"/><path id="p53" d="M10 -12.5Q10 -10.6 11.1 -9.5Q12.3 -8.3 14.2 -8.3H39.2Q41 -8.3 42.2 -9.5Q43.3 -10.6 43.3 -12.5V-37.5Q43.3 -39.4 42.2 -40.5Q41 -41.7 39.2 -41.7H22.5Q20.6 -41.7 19.5 -40.5Q18.3 -39.4 18.3 -37.5V-33.3H1.7V-83.3H51.7V-75H14.2Q12.3 -75 11.1 -73.9Q10 -72.7 10 -70.8V-45.8Q10 -44 11.1 -42.8Q12.3 -41.7 14.2 -41.7Q16 -41.7 17.2 -42.8Q18.3 -44 18.3 -45.8V-50H43.3V-45.8Q43.3 -44 44.5 -42.8Q45.6 -41.7 47.5 -41.7H51.7V-8.3H47.5Q45.6 -8.3 44.5 -7.2Q43.3 -6 43.3 -4.2V0H10V-4.2Q10 -6 8.9 -7.2Q7.7 -8.3 5.8 -8.3H1.7V-16.7H10Z"/><path id="p65" d="M43.3 -20.8Q43.3 -22.7 42.2 -23.9Q41 -25 39.2 -25H22.5Q20.6 -25 19.5 -23.9Q18.3 -22.7 18.3 -20.8V-16.7H14.2Q12.3 -16.7 11.1 -15.5Q10 -14.4 10 -12.5V0H1.7V-16.7H5.8Q7.7 -16.7 8.9 -17.8Q10 -19 10 -20.8V-41.7H14.2Q16 -41.7 17.2 -42.8Q18.3 -44 18.3 -45.8V-66.7H22.5Q24.4 -66.7 25.5 -67.8Q26.7 -69 26.7 -70.8V-83.3H35V-70.8Q35 -69 36.1 -67.8Q37.3 -66.7 39.2 -66.7H43.3V-45.8Q43.3 -44 44.5 -42.8Q45.6 -41.7 47.5 -41.7H51.7V-20.8Q51.7 -19 52.8 -17.8Q54 -16.7 55.8 -16.7H60V0H51.7V-12.5Q51.7 -14.4 50.5 -15.5Q49.4 -16.7 47.5 -16.7H43.3ZM43.3 -37.5Q43.3 -39.4 42.2 -40.5Q41 -41.7 39.2 -41.7H35V-62.5Q35 -64.4 33.9 -65.5Q32.7 -66.7 30.8 -66.7Q29 -66.7 27.8 -65.5Q26.7 -64.4 26.7 -62.5V-41.7H22.5Q20.6 -41.7 19.5 -40.5Q18.3 -39.4 18.3 -37.5Q18.3 -35.6 19.5 -34.5Q20.6 -33.3 22.5 -33.3H39.2Q41 -33.3 42.2 -34.5Q43.3 -35.6 43.3 -37.5Z"/><path id="p66" d="M43.3 -70.8Q43.3 -72.7 42.2 -73.9Q41 -75 39.2 -75H14.2Q12.3 -75 11.1 -73.9Q10 -72.7 10 -70.8V-54.2Q10 -52.3 11.1 -51.1Q12.3 -50 14.2 -50H39.2Q41 -50 42.2 -51.1Q43.3 -52.3 43.3 -54.2ZM43.3 -37.5Q43.3 -39.4 42.2 -40.5Q41 -41.7 39.2 -41.7H14.2Q12.3 -41.7 11.1 -40.5Q10 -39.4 10 -37.5V-12.5Q10 -10.6 11.1 -9.5Q12.3 -8.3 14.2 -8.3H39.2Q41 -8.3 42.2 -9.5Q43.3 -10.6 43.3 -12.5ZM43.3 0H1.7V-83.3H43.3V-79.2Q43.3 -77.3 44.5 -76.1Q45.6 -75 47.5 -75H51.7V-50H47.5Q45.6 -50 44.5 -48.9Q43.3 -47.7 43.3 -45.8Q43.3 -44 44.5 -42.8Q45.6 -41.7 47.5 -41.7H51.7V-8.3H47.5Q45.6 -8.3 44.5 -7.2Q43.3 -6 43.3 -4.2Z"/><path id="p67" d="M10 -12.5Q10 -14.4 8.9 -15.5Q7.7 -16.7 5.8 -16.7H1.7V-66.7H5.8Q7.7 -66.7 8.9 -67.8Q10 -69 10 -70.8V-75H14.2Q16 -75 17.2 -76.1Q18.3 -77.3 18.3 -79.2V-83.3H51.7V-79.2Q51.7 -77.3 52.8 -76.1Q54 -75 55.8 -75H60V-70.8Q60 -69 61.1 -67.8Q62.3 -66.7 64.2 -66.7H68.3V-58.3H60V-62.5Q60 -64.4 58.9 -65.5Q57.7 -66.7 55.8 -66.7H51.7V-70.8Q51.7 -72.7 50.5 -73.9Q49.4 -75 47.5 -75H22.5Q20.6 -75 19.5 -73.9Q18.3 -72.7 18.3 -70.8V-66.7H14.2Q12.3 -66.7 11.1 -65.5Q10 -64.4 10 -62.5V-20.8Q10 -19 11.1 -17.8Q12.3 -16.7 14.2 -16.7H18.3V-12.5Q18.3 -10.6 19.5 -9.5Q20.6 -8.3 22.5 -8.3H47.5Q49.4 -8.3 50.5 -9.5Q51.7 -10.6 51.7 -12.5V-16.7H55.8Q57.7 -16.7 58.9 -17.8Q60 -19 60 -20.8V-25H68.3V-16.7H64.2Q62.3 -16.7 61.1 -15.5Q60 -14.4 60 -12.5V-8.3H55.8Q54 -8.3 52.8 -7.2Q51.7 -6 51.7 -4.2V0H18.3V-4.2Q18.3 -6 17.2 -7.2Q16 -8.3 14.2 -8.3H10Z"/><path id="p68" d="M43.3 -16.7H47.5Q49.4 -16.7 50.5 -17.8Q51.7 -19 51.7 -20.8V-62.5Q51.7 -64.4 50.5 -65.5Q49.4 -66.7 47.5 -66.7H43.3V-70.8Q43.3 -72.7 42.2 -73.9Q41 -75 39.2 -75H14.2Q12.3 -75 11.1 -73.9Q10 -72.7 10 -70.8V-12.5Q10 -10.6 11.1 -9.5Q12.3 -8.3 14.2 -8.3H39.2Q41 -8.3 42.2 -9.5Q43.3 -10.6 43.3 -12.5ZM51.7 -70.8Q51.7 -69 52.8 -67.8Q54 -66.7 55.8 -66.7H60V-16.7H55.8Q54 -16.7 52.8 -15.5Q51.7 -14.4 51.7 -12.5V-8.3H47.5Q45.6 -8.3 44.5 -7.2Q43.3 -6 43.3 -4.2V0H1.7V-83.3H43.3V-79.2Q43.3 -77.3 44.5 -76.1Q45.6 -75 47.5 -75H51.7Z"/><path id="p69" d="M51.7 -83.3V-75H14.2Q12.3 -75 11.1 -73.9Q10 -72.7 10 -70.8V-54.2Q10 -52.3 11.1 -51.1Q12.3 -50 14.2 -50H43.3V-41.7H14.2Q12.3 -41.7 11.1 -40.5Q10 -39.4 10 -37.5V-12.5Q10 -10.6 11.1 -9.5Q12.3 -8.3 14.2 -8.3H51.7V0H1.7V-83.3Z"/><path id="p70" d="M51.7 -83.3V-75H14.2Q12.3 -75 11.1 -73.9Q10 -72.7 10 -70.8V-54.2Q10 -52.3 11.1 -51.1Q12.3 -50 14.2 -50H43.3V-41.7H14.2Q12.3 -41.7 11.1 -40.5Q10 -39.4 10 -37.5V0H1.7V-83.3Z"/><path id="p71" d="M10 -12.5Q10 -14.4 8.9 -15.5Q7.7 -16.7 5.8 -16.7H1.7V-66.7H5.8Q7.7 -66.7 8.9 -67.8Q10 -69 10 -70.8V-75H14.2Q16 -75 17.2 -76.1Q18.3 -77.3 18.3 -79.2V-83.3H51.7V-79.2Q51.7 -77.3 52.8 -76.1Q54 -75 55.8 -75H60V-70.8Q60 -69 61.1 -67.8Q62.3 -66.7 64.2 -66.7H68.3V-58.3H60V-62.5Q60 -64.4 58.9 -65.5Q57.7 -66.7 55.8 -66.7H51.7V-70.8Q51.7 -72.7 50.5 -73.9Q49.4 -75 47.5 -75H22.5Q20.6 -75 19.5 -73.9Q18.3 -72.7 18.3 -70.8V-66.7H14.2Q12.3 -66.7 11.1 -65.5Q10 -64.4 10 -62.5V-20.8Q10 -19 11.1 -17.8Q12.3 -16.7 14.2 -16.7H18.3V-12.5Q18.3 -10.6 19.5 -9.5Q20.6 -8.3 22.5 -8.3H47.5Q49.4 -8.3 50.5 -9.5Q51.7 -10.6 51.7 -12.5V-16.7H55.8Q57.7 -16.7 58.9 -17.8Q60 -19 60 -20.8V-29.2Q60 -31 58.9 -32.2Q57.7 -33.3 55.8 -33.3H35V-41.7H68.3V0H60V-4.2Q60 -6 58.9 -7.2Q57.7 -8.3 55.8 -8.3Q54 -8.3 52.8 -7.2Q51.7 -6 51.7 -4.2V0H18.3V-4.2Q18.3 -6 17.2 -7.2Q16 -8.3 14.2 -8.3H10Z"/><path id="p72" d="M51.7 -37.5Q51.7 -39.4 50.5 -40.5Q49.4 -41.7 47.5 -41.7H14.2Q12.3 -41.7 11.1 -40.5Q10 -39.4 10 -37.5V0H1.7V-83.3H10V-54.2Q10 -52.3 11.1 -51.1Q12.3 -50 14.2 -50H47.5Q49.4 -50 50.5 -51.1Q51.7 -52.3 51.7 -54.2V-83.3H60V0H51.7Z"/><path id="p73" d="M10 0H1.7V-83.3H10Z"/><path id="p75" d="M26.7 -20.8Q26.7 -22.7 25.5 -23.9Q24.4 -25 22.5 -25H18.3V-29.2Q18.3 -31 17.2 -32.2Q16 -33.3 14.2 -33.3Q12.3 -33.3 11.1 -32.2Q10 -31 10 -29.2V0H1.7V-83.3H10V-54.2Q10 -52.3 11.1 -51.1Q12.3 -50 14.2 -50Q16 -50 17.2 -51.1Q18.3 -52.3 18.3 -54.2V-58.3H22.5Q24.4 -58.3 25.5 -59.5Q26.7 -60.6 26.7 -62.5V-66.7H30.8Q32.7 -66.7 33.9 -67.8Q35 -69 35 -70.8V-75H39.2Q41 -75 42.2 -76.1Q43.3 -77.3 43.3 -79.2V-83.3H51.7V-75H47.5Q45.6 -75 44.5 -73.9Q43.3 -72.7 43.3 -70.8V-66.7H39.2Q37.3 -66.7 36.1 -65.5Q35 -64.4 35 -62.5V-58.3H30.8Q29 -58.3 27.8 -57.2Q26.7 -56 26.7 -54.2V-50H22.5Q20.6 -50 19.5 -48.9Q18.3 -47.7 18.3 -45.8V-37.5Q18.3 -35.6 19.5 -34.5Q20.6 -33.3 22.5 -33.3H26.7V-29.2Q26.7 -27.3 27.8 -26.1Q29 -25 30.8 -25H35V-20.8Q35 -19 36.1 -17.8Q37.3 -16.7 39.2 -16.7H43.3V-12.5Q43.3 -10.6 44.5 -9.5Q45.6 -8.3 47.5 -8.3H51.7V0H43.3V-4.2Q43.3 -6 42.2 -7.2Q41 -8.3 39.2 -8.3H35V-12.5Q35 -14.4 33.9 -15.5Q32.7 -16.7 30.8 -16.7H26.7Z"/><path id="p76" d="M51.7 0H1.7V-83.3H10V-12.5Q10 -10.6 11.1 -9.5Q12.3 -8.3 14.2 -8.3H51.7Z"/><path id="p77" d="M35 -12.5Q35 -14.4 33.9 -15.5Q32.7 -16.7 30.8 -16.7H26.7V-29.2Q26.7 -31 25.5 -32.2Q24.4 -33.3 22.5 -33.3H18.3V-45.8Q18.3 -47.7 17.2 -48.9Q16 -50 14.2 -50Q12.3 -50 11.1 -48.9Q10 -47.7 10 -45.8V0H1.7V-83.3H10V-70.8Q10 -69 11.1 -67.8Q12.3 -66.7 14.2 -66.7H18.3V-54.2Q18.3 -52.3 19.5 -51.1Q20.6 -50 22.5 -50H26.7V-37.5Q26.7 -35.6 27.8 -34.5Q29 -33.3 30.8 -33.3H35V-20.8Q35 -19 36.1 -17.8Q37.3 -16.7 39.2 -16.7Q41 -16.7 42.2 -17.8Q43.3 -19 43.3 -20.8V-33.3H47.5Q49.4 -33.3 50.5 -34.5Q51.7 -35.6 51.7 -37.5V-50H55.8Q57.7 -50 58.9 -51.1Q60 -52.3 60 -54.2V-66.7H64.2Q66 -66.7 67.2 -67.8Q68.3 -69 68.3 -70.8V-83.3H76.7V0H68.3V-45.8Q68.3 -47.7 67.2 -48.9Q66 -50 64.2 -50Q62.3 -50 61.1 -48.9Q60 -47.7 60 -45.8V-33.3H55.8Q54 -33.3 52.8 -32.2Q51.7 -31 51.7 -29.2V-16.7H47.5Q45.6 -16.7 44.5 -15.5Q43.3 -14.4 43.3 -12.5V0H35Z"/><path id="p78" d="M35 -29.2Q35 -31 33.9 -32.2Q32.7 -33.3 30.8 -33.3H26.7V-45.8Q26.7 -47.7 25.5 -48.9Q24.4 -50 22.5 -50H18.3V-54.2Q18.3 -56 17.2 -57.2Q16 -58.3 14.2 -58.3Q12.3 -58.3 11.1 -57.2Q10 -56 10 -54.2V0H1.7V-83.3H10V-79.2Q10 -77.3 11.1 -76.1Q12.3 -75 14.2 -75H18.3V-62.5Q18.3 -60.6 19.5 -59.5Q20.6 -58.3 22.5 -58.3H26.7V-54.2Q26.7 -52.3 27.8 -51.1Q29 -50 30.8 -50H35V-37.5Q35 -35.6 36.1 -34.5Q37.3 -33.3 39.2 -33.3H43.3V-29.2Q43.3 -27.3 44.5 -26.1Q45.6 -25 47.5 -25Q49.4 -25 50.5 -26.1Q51.7 -27.3 51.7 -29.2V-83.3H60V0H51.7V-4.2Q51.7 -6 50.5 -7.2Q49.4 -8.3 47.5 -8.3H43.3V-20.8Q43.3 -22.7 42.2 -23.9Q41 -25 39.2 -25H35Z"/><path id="p79" d="M18.3 -12.5Q18.3 -10.6 19.5 -9.5Q20.6 -8.3 22.5 -8.3H47.5Q49.4 -8.3 50.5 -9.5Q51.7 -10.6 51.7 -12.5V-16.7H55.8Q57.7 -16.7 58.9 -17.8Q60 -19 60 -20.8V-62.5Q60 -64.4 58.9 -65.5Q57.7 -66.7 55.8 -66.7H51.7V-70.8Q51.7 -72.7 50.5 -73.9Q49.4 -75 47.5 -75H22.5Q20.6 -75 19.5 -73.9Q18.3 -72.7 18.3 -70.8V-66.7H14.2Q12.3 -66.7 11.1 -65.5Q10 -64.4 10 -62.5V-20.8Q10 -19 11.1 -17.8Q12.3 -16.7 14.2 -16.7H18.3ZM10 -12.5Q10 -14.4 8.9 -15.5Q7.7 -16.7 5.8 -16.7H1.7V-66.7H5.8Q7.7 -66.7 8.9 -67.8Q10 -69 10 -70.8V-75H14.2Q16 -75 17.2 -76.1Q18.3 -77.3 18.3 -79.2V-83.3H51.7V-79.2Q51.7 -77.3 52.8 -76.1Q54 -75 55.8 -75H60V-70.8Q60 -69 61.1 -67.8Q62.3 -66.7 64.2 -66.7H68.3V-16.7H64.2Q62.3 -16.7 61.1 -15.5Q60 -14.4 60 -12.5V-8.3H55.8Q54 -8.3 52.8 -7.2Q51.7 -6 51.7 -4.2V0H18.3V-4.2Q18.3 -6 17.2 -7.2Q16 -8.3 14.2 -8.3H10Z"/><path id="p80" d="M43.3 -79.2Q43.3 -77.3 44.5 -76.1Q45.6 -75 47.5 -75H51.7V-41.7H47.5Q45.6 -41.7 44.5 -40.5Q43.3 -39.4 43.3 -37.5V-33.3H14.2Q12.3 -33.3 11.1 -32.2Q10 -31 10 -29.2V0H1.7V-83.3H43.3ZM10 -45.8Q10 -44 11.1 -42.8Q12.3 -41.7 14.2 -41.7H39.2Q41 -41.7 42.2 -42.8Q43.3 -44 43.3 -45.8V-70.8Q43.3 -72.7 42.2 -73.9Q41 -75 39.2 -75H14.2Q12.3 -75 11.1 -73.9Q10 -72.7 10 -70.8Z"/><path id="p82" d="M43.3 -4.2Q43.3 -6 42.2 -7.2Q41 -8.3 39.2 -8.3H35V-20.8Q35 -22.7 33.9 -23.9Q32.7 -25 30.8 -25H26.7V-29.2Q26.7 -31 25.5 -32.2Q24.4 -33.3 22.5 -33.3H14.2Q12.3 -33.3 11.1 -32.2Q10 -31 10 -29.2V0H1.7V-83.3H43.3V-79.2Q43.3 -77.3 44.5 -76.1Q45.6 -75 47.5 -75H51.7V-41.7H47.5Q45.6 -41.7 44.5 -40.5Q43.3 -39.4 43.3 -37.5V-33.3H39.2Q37.3 -33.3 36.1 -32.2Q35 -31 35 -29.2Q35 -27.3 36.1 -26.1Q37.3 -25 39.2 -25H43.3V-12.5Q43.3 -10.6 44.5 -9.5Q45.6 -8.3 47.5 -8.3H51.7V0H43.3ZM10 -45.8Q10 -44 11.1 -42.8Q12.3 -41.7 14.2 -41.7H39.2Q41 -41.7 42.2 -42.8Q43.3 -44 43.3 -45.8V-70.8Q43.3 -72.7 42.2 -73.9Q41 -75 39.2 -75H14.2Q12.3 -75 11.1 -73.9Q10 -72.7 10 -70.8Z"/><path id="p83" d="M10 -12.5Q10 -10.6 11.1 -9.5Q12.3 -8.3 14.2 -8.3H39.2Q41 -8.3 42.2 -9.5Q43.3 -10.6 43.3 -12.5V-29.2Q43.3 -31 42.2 -32.2Q41 -33.3 39.2 -33.3H26.7V-37.5Q26.7 -39.4 25.5 -40.5Q24.4 -41.7 22.5 -41.7H10V-45.8Q10 -47.7 8.9 -48.9Q7.7 -50 5.8 -50H1.7V-75H5.8Q7.7 -75 8.9 -76.1Q10 -77.3 10 -79.2V-83.3H43.3V-79.2Q43.3 -77.3 44.5 -76.1Q45.6 -75 47.5 -75H51.7V-58.3H43.3V-70.8Q43.3 -72.7 42.2 -73.9Q41 -75 39.2 -75H14.2Q12.3 -75 11.1 -73.9Q10 -72.7 10 -70.8V-54.2Q10 -52.3 11.1 -51.1Q12.3 -50 14.2 -50H26.7V-45.8Q26.7 -44 27.8 -42.8Q29 -41.7 30.8 -41.7H43.3V-37.5Q43.3 -35.6 44.5 -34.5Q45.6 -33.3 47.5 -33.3H51.7V-8.3H47.5Q45.6 -8.3 44.5 -7.2Q43.3 -6 43.3 -4.2V0H10V-4.2Q10 -6 8.9 -7.2Q7.7 -8.3 5.8 -8.3H1.7V-25H10Z"/><path id="p84" d="M60 -83.3V-75H39.2Q37.3 -75 36.1 -73.9Q35 -72.7 35 -70.8V0H26.7V-70.8Q26.7 -72.7 25.5 -73.9Q24.4 -75 22.5 -75H1.7V-83.3Z"/><path id="p85" d="M10 -12.5Q10 -14.4 8.9 -15.5Q7.7 -16.7 5.8 -16.7H1.7V-83.3H10V-20.8Q10 -19 11.1 -17.8Q12.3 -16.7 14.2 -16.7H18.3V-12.5Q18.3 -10.6 19.5 -9.5Q20.6 -8.3 22.5 -8.3H39.2Q41 -8.3 42.2 -9.5Q43.3 -10.6 43.3 -12.5V-16.7H47.5Q49.4 -16.7 50.5 -17.8Q51.7 -19 51.7 -20.8V-83.3H60V-16.7H55.8Q54 -16.7 52.8 -15.5Q51.7 -14.4 51.7 -12.5V-8.3H47.5Q45.6 -8.3 44.5 -7.2Q43.3 -6 43.3 -4.2V0H18.3V-4.2Q18.3 -6 17.2 -7.2Q16 -8.3 14.2 -8.3H10Z"/><path id="p86" d="M26.7 -20.8Q26.7 -19 27.8 -17.8Q29 -16.7 30.8 -16.7Q32.7 -16.7 33.9 -17.8Q35 -19 35 -20.8V-41.7H39.2Q41 -41.7 42.2 -42.8Q43.3 -44 43.3 -45.8V-66.7H47.5Q49.4 -66.7 50.5 -67.8Q51.7 -69 51.7 -70.8V-83.3H60V-66.7H55.8Q54 -66.7 52.8 -65.5Q51.7 -64.4 51.7 -62.5V-41.7H47.5Q45.6 -41.7 44.5 -40.5Q43.3 -39.4 43.3 -37.5V-16.7H39.2Q37.3 -16.7 36.1 -15.5Q35 -14.4 35 -12.5V0H26.7V-12.5Q26.7 -14.4 25.5 -15.5Q24.4 -16.7 22.5 -16.7H18.3V-37.5Q18.3 -39.4 17.2 -40.5Q16 -41.7 14.2 -41.7H10V-62.5Q10 -64.4 8.9 -65.5Q7.7 -66.7 5.8 -66.7H1.7V-83.3H10V-70.8Q10 -69 11.1 -67.8Q12.3 -66.7 14.2 -66.7H18.3V-45.8Q18.3 -44 19.5 -42.8Q20.6 -41.7 22.5 -41.7H26.7Z"/><path id="p87" d="M18.3 -29.2Q18.3 -27.3 19.5 -26.1Q20.6 -25 22.5 -25Q24.4 -25 25.5 -26.1Q26.7 -27.3 26.7 -29.2V-58.3H30.8Q32.7 -58.3 33.9 -59.5Q35 -60.6 35 -62.5V-83.3H43.3V-62.5Q43.3 -60.6 44.5 -59.5Q45.6 -58.3 47.5 -58.3H51.7V-29.2Q51.7 -27.3 52.8 -26.1Q54 -25 55.8 -25Q57.7 -25 58.9 -26.1Q60 -27.3 60 -29.2V-58.3H64.2Q66 -58.3 67.2 -59.5Q68.3 -60.6 68.3 -62.5V-83.3H76.7V-58.3H72.5Q70.6 -58.3 69.5 -57.2Q68.3 -56 68.3 -54.2V-25H64.2Q62.3 -25 61.1 -23.9Q60 -22.7 60 -20.8V0H51.7V-20.8Q51.7 -22.7 50.5 -23.9Q49.4 -25 47.5 -25H43.3V-54.2Q43.3 -56 42.2 -57.2Q41 -58.3 39.2 -58.3Q37.3 -58.3 36.1 -57.2Q35 -56 35 -54.2V-25H30.8Q29 -25 27.8 -23.9Q26.7 -22.7 26.7 -20.8V0H18.3V-20.8Q18.3 -22.7 17.2 -23.9Q16 -25 14.2 -25H10V-54.2Q10 -56 8.9 -57.2Q7.7 -58.3 5.8 -58.3H1.7V-83.3H10V-62.5Q10 -60.6 11.1 -59.5Q12.3 -58.3 14.2 -58.3H18.3Z"/><path id="p89" d="M26.7 -37.5Q26.7 -35.6 27.8 -34.5Q29 -33.3 30.8 -33.3Q32.7 -33.3 33.9 -34.5Q35 -35.6 35 -37.5V-50H39.2Q41 -50 42.2 -51.1Q43.3 -52.3 43.3 -54.2V-66.7H47.5Q49.4 -66.7 50.5 -67.8Q51.7 -69 51.7 -70.8V-83.3H60V-66.7H55.8Q54 -66.7 52.8 -65.5Q51.7 -64.4 51.7 -62.5V-50H47.5Q45.6 -50 44.5 -48.9Q43.3 -47.7 43.3 -45.8V-33.3H39.2Q37.3 -33.3 36.1 -32.2Q35 -31 35 -29.2V0H26.7V-29.2Q26.7 -31 25.5 -32.2Q24.4 -33.3 22.5 -33.3H18.3V-45.8Q18.3 -47.7 17.2 -48.9Q16 -50 14.2 -50H10V-62.5Q10 -64.4 8.9 -65.5Q7.7 -66.7 5.8 -66.7H1.7V-83.3H10V-70.8Q10 -69 11.1 -67.8Q12.3 -66.7 14.2 -66.7H18.3V-54.2Q18.3 -52.3 19.5 -51.1Q20.6 -50 22.5 -50H26.7Z"/><path id="p90" d="M43.3 -70.8Q43.3 -72.7 42.2 -73.9Q41 -75 39.2 -75H1.7V-83.3H51.7V-66.7H47.5Q45.6 -66.7 44.5 -65.5Q43.3 -64.4 43.3 -62.5V-50H39.2Q37.3 -50 36.1 -48.9Q35 -47.7 35 -45.8V-41.7H30.8Q29 -41.7 27.8 -40.5Q26.7 -39.4 26.7 -37.5V-33.3H22.5Q20.6 -33.3 19.5 -32.2Q18.3 -31 18.3 -29.2V-16.7H14.2Q12.3 -16.7 11.1 -15.5Q10 -14.4 10 -12.5Q10 -10.6 11.1 -9.5Q12.3 -8.3 14.2 -8.3H51.7V0H1.7V-16.7H5.8Q7.7 -16.7 8.9 -17.8Q10 -19 10 -20.8V-33.3H14.2Q16 -33.3 17.2 -34.5Q18.3 -35.6 18.3 -37.5V-41.7H22.5Q24.4 -41.7 25.5 -42.8Q26.7 -44 26.7 -45.8V-50H30.8Q32.7 -50 33.9 -51.1Q35 -52.3 35 -54.2V-66.7H39.2Q41 -66.7 42.2 -67.8Q43.3 -69 43.3 -70.8Z"/><pattern id="dt" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0h2v2H0zM2 2h2v2H2z" fill="#2C3135" fill-opacity=".8"/></pattern><pattern id="sl" width="3" height="3" patternUnits="userSpaceOnUse"><rect y="2" width="3" height="1" fill="#000000" fill-opacity=".22"/></pattern><radialGradient id="v" cx=".5" cy=".45" r=".75"><stop offset=".5" stop-color="#16181B" stop-opacity="0"/><stop offset="1" stop-color="#16181B" stop-opacity=".9"/></radialGradient><filter id="gr" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 2.2 0 0 0 -1"/><feComposite in="SourceGraphic" operator="in"/></filter></defs>
+<rect width="440" height="11467" rx="6" fill="#1C1F22"/>
+<rect width="440" height="11467" rx="6" fill="url(#dt)"/>
+<rect width="440" height="11467" rx="6" fill="url(#v)"/>
+<rect width="440" height="11467" rx="6" fill="url(#sl)"/>
+<rect width="440" height="11467" rx="6" fill="#EDEDEA" filter="url(#gr)" opacity=".09"/>
+<path transform="translate(79 5) scale(2)" d="M3 0h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM0 5h1v1h-1zM1 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1z" fill="#3A4045" shape-rendering="crispEdges"/>
+<path transform="translate(207 5) scale(2)" d="M3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM3 1h1v1h-1zM6 1h1v1h-1zM3 2h1v1h-1zM6 2h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM0 5h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1z" fill="#3A4045" shape-rendering="crispEdges"/>
+<path transform="translate(356 5) scale(2)" d="M0 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM0 4h1v1h-1z" fill="#3A4045" shape-rendering="crispEdges"/>
+<path transform="translate(40 11448) scale(2)" d="M0 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM0 4h1v1h-1z" fill="#3A4045" shape-rendering="crispEdges"/>
+<path transform="translate(246 11448) scale(2)" d="M1 0h1v1h-1zM5 0h1v1h-1zM2 1h1v1h-1zM4 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM0 3h1v1h-1zM6 3h1v1h-1zM0 4h1v1h-1zM6 4h1v1h-1zM0 5h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1z" fill="#3A4045" shape-rendering="crispEdges"/>
+<path transform="translate(396 11448) scale(2)" d="M3 0h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM0 5h1v1h-1zM1 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1z" fill="#3A4045" shape-rendering="crispEdges"/>
+<g class="r" style="animation-delay:0ms">
+<rect x="28" y="28" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="24.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="37.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="40" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAAVFBMVEUAVDAeaEh2o4+KsJ8OXTs5el4IWTZ+qZZAf2QWYkFLhmxXjncnbk9tnYgvc1ZFgmhglH5QinG/1Muxy7+jwbSYuqyRtaYDVjOErZvg6ubT4dv7/PwhsBJvAAABnUlEQVQYGe3BSW7dMBAFwMex2ZxHifq+/z2DLLIzEDrIUlV4vV6vczYi3iJqNgxjNWe+G8qwQmYho42arZBR45hpNdaZ9vZ0e5+qS25Ib8RkR5raDJOHKBdOacMDhlJZJhhQiYJwmX5DxUgIRu+NjShxysBXWCmbEqloFa0ZKK4qUGaVnctxgqwmnDIsyRf5WesmpfLYe/URqycSuKqpxfZK2144dXdfR4LrAuSCCE3cRlujzafkS2gp7RW6dRdO2V4lxMzbJDJZKjPYm7ieKNetLAhQmIEvHMuSea/nqeqh7l1VJufdyddwpczUorr3ihdO5eRl025L1gsRmDm1ZW7bgi8UPCFKljw3TomkC2xy1SOB7nZh9t4/X0+rOlkeVgdb2Uuccm3QnGFlxQ2lTy1Ji74cEEoDbXJVBwuPUzxkyeoSkLr1yaa3PC7GnRA+tmhXqFQjlsAx1wcxAgsf9HhGDFasT2s5+bKSkRoiyKTxUw5/WAAi4rcItni9Xn9jA/5Npe+pDxF5/By77z001dcX/h8PAWHwer1eP/ILL3kYDinfdx8AAAAASUVORK5CYII="/>
+<text x="84" y="61" class="nm" fill="#EDEDEA">العربية</text>
+<rect x="171" y="44" width="55" height="22" fill="#EDEDEA"/>
+<rect x="168" y="41" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(176.0 57.0) scale(0.13)"/><use href="#p49" transform="translate(186.1 57.0) scale(0.13)"/><use href="#p46" transform="translate(191.9 57.0) scale(0.13)"/><use href="#p52" transform="translate(195.5 57.0) scale(0.13)"/><use href="#p46" transform="translate(204.5 57.0) scale(0.13)"/><use href="#p53" transform="translate(208.1 57.0) scale(0.13)"/></g>
+<text x="42" y="94" class="d" fill="#B8BCC1">HolyArrs in Arabic.</text>
+<text x="42" y="153" class="d" fill="#EDEDEA">by CoderLuii · 17 downloads</text>
+</g>
+<g class="r" style="animation-delay:80ms">
+<rect x="28" y="189" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="185.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="198.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="201" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAoBAMAAACbTmAyAAAAD1BMVEUAM6DZABLyqAA3Jnw9UHgWioGBAAAAJUlEQVQ4y2MQJBIwjCocOQqNiQQMo2DkABciAYMSkWBU4chRCAANnnoxMPYpbgAAAABJRU5ErkJggg=="/>
+<text x="84" y="222" class="nm" fill="#EDEDEA">Հայերեն</text>
+<rect x="171" y="205" width="55" height="22" fill="#EDEDEA"/>
+<rect x="168" y="202" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(176.0 218.0) scale(0.13)"/><use href="#p49" transform="translate(186.1 218.0) scale(0.13)"/><use href="#p46" transform="translate(191.9 218.0) scale(0.13)"/><use href="#p52" transform="translate(195.5 218.0) scale(0.13)"/><use href="#p46" transform="translate(204.5 218.0) scale(0.13)"/><use href="#p53" transform="translate(208.1 218.0) scale(0.13)"/></g>
+<text x="42" y="255" class="d" fill="#B8BCC1">HolyArrs in Armenian.</text>
+<text x="42" y="314" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:160ms">
+<rect x="28" y="350" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="346.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="359.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="362" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAoCAMAAABevo0zAAAAOVBMVEXvM0D7wMT8ys3wPUqgXnb////xSVUAteJQni+6VjryV2L+6+z1gIj0cXr/9fX4o6n3mJ/6rbPvMkBQV15fAAAAiElEQVRIx+3TsQ7CMAwE0IuDXXDitM3/fywDEawgbqp8U6YnnxxjIwcJJpjgNcAbOfgivbRWOlgx0RZWPYwEipYKYMInxes61mjVd1TGgOd6hYyy/w82fa1j2qGqxWkgWOC78iRVjs9SjLIUiMrqTPqHPnQcXuM02q38dnoPcnAnJ8EEE7wG+ATrxUQrCAUc2AAAAABJRU5ErkJggg=="/>
+<text x="84" y="383" class="nm" fill="#EDEDEA">Azərbaycan</text>
+<rect x="201" y="366" width="55" height="22" fill="#EDEDEA"/>
+<rect x="198" y="363" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(206.0 379.0) scale(0.13)"/><use href="#p49" transform="translate(216.1 379.0) scale(0.13)"/><use href="#p46" transform="translate(221.9 379.0) scale(0.13)"/><use href="#p52" transform="translate(225.5 379.0) scale(0.13)"/><use href="#p46" transform="translate(234.5 379.0) scale(0.13)"/><use href="#p53" transform="translate(238.1 379.0) scale(0.13)"/></g>
+<text x="42" y="416" class="d" fill="#B8BCC1">HolyArrs in Azerbaijani.</text>
+<text x="42" y="475" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:240ms">
+<rect x="28" y="511" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="507.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="520.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="523" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAwBAMAAAB0y+DEAAAAG1BMVEUAak70KkHqLEERZUyPREW+N0PWMUJZUkgnX0v+UEZUAAAAtElEQVQ4y2NgGAW0AOyuSWohBYTVmSgKAoGQM0HzwOqAKgmYyRwoCAWiBngVtgnCQQReAxMRCsXwGckqiAQC8BhYiKxQHI9CRWSFQrjtZhFEAQ44FRqhKlTGqbAQVSFuRzqiKhTBqTAQVaEoToWJqArFcCpURFUoRLlCoq0m2jNEBw/RAY4WhQqUJwqikxmqb0TwZAVTZIXB1MhcDE0IhRrUKQAY2KGWixVQq5AivtgbBWQCADLCKJWaxCrLAAAAAElFTkSuQmCC"/>
+<text x="84" y="544" class="nm" fill="#EDEDEA">বাংলা</text>
+<rect x="151" y="527" width="55" height="22" fill="#EDEDEA"/>
+<rect x="148" y="524" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(156.0 540.0) scale(0.13)"/><use href="#p49" transform="translate(166.1 540.0) scale(0.13)"/><use href="#p46" transform="translate(171.9 540.0) scale(0.13)"/><use href="#p52" transform="translate(175.5 540.0) scale(0.13)"/><use href="#p46" transform="translate(184.5 540.0) scale(0.13)"/><use href="#p53" transform="translate(188.1 540.0) scale(0.13)"/></g>
+<text x="42" y="577" class="d" fill="#B8BCC1">HolyArrs in Bangla.</text>
+<text x="42" y="636" class="d" fill="#EDEDEA">by CoderLuii · 3 downloads</text>
+</g>
+<g class="r" style="animation-delay:320ms">
+<rect x="28" y="672" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="668.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="681.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="684" width="26" height="26" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHJ4PSI1IiBmaWxsPSIjNmI3MjgwIi8+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEwIDVhMiAyIDAgMCAxIDQgMHYyaDNhMSAxIDAgMCAxIDEgMXYzaC0xLjVhMiAyIDAgMCAwIDAgNEgxOHYzYTEgMSAwIDAgMS0xIDFIN2ExIDEgMCAwIDEtMS0xdi0zaDEuNWEyIDIgMCAwIDAgMC00SDZWOGExIDEgMCAwIDEgMS0xaDN6Ii8+PC9zdmc+DQo="/>
+<g fill="#EDEDEA"><use href="#p69" transform="translate(84.0 705.0) scale(0.20)"/><use href="#p85" transform="translate(97.9 705.0) scale(0.20)"/><use href="#p83" transform="translate(113.4 705.0) scale(0.20)"/><use href="#p75" transform="translate(127.3 705.0) scale(0.20)"/><use href="#p65" transform="translate(141.1 705.0) scale(0.20)"/><use href="#p82" transform="translate(156.7 705.0) scale(0.20)"/><use href="#p65" transform="translate(170.5 705.0) scale(0.20)"/></g>
+<rect x="200" y="688" width="55" height="22" fill="#EDEDEA"/>
+<rect x="197" y="685" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(204.9 701.0) scale(0.13)"/><use href="#p49" transform="translate(215.0 701.0) scale(0.13)"/><use href="#p46" transform="translate(220.7 701.0) scale(0.13)"/><use href="#p52" transform="translate(224.3 701.0) scale(0.13)"/><use href="#p46" transform="translate(233.3 701.0) scale(0.13)"/><use href="#p53" transform="translate(236.9 701.0) scale(0.13)"/></g>
+<text x="42" y="738" class="d" fill="#B8BCC1">HolyArrs in Basque.</text>
+<text x="42" y="797" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:400ms">
+<rect x="28" y="833" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="829.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="842.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="845" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAoCAMAAABevo0zAAAANlBMVEUAI5X////n6vU/Wa9TWmT6yAISMpz+ywAwQnmAksrT2e1JYrMdPKECJJWTodKUotKNnNB/kMovD5pFAAAA30lEQVRIx63Ryw7CMAxEUTuBQvru//8sBHVRKicZ27Hk7dVIh+hyO/NOtCz0eL6ge1P9xmkaiWIktNgIDsPvt5XQYmvh9+aUQkhpxopAkGJgDhHciAQpMSdUBgpqZJCgSgZaqJFBg7AMHERl8CAoAwdRGXwhKKMKIjK6ICCjDLZldEFARrmwLaMPNmQMwbqMJViVMQTrMpaFVRljsCxjDRZlzMGSjDVYlDEvLMl4gqKMKyjJ+IKCjCsoyfgWCjLu4F3GH7zJdAj+y/iDp8x6ynRYmGWOLHNkmT7Bi4wQ/ADJxx38Ocik1AAAAABJRU5ErkJggg=="/>
+<g fill="#EDEDEA"><use href="#p66" transform="translate(84.0 866.0) scale(0.20)"/><use href="#p79" transform="translate(97.9 866.0) scale(0.20)"/><use href="#p83" transform="translate(115.1 866.0) scale(0.20)"/><use href="#p65" transform="translate(128.9 866.0) scale(0.20)"/><use href="#p78" transform="translate(144.5 866.0) scale(0.20)"/><use href="#p83" transform="translate(160.0 866.0) scale(0.20)"/><use href="#p75" transform="translate(173.9 866.0) scale(0.20)"/><use href="#p73" transform="translate(187.7 866.0) scale(0.20)"/></g>
+<rect x="207" y="849" width="55" height="22" fill="#EDEDEA"/>
+<rect x="204" y="846" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(212.1 862.0) scale(0.13)"/><use href="#p49" transform="translate(222.2 862.0) scale(0.13)"/><use href="#p46" transform="translate(227.9 862.0) scale(0.13)"/><use href="#p52" transform="translate(231.5 862.0) scale(0.13)"/><use href="#p46" transform="translate(240.5 862.0) scale(0.13)"/><use href="#p53" transform="translate(244.1 862.0) scale(0.13)"/></g>
+<text x="42" y="899" class="d" fill="#B8BCC1">HolyArrs in Bosnian.</text>
+<text x="42" y="958" class="d" fill="#EDEDEA">by CoderLuii · 1 downloads</text>
+</g>
+<g class="r" style="animation-delay:480ms">
+<rect x="28" y="994" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="990.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="1003.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="1006" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA4CAMAAABdaI+oAAAAw1BMVEUAlED/ywAwJoEHlj4SmDs3LHv7yAKnuBZYpypCoi5trCXtyATixQYgmjf9ygG8lSk2LYT0xwQyKIE+NIdNPW5MRJGKsh25uxHHvg4vnjPWwgpmX6JFN3OsiDNgTWJeV5y74syKbUjYrBh8da5VRGmdu7vX7OGopsql2rzJnyGMhre0tdDI59aZtRp6riKVkL2V0rBWUJj4/PpaUpq018h5fKppwI7Q3d7Mx8CNpa58iqulycCjkISAdpbVrS9uaKTPuH6BIXwtAAACKElEQVRYw+1XaXOiQBDNtGJAUUaORMUDRQHFRI3mzm72//+qpYZhist1RKitVPm+WGrXq+7pN697bm6uuCJCrVYunyTLUol09VsU4LZeFp/YQgQtsRS69j1iuG9fztfsohi6zQvp+j2UQq9/iVbuOiiDzl1hBUkDwtBYTse6IOjj6bJBfhgUU1D9IaQbDYFhOAopHwooSJRJfYoOCegKOQVZLCRlhBQBUhCU8J/zZN6kUlYgB5Sxxa+gdqSVmZBHKMxou3t8Mq89NihfYw65mLOARw4F9QdMcSM4ghELGfTPkHL3fbE4bA+fi/fNs4njhMMur8wlOXYl/ljW1vLWznb99PLkLD522M2mGChIOqkVii/b3BsYG3vT/nBf15538E1KOE0EHlNQZHsRxuDGyjRdxwvynJAv42RkrlHGbS/EMN0L03deLEKpp2OzRpm0PYKMCCeq4QeHGuQtZIIzRvkPwlWcdOdvnU+Dg/BUyapKP8FeW9av0yXnNgUwaFG5E8ZtvHpvHE3JyKYzBdhQPtWIV47dNy7ZpIW9NOygwlV4RzRGt9Iw/OYTdurqdeYxpugMg+K1/fycCRMzB+KGz0BStG1W8CZyRB5zSNhXmCL4lEkzQd1puw2wBLns67jBYgzfGGvMYFGvfeEI0FYwMYuMgLwhRZtiGMWGFBujaJYeo2G9svj/B335q0gFy1L561wFC2cFK3H5S3sFz4ryHz4VPM2u+NH4C4s2LLeHO8TWAAAAAElFTkSuQmCC"/>
+<text x="84" y="1027" class="nm" fill="#EDEDEA">Português (Brasil)</text>
+<rect x="281" y="1010" width="55" height="22" fill="#EDEDEA"/>
+<rect x="278" y="1007" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(286.0 1023.0) scale(0.13)"/><use href="#p49" transform="translate(296.1 1023.0) scale(0.13)"/><use href="#p46" transform="translate(301.9 1023.0) scale(0.13)"/><use href="#p52" transform="translate(305.5 1023.0) scale(0.13)"/><use href="#p46" transform="translate(314.5 1023.0) scale(0.13)"/><use href="#p53" transform="translate(318.1 1023.0) scale(0.13)"/></g>
+<text x="42" y="1060" class="d" fill="#B8BCC1">HolyArrs in Brazilian Portuguese.</text>
+<text x="42" y="1119" class="d" fill="#EDEDEA">by CoderLuii · 55 downloads</text>
+</g>
+<g class="r" style="animation-delay:560ms">
+<rect x="28" y="1155" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="1151.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="1164.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="1167" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAwAgMAAAD7ixVkAAAACVBMVEXWJhIAlm7///+uJ0PXAAAAG0lEQVQoz2NYhQUwjAqSLRiKBYwKki84CqgKAKsGPtBnHzQ/AAAAAElFTkSuQmCC"/>
+<text x="84" y="1188" class="nm" fill="#EDEDEA">Български</text>
+<rect x="191" y="1171" width="55" height="22" fill="#EDEDEA"/>
+<rect x="188" y="1168" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(196.0 1184.0) scale(0.13)"/><use href="#p49" transform="translate(206.1 1184.0) scale(0.13)"/><use href="#p46" transform="translate(211.9 1184.0) scale(0.13)"/><use href="#p52" transform="translate(215.5 1184.0) scale(0.13)"/><use href="#p46" transform="translate(224.5 1184.0) scale(0.13)"/><use href="#p53" transform="translate(228.1 1184.0) scale(0.13)"/></g>
+<text x="42" y="1221" class="d" fill="#B8BCC1">HolyArrs in Bulgarian.</text>
+<text x="42" y="1280" class="d" fill="#EDEDEA">by CoderLuii · 8 downloads</text>
+</g>
+<g class="r" style="animation-delay:640ms">
+<rect x="28" y="1316" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="1312.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="1325.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="1328" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAAXVBMVEX////rMUFUv1T+8/S7wxGuVDfN7cz+ywDqKDk0sjOf25/8+eHh9ODG6sb/6Y8/tj7+1zrwZXHxc37vyMXv+e99znztSFf82dxtyG34tbv4sbe7wxCtVTf1nKT0k5szDlc+AAABLUlEQVRYw+3S2XKDIBSA4QMkNmURl5jEbO//mDFiOpYqHJabzniulNFPfwW+Mg9s4Ab+I7CqMoNlmRkUIi9YAVRZwRKgzAoKAJETHIqxzYAtxjbDbeefm3iDYoe5FL4RQ2EcirkWBXID8mygNKDMBU7FuOZlkKpiNvIDyvmqoiFvSH+QtZE0LFlzt8d18De8HNe54yXmp9BizSto5F9eyebx22Yp25GL2Ida2Z7SiRubB+SiwO432CWDVrNKBbX9DXUi2Nmgrxnue9fcWxts9+4b4OAcMjHn0+lsjhhx3+EBG6NcB4VczXGTBPbjS01Gw95nfQpI2Jj7OR2zPc3gLX7MFx7DQp0A9sCs22vmaQZ3cfunj7TuZidYPxcecnjW8W8YtIzaNuGzgRsYMS9F93kAqN1/mQAAAABJRU5ErkJggg=="/>
+<text x="84" y="1349" class="nm" fill="#EDEDEA">မြန်မာ</text>
+<rect x="161" y="1332" width="55" height="22" fill="#EDEDEA"/>
+<rect x="158" y="1329" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(166.0 1345.0) scale(0.13)"/><use href="#p49" transform="translate(176.1 1345.0) scale(0.13)"/><use href="#p46" transform="translate(181.9 1345.0) scale(0.13)"/><use href="#p52" transform="translate(185.5 1345.0) scale(0.13)"/><use href="#p46" transform="translate(194.5 1345.0) scale(0.13)"/><use href="#p53" transform="translate(198.1 1345.0) scale(0.13)"/></g>
+<text x="42" y="1382" class="d" fill="#B8BCC1">HolyArrs in Burmese.</text>
+<text x="42" y="1441" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:720ms">
+<rect x="28" y="1477" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="1473.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="1486.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="1489" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAoCAMAAABevo0zAAAAQlBMVEX/AAD/R0f/Y2P/29v/6Oj/Cgr/VFT/////Gxv/cnL/h4f/lZX/7+//srL/oKD/XFz/zs7/ycn/NTX/eXn/+Pj/u7s/V1YHAAABDUlEQVRIx+WWy3LDIAxFL0/xsgHb+f9f7aLO0KR2xgEt0qlWwNWcAWkkBBwYXTRctT8JVIoZmDMvUAGKFZiBzAXUmkgBgPpeDwOT8ckCQE4eiePJrgmOJYa2CZYFGJoQWIBTE27DwBqIdBMSUai9QB8LkUX8kRVHFGGJSvQdQAmYBcBM4n4uaAawGEB2AG/33dyA8TGYb8bQnDuYrqTIcwf5CUDlXnk49f4Np1cxnHqeXE7v6EpfpejlWF50b+lt9ki120Ath99iGOs2z6nZ0zHQvvyj5If74VOq3Siwwgk/121dtzp74VAGgXr/52Lc/0DNNIqEwDzbrCsz0HtmoJTMQGuZgUL8uxn7MvAL2t0iyxNQ808AAAAASUVORK5CYII="/>
+<text x="84" y="1510" class="nm" fill="#EDEDEA">Français canadien</text>
+<rect x="271" y="1493" width="55" height="22" fill="#EDEDEA"/>
+<rect x="268" y="1490" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(276.0 1506.0) scale(0.13)"/><use href="#p49" transform="translate(286.1 1506.0) scale(0.13)"/><use href="#p46" transform="translate(291.9 1506.0) scale(0.13)"/><use href="#p52" transform="translate(295.5 1506.0) scale(0.13)"/><use href="#p46" transform="translate(304.5 1506.0) scale(0.13)"/><use href="#p53" transform="translate(308.1 1506.0) scale(0.13)"/></g>
+<text x="42" y="1543" class="d" fill="#B8BCC1">HolyArrs in Canadian French.</text>
+<text x="42" y="1602" class="d" fill="#EDEDEA">by CoderLuii · 10 downloads</text>
+</g>
+<g class="r" style="animation-delay:800ms">
+<rect x="28" y="1638" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="1634.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="1647.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="1650" width="26" height="26" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHJ4PSI1IiBmaWxsPSIjNmI3MjgwIi8+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEwIDVhMiAyIDAgMCAxIDQgMHYyaDNhMSAxIDAgMCAxIDEgMXYzaC0xLjVhMiAyIDAgMCAwIDAgNEgxOHYzYTEgMSAwIDAgMS0xIDFIN2ExIDEgMCAwIDEtMS0xdi0zaDEuNWEyIDIgMCAwIDAgMC00SDZWOGExIDEgMCAwIDEgMS0xaDN6Ii8+PC9zdmc+DQo="/>
+<text x="84" y="1671" class="nm" fill="#EDEDEA">Català</text>
+<rect x="161" y="1654" width="55" height="22" fill="#EDEDEA"/>
+<rect x="158" y="1651" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(166.0 1667.0) scale(0.13)"/><use href="#p49" transform="translate(176.1 1667.0) scale(0.13)"/><use href="#p46" transform="translate(181.9 1667.0) scale(0.13)"/><use href="#p52" transform="translate(185.5 1667.0) scale(0.13)"/><use href="#p46" transform="translate(194.5 1667.0) scale(0.13)"/><use href="#p53" transform="translate(198.1 1667.0) scale(0.13)"/></g>
+<text x="42" y="1704" class="d" fill="#B8BCC1">HolyArrs in Catalan.</text>
+<text x="42" y="1763" class="d" fill="#EDEDEA">by CoderLuii · 8 downloads</text>
+</g>
+<g class="r" style="animation-delay:880ms">
+<rect x="28" y="1799" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="1795.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="1808.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="1811" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAoCAMAAABevo0zAAAA/FBMVEUXF5b/mZn/kJD/tLT/qqr/eHj/iIj/////AACzs9z/aGgfGJMtpOH/hIT/c3P/gID/lZUSmt/voqv/wMD/cXH/n5/+EBD/Vlb/yMj9GhuhnLjlRVH3LC5OhGqedZddRZ5HfWWbPG8zG4pjsN4XirJLqd06g5FgDVY6l9NSHGbgVFw/PZ7wfYX6YWT/3NxgO5L//f3/YGD/8PD/Pz//QED/ZWX/ODgZj9l7cyPMBCGOCkiwCDRRQ0tFech/iq9xgjXObHvUanZLW7bJYn52n8eoVYVGc4XlBBOeHR23VlsAjNLIaISmU4TGDQ1GjcsWFIuCq9A9hM7UuxRyWC8izAvtAAABPklEQVRIx+2S126DMBSGHdpgNxjMhkBY2Xs3e3Xv/f7vUkSlqne+wKraKN/VOdKvT7L/AxBjwEH4a8JCgZUwj9BV4DYxbrrBY7KmE+6wc9FYLKthWAVAeHDqZ+mEJvbK0XxR87bb64/aS708w2YqYV6plqfFRq0ehm+z99Wrcq/k0z35cqrgm/ny2fPWjVXr6fbOSfmHLi4p563A32z8oLWuOE03bculiv99MQW/UqK2fEyBSBKRZVGSRFmOZ5GWB5BCFqEchDxCPIQ5hLK0/B4IjyDMJJ7YnEnWvReK4zGxbW4y4WybjEY801JOWbfMRMgRwus6F6PrPCHynyul3x3+FA67VOEJDVUzLIvTNM6yDE2lxgEVoTOIjycpZdARAAOK7f6XsN8uAiYIkWqYpqFGAmCG0OsxtB048O/4BI2yVROJ3etCAAAAAElFTkSuQmCC"/>
+<g fill="#EDEDEA"><use href="#p72" transform="translate(84.0 1832.0) scale(0.20)"/><use href="#p82" transform="translate(99.5 1832.0) scale(0.20)"/><use href="#p86" transform="translate(113.4 1832.0) scale(0.20)"/><use href="#p65" transform="translate(128.9 1832.0) scale(0.20)"/><use href="#p84" transform="translate(144.5 1832.0) scale(0.20)"/><use href="#p83" transform="translate(160.0 1832.0) scale(0.20)"/><use href="#p75" transform="translate(173.9 1832.0) scale(0.20)"/><use href="#p73" transform="translate(187.7 1832.0) scale(0.20)"/></g>
+<rect x="207" y="1815" width="55" height="22" fill="#EDEDEA"/>
+<rect x="204" y="1812" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(212.1 1828.0) scale(0.13)"/><use href="#p49" transform="translate(222.2 1828.0) scale(0.13)"/><use href="#p46" transform="translate(227.9 1828.0) scale(0.13)"/><use href="#p52" transform="translate(231.5 1828.0) scale(0.13)"/><use href="#p46" transform="translate(240.6 1828.0) scale(0.13)"/><use href="#p53" transform="translate(244.2 1828.0) scale(0.13)"/></g>
+<text x="42" y="1865" class="d" fill="#B8BCC1">HolyArrs in Croatian.</text>
+<text x="42" y="1924" class="d" fill="#EDEDEA">by CoderLuii · 5 downloads</text>
+</g>
+<g class="r" style="animation-delay:960ms">
+<rect x="28" y="1960" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="1956.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="1969.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="1972" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAAP1BMVEXXFBpMc579/f7m6/G+GSYcToQaQnkRRX7////rio2LJkA+OWfZ4euOqMJMNl+pvNF5K0nVFBubsclPYoxfgqgnqyWVAAAA50lEQVRYw63OBxaCMBBF0TEQxoIV979Wgw3EkEz5bwH3PLo3W2jE8QwGmaGTIwidfILMmwYM4iY/IGxyAkGTMxAz+QOmyYAFAZNLkOMtYEHvZAb0TeZA12QedEyugGmyB4McjwELGidLoGmyCFomK6B+sgaqJ+ugclIAMg89GGSWTwpBHnbChODlStIk3KElAoKdYk8CqvbqoHKvCmr3KqB+rwwa9kqgaa8A2vZWwW5PhATNe3nQsZcFPXsZ0Lf3Dzr3lqB7bwGeWkKCiL05CNmbQNDeF0TtvUHc3gsE7o0gdC+F3SN6AJC2ULEpR+kgAAAAAElFTkSuQmCC"/>
+<text x="84" y="1993" class="nm" fill="#EDEDEA">Čeština</text>
+<rect x="171" y="1976" width="55" height="22" fill="#EDEDEA"/>
+<rect x="168" y="1973" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(176.0 1989.0) scale(0.13)"/><use href="#p49" transform="translate(186.1 1989.0) scale(0.13)"/><use href="#p46" transform="translate(191.9 1989.0) scale(0.13)"/><use href="#p52" transform="translate(195.5 1989.0) scale(0.13)"/><use href="#p46" transform="translate(204.5 1989.0) scale(0.13)"/><use href="#p53" transform="translate(208.1 1989.0) scale(0.13)"/></g>
+<text x="42" y="2026" class="d" fill="#B8BCC1">HolyArrs in Czech.</text>
+<text x="42" y="2085" class="d" fill="#EDEDEA">by CoderLuii · 12 downloads</text>
+</g>
+<g class="r" style="animation-delay:1040ms">
+<rect x="28" y="2121" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="2117.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="2130.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="2133" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA9BAMAAADIVfMaAAAAFVBMVEXIEC7////xxMvLHTnpnqr//v766Opz5UdkAAAAOklEQVRIx2NgQALMgkDgwEAYjCocVTiqcIQpVEIGIIVJSlgBgyBxQHSEKiQ6HEfT46jCUYWjCgkqBACPZDi5z2Vb2gAAAABJRU5ErkJggg=="/>
+<g fill="#EDEDEA"><use href="#p68" transform="translate(84.0 2154.0) scale(0.20)"/><use href="#p65" transform="translate(99.5 2154.0) scale(0.20)"/><use href="#p78" transform="translate(115.1 2154.0) scale(0.20)"/><use href="#p83" transform="translate(130.6 2154.0) scale(0.20)"/><use href="#p75" transform="translate(144.5 2154.0) scale(0.20)"/></g>
+<rect x="172" y="2137" width="55" height="22" fill="#EDEDEA"/>
+<rect x="169" y="2134" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(177.1 2150.0) scale(0.13)"/><use href="#p49" transform="translate(187.2 2150.0) scale(0.13)"/><use href="#p46" transform="translate(193.0 2150.0) scale(0.13)"/><use href="#p52" transform="translate(196.6 2150.0) scale(0.13)"/><use href="#p46" transform="translate(205.6 2150.0) scale(0.13)"/><use href="#p53" transform="translate(209.2 2150.0) scale(0.13)"/></g>
+<text x="42" y="2187" class="d" fill="#B8BCC1">HolyArrs in Danish.</text>
+<text x="42" y="2246" class="d" fill="#EDEDEA">by CoderLuii · 18 downloads</text>
+</g>
+<g class="r" style="animation-delay:1120ms">
+<rect x="28" y="2282" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="2278.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="2291.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="2294" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1BAMAAAAkBnF3AAAAD1BMVEWuHCj///8hRovIZm5rhLLyO+d3AAAAK0lEQVRIx2NgGAWjYCgCYyIBgyCRYFThqMJBpdCFSMCgRCQYVTiqcDApBADNaJoRWwlNAgAAAABJRU5ErkJggg=="/>
+<g fill="#EDEDEA"><use href="#p78" transform="translate(84.0 2315.0) scale(0.20)"/><use href="#p69" transform="translate(99.5 2315.0) scale(0.20)"/><use href="#p68" transform="translate(113.4 2315.0) scale(0.20)"/><use href="#p69" transform="translate(128.9 2315.0) scale(0.20)"/><use href="#p82" transform="translate(142.8 2315.0) scale(0.20)"/><use href="#p76" transform="translate(156.7 2315.0) scale(0.20)"/><use href="#p65" transform="translate(170.5 2315.0) scale(0.20)"/><use href="#p78" transform="translate(186.1 2315.0) scale(0.20)"/><use href="#p68" transform="translate(201.6 2315.0) scale(0.20)"/><use href="#p83" transform="translate(217.1 2315.0) scale(0.20)"/></g>
+<rect x="245" y="2298" width="55" height="22" fill="#EDEDEA"/>
+<rect x="242" y="2295" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(249.8 2311.0) scale(0.13)"/><use href="#p49" transform="translate(259.9 2311.0) scale(0.13)"/><use href="#p46" transform="translate(265.7 2311.0) scale(0.13)"/><use href="#p52" transform="translate(269.3 2311.0) scale(0.13)"/><use href="#p46" transform="translate(278.3 2311.0) scale(0.13)"/><use href="#p53" transform="translate(281.9 2311.0) scale(0.13)"/></g>
+<text x="42" y="2348" class="d" fill="#B8BCC1">HolyArrs in Dutch.</text>
+<text x="42" y="2407" class="d" fill="#EDEDEA">by CoderLuii · 130 downloads</text>
+</g>
+<g class="r" style="animation-delay:1200ms">
+<rect x="28" y="2443" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="2439.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="2452.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="2455" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAzAgMAAAB9H2fKAAAACVBMVEX///8Acs4AAABr0YPHAAAAHElEQVQ4y2MIxQIYRgWpK7gKCxgVpLLgKKA9AAATq1K8225QYQAAAABJRU5ErkJggg=="/>
+<g fill="#EDEDEA"><use href="#p69" transform="translate(84.0 2476.0) scale(0.20)"/><use href="#p69" transform="translate(97.9 2476.0) scale(0.20)"/><use href="#p83" transform="translate(111.7 2476.0) scale(0.20)"/><use href="#p84" transform="translate(125.6 2476.0) scale(0.20)"/><use href="#p73" transform="translate(141.1 2476.0) scale(0.20)"/></g>
+<rect x="160" y="2459" width="55" height="22" fill="#EDEDEA"/>
+<rect x="157" y="2456" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(165.5 2472.0) scale(0.13)"/><use href="#p49" transform="translate(175.6 2472.0) scale(0.13)"/><use href="#p46" transform="translate(181.3 2472.0) scale(0.13)"/><use href="#p52" transform="translate(184.9 2472.0) scale(0.13)"/><use href="#p46" transform="translate(193.9 2472.0) scale(0.13)"/><use href="#p53" transform="translate(197.5 2472.0) scale(0.13)"/></g>
+<text x="42" y="2509" class="d" fill="#B8BCC1">HolyArrs in Estonian.</text>
+<text x="42" y="2568" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:1280ms">
+<rect x="28" y="2604" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="2600.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="2613.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="2616" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAA+VBMVEX/AAAAZgD////8AAABYgDY1wD3AQDf3gD6+vvR0QLpBABbfL7BxgCwvgCZsADZfADueXd5nwJslgCSqQCiuADv7gAAXADIzQDyGQ/zOjfdZVDWvAA4fQDn5wDBYgDvgX/vTkvJUgDeXUHTjwC/hADOggisvN7mOAHdUALXpgDUxQDBrwPMdQDTmgDrXFdzj8eEogDZhwDUZgDZbQDZrwC5iVS5ewDdgldViQDfXwDG0eiVqtXsamX8/ADcIgCii1neeWLRoQDMjlTLwgD//wC3ngDXnHzb4vDst7XrpqPi6PTTqljfxlmmtWbKtFIYbACDfUWaeVTIRABJHBxHAAACP0lEQVRYw+3WV5PaMBAAYIEsyXKv2NjY2Mamdwh3cNxxhevp///HRE6YvGYieEhm2NHo8Zu1tdIuqPwhwN/GGTyDZ/BfBAV8QlCoWJb9uFhL8CSgYKmIUOUhRLS3xseDlwpRp42a1pIkPSTLzrGgHakNgaWptVhycN0ni+NAJ9p9+1DG/f0FiyC4j2ZHgILlqVmcYghxHJd7GgcDGvODNvG0LM/Z4eI8Lz85z4PhgxJDTrCGrvduNpz79Xq9KNjmzxfZ99wbSHygYFEPRWMAmuIhDADGo1mP3HBmqCHkKgkDq9WqLIvVaglKQEI6Z4aeZnpRAg9g9QBCuOxhLvALmlqOl6XdEmy3S7CbBuGdPupLXOAlpaptZqtVs331dsVW21itguEoROiGC5wqdq0mZEXRnEw2sryRJ0ZRBBhLd96KL0OkUGeaQNhsy+JkIsptA8LxsBX2vZTvUIhmaSorG4P9vs2GbVsAti19MUIS5yk7QkUIAEgOZSPWAbjo+XgZYt46rFWEHfQ7L7/K5rXj44/XYYfMOAu7EdkOpfX5UH8Rn5/FV304TwbXe4o6vHdZQZ5jfk3vdJgYRgL0UcoSdPe8d7lSMani2Je73wl1b1sDqrgx/wNru6pC0Oetzx4s6G/f+4g+RI+QHxQcV2uYpvnp6fb26b3QF92eO4NH9RQzUsqeUrNbrInC7pLMj+16DZU45s+u5+tLMro5UV9GSr9PUK+LTzM5CNZUHehrCZ9ytoEnnG3OA+cZPIP/D/gDi5JASRpy9TcAAAAASUVORK5CYII="/>
+<text x="84" y="2637" class="nm" fill="#EDEDEA">Português europeu</text>
+<rect x="271" y="2620" width="55" height="22" fill="#EDEDEA"/>
+<rect x="268" y="2617" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(276.0 2633.0) scale(0.13)"/><use href="#p49" transform="translate(286.1 2633.0) scale(0.13)"/><use href="#p46" transform="translate(291.9 2633.0) scale(0.13)"/><use href="#p52" transform="translate(295.5 2633.0) scale(0.13)"/><use href="#p46" transform="translate(304.5 2633.0) scale(0.13)"/><use href="#p53" transform="translate(308.1 2633.0) scale(0.13)"/></g>
+<text x="42" y="2670" class="d" fill="#B8BCC1">HolyArrs in European Portuguese.</text>
+<text x="42" y="2729" class="d" fill="#EDEDEA">by CoderLuii · 29 downloads</text>
+</g>
+<g class="r" style="animation-delay:1360ms">
+<rect x="28" y="2765" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="2761.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="2774.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="2777" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAoCAMAAABevo0zAAAAk1BMVEX////+6Ib94Wn95Hb+8rr//vT+76vOESYAOKj80RX93VD/++b+65j/9Mb94GD+7aP81Cb/99X91zT7/P5pis3BzurVNUb76uz43ODk6vYQRa7RGy8hUrT08/gHParTJjnpkpyKpNfhaXfaSFnT3PBBar7keobdV2ZUesbspa3ywMWftN720dUyX7n++PnvsrisvuJ0e8aBAAABXElEQVRIx62W6XLCMAyE5Stq7pPQQoCe9KKl7/90DUkMpg3DxNb+9Ey+sVcrRTBrbkgFUD4saIEAdxUtMAT1/EIJDBIJ8NOQAVPfb4GtlWuqG3oshs7KNzIPtWZfNFU29LkgBsKqWtMCna08Y0kCK01eng31KR2sNIFREblbOQAYZ23EkxQUC9LuxLYb9Wu58EAK2UJFrlPZOADDSPAk8wuesEgNZ6XVYDtVOPMPKuKzCFWWwDRWnt8rVtLrDxXIcLqV3aceEzwYgAEXrM+jCrLD8ycOtuvA/Qan6NqTd0+IFkCjKLlZlPkjoh3QiE2qYwPf90u0Beac/wv2R41oDexbLzBa7/YV0QH4dzjMt4juwOP4gvcNUgAhdjFvDOhk3gXgartESqCDeSfg6Uc/uc/GgXoVseizUWDUL0tWfTZ+w26d29eIVMB24aQwz6gyjXlHYElkngbuaiTVLzAfWkblawOMAAAAAElFTkSuQmCC"/>
+<g fill="#EDEDEA"><use href="#p70" transform="translate(84.0 2798.0) scale(0.20)"/><use href="#p73" transform="translate(97.9 2798.0) scale(0.20)"/><use href="#p76" transform="translate(103.4 2798.0) scale(0.20)"/><use href="#p73" transform="translate(117.3 2798.0) scale(0.20)"/><use href="#p80" transform="translate(122.8 2798.0) scale(0.20)"/><use href="#p73" transform="translate(136.7 2798.0) scale(0.20)"/><use href="#p78" transform="translate(142.2 2798.0) scale(0.20)"/><use href="#p79" transform="translate(157.7 2798.0) scale(0.20)"/></g>
+<rect x="189" y="2781" width="55" height="22" fill="#EDEDEA"/>
+<rect x="186" y="2778" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(193.7 2794.0) scale(0.13)"/><use href="#p49" transform="translate(203.8 2794.0) scale(0.13)"/><use href="#p46" transform="translate(209.6 2794.0) scale(0.13)"/><use href="#p52" transform="translate(213.2 2794.0) scale(0.13)"/><use href="#p46" transform="translate(222.2 2794.0) scale(0.13)"/><use href="#p53" transform="translate(225.8 2794.0) scale(0.13)"/></g>
+<text x="42" y="2831" class="d" fill="#B8BCC1">HolyArrs in Filipino.</text>
+<text x="42" y="2890" class="d" fill="#EDEDEA">by CoderLuii · 1 downloads</text>
+</g>
+<g class="r" style="animation-delay:1440ms">
+<rect x="28" y="2926" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="2922.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="2935.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="2938" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAxBAMAAAC/lzNhAAAAD1BMVEUAL2z///+/yto4XIxviqwRGMjzAAAAMklEQVQ4y2MQRAADBhBgEcQKGEYVjiocTAqVEACqUAkrYBgFowADEJ16RnPhqMKhqBAAZ9pal1I6oX4AAAAASUVORK5CYII="/>
+<g fill="#EDEDEA"><use href="#p83" transform="translate(84.0 2959.0) scale(0.20)"/><use href="#p85" transform="translate(97.9 2959.0) scale(0.20)"/><use href="#p79" transform="translate(113.4 2959.0) scale(0.20)"/><use href="#p77" transform="translate(130.6 2959.0) scale(0.20)"/><use href="#p73" transform="translate(149.5 2959.0) scale(0.20)"/></g>
+<rect x="169" y="2942" width="55" height="22" fill="#EDEDEA"/>
+<rect x="166" y="2939" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(173.8 2955.0) scale(0.13)"/><use href="#p49" transform="translate(183.9 2955.0) scale(0.13)"/><use href="#p46" transform="translate(189.7 2955.0) scale(0.13)"/><use href="#p52" transform="translate(193.3 2955.0) scale(0.13)"/><use href="#p46" transform="translate(202.3 2955.0) scale(0.13)"/><use href="#p53" transform="translate(205.9 2955.0) scale(0.13)"/></g>
+<text x="42" y="2992" class="d" fill="#B8BCC1">HolyArrs in Finnish.</text>
+<text x="42" y="3051" class="d" fill="#EDEDEA">by CoderLuii · 4 downloads</text>
+</g>
+<g class="r" style="animation-delay:1520ms">
+<rect x="28" y="3087" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="3083.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="3096.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="3099" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1BAMAAAAkBnF3AAAAD1BMVEX///8AJlTOESbeYG5Wb42QNrxKAAAAJ0lEQVRIx2MQRAYODEiAWQkZMIwqHFU4qnBU4ajCUYWjCkcVUkEhAIQklyN0REMMAAAAAElFTkSuQmCC"/>
+<text x="84" y="3120" class="nm" fill="#EDEDEA">Français</text>
+<rect x="181" y="3103" width="55" height="22" fill="#EDEDEA"/>
+<rect x="178" y="3100" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(186.0 3116.0) scale(0.13)"/><use href="#p49" transform="translate(196.1 3116.0) scale(0.13)"/><use href="#p46" transform="translate(201.9 3116.0) scale(0.13)"/><use href="#p52" transform="translate(205.5 3116.0) scale(0.13)"/><use href="#p46" transform="translate(214.5 3116.0) scale(0.13)"/><use href="#p53" transform="translate(218.1 3116.0) scale(0.13)"/></g>
+<text x="42" y="3153" class="d" fill="#B8BCC1">HolyArrs in French.</text>
+<text x="42" y="3212" class="d" fill="#EDEDEA">by CoderLuii · 447 downloads</text>
+</g>
+<g class="r" style="animation-delay:1600ms">
+<rect x="28" y="3248" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="3244.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="3257.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="3260" width="26" height="26" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHJ4PSI1IiBmaWxsPSIjNmI3MjgwIi8+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEwIDVhMiAyIDAgMCAxIDQgMHYyaDNhMSAxIDAgMCAxIDEgMXYzaC0xLjVhMiAyIDAgMCAwIDAgNEgxOHYzYTEgMSAwIDAgMS0xIDFIN2ExIDEgMCAwIDEtMS0xdi0zaDEuNWEyIDIgMCAwIDAgMC00SDZWOGExIDEgMCAwIDEgMS0xaDN6Ii8+PC9zdmc+DQo="/>
+<g fill="#EDEDEA"><use href="#p71" transform="translate(84.0 3281.0) scale(0.20)"/><use href="#p65" transform="translate(101.2 3281.0) scale(0.20)"/><use href="#p76" transform="translate(116.7 3281.0) scale(0.20)"/><use href="#p69" transform="translate(130.6 3281.0) scale(0.20)"/><use href="#p71" transform="translate(144.5 3281.0) scale(0.20)"/><use href="#p79" transform="translate(161.7 3281.0) scale(0.20)"/></g>
+<rect x="193" y="3264" width="55" height="22" fill="#EDEDEA"/>
+<rect x="190" y="3261" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(197.7 3277.0) scale(0.13)"/><use href="#p49" transform="translate(207.8 3277.0) scale(0.13)"/><use href="#p46" transform="translate(213.5 3277.0) scale(0.13)"/><use href="#p52" transform="translate(217.1 3277.0) scale(0.13)"/><use href="#p46" transform="translate(226.1 3277.0) scale(0.13)"/><use href="#p53" transform="translate(229.7 3277.0) scale(0.13)"/></g>
+<text x="42" y="3314" class="d" fill="#B8BCC1">HolyArrs in Galician.</text>
+<text x="42" y="3373" class="d" fill="#EDEDEA">by CoderLuii · 1 downloads</text>
+</g>
+<g class="r" style="animation-delay:1680ms">
+<rect x="28" y="3409" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="3405.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="3418.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="3421" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAANlBMVEX/AAD/29v/+fn/Dg7/qqr/8fH/nJz/////Pz//qan/vLz/zs7/Kyv/h4f/TEz/6Oj/s7P/ISHb+na8AAABDklEQVRYw+2X7YqEMAxFT1vbph+O+v4vuz9kV1jUVCjD7NILQinxEEkbb4iqEj+a9GgGsDswiIhpBRoRCRoQWFqBC6ABJ6D9k4H1BmhNjAW2faUBjY1xg7KvToEeJwJOKqIDhSoORBz+KsPjzZcOfB3b8TLDJ0A5tq8y9HPKK9SSQ9KBIeRSIec0+5sqZ3DtVXaQG86hbQVaICnAGWi/KcA8us0fAIqqegCrHs3Q0L9U95sy2tfnA7v/9cIvZ3EL9A3+cH3kHLh3Dj4UW2CLPk86MGUfNyi2BP8u99XdHy6A258mB/sdfJ1hWXY7Z03RgcXY3c4txd5UOT2ZAuxZ4U8Odtc5pfskNdrXBwC/AMzFUCabiLn6AAAAAElFTkSuQmCC"/>
+<text x="84" y="3442" class="nm" fill="#EDEDEA">Ქართული</text>
+<rect x="171" y="3425" width="55" height="22" fill="#EDEDEA"/>
+<rect x="168" y="3422" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(176.0 3438.0) scale(0.13)"/><use href="#p49" transform="translate(186.1 3438.0) scale(0.13)"/><use href="#p46" transform="translate(191.9 3438.0) scale(0.13)"/><use href="#p52" transform="translate(195.5 3438.0) scale(0.13)"/><use href="#p46" transform="translate(204.5 3438.0) scale(0.13)"/><use href="#p53" transform="translate(208.1 3438.0) scale(0.13)"/></g>
+<text x="42" y="3475" class="d" fill="#B8BCC1">HolyArrs in Georgian.</text>
+<text x="42" y="3534" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:1760ms">
+<rect x="28" y="3570" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="3566.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="3579.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="3582" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAwAgMAAAD7ixVkAAAACVBMVEUAAADdAAD/zgDGIigcAAAAG0lEQVQoz2NgGAVUBaFYwKgg+YKrsIBRQbIFAbpUPtBQ8ZOVAAAAAElFTkSuQmCC"/>
+<g fill="#EDEDEA"><use href="#p68" transform="translate(84.0 3603.0) scale(0.20)"/><use href="#p69" transform="translate(99.5 3603.0) scale(0.20)"/><use href="#p85" transform="translate(113.4 3603.0) scale(0.20)"/><use href="#p84" transform="translate(128.9 3603.0) scale(0.20)"/><use href="#p83" transform="translate(144.5 3603.0) scale(0.20)"/><use href="#p67" transform="translate(158.3 3603.0) scale(0.20)"/><use href="#p72" transform="translate(175.5 3603.0) scale(0.20)"/></g>
+<rect x="205" y="3586" width="55" height="22" fill="#EDEDEA"/>
+<rect x="202" y="3583" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(209.9 3599.0) scale(0.13)"/><use href="#p49" transform="translate(220.0 3599.0) scale(0.13)"/><use href="#p46" transform="translate(225.7 3599.0) scale(0.13)"/><use href="#p52" transform="translate(229.3 3599.0) scale(0.13)"/><use href="#p46" transform="translate(238.4 3599.0) scale(0.13)"/><use href="#p53" transform="translate(242.0 3599.0) scale(0.13)"/></g>
+<text x="42" y="3636" class="d" fill="#B8BCC1">HolyArrs in German.</text>
+<text x="42" y="3695" class="d" fill="#EDEDEA">by CoderLuii · 253 downloads</text>
+</g>
+<g class="r" style="animation-delay:1840ms">
+<rect x="28" y="3731" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="3727.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="3740.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="3743" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1BAMAAAAkBnF3AAAAIVBMVEX///8NXq9Kh8PD1+uGr9fL3e4xdrtnms2lw+GXut11pNKU2lP+AAAAaklEQVRIx2MQBAExBgZWQfyAYRgrFGfACYaCQiUQUAcqBDO0jHEBNG0cuINnKCgEe8kUqAbMsFTCBeDhyDwc4hpVoZgLLjC8sivYS55AhS74AcOwAkpEAgZBIsGQUGhMJBhecT2sopBYhQBrinTBHs9DVgAAAABJRU5ErkJggg=="/>
+<text x="84" y="3764" class="nm" fill="#EDEDEA">Ελληνικά</text>
+<rect x="181" y="3747" width="55" height="22" fill="#EDEDEA"/>
+<rect x="178" y="3744" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(186.0 3760.0) scale(0.13)"/><use href="#p49" transform="translate(196.1 3760.0) scale(0.13)"/><use href="#p46" transform="translate(201.9 3760.0) scale(0.13)"/><use href="#p52" transform="translate(205.5 3760.0) scale(0.13)"/><use href="#p46" transform="translate(214.5 3760.0) scale(0.13)"/><use href="#p53" transform="translate(218.1 3760.0) scale(0.13)"/></g>
+<text x="42" y="3797" class="d" fill="#B8BCC1">HolyArrs in Greek.</text>
+<text x="42" y="3856" class="d" fill="#EDEDEA">by CoderLuii · 15 downloads</text>
+</g>
+<g class="r" style="animation-delay:1920ms">
+<rect x="28" y="3892" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="3888.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="3901.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="3904" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAAP1BMVEX///8Eajj/aCBDj2r/jljo6PUOCpDa2u60s92IhslfXLbQz+rEw+RubL2mpdf39/w7OaZ/fcQkIZpST7CVk8+BV7XQAAAA3klEQVRYw+3UyW0EMQxE0bbHxZ3a84/Vh05gAOmoH8ADoYXP7+GeC17wghe84Av+He75JpQ+Zy94DhWDmlmjEWc8pc5ABXfSE15pUhGMAKSVfQ+kzEUkQhxK++fYJ1iKZq4Sjtm3wRYVmlN1pqLG3PUqMcvKJMpcwkz7TwYuSyeR6RLH8O0JnWVljpG5hJ3q7ohDKnSaqpmiyti+FGtwKWqmJZybbYNOnb2ESIijkx/4KcMrgjkAp3Li7xl1BgDuZGe2A7d32zQ+tb8eXmbrS+5zuOfncBe84AUveMG3f5ZgHCG26UDJAAAAAElFTkSuQmCC"/>
+<text x="84" y="3925" class="nm" fill="#EDEDEA">ગુજરાતી</text>
+<rect x="171" y="3908" width="55" height="22" fill="#EDEDEA"/>
+<rect x="168" y="3905" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(176.0 3921.0) scale(0.13)"/><use href="#p49" transform="translate(186.1 3921.0) scale(0.13)"/><use href="#p46" transform="translate(191.9 3921.0) scale(0.13)"/><use href="#p52" transform="translate(195.5 3921.0) scale(0.13)"/><use href="#p46" transform="translate(204.5 3921.0) scale(0.13)"/><use href="#p53" transform="translate(208.1 3921.0) scale(0.13)"/></g>
+<text x="42" y="3958" class="d" fill="#B8BCC1">HolyArrs in Gujarati.</text>
+<text x="42" y="4017" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:2000ms">
+<rect x="28" y="4053" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="4049.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="4062.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="4065" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA6BAMAAADVUMOiAAAAKlBMVEUAOLh/m9v////Azu4/ackXSb5tjdfR2/MlVcL4+f6uwOnr7/oHPbqXruPdtE6WAAAAvklEQVRIx2NQIhIwDAWFgkQChlFAHUB0gFMS19qbiFSolkSkwgJ2IhU6sBCnUIs1YBFRCqfyXogkqFDd2Ng4IdiUDUgV4VWoiIgJIbwKNRtCfDhcXBqOuHJMwu/GBdEGp5WU9jBv5SLgGRW2BqCdihwJTgQUqjOA7NQM4CkiFDwJYDsXsClRS6E6AytxVhPtmQWR4OBhJxQ8RAc40VFIdKIgOplBEu6BRdTNCsRnLqKzK9EFwGitMHJqhcGmEAAQqucejHoR0gAAAABJRU5ErkJggg=="/>
+<text x="84" y="4086" class="nm" fill="#EDEDEA">עברית</text>
+<rect x="151" y="4069" width="55" height="22" fill="#EDEDEA"/>
+<rect x="148" y="4066" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(156.0 4082.0) scale(0.13)"/><use href="#p49" transform="translate(166.1 4082.0) scale(0.13)"/><use href="#p46" transform="translate(171.9 4082.0) scale(0.13)"/><use href="#p52" transform="translate(175.5 4082.0) scale(0.13)"/><use href="#p46" transform="translate(184.5 4082.0) scale(0.13)"/><use href="#p53" transform="translate(188.1 4082.0) scale(0.13)"/></g>
+<text x="42" y="4119" class="d" fill="#B8BCC1">HolyArrs in Hebrew.</text>
+<text x="42" y="4178" class="d" fill="#EDEDEA">by CoderLuii · 11 downloads</text>
+</g>
+<g class="r" style="animation-delay:2080ms">
+<rect x="28" y="4214" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="4210.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="4223.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="4226" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAAP1BMVEX///8Eajj/aCBDj2r/jljo6PUOCpDa2u60s92IhslfXLbQz+rEw+RubL2mpdf39/w7OaZ/fcQkIZpST7CVk8+BV7XQAAAA3klEQVRYw+3UyW0EMQxE0bbHxZ3a84/Vh05gAOmoH8ADoYXP7+GeC17wghe84Av+He75JpQ+Zy94DhWDmlmjEWc8pc5ABXfSE15pUhGMAKSVfQ+kzEUkQhxK++fYJ1iKZq4Sjtm3wRYVmlN1pqLG3PUqMcvKJMpcwkz7TwYuSyeR6RLH8O0JnWVljpG5hJ3q7ohDKnSaqpmiyti+FGtwKWqmJZybbYNOnb2ESIijkx/4KcMrgjkAp3Li7xl1BgDuZGe2A7d32zQ+tb8eXmbrS+5zuOfncBe84AUveMG3f5ZgHCG26UDJAAAAAElFTkSuQmCC"/>
+<text x="84" y="4247" class="nm" fill="#EDEDEA">हिन्दी</text>
+<rect x="161" y="4230" width="55" height="22" fill="#EDEDEA"/>
+<rect x="158" y="4227" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(166.0 4243.0) scale(0.13)"/><use href="#p49" transform="translate(176.1 4243.0) scale(0.13)"/><use href="#p46" transform="translate(181.9 4243.0) scale(0.13)"/><use href="#p52" transform="translate(185.5 4243.0) scale(0.13)"/><use href="#p46" transform="translate(194.5 4243.0) scale(0.13)"/><use href="#p53" transform="translate(198.1 4243.0) scale(0.13)"/></g>
+<text x="42" y="4280" class="d" fill="#B8BCC1">HolyArrs in Hindi.</text>
+<text x="42" y="4339" class="d" fill="#EDEDEA">by CoderLuii · 20 downloads</text>
+</g>
+<g class="r" style="animation-delay:2160ms">
+<rect x="28" y="4375" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="4371.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="4384.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="4387" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAoBAMAAACbTmAyAAAAD1BMVEVHcFDOKTn////zyc3R29PS+FOWAAAAI0lEQVQ4y2MUZCAOMDGMKhwpClmUiFX4fjQcRxPFKBgFhAAALW4BgB9qup8AAAAASUVORK5CYII="/>
+<g fill="#EDEDEA"><use href="#p77" transform="translate(84.0 4408.0) scale(0.20)"/><use href="#p65" transform="translate(102.9 4408.0) scale(0.20)"/><use href="#p71" transform="translate(118.4 4408.0) scale(0.20)"/><use href="#p89" transform="translate(135.6 4408.0) scale(0.20)"/><use href="#p65" transform="translate(151.1 4408.0) scale(0.20)"/><use href="#p82" transform="translate(166.7 4408.0) scale(0.20)"/></g>
+<rect x="194" y="4391" width="55" height="22" fill="#EDEDEA"/>
+<rect x="191" y="4388" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(199.3 4404.0) scale(0.13)"/><use href="#p49" transform="translate(209.4 4404.0) scale(0.13)"/><use href="#p46" transform="translate(215.2 4404.0) scale(0.13)"/><use href="#p52" transform="translate(218.8 4404.0) scale(0.13)"/><use href="#p46" transform="translate(227.8 4404.0) scale(0.13)"/><use href="#p53" transform="translate(231.4 4404.0) scale(0.13)"/></g>
+<text x="42" y="4441" class="d" fill="#B8BCC1">HolyArrs in Hungarian.</text>
+<text x="42" y="4500" class="d" fill="#EDEDEA">by CoderLuii · 34 downloads</text>
+</g>
+<g class="r" style="animation-delay:2240ms">
+<rect x="28" y="4536" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="4532.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="4545.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="4548" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA6BAMAAADVUMOiAAAAIVBMVEUCUpz////cHjX2xsyBqc3xpa6autg0dK/+/v/N3evsg5AqjiRgAAAAU0lEQVRIx2NgQIBEUSUlJUFxBoJgVOGowlGF1FToggATwQrFXLACBkEkAFaIHUgQr9AYCVgBFRrjAAxKRILhpZDo4KF+zBCdKEYz16jCUYUDrBAAtBB7r1gBBmMAAAAASUVORK5CYII="/>
+<text x="84" y="4569" class="nm" fill="#EDEDEA">Íslenska</text>
+<rect x="181" y="4552" width="55" height="22" fill="#EDEDEA"/>
+<rect x="178" y="4549" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(186.0 4565.0) scale(0.13)"/><use href="#p49" transform="translate(196.1 4565.0) scale(0.13)"/><use href="#p46" transform="translate(201.9 4565.0) scale(0.13)"/><use href="#p52" transform="translate(205.5 4565.0) scale(0.13)"/><use href="#p46" transform="translate(214.5 4565.0) scale(0.13)"/><use href="#p53" transform="translate(218.1 4565.0) scale(0.13)"/></g>
+<text x="42" y="4602" class="d" fill="#B8BCC1">HolyArrs in Icelandic.</text>
+<text x="42" y="4661" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:2320ms">
+<rect x="28" y="4697" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="4693.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="4706.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="4709" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1AgMAAACrRoTXAAAACVBMVEX/AAD/////f3/sDLJDAAAAG0lEQVQ4y2NgGAWjAC9YhQUwhGIBo4KjgnAAAA8AufGM9Lq4AAAAAElFTkSuQmCC"/>
+<g fill="#EDEDEA"><use href="#p73" transform="translate(84.0 4730.0) scale(0.20)"/><use href="#p78" transform="translate(89.5 4730.0) scale(0.20)"/><use href="#p68" transform="translate(105.1 4730.0) scale(0.20)"/><use href="#p79" transform="translate(120.6 4730.0) scale(0.20)"/><use href="#p78" transform="translate(137.8 4730.0) scale(0.20)"/><use href="#p69" transform="translate(153.4 4730.0) scale(0.20)"/><use href="#p83" transform="translate(167.2 4730.0) scale(0.20)"/><use href="#p73" transform="translate(181.1 4730.0) scale(0.20)"/><use href="#p65" transform="translate(186.6 4730.0) scale(0.20)"/></g>
+<rect x="216" y="4713" width="55" height="22" fill="#EDEDEA"/>
+<rect x="213" y="4710" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(221.0 4726.0) scale(0.13)"/><use href="#p49" transform="translate(231.1 4726.0) scale(0.13)"/><use href="#p46" transform="translate(236.8 4726.0) scale(0.13)"/><use href="#p52" transform="translate(240.4 4726.0) scale(0.13)"/><use href="#p46" transform="translate(249.4 4726.0) scale(0.13)"/><use href="#p53" transform="translate(253.0 4726.0) scale(0.13)"/></g>
+<text x="42" y="4763" class="d" fill="#B8BCC1">HolyArrs in Indonesian.</text>
+<text x="42" y="4822" class="d" fill="#EDEDEA">by CoderLuii · 7 downloads</text>
+</g>
+<g class="r" style="animation-delay:2400ms">
+<rect x="28" y="4858" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="4854.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="4867.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="4870" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1BAMAAAAkBnF3AAAAD1BMVEXOKzcAkkb///9VtoPecHj7ZEZ0AAAAJklEQVRIx2MQRAZGSkhAhQEFjCocVTiqcFThqMJRhaMKRxVSQSEA6aGUCJuKIGMAAAAASUVORK5CYII="/>
+<g fill="#EDEDEA"><use href="#p73" transform="translate(84.0 4891.0) scale(0.20)"/><use href="#p84" transform="translate(89.5 4891.0) scale(0.20)"/><use href="#p65" transform="translate(105.1 4891.0) scale(0.20)"/><use href="#p76" transform="translate(120.6 4891.0) scale(0.20)"/><use href="#p73" transform="translate(134.5 4891.0) scale(0.20)"/><use href="#p65" transform="translate(140.0 4891.0) scale(0.20)"/><use href="#p78" transform="translate(155.6 4891.0) scale(0.20)"/><use href="#p79" transform="translate(171.1 4891.0) scale(0.20)"/></g>
+<rect x="202" y="4874" width="55" height="22" fill="#EDEDEA"/>
+<rect x="199" y="4871" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(207.1 4887.0) scale(0.13)"/><use href="#p49" transform="translate(217.2 4887.0) scale(0.13)"/><use href="#p46" transform="translate(223.0 4887.0) scale(0.13)"/><use href="#p52" transform="translate(226.6 4887.0) scale(0.13)"/><use href="#p46" transform="translate(235.6 4887.0) scale(0.13)"/><use href="#p53" transform="translate(239.2 4887.0) scale(0.13)"/></g>
+<text x="42" y="4924" class="d" fill="#B8BCC1">HolyArrs in Italian.</text>
+<text x="42" y="4983" class="d" fill="#EDEDEA">by CoderLuii · 91 downloads</text>
+</g>
+<g class="r" style="animation-delay:2480ms">
+<rect x="28" y="5019" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="5015.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="5028.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="5031" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAAOVBMVEW8AC3ILFHUW3jbdY3DG0PghpvmoLH////kl6n55ur22uC/Czb+/Pzxy9TKNlntu8fPSWnrsb7MP2AZmjhmAAAA40lEQVRYw+3Wyw6EIAwF0PK0vETn/z92Nm6M0rGFZBZy1+SEQCgXlsGBCU7wtWDcvXN+j2PA4BQcUS50g1HDKTr2gR4uwR7QwU2cHNRwGyMFPTSCMrBAM0UCZtsGbRaAHoh4AbhS4MoHI5AJbNDRILLBjQY1G1xp8MMGLQ1aLpjhR/K/d7goGlSjb3ljg4YGHRssNBj5b1mJjpAAUfTyqHlIbHHNoomdWl4qg/8UL/31zOBfr3Ex2NMc6uUcU+3rNsGcyGR+1aUH7Qv1MXmsxv72daAVsYZHS5822DxL+wRfDX4B50xfz1QVWiYAAAAASUVORK5CYII="/>
+<text x="84" y="5052" class="nm" fill="#EDEDEA">日本語</text>
+<rect x="131" y="5035" width="55" height="22" fill="#EDEDEA"/>
+<rect x="128" y="5032" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(136.0 5048.0) scale(0.13)"/><use href="#p49" transform="translate(146.1 5048.0) scale(0.13)"/><use href="#p46" transform="translate(151.9 5048.0) scale(0.13)"/><use href="#p52" transform="translate(155.5 5048.0) scale(0.13)"/><use href="#p46" transform="translate(164.5 5048.0) scale(0.13)"/><use href="#p53" transform="translate(168.1 5048.0) scale(0.13)"/></g>
+<text x="42" y="5085" class="d" fill="#B8BCC1">HolyArrs in Japanese.</text>
+<text x="42" y="5144" class="d" fill="#EDEDEA">by CoderLuii · 17 downloads</text>
+</g>
+<g class="r" style="animation-delay:2560ms">
+<rect x="28" y="5180" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="5176.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="5189.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="5192" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAAP1BMVEX///8Eajj/aCBDj2r/jljo6PUOCpDa2u60s92IhslfXLbQz+rEw+RubL2mpdf39/w7OaZ/fcQkIZpST7CVk8+BV7XQAAAA3klEQVRYw+3UyW0EMQxE0bbHxZ3a84/Vh05gAOmoH8ADoYXP7+GeC17wghe84Av+He75JpQ+Zy94DhWDmlmjEWc8pc5ABXfSE15pUhGMAKSVfQ+kzEUkQhxK++fYJ1iKZq4Sjtm3wRYVmlN1pqLG3PUqMcvKJMpcwkz7TwYuSyeR6RLH8O0JnWVljpG5hJ3q7ohDKnSaqpmiyti+FGtwKWqmJZybbYNOnb2ESIijkx/4KcMrgjkAp3Li7xl1BgDuZGe2A7d32zQ+tb8eXmbrS+5zuOfncBe84AUveMG3f5ZgHCG26UDJAAAAAElFTkSuQmCC"/>
+<text x="84" y="5213" class="nm" fill="#EDEDEA">ಕನ್ನಡ</text>
+<rect x="151" y="5196" width="55" height="22" fill="#EDEDEA"/>
+<rect x="148" y="5193" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(156.0 5209.0) scale(0.13)"/><use href="#p49" transform="translate(166.1 5209.0) scale(0.13)"/><use href="#p46" transform="translate(171.9 5209.0) scale(0.13)"/><use href="#p52" transform="translate(175.5 5209.0) scale(0.13)"/><use href="#p46" transform="translate(184.5 5209.0) scale(0.13)"/><use href="#p53" transform="translate(188.1 5209.0) scale(0.13)"/></g>
+<text x="42" y="5246" class="d" fill="#B8BCC1">HolyArrs in Kannada.</text>
+<text x="42" y="5305" class="d" fill="#EDEDEA">by CoderLuii · 1 downloads</text>
+</g>
+<g class="r" style="animation-delay:2640ms">
+<rect x="28" y="5341" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="5337.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="5350.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="5353" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAoCAMAAABevo0zAAAAPFBMVEUAq8Km1WGz2VmQ0G1JvpcjtKxjxIj/7C18y3kXsbOa0meIznIMrrpXwY5ux4HD3VA8up4yuKTZ4kPt6Dcn/jAtAAABp0lEQVQYGeXBO3LYMAwFwAcQgAD+Jd3/rvEktquIdKEmk138C/QsXfAiTeaEFwlRYbxI2XPGi+YYg/GiSZQZL4riqWOrIip+JFIxw464eqoTP6DmWrAUpw0TS0m8Vuw4DebAinjWaP1Us4ItSWmUioXWetDx4RIRr9hoveRU8Uyt63X80UwaNrpzyYEFa+n4dCtVbFTP4ljod9zHl0YcWAsvPrHQWY9vxbNiLYqXgicngDOObz4BVMWCXEwDT2hCXa/jy7QGNcHCORIRHhAxajY7Po1gQRkmeHZeNBh/F5kOQVyRj9/uyB24mCeeyWAeeFAuZqiOkOs47hTeKuy4h+JZuBfHgxjtdGiMpnFqMzsRLrdgIVIqDQ+CC5rhjOxWRhOBJsy7YaH2PB1PaukwqwiBCAKz15obVrqT54onMSrQuuKDigDBDUvWmVPgkZQAmntycgFQHGtGibliQRVA7RUftAs2PA0ixUbLFcDp3rCjvZwFG+Hduth95YadSMkNW7Ok1CWwF8WT40UzU2G8aDIR4UXKiQgvEmZivEiLecaLdOYu+H/8AsxaEUcm9sUAAAAAAElFTkSuQmCC"/>
+<text x="84" y="5374" class="nm" fill="#EDEDEA">Қазақ тілі</text>
+<rect x="201" y="5357" width="55" height="22" fill="#EDEDEA"/>
+<rect x="198" y="5354" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(206.0 5370.0) scale(0.13)"/><use href="#p49" transform="translate(216.1 5370.0) scale(0.13)"/><use href="#p46" transform="translate(221.9 5370.0) scale(0.13)"/><use href="#p52" transform="translate(225.5 5370.0) scale(0.13)"/><use href="#p46" transform="translate(234.5 5370.0) scale(0.13)"/><use href="#p53" transform="translate(238.1 5370.0) scale(0.13)"/></g>
+<text x="42" y="5407" class="d" fill="#B8BCC1">HolyArrs in Kazakh.</text>
+<text x="42" y="5466" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:2720ms">
+<rect x="28" y="5502" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="5498.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="5511.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="5514" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAzCAMAAAA3r39rAAAAjVBMVEXgACXU1NTe3t7q6urHx8fSACLR0dEDLqE6I4LKysr09PS2tba/v7/MzMzFxcXEw8Owrq/Ozs6qqam9srS9qqzJIj26urrLDCza2trm5ubcASTXACLFFjTNASKweoO+mJ60h47j4uLKu72sWGbPoKehoKDAOlDGYXHDUmTBZ3Whj5LXDi/OOlLTdoXx8fEbmjpjAAABtUlEQVRYw+2We2+bMBTFY2K83fqNeYcEDEnzWNvv//Fqm7bSNO0PPKRKE0dIPlyJn3x9jOXdj5W124AbcAN+C/Dnytp9l9pfK/OmqV0VWF0ux1UneKPqeRVSMQ9pz1if/laK0zPqZkgOcJ5JRf0PxMNQ3kMW1YjFWIXm7+XpEB/FqHOfRXpjRI+TBx1zYqpo3pXb8eY7HwzRZvCx3KSFa+SeTE89d18XXTeBbhoup64r7mB5H9n0MTsTgnJFCKMXIS+UEaJyREifxe3JVD2oNY8MY8oU0YpRjLOHsfSh0rieh0QgaSVCuKk5ry1G4VUkQ2QoJ+ANAJWSojpJauQd4IbjUyyQyYTJjNJME4QI906yRLJIYDGoTGUmNyanVClaemdcSQ1RP8uhx5KJEgeVAB+OCiZxH7Nv7qBBAtNBLDzBuaLG1+Wn43F0OWAQSRB3qNlJEC6hcfFObM/7/d5lzPdBtdb17FypccN56RRf3IEFWAq3eF4l8E8nJHZD/rIQ+Prk9Oam8xRkAezsHOzNj69LM069qq5KZ3Xdh/ksRR6KXyvVtn+U/qLVbw7bdW4DbsD/AvgONWpaV3ctZk8AAAAASUVORK5CYII="/>
+<text x="84" y="5535" class="nm" fill="#EDEDEA">ខ្មែរ</text>
+<rect x="151" y="5518" width="55" height="22" fill="#EDEDEA"/>
+<rect x="148" y="5515" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(156.0 5531.0) scale(0.13)"/><use href="#p49" transform="translate(166.1 5531.0) scale(0.13)"/><use href="#p46" transform="translate(171.9 5531.0) scale(0.13)"/><use href="#p52" transform="translate(175.5 5531.0) scale(0.13)"/><use href="#p46" transform="translate(184.5 5531.0) scale(0.13)"/><use href="#p53" transform="translate(188.1 5531.0) scale(0.13)"/></g>
+<text x="42" y="5568" class="d" fill="#B8BCC1">HolyArrs in Khmer.</text>
+<text x="42" y="5627" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:2800ms">
+<rect x="28" y="5663" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="5659.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="5672.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="5675" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAA3lBMVEX///8AR6DNLjoAAADt7e0UFBQODg7p6em3t7fz8vP5+PhXV1egoKBOTk6np6caGhqamppCQkKRkZG8vLzj4+M7OzsJCQm0MEYRRJfAMUNcXFxkZGTHx8evr69xcXGzs7O6y+TRPUjonqRyOWgRU6bV1dVJSUk1NTVtlsnihY2lvt79/P0cRJL0zdDvub4sLCxfX19Gerrca3SQrtZfO3DV4O/XWGGCpNA3QITUcX1cicL21tlUhL/ki5KlMk6/v7+9r8UhX6xxb5+TNVf55edCPn8nTpi2cYnVo7HMzMwEGb/sAAACqUlEQVRYw+2XaXOiQBCGgR5uDUQELxCjxgtjvHJnk72P//+HdoaIjgrMSKVqa6vSVX4Q22d46aH7HUH4iP8imhW+vIrJl3cG4PDkaQBnPHmqDGXDZSId1yiDrHIAcRpqg4dQXhJSPWgjvDSbVwIIfICKppSyk2xFqwD4WHSJxasqYOoWuLoM59lZ51jFECyjeX3JApLUFnjVJijV/GWrAC2dWWkbQHOIYIYY8mCw6FeHUemqB3MiGD/uAXX5qjteLsfdmbFXOsEFSzdBUXMFWzoRXKbS9PGFtImL7hapDn2El28ha2/pY8EOFmufUUK6W1yMnO1UK1qSnwm8vG6R6qq7/aUvpYMYR5ufBmAhomg+zKu0PsfVpQTfSkfxQFfaI5XOf0HlEhYcbL59klKiu3vnA1vWWBsRGTIke+tJSo0rqtKI42X23STrVzrwNqm065/UFqNOQ8q/xVPjawZPGhcE/jwEfev1XuLdWIx3I9ZoWmNdF3H8IBe/FwJ2xDXFq03Ft6jXij7EiSi+HPMwsSHNigLriehaXdxFryDwhtxNj2ydRo/miVPpqVhV+vHf79f34kE0omLARzEjHgruw0kW8PdpHH+4eZejL+m86aZvo+EfDhzdbTrpwM+ndJsg7ofJABil8e6oyVdi9UMdz2OV8izPx7znpHnhjo0/zbyOjWcKHqAmNUSjo3t8jChLYIKsz3PcA5liWHAYUFNv0qdx/RU19cIQ54V5Uy+ey3jlvfFtrLbI/kin5zK2BOX8uUwm2byqtNV9o2Z0VqPFYnHX2Td9gtpWVIZzIJULUSDbAYe3sa0QOUwXSwRzui+Px32R1CafPyRWicMfEjFvhi7fwYbEzIUcDvZEjz3gOQUQU+wyHUZ8ClB4TgHvfk4RBPOdT1If8a/jL1S9MUKKtUGPAAAAAElFTkSuQmCC"/>
+<text x="84" y="5696" class="nm" fill="#EDEDEA">한국어</text>
+<rect x="131" y="5679" width="55" height="22" fill="#EDEDEA"/>
+<rect x="128" y="5676" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(136.0 5692.0) scale(0.13)"/><use href="#p49" transform="translate(146.1 5692.0) scale(0.13)"/><use href="#p46" transform="translate(151.9 5692.0) scale(0.13)"/><use href="#p52" transform="translate(155.5 5692.0) scale(0.13)"/><use href="#p46" transform="translate(164.5 5692.0) scale(0.13)"/><use href="#p53" transform="translate(168.1 5692.0) scale(0.13)"/></g>
+<text x="42" y="5729" class="d" fill="#B8BCC1">HolyArrs in Korean.</text>
+<text x="42" y="5788" class="d" fill="#EDEDEA">by CoderLuii · 16 downloads</text>
+</g>
+<g class="r" style="animation-delay:2880ms">
+<rect x="28" y="5824" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="5820.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="5833.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="5836" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAuCAMAAACI524uAAAAvVBMVEX////OESYAaEfeYG5Wm4VoPyX8+vL29PFySSzp59vV171SMR2SYjvMzbHi3byxs4nJxaCafFv9/fykqXmFUi6ciG/F39+jbkfAqpKQlVvn7ez779rRsY1zUDg7iIe9v5urekzp1JKnlYx6WT7avGm6qnvMoGEff4LEubT15si/l225h1Bdm53PycPQsVmJtrSyz8t0ra3g0cfPrqp4zON8a2Gux7xCvdQ7d3z3taH0mYzcj56bsLXqj49sj38YYbFcAAABMElEQVRIx+3VRXbFIBQGYCo4JCHuLs9d6vtfVlfwJiWDDvgX8J1z4Qp4fphX8DAvTw8DDGhAAxrw7yBy6zqKTjOBLkV5HAuf+2oekFl5VEdKcAjbOUCXOn2/XnWCQw5Ps7whHpwxKiDhBAp90G1o5axqwaFPfJ8sZihZDiBfCyJURyCMNUGMEGZD3xREkGDbqm4BkBZos+U7k7vdyi84jHF7pdLTAy38ebODZq0Ih0WQtriqtMClBTbT4TvDeNtdSRFIwDItENkyPZZvm7ej2vXbw0dWJVjvlysPZeF+P01lWW6mL+TZmm2DGgeEl0uelz/hcQ+YhbQb2/PS8D6OaryHwE5S/UmhtrUM4yAYDtKqrDlmGTEvcW5nmSQ0m2fBupiy84JKao6UAQ1owP8D/gJ9tyjbzL3r/gAAAABJRU5ErkJggg=="/>
+<text x="84" y="5857" class="nm" fill="#EDEDEA">Español latinoamerica…</text>
+<rect x="321" y="5840" width="55" height="22" fill="#EDEDEA"/>
+<rect x="318" y="5837" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(326.0 5853.0) scale(0.13)"/><use href="#p49" transform="translate(336.1 5853.0) scale(0.13)"/><use href="#p46" transform="translate(341.9 5853.0) scale(0.13)"/><use href="#p52" transform="translate(345.5 5853.0) scale(0.13)"/><use href="#p46" transform="translate(354.5 5853.0) scale(0.13)"/><use href="#p53" transform="translate(358.1 5853.0) scale(0.13)"/></g>
+<text x="42" y="5890" class="d" fill="#B8BCC1">HolyArrs in Latin American Spanish.</text>
+<text x="42" y="5949" class="d" fill="#EDEDEA">by CoderLuii · 10 downloads</text>
+</g>
+<g class="r" style="animation-delay:2960ms">
+<rect x="28" y="5985" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="5981.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="5994.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="5997" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAoAQMAAABTru9CAAAABlBMVEWdIjX///941e63AAAAE0lEQVQY02NgGGLgPxxQlznEAACA9E+x8gpFtwAAAABJRU5ErkJggg=="/>
+<text x="84" y="6018" class="nm" fill="#EDEDEA">Latviešu</text>
+<rect x="181" y="6001" width="55" height="22" fill="#EDEDEA"/>
+<rect x="178" y="5998" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(186.0 6014.0) scale(0.13)"/><use href="#p49" transform="translate(196.1 6014.0) scale(0.13)"/><use href="#p46" transform="translate(201.9 6014.0) scale(0.13)"/><use href="#p52" transform="translate(205.5 6014.0) scale(0.13)"/><use href="#p46" transform="translate(214.5 6014.0) scale(0.13)"/><use href="#p53" transform="translate(218.1 6014.0) scale(0.13)"/></g>
+<text x="42" y="6051" class="d" fill="#B8BCC1">HolyArrs in Latvian.</text>
+<text x="42" y="6110" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:3040ms">
+<rect x="28" y="6146" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="6142.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="6155.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="6158" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAwAgMAAAD7ixVkAAAACVBMVEUAakTBJy39uROFpPmTAAAAG0lEQVQoz2NYhQUwjAqSLTgKqAtCsYBRQbIFAS7hPtCWlDPeAAAAAElFTkSuQmCC"/>
+<text x="84" y="6179" class="nm" fill="#EDEDEA">Lietuvių</text>
+<rect x="181" y="6162" width="55" height="22" fill="#EDEDEA"/>
+<rect x="178" y="6159" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(186.0 6175.0) scale(0.13)"/><use href="#p49" transform="translate(196.1 6175.0) scale(0.13)"/><use href="#p46" transform="translate(201.9 6175.0) scale(0.13)"/><use href="#p52" transform="translate(205.5 6175.0) scale(0.13)"/><use href="#p46" transform="translate(214.5 6175.0) scale(0.13)"/><use href="#p53" transform="translate(218.1 6175.0) scale(0.13)"/></g>
+<text x="42" y="6212" class="d" fill="#B8BCC1">HolyArrs in Lithuanian.</text>
+<text x="42" y="6271" class="d" fill="#EDEDEA">by CoderLuii · 4 downloads</text>
+</g>
+<g class="r" style="animation-delay:3120ms">
+<rect x="28" y="6307" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="6303.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="6316.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="6319" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAoCAMAAABevo0zAAAARVBMVEXYISbZJSXneinlcijbMSbkZyj34C346S70zSzaKibdPibgUSfpjyr22y3yxCzsmSr11SztoiriWyjwtyvohinvsCrxvSuQ3J8SAAABl0lEQVRIx72X2baDIAxFmWVQKw79/0+9FUSshkVrsy6PhGzxcAyRuGezD28IOHQMazhqfCY83WtizMjBgSmPGH2AQTdk3LjNjf0+11IgR8aYBEK03VP78TCfkb29ZokYEteI7UFc2EUKKVYQEZCQqYSDdi837ZtJgCJeJBTTlqAlfFw0IbsREvGcNXYJR0lpUL4hH+YqogDNonkZF5HRBdqdRXyX0MUnDxXcETnTdxGPEtL5Y1xYzoazgeSbhNEsA/sMFwRiq+CKH0XMEvLVLB0z5Jth5hW57BTvd/ZyAxeRCjBQMEs3f48Le1mRwUCCe8/X3ZrX6ahZkLtDtKrRlshg4U4SqxvVVnBKT75l0llTQPaGpwLATV/AGeska/2kFcnFsYA2Vu0rLqGEyZQDsITmOcBLmArwiF5SvQ6fOF1gzG0guQdEeuXCoVDRpRWdoPVDqdpmojItlnSq26ZubPGdsf/v0wvFYUArDufytSw/lS/kAot8BSBfUsjXKPJFj92KIDdLuZ3jGO0ccsOJ3BIjN+3YvxV/uYgpgizBBL0AAAAASUVORK5CYII="/>
+<text x="84" y="6340" class="nm" fill="#EDEDEA">Македонски</text>
+<rect x="201" y="6323" width="55" height="22" fill="#EDEDEA"/>
+<rect x="198" y="6320" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(206.0 6336.0) scale(0.13)"/><use href="#p49" transform="translate(216.1 6336.0) scale(0.13)"/><use href="#p46" transform="translate(221.9 6336.0) scale(0.13)"/><use href="#p52" transform="translate(225.5 6336.0) scale(0.13)"/><use href="#p46" transform="translate(234.5 6336.0) scale(0.13)"/><use href="#p53" transform="translate(238.1 6336.0) scale(0.13)"/></g>
+<text x="42" y="6373" class="d" fill="#B8BCC1">HolyArrs in Macedonian.</text>
+<text x="42" y="6432" class="d" fill="#EDEDEA">by CoderLuii · 1 downloads</text>
+</g>
+<g class="r" style="animation-delay:3200ms">
+<rect x="28" y="6468" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="6464.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="6477.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="6480" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAoCAMAAABevo0zAAAAPFBMVEUAAGYzAE0XElzywQXYPz/yv7//zADMAAD////lf39NPUbBmhh1XTbTqBE5LU8qIlWTdiphTj5/ZTOqiCG9Hr0CAAABDUlEQVRIx9WVzW7EIAyEXXt3tmtM+Mn7v2tPASJFFSFslc6Ji0c232CIOvXqFH3ccOFjw0en9lW6CvxqR57fndrZCXxiIppkGIG4nQOFQKE1fHaqVqTGjzKpUr4EhQV+OyppNotKyuOGBmgh7RZxTha31A7fnSoFK2RrkEkhgECJeRhKnZiS9wIA4l0apsyAq/NlAABaKqdHrh0Gc6XDmvHTUFy5Q6J6hxdiE4H0G+XTwQ6AcMlhMrOc2hyef3rWYjFSJbv+lv3WEVMI+x0xsr4MwKp8vG2GFmzIDhAf+S++gJEFO8fwq1PdOXxN1nzDx2R1X3Y3lOmG78n6B5Snj3x/ytODfX/Kz8m6P+UfevBF/xzUcWoAAAAASUVORK5CYII="/>
+<g fill="#EDEDEA"><use href="#p77" transform="translate(84.0 6501.0) scale(0.20)"/><use href="#p69" transform="translate(102.9 6501.0) scale(0.20)"/><use href="#p76" transform="translate(116.7 6501.0) scale(0.20)"/><use href="#p65" transform="translate(130.6 6501.0) scale(0.20)"/><use href="#p89" transform="translate(146.1 6501.0) scale(0.20)"/><use href="#p85" transform="translate(161.7 6501.0) scale(0.20)"/></g>
+<rect x="191" y="6484" width="55" height="22" fill="#EDEDEA"/>
+<rect x="188" y="6481" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(196.0 6497.0) scale(0.13)"/><use href="#p49" transform="translate(206.1 6497.0) scale(0.13)"/><use href="#p46" transform="translate(211.9 6497.0) scale(0.13)"/><use href="#p52" transform="translate(215.5 6497.0) scale(0.13)"/><use href="#p46" transform="translate(224.5 6497.0) scale(0.13)"/><use href="#p53" transform="translate(228.1 6497.0) scale(0.13)"/></g>
+<text x="42" y="6534" class="d" fill="#B8BCC1">HolyArrs in Malay.</text>
+<text x="42" y="6593" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:3280ms">
+<rect x="28" y="6629" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="6625.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="6638.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="6641" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAAP1BMVEX///8Eajj/aCBDj2r/jljo6PUOCpDa2u60s92IhslfXLbQz+rEw+RubL2mpdf39/w7OaZ/fcQkIZpST7CVk8+BV7XQAAAA3klEQVRYw+3UyW0EMQxE0bbHxZ3a84/Vh05gAOmoH8ADoYXP7+GeC17wghe84Av+He75JpQ+Zy94DhWDmlmjEWc8pc5ABXfSE15pUhGMAKSVfQ+kzEUkQhxK++fYJ1iKZq4Sjtm3wRYVmlN1pqLG3PUqMcvKJMpcwkz7TwYuSyeR6RLH8O0JnWVljpG5hJ3q7ohDKnSaqpmiyti+FGtwKWqmJZybbYNOnb2ESIijkx/4KcMrgjkAp3Li7xl1BgDuZGe2A7d32zQ+tb8eXmbrS+5zuOfncBe84AUveMG3f5ZgHCG26UDJAAAAAElFTkSuQmCC"/>
+<text x="84" y="6662" class="nm" fill="#EDEDEA">മലയാളം</text>
+<rect x="161" y="6645" width="55" height="22" fill="#EDEDEA"/>
+<rect x="158" y="6642" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(166.0 6658.0) scale(0.13)"/><use href="#p49" transform="translate(176.1 6658.0) scale(0.13)"/><use href="#p46" transform="translate(181.9 6658.0) scale(0.13)"/><use href="#p52" transform="translate(185.5 6658.0) scale(0.13)"/><use href="#p46" transform="translate(194.5 6658.0) scale(0.13)"/><use href="#p53" transform="translate(198.1 6658.0) scale(0.13)"/></g>
+<text x="42" y="6695" class="d" fill="#B8BCC1">HolyArrs in Malayalam.</text>
+<text x="42" y="6754" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:3360ms">
+<rect x="28" y="6790" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="6786.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="6799.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="6802" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAAP1BMVEX///8Eajj/aCBDj2r/jljo6PUOCpDa2u60s92IhslfXLbQz+rEw+RubL2mpdf39/w7OaZ/fcQkIZpST7CVk8+BV7XQAAAA3klEQVRYw+3UyW0EMQxE0bbHxZ3a84/Vh05gAOmoH8ADoYXP7+GeC17wghe84Av+He75JpQ+Zy94DhWDmlmjEWc8pc5ABXfSE15pUhGMAKSVfQ+kzEUkQhxK++fYJ1iKZq4Sjtm3wRYVmlN1pqLG3PUqMcvKJMpcwkz7TwYuSyeR6RLH8O0JnWVljpG5hJ3q7ohDKnSaqpmiyti+FGtwKWqmJZybbYNOnb2ESIijkx/4KcMrgjkAp3Li7xl1BgDuZGe2A7d32zQ+tb8eXmbrS+5zuOfncBe84AUveMG3f5ZgHCG26UDJAAAAAElFTkSuQmCC"/>
+<text x="84" y="6823" class="nm" fill="#EDEDEA">मराठी</text>
+<rect x="151" y="6806" width="55" height="22" fill="#EDEDEA"/>
+<rect x="148" y="6803" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(156.0 6819.0) scale(0.13)"/><use href="#p49" transform="translate(166.1 6819.0) scale(0.13)"/><use href="#p46" transform="translate(171.9 6819.0) scale(0.13)"/><use href="#p52" transform="translate(175.5 6819.0) scale(0.13)"/><use href="#p46" transform="translate(184.5 6819.0) scale(0.13)"/><use href="#p53" transform="translate(188.1 6819.0) scale(0.13)"/></g>
+<text x="42" y="6856" class="d" fill="#B8BCC1">HolyArrs in Marathi.</text>
+<text x="42" y="6915" class="d" fill="#EDEDEA">by CoderLuii · 1 downloads</text>
+</g>
+<g class="r" style="animation-delay:3440ms">
+<rect x="28" y="6951" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="6947.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="6960.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="6963" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAoBAMAAACbTmAyAAAAMFBMVEXaIDEAZrL/0wCRN1uQN1z0lw/mWyDjTSTaHzDgPSj4rQrdMCvtdxj6ugbwihP9xwMSuQNeAAAAu0lEQVQ4y2NgQAaOgkhAmAE3GAiFnMQq5CFW4dkE4hS2RwUQp7BbaQVRCjkadhLpRrb1kcQp3KSkRZRC7iQlfaIUchYp6RKncJeSTgJRblyWnvOAKIVJSrobiFLIXV5AjBuV1HKVVKcqBRChkOFsAStRCsvLy4kzUUlJKZQ4q3czEGf1rK/viFMYtHJVKlEKP6keekqUwl+nlIhTuG6lEnFWz/mqR5xnOHZuYKVugBMdhdROPUOkxKWiQgD7zWHIVPbj2AAAAABJRU5ErkJggg=="/>
+<text x="84" y="6984" class="nm" fill="#EDEDEA">Монгол</text>
+<rect x="161" y="6967" width="55" height="22" fill="#EDEDEA"/>
+<rect x="158" y="6964" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(166.0 6980.0) scale(0.13)"/><use href="#p49" transform="translate(176.1 6980.0) scale(0.13)"/><use href="#p46" transform="translate(181.9 6980.0) scale(0.13)"/><use href="#p52" transform="translate(185.5 6980.0) scale(0.13)"/><use href="#p46" transform="translate(194.5 6980.0) scale(0.13)"/><use href="#p53" transform="translate(198.1 6980.0) scale(0.13)"/></g>
+<text x="42" y="7017" class="d" fill="#B8BCC1">HolyArrs in Mongolian.</text>
+<text x="42" y="7076" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:3520ms">
+<rect x="28" y="7112" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="7108.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="7121.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="7124" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABiCAMAAADwfaQ5AAAAXVBMVEVHcEwANpMAOJPcFDwAN5MAN5MANJUAOJMAN5IAN5P///8aM4huJmf85+vxoLHdHUT51dz+9fd+ImH3yNLqcYn0tMFVKXHoX3rfKE3lTGviPF3ui57GF0SqG0+UH1gB6Lw1AAAACnRSTlMAKf//5MISQZRvtOfJXQAAA1BJREFUWMOt2G178xAYBuA12rXREoaJpHv+/898yFsJSRD5tPVYz+Pmihv7un1/lX2qqi4NVrdLYbCqHqXB6novCD5/hyK/y4Hg72nIuhwIwKsqFs4ITkU+yoEA/BQKZwHBu0w4HxCAf2bc17ocCN4FwnFAUOANWoHnw/HAs+H44MlwQuBUZF44QfBMOBvgtLyvl3IgeD+zwtkG9Rv0zHiD9sA5nO9iYE44B2B67z0EU8M5BhOXdwyYtLyjwGl5R4XjgW0HGnViebtg0wBOGoz1Txtv0CMOnL/eII4JZkQxOX/iLe97DNjP30GMQv0w2k0f9Klv0ARy8/eKCAbHB2E2UB1J7b0jKGlr/nzxdI1oGCzDqeFMcwiZ/n7b0wWE2Ay6hzJ1eU8pMy1KSj4eRBBrDzabvfe+C0o9yKYTNiiNh5OX9/we6tkj1hRqn2l+nNrN5V3vgK2ZPuoMWT/yqPdetleKgv7TZ/Tez9JTNMmbj1brcKy13CGHo/KwB/0FwnGaA7dI3Ma0Nb/3rrqNxARBRASP4kLhRDbY+N57HlwVGQbfr6Tnt/qEs1HhT5XxDOFsDTlLNKeWzTk04u2e+lx2QvnJu6vtpJwn7p4Pc8Td9zBH3H+xM8QA2JwSAyA+JdrgCLWQ24WmijbIhxbdQza0W5FXow1KKHRZusnqPZ5TnDdqG+z0VtpJ060bYe8oSaIzh2b3FIgiZjZonpeMkzKl86aif1B5WU8gJwL3Ulg7KeG8FyQ9mblCc6whzjZqfkNtco3LUQRNpw9rY4b2sF+RonUUWXka7NeHuEdKKL13tGENSBeXIXPmg7hLF0dQ6XyRB+pYGG8SxQHsyOpw+DkiIp5Y4zRkJYIVEh44Xj/iQun8ULAKH9gfcSkLr0TSgnRxAXtvzGhsjIniDCpv6Rkfb4n1EWhWHiVOjcMUyGRxTlkqPWHoUyNC+iLeSQ5SRacf6irpMl558L+X+hhszazhoRdSp2OniDaoIOWDys0VA4Ms0dlGkRparbkqt0KALNGpsB0307G2o3vPhhg4iqAu7vQfFgOgir1PvPYvjxlPSDx38fn1xZM3KV88ezXzxNN3vfU8nr88rmoscBt1xQKgK5YAHbEq9tSlwUmsCov/AdmGYSyW9sU/AAAAAElFTkSuQmCC"/>
+<text x="84" y="7145" class="nm" fill="#EDEDEA">नेपाली</text>
+<rect x="161" y="7128" width="55" height="22" fill="#EDEDEA"/>
+<rect x="158" y="7125" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(166.0 7141.0) scale(0.13)"/><use href="#p49" transform="translate(176.1 7141.0) scale(0.13)"/><use href="#p46" transform="translate(181.9 7141.0) scale(0.13)"/><use href="#p52" transform="translate(185.5 7141.0) scale(0.13)"/><use href="#p46" transform="translate(194.5 7141.0) scale(0.13)"/><use href="#p53" transform="translate(198.1 7141.0) scale(0.13)"/></g>
+<text x="42" y="7178" class="d" fill="#B8BCC1">HolyArrs in Nepali.</text>
+<text x="42" y="7237" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:3600ms">
+<rect x="28" y="7273" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="7269.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="7282.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="7285" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA6BAMAAADVUMOiAAAAIVBMVEUAIFu6DC/////MSWNBWYV/j6x0haXTZHrGN1T//v7ei5sR6cc6AAAAWklEQVRIx2MQhAMJJTUGBgYnpUJBbIBhVOGowlGFpCk0hgNzqMLFxtgAgxISgCjECjRpoDAUCYQAFbKGYgcMIxO4IAEHIJ/FBTsYyCgkOpmNZtdRhaMKaaMQAO8ZzJXM+UJqAAAAAElFTkSuQmCC"/>
+<text x="84" y="7306" class="nm" fill="#EDEDEA">Norsk bokmål</text>
+<rect x="221" y="7289" width="55" height="22" fill="#EDEDEA"/>
+<rect x="218" y="7286" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(226.0 7302.0) scale(0.13)"/><use href="#p49" transform="translate(236.1 7302.0) scale(0.13)"/><use href="#p46" transform="translate(241.9 7302.0) scale(0.13)"/><use href="#p52" transform="translate(245.5 7302.0) scale(0.13)"/><use href="#p46" transform="translate(254.5 7302.0) scale(0.13)"/><use href="#p53" transform="translate(258.1 7302.0) scale(0.13)"/></g>
+<text x="42" y="7339" class="d" fill="#B8BCC1">HolyArrs in Norwegian Bokmål.</text>
+<text x="42" y="7398" class="d" fill="#EDEDEA">by CoderLuii · 25 downloads</text>
+</g>
+<g class="r" style="animation-delay:3680ms">
+<rect x="28" y="7434" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="7430.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="7443.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="7446" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAAt1BMVEXTIBHVKRrjb2XiaF3gYVfaQjXYOSsAejYAAADeV0zbST3WMCLrmJDld23pjYTfXFHqkYndUUXng3lHXCpICwbmfnToh37soJnzwbvvq6R2uJKNjYz//vvxtK1/f34rkVicnZosLCyDv5xpODRirYKPxKYVFRX2z8mayq4WhUdzc3JDQ0NCnWr429dhc0is0bn86uZhYWBTpXdSUlKOm3uyrKqut6CFXVl1hV+uk49oaGedfXrP2M4IQHNNAAAEAklEQVRYw+3XyW7juhYF0M3WZieJTNQ3lvvejtNXUv//XXfgoHDxgAIiv8Id1RkJHCyIZxPiEca/rXv8tu5Gvy38Bf8bkIBA/EFQaqlFJLlQ8g+AWiqlOE25yGLBlTf/FyiVl94RAZHqGJA8sNiR20Ej4swIA0Bqf92uFkqYW0FPjbr2TPAoVV+xeEn9TeBq7lX4SiEO1IUvXAalTtvh4PTpjQZyPTQAYvHrkaTu+XEyFJzu+k9uAIBEAKA1AKQSAAx/3VSTYeCq6+sfHACQcQ2dCZNyiOS6xF83m2o7CJzWl/oHuQYCaUqvpQ7SmGtPyetysZwMAj/qXf3jGkKac2GVAFdCtva69rqsZosh4H7Xvey+QJdyEoJzgRtpsy+w2syqwwDw8vRSf7z9AmEliHD4BT4vlufHxffBaTfdd/0cEEFLlnHGAABGJCmIU8BpMztMZpNvg/t6NZ52cwDUH536dzFJAZyqyWg7O3wb/Kgv0/F0DtiWRMeiLYqkLApbtG3LSZsDp8loslguvg0+1V23H8/B1w8yKmyUOG8MLUKUWCEf1g6n0aGqzocBPdx1+/091uuGRQWP4msULU+p4M1xjbvHQ1UN6OFl13d1fY91cyzL0jtNiAHgjyzW5UNT4G65rJazAVvuu77u5+GhOSa2VTzObQTAH5WiybFZ09N5uak2jwNS/njpP95s01BpS61EGlEuYRqhqaYPTf6+2JyrASlPp0+XSzf3zQNBXlAmOAlFBNIomsM8NOp9tlg8Tr7fw9VqPB6P5ygaiajInFDEMetJw9MA0xQ4jUaj0Xb7fbC77Pa7T89agK5doO06F1nCGuo40FL/XC2qajYAvLx0ff2ZSQBuneQ2z22pmG2ShAOQ2fPyPDsvvg+Op7uu+/kjEQBoAc0pUzSlrLkOEDp6/TmrFpMBX5vp08uuf0usANoAwzinitN2DQhA2+R5U50fB4F139cvuRWwR6UUU4oqznmqFPfQNj8vN5vlEHC87+v6Jc08hPrfkj5kP5ezzWHYrffUd58lB2JpNADKuAcgjIwBXvaz8+PAa3RV7+cEmrnSamVgjDEwSud5xATI+2E2+KJfje9FUuTrJPGBcQEIzkKcREVeROJutB0K7larNxtsVJZRqxJpCDEy4WWU2cxmyfN2Ww19w/10ntr0GOUhcoF7FvM4hODyaJ3Z9H1yuGVY0j6xwbqM5UVelnmZsOBsmiZev29vGefmBDwE5+AVAUAM03BplnKQ003z4TxyLGZHJzilICbmpfbxmsXMRTeCcQAYkYx6naaRTGMuQSgQ1PtN4CdVipUli1VcpkmS5bHirCyZUvT5xhlbSkDGsYo1AOhY8VgCUv791/sL/mHwH2g+pPlUTYzSAAAAAElFTkSuQmCC"/>
+<text x="84" y="7467" class="nm" fill="#EDEDEA">پښتو</text>
+<rect x="141" y="7450" width="55" height="22" fill="#EDEDEA"/>
+<rect x="138" y="7447" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(146.0 7463.0) scale(0.13)"/><use href="#p49" transform="translate(156.1 7463.0) scale(0.13)"/><use href="#p46" transform="translate(161.9 7463.0) scale(0.13)"/><use href="#p52" transform="translate(165.5 7463.0) scale(0.13)"/><use href="#p46" transform="translate(174.5 7463.0) scale(0.13)"/><use href="#p53" transform="translate(178.1 7463.0) scale(0.13)"/></g>
+<text x="42" y="7500" class="d" fill="#B8BCC1">HolyArrs in Pashto.</text>
+<text x="42" y="7559" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:3760ms">
+<rect x="28" y="7595" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="7591.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="7604.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="7607" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAuCAMAAACI524uAAAASFBMVEXaAAAjn0D////pZ2ff8eT73t7rdHSDyZRIsGF4xIrdExPgJSVtv4A0pk/nV1fthobO6tWNzZzzqan4ysrkRkb509P+8/OX0qWLEptIAAABNklEQVRIx+2UgYrDIAyG3TL1om0yrXbv/6YXnbeucHdsEDg4mlI+bfw/pNSak3KZQ3gID+HfCD9azfMe83vYgiJExMl77EiIfhpAn/wkQD+QtplvCbkEfp+fzTyhrJRsg+9Ikp0SJryJXHINfgAFKC28iSHJar/Pn8z1crm0e+D6O35ufPXNWbleFNacq6LQ1tXxWq2WMMd8LqVDRbiEzE3I2VQVIRCvTWiZQEVYMt2FlIuKkBju7xCYVITMsjMi2SmzinCFNWaiHGWg9R3aWEpcrd5JqTmEF4/Kq2d5WXTP8hs/h2ytXayttcMOLA/U9/rZGHAOgGiABK4BnlAEQCBw0GdtaXG74EAwQSLg2D0AA84xd7jvMRK8zwdjQoghxviM8AWzIfSHvXEfPmPLm6OOOup/1CdX/yf+Rq7ZNAAAAABJRU5ErkJggg=="/>
+<text x="84" y="7628" class="nm" fill="#EDEDEA">فارسی</text>
+<rect x="151" y="7611" width="55" height="22" fill="#EDEDEA"/>
+<rect x="148" y="7608" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(156.0 7624.0) scale(0.13)"/><use href="#p49" transform="translate(166.1 7624.0) scale(0.13)"/><use href="#p46" transform="translate(171.9 7624.0) scale(0.13)"/><use href="#p52" transform="translate(175.5 7624.0) scale(0.13)"/><use href="#p46" transform="translate(184.5 7624.0) scale(0.13)"/><use href="#p53" transform="translate(188.1 7624.0) scale(0.13)"/></g>
+<text x="42" y="7661" class="d" fill="#B8BCC1">HolyArrs in Persian.</text>
+<text x="42" y="7720" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:3840ms">
+<rect x="28" y="7756" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="7752.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="7765.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="7768" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAyAQMAAADx486/AAAABlBMVEXcFDz////vuDXSAAAAE0lEQVQoz2P4DwcMo0wIcxSgAwBb0PkHxoHwIwAAAABJRU5ErkJggg=="/>
+<g fill="#EDEDEA"><use href="#p80" transform="translate(84.0 7789.0) scale(0.20)"/><use href="#p79" transform="translate(97.9 7789.0) scale(0.20)"/><use href="#p76" transform="translate(115.1 7789.0) scale(0.20)"/><use href="#p83" transform="translate(128.9 7789.0) scale(0.20)"/><use href="#p75" transform="translate(142.8 7789.0) scale(0.20)"/><use href="#p73" transform="translate(156.6 7789.0) scale(0.20)"/></g>
+<rect x="176" y="7772" width="55" height="22" fill="#EDEDEA"/>
+<rect x="173" y="7769" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(181.0 7785.0) scale(0.13)"/><use href="#p49" transform="translate(191.1 7785.0) scale(0.13)"/><use href="#p46" transform="translate(196.8 7785.0) scale(0.13)"/><use href="#p52" transform="translate(200.4 7785.0) scale(0.13)"/><use href="#p46" transform="translate(209.4 7785.0) scale(0.13)"/><use href="#p53" transform="translate(213.1 7785.0) scale(0.13)"/></g>
+<text x="42" y="7822" class="d" fill="#B8BCC1">HolyArrs in Polish.</text>
+<text x="42" y="7881" class="d" fill="#EDEDEA">by CoderLuii · 86 downloads</text>
+</g>
+<g class="r" style="animation-delay:3920ms">
+<rect x="28" y="7917" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="7913.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="7926.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="7929" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAAP1BMVEX///8Eajj/aCBDj2r/jljo6PUOCpDa2u60s92IhslfXLbQz+rEw+RubL2mpdf39/w7OaZ/fcQkIZpST7CVk8+BV7XQAAAA3klEQVRYw+3UyW0EMQxE0bbHxZ3a84/Vh05gAOmoH8ADoYXP7+GeC17wghe84Av+He75JpQ+Zy94DhWDmlmjEWc8pc5ABXfSE15pUhGMAKSVfQ+kzEUkQhxK++fYJ1iKZq4Sjtm3wRYVmlN1pqLG3PUqMcvKJMpcwkz7TwYuSyeR6RLH8O0JnWVljpG5hJ3q7ohDKnSaqpmiyti+FGtwKWqmJZybbYNOnb2ESIijkx/4KcMrgjkAp3Li7xl1BgDuZGe2A7d32zQ+tb8eXmbrS+5zuOfncBe84AUveMG3f5ZgHCG26UDJAAAAAElFTkSuQmCC"/>
+<text x="84" y="7950" class="nm" fill="#EDEDEA">ਪੰਜਾਬੀ</text>
+<rect x="161" y="7933" width="55" height="22" fill="#EDEDEA"/>
+<rect x="158" y="7930" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(166.0 7946.0) scale(0.13)"/><use href="#p49" transform="translate(176.1 7946.0) scale(0.13)"/><use href="#p46" transform="translate(181.9 7946.0) scale(0.13)"/><use href="#p52" transform="translate(185.5 7946.0) scale(0.13)"/><use href="#p46" transform="translate(194.5 7946.0) scale(0.13)"/><use href="#p53" transform="translate(198.1 7946.0) scale(0.13)"/></g>
+<text x="42" y="7983" class="d" fill="#B8BCC1">HolyArrs in Punjabi.</text>
+<text x="42" y="8042" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:4000ms">
+<rect x="28" y="8078" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="8074.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="8087.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="8090" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1BAMAAAAkBnF3AAAAD1BMVEXOESYAK3/80RZUYlvdUCC+xjniAAAAJklEQVRIx2MQRAZGSkhAhQEFjCocVTiqcFThqMJRhaMKRxVSQSEA6aGUCJuKIGMAAAAASUVORK5CYII="/>
+<text x="84" y="8111" class="nm" fill="#EDEDEA">Română</text>
+<rect x="161" y="8094" width="55" height="22" fill="#EDEDEA"/>
+<rect x="158" y="8091" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(166.0 8107.0) scale(0.13)"/><use href="#p49" transform="translate(176.1 8107.0) scale(0.13)"/><use href="#p46" transform="translate(181.9 8107.0) scale(0.13)"/><use href="#p52" transform="translate(185.5 8107.0) scale(0.13)"/><use href="#p46" transform="translate(194.5 8107.0) scale(0.13)"/><use href="#p53" transform="translate(198.1 8107.0) scale(0.13)"/></g>
+<text x="42" y="8144" class="d" fill="#B8BCC1">HolyArrs in Romanian.</text>
+<text x="42" y="8203" class="d" fill="#EDEDEA">by CoderLuii · 8 downloads</text>
+</g>
+<g class="r" style="animation-delay:4080ms">
+<rect x="28" y="8239" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="8235.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="8248.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="8251" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1BAMAAAAkBnF3AAAAD1BMVEXVKx4AOab///+OMEuqveHhfiP9AAAAKUlEQVRIx2NUYiAOMDGMKhxVOHgUshCbcBkFR8NxVOFwTuGjYBQMSQAASsMAwmh8IyAAAAAASUVORK5CYII="/>
+<text x="84" y="8272" class="nm" fill="#EDEDEA">Русский</text>
+<rect x="171" y="8255" width="55" height="22" fill="#EDEDEA"/>
+<rect x="168" y="8252" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(176.0 8268.0) scale(0.13)"/><use href="#p49" transform="translate(186.1 8268.0) scale(0.13)"/><use href="#p46" transform="translate(191.9 8268.0) scale(0.13)"/><use href="#p52" transform="translate(195.5 8268.0) scale(0.13)"/><use href="#p46" transform="translate(204.5 8268.0) scale(0.13)"/><use href="#p53" transform="translate(208.1 8268.0) scale(0.13)"/></g>
+<text x="42" y="8305" class="d" fill="#B8BCC1">HolyArrs in Russian.</text>
+<text x="42" y="8364" class="d" fill="#EDEDEA">by CoderLuii · 81 downloads</text>
+</g>
+<g class="r" style="animation-delay:4160ms">
+<rect x="28" y="8400" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="8396.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="8409.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="8412" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAA2FBMVEXGNjzv7+77+vrc1NLCz9zi3Nvm4+L///8MQHaXOEu+aCjMe3wNQXduU3Hz8/PZx8bNb3HANDfWpCvl09LOr6/DkSeEUWrKYGK/cyXeubjAXizCWFbPiYu9QDHRoaK9fR+sTVnUz8zix8a8aWvQhILWlJW/P0DCTi7AfXfx2tvenqDETlHQkSj57u3KiEXFkZLFRkvIPELAgEa/c1WldCPaqqvNgyjAeDjUu3iHWHC9hofIpmrCm0j14+TKcyq2jS18YzvMq4PNsGm+qItlcV2xOT2dfGGgMT6g9kFxAAACiUlEQVRYw+3V2XKbMBQGYElEUgItiMVlh7AaDI53O/ESZ+/7v1FFe+l0xq7oXf4ZpOGCbw46EgDwlf+aYd+e3LP48+mmP0wvq+rj7aOqGr0Prly87jaycx97m93zohT2qt3xJQRAvnd4qS/7XS5YZbkLvc6S/wyyvvcFK3zmxl4HniED/bjXvWfRl17EtjyQg3i5zr3YsZ25cIuX83jpbOQjv5bxYine6DCWjbUxMFo+OnEP21uXB12Ov8dlHxvx6Wh4hvFm8HHwdNmjNye57XI3n9914ZPf3d+cG3B9ku+zWTMtFykDsxlzF+W0mc0evl2fmc9AwMbs0XhVU+CqlrH21Rz8EAKn6lgPvc0YTmu08UJgIl8MLKjqg9BzaYRMbwimEI3EwFRFJm/XiGLq8tmlai0GQojhCDQEqpDYIFAxVMXAJCEEVROrS5QhTJJErMupJGE8aYJMVQK/wliSNGFQ0raZoiAlYJmmSVgYxETbsoKDRZBpXYliayjxNZS2LM9RkSuVREgiCKYJgdhCiFJ+WZJKJCwGuilUzUmxWiF3VWw1FZqmGBiZHMyUSEF5FNymHHTFwABDGEVZ0HW5mkQQmoJHjxEIFS1TGAczK+cHJxADbUIsV3PfbaS8W5IWYaI8XJ8NXp3EYrXrv2irbGJNtpF2769MJbo6N4CeBDFmPzo+mCQ4sYDvOA1jNT03n4BUkdvW0wE/LxjrYLhuHZsKgbXsDI2hjiW+o8vQ4D/pVAykufzYtgrBkJCibdfyBQV+DiKmx8Nc03CiFeEgtMeiIB0zOaxNExNyKB/tAxUGKRo1Lv9CEHPlF5fU91eQ0sOosW17WtSU9gN2Zn2gFwfQnvMFfoH/kF/Ap4ldguVJSAAAAABJRU5ErkJggg=="/>
+<text x="84" y="8433" class="nm" fill="#EDEDEA">Српски</text>
+<rect x="161" y="8416" width="55" height="22" fill="#EDEDEA"/>
+<rect x="158" y="8413" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(166.0 8429.0) scale(0.13)"/><use href="#p49" transform="translate(176.1 8429.0) scale(0.13)"/><use href="#p46" transform="translate(181.9 8429.0) scale(0.13)"/><use href="#p52" transform="translate(185.5 8429.0) scale(0.13)"/><use href="#p46" transform="translate(194.5 8429.0) scale(0.13)"/><use href="#p53" transform="translate(198.1 8429.0) scale(0.13)"/></g>
+<text x="42" y="8466" class="d" fill="#B8BCC1">HolyArrs in Serbian.</text>
+<text x="42" y="8525" class="d" fill="#EDEDEA">by CoderLuii · 1 downloads</text>
+</g>
+<g class="r" style="animation-delay:4240ms">
+<rect x="28" y="8561" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="8557.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="8570.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="8573" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAANlBMVEXuHCX//wDwLyHyVBvuIiP5qw3xPx71dRX+5wP3jRL4mRD/9gHzXxnySxz7wQn6tgv7ygj80QdOKUmjAAAAwElEQVQYGe3BSXLDMAwEwBkQBFct+f9nbSVOpORIwYdUsRv/msKTmBS42lvEbYZTZKuKe2TFDytrwl2JgpME3LUy4TcxKIYpueKPHAsGaDgUsoXDghepjQtG9MbTh+FFLcaqGCE7v1VcFMUYReGnHHClGLfxkOBFGw8RXjqZK9kUV0EwKnJTWGbHSUKsQTBEc8KTxoiLQhaMMcOXjgvL2eBpEQlws8CTpFThKnLvcCSZ2wJHoj3BmWCapmmapumtHrOgA8RDdxj4AAAAAElFTkSuQmCC"/>
+<text x="84" y="8594" class="nm" fill="#EDEDEA">简体中文</text>
+<rect x="141" y="8577" width="55" height="22" fill="#EDEDEA"/>
+<rect x="138" y="8574" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(146.0 8590.0) scale(0.13)"/><use href="#p49" transform="translate(156.1 8590.0) scale(0.13)"/><use href="#p46" transform="translate(161.9 8590.0) scale(0.13)"/><use href="#p52" transform="translate(165.5 8590.0) scale(0.13)"/><use href="#p46" transform="translate(174.5 8590.0) scale(0.13)"/><use href="#p53" transform="translate(178.1 8590.0) scale(0.13)"/></g>
+<text x="42" y="8627" class="d" fill="#B8BCC1">HolyArrs in Simplified Chinese.</text>
+<text x="42" y="8686" class="d" fill="#EDEDEA">by CoderLuii · 133 downloads</text>
+</g>
+<g class="r" style="animation-delay:4320ms">
+<rect x="28" y="8722" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="8718.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="8731.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="8734" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAoCAMAAABevo0zAAAATlBMVEX/vinuryX2tibkpiTilC25kymEEzWNFToAU07rdAB2Ei7McAr0lhOrQjXhkC3YnCOHIy+2dyKTRySoZCLChCKHLymPOin6qh6dVSTOkSLQSQwNAAACDklEQVRIx+WWy3LdQAhEG4ghIQ/mnZn//9EsJN1cV8qxpPLOvZ45agEDAJ9S9PLQ74cYgHy5Jt6BL18f+v7t0A8AP027nVRKar/eBfbF+SRPqJ4AVkB0uzH0v8AJkL4PHBW0geo/TlX16RsV3E44NE1tmJl1zO2ie+opmWoJkVX9oOeidgZoe1oaho1k5sENwbNkUIaA5uZyO3UKuJ0nJBWpbQGAkEzyrpEbOJIdNi8AHXBtAChHpQAml+Vt5NKmVIzLwAS4KR0vQbgEcnFzc09tXXc4wG5z1gqw5AguQYw8cxOJrjeBVSIvEDERj+o9t5bnnJnTHSC5BiMW4iUI7GZme4JpXgcWkJr30laIxKLwo7TVxx2HZX8wqTETCVBba22JiDCq3fllcTObvChWgISful9cT0ohhKh1AMJAgF/10+u/3Ikkm8YbDbrciGHk1p3fAI7rwN4qkb81Qu685VUE/Hh6r63eSIpVrhkQgACAAGozi2zX75SNY9YAYgfKdLMKxOskX4khl6QNeS4AsnUDDWDRcwjPA7VBuqmbOf2tksRovp6q5opDOm5l4NGuGjg73SobTfo0LvsDzkkDcc3hq93BPbD2mKlnLE0EvzKkUmnjefgC2Ad0WgJIO8om13EGOOQY9GZmOkoZfa+SVEYpo5TSxz7o87VV5B39BPjMKvLRy9LNde7DF85Ppj++WkuKfKKwMwAAAABJRU5ErkJggg=="/>
+<text x="84" y="8755" class="nm" fill="#EDEDEA">සිංහල</text>
+<rect x="151" y="8738" width="55" height="22" fill="#EDEDEA"/>
+<rect x="148" y="8735" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(156.0 8751.0) scale(0.13)"/><use href="#p49" transform="translate(166.1 8751.0) scale(0.13)"/><use href="#p46" transform="translate(171.9 8751.0) scale(0.13)"/><use href="#p52" transform="translate(175.5 8751.0) scale(0.13)"/><use href="#p46" transform="translate(184.5 8751.0) scale(0.13)"/><use href="#p53" transform="translate(188.1 8751.0) scale(0.13)"/></g>
+<text x="42" y="8788" class="d" fill="#B8BCC1">HolyArrs in Sinhala.</text>
+<text x="42" y="8847" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:4400ms">
+<rect x="28" y="8883" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="8879.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="8892.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="8895" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAAe1BMVEXuHCX95OXzaW/xUFfB0ujtGyXzWmELTqL///+1KUT/8/P0g4l1lcTvLjbPxtf1cnf7xsirqscaWahjjsMwabD4oaXYrr3llJ9Id7aAm8cbSpmUL1aEnMbzYWfwP0f//PzHcojV4O/l0tvgHi33mJy3N1LAJj7+6eqnK0zaE6NxAAABTElEQVRYw+3UyY6CQBRA0WuV8NBiFpxAcdb//8JeCN2IbhgSe8Hd8BLICUWV4gwcIziCI/h98D750L07WIT2h8Ieb5hSpsJQVXM6BLhzHHsI8FIhe8fxqvnSDpzWOhoAzwOcopowx2mLkFoL81zuJAyLIgwnzg7ALKRFr2BQfr8qGyDoDroBgE4DredzrYNUAwRuTxCA+fx37AMqQOs/UGtAdQc3CjD1Q2AAtfk/oKsAZbT3XLKnjeq35Oc5BOtlU3qcw/Xq0y6v1p3BZPkJXCadQfGrf4QsSbJy9HzpDroKzjfIREQyuJ3b7kkDjH0eItvZVqS8PPDjHqDkh+YDh1z6gNJ8n7jdF3wHkwbgJ23BWaNrVL8dXWctw6KRromRpmXWO2jtT+VPY33aMwAIrKJYJI5WMBBo2cs8X2oGAwGlYFCwayM4giP4HfAH0DlWUvbVlNEAAAAASUVORK5CYII="/>
+<text x="84" y="8916" class="nm" fill="#EDEDEA">Slovenčina</text>
+<rect x="201" y="8899" width="55" height="22" fill="#EDEDEA"/>
+<rect x="198" y="8896" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(206.0 8912.0) scale(0.13)"/><use href="#p49" transform="translate(216.1 8912.0) scale(0.13)"/><use href="#p46" transform="translate(221.9 8912.0) scale(0.13)"/><use href="#p52" transform="translate(225.5 8912.0) scale(0.13)"/><use href="#p46" transform="translate(234.5 8912.0) scale(0.13)"/><use href="#p53" transform="translate(238.1 8912.0) scale(0.13)"/></g>
+<text x="42" y="8949" class="d" fill="#B8BCC1">HolyArrs in Slovak.</text>
+<text x="42" y="9008" class="d" fill="#EDEDEA">by CoderLuii · 4 downloads</text>
+</g>
+<g class="r" style="animation-delay:4480ms">
+<rect x="28" y="9044" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="9040.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="9053.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="9056" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAoCAMAAABevo0zAAAAV1BMVEUAAP+Wk/xOGct4HKRAQP8JB/r77fL/////AABAAL9kBZ/e3v8vL//Q0P+oqP9tAJKKBHn5+f+vr/98fP8+PsFsbJP/09NaWv8YAOcxAM6DZOGzs/95eP4ooiufAAAAnUlEQVRIx+3OORLCMBBE0dYyGtAu7zbc/5wERCYgcE0CpX+A1w0WDh38BTBlpXKSAp2KmIlmROVEwEUDBBCgFzEQ0wTAyDx0BgBBDmQDYF0BGJYCo03JxuugPecpNOYWyNtr4SP/eA8NHjJ5xaG1wEoK3PWQxzEPehcCUUYOgZ9FysNWD+eOuomBoFJrIfR6X7oLh5twHexgB/8DfAHhmEODmMzYdQAAAABJRU5ErkJggg=="/>
+<text x="84" y="9077" class="nm" fill="#EDEDEA">Slovenščina</text>
+<rect x="211" y="9060" width="55" height="22" fill="#EDEDEA"/>
+<rect x="208" y="9057" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(216.0 9073.0) scale(0.13)"/><use href="#p49" transform="translate(226.1 9073.0) scale(0.13)"/><use href="#p46" transform="translate(231.9 9073.0) scale(0.13)"/><use href="#p52" transform="translate(235.5 9073.0) scale(0.13)"/><use href="#p46" transform="translate(244.5 9073.0) scale(0.13)"/><use href="#p53" transform="translate(248.1 9073.0) scale(0.13)"/></g>
+<text x="42" y="9110" class="d" fill="#B8BCC1">HolyArrs in Slovenian.</text>
+<text x="42" y="9169" class="d" fill="#EDEDEA">by CoderLuii · 2 downloads</text>
+</g>
+<g class="r" style="animation-delay:4560ms">
+<rect x="28" y="9205" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="9201.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="9214.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="9217" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAA3lBMVEX6vQCtFRnnkwabMRKZPA30tQH4uwGXKhDuswC+OxmrqKnjqQOuAyOcSQZ6bh+2TQ6bXAjFlwrvrQTSpyHnnQWzpXigIBCqoY5EZHlqbkeKVBK6ZCKHLxKoggWrWl/Sr0qUFBe8jKamiSDTnhKfUzLjsh/OWwo8MHOrcA6sKxiRdAmyXUfSZauEf1KvjHjccwvLhg+1rZixCiCjFB9BWGODIA7Zggeynaf5vwtvf2zJfwarbly2GxyyiwSuREt5G02qMkCjgCmvl4dxRwB7XgClO0cQP5Wpdl68fpO9fp8nzyHlAAABfklEQVRYw+3Wx26DQBAG4MVb6RhMM8Vg494r7o5byvu/UC5RTrktUpSI/7aXTzPSzGqAUHBACZZgCf4PsFJwwF9OtVBtyyxNbm+L4nDLauFIlq2WXFC300BfXBUxmFZJIWBPWTiC03ccRS+maxktIUWUOmjPj5m6iIFsDAbGQDNmANT2JifY6+HKxkAhzXpXyyKzqMUHsijCupKslaEkTdwbO0W8A2nbRFfu92T4no5SlzXsNp9H5jbRk8djPcxHo9xlDYkT3JxfxL6iackwl0apKwh9EXMtyTF+24jrgZZ0L+lH6naCuN/hqlC8HTr6Mgy7q1Us5W5NlPgqBDhWpnVKw+7q1TFUVFs8+caGiOcJqUMIl90LRQiyRnyscYmduU3qEEIEVUNTEWtIAeYemy9QrSNkco+N3Gwyg0KIMlWAKsKnJuemjH2/aYYUoskTITizfM3nA33PGwM5yMa73SGrgKrnedyfLAEAYGYy/P36zRR+OZTnXAmWYAn+lE9C+ywNWkwjFAAAAABJRU5ErkJggg=="/>
+<text x="84" y="9238" class="nm" fill="#EDEDEA">Español</text>
+<rect x="171" y="9221" width="55" height="22" fill="#EDEDEA"/>
+<rect x="168" y="9218" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(176.0 9234.0) scale(0.13)"/><use href="#p49" transform="translate(186.1 9234.0) scale(0.13)"/><use href="#p46" transform="translate(191.9 9234.0) scale(0.13)"/><use href="#p52" transform="translate(195.5 9234.0) scale(0.13)"/><use href="#p46" transform="translate(204.5 9234.0) scale(0.13)"/><use href="#p53" transform="translate(208.1 9234.0) scale(0.13)"/></g>
+<text x="42" y="9271" class="d" fill="#B8BCC1">HolyArrs in Spanish.</text>
+<text x="42" y="9330" class="d" fill="#EDEDEA">by CoderLuii · 124 downloads</text>
+</g>
+<g class="r" style="animation-delay:4640ms">
+<rect x="28" y="9366" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="9362.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="9375.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="9378" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAAVFBMVEX80RaNdQtDOAXZtBIMCgD3zxbIyiIAo90etToAAAAiqsI8uTQ0KgS9xUfvzh2fgw3jvBNvuIZ3wSuHwygDpNsgtjpftZLNqhF+aAtTRQcitTl+unkdpKOcAAABIUlEQVRYw63O2RKCMAyF4bBZq7ijuLz/e0qHiihNm6Q5t2fmnw/W8m1XMOz4sPOBvHfeu96htjpBzyutUjDMEwcnntUJojxZMMITBWM8QTDOs7YFVZ69N6DK64ebw2uSPE6QxIMVqPKaVwccXpXibYwBBq/AeHXheYYWTPKqD48WZPAoQRpvN/IIQRrv1BlakMtLBdm8eFDAiwWvFwEvEpTx0ODIa9g8LOh5LcYrMV44mOYBxgsGc3iBII23R3jLYCbvP0jlGUML5vN+ghq8eVCF9w0+dXhTUIvng3q8MTjyeg2eC3reHcvVBwbPBVO8I4fnghTezRhOUJHngqo8F1TluaAqDw8KeVhQzEOCcl4wmMMLBR85vEWwzuQtgrm8YW+4hX0upG1g4wAAAABJRU5ErkJggg=="/>
+<g fill="#EDEDEA"><use href="#p75" transform="translate(84.0 9399.0) scale(0.20)"/><use href="#p73" transform="translate(97.9 9399.0) scale(0.20)"/><use href="#p83" transform="translate(103.4 9399.0) scale(0.20)"/><use href="#p87" transform="translate(117.3 9399.0) scale(0.20)"/><use href="#p65" transform="translate(136.1 9399.0) scale(0.20)"/><use href="#p72" transform="translate(151.7 9399.0) scale(0.20)"/><use href="#p73" transform="translate(167.2 9399.0) scale(0.20)"/><use href="#p76" transform="translate(172.7 9399.0) scale(0.20)"/><use href="#p73" transform="translate(186.6 9399.0) scale(0.20)"/></g>
+<rect x="206" y="9382" width="55" height="22" fill="#EDEDEA"/>
+<rect x="203" y="9379" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(210.9 9395.0) scale(0.13)"/><use href="#p49" transform="translate(221.0 9395.0) scale(0.13)"/><use href="#p46" transform="translate(226.8 9395.0) scale(0.13)"/><use href="#p52" transform="translate(230.4 9395.0) scale(0.13)"/><use href="#p46" transform="translate(239.4 9395.0) scale(0.13)"/><use href="#p53" transform="translate(243.0 9395.0) scale(0.13)"/></g>
+<text x="42" y="9432" class="d" fill="#B8BCC1">HolyArrs in Swahili.</text>
+<text x="42" y="9491" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:4720ms">
+<rect x="28" y="9527" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="9523.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="9536.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="9539" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAyAQMAAADx486/AAAABlBMVEX+ywAAUpP1seVEAAAAGUlEQVQoz2P4//9/g/x/EGAYdkz6gmEckgAAyVeo4S7DWgAAAABJRU5ErkJggg=="/>
+<g fill="#EDEDEA"><use href="#p83" transform="translate(84.0 9560.0) scale(0.20)"/><use href="#p86" transform="translate(97.9 9560.0) scale(0.20)"/><use href="#p69" transform="translate(113.4 9560.0) scale(0.20)"/><use href="#p78" transform="translate(127.3 9560.0) scale(0.20)"/><use href="#p83" transform="translate(142.8 9560.0) scale(0.20)"/><use href="#p75" transform="translate(156.7 9560.0) scale(0.20)"/><use href="#p65" transform="translate(170.5 9560.0) scale(0.20)"/></g>
+<rect x="200" y="9543" width="55" height="22" fill="#EDEDEA"/>
+<rect x="197" y="9540" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(204.9 9556.0) scale(0.13)"/><use href="#p49" transform="translate(215.0 9556.0) scale(0.13)"/><use href="#p46" transform="translate(220.7 9556.0) scale(0.13)"/><use href="#p52" transform="translate(224.3 9556.0) scale(0.13)"/><use href="#p46" transform="translate(233.3 9556.0) scale(0.13)"/><use href="#p53" transform="translate(236.9 9556.0) scale(0.13)"/></g>
+<text x="42" y="9593" class="d" fill="#B8BCC1">HolyArrs in Swedish.</text>
+<text x="42" y="9652" class="d" fill="#EDEDEA">by CoderLuii · 36 downloads</text>
+</g>
+<g class="r" style="animation-delay:4800ms">
+<rect x="28" y="9688" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="9684.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="9697.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="9700" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAAP1BMVEX///8Eajj/aCBDj2r/jljo6PUOCpDa2u60s92IhslfXLbQz+rEw+RubL2mpdf39/w7OaZ/fcQkIZpST7CVk8+BV7XQAAAA3klEQVRYw+3UyW0EMQxE0bbHxZ3a84/Vh05gAOmoH8ADoYXP7+GeC17wghe84Av+He75JpQ+Zy94DhWDmlmjEWc8pc5ABXfSE15pUhGMAKSVfQ+kzEUkQhxK++fYJ1iKZq4Sjtm3wRYVmlN1pqLG3PUqMcvKJMpcwkz7TwYuSyeR6RLH8O0JnWVljpG5hJ3q7ohDKnSaqpmiyti+FGtwKWqmJZybbYNOnb2ESIijkx/4KcMrgjkAp3Li7xl1BgDuZGe2A7d32zQ+tb8eXmbrS+5zuOfncBe84AUveMG3f5ZgHCG26UDJAAAAAElFTkSuQmCC"/>
+<text x="84" y="9721" class="nm" fill="#EDEDEA">தமிழ்</text>
+<rect x="151" y="9704" width="55" height="22" fill="#EDEDEA"/>
+<rect x="148" y="9701" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(156.0 9717.0) scale(0.13)"/><use href="#p49" transform="translate(166.1 9717.0) scale(0.13)"/><use href="#p46" transform="translate(171.9 9717.0) scale(0.13)"/><use href="#p52" transform="translate(175.5 9717.0) scale(0.13)"/><use href="#p46" transform="translate(184.5 9717.0) scale(0.13)"/><use href="#p53" transform="translate(188.1 9717.0) scale(0.13)"/></g>
+<text x="42" y="9754" class="d" fill="#B8BCC1">HolyArrs in Tamil.</text>
+<text x="42" y="9813" class="d" fill="#EDEDEA">by CoderLuii · 13 downloads</text>
+</g>
+<g class="r" style="animation-delay:4880ms">
+<rect x="28" y="9849" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="9845.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="9858.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="9861" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAAP1BMVEX///8Eajj/aCBDj2r/jljo6PUOCpDa2u60s92IhslfXLbQz+rEw+RubL2mpdf39/w7OaZ/fcQkIZpST7CVk8+BV7XQAAAA3klEQVRYw+3UyW0EMQxE0bbHxZ3a84/Vh05gAOmoH8ADoYXP7+GeC17wghe84Av+He75JpQ+Zy94DhWDmlmjEWc8pc5ABXfSE15pUhGMAKSVfQ+kzEUkQhxK++fYJ1iKZq4Sjtm3wRYVmlN1pqLG3PUqMcvKJMpcwkz7TwYuSyeR6RLH8O0JnWVljpG5hJ3q7ohDKnSaqpmiyti+FGtwKWqmJZybbYNOnb2ESIijkx/4KcMrgjkAp3Li7xl1BgDuZGe2A7d32zQ+tb8eXmbrS+5zuOfncBe84AUveMG3f5ZgHCG26UDJAAAAAElFTkSuQmCC"/>
+<text x="84" y="9882" class="nm" fill="#EDEDEA">తెలుగు</text>
+<rect x="161" y="9865" width="55" height="22" fill="#EDEDEA"/>
+<rect x="158" y="9862" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(166.0 9878.0) scale(0.13)"/><use href="#p49" transform="translate(176.1 9878.0) scale(0.13)"/><use href="#p46" transform="translate(181.9 9878.0) scale(0.13)"/><use href="#p52" transform="translate(185.5 9878.0) scale(0.13)"/><use href="#p46" transform="translate(194.5 9878.0) scale(0.13)"/><use href="#p53" transform="translate(198.1 9878.0) scale(0.13)"/></g>
+<text x="42" y="9915" class="d" fill="#B8BCC1">HolyArrs in Telugu.</text>
+<text x="42" y="9974" class="d" fill="#EDEDEA">by CoderLuii · 1 downloads</text>
+</g>
+<g class="r" style="animation-delay:4960ms">
+<rect x="28" y="10010" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="10006.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="10019.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="10022" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1BAMAAAAkBnF3AAAAD1BMVEWlGTEtKkr09fiyP1Oysr55zkMlAAAANUlEQVRIx2NgGAVUAcZEAgYlIsGoQvwKXYgEDIJEglGFowoHlUKiU/hoSUEdhUSX4aOAKgAAbROnWeiw6CoAAAAASUVORK5CYII="/>
+<text x="84" y="10043" class="nm" fill="#EDEDEA">ไทย</text>
+<rect x="131" y="10026" width="55" height="22" fill="#EDEDEA"/>
+<rect x="128" y="10023" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(136.0 10039.0) scale(0.13)"/><use href="#p49" transform="translate(146.1 10039.0) scale(0.13)"/><use href="#p46" transform="translate(151.9 10039.0) scale(0.13)"/><use href="#p52" transform="translate(155.5 10039.0) scale(0.13)"/><use href="#p46" transform="translate(164.5 10039.0) scale(0.13)"/><use href="#p53" transform="translate(168.1 10039.0) scale(0.13)"/></g>
+<text x="42" y="10076" class="d" fill="#B8BCC1">HolyArrs in Thai.</text>
+<text x="42" y="10135" class="d" fill="#EDEDEA">by CoderLuii · 3 downloads</text>
+</g>
+<g class="r" style="animation-delay:5040ms">
+<rect x="28" y="10171" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="10167.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="10180.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="10183" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAAP1BMVEX+AAAAAJT///9+AEpcXLsVFZ2IiM2/v+SYmNTd3fGmptoGBpZGRrFtbcLy8vo2NqsnJ6S0tODNzep6eseAAUuSmwktAAAA40lEQVRYw+2Vy47DIAxFE9fGmGdI+v/fWtKhI7WrqPZmNBzJgrA4iq8sWNaLLFf5k0IiQ2HshTg2FkLXRd53n7MSclxF1shWwgq8tUYM1UC45W2Nko8Qjizx+an8QwRxuUCnZCeA+pYREH4o+O77NsPUhhBassiwuf0l3F3TZphCgZ7cQByUkLQtV+TflrEaZEjBv4Q+kF5IO/hh7OtOWiFxQHJeShHvCQOTVngWcEJMDDQOlHMYEVKEEtPHWH9/OZyTwnzOkNVt0+s4xsbqCaj13716OuH9do1lMplMJpPJxJwHsl0KN0b9RbUAAAAASUVORK5CYII="/>
+<text x="84" y="10204" class="nm" fill="#EDEDEA">繁體中文</text>
+<rect x="141" y="10187" width="55" height="22" fill="#EDEDEA"/>
+<rect x="138" y="10184" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(146.0 10200.0) scale(0.13)"/><use href="#p49" transform="translate(156.1 10200.0) scale(0.13)"/><use href="#p46" transform="translate(161.9 10200.0) scale(0.13)"/><use href="#p52" transform="translate(165.5 10200.0) scale(0.13)"/><use href="#p46" transform="translate(174.5 10200.0) scale(0.13)"/><use href="#p53" transform="translate(178.1 10200.0) scale(0.13)"/></g>
+<text x="42" y="10237" class="d" fill="#B8BCC1">HolyArrs in Traditional Chinese.</text>
+<text x="42" y="10296" class="d" fill="#EDEDEA">by CoderLuii · 4 downloads</text>
+</g>
+<g class="r" style="animation-delay:5120ms">
+<rect x="28" y="10332" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="10328.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="10341.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="10344" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAASFBMVEXjChfoLDf3trrlFCH1oabpN0L+8fH////mHyvsUVr85ebrSlTwcXjxho32q6/72tztXGXzlZv4wcTykJX++PnqRE7weoH6z9HJeFUyAAAA7ElEQVRYw+2W2RKDIAxFAZFFFhG3///TjmBb21JHIY/cF2dk5pjchESEqqqqqq5LuIUSaxQQThK+ayJtOa6x/CiCC3m4jyBmFyUQVrQrS1x0kUfFK+JRlvBifP2Hda3IB0b/ui9Ck81rY76p0uIsKg28IdlLNAfIAjBpmeRue9wruQw8/+eMYUmZvgU0AWhOPkZyLNRJB1mq/Neaxv28V3u3c32zJgN0hMuJh3OOhzN0lcH7EP6mgN9lNAJPG9SsgbiCzcPnhJ3evVM2sQ87xRsZd4orXXsGduttaQ8T5F4OSG29h/tzqKqqqnoAliYK+q/+x14AAAAASUVORK5CYII="/>
+<text x="84" y="10365" class="nm" fill="#EDEDEA">Türkçe</text>
+<rect x="161" y="10348" width="55" height="22" fill="#EDEDEA"/>
+<rect x="158" y="10345" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(166.0 10361.0) scale(0.13)"/><use href="#p49" transform="translate(176.1 10361.0) scale(0.13)"/><use href="#p46" transform="translate(181.9 10361.0) scale(0.13)"/><use href="#p52" transform="translate(185.5 10361.0) scale(0.13)"/><use href="#p46" transform="translate(194.5 10361.0) scale(0.13)"/><use href="#p53" transform="translate(198.1 10361.0) scale(0.13)"/></g>
+<text x="42" y="10398" class="d" fill="#B8BCC1">HolyArrs in Turkish.</text>
+<text x="42" y="10457" class="d" fill="#EDEDEA">by CoderLuii · 20 downloads</text>
+</g>
+<g class="r" style="animation-delay:5200ms">
+<rect x="28" y="10493" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="10489.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="10502.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="10505" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1AgMAAACrRoTXAAAACVBMVEUAW7v/1QCAmF1B+3A0AAAAG0lEQVQ4y2NgGAWjAC9YhQUwhGIBo4KjgnAAAA8AufGM9Lq4AAAAAElFTkSuQmCC"/>
+<text x="84" y="10526" class="nm" fill="#EDEDEA">Українська</text>
+<rect x="201" y="10509" width="55" height="22" fill="#EDEDEA"/>
+<rect x="198" y="10506" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(206.0 10522.0) scale(0.13)"/><use href="#p49" transform="translate(216.1 10522.0) scale(0.13)"/><use href="#p46" transform="translate(221.9 10522.0) scale(0.13)"/><use href="#p52" transform="translate(225.5 10522.0) scale(0.13)"/><use href="#p46" transform="translate(234.5 10522.0) scale(0.13)"/><use href="#p53" transform="translate(238.1 10522.0) scale(0.13)"/></g>
+<text x="42" y="10559" class="d" fill="#B8BCC1">HolyArrs in Ukrainian.</text>
+<text x="42" y="10618" class="d" fill="#EDEDEA">by CoderLuii · 11 downloads</text>
+</g>
+<g class="r" style="animation-delay:5280ms">
+<rect x="28" y="10654" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="10650.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="10663.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="10666" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAARVBMVEUAQRwFRCB8nYolXD0bVTNchW7a493////5+vlojnjq7+zK2NA2aUuGpZMTTyxHdlu6zMGdtqfz9vSswbUOSyiovrGOqpqBxLXDAAABO0lEQVRYw+2WSZKDMAxFbTw8D8wE7n/UXkC6GuJUiPGu0VJ2PSRZSF+QMHHFbuANvIHiURSovS4ZoRrio2DK0mDbkjWscGpXTHkNOEC1c7T9JaABewjJDUKaKhNYOzCHmlpicDoPKC1weJE6cKzCeaAB7P7JIwB1JjAC0z4+P1sg5KWsAJrXPopLTLXmZ2BFqlweJYTMAs5JYLdk92GfTFk9coHSAszl5qF0AKHggA0AqHLAtYmbcsAegLEtBmxW51QMWG9enwbI7/9lu3pdfWoPngD6zT0miNrkzkPgZcoKYXqZNbHH50m/G1hqSpTh7E552tT9fmZIhHx26zV/Tl0cqmboxzfdfnIve/d6zfkrUqQbj7dCd03b6GUXpFvaAuprDltw03sh9qXg1J33nS6qYOUt2m/gPwT+AAB0KIxuwuzlAAAAAElFTkSuQmCC"/>
+<text x="84" y="10687" class="nm" fill="#EDEDEA">اردو</text>
+<rect x="141" y="10670" width="55" height="22" fill="#EDEDEA"/>
+<rect x="138" y="10667" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(146.0 10683.0) scale(0.13)"/><use href="#p49" transform="translate(156.1 10683.0) scale(0.13)"/><use href="#p46" transform="translate(161.9 10683.0) scale(0.13)"/><use href="#p52" transform="translate(165.5 10683.0) scale(0.13)"/><use href="#p46" transform="translate(174.5 10683.0) scale(0.13)"/><use href="#p53" transform="translate(178.1 10683.0) scale(0.13)"/></g>
+<text x="42" y="10720" class="d" fill="#B8BCC1">HolyArrs in Urdu.</text>
+<text x="42" y="10779" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:5360ms">
+<rect x="28" y="10815" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="10811.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="10824.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="10827" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAoBAMAAACbTmAyAAAAJ1BMVEUwgff///8whzj2i5dgajVgZsQ6h/dMkfjd6v1dnPl+sfqfxfury/zckx1eAAAAhklEQVQ4y2NgIAVwrioDkuxAyIZf4Y4CEMkxIaOgIgGfOm4xMMWWwEbAxIkLiHTiwgKoC0EQHzgIduEBjgWE3LhwAohMYANBvCYWbiDSjVySDAwTOBM4GUAQL5ixjaeBGDcyMKQTYW8okYDBmEjAIEgkGFU49BUSnShciAQMSkSCUYVDXiEAYI6dFO4DNeYAAAAASUVORK5CYII="/>
+<text x="84" y="10848" class="nm" fill="#EDEDEA">O‘zbek</text>
+<rect x="161" y="10831" width="55" height="22" fill="#EDEDEA"/>
+<rect x="158" y="10828" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(166.0 10844.0) scale(0.13)"/><use href="#p49" transform="translate(176.1 10844.0) scale(0.13)"/><use href="#p46" transform="translate(181.9 10844.0) scale(0.13)"/><use href="#p52" transform="translate(185.5 10844.0) scale(0.13)"/><use href="#p46" transform="translate(194.5 10844.0) scale(0.13)"/><use href="#p53" transform="translate(198.1 10844.0) scale(0.13)"/></g>
+<text x="42" y="10881" class="d" fill="#B8BCC1">HolyArrs in Uzbek.</text>
+<text x="42" y="10940" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:5440ms">
+<rect x="28" y="10976" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="10972.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="10985.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="10988" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1BAMAAAAkBnF3AAAALVBMVEX/AAD/6wD/dgD/BwD/LgD/swD/2wD/ywD/lAD/GQD/TAD/ggD/QQD/5AD/aABQeZ7QAAAA3UlEQVQYGe3BMUoDQRiG4RdHTIyy8Im7BjEgOcEUdiLEKoXVlnZubxEhB0hKuzT28QaKF9DGPniBPYrJEILNzvytsM9D6x9xHpveEpvuDJubH2xez7GZ9zFxVeGxOJY+sehKMywOpAcsvqQL4rLhRinlw42aJoel/sgXNMpW2hnUNHNj7UyJcXNt9T1RvUpBsSTOvSi4J8VXWitIulIwIuVIwRspHQUTUm6lvJROSXmXPq6lE1Ke9AjfOiNhX/kCXKkRcXuDmrVsdUlcZ0ownhB35wncM3GeLUerlfALhNEipD22nCoAAAAASUVORK5CYII="/>
+<text x="84" y="11009" class="nm" fill="#EDEDEA">Tiếng Việt</text>
+<rect x="201" y="10992" width="55" height="22" fill="#EDEDEA"/>
+<rect x="198" y="10989" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(206.0 11005.0) scale(0.13)"/><use href="#p49" transform="translate(216.1 11005.0) scale(0.13)"/><use href="#p46" transform="translate(221.9 11005.0) scale(0.13)"/><use href="#p52" transform="translate(225.5 11005.0) scale(0.13)"/><use href="#p46" transform="translate(234.5 11005.0) scale(0.13)"/><use href="#p53" transform="translate(238.1 11005.0) scale(0.13)"/></g>
+<text x="42" y="11042" class="d" fill="#B8BCC1">HolyArrs in Vietnamese.</text>
+<text x="42" y="11101" class="d" fill="#EDEDEA">by CoderLuii · 3 downloads</text>
+</g>
+<g class="r" style="animation-delay:5520ms">
+<rect x="28" y="11137" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="11133.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="11146.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="11149" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAAwCAMAAACxOw3FAAAAeFBMVEX///8AsUDIDy3CDiu9DSq0DCi4DSmuCyanCyUArD308/P6+vqdCiIBpjsajTcOmTnfub8qfTXBOlBfSi1xPCzBZHNPXDDmztK0Fi3SmKKGMCunGiu9TmDAGzbr3uDy6eq8JT7KeIbWqrE9bDKbJi2NIyi3MEbMiZSp9FKtAAAFDUlEQVRIx+2Ux3LsOAxFyYtE5Rxa6qDO//+Hs1C37Wf32K8mVM1isBJJ1eHFBUDn/o9/N5JNGb/a/qu84yKbLvl6y/19cfhN+FCWw+FmEqz7JDE53Xh4fpf38nfyTJI7ExEba+Du8MthWYvu1jsO97qLf8btN8euxq29qEJ0GX497FQIu9i55LRlOr7le3hBPgyJc8lRiUSw6xYCLNhHYHzcqQJAt+kWI9RvlMP2BTDZdmV8OpXlaYfxdAcAYWz379kuLASARUyYgOPbTfXtVe7DSMvxEMfx6XYqN9sViO1DY9wRK8AqYkoAgO6pr/4g9hfDd7OJqGqQkIYRbIxdufo03KBMKirCAAAillX+oQZur6szLOVhKE/dPPJykxAEAG/Wu2AqqqoEYhYLIYRtGTvnDjUpLS+BSXwYnHNuvxu7uBMJALrNMXFuP8KESURVzSyIEtXDM19m4cMr4OG2tmlSnw57omAAjrFzLukgBgsmIqZMAHBbq5V02+2NRhq+9t9977ptvHfOuVPsTkKpAeA6di6pyQBllUc5ACqdcy4uy3182NUb2rx4B+Zhy/vtWoN4R5YGYLfpTs4lNTMsiDI9gUvsnOt2RFwfcXTD8etMl1wvu6VeFxshTQOwO7nEuWQrIHmGMgF14lwHEACqh5cPUKzM+pC+Z9I0DQTw0TmX3BgUTFVVRcxCENm7eEF92tTACwMfbUj6sGKjQBqCgk9l4uKNgAj86EAQabh0SbxgW5adAJs/eWW24PLhIIukIRh42J/uWwVREGWV1UI67pPYuTuDiFPg/hoYL89pGgjgNLVgsjABIDFWYlVTAEsZx3HinBuOx+N9AZ3+BLjDYyZLY9LU0sAqxqwcWJUVILZAJMy7envclHG839T4NMj+LSomjIX3PprAaiFVVYKQsbAqVBkAOBgDSgCImQCMlf8Q78Ds0l4hU+R91AKgVIQAVlVliABiBIA1TQF663Bccv8SGLWc91Cd8shXxmymAEAKEUANgAhImI0BYNVLc5/518D82vroAqO5rRpiNlEjEABTgAMBFFTfUGC9tH31CfcRWHjvixkayAyAKrFKAMiYmQKpaUgBALJqnM9faL94uGJHsAZRghDILKhyMGNJTY1FRQQkZCbCRJcXyE9An88AqamakAZLjSSFEFIVFQKmvDdAQMZBCPM5+gHoixGAgITSNBUSZkAgqZEAmAvv874lMpBQSsRT8QPQnwmgIEYWCMzMuDSNMZMCaCPvvY/yqur75gpB016zH4DRBU1VFBqYmATXuS2inAAIgLn6kGJxDdxmefED0Pdj4X0vBmpImyiKvPfNyExKBLo0+ZMZTczTjx56X/XeR1cl9NE8PfKJ8plgagYQNU9IH7j9DWARed+zofH+3L/v9q2YKFN1np7D1is3/meg9z6alHrvfRZ5f27Oz44SE+q9j6KiWKc/cPU9MOqbPPI+6lWfVxfnK7eZj7LqKsLj2Xsftelcee8LU86+BUZZFbitzu3jHfPe+yzP+8ulvbKK0JpsllXjeI6KC+FLTT4p7FsTUQbQZuuveRvGtgkMQKfHWBRXY5V5BHD5XmFVNaIKIp4wT03hvc+zJqjIPI/TtW/y52+TMBOI+dJ8OynZFIjbqsqj8zS3TbQadqmyrCiiakqbRw3OQfsi789Z3qTX/BtgXhVV/vTTr2NWZG+N/Njy0bnKvV8XWfT9pET+b4bz/3D894F/AK8cUFv8OtMJAAAAAElFTkSuQmCC"/>
+<g fill="#EDEDEA"><use href="#p67" transform="translate(84.0 11170.0) scale(0.20)"/><use href="#p89" transform="translate(101.2 11170.0) scale(0.20)"/><use href="#p77" transform="translate(116.7 11170.0) scale(0.20)"/><use href="#p82" transform="translate(135.6 11170.0) scale(0.20)"/><use href="#p65" transform="translate(149.5 11170.0) scale(0.20)"/><use href="#p69" transform="translate(165.0 11170.0) scale(0.20)"/><use href="#p71" transform="translate(178.9 11170.0) scale(0.20)"/></g>
+<rect x="210" y="11153" width="55" height="22" fill="#EDEDEA"/>
+<rect x="207" y="11150" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(214.9 11166.0) scale(0.13)"/><use href="#p49" transform="translate(225.0 11166.0) scale(0.13)"/><use href="#p46" transform="translate(230.7 11166.0) scale(0.13)"/><use href="#p52" transform="translate(234.3 11166.0) scale(0.13)"/><use href="#p46" transform="translate(243.3 11166.0) scale(0.13)"/><use href="#p53" transform="translate(246.9 11166.0) scale(0.13)"/></g>
+<text x="42" y="11203" class="d" fill="#B8BCC1">HolyArrs in Welsh.</text>
+<text x="42" y="11262" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+<g class="r" style="animation-delay:5600ms">
+<rect x="28" y="11298" width="388" height="145" fill="#E5483C"/>
+<rect x="24.75" y="11294.75" width="386.5" height="143.5" fill="#25292D" stroke="#EDEDEA" stroke-width="1.5"/>
+<rect x="39.5" y="11307.5" width="31" height="31" fill="#16181B" stroke="#EDEDEA"/>
+<image x="42" y="11310" width="26" height="26" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAAA1CAMAAADh9px2AAAAh1BMVEUAd0ngPDEAFIn///8AAAD/uBw/mHZAT6fobWUffkP1th0mGwP3+/luspfr7/Ufh1/U6OCLwaxylDTIqiVkkDe8pycCd0hcabQwkWv98vHjTUPC39NvUAvsgnt7WA3GjxUWKJT2sRqyuNwKfFD2x8TQlha2vN32xMHMkxYYKpVBmXc/LgftiYK6uY87AAABU0lEQVRYw63XiVaDMBCF4REnKFBrW0HrVmsX9/d/PhMiCtlMMnMf4D/fCYUCwLD98lTt9e6ENBitnKvi7SNbkAUJ05ULKtII0pFgbU1DwspOauQhDwniqmJFghD16tpGznKRMihYkXBURRfyYpZ1uQE3ghUJiM0/yLSTlEEMIO+TkX0Qmzc2pA4GkJeJyCHIhvwNSuRzGPl1HrNREJunMDJq4yDiQ/gk04MMSCMokd6TLGP2YQUDyLihPS8yN0hDonMEpDuIn/0PqK54hV3Fe4Yt71XuuK4yiecIenl5d4qfl3cv66dNx/W0ofOmwU2YN785i5n5n+Ll7d6LqEEsryhSgj8vD17ey7ZICrLxdJCR1wf9vEUyTwWPPBf3L+jhrbN4Oli3vnfstNMbgpw8FWx93yk5PBVk5bmCmrfbFjzBksYzg3sqzwjqL3oKbxLk4Ml9A6WBNBfZU3I6AAAAAElFTkSuQmCC"/>
+<g fill="#EDEDEA"><use href="#p73" transform="translate(84.0 11331.0) scale(0.20)"/><use href="#p83" transform="translate(89.5 11331.0) scale(0.20)"/><use href="#p73" transform="translate(103.4 11331.0) scale(0.20)"/><use href="#p90" transform="translate(108.9 11331.0) scale(0.20)"/><use href="#p85" transform="translate(122.8 11331.0) scale(0.20)"/><use href="#p76" transform="translate(138.3 11331.0) scale(0.20)"/><use href="#p85" transform="translate(152.2 11331.0) scale(0.20)"/></g>
+<rect x="182" y="11314" width="55" height="22" fill="#EDEDEA"/>
+<rect x="179" y="11311" width="55" height="22" fill="#E5483C"/>
+<g fill="#FFFFFF"><use href="#p86" transform="translate(186.5 11327.0) scale(0.13)"/><use href="#p49" transform="translate(196.6 11327.0) scale(0.13)"/><use href="#p46" transform="translate(202.4 11327.0) scale(0.13)"/><use href="#p52" transform="translate(206.0 11327.0) scale(0.13)"/><use href="#p46" transform="translate(215.0 11327.0) scale(0.13)"/><use href="#p53" transform="translate(218.6 11327.0) scale(0.13)"/></g>
+<text x="42" y="11364" class="d" fill="#B8BCC1">HolyArrs in Zulu.</text>
+<text x="42" y="11423" class="d" fill="#EDEDEA">by CoderLuii</text>
+</g>
+</svg>

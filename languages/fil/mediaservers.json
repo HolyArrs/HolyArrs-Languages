@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Buksan sa {name}",
+	"mediaservers.owned.title": "Ibilang na pag-aari ang mga library",
+	"mediaservers.owned.hint": "Bawat pelikula at palabas sa library na binuksan dito ay ibinibilang na pag-aari sa Explore, sa mga pahina ng pamagat, sa paghahanap at sa Requests, at hindi na hihilingin muli. Hindi kailangan ng HolyArrs ang mga file, kaya bagay ito sa debrid, .strm at malalayong library.",
+	"mediaservers.owned.none": "Walang library ng pelikula o TV ang server na ito.",
+	"mediaservers.owned.notRead": "Hindi pa nababasa",
+	"mediaservers.owned.saved": "Nai-save",
+	"mediaservers.owned.savedReading": "Nai-save. Binabasa na ang mga library",
+	"mediaservers.owned.saveFailed": "Hindi ma-save ang mga library",
+	"mediaservers.read.title": "Mga library na binabasa ng HolyArrs",
+	"mediaservers.read.hint": "Ang watch history, default na track at label ay binabasa lang mula sa mga library na naka-on dito, para manatiling mababa ang load sa Plex.",
+	"mediaservers.read.saveFailed": "Hindi ma-save ang mga library na babasahin"
+}

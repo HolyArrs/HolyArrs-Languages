@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Abrir no {name}",
+	"mediaservers.owned.title": "Contar bibliotecas como suas",
+	"mediaservers.owned.hint": "Todo filme e série de uma biblioteca ativada aqui conta como seu em Explorar, nas páginas de títulos, na busca e em Pedidos, e não é pedido de novo. O HolyArrs não precisa dos arquivos, então serve para bibliotecas debrid, .strm e remotas.",
+	"mediaservers.owned.none": "Este servidor não tem bibliotecas de filmes ou séries.",
+	"mediaservers.owned.notRead": "Ainda não lido",
+	"mediaservers.owned.saved": "Salvo",
+	"mediaservers.owned.savedReading": "Salvo. Lendo as bibliotecas agora",
+	"mediaservers.owned.saveFailed": "Não foi possível salvar as bibliotecas",
+	"mediaservers.read.title": "Bibliotecas que o HolyArrs lê",
+	"mediaservers.read.hint": "Histórico de exibição, faixas padrão e rótulos leem só as bibliotecas ativadas aqui, para manter baixa a carga no Plex.",
+	"mediaservers.read.saveFailed": "Não foi possível salvar as bibliotecas para ler"
+}

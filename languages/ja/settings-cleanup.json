@@ -1,0 +1,5 @@
+{
+	"settings.cleanup.noLibraries": "ライブラリはまだありません",
+	"settings.cleanup.noLibrariesText": "先にライブラリを追加してから、クリーンアップのルールを設定してください。",
+	"settings.cleanup.addLibrary": "ライブラリを追加"
+}

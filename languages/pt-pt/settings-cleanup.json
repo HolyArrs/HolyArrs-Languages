@@ -1,0 +1,5 @@
+{
+	"settings.cleanup.noLibraries": "Ainda não há bibliotecas",
+	"settings.cleanup.noLibrariesText": "Adicione primeiro uma biblioteca e depois defina regras para o que limpar.",
+	"settings.cleanup.addLibrary": "Adicionar biblioteca"
+}

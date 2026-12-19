@@ -1,0 +1,5 @@
+{
+	"settings.cleanup.noLibraries": "Henüz kütüphane yok",
+	"settings.cleanup.noLibrariesText": "Önce bir kütüphane ekleyin, sonra neyin temizleneceği için kurallar belirleyin.",
+	"settings.cleanup.addLibrary": "Kütüphane ekle"
+}

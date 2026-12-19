@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Povežite aplikacije kao što su Jellyseerr ili Ombi. Ko može slati zahtjeve i odobrenja nalaze se u",
+	"settings.requestApps.whoLink": "Korisnici i pristup › Zahtjevi",
+	"settings.requestApps.howTitle": "Kako povezati aplikaciju",
+	"settings.requestApps.how": "U aplikaciji za zahtjeve dodajte HolyArrs kao Sonarr ili Radarr server s adresom ovog servera i API ključem. Njeni zahtjevi tada stižu u HolyArrs kao i svi drugi.",
+	"settings.requestApps.keyLink": "Nabavite API ključ u API ključevi ›",
+	"settings.downloadApps.intro": "Aplikacije za preuzimanje i indeksere podešavate jednom, u Preuzimanjima.",
+	"settings.downloadApps.downloaders": "Downloaderi",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd i druge aplikacije za preuzimanje",
+	"settings.downloadApps.indexers": "Indekseri",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett i stranice koje HolyArrs pretražuje"
+}

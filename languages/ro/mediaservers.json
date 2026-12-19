@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Deschide în {name}",
+	"mediaservers.owned.title": "Numără bibliotecile ca deținute",
+	"mediaservers.owned.hint": "Fiecare film și serial dintr-o bibliotecă pornită aici contează ca deținut în Explorează, pe paginile titlurilor, în căutare și în Cereri și nu mai este cerut din nou. HolyArrs nu are nevoie de fișiere, așa că se potrivește bibliotecilor debrid, .strm și la distanță.",
+	"mediaservers.owned.none": "Acest server nu are biblioteci de filme sau seriale.",
+	"mediaservers.owned.notRead": "Încă necitit",
+	"mediaservers.owned.saved": "Salvat",
+	"mediaservers.owned.savedReading": "Salvat. Se citesc bibliotecile acum",
+	"mediaservers.owned.saveFailed": "Bibliotecile deținute nu au putut fi salvate",
+	"mediaservers.read.title": "Biblioteci citite de HolyArrs",
+	"mediaservers.read.hint": "Istoricul de vizionare, pistele implicite și etichetele citesc doar bibliotecile activate aici, ca să țină încărcarea Plex scăzută.",
+	"mediaservers.read.saveFailed": "Nu s-au putut salva bibliotecile de citit"
+}
