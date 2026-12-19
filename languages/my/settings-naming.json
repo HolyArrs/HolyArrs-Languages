@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "ပိတ်",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin၊ Emby နှင့် Kodi (NFO)",
-	"settings.naming.idFilesBoth": "နှစ်ခုလုံး"
+	"settings.naming.idFilesBoth": "နှစ်ခုလုံး",
+	"settings.naming.deletedTracks": "ဖျက်ထားသော track များ"
 }

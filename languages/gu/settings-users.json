@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "બંધ હોય તો આ વ્યક્તિ તે ક્યારેય જોતી નથી.",
 	"settings.users.accessMovies": "મૂવી",
 	"settings.users.accessShows": "TV શો",
-	"settings.users.accessMusic": "મ્યુઝિક"
+	"settings.users.accessMusic": "મ્યુઝિક",
+	"settings.users.ownerServerChoice": "માલિક માટે ગણાય છે",
+	"settings.users.ownerServerYours": "{servers} પાસે એક પ્રોફાઇલ છે અને પસંદ કરવા માટે કોઈ એકાઉન્ટ નથી. તે જે ચલાવે છે તે પહેલેથી તમારા માટે ગણાય છે, તેથી લિંકની જરૂર નથી.",
+	"settings.users.ownerServerOthers": "{servers} પાસે એક પ્રોફાઇલ છે, અને તે જે ચલાવે છે તે માલિક માટે ગણાય છે. તેને બીજા કોઈ સાથે લિંક કરી શકાતું નથી."
 }

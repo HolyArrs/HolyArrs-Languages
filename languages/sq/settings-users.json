@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Kur është joaktive, ky person nuk e sheh kurrë.",
 	"settings.users.accessMovies": "Filma",
 	"settings.users.accessShows": "Seriale",
-	"settings.users.accessMusic": "Muzikë"
+	"settings.users.accessMusic": "Muzikë",
+	"settings.users.ownerServerChoice": "llogaritet për pronarin",
+	"settings.users.ownerServerYours": "{servers} ka një profil dhe asnjë llogari për të zgjedhur. Ajo që luan llogaritet tashmë për ty, ndaj nuk ka nevojë për lidhje.",
+	"settings.users.ownerServerOthers": "{servers} ka një profil dhe ajo që luan llogaritet për pronarin. Nuk mund të lidhet me askënd tjetër."
 }

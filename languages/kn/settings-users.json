@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "ಆಫ್ ಮಾಡಿದರೆ, ಈ ವ್ಯಕ್ತಿ ಇದನ್ನು ಎಂದಿಗೂ ನೋಡುವುದಿಲ್ಲ.",
 	"settings.users.accessMovies": "ಸಿನಿಮಾಗಳು",
 	"settings.users.accessShows": "ಟಿವಿ ಶೋಗಳು",
-	"settings.users.accessMusic": "ಸಂಗೀತ"
+	"settings.users.accessMusic": "ಸಂಗೀತ",
+	"settings.users.ownerServerChoice": "ಮಾಲೀಕರಿಗೆ ಎಣಿಕೆಯಾಗುತ್ತದೆ",
+	"settings.users.ownerServerYours": "{servers} ಒಂದೇ ಪ್ರೊಫೈಲ್ ಹೊಂದಿದೆ ಮತ್ತು ಆಯ್ಕೆ ಮಾಡಲು ಖಾತೆಗಳಿಲ್ಲ. ಅದು ಪ್ಲೇ ಮಾಡುವುದು ಈಗಾಗಲೇ ನಿಮಗೆ ಎಣಿಕೆಯಾಗುತ್ತದೆ, ಆದ್ದರಿಂದ ಲಿಂಕ್ ಬೇಕಾಗಿಲ್ಲ.",
+	"settings.users.ownerServerOthers": "{servers} ಒಂದೇ ಪ್ರೊಫೈಲ್ ಹೊಂದಿದೆ, ಮತ್ತು ಅದು ಪ್ಲೇ ಮಾಡುವುದು ಮಾಲೀಕರಿಗೆ ಎಣಿಕೆಯಾಗುತ್ತದೆ. ಅದನ್ನು ಬೇರೆ ಯಾರಿಗೂ ಲಿಂಕ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ."
 }

@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "{name}-এ পুরনো টরেন্ট থামানো যায়নি: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "{name}-এ এর বদলি নিশ্চিত হওয়ার পর পুরনো টরেন্ট থামানো হয়েছে",
 	"server.downloads.this-earlier-torrent-is-still-paused": "এই আগের টরেন্টটি qBittorrent-এ এখনও থামানো আছে। সেখানে চালু করে আবার চেষ্টা করুন, অথবা অন্য রিলিজ বেছে নিন",
-	"server.downloads.the-decision-for-this-has-changed": "এই {noun}-এর সিদ্ধান্ত বদলে গেছে"
+	"server.downloads.the-decision-for-this-has-changed": "এই {noun}-এর সিদ্ধান্ত বদলে গেছে",
+	"server.accounts.the-callback-address-must-be-an": "কলব্যাক ঠিকানা অবশ্যই https:// ঠিকানা হতে হবে; HolyArrs https:// দিয়ে খুলুন"
 }

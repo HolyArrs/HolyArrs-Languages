@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Vydané albumy, jedno hľadanie na každý",
 	"settings.search.discographies": "Brať celé diskografie",
 	"settings.search.tolerance": "Skladby, ktoré môže Vydaniu albumu chýbať",
-	"settings.search.toleranceHint": "0 vyžaduje každú skladbu; -1 kontrolu preskočí"
+	"settings.search.toleranceHint": "0 vyžaduje každú skladbu; -1 kontrolu preskočí",
+	"settings.search.nameShowsAudio": "Preskakovať vydania, ktoré neuvádzajú jazyk zvuku",
+	"settings.search.nameShowsAudioHint": "Ak verzia vyžaduje jazyk zvuku, vydania označené iba MULTI alebo DUAL alebo bez jazyka sa pred sťahovaním preskočia. Vypnuté: názvy s jazykom idú stále prvé a jazyk určí súbor pri importe."
 }

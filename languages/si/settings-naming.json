@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "අක්‍රියයි",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby සහ Kodi (NFO)",
-	"settings.naming.idFilesBoth": "දෙකම"
+	"settings.naming.idFilesBoth": "දෙකම",
+	"settings.naming.deletedTracks": "මකා දැමූ ගීත"
 }

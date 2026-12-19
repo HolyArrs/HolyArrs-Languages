@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "ပိတ်ထားလျှင် ဤလူ ဘယ်တော့မှ မမြင်ရပါ။",
 	"settings.users.accessMovies": "ရုပ်ရှင်များ",
 	"settings.users.accessShows": "TV ရှိုးများ",
-	"settings.users.accessMusic": "ဂီတ"
+	"settings.users.accessMusic": "ဂီတ",
+	"settings.users.ownerServerChoice": "ပိုင်ရှင်အတွက် ရေတွက်သည်",
+	"settings.users.ownerServerYours": "{servers} တွင် ပရိုဖိုင်တစ်ခုသာရှိပြီး ရွေးရန် အကောင့်မရှိပါ။ ၎င်းဖွင့်သည့်အရာ သင့်အတွက် ရေတွက်ပြီးဖြစ်သဖြင့် လင့်ခ်မလိုပါ။",
+	"settings.users.ownerServerOthers": "{servers} တွင် ပရိုဖိုင်တစ်ခုသာရှိပြီး ၎င်းဖွင့်သည့်အရာ ပိုင်ရှင်အတွက် ရေတွက်သည်။ အခြားသူနှင့် ချိတ်၍မရပါ။"
 }

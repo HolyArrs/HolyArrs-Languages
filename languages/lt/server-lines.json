@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "Nepavyko pristabdyti seno torento programoje {name}: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "Senas torentas pristabdytas, kai programoje {name} patvirtintas jo pakaitalas",
 	"server.downloads.this-earlier-torrent-is-still-paused": "šis ankstesnis torentas qBittorrent vis dar pristabdytas. Tęskite jį ten ir bandykite dar kartą arba pasirinkite kitą Leidimą",
-	"server.downloads.the-decision-for-this-has-changed": "sprendimas dėl šio ({noun}) pasikeitė"
+	"server.downloads.the-decision-for-this-has-changed": "sprendimas dėl šio ({noun}) pasikeitė",
+	"server.accounts.the-callback-address-must-be-an": "atgalinis adresas turi būti https:// adresas; atidarykite HolyArrs per https://"
 }

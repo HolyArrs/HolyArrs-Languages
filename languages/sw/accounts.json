@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Omba filamu kutoka orodha yangu ya kutazama",
 	"accounts.wetrakr.shows": "Omba vipindi vya TV kutoka orodha yangu ya kutazama",
 	"accounts.wetrakr.onSite": "Fungua WeTrakr",
-	"accounts.wetrakr.reading": "Inasoma orodha ya kutazama ya WeTrakr"
+	"accounts.wetrakr.reading": "Inasoma orodha ya kutazama ya WeTrakr",
+	"accounts.sso.callbackHttp": "Kuingia hakutafanya kazi na callback ya http://. Fungua HolyArrs kwenye anwani yake ya https:// (kwa mfano nyuma ya reverse proxy), kisha nakili callback tena."
 }

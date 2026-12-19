@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "ពេលបិទ អ្នកនេះមិនដែលឃើញវាទេ។",
 	"settings.users.accessMovies": "ភាពយន្ត",
 	"settings.users.accessShows": "កម្មវិធីទូរទស្សន៍",
-	"settings.users.accessMusic": "តន្ត្រី"
+	"settings.users.accessMusic": "តន្ត្រី",
+	"settings.users.ownerServerChoice": "រាប់សម្រាប់ម្ចាស់",
+	"settings.users.ownerServerYours": "{servers} មានប្រូហ្វាល់តែមួយ ហើយគ្មានគណនីឱ្យជ្រើសទេ។ អ្វីដែលវាចាក់ត្រូវបានរាប់សម្រាប់អ្នករួចហើយ ដូច្នេះមិនចាំបាច់តភ្ជាប់ទេ។",
+	"settings.users.ownerServerOthers": "{servers} មានប្រូហ្វាល់តែមួយ ហើយអ្វីដែលវាចាក់ត្រូវបានរាប់សម្រាប់ម្ចាស់។ មិនអាចតភ្ជាប់វាទៅអ្នកផ្សេងបានទេ។"
 }

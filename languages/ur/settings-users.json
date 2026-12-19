@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "بند ہو تو یہ شخص اسے کبھی نہیں دیکھتا۔",
 	"settings.users.accessMovies": "فلمیں",
 	"settings.users.accessShows": "ٹی وی شوز",
-	"settings.users.accessMusic": "موسیقی"
+	"settings.users.accessMusic": "موسیقی",
+	"settings.users.ownerServerChoice": "مالک کے حساب میں شمار ہوتا ہے",
+	"settings.users.ownerServerYours": "{servers} میں ایک پروفائل ہے اور چننے کے لیے کوئی اکاؤنٹ نہیں۔ جو وہ چلاتا ہے وہ پہلے ہی آپ کے حساب میں شمار ہوتا ہے، اس لیے لنک کی ضرورت نہیں۔",
+	"settings.users.ownerServerOthers": "{servers} میں ایک پروفائل ہے، اور جو وہ چلاتا ہے وہ مالک کے حساب میں شمار ہوتا ہے۔ اسے کسی اور سے لنک نہیں کیا جا سکتا۔"
 }

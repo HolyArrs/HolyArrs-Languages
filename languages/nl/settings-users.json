@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Uitgeschakeld ziet deze persoon het nooit.",
 	"settings.users.accessMovies": "Films",
 	"settings.users.accessShows": "Series",
-	"settings.users.accessMusic": "Muziek"
+	"settings.users.accessMusic": "Muziek",
+	"settings.users.ownerServerChoice": "telt voor de eigenaar",
+	"settings.users.ownerServerYours": "{servers} heeft één profiel en geen accounts om uit te kiezen. Wat het afspeelt telt al voor jou, dus een koppeling is niet nodig.",
+	"settings.users.ownerServerOthers": "{servers} heeft één profiel, en wat het afspeelt telt voor de eigenaar. Het kan niet aan iemand anders worden gekoppeld."
 }

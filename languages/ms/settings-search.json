@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Album yang sudah dikeluarkan, satu carian setiap satu",
 	"settings.search.discographies": "Ambil seluruh diskografi",
 	"settings.search.tolerance": "Lagu yang mungkin tiada pada Keluaran album",
-	"settings.search.toleranceHint": "0 memerlukan setiap lagu; -1 melangkau semakan"
+	"settings.search.toleranceHint": "0 memerlukan setiap lagu; -1 melangkau semakan",
+	"settings.search.nameShowsAudio": "Langkau Keluaran yang tidak menamakan bahasa audio",
+	"settings.search.nameShowsAudioHint": "Apabila Versi memerlukan bahasa audio, Keluaran yang dinamakan MULTI atau DUAL sahaja, atau tanpa bahasa, dilangkau sebelum muat turun. Mati: nama yang menunjukkan bahasa tetap didahulukan, dan fail menentukan semasa import."
 }

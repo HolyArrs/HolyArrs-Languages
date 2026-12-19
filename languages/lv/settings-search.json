@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Izdotie albumi, katram viena meklēšana",
 	"settings.search.discographies": "Ņemt veselas diskogrāfijas",
 	"settings.search.tolerance": "Ieraksti, kuru albuma Izlaidumam var trūkt",
-	"settings.search.toleranceHint": "0 prasa katru ierakstu; -1 izlaiž pārbaudi"
+	"settings.search.toleranceHint": "0 prasa katru ierakstu; -1 izlaiž pārbaudi",
+	"settings.search.nameShowsAudio": "Izlaist Izlaidumus, kuros nav norādīta audio valoda",
+	"settings.search.nameShowsAudioHint": "Ja Versijai vajadzīga audio valoda, Izlaidumi, kuru nosaukumā ir tikai MULTI vai DUAL vai nav valodas, tiek izlaisti pirms lejupielādes. Izslēgts: nosaukumi ar norādītu valodu joprojām ir pirmie, bet importējot lēmumu pieņem fails."
 }

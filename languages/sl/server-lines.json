@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "Starega torrenta v {name} ni bilo mogoče ustaviti: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "Stari torrent je bil ustavljen, ko je bila v {name} potrjena njegova zamenjava",
 	"server.downloads.this-earlier-torrent-is-still-paused": "ta prejšnji torrent je v qBittorrentu še vedno ustavljen. Nadaljujte ga tam in poskusite znova ali izberite drugo izdajo",
-	"server.downloads.the-decision-for-this-has-changed": "odločitev za ta {noun} se je spremenila"
+	"server.downloads.the-decision-for-this-has-changed": "odločitev za ta {noun} se je spremenila",
+	"server.accounts.the-callback-address-must-be-an": "naslov povratnega klica mora biti naslov https://; odprite HolyArrs prek https://"
 }

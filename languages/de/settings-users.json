@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Ausgeschaltet sieht diese Person es nie.",
 	"settings.users.accessMovies": "Filme",
 	"settings.users.accessShows": "Serien",
-	"settings.users.accessMusic": "Musik"
+	"settings.users.accessMusic": "Musik",
+	"settings.users.ownerServerChoice": "zählt für den Besitzer",
+	"settings.users.ownerServerYours": "{servers} hat ein Profil und keine Konten zur Auswahl. Was es abspielt, zählt schon für dich, deshalb braucht es keine Verknüpfung.",
+	"settings.users.ownerServerOthers": "{servers} hat ein Profil, und was es abspielt, zählt für den Besitzer. Es lässt sich mit niemand anderem verknüpfen."
 }

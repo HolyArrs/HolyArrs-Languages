@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Изключено – този човек никога не го вижда.",
 	"settings.users.accessMovies": "Филми",
 	"settings.users.accessShows": "Сериали",
-	"settings.users.accessMusic": "Музика"
+	"settings.users.accessMusic": "Музика",
+	"settings.users.ownerServerChoice": "важи за собственика",
+	"settings.users.ownerServerYours": "{servers} има един профил и няма акаунти за избор. Каквото пуска, вече важи за вас, затова не се нуждае от връзка.",
+	"settings.users.ownerServerOthers": "{servers} има един профил и каквото пуска, важи за собственика. Не може да се свърже с никой друг."
 }

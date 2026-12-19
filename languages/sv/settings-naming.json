@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "Av",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby och Kodi (NFO)",
-	"settings.naming.idFilesBoth": "Båda"
+	"settings.naming.idFilesBoth": "Båda",
+	"settings.naming.deletedTracks": "Raderade spår"
 }

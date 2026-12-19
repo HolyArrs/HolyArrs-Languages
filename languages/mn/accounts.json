@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Үзэх жагсаалтаас кино хүсэх",
 	"accounts.wetrakr.shows": "Үзэх жагсаалтаас ТВ шоу хүсэх",
 	"accounts.wetrakr.onSite": "WeTrakr нээх",
-	"accounts.wetrakr.reading": "WeTrakr үзэх жагсаалтыг уншиж байна"
+	"accounts.wetrakr.reading": "WeTrakr үзэх жагсаалтыг уншиж байна",
+	"accounts.sso.callbackHttp": "http:// callback-тай бол нэвтрэх ажиллахгүй. HolyArrs-ыг https:// хаягаар нь (жишээ нь reverse proxy-ийн ард) нээгээд callback-ийг дахин хуулна уу."
 }

@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Avstängt ser den här personen det aldrig.",
 	"settings.users.accessMovies": "Filmer",
 	"settings.users.accessShows": "Serier",
-	"settings.users.accessMusic": "Musik"
+	"settings.users.accessMusic": "Musik",
+	"settings.users.ownerServerChoice": "räknas för ägaren",
+	"settings.users.ownerServerYours": "{servers} har en profil och inga konton att välja. Det som spelas räknas redan för dig, så ingen länk behövs.",
+	"settings.users.ownerServerOthers": "{servers} har en profil, och det som spelas räknas för ägaren. Den kan inte kopplas till någon annan."
 }

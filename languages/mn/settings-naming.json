@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "Унтраалттай",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby болон Kodi (NFO)",
-	"settings.naming.idFilesBoth": "Хоёулаа"
+	"settings.naming.idFilesBoth": "Хоёулаа",
+	"settings.naming.deletedTracks": "Устгагдсан дууны мөр"
 }

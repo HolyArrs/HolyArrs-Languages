@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "Nem sikerült szüneteltetni a régi torrentet itt: {name}: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "A régi torrent szüneteltetve lett, miután a pótlása megerősítést nyert itt: {name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "ez a korábbi torrent még mindig szünetel a qBittorrentben. Folytasd ott, majd próbáld újra, vagy válassz másik release-t",
-	"server.downloads.the-decision-for-this-has-changed": "a döntés megváltozott ennél: {noun}"
+	"server.downloads.the-decision-for-this-has-changed": "a döntés megváltozott ennél: {noun}",
+	"server.accounts.the-callback-address-must-be-an": "a visszahívási címnek https:// címnek kell lennie; nyissa meg a HolyArrs-t https:// címen"
 }

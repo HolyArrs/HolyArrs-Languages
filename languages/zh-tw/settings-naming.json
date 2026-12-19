@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "關閉",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin、Emby 和 Kodi (NFO)",
-	"settings.naming.idFilesBoth": "兩者"
+	"settings.naming.idFilesBoth": "兩者",
+	"settings.naming.deletedTracks": "已刪除的曲目"
 }

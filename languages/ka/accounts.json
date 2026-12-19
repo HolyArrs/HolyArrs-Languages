@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "ფილმების მოთხოვნა ჩემი სანახავი სიიდან",
 	"accounts.wetrakr.shows": "სერიალების მოთხოვნა ჩემი სანახავი სიიდან",
 	"accounts.wetrakr.onSite": "WeTrakr-ის გახსნა",
-	"accounts.wetrakr.reading": "WeTrakr-ის სანახავი სიის კითხვა"
+	"accounts.wetrakr.reading": "WeTrakr-ის სანახავი სიის კითხვა",
+	"accounts.sso.callbackHttp": "შესვლა არ იმუშავებს http:// callback-ით. გახსენით HolyArrs მისი https:// მისამართით (მაგალითად, reverse proxy-ს უკან) და callback ხელახლა დააკოპირეთ."
 }

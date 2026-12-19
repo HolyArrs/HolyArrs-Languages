@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "Не вдалося призупинити старий торент у {name}: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "Старий торент призупинено після підтвердження заміни в {name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "цей попередній торент досі призупинено в qBittorrent. Відновіть його там і повторіть спробу або виберіть інший реліз",
-	"server.downloads.the-decision-for-this-has-changed": "рішення щодо цього: {noun} змінилося"
+	"server.downloads.the-decision-for-this-has-changed": "рішення щодо цього: {noun} змінилося",
+	"server.accounts.the-callback-address-must-be-an": "callback-адреса має бути адресою https://; відкрийте HolyArrs через https://"
 }

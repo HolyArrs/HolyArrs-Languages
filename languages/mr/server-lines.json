@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "{name} मधील जुना टॉरेंट थांबवता आला नाही: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "{name} मध्ये त्याचा पर्याय निश्चित झाल्यानंतर जुना टॉरेंट थांबवला",
 	"server.downloads.this-earlier-torrent-is-still-paused": "हा आधीचा टॉरेंट qBittorrent मध्ये अजूनही थांबवलेला आहे. तेथे तो पुन्हा सुरू करून पुन्हा प्रयत्न करा, किंवा दुसरे Release निवडा",
-	"server.downloads.the-decision-for-this-has-changed": "या {noun} साठीचा निर्णय बदलला आहे"
+	"server.downloads.the-decision-for-this-has-changed": "या {noun} साठीचा निर्णय बदलला आहे",
+	"server.accounts.the-callback-address-must-be-an": "callback पत्ता https:// पत्ता असला पाहिजे; HolyArrs https:// वर उघडा"
 }

@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Անջատված լինելու դեպքում այս մարդը երբեք չի տեսնում այն։",
 	"settings.users.accessMovies": "Ֆիլմեր",
 	"settings.users.accessShows": "Սերիալներ",
-	"settings.users.accessMusic": "Երաժշտություն"
+	"settings.users.accessMusic": "Երաժշտություն",
+	"settings.users.ownerServerChoice": "հաշվվում է սեփականատիրոջ համար",
+	"settings.users.ownerServerYours": "{servers}-ը ունի մեկ պրոֆիլ և ընտրելու հաշիվ չկա։ Այն, ինչ նվագարկում է, արդեն հաշվվում է ձեզ համար, ուստի կապ պետք չէ։",
+	"settings.users.ownerServerOthers": "{servers}-ը ունի մեկ պրոֆիլ, և այն, ինչ նվագարկում է, հաշվվում է սեփականատիրոջ համար։ Այն չի կարող կապվել որևէ ուրիշի հետ։"
 }

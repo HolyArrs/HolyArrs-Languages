@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "அணைத்தால் இவர் இதை ஒருபோதும் பார்க்க மாட்டார்.",
 	"settings.users.accessMovies": "திரைப்படங்கள்",
 	"settings.users.accessShows": "டிவி நிகழ்ச்சிகள்",
-	"settings.users.accessMusic": "இசை"
+	"settings.users.accessMusic": "இசை",
+	"settings.users.ownerServerChoice": "உரிமையாளருக்குக் கணக்கிடப்படும்",
+	"settings.users.ownerServerYours": "{servers} இல் ஒரு சுயவிவரம் மட்டும் உள்ளது, தேர்ந்தெடுக்க கணக்குகள் இல்லை. அது இயக்குவது ஏற்கனவே உங்களுக்குக் கணக்கிடப்படுகிறது, எனவே இணைப்பு தேவையில்லை.",
+	"settings.users.ownerServerOthers": "{servers} இல் ஒரு சுயவிவரம் மட்டும் உள்ளது, அது இயக்குவது உரிமையாளருக்குக் கணக்கிடப்படும். வேறு யாருடனும் இணைக்க முடியாது."
 }

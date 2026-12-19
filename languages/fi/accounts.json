@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Pyydä elokuvia katselulistaltani",
 	"accounts.wetrakr.shows": "Pyydä sarjoja katselulistaltani",
 	"accounts.wetrakr.onSite": "Avaa WeTrakr",
-	"accounts.wetrakr.reading": "Luetaan WeTrakr-katselulistaa"
+	"accounts.wetrakr.reading": "Luetaan WeTrakr-katselulistaa",
+	"accounts.sso.callbackHttp": "Kirjautuminen ei toimi http://-paluuosoitteella. Avaa HolyArrs sen https://-osoitteessa (esimerkiksi reverse proxyn takana) ja kopioi paluuosoite uudelleen."
 }

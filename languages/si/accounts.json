@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "මගේ නැරඹුම් ලැයිස්තුවෙන් චිත්‍රපට ඉල්ලන්න",
 	"accounts.wetrakr.shows": "මගේ නැරඹුම් ලැයිස්තුවෙන් TV වැඩසටහන් ඉල්ලන්න",
 	"accounts.wetrakr.onSite": "WeTrakr විවෘත කරන්න",
-	"accounts.wetrakr.reading": "WeTrakr නැරඹුම් ලැයිස්තුව කියවමින්"
+	"accounts.wetrakr.reading": "WeTrakr නැරඹුම් ලැයිස්තුව කියවමින්",
+	"accounts.sso.callbackHttp": "http:// callback සමඟ පිවිසීම ක්‍රියා නොකරයි. HolyArrs එහි https:// ලිපිනයෙන් (උදාහරණයක් ලෙස reverse proxy පිටුපස) විවෘත කර, callback නැවත පිටපත් කරන්න."
 }

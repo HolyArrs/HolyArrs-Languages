@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Wedi'i ddiffodd, nid yw'r person hwn byth yn ei weld.",
 	"settings.users.accessMovies": "Ffilmiau",
 	"settings.users.accessShows": "Sioeau teledu",
-	"settings.users.accessMusic": "Cerddoriaeth"
+	"settings.users.accessMusic": "Cerddoriaeth",
+	"settings.users.ownerServerChoice": "yn cyfrif i'r perchennog",
+	"settings.users.ownerServerYours": "Mae gan {servers} un proffil a dim cyfrifon i'w dewis. Mae'r hyn y mae'n ei chwarae eisoes yn cyfrif i chi, felly nid oes angen dolen.",
+	"settings.users.ownerServerOthers": "Mae gan {servers} un proffil, ac mae'r hyn y mae'n ei chwarae yn cyfrif i'r perchennog. Ni ellir ei gysylltu ag unrhyw un arall."
 }

@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Mag-request ng mga pelikula mula sa watchlist ko",
 	"accounts.wetrakr.shows": "Mag-request ng mga TV show mula sa watchlist ko",
 	"accounts.wetrakr.onSite": "Buksan ang WeTrakr",
-	"accounts.wetrakr.reading": "Binabasa ang WeTrakr watchlist"
+	"accounts.wetrakr.reading": "Binabasa ang WeTrakr watchlist",
+	"accounts.sso.callbackHttp": "Hindi gagana ang pag-sign in sa http:// callback. Buksan ang HolyArrs sa https:// address nito (halimbawa sa likod ng reverse proxy), saka kopyahin muli ang callback."
 }

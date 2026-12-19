@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Jika dimatikan, orang ini tidak pernah melihatnya.",
 	"settings.users.accessMovies": "Film",
 	"settings.users.accessShows": "Acara TV",
-	"settings.users.accessMusic": "Musik"
+	"settings.users.accessMusic": "Musik",
+	"settings.users.ownerServerChoice": "dihitung untuk pemilik",
+	"settings.users.ownerServerYours": "{servers} punya satu profil dan tidak ada akun untuk dipilih. Apa yang diputarnya sudah dihitung untuk Anda, jadi tidak perlu tautan.",
+	"settings.users.ownerServerOthers": "{servers} punya satu profil, dan apa yang diputarnya dihitung untuk pemilik. Tidak bisa ditautkan ke orang lain."
 }

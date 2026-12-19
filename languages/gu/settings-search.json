@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "રિલીઝ થયેલા આલ્બમ, દરેક માટે એક શોધ",
 	"settings.search.discographies": "આખી ડિસ્કોગ્રાફી લો",
 	"settings.search.tolerance": "આલ્બમ Release માં કેટલા ટ્રૅક ખૂટી શકે",
-	"settings.search.toleranceHint": "0 એટલે દરેક ટ્રૅક જોઈએ; -1 તપાસ છોડે છે"
+	"settings.search.toleranceHint": "0 એટલે દરેક ટ્રૅક જોઈએ; -1 તપાસ છોડે છે",
+	"settings.search.nameShowsAudio": "ઑડિયો ભાષા ન જણાવતી રિલીઝ છોડી દો",
+	"settings.search.nameShowsAudioHint": "જ્યારે વર્ઝનને ઑડિયો ભાષા જોઈએ, ત્યારે માત્ર MULTI કે DUAL નામવાળી, અથવા ભાષા વગરની રિલીઝ ડાઉનલોડ પહેલાં છોડી દેવાય છે. બંધ: ભાષા બતાવતા નામ હજી પહેલાં આવે છે, અને ઇમ્પોર્ટ વખતે ફાઇલ નક્કી કરે છે."
 }

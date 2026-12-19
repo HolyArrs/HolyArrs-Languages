@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "เมื่อปิด คนนี้จะไม่เห็นเลย",
 	"settings.users.accessMovies": "ภาพยนตร์",
 	"settings.users.accessShows": "รายการทีวี",
-	"settings.users.accessMusic": "เพลง"
+	"settings.users.accessMusic": "เพลง",
+	"settings.users.ownerServerChoice": "นับให้เจ้าของ",
+	"settings.users.ownerServerYours": "{servers} มีโปรไฟล์เดียวและไม่มีบัญชีให้เลือก สิ่งที่เล่นนับให้คุณอยู่แล้ว จึงไม่ต้องลิงก์",
+	"settings.users.ownerServerOthers": "{servers} มีโปรไฟล์เดียว และสิ่งที่เล่นจะนับให้เจ้าของ ลิงก์กับคนอื่นไม่ได้"
 }

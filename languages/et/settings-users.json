@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Väljalülitatuna ei näe see inimene seda kunagi.",
 	"settings.users.accessMovies": "Filmid",
 	"settings.users.accessShows": "Sarjad",
-	"settings.users.accessMusic": "Muusika"
+	"settings.users.accessMusic": "Muusika",
+	"settings.users.ownerServerChoice": "loetakse omaniku omaks",
+	"settings.users.ownerServerYours": "{servers} on üks profiil ja valitavaid kontosid pole. Mida see esitab, loetakse juba sinu omaks, nii et linki pole vaja.",
+	"settings.users.ownerServerOthers": "{servers} on üks profiil ja mida see esitab, loetakse omaniku omaks. Seda ei saa kellegi teisega siduda."
 }

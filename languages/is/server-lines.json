@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "Ekki tókst að setja gamla torrentið í bið í {name}: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "Gamla torrentið var sett í bið eftir að staðfest var í {name} að nýtt kæmi í staðinn",
 	"server.downloads.this-earlier-torrent-is-still-paused": "þetta fyrra torrent er enn í bið í qBittorrent. Haltu því áfram þar og reyndu aftur, eða veldu aðra útgáfu",
-	"server.downloads.the-decision-for-this-has-changed": "ákvörðunin fyrir þetta {noun} hefur breyst"
+	"server.downloads.the-decision-for-this-has-changed": "ákvörðunin fyrir þetta {noun} hefur breyst",
+	"server.accounts.the-callback-address-must-be-an": "callback-vistfangið verður að vera https:// vistfang; opnaðu HolyArrs yfir https://"
 }

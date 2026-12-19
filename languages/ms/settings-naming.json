@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "Mati",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby dan Kodi (NFO)",
-	"settings.naming.idFilesBoth": "Kedua-duanya"
+	"settings.naming.idFilesBoth": "Kedua-duanya",
+	"settings.naming.deletedTracks": "Trek yang dipadam"
 }

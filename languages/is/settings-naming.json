@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "Slökkt",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby og Kodi (NFO)",
-	"settings.naming.idFilesBoth": "Bæði"
+	"settings.naming.idFilesBoth": "Bæði",
+	"settings.naming.deletedTracks": "Eydd lög"
 }

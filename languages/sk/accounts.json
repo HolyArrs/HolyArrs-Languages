@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Žiadať o filmy z môjho zoznamu na pozretie",
 	"accounts.wetrakr.shows": "Žiadať o seriály z môjho zoznamu na pozretie",
 	"accounts.wetrakr.onSite": "Otvoriť WeTrakr",
-	"accounts.wetrakr.reading": "Načítava sa zoznam na pozretie WeTrakr"
+	"accounts.wetrakr.reading": "Načítava sa zoznam na pozretie WeTrakr",
+	"accounts.sso.callbackHttp": "Prihlásenie nebude fungovať s adresou spätného volania http://. Otvorte HolyArrs na adrese https:// (napríklad za reverzným proxy) a adresu spätného volania skopírujte znova."
 }

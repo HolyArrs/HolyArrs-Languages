@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "Joaktiv",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby dhe Kodi (NFO)",
-	"settings.naming.idFilesBoth": "Të dyja"
+	"settings.naming.idFilesBoth": "Të dyja",
+	"settings.naming.deletedTracks": "Këngët e fshira"
 }

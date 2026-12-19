@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Veröffentlichte Alben, je eine Suche",
 	"settings.search.discographies": "Ganze Diskografien nehmen",
 	"settings.search.tolerance": "Tracks, die einem Album-Release fehlen dürfen",
-	"settings.search.toleranceHint": "0 verlangt jeden Track; -1 überspringt die Prüfung"
+	"settings.search.toleranceHint": "0 verlangt jeden Track; -1 überspringt die Prüfung",
+	"settings.search.nameShowsAudio": "Releases überspringen, die die Tonsprache nicht nennen",
+	"settings.search.nameShowsAudioHint": "Verlangt eine Version eine Tonsprache, werden Releases, die nur MULTI oder DUAL heißen oder keine Sprache haben, vor dem Download übersprungen. Aus: Namen, die die Sprache zeigen, kommen weiter zuerst, und die Datei entscheidet beim Import."
 }

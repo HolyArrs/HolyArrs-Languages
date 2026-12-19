@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Po wyłączeniu ta osoba nigdy tego nie zobaczy.",
 	"settings.users.accessMovies": "Filmy",
 	"settings.users.accessShows": "Seriale",
-	"settings.users.accessMusic": "Muzyka"
+	"settings.users.accessMusic": "Muzyka",
+	"settings.users.ownerServerChoice": "liczy się dla właściciela",
+	"settings.users.ownerServerYours": "{servers} ma jeden profil i nie ma kont do wyboru. To, co odtwarza, już liczy się dla ciebie, więc połączenie nie jest potrzebne.",
+	"settings.users.ownerServerOthers": "{servers} ma jeden profil, a to, co odtwarza, liczy się dla właściciela. Nie można go połączyć z nikim innym."
 }

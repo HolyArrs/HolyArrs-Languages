@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Запрашивать фильмы из моего списка",
 	"accounts.wetrakr.shows": "Запрашивать сериалы из моего списка",
 	"accounts.wetrakr.onSite": "Открыть WeTrakr",
-	"accounts.wetrakr.reading": "Чтение списка WeTrakr"
+	"accounts.wetrakr.reading": "Чтение списка WeTrakr",
+	"accounts.sso.callbackHttp": "Вход не сработает с callback-адресом на http://. Откройте HolyArrs по адресу https:// (например, за обратным прокси) и скопируйте callback-адрес снова."
 }

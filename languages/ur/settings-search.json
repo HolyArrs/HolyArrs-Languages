@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "ریلیز شدہ البمز، ہر ایک کی ایک تلاش",
 	"settings.search.discographies": "پوری ڈسکوگرافیز لیں",
 	"settings.search.tolerance": "البم Release میں کتنے ٹریکس کم ہو سکتے ہیں",
-	"settings.search.toleranceHint": "0 کو ہر ٹریک چاہیے؛ -1 جانچ چھوڑ دیتا ہے"
+	"settings.search.toleranceHint": "0 کو ہر ٹریک چاہیے؛ -1 جانچ چھوڑ دیتا ہے",
+	"settings.search.nameShowsAudio": "وہ ریلیز چھوڑ دیں جن کے نام میں آڈیو زبان نہیں",
+	"settings.search.nameShowsAudioHint": "جب کسی ورژن کو آڈیو زبان چاہیے ہو تو جن ریلیز کے نام میں صرف MULTI یا DUAL ہو، یا کوئی زبان نہ ہو، انہیں ڈاؤن لوڈ سے پہلے چھوڑ دیا جاتا ہے۔ بند: زبان دکھانے والے نام پھر بھی پہلے آتے ہیں، اور امپورٹ پر فائل فیصلہ کرتی ہے۔"
 }

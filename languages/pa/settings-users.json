@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "ਬੰਦ ਹੋਣ 'ਤੇ, ਇਹ ਵਿਅਕਤੀ ਇਸਨੂੰ ਕਦੇ ਨਹੀਂ ਵੇਖਦਾ।",
 	"settings.users.accessMovies": "ਫ਼ਿਲਮਾਂ",
 	"settings.users.accessShows": "TV ਸ਼ੋਅ",
-	"settings.users.accessMusic": "ਸੰਗੀਤ"
+	"settings.users.accessMusic": "ਸੰਗੀਤ",
+	"settings.users.ownerServerChoice": "ਮਾਲਕ ਲਈ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ",
+	"settings.users.ownerServerYours": "{servers} ਵਿੱਚ ਇੱਕ ਹੀ ਪ੍ਰੋਫ਼ਾਈਲ ਹੈ ਅਤੇ ਚੁਣਨ ਲਈ ਕੋਈ ਖਾਤਾ ਨਹੀਂ। ਜੋ ਇਹ ਚਲਾਉਂਦਾ ਹੈ ਉਹ ਪਹਿਲਾਂ ਹੀ ਤੁਹਾਡੇ ਲਈ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ, ਇਸ ਲਈ ਲਿੰਕ ਦੀ ਲੋੜ ਨਹੀਂ।",
+	"settings.users.ownerServerOthers": "{servers} ਵਿੱਚ ਇੱਕ ਹੀ ਪ੍ਰੋਫ਼ਾਈਲ ਹੈ, ਅਤੇ ਜੋ ਇਹ ਚਲਾਉਂਦਾ ਹੈ ਉਹ ਮਾਲਕ ਲਈ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ। ਇਸਨੂੰ ਕਿਸੇ ਹੋਰ ਨਾਲ ਲਿੰਕ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।"
 }

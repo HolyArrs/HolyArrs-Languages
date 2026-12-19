@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Kërko filma nga lista ime",
 	"accounts.wetrakr.shows": "Kërko seriale nga lista ime",
 	"accounts.wetrakr.onSite": "Hap WeTrakr",
-	"accounts.wetrakr.reading": "Po lexohet lista WeTrakr"
+	"accounts.wetrakr.reading": "Po lexohet lista WeTrakr",
+	"accounts.sso.callbackHttp": "Hyrja nuk do të funksionojë me një callback http://. Hape HolyArrs në adresën e tij https:// (për shembull pas një reverse proxy), pastaj kopjo përsëri callback-un."
 }

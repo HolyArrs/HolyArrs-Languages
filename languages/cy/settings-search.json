@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Albymau a ryddhawyd, un chwiliad yr un",
 	"settings.search.discographies": "Cymryd disgograffïau cyfan",
 	"settings.search.tolerance": "Traciau y caiff Release albwm fod hebddynt",
-	"settings.search.toleranceHint": "Mae 0 angen pob trac; mae -1 yn hepgor y gwiriad"
+	"settings.search.toleranceHint": "Mae 0 angen pob trac; mae -1 yn hepgor y gwiriad",
+	"settings.search.nameShowsAudio": "Hepgor Rhyddhadau nad ydynt yn enwi iaith y sain",
+	"settings.search.nameShowsAudioHint": "Pan fo Fersiwn angen iaith sain, caiff Rhyddhadau sydd ond wedi'u henwi'n MULTI neu DUAL, neu heb iaith, eu hepgor cyn lawrlwytho. I ffwrdd: mae enwau sy'n dangos yr iaith yn dal i ddod gyntaf, a'r ffeil sy'n penderfynu wrth fewnforio."
 }

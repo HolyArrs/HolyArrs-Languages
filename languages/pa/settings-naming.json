@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "ਬੰਦ",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby ਅਤੇ Kodi (NFO)",
-	"settings.naming.idFilesBoth": "ਦੋਵੇਂ"
+	"settings.naming.idFilesBoth": "ਦੋਵੇਂ",
+	"settings.naming.deletedTracks": "ਮਿਟਾਏ ਟ੍ਰੈਕ"
 }

@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "Isključeno",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby i Kodi (NFO)",
-	"settings.naming.idFilesBoth": "Oboje"
+	"settings.naming.idFilesBoth": "Oboje",
+	"settings.naming.deletedTracks": "Obrisani zapisi"
 }

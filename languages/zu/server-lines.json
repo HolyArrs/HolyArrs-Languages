@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "Ayikwazanga ukumisa i-torrent endala ku-{name}: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "I-torrent endala imisiwe ngemva kokuqinisekisa ukuyishintsha ku-{name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "le torrent yangaphambilini isamisiwe ku-qBittorrent. Iqhubeke lapho bese uzama futhi, noma ukhethe Ukukhishwa okunye",
-	"server.downloads.the-decision-for-this-has-changed": "isinqumo sale {noun} sishintshile"
+	"server.downloads.the-decision-for-this-has-changed": "isinqumo sale {noun} sishintshile",
+	"server.accounts.the-callback-address-must-be-an": "i-address ye-callback kumele ibe i-address ye-https://; vula i-HolyArrs nge-https://"
 }

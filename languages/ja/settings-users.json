@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "オフにすると、この人には表示されません。",
 	"settings.users.accessMovies": "映画",
 	"settings.users.accessShows": "テレビ番組",
-	"settings.users.accessMusic": "音楽"
+	"settings.users.accessMusic": "音楽",
+	"settings.users.ownerServerChoice": "オーナーとして数えられます",
+	"settings.users.ownerServerYours": "{servers} にはプロフィールが 1 つだけで、選べるアカウントはありません。再生した内容はすでにあなたとして数えられるので、リンクは不要です。",
+	"settings.users.ownerServerOthers": "{servers} にはプロフィールが 1 つだけで、再生した内容はオーナーとして数えられます。ほかの人にはリンクできません。"
 }

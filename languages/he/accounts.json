@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "בקשת סרטים מרשימת הצפייה שלי",
 	"accounts.wetrakr.shows": "בקשת סדרות מרשימת הצפייה שלי",
 	"accounts.wetrakr.onSite": "פתיחת WeTrakr",
-	"accounts.wetrakr.reading": "קורא את רשימת הצפייה ב־WeTrakr"
+	"accounts.wetrakr.reading": "קורא את רשימת הצפייה ב־WeTrakr",
+	"accounts.sso.callbackHttp": "הכניסה לא תעבוד עם callback בכתובת http://. פתחו את HolyArrs בכתובת https:// שלו (למשל מאחורי reverse proxy) והעתיקו שוב את ה-callback."
 }

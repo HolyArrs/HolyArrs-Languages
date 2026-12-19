@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "כשזה כבוי, האדם הזה לעולם לא רואה את זה.",
 	"settings.users.accessMovies": "סרטים",
 	"settings.users.accessShows": "סדרות",
-	"settings.users.accessMusic": "מוזיקה"
+	"settings.users.accessMusic": "מוזיקה",
+	"settings.users.ownerServerChoice": "נספר עבור הבעלים",
+	"settings.users.ownerServerYours": "ל-{servers} יש פרופיל אחד ואין חשבונות לבחירה. מה שהוא מנגן כבר נספר עבורכם, ולכן אין צורך בקישור.",
+	"settings.users.ownerServerOthers": "ל-{servers} יש פרופיל אחד, ומה שהוא מנגן נספר עבור הבעלים. אי אפשר לקשר אותו לאף אחד אחר."
 }

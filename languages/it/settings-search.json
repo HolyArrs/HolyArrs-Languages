@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Album usciti, una ricerca ciascuno",
 	"settings.search.discographies": "Prendi intere discografie",
 	"settings.search.tolerance": "Tracce che una release di un album può non avere",
-	"settings.search.toleranceHint": "0 richiede ogni traccia; -1 salta il controllo"
+	"settings.search.toleranceHint": "0 richiede ogni traccia; -1 salta il controllo",
+	"settings.search.nameShowsAudio": "Salta le Release che non indicano la lingua audio",
+	"settings.search.nameShowsAudioHint": "Quando una Versione richiede una lingua audio, le Release che portano solo MULTI o DUAL, o nessuna lingua, vengono saltate prima del download. Disattivato: i nomi che mostrano la lingua vanno comunque per primi, e il file decide all'importazione."
 }

@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "وقتی خاموش باشد، این شخص هرگز آن را نمی‌بیند.",
 	"settings.users.accessMovies": "فیلم‌ها",
 	"settings.users.accessShows": "سریال‌ها",
-	"settings.users.accessMusic": "موسیقی"
+	"settings.users.accessMusic": "موسیقی",
+	"settings.users.ownerServerChoice": "برای مالک حساب می‌شود",
+	"settings.users.ownerServerYours": "{servers} یک پروفایل دارد و حسابی برای انتخاب نیست. آنچه پخش می‌کند همین حالا برای شما حساب می‌شود، پس به پیوند نیازی ندارد.",
+	"settings.users.ownerServerOthers": "{servers} یک پروفایل دارد و آنچه پخش می‌کند برای مالک حساب می‌شود. نمی‌شود آن را به کس دیگری پیوند داد."
 }

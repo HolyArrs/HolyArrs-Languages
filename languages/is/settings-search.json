@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Útgefnar plötur, ein leit hver",
 	"settings.search.discographies": "Taka heilar ferilskrár",
 	"settings.search.tolerance": "Lög sem plötuútgáfa má vanta",
-	"settings.search.toleranceHint": "0 krefst allra laga; -1 sleppir athuguninni"
+	"settings.search.toleranceHint": "0 krefst allra laga; -1 sleppir athuguninni",
+	"settings.search.nameShowsAudio": "Sleppa útgáfum sem nefna ekki hljóðmálið",
+	"settings.search.nameShowsAudioHint": "Þegar afbrigði þarf hljóðmál eru útgáfur sem heita aðeins MULTI eða DUAL, eða hafa ekkert mál, látnar bíða fyrir niðurhal. Slökkt: nöfn sem sýna málið koma samt fyrst, og skráin ræður við innflutning."
 }

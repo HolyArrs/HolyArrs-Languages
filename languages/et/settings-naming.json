@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "Väljas",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby ja Kodi (NFO)",
-	"settings.naming.idFilesBoth": "Mõlemad"
+	"settings.naming.idFilesBoth": "Mõlemad",
+	"settings.naming.deletedTracks": "Kustutatud rajad"
 }

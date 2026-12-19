@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Излезли албуми, по едно търсене за всеки",
 	"settings.search.discographies": "Вземане на цели дискографии",
 	"settings.search.tolerance": "Песни, които релийз на албум може да няма",
-	"settings.search.toleranceHint": "0 изисква всяка песен; -1 пропуска проверката"
+	"settings.search.toleranceHint": "0 изисква всяка песен; -1 пропуска проверката",
+	"settings.search.nameShowsAudio": "Пропускане на релийзи, които не посочват езика на звука",
+	"settings.search.nameShowsAudioHint": "Когато Версията изисква език на звука, релийзите, наречени само MULTI или DUAL, или без език, се пропускат преди изтегляне. Изключено: имената, които показват езика, пак са първи, а файлът решава при импорта."
 }

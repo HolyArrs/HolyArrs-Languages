@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Pois päältä tämä henkilö ei näe sitä koskaan.",
 	"settings.users.accessMovies": "Elokuvat",
 	"settings.users.accessShows": "Sarjat",
-	"settings.users.accessMusic": "Musiikki"
+	"settings.users.accessMusic": "Musiikki",
+	"settings.users.ownerServerChoice": "lasketaan omistajalle",
+	"settings.users.ownerServerYours": "{servers} on yksi profiili eikä valittavia tilejä ole. Mitä se toistaa, lasketaan jo sinulle, joten linkkiä ei tarvita.",
+	"settings.users.ownerServerOthers": "{servers} on yksi profiili, ja mitä se toistaa, lasketaan omistajalle. Sitä ei voi linkittää kenellekään muulle."
 }

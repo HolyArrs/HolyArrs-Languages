@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "Imezimwa",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby na Kodi (NFO)",
-	"settings.naming.idFilesBoth": "Zote mbili"
+	"settings.naming.idFilesBoth": "Zote mbili",
+	"settings.naming.deletedTracks": "Nyimbo zilizofutwa"
 }

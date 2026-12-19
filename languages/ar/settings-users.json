@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "عند إيقافه لا يراه هذا الشخص أبدًا.",
 	"settings.users.accessMovies": "الأفلام",
 	"settings.users.accessShows": "المسلسلات",
-	"settings.users.accessMusic": "الموسيقى"
+	"settings.users.accessMusic": "الموسيقى",
+	"settings.users.ownerServerChoice": "يُحتسب للمالك",
+	"settings.users.ownerServerYours": "يملك {servers} ملفًا شخصيًا واحدًا وبلا حسابات للاختيار. ما يشغّله يُحتسب لك أصلًا، فلا يحتاج إلى ربط.",
+	"settings.users.ownerServerOthers": "يملك {servers} ملفًا شخصيًا واحدًا، وما يشغّله يُحتسب للمالك. لا يمكن ربطه بأي شخص آخر."
 }

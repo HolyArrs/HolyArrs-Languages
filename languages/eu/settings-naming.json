@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "Desaktibatuta",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby eta Kodi (NFO)",
-	"settings.naming.idFilesBoth": "Biak"
+	"settings.naming.idFilesBoth": "Biak",
+	"settings.naming.deletedTracks": "Ezabatutako pistak"
 }

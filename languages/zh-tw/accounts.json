@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "從我的待看清單請求電影",
 	"accounts.wetrakr.shows": "從我的待看清單請求影集",
 	"accounts.wetrakr.onSite": "開啟 WeTrakr",
-	"accounts.wetrakr.reading": "正在讀取 WeTrakr 待看清單"
+	"accounts.wetrakr.reading": "正在讀取 WeTrakr 待看清單",
+	"accounts.sso.callbackHttp": "使用 http:// 回呼位址無法登入。請透過 https:// 位址開啟 HolyArrs（例如放在反向代理後面），然後重新複製回呼位址。"
 }

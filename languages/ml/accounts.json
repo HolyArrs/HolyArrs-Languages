@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "എന്റെ വാച്ച്‌ലിസ്റ്റിൽ നിന്ന് സിനിമകൾ അഭ്യർത്ഥിക്കുക",
 	"accounts.wetrakr.shows": "എന്റെ വാച്ച്‌ലിസ്റ്റിൽ നിന്ന് ടിവി ഷോകൾ അഭ്യർത്ഥിക്കുക",
 	"accounts.wetrakr.onSite": "WeTrakr തുറക്കുക",
-	"accounts.wetrakr.reading": "WeTrakr വാച്ച്‌ലിസ്റ്റ് വായിക്കുന്നു"
+	"accounts.wetrakr.reading": "WeTrakr വാച്ച്‌ലിസ്റ്റ് വായിക്കുന്നു",
+	"accounts.sso.callbackHttp": "http:// കോൾബാക്ക് ഉപയോഗിച്ച് സൈൻ-ഇൻ പ്രവർത്തിക്കില്ല. HolyArrs അതിന്റെ https:// വിലാസത്തിൽ (ഉദാഹരണത്തിന് റിവേഴ്സ് പ്രോക്സിക്ക് പിന്നിൽ) തുറന്ന് കോൾബാക്ക് വീണ്ടും കോപ്പി ചെയ്യുക."
 }

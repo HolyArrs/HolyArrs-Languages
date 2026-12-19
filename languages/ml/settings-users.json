@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "ഓഫ് ആണെങ്കിൽ ഈ വ്യക്തി ഇത് ഒരിക്കലും കാണില്ല.",
 	"settings.users.accessMovies": "സിനിമകൾ",
 	"settings.users.accessShows": "ടിവി ഷോകൾ",
-	"settings.users.accessMusic": "സംഗീതം"
+	"settings.users.accessMusic": "സംഗീതം",
+	"settings.users.ownerServerChoice": "ഉടമയ്ക്ക് കണക്കാകും",
+	"settings.users.ownerServerYours": "{servers}-ൽ ഒരു പ്രൊഫൈൽ മാത്രമേയുള്ളൂ, തിരഞ്ഞെടുക്കാൻ അക്കൗണ്ടുകളില്ല. അത് പ്ലേ ചെയ്യുന്നത് ഇതിനകം നിങ്ങൾക്ക് കണക്കാകുന്നു, അതിനാൽ ലിങ്ക് വേണ്ട.",
+	"settings.users.ownerServerOthers": "{servers}-ൽ ഒരു പ്രൊഫൈൽ മാത്രമേയുള്ളൂ, അത് പ്ലേ ചെയ്യുന്നത് ഉടമയ്ക്ക് കണക്കാകും. മറ്റാരുമായും ഇത് ലിങ്ക് ചെയ്യാൻ കഴിയില്ല."
 }

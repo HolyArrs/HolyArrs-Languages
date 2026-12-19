@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "ഇറങ്ങിയ ആൽബങ്ങൾ, ഓരോന്നിനും ഒരു തിരയൽ",
 	"settings.search.discographies": "മുഴുവൻ ഡിസ്കോഗ്രഫികളും എടുക്കുക",
 	"settings.search.tolerance": "ആൽബം റിലീസിൽ കുറയാവുന്ന ട്രാക്കുകൾ",
-	"settings.search.toleranceHint": "0 എങ്കിൽ എല്ലാ ട്രാക്കും വേണം; -1 പരിശോധന ഒഴിവാക്കും"
+	"settings.search.toleranceHint": "0 എങ്കിൽ എല്ലാ ട്രാക്കും വേണം; -1 പരിശോധന ഒഴിവാക്കും",
+	"settings.search.nameShowsAudio": "ഓഡിയോ ഭാഷ പറയാത്ത റിലീസുകൾ ഒഴിവാക്കുക",
+	"settings.search.nameShowsAudioHint": "പതിപ്പിന് ഓഡിയോ ഭാഷ വേണമെങ്കിൽ, MULTI അല്ലെങ്കിൽ DUAL മാത്രം പേരിലുള്ളതോ ഭാഷയില്ലാത്തതോ ആയ റിലീസുകൾ ഡൗൺലോഡിന് മുമ്പ് ഒഴിവാക്കും. ഓഫ്: ഭാഷ കാണിക്കുന്ന പേരുകൾ ആദ്യം വരും, ഇറക്കുമതിയിൽ ഫയൽ തീരുമാനിക്കും."
 }

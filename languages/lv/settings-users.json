@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Izslēgtu šī persona to nekad neredz.",
 	"settings.users.accessMovies": "Filmas",
 	"settings.users.accessShows": "Seriāli",
-	"settings.users.accessMusic": "Mūzika"
+	"settings.users.accessMusic": "Mūzika",
+	"settings.users.ownerServerChoice": "skaitās īpašniekam",
+	"settings.users.ownerServerYours": "{servers} ir viens profils un nav kontu, ko izvēlēties. Tas, ko tas atskaņo, jau skaitās jums, tāpēc saite nav vajadzīga.",
+	"settings.users.ownerServerOthers": "{servers} ir viens profils, un tas, ko tas atskaņo, skaitās īpašniekam. To nevar sasaistīt ar nevienu citu."
 }

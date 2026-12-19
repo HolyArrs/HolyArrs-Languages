@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "{name}లో పాత torrentను పాజ్ చేయలేకపోయాం: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "{name}లో దాని స్థానంలో వచ్చేది నిర్ధారణ అయ్యాక పాత torrentను పాజ్ చేశాం",
 	"server.downloads.this-earlier-torrent-is-still-paused": "ఈ ముందటి torrent ఇంకా qBittorrentలో పాజ్‌లోనే ఉంది. అక్కడ దాన్ని కొనసాగించి మళ్లీ ప్రయత్నించండి, లేదా వేరే రిలీజ్ ఎంచుకోండి",
-	"server.downloads.the-decision-for-this-has-changed": "ఈ {noun} విషయంలో నిర్ణయం మారింది"
+	"server.downloads.the-decision-for-this-has-changed": "ఈ {noun} విషయంలో నిర్ణయం మారింది",
+	"server.accounts.the-callback-address-must-be-an": "కాల్‌బ్యాక్ చిరునామా https:// చిరునామా అయి ఉండాలి; HolyArrs ను https:// ద్వారా తెరవండి"
 }

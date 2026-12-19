@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "關閉後，此人永遠看不到。",
 	"settings.users.accessMovies": "電影",
 	"settings.users.accessShows": "影集",
-	"settings.users.accessMusic": "音樂"
+	"settings.users.accessMusic": "音樂",
+	"settings.users.ownerServerChoice": "計入擁有者",
+	"settings.users.ownerServerYours": "{servers} 只有一個設定檔，沒有帳戶可選。它播放的內容已經計入你的帳戶，所以無需關聯。",
+	"settings.users.ownerServerOthers": "{servers} 只有一個設定檔，它播放的內容計入擁有者。無法關聯給其他人。"
 }

@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "リリース済みのアルバムを、1 枚ずつ検索します",
 	"settings.search.discographies": "ディスコグラフィ全体を採用する",
 	"settings.search.tolerance": "アルバムのリリースで欠けていてよい曲数",
-	"settings.search.toleranceHint": "0 は全曲必須、-1 は確認しません"
+	"settings.search.toleranceHint": "0 は全曲必須、-1 は確認しません",
+	"settings.search.nameShowsAudio": "音声言語が書かれていないリリースをスキップ",
+	"settings.search.nameShowsAudioHint": "バージョンに音声言語が必要なとき、MULTI や DUAL とだけ書かれたリリースや言語のないリリースは、ダウンロード前にスキップされます。オフ: 言語が分かる名前は引き続き先に並び、インポート時にファイルで判断します。"
 }

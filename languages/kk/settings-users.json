@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Өшірулі болса, бұл адам оны ешқашан көрмейді.",
 	"settings.users.accessMovies": "Фильмдер",
 	"settings.users.accessShows": "Сериалдар",
-	"settings.users.accessMusic": "Музыка"
+	"settings.users.accessMusic": "Музыка",
+	"settings.users.ownerServerChoice": "иесіне есептеледі",
+	"settings.users.ownerServerYours": "{servers} серверінде бір профиль бар, таңдайтын аккаунт жоқ. Ол ойнатқан нәрсе сізге бұрыннан есептеледі, сондықтан байланыс қажет емес.",
+	"settings.users.ownerServerOthers": "{servers} серверінде бір профиль бар, ал ол ойнатқан нәрсе иесіне есептеледі. Оны басқа ешкіммен байланыстыру мүмкін емес."
 }

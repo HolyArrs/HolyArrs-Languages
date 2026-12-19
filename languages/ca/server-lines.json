@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "No s'ha pogut posar en pausa el torrent antic a {name}: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "El torrent antic s'ha posat en pausa després de confirmar-ne el substitut a {name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "aquest torrent anterior continua en pausa a qBittorrent. Reprèn-lo allà i torna-ho a provar, o tria un altre Llançament",
-	"server.downloads.the-decision-for-this-has-changed": "la decisió per a aquest {noun} ha canviat"
+	"server.downloads.the-decision-for-this-has-changed": "la decisió per a aquest {noun} ha canviat",
+	"server.accounts.the-callback-address-must-be-an": "l'adreça de retorn ha de ser una adreça https://; obre HolyArrs per https://"
 }

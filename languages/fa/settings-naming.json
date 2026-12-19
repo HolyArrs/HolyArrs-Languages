@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "خاموش",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin و Emby و Kodi (NFO)",
-	"settings.naming.idFilesBoth": "هر دو"
+	"settings.naming.idFilesBoth": "هر دو",
+	"settings.naming.deletedTracks": "آهنگ‌های حذف‌شده"
 }

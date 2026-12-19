@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Альбоми, що вийшли, по одному пошуку на кожен",
 	"settings.search.discographies": "Брати цілі дискографії",
 	"settings.search.tolerance": "Скільки треків може бракувати релізу альбому",
-	"settings.search.toleranceHint": "0 — потрібен кожен трек; -1 пропускає перевірку"
+	"settings.search.toleranceHint": "0 — потрібен кожен трек; -1 пропускає перевірку",
+	"settings.search.nameShowsAudio": "Пропускати релізи, у назві яких немає мови аудіо",
+	"settings.search.nameShowsAudioHint": "Якщо для варіанта потрібна мова аудіо, релізи з позначкою лише MULTI або DUAL чи без мови пропускаються до завантаження. Вимкнено: назви з мовою все одно йдуть першими, а мову визначає файл під час імпорту."
 }

@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "{name} で古いトレントを一時停止できませんでした: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "{name} で置き換えを確認したあと、古いトレントを一時停止しました",
 	"server.downloads.this-earlier-torrent-is-still-paused": "この以前のトレントは qBittorrent でまだ一時停止中です。そこで再開してからもう一度試すか、別のリリースを選んでください",
-	"server.downloads.the-decision-for-this-has-changed": "この{noun}の判断が変わりました"
+	"server.downloads.the-decision-for-this-has-changed": "この{noun}の判断が変わりました",
+	"server.accounts.the-callback-address-must-be-an": "コールバックアドレスは https:// アドレスにしてください。HolyArrs を https:// で開いてください"
 }

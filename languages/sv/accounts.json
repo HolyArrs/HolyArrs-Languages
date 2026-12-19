@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Efterfråga filmer från min bevakningslista",
 	"accounts.wetrakr.shows": "Efterfråga tv-serier från min bevakningslista",
 	"accounts.wetrakr.onSite": "Öppna WeTrakr",
-	"accounts.wetrakr.reading": "Läser WeTrakr-bevakningslistan"
+	"accounts.wetrakr.reading": "Läser WeTrakr-bevakningslistan",
+	"accounts.sso.callbackHttp": "Inloggningen fungerar inte med en http://-callback. Öppna HolyArrs på dess https://-adress (till exempel bakom en reverse proxy) och kopiera sedan callbacken igen."
 }

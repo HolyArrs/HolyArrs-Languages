@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "לא ניתן להשהות את הטורנט הישן ב-{name}: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "הטורנט הישן הושהה לאחר אישור התחליף שלו ב-{name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "הטורנט הקודם הזה עדיין מושהה ב-qBittorrent. המשך אותו שם ונסה שוב, או בחר ריליז אחר",
-	"server.downloads.the-decision-for-this-has-changed": "ההחלטה עבור ה{noun} הזה השתנתה"
+	"server.downloads.the-decision-for-this-has-changed": "ההחלטה עבור ה{noun} הזה השתנתה",
+	"server.accounts.the-callback-address-must-be-an": "כתובת ה-callback חייבת להיות כתובת https://; פתחו את HolyArrs ב-https://"
 }

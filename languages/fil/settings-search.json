@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Mga nailabas na album, isang paghahanap bawat isa",
 	"settings.search.discographies": "Kunin ang buong discography",
 	"settings.search.tolerance": "Mga track na puwedeng kulang sa Release ng album",
-	"settings.search.toleranceHint": "Ang 0 ay kailangan ang bawat track; ang -1 ay lalaktawan ang pagsusuri"
+	"settings.search.toleranceHint": "Ang 0 ay kailangan ang bawat track; ang -1 ay lalaktawan ang pagsusuri",
+	"settings.search.nameShowsAudio": "Laktawan ang mga Release na hindi nagsasabi ng audio language",
+	"settings.search.nameShowsAudioHint": "Kapag kailangan ng Bersyon ng audio language, nilalaktawan bago i-download ang mga Release na MULTI o DUAL lang ang nakasaad, o walang language. Naka-off: nauuna pa rin ang mga pangalang may language, at ang file ang magpapasya sa import."
 }

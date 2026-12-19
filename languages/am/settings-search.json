@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "የወጡ አልበሞች፣ ለእያንዳንዱ አንድ ፍለጋ",
 	"settings.search.discographies": "ሙሉ ዲስኮግራፊዎችን ውሰድ",
 	"settings.search.tolerance": "የአልበም Release ሊጎድሉት የሚችሉ ትራኮች",
-	"settings.search.toleranceHint": "0 ሁሉንም ትራኮች ይፈልጋል፤ -1 ፍተሻውን ይዘላል"
+	"settings.search.toleranceHint": "0 ሁሉንም ትራኮች ይፈልጋል፤ -1 ፍተሻውን ይዘላል",
+	"settings.search.nameShowsAudio": "የድምፅ ቋንቋውን የማይሰይሙ ልቀቶችን ዝለል",
+	"settings.search.nameShowsAudioHint": "Version የድምፅ ቋንቋ ሲፈልግ፣ MULTI ወይም DUAL ብቻ የተባሉ ወይም ቋንቋ የሌላቸው ልቀቶች ከማውረድ በፊት ይዘለላሉ። ጠፍቶ ሲሆን፦ ቋንቋውን የሚያሳዩ ስሞች አሁንም መጀመሪያ ይመጣሉ፣ ፋይሉም በማስገባት ጊዜ ይወስናል።"
 }

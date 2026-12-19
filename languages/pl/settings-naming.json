@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "Wyłączone",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby i Kodi (NFO)",
-	"settings.naming.idFilesBoth": "Oba"
+	"settings.naming.idFilesBoth": "Oba",
+	"settings.naming.deletedTracks": "Usunięte utwory"
 }

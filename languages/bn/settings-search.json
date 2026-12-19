@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "রিলিজ হওয়া অ্যালবাম, প্রতিটির জন্য একটি সার্চ",
 	"settings.search.discographies": "পুরো ডিসকোগ্রাফি নিন",
 	"settings.search.tolerance": "একটি অ্যালবাম রিলিজে যত ট্র্যাক কম থাকতে পারে",
-	"settings.search.toleranceHint": "০ দিলে প্রতিটি ট্র্যাক লাগে; -১ দিলে যাচাই বাদ"
+	"settings.search.toleranceHint": "০ দিলে প্রতিটি ট্র্যাক লাগে; -১ দিলে যাচাই বাদ",
+	"settings.search.nameShowsAudio": "যে রিলিজে অডিও ভাষার নাম নেই সেগুলো বাদ দিন",
+	"settings.search.nameShowsAudioHint": "কোনো সংস্করণে অডিও ভাষা লাগলে, শুধু MULTI বা DUAL নামের বা ভাষাহীন রিলিজ ডাউনলোডের আগে বাদ যায়। বন্ধ থাকলে: ভাষা দেখানো নামগুলো আগের মতোই আগে আসে, আর ইমপোর্টের সময় ফাইল ঠিক করে।"
 }

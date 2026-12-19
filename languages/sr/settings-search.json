@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Објављени албуми, једна претрага за сваки",
 	"settings.search.discographies": "Узимај целе дискографије",
 	"settings.search.tolerance": "Нумере које Издању албума смеју да недостају",
-	"settings.search.toleranceHint": "0 захтева сваку нумеру; -1 прескаче проверу"
+	"settings.search.toleranceHint": "0 захтева сваку нумеру; -1 прескаче проверу",
+	"settings.search.nameShowsAudio": "Прескочи издања која не наводе језик звука",
+	"settings.search.nameShowsAudioHint": "Када верзија захтева језик звука, издања названа само MULTI или DUAL, или без језика, прескачу се пре преузимања. Искључено: називи који показују језик и даље иду први, а језик одређује датотека при увозу."
 }

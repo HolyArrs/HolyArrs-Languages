@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "อัลบั้มที่ออกแล้ว ค้นหาอย่างละครั้ง",
 	"settings.search.discographies": "รับผลงานทั้งชุดของศิลปิน",
 	"settings.search.tolerance": "จำนวนแทร็กที่รีลีสอัลบั้มขาดได้",
-	"settings.search.toleranceHint": "0 คือต้องครบทุกแทร็ก -1 คือข้ามการตรวจ"
+	"settings.search.toleranceHint": "0 คือต้องครบทุกแทร็ก -1 คือข้ามการตรวจ",
+	"settings.search.nameShowsAudio": "ข้ามรีลีสที่ไม่ระบุภาษาเสียงในชื่อ",
+	"settings.search.nameShowsAudioHint": "เมื่อเวอร์ชันต้องการภาษาเสียง รีลีสที่ชื่อมีแค่ MULTI หรือ DUAL หรือไม่มีภาษา จะถูกข้ามก่อนดาวน์โหลด ปิด: ชื่อที่ระบุภาษายังมาก่อน และไฟล์เป็นตัวตัดสินตอนนำเข้า"
 }

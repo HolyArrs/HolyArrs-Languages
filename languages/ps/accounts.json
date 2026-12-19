@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "زما د کتلو له لیست څخه فلمونه وغواړه",
 	"accounts.wetrakr.shows": "زما د کتلو له لیست څخه سریالونه وغواړه",
 	"accounts.wetrakr.onSite": "WeTrakr پرانیزه",
-	"accounts.wetrakr.reading": "د WeTrakr د کتلو لیست لوستل کیږي"
+	"accounts.wetrakr.reading": "د WeTrakr د کتلو لیست لوستل کیږي",
+	"accounts.sso.callbackHttp": "د http:// callback سره ننوتل نه کار کوي. HolyArrs د https:// پتې په ترڅ کې پرانیزئ (د بېلګې په توګه د reverse proxy تر شا) او بیا callback کاپي کړئ."
 }

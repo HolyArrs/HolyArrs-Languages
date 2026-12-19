@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Çıkmış albümler, her biri için bir arama",
 	"settings.search.discographies": "Tüm diskografileri al",
 	"settings.search.tolerance": "Bir albüm sürüm adayında eksik olabilecek parça",
-	"settings.search.toleranceHint": "0 her parçayı ister; -1 denetimi atlar"
+	"settings.search.toleranceHint": "0 her parçayı ister; -1 denetimi atlar",
+	"settings.search.nameShowsAudio": "Ses dilini belirtmeyen sürüm adaylarını atla",
+	"settings.search.nameShowsAudioHint": "Bir versiyon ses dili gerektirdiğinde, adı yalnızca MULTI veya DUAL olan ya da dili olmayan sürüm adayları indirmeden önce atlanır. Kapalı: dili gösteren adlar yine önce gelir, dili içe aktarmada dosya belirler."
 }

@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Kikapcsolva ez a személy soha nem látja.",
 	"settings.users.accessMovies": "Filmek",
 	"settings.users.accessShows": "Sorozatok",
-	"settings.users.accessMusic": "Zene"
+	"settings.users.accessMusic": "Zene",
+	"settings.users.ownerServerChoice": "a tulajdonosnak számít",
+	"settings.users.ownerServerYours": "A(z) {servers} egy profillal rendelkezik, és nincs kiválasztható fiók. Amit lejátszik, már most nektek számít, ezért nem kell kapcsolat.",
+	"settings.users.ownerServerOthers": "A(z) {servers} egy profillal rendelkezik, és amit lejátszik, az a tulajdonosnak számít. Nem köthető senki máshoz."
 }

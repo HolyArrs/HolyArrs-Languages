@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "విడుదలైన ఆల్బమ్‌లు, ఒక్కోదానికి ఒక శోధన",
 	"settings.search.discographies": "పూర్తి డిస్కోగ్రఫీలు తీసుకోండి",
 	"settings.search.tolerance": "ఆల్బమ్ రిలీజ్‌లో లేకపోవచ్చిన ట్రాక్‌లు",
-	"settings.search.toleranceHint": "0 అయితే ప్రతి ట్రాక్ అవసరం; -1 తనిఖీ దాటవేస్తుంది"
+	"settings.search.toleranceHint": "0 అయితే ప్రతి ట్రాక్ అవసరం; -1 తనిఖీ దాటవేస్తుంది",
+	"settings.search.nameShowsAudio": "ఆడియో భాష పేరులో లేని రిలీజ్‌లను దాటవేయి",
+	"settings.search.nameShowsAudioHint": "ఒక వెర్షన్‌కు ఆడియో భాష కావాలంటే, పేరు MULTI లేదా DUAL మాత్రమే ఉన్న లేదా భాష లేని రిలీజ్‌లు డౌన్‌లోడ్‌కు ముందే దాటవేయబడతాయి. ఆఫ్: భాష చూపే పేర్లు ఇంకా ముందుగా వస్తాయి, ఇంపోర్ట్‌లో ఫైలే నిర్ణయిస్తుంది."
 }

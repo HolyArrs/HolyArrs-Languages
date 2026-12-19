@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "تعذّر إيقاف التورنت القديم مؤقتًا في {name}: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "تم إيقاف التورنت القديم مؤقتًا بعد تأكيد بديله في {name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "هذا التورنت السابق لا يزال موقوفًا مؤقتًا في qBittorrent. استأنفه هناك وحاول مرة أخرى، أو اختر إصدارًا آخر",
-	"server.downloads.the-decision-for-this-has-changed": "تغيّر القرار الخاص بهذا الـ {noun}"
+	"server.downloads.the-decision-for-this-has-changed": "تغيّر القرار الخاص بهذا الـ {noun}",
+	"server.accounts.the-callback-address-must-be-an": "يجب أن يكون عنوان رد الاتصال عنوان https://؛ افتح HolyArrs عبر https://"
 }

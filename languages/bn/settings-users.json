@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "বন্ধ থাকলে এই ব্যক্তি এটি কখনও দেখেন না।",
 	"settings.users.accessMovies": "সিনেমা",
 	"settings.users.accessShows": "টিভি শো",
-	"settings.users.accessMusic": "সংগীত"
+	"settings.users.accessMusic": "সংগীত",
+	"settings.users.ownerServerChoice": "ওনারের জন্য গণ্য হয়",
+	"settings.users.ownerServerYours": "{servers}-এ একটি প্রোফাইল আছে, বেছে নেওয়ার মতো কোনো অ্যাকাউন্ট নেই। এটি যা চালায় তা আগে থেকেই আপনার জন্য গণ্য হয়, তাই লিংক লাগে না।",
+	"settings.users.ownerServerOthers": "{servers}-এ একটি প্রোফাইল আছে, আর এটি যা চালায় তা ওনারের জন্য গণ্য হয়। এটি অন্য কারও সঙ্গে লিংক করা যায় না।"
 }

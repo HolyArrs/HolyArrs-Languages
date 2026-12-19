@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Ama-albhamu asekhishiwe, usesho olulodwa ngalinye",
 	"settings.search.discographies": "Thatha wonke ama-discography",
 	"settings.search.tolerance": "Amathrekhi Okukhishiwe kwe-albhamu okungase kungabi nawo",
-	"settings.search.toleranceHint": "0 idinga wonke amathrekhi; -1 yeqa ukuhlola"
+	"settings.search.toleranceHint": "0 idinga wonke amathrekhi; -1 yeqa ukuhlola",
+	"settings.search.nameShowsAudio": "Yeqa okukhishiwe okungaqondisi ulimi lomsindo",
+	"settings.search.nameShowsAudioHint": "Uma inguqulo idinga ulimi lomsindo, okukhishiwe okuqanjwe kuphela ngokuthi MULTI noma DUAL, noma okungenalo ulimi, kuyeqiwa ngaphambi kokulanda. Kuvaliwe: amagama abonisa ulimi asafika kuqala, futhi ifayela linquma lapho kungeniswa."
 }

@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Гарсан цомог, тус бүрд нэг хайлт",
 	"settings.search.discographies": "Бүтэн дискографи авах",
 	"settings.search.tolerance": "Цомгийн гаргалтад дутаж болох дууны тоо",
-	"settings.search.toleranceHint": "0 бол бүх дуу хэрэгтэй; -1 бол шалгахгүй"
+	"settings.search.toleranceHint": "0 бол бүх дуу хэрэгтэй; -1 бол шалгахгүй",
+	"settings.search.nameShowsAudio": "Дууны хэлийг нэрлээгүй гаргалтуудыг алгасах",
+	"settings.search.nameShowsAudioHint": "Хувилбарт дууны хэл шаардлагатай үед зөвхөн MULTI эсвэл DUAL гэж нэрлэсэн, эсвэл хэлгүй гаргалтуудыг татахын өмнө алгасна. Унтраалттай: хэлийг нь харуулсан нэрс урьдын адил түрүүлнэ, импортод файл өөрөө шийднэ."
 }

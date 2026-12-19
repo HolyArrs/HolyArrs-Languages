@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "Vana torrenti ei õnnestunud peatada rakenduses {name}: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "Vana torrent peatati pärast selle asendaja kinnitamist rakenduses {name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "see varasem torrent on qBittorrentis endiselt peatatud. Jätka seal ja proovi uuesti või vali mõni muu väljalase",
-	"server.downloads.the-decision-for-this-has-changed": "otsus selle ({noun}) kohta on muutunud"
+	"server.downloads.the-decision-for-this-has-changed": "otsus selle ({noun}) kohta on muutunud",
+	"server.accounts.the-callback-address-must-be-an": "tagasikutsumise aadress peab olema https:// aadress; ava HolyArrs https:// kaudu"
 }

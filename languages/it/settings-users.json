@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Se disattivato, questa persona non lo vede mai.",
 	"settings.users.accessMovies": "Film",
 	"settings.users.accessShows": "Serie TV",
-	"settings.users.accessMusic": "Musica"
+	"settings.users.accessMusic": "Musica",
+	"settings.users.ownerServerChoice": "conta per il proprietario",
+	"settings.users.ownerServerYours": "{servers} ha un solo profilo e nessun account da scegliere. Ciò che riproduce conta già per te, quindi non serve alcun collegamento.",
+	"settings.users.ownerServerOthers": "{servers} ha un solo profilo, e ciò che riproduce conta per il proprietario. Non può essere collegato a nessun altro."
 }
