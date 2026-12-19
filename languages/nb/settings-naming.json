@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "Av",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby og Kodi (NFO)",
-	"settings.naming.idFilesBoth": "Begge"
+	"settings.naming.idFilesBoth": "Begge",
+	"settings.naming.deletedTracks": "Slettede spor"
 }

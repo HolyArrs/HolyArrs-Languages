@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "ウォッチリストの映画をリクエスト",
 	"accounts.wetrakr.shows": "ウォッチリストの TV 番組をリクエスト",
 	"accounts.wetrakr.onSite": "WeTrakr を開く",
-	"accounts.wetrakr.reading": "WeTrakr ウォッチリストを読み込み中"
+	"accounts.wetrakr.reading": "WeTrakr ウォッチリストを読み込み中",
+	"accounts.sso.callbackHttp": "http:// のコールバックではサインインできません。HolyArrs を https:// のアドレスで開き(例: リバースプロキシ経由)、コールバックをもう一度コピーしてください。"
 }

@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Když je vypnuto, tento člověk to nikdy neuvidí.",
 	"settings.users.accessMovies": "Filmy",
 	"settings.users.accessShows": "Seriály",
-	"settings.users.accessMusic": "Hudba"
+	"settings.users.accessMusic": "Hudba",
+	"settings.users.ownerServerChoice": "počítá se pro vlastníka",
+	"settings.users.ownerServerYours": "{servers} má jeden profil a žádné účty k výběru. Co přehrává, se už počítá vám, takže propojení není potřeba.",
+	"settings.users.ownerServerOthers": "{servers} má jeden profil a to, co přehrává, se počítá vlastníkovi. Nelze ho propojit s nikým jiným."
 }

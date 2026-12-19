@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Kapag naka-off, hindi ito kailanman makikita ng taong ito.",
 	"settings.users.accessMovies": "Mga pelikula",
 	"settings.users.accessShows": "Mga TV show",
-	"settings.users.accessMusic": "Musika"
+	"settings.users.accessMusic": "Musika",
+	"settings.users.ownerServerChoice": "binibilang para sa owner",
+	"settings.users.ownerServerYours": "May isang profile ang {servers} at walang account na mapipili. Binibilang na para sa iyo ang pinapanood dito, kaya hindi na kailangan ng link.",
+	"settings.users.ownerServerOthers": "May isang profile ang {servers}, at ang pinapanood dito ay binibilang para sa owner. Hindi ito maaaring i-link sa iba."
 }

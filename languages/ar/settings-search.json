@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "الألبومات الصادرة، بحث واحد لكل ألبوم",
 	"settings.search.discographies": "خذ الأعمال الكاملة للفنان",
 	"settings.search.tolerance": "مقاطع يجوز أن ينقصها إصدار الألبوم",
-	"settings.search.toleranceHint": "القيمة 0 تتطلب كل المقاطع؛ و-1 تتخطى الفحص"
+	"settings.search.toleranceHint": "القيمة 0 تتطلب كل المقاطع؛ و-1 تتخطى الفحص",
+	"settings.search.nameShowsAudio": "تخطي الإصدارات التي لا تذكر لغة الصوت",
+	"settings.search.nameShowsAudioHint": "عندما تتطلب النسخة لغة صوت، تُتخطى قبل التنزيل الإصدارات التي اسمها MULTI أو DUAL فقط أو التي بلا لغة. إيقاف: تبقى الأسماء التي تُظهر اللغة في المقدمة، ويقرر الملف عند الاستيراد."
 }

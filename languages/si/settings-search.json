@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "නිකුත් වූ ඇල්බම, එකකට එක් සෙවීමක්",
 	"settings.search.discographies": "සම්පූර්ණ discography ගන්න",
 	"settings.search.tolerance": "ඇල්බම Release එකක නොමැති විය හැකි ට්‍රැක්",
-	"settings.search.toleranceHint": "0 නම් සෑම ට්‍රැක් එකක්ම අවශ්‍යයි; -1 පරීක්ෂාව මඟ හරියි"
+	"settings.search.toleranceHint": "0 නම් සෑම ට්‍රැක් එකක්ම අවශ්‍යයි; -1 පරීක්ෂාව මඟ හරියි",
+	"settings.search.nameShowsAudio": "ශ්‍රව්‍ය භාෂාව නම නොකරන Release මඟ හරින්න",
+	"settings.search.nameShowsAudioHint": "Version එකකට ශ්‍රව්‍ය භාෂාවක් අවශ්‍ය විට, නමේ MULTI හෝ DUAL පමණක් ඇති හෝ භාෂාවක් නැති Release බාගැනීමට පෙර මඟ හරිනු ලැබේ. ක්‍රියාවිරහිතයි: භාෂාව පෙන්වන නම් තවමත් මුලින් එයි, ආනයනයේදී තීරණය කරන්නේ ගොනුවයි."
 }

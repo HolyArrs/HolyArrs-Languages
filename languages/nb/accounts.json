@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Be om filmer fra ønskelisten min",
 	"accounts.wetrakr.shows": "Be om TV-serier fra ønskelisten min",
 	"accounts.wetrakr.onSite": "Åpne WeTrakr",
-	"accounts.wetrakr.reading": "Leser WeTrakr-ønskelisten"
+	"accounts.wetrakr.reading": "Leser WeTrakr-ønskelisten",
+	"accounts.sso.callbackHttp": "Innlogging fungerer ikke med en http://-callback. Åpne HolyArrs på https://-adressen (for eksempel bak en reverse proxy), og kopier callbacken på nytt."
 }

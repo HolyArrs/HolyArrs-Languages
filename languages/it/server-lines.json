@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "Impossibile mettere in pausa il vecchio torrent in {name}: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "Vecchio torrent messo in pausa dopo la conferma del sostituto in {name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "questo torrent precedente è ancora in pausa in qBittorrent. Riprendilo lì e riprova, oppure scegli un'altra release",
-	"server.downloads.the-decision-for-this-has-changed": "la decisione per questo {noun} è cambiata"
+	"server.downloads.the-decision-for-this-has-changed": "la decisione per questo {noun} è cambiata",
+	"server.accounts.the-callback-address-must-be-an": "l'indirizzo di callback deve essere un indirizzo https://; apri HolyArrs tramite https://"
 }

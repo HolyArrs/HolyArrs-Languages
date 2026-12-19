@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "Անջատված",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby և Kodi (NFO)",
-	"settings.naming.idFilesBoth": "Երկուսն էլ"
+	"settings.naming.idFilesBoth": "Երկուսն էլ",
+	"settings.naming.deletedTracks": "Ջնջված թրեքեր"
 }

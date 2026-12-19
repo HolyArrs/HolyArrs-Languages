@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Eskatu filmak nire ikusteko zerrendatik",
 	"accounts.wetrakr.shows": "Eskatu telesailak nire ikusteko zerrendatik",
 	"accounts.wetrakr.onSite": "Ireki WeTrakr",
-	"accounts.wetrakr.reading": "WeTrakr ikusteko zerrenda irakurtzen"
+	"accounts.wetrakr.reading": "WeTrakr ikusteko zerrenda irakurtzen",
+	"accounts.sso.callbackHttp": "Saio-hasierak ez du funtzionatuko http:// itzulera-helbide batekin. Ireki HolyArrs bere https:// helbidean (adibidez, alderantzizko proxy baten atzean), eta kopiatu berriro itzulera-helbidea."
 }

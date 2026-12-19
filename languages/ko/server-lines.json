@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "{name}에서 이전 토렌트를 일시 중지하지 못했습니다: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "{name}에서 대체 토렌트를 확인한 뒤 이전 토렌트를 일시 중지했습니다",
 	"server.downloads.this-earlier-torrent-is-still-paused": "이전 토렌트가 qBittorrent에서 아직 일시 중지되어 있습니다. 그곳에서 다시 시작한 뒤 다시 시도하거나 다른 릴리스를 선택하세요",
-	"server.downloads.the-decision-for-this-has-changed": "이 {noun}에 대한 결정이 바뀌었습니다"
+	"server.downloads.the-decision-for-this-has-changed": "이 {noun}에 대한 결정이 바뀌었습니다",
+	"server.accounts.the-callback-address-must-be-an": "콜백 주소는 https:// 주소여야 합니다. HolyArrs를 https://로 여세요"
 }

@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Soovi filme minu vaatamisnimekirjast",
 	"accounts.wetrakr.shows": "Soovi sarju minu vaatamisnimekirjast",
 	"accounts.wetrakr.onSite": "Ava WeTrakr",
-	"accounts.wetrakr.reading": "WeTrakri vaatamisnimekirja lugemine"
+	"accounts.wetrakr.reading": "WeTrakri vaatamisnimekirja lugemine",
+	"accounts.sso.callbackHttp": "Sisselogimine ei tööta http:// tagasikutsumise aadressiga. Ava HolyArrs selle https:// aadressil (näiteks reverse proxy taga) ja kopeeri tagasikutsumise aadress uuesti."
 }

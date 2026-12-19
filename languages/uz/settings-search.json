@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Chiqqan albomlar, har biriga bitta qidiruv",
 	"settings.search.discographies": "Butun diskografiyalarni olish",
 	"settings.search.tolerance": "Albom Relizida yetishmasligi mumkin bo'lgan treklar",
-	"settings.search.toleranceHint": "0 har bir trekni talab qiladi; -1 tekshiruvni o'tkazib yuboradi"
+	"settings.search.toleranceHint": "0 har bir trekni talab qiladi; -1 tekshiruvni o'tkazib yuboradi",
+	"settings.search.nameShowsAudio": "Nomida audio tili ko‘rsatilmagan relizlarni o‘tkazib yubor",
+	"settings.search.nameShowsAudioHint": "Versiya uchun audio tili kerak bo‘lsa, nomida faqat MULTI yoki DUAL bo‘lgan yoki tili yo‘q relizlar yuklashdan oldin o‘tkazib yuboriladi. O‘chiq: tilni ko‘rsatadigan nomlar baribir birinchi turadi, tilni importda fayl hal qiladi."
 }

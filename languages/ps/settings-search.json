@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "خپاره شوي البومونه، هر یو یوه لټون",
 	"settings.search.discographies": "بشپړې ډیسکوګرافۍ واخله",
 	"settings.search.tolerance": "هغه ټریکونه چې د البوم Release ښايي ونه لري",
-	"settings.search.toleranceHint": "0 هر ټریک غواړي؛ -1 کتنه پرېږدي"
+	"settings.search.toleranceHint": "0 هر ټریک غواړي؛ -1 کتنه پرېږدي",
+	"settings.search.nameShowsAudio": "هغه ریلیزونه پرېږده چې د غږ ژبه نه ښيي",
+	"settings.search.nameShowsAudioHint": "کله چې نسخه د غږ ژبه غواړي، هغه ریلیزونه چې یوازې MULTI یا DUAL نومېږي، یا ژبه نه لري، له ډاونلوډ مخکې پرېښودل کېږي. بند: هغه نومونه چې ژبه ښيي بیا هم لومړي راځي، او د واردولو پر مهال فایل پریکړه کوي."
 }

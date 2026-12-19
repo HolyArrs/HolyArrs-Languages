@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Julkaistut albumit, yksi haku kullekin",
 	"settings.search.discographies": "Ota kokonaiset diskografiat",
 	"settings.search.tolerance": "Raidat, jotka albumijulkaisusta saa puuttua",
-	"settings.search.toleranceHint": "0 vaatii jokaisen raidan; -1 ohittaa tarkistuksen"
+	"settings.search.toleranceHint": "0 vaatii jokaisen raidan; -1 ohittaa tarkistuksen",
+	"settings.search.nameShowsAudio": "Ohita julkaisut, jotka eivät nimeä äänen kieltä",
+	"settings.search.nameShowsAudioHint": "Kun Versio vaatii äänen kielen, julkaisut, joiden nimi on vain MULTI tai DUAL tai joissa ei ole kieltä, ohitetaan ennen latausta. Pois: nimet, jotka näyttävät kielen, tulevat silti ensin, ja tiedosto ratkaisee tuonnissa."
 }

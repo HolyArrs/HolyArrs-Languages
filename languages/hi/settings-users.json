@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "बंद होने पर यह व्यक्ति इसे कभी नहीं देखता।",
 	"settings.users.accessMovies": "फ़िल्में",
 	"settings.users.accessShows": "टीवी शो",
-	"settings.users.accessMusic": "संगीत"
+	"settings.users.accessMusic": "संगीत",
+	"settings.users.ownerServerChoice": "ओनर के लिए गिना जाता है",
+	"settings.users.ownerServerYours": "{servers} में एक प्रोफ़ाइल है और चुनने के लिए कोई खाता नहीं। जो वह चलाता है वह पहले से आपके लिए गिना जाता है, इसलिए लिंक की ज़रूरत नहीं।",
+	"settings.users.ownerServerOthers": "{servers} में एक प्रोफ़ाइल है, और जो वह चलाता है वह ओनर के लिए गिना जाता है। इसे किसी और से लिंक नहीं किया जा सकता।"
 }

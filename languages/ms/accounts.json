@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Minta filem daripada senarai tontonan saya",
 	"accounts.wetrakr.shows": "Minta rancangan TV daripada senarai tontonan saya",
 	"accounts.wetrakr.onSite": "Buka WeTrakr",
-	"accounts.wetrakr.reading": "Membaca senarai tontonan WeTrakr"
+	"accounts.wetrakr.reading": "Membaca senarai tontonan WeTrakr",
+	"accounts.sso.callbackHttp": "Log masuk tidak akan berfungsi dengan callback http://. Buka HolyArrs pada alamat https:// (contohnya di belakang proksi terbalik), kemudian salin semula callback."
 }

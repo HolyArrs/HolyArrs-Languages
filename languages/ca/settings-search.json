@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Àlbums publicats, una cerca per cadascun",
 	"settings.search.discographies": "Accepta discografies senceres",
 	"settings.search.tolerance": "Pistes que pot faltar a un Llançament d'àlbum",
-	"settings.search.toleranceHint": "0 exigeix totes les pistes; -1 omet la comprovació"
+	"settings.search.toleranceHint": "0 exigeix totes les pistes; -1 omet la comprovació",
+	"settings.search.nameShowsAudio": "Omet els llançaments que no indiquen l'idioma de l'àudio",
+	"settings.search.nameShowsAudioHint": "Quan una Versió necessita un idioma d'àudio, els llançaments que només es diuen MULTI o DUAL, o sense idioma, s'ometen abans de baixar. Desactivat: els noms que mostren l'idioma segueixen anant primer, i el fitxer decideix en importar."
 }

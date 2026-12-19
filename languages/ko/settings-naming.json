@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "끔",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby, Kodi (NFO)",
-	"settings.naming.idFilesBoth": "둘 다"
+	"settings.naming.idFilesBoth": "둘 다",
+	"settings.naming.deletedTracks": "삭제한 트랙"
 }

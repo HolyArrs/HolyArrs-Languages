@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "Izslēgts",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby un Kodi (NFO)",
-	"settings.naming.idFilesBoth": "Abi"
+	"settings.naming.idFilesBoth": "Abi",
+	"settings.naming.deletedTracks": "Dzēstie celiņi"
 }

@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Шыққан альбомдар, әрқайсысына бір іздеу",
 	"settings.search.discographies": "Толық дискографияларды алу",
 	"settings.search.tolerance": "Альбом Release-інде жетіспеуі мүмкін тректер",
-	"settings.search.toleranceHint": "0 — әр трек керек; -1 — тексеруді өткізіп жібереді"
+	"settings.search.toleranceHint": "0 — әр трек керек; -1 — тексеруді өткізіп жібереді",
+	"settings.search.nameShowsAudio": "Аудио тілін көрсетпейтін шығарылымдарды өткізу",
+	"settings.search.nameShowsAudioHint": "Нұсқаға аудио тілі қажет болғанда, аты тек MULTI немесе DUAL болатын не тілі жоқ шығарылымдар жүктеу алдында өткізіледі. Өшірулі: тілді көрсететін аттар бәрібір бірінші тұрады, ал импорт кезінде файл шешеді."
 }

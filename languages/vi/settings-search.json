@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Các album đã phát hành, mỗi album một lần tìm",
 	"settings.search.discographies": "Lấy toàn bộ đĩa nhạc",
 	"settings.search.tolerance": "Số bài bản phát hành album được phép thiếu",
-	"settings.search.toleranceHint": "0 cần đủ mọi bài; -1 bỏ qua kiểm tra"
+	"settings.search.toleranceHint": "0 cần đủ mọi bài; -1 bỏ qua kiểm tra",
+	"settings.search.nameShowsAudio": "Bỏ qua các bản phát hành không ghi rõ ngôn ngữ âm thanh",
+	"settings.search.nameShowsAudioHint": "Khi một phiên bản cần ngôn ngữ âm thanh, các bản phát hành chỉ ghi MULTI hoặc DUAL, hoặc không có ngôn ngữ, sẽ bị bỏ qua trước khi tải. Tắt: tên có ghi ngôn ngữ vẫn được xếp trước, và tệp quyết định khi nhập."
 }

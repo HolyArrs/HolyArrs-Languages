@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Унтраавал энэ хүн үүнийг хэзээ ч харахгүй.",
 	"settings.users.accessMovies": "Кино",
 	"settings.users.accessShows": "ТВ цуврал",
-	"settings.users.accessMusic": "Хөгжим"
+	"settings.users.accessMusic": "Хөгжим",
+	"settings.users.ownerServerChoice": "эзэмшигчид тооцогдоно",
+	"settings.users.ownerServerYours": "{servers} дээр ганц профайл байгаа, сонгох бүртгэл алга. Түүний тоглуулсан зүйл таньд аль хэдийн тооцогдож байгаа тул холбоос хэрэггүй.",
+	"settings.users.ownerServerOthers": "{servers} дээр ганц профайл байгаа бөгөөд түүний тоглуулсан зүйл эзэмшигчид тооцогдоно. Үүнийг өөр хэнтэй ч холбох боломжгүй."
 }

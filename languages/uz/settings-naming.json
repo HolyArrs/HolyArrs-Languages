@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "O‘chiq",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby va Kodi (NFO)",
-	"settings.naming.idFilesBoth": "Ikkalasi"
+	"settings.naming.idFilesBoth": "Ikkalasi",
+	"settings.naming.deletedTracks": "O‘chirilgan treklar"
 }

@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Þegar slökkt er á þessu sér þessi manneskja það aldrei.",
 	"settings.users.accessMovies": "Kvikmyndir",
 	"settings.users.accessShows": "Þættir",
-	"settings.users.accessMusic": "Tónlist"
+	"settings.users.accessMusic": "Tónlist",
+	"settings.users.ownerServerChoice": "telst fyrir eigandann",
+	"settings.users.ownerServerYours": "{servers} hefur einn prófíl og enga reikninga til að velja. Það sem hann spilar telst nú þegar fyrir þig, svo engin tenging þarf.",
+	"settings.users.ownerServerOthers": "{servers} hefur einn prófíl, og það sem hann spilar telst fyrir eigandann. Ekki er hægt að tengja hann við neinn annan."
 }

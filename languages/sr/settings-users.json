@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Када је искључено, ова особа то никад не види.",
 	"settings.users.accessMovies": "Филмови",
 	"settings.users.accessShows": "Серије",
-	"settings.users.accessMusic": "Музика"
+	"settings.users.accessMusic": "Музика",
+	"settings.users.ownerServerChoice": "рачуна се власнику",
+	"settings.users.ownerServerYours": "{servers} има један профил и нема налога за избор. Оно што пушта већ се рачуна вама, па веза није потребна.",
+	"settings.users.ownerServerOthers": "{servers} има један профил, а оно што пушта рачуна се власнику. Не може се повезати ни са ким другим."
 }

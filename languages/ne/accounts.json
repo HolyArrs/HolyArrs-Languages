@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "मेरो वाचलिस्टबाट फिल्महरू अनुरोध गर्नुहोस्",
 	"accounts.wetrakr.shows": "मेरो वाचलिस्टबाट टिभी शोहरू अनुरोध गर्नुहोस्",
 	"accounts.wetrakr.onSite": "WeTrakr खोल्नुहोस्",
-	"accounts.wetrakr.reading": "WeTrakr वाचलिस्ट पढ्दै"
+	"accounts.wetrakr.reading": "WeTrakr वाचलिस्ट पढ्दै",
+	"accounts.sso.callbackHttp": "http:// callback सँग साइन-इन काम गर्दैन। HolyArrs लाई यसको https:// ठेगानामा (जस्तै reverse proxy पछाडि) खोल्नुहोस्, अनि callback फेरि कपी गर्नुहोस्।"
 }

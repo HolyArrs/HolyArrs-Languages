@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Albume të publikuara, një kërkim për secilin",
 	"settings.search.discographies": "Merr diskografi të plota",
 	"settings.search.tolerance": "Këngë që mund t'i mungojnë një Release albumi",
-	"settings.search.toleranceHint": "0 kërkon çdo këngë; -1 e anashkalon kontrollin"
+	"settings.search.toleranceHint": "0 kërkon çdo këngë; -1 e anashkalon kontrollin",
+	"settings.search.nameShowsAudio": "Kapërce publikimet që nuk e tregojnë gjuhën e audios",
+	"settings.search.nameShowsAudioHint": "Kur një version kërkon gjuhë audioje, publikimet me emër vetëm MULTI ose DUAL, ose pa gjuhë, kapërcehen para shkarkimit. Joaktiv: emrat që e tregojnë gjuhën vijnë prapë të parët, dhe skedari vendos gjatë importit."
 }

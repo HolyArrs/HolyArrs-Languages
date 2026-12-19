@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Desligado, esta pessoa nunca vê isto.",
 	"settings.users.accessMovies": "Filmes",
 	"settings.users.accessShows": "Séries",
-	"settings.users.accessMusic": "Música"
+	"settings.users.accessMusic": "Música",
+	"settings.users.ownerServerChoice": "conta para o proprietário",
+	"settings.users.ownerServerYours": "{servers} tem um perfil e nenhuma conta para escolher. O que reproduz já conta para si, por isso não precisa de ligação.",
+	"settings.users.ownerServerOthers": "{servers} tem um perfil, e o que reproduz conta para o proprietário. Não pode ser ligado a mais ninguém."
 }

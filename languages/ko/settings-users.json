@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "끄면 이 사람에게는 보이지 않습니다.",
 	"settings.users.accessMovies": "영화",
 	"settings.users.accessShows": "TV 프로그램",
-	"settings.users.accessMusic": "음악"
+	"settings.users.accessMusic": "음악",
+	"settings.users.ownerServerChoice": "소유자에게 반영됨",
+	"settings.users.ownerServerYours": "{servers}에는 프로필이 하나뿐이고 고를 계정이 없습니다. 재생한 내용은 이미 내 기록에 반영되므로 연결할 필요가 없습니다.",
+	"settings.users.ownerServerOthers": "{servers}에는 프로필이 하나뿐이고, 재생한 내용은 소유자에게 반영됩니다. 다른 사람에게는 연결할 수 없습니다."
 }

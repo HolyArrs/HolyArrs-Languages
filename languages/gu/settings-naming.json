@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "બંધ",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby અને Kodi (NFO)",
-	"settings.naming.idFilesBoth": "બંને"
+	"settings.naming.idFilesBoth": "બંને",
+	"settings.naming.deletedTracks": "કાઢેલા ટ્રેક"
 }

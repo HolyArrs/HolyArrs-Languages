@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "என் பார்வைப் பட்டியலிலிருந்து திரைப்படங்களைக் கோரு",
 	"accounts.wetrakr.shows": "என் பார்வைப் பட்டியலிலிருந்து தொடர்களைக் கோரு",
 	"accounts.wetrakr.onSite": "WeTrakr ஐத் திற",
-	"accounts.wetrakr.reading": "WeTrakr பார்வைப் பட்டியலைப் படிக்கிறது"
+	"accounts.wetrakr.reading": "WeTrakr பார்வைப் பட்டியலைப் படிக்கிறது",
+	"accounts.sso.callbackHttp": "http:// கால்பேக்குடன் உள்நுழைவு வேலை செய்யாது. HolyArrs ஐ அதன் https:// முகவரியில் (எடுத்துக்காட்டாக ரிவர்ஸ் ப்ராக்ஸிக்குப் பின்) திறந்து, கால்பேக்கை மீண்டும் நகலெடுக்கவும்."
 }

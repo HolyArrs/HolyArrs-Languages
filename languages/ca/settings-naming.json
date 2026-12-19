@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "Desactivat",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby i Kodi (NFO)",
-	"settings.naming.idFilesBoth": "Tots dos"
+	"settings.naming.idFilesBoth": "Tots dos",
+	"settings.naming.deletedTracks": "Pistes esborrades"
 }

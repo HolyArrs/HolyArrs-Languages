@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Užsakyti filmus iš mano norimų žiūrėti sąrašo",
 	"accounts.wetrakr.shows": "Užsakyti serialus iš mano norimų žiūrėti sąrašo",
 	"accounts.wetrakr.onSite": "Atidaryti WeTrakr",
-	"accounts.wetrakr.reading": "Skaitomas WeTrakr norimų žiūrėti sąrašas"
+	"accounts.wetrakr.reading": "Skaitomas WeTrakr norimų žiūrėti sąrašas",
+	"accounts.sso.callbackHttp": "Prisijungimas neveiks su http:// atgaliniu adresu. Atidarykite HolyArrs jo https:// adresu (pavyzdžiui, už atvirkštinio tarpinio serverio) ir nukopijuokite atgalinį adresą iš naujo."
 }

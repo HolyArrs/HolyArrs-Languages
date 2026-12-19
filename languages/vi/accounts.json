@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Yêu cầu phim từ danh sách xem của tôi",
 	"accounts.wetrakr.shows": "Yêu cầu chương trình TV từ danh sách xem của tôi",
 	"accounts.wetrakr.onSite": "Mở WeTrakr",
-	"accounts.wetrakr.reading": "Đang đọc danh sách xem WeTrakr"
+	"accounts.wetrakr.reading": "Đang đọc danh sách xem WeTrakr",
+	"accounts.sso.callbackHttp": "Đăng nhập sẽ không hoạt động với callback http://. Hãy mở HolyArrs ở địa chỉ https:// (ví dụ sau reverse proxy), rồi sao chép lại callback."
 }

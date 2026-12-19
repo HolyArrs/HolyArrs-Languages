@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "Starý torrent v {name} se nepodařilo pozastavit: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "Starý torrent byl pozastaven po potvrzení jeho náhrady v {name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "tento dřívější torrent je v qBittorrentu stále pozastavený. Obnovte ho tam a zkuste to znovu, nebo vyberte jiné release",
-	"server.downloads.the-decision-for-this-has-changed": "rozhodnutí pro {noun} se změnilo"
+	"server.downloads.the-decision-for-this-has-changed": "rozhodnutí pro {noun} se změnilo",
+	"server.accounts.the-callback-address-must-be-an": "adresa zpětného volání musí být adresa https://; otevřete HolyArrs přes https://"
 }

@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "முடக்கு",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby மற்றும் Kodi (NFO)",
-	"settings.naming.idFilesBoth": "இரண்டும்"
+	"settings.naming.idFilesBoth": "இரண்டும்",
+	"settings.naming.deletedTracks": "நீக்கிய பாடல்கள்"
 }

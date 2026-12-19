@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "बन्द भए, यो व्यक्तिले यसलाई कहिल्यै देख्नुहुन्न।",
 	"settings.users.accessMovies": "चलचित्रहरू",
 	"settings.users.accessShows": "टिभी शोहरू",
-	"settings.users.accessMusic": "संगीत"
+	"settings.users.accessMusic": "संगीत",
+	"settings.users.ownerServerChoice": "मालिकका लागि गनिन्छ",
+	"settings.users.ownerServerYours": "{servers} मा एउटै प्रोफाइल छ र रोज्ने खाताहरू छैनन्। यसले चलाएको कुरा पहिले नै तपाईंका लागि गनिन्छ, त्यसैले लिङ्क चाहिँदैन।",
+	"settings.users.ownerServerOthers": "{servers} मा एउटै प्रोफाइल छ, र यसले चलाएको कुरा मालिकका लागि गनिन्छ। यसलाई अरू कसैसँग लिङ्क गर्न सकिँदैन।"
 }

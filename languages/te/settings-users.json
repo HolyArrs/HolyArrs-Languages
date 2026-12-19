@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "ఆఫ్ చేస్తే ఈ వ్యక్తి దీన్ని ఎప్పుడూ చూడరు.",
 	"settings.users.accessMovies": "సినిమాలు",
 	"settings.users.accessShows": "టీవీ షోలు",
-	"settings.users.accessMusic": "సంగీతం"
+	"settings.users.accessMusic": "సంగీతం",
+	"settings.users.ownerServerChoice": "యజమానికి లెక్కలోకి వస్తుంది",
+	"settings.users.ownerServerYours": "{servers}లో ఒకే ప్రొఫైల్ ఉంది, ఎంచుకోవడానికి ఖాతాలు లేవు. అది ప్లే చేసేది ఇప్పటికే మీకు లెక్కలోకి వస్తుంది, కాబట్టి లింక్ అవసరం లేదు.",
+	"settings.users.ownerServerOthers": "{servers}లో ఒకే ప్రొఫైల్ ఉంది, అది ప్లే చేసేది యజమానికి లెక్కలోకి వస్తుంది. దీన్ని మరెవరికీ లింక్ చేయలేరు."
 }

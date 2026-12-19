@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "ကြည့်ရန်စာရင်းမှ ရုပ်ရှင်များကို တောင်းဆိုရန်",
 	"accounts.wetrakr.shows": "ကြည့်ရန်စာရင်းမှ TV ရှိုးများကို တောင်းဆိုရန်",
 	"accounts.wetrakr.onSite": "WeTrakr ကိုဖွင့်ရန်",
-	"accounts.wetrakr.reading": "WeTrakr ကြည့်ရန်စာရင်းကို ဖတ်နေသည်"
+	"accounts.wetrakr.reading": "WeTrakr ကြည့်ရန်စာရင်းကို ဖတ်နေသည်",
+	"accounts.sso.callbackHttp": "http:// callback နှင့် sign-in အလုပ်မလုပ်ပါ။ HolyArrs ကို ၎င်း၏ https:// လိပ်စာဖြင့် (ဥပမာ reverse proxy နောက်ကွယ်တွင်) ဖွင့်ပြီး callback ကို ထပ်မံကူးယူပါ။"
 }

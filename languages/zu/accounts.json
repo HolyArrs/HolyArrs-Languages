@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Cela amamuvi ohlwini lwami lokubuka",
 	"accounts.wetrakr.shows": "Cela izinhlelo ze-TV ohlwini lwami lokubuka",
 	"accounts.wetrakr.onSite": "Vula i-WeTrakr",
-	"accounts.wetrakr.reading": "Kufundwa uhlu lokubuka lwe-WeTrakr"
+	"accounts.wetrakr.reading": "Kufundwa uhlu lokubuka lwe-WeTrakr",
+	"accounts.sso.callbackHttp": "Ukungena ngeke kusebenze nge-callback ye-http://. Vula i-HolyArrs ku-address yayo ye-https:// (isibonelo ngemuva kwe-reverse proxy), bese ukopisha i-callback futhi."
 }

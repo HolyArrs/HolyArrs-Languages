@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "ထွက်ပြီးသော အယ်လ်ဘမ်များ၊ တစ်ခုလျှင် ရှာဖွေမှုတစ်ကြိမ်",
 	"settings.search.discographies": "discography တစ်ခုလုံးကို ယူရန်",
 	"settings.search.tolerance": "အယ်လ်ဘမ် Release တွင် လိုနိုင်သော track များ",
-	"settings.search.toleranceHint": "0 ဆိုလျှင် track အားလုံး လိုသည်၊ -1 ဆိုလျှင် မစစ်ပါ"
+	"settings.search.toleranceHint": "0 ဆိုလျှင် track အားလုံး လိုသည်၊ -1 ဆိုလျှင် မစစ်ပါ",
+	"settings.search.nameShowsAudio": "အသံဘာသာစကား မဖော်ပြသော ထုတ်ဝေမှုများကို ကျော်ရန်",
+	"settings.search.nameShowsAudioHint": "ဗားရှင်း က အသံဘာသာစကား လိုအပ်ပါက MULTI သို့မဟုတ် DUAL သာ အမည်ပေးထားသော သို့မဟုတ် ဘာသာစကားမပါသော ထုတ်ဝေမှုများကို ဒေါင်းလုဒ်မလုပ်မီ ကျော်သည်။ ပိတ်ထားလျှင်: ဘာသာစကားပြသော အမည်များ ဦးစွာလာဆဲဖြစ်ပြီး import တွင် ဖိုင်က ဆုံးဖြတ်သည်။"
 }

@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Utgivna album, en sökning var",
 	"settings.search.discographies": "Ta hela diskografier",
 	"settings.search.tolerance": "Spår en albumrelease får sakna",
-	"settings.search.toleranceHint": "0 kräver varje spår; -1 hoppar över kontrollen"
+	"settings.search.toleranceHint": "0 kräver varje spår; -1 hoppar över kontrollen",
+	"settings.search.nameShowsAudio": "Hoppa över releaser som inte anger ljudspråket",
+	"settings.search.nameShowsAudioHint": "När en version kräver ett ljudspråk hoppas releaser som bara heter MULTI eller DUAL, eller saknar språk, över före nedladdning. Av: namn som visar språket kommer ändå först, och filen avgör vid importen."
 }

@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Izdani albumi, eno iskanje za vsakega",
 	"settings.search.discographies": "Sprejmi celotne diskografije",
 	"settings.search.tolerance": "Koliko skladb lahko izdaji albuma manjka",
-	"settings.search.toleranceHint": "0 zahteva vse skladbe; -1 preskoči preverjanje"
+	"settings.search.toleranceHint": "0 zahteva vse skladbe; -1 preskoči preverjanje",
+	"settings.search.nameShowsAudio": "Preskoči izdaje, ki ne navajajo jezika zvoka",
+	"settings.search.nameShowsAudioHint": "Če različica zahteva jezik zvoka, se izdaje, poimenovane samo MULTI ali DUAL ali brez jezika, pred prenosom preskočijo. Izklopljeno: imena z jezikom so še vedno prva, jezik pa ob uvozu določi datoteka."
 }

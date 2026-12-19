@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "{name}-ում հին թորենթը չհաջողվեց դադարեցնել․ {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "Հին թորենթը դադարեցվեց՝ {name}-ում նրա փոխարինողը հաստատվելուց հետո",
 	"server.downloads.this-earlier-torrent-is-still-paused": "այս նախորդ թորենթը դեռ դադարեցված է qBittorrent-ում։ Շարունակեք այն այնտեղ և կրկին փորձեք, կամ ընտրեք այլ Թողարկում",
-	"server.downloads.the-decision-for-this-has-changed": "այս {noun}-ի որոշումը փոխվել է"
+	"server.downloads.the-decision-for-this-has-changed": "այս {noun}-ի որոշումը փոխվել է",
+	"server.accounts.the-callback-address-must-be-an": "callback հասցեն պետք է https:// հասցե լինի; բացեք HolyArrs-ը https://-ով"
 }

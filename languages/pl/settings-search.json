@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Wydane albumy, jedno wyszukiwanie na album",
 	"settings.search.discographies": "Bierz całe dyskografie",
 	"settings.search.tolerance": "Utwory, których może brakować w release'u albumu",
-	"settings.search.toleranceHint": "0 wymaga każdego utworu; -1 pomija sprawdzenie"
+	"settings.search.toleranceHint": "0 wymaga każdego utworu; -1 pomija sprawdzenie",
+	"settings.search.nameShowsAudio": "Pomijaj release'y, które nie podają języka audio",
+	"settings.search.nameShowsAudioHint": "Gdy wersja wymaga języka audio, release'y nazwane tylko MULTI lub DUAL albo bez języka są pomijane przed pobraniem. Wyłączone: nazwy pokazujące język nadal idą pierwsze, a przy imporcie decyduje plik."
 }

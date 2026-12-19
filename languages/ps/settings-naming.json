@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "بند",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin، Emby او Kodi (NFO)",
-	"settings.naming.idFilesBoth": "دواړه"
+	"settings.naming.idFilesBoth": "دواړه",
+	"settings.naming.deletedTracks": "ړنګ شوي ټریکونه"
 }

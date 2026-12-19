@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Pedir filmes da minha lista para assistir",
 	"accounts.wetrakr.shows": "Pedir séries da minha lista para assistir",
 	"accounts.wetrakr.onSite": "Abrir o WeTrakr",
-	"accounts.wetrakr.reading": "Lendo a lista para assistir do WeTrakr"
+	"accounts.wetrakr.reading": "Lendo a lista para assistir do WeTrakr",
+	"accounts.sso.callbackHttp": "O login não funciona com um callback http://. Abra o HolyArrs no endereço https:// (por exemplo, atrás de um proxy reverso) e copie o callback de novo."
 }

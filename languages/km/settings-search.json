@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "អាល់ប៊ុមដែលបានចេញ ស្វែងរកម្តងក្នុងមួយ",
 	"settings.search.discographies": "យកស្នាដៃទាំងមូលរបស់សិល្បករ",
 	"settings.search.tolerance": "ចំនួនបទដែល Release អាល់ប៊ុមអាចខ្វះ",
-	"settings.search.toleranceHint": "0 ត្រូវការគ្រប់បទ; -1 រំលងការពិនិត្យ"
+	"settings.search.toleranceHint": "0 ត្រូវការគ្រប់បទ; -1 រំលងការពិនិត្យ",
+	"settings.search.nameShowsAudio": "រំលងការចេញផ្សាយដែលមិនប្រាប់ភាសាសំឡេង",
+	"settings.search.nameShowsAudioHint": "ពេលកំណែមួយត្រូវការភាសាសំឡេង ការចេញផ្សាយដែលមានឈ្មោះត្រឹម MULTI ឬ DUAL ឬគ្មានភាសា ត្រូវបានរំលងមុនទាញយក។ បិទ: ឈ្មោះដែលបង្ហាញភាសានៅតែមកមុន ហើយឯកសារជាអ្នកសម្រេចពេលនាំចូល។"
 }

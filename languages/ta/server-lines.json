@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "{name} இல் பழைய டொரண்டை இடைநிறுத்த முடியவில்லை: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "{name} இல் அதன் மாற்று உறுதிசெய்யப்பட்ட பிறகு பழைய டொரண்ட் இடைநிறுத்தப்பட்டது",
 	"server.downloads.this-earlier-torrent-is-still-paused": "இந்த முந்தைய டொரண்ட் qBittorrent இல் இன்னும் இடைநிறுத்தப்பட்டுள்ளது. அங்கே அதைத் தொடர்ந்து மீண்டும் முயலுங்கள், அல்லது வேறொரு வெளியீட்டைத் தேர்ந்தெடுங்கள்",
-	"server.downloads.the-decision-for-this-has-changed": "இந்த {noun} க்கான முடிவு மாறிவிட்டது"
+	"server.downloads.the-decision-for-this-has-changed": "இந்த {noun} க்கான முடிவு மாறிவிட்டது",
+	"server.accounts.the-callback-address-must-be-an": "கால்பேக் முகவரி https:// முகவரியாக இருக்க வேண்டும்; HolyArrs ஐ https:// வழியாகத் திறக்கவும்"
 }

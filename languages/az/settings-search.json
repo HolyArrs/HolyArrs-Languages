@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Çıxmış albomlar, hər biri üçün bir axtarış",
 	"settings.search.discographies": "Bütöv diskoqrafiyaları götür",
 	"settings.search.tolerance": "Albom Buraxılışında çatışa bilməyən treklər",
-	"settings.search.toleranceHint": "0 hər treki tələb edir; -1 yoxlamanı ötürür"
+	"settings.search.toleranceHint": "0 hər treki tələb edir; -1 yoxlamanı ötürür",
+	"settings.search.nameShowsAudio": "Səs dilini göstərməyən Buraxılışları keç",
+	"settings.search.nameShowsAudioHint": "Versiya səs dili tələb edəndə, adında yalnız MULTI və ya DUAL olan, yaxud dili olmayan Buraxılışlar yükləmədən əvvəl keçilir. Söndürülüb: dili göstərən adlar yenə əvvəldə gəlir, fayl isə idxalda qərar verir."
 }

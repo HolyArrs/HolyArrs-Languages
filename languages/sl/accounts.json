@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Zahtevaj filme z mojega seznama za ogled",
 	"accounts.wetrakr.shows": "Zahtevaj serije z mojega seznama za ogled",
 	"accounts.wetrakr.onSite": "Odpri WeTrakr",
-	"accounts.wetrakr.reading": "Branje seznama za ogled WeTrakr"
+	"accounts.wetrakr.reading": "Branje seznama za ogled WeTrakr",
+	"accounts.sso.callbackHttp": "Prijava ne bo delovala z naslovom povratnega klica http://. Odprite HolyArrs na naslovu https:// (na primer za povratnim proxyjem) in znova kopirajte naslov povratnega klica."
 }

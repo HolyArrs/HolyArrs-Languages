@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Kapalıyken bu kişi onu hiç görmez.",
 	"settings.users.accessMovies": "Filmler",
 	"settings.users.accessShows": "Diziler",
-	"settings.users.accessMusic": "Müzik"
+	"settings.users.accessMusic": "Müzik",
+	"settings.users.ownerServerChoice": "sahibine sayılır",
+	"settings.users.ownerServerYours": "{servers} tek profile sahip, seçilecek hesap yok. Oynattığı şey zaten size sayılır, bu yüzden bağlantı gerekmez.",
+	"settings.users.ownerServerOthers": "{servers} tek profile sahip ve oynattığı şey sahibine sayılır. Başka kimseyle bağlanamaz."
 }

@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "Vanhaa torrenttia ei voitu keskeyttää kohteessa {name}: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "Vanha torrent keskeytettiin, kun sen korvaaja oli vahvistettu kohteessa {name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "tämä aiempi torrent on yhä keskeytettynä qBittorrentissa. Jatka sitä siellä ja yritä uudelleen tai valitse toinen julkaisu",
-	"server.downloads.the-decision-for-this-has-changed": "päätös tälle ({noun}) on muuttunut"
+	"server.downloads.the-decision-for-this-has-changed": "päätös tälle ({noun}) on muuttunut",
+	"server.accounts.the-callback-address-must-be-an": "paluuosoitteen on oltava https://-osoite; avaa HolyArrs https://-yhteydellä"
 }

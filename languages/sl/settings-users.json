@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Ko je izklopljeno, ta oseba tega nikoli ne vidi.",
 	"settings.users.accessMovies": "Filmi",
 	"settings.users.accessShows": "Serije",
-	"settings.users.accessMusic": "Glasba"
+	"settings.users.accessMusic": "Glasba",
+	"settings.users.ownerServerChoice": "šteje lastniku",
+	"settings.users.ownerServerYours": "{servers} ima en profil in ni računov za izbiro. Kar predvaja, se že šteje vam, zato povezava ni potrebna.",
+	"settings.users.ownerServerOthers": "{servers} ima en profil, kar predvaja, pa se šteje lastniku. Ni ga mogoče povezati z nikomer drugim."
 }

@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Desaktibatuta, pertsona honek ez du inoiz ikusten.",
 	"settings.users.accessMovies": "Filmak",
 	"settings.users.accessShows": "Telesailak",
-	"settings.users.accessMusic": "Musika"
+	"settings.users.accessMusic": "Musika",
+	"settings.users.ownerServerChoice": "jabearentzat zenbatzen da",
+	"settings.users.ownerServerYours": "{servers}(e)k profil bakarra du eta aukeratzeko konturik ez. Erreproduzitzen duena zuretzat zenbatzen da jada, beraz ez du loturarik behar.",
+	"settings.users.ownerServerOthers": "{servers}(e)k profil bakarra du, eta erreproduzitzen duena jabearentzat zenbatzen da. Ezin da beste inorekin lotu."
 }

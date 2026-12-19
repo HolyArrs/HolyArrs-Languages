@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "{name} ನಲ್ಲಿ ಹಳೆಯ ಟೊರೆಂಟ್ ಅನ್ನು ವಿರಾಮಗೊಳಿಸಲಾಗಲಿಲ್ಲ: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "{name} ನಲ್ಲಿ ಅದರ ಬದಲಿ ದೃಢಪಟ್ಟ ನಂತರ ಹಳೆಯ ಟೊರೆಂಟ್ ಅನ್ನು ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ",
 	"server.downloads.this-earlier-torrent-is-still-paused": "ಈ ಹಿಂದಿನ ಟೊರೆಂಟ್ qBittorrent ನಲ್ಲಿ ಇನ್ನೂ ವಿರಾಮದಲ್ಲಿದೆ. ಅಲ್ಲಿ ಅದನ್ನು ಮುಂದುವರಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ, ಅಥವಾ ಬೇರೆ ರಿಲೀಸ್ ಆರಿಸಿ",
-	"server.downloads.the-decision-for-this-has-changed": "ಈ {noun} ಗೆ ತೆಗೆದುಕೊಂಡ ನಿರ್ಧಾರ ಬದಲಾಗಿದೆ"
+	"server.downloads.the-decision-for-this-has-changed": "ಈ {noun} ಗೆ ತೆಗೆದುಕೊಂಡ ನಿರ್ಧಾರ ಬದಲಾಗಿದೆ",
+	"server.accounts.the-callback-address-must-be-an": "ಕಾಲ್‌ಬ್ಯಾಕ್ ವಿಳಾಸ https:// ವಿಳಾಸವಾಗಿರಬೇಕು; HolyArrs ಅನ್ನು https:// ಮೂಲಕ ತೆರೆಯಿರಿ"
 }

@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "O'chirilgan bo'lsa, bu odam uni hech qachon ko'rmaydi.",
 	"settings.users.accessMovies": "Filmlar",
 	"settings.users.accessShows": "Seriallar",
-	"settings.users.accessMusic": "Musiqa"
+	"settings.users.accessMusic": "Musiqa",
+	"settings.users.ownerServerChoice": "egasiga hisoblanadi",
+	"settings.users.ownerServerYours": "{servers}da bitta profil bor, tanlash uchun akkaunt yo‘q. U ijro etgan narsa allaqachon sizga hisoblanadi, shuning uchun ulash shart emas.",
+	"settings.users.ownerServerOthers": "{servers}da bitta profil bor, u ijro etgan narsa egasiga hisoblanadi. Uni boshqa hech kimga ulab bo‘lmaydi."
 }

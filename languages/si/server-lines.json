@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "{name} හි පරණ torrent එක විරාම කළ නොහැකි විය: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "{name} හි එහි ප්‍රතිස්ථාපනය තහවුරු කිරීමෙන් පසු පරණ torrent එක විරාම කළා",
 	"server.downloads.this-earlier-torrent-is-still-paused": "මෙම පෙර torrent එක qBittorrent හි තවමත් විරාම කර ඇත. එහිදී එය නැවත ආරම්භ කර නැවත උත්සාහ කරන්න, නැතහොත් වෙනත් Release එකක් තෝරන්න",
-	"server.downloads.the-decision-for-this-has-changed": "මෙම {noun} සඳහා තීරණය වෙනස් වී ඇත"
+	"server.downloads.the-decision-for-this-has-changed": "මෙම {noun} සඳහා තීරණය වෙනස් වී ඇත",
+	"server.accounts.the-callback-address-must-be-an": "callback ලිපිනය https:// ලිපිනයක් විය යුතුයි; HolyArrs https:// හරහා විවෘත කරන්න"
 }

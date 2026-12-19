@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "Ki",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby és Kodi (NFO)",
-	"settings.naming.idFilesBoth": "Mindkettő"
+	"settings.naming.idFilesBoth": "Mindkettő",
+	"settings.naming.deletedTracks": "Törölt számok"
 }

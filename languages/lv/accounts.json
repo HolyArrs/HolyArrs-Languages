@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Pieprasīt filmas no mana skatīšanās saraksta",
 	"accounts.wetrakr.shows": "Pieprasīt seriālus no mana skatīšanās saraksta",
 	"accounts.wetrakr.onSite": "Atvērt WeTrakr",
-	"accounts.wetrakr.reading": "Nolasa WeTrakr skatīšanās sarakstu"
+	"accounts.wetrakr.reading": "Nolasa WeTrakr skatīšanās sarakstu",
+	"accounts.sso.callbackHttp": "Pierakstīšanās nedarbosies ar http:// atzvanu. Atveriet HolyArrs tā https:// adresē (piemēram, aiz reversā starpniekservera) un nokopējiet atzvanu vēlreiz."
 }

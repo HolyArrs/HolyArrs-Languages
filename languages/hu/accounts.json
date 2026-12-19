@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Filmek kérése a figyelőlistámról",
 	"accounts.wetrakr.shows": "Sorozatok kérése a figyelőlistámról",
 	"accounts.wetrakr.onSite": "WeTrakr megnyitása",
-	"accounts.wetrakr.reading": "WeTrakr figyelőlista beolvasása"
+	"accounts.wetrakr.reading": "WeTrakr figyelőlista beolvasása",
+	"accounts.sso.callbackHttp": "A bejelentkezés nem fog működni http:// visszahívási címmel. Nyissa meg a HolyArrs-t a https:// címén (például reverse proxy mögött), majd másolja ki újra a visszahívási címet."
 }

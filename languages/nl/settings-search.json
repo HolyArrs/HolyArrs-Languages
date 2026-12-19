@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Uitgebrachte albums, één zoekopdracht per album",
 	"settings.search.discographies": "Complete discografieën nemen",
 	"settings.search.tolerance": "Nummers die een albumrelease mag missen",
-	"settings.search.toleranceHint": "0 vereist elk nummer; -1 slaat de controle over"
+	"settings.search.toleranceHint": "0 vereist elk nummer; -1 slaat de controle over",
+	"settings.search.nameShowsAudio": "Releases overslaan die de audiotaal niet noemen",
+	"settings.search.nameShowsAudioHint": "Als een versie een audiotaal nodig heeft, worden releases die alleen MULTI of DUAL heten, of zonder taal, vóór het downloaden overgeslagen. Uit: namen die de taal tonen komen nog steeds eerst, en het bestand beslist bij het importeren."
 }

@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Slået fra ser denne person det aldrig.",
 	"settings.users.accessMovies": "Film",
 	"settings.users.accessShows": "Serier",
-	"settings.users.accessMusic": "Musik"
+	"settings.users.accessMusic": "Musik",
+	"settings.users.ownerServerChoice": "tæller for ejeren",
+	"settings.users.ownerServerYours": "{servers} har én profil og ingen konti at vælge. Det, den afspiller, tæller allerede for dig, så der skal ikke noget link til.",
+	"settings.users.ownerServerOthers": "{servers} har én profil, og det, den afspiller, tæller for ejeren. Den kan ikke kobles til nogen anden."
 }

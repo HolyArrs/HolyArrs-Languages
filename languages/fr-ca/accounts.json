@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Demander les films de ma liste de suivi",
 	"accounts.wetrakr.shows": "Demander les séries de ma liste de suivi",
 	"accounts.wetrakr.onSite": "Ouvrir WeTrakr",
-	"accounts.wetrakr.reading": "Lecture de la liste de suivi WeTrakr"
+	"accounts.wetrakr.reading": "Lecture de la liste de suivi WeTrakr",
+	"accounts.sso.callbackHttp": "La connexion ne fonctionnera pas avec un rappel en http://. Ouvrez HolyArrs à son adresse https:// (par exemple derrière un reverse proxy), puis copiez de nouveau le rappel."
 }

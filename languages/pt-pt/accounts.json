@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Pedir filmes da minha lista de interesses",
 	"accounts.wetrakr.shows": "Pedir séries da minha lista de interesses",
 	"accounts.wetrakr.onSite": "Abrir o WeTrakr",
-	"accounts.wetrakr.reading": "A ler a lista de interesses do WeTrakr"
+	"accounts.wetrakr.reading": "A ler a lista de interesses do WeTrakr",
+	"accounts.sso.callbackHttp": "O início de sessão não funciona com um callback http://. Abra o HolyArrs no endereço https:// (por exemplo, atrás de um proxy inverso) e copie o callback de novo."
 }

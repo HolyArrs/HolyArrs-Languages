@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Όταν είναι κλειστό, αυτό το άτομο δεν το βλέπει ποτέ.",
 	"settings.users.accessMovies": "Ταινίες",
 	"settings.users.accessShows": "Σειρές",
-	"settings.users.accessMusic": "Μουσική"
+	"settings.users.accessMusic": "Μουσική",
+	"settings.users.ownerServerChoice": "μετράει για τον ιδιοκτήτη",
+	"settings.users.ownerServerYours": "Ο {servers} έχει ένα προφίλ και κανέναν λογαριασμό για επιλογή. Ό,τι παίζει μετράει ήδη για εσάς, οπότε δεν χρειάζεται σύνδεσμο.",
+	"settings.users.ownerServerOthers": "Ο {servers} έχει ένα προφίλ και ό,τι παίζει μετράει για τον ιδιοκτήτη. Δεν μπορεί να συνδεθεί με κανέναν άλλον."
 }

@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Išleisti albumai, po vieną paiešką",
 	"settings.search.discographies": "Imti ištisas diskografijas",
 	"settings.search.tolerance": "Takelių, kurių gali trūkti albumo Leidime",
-	"settings.search.toleranceHint": "0 reikalauja visų takelių; -1 praleidžia patikrą"
+	"settings.search.toleranceHint": "0 reikalauja visų takelių; -1 praleidžia patikrą",
+	"settings.search.nameShowsAudio": "Praleisti Leidimus, kurie nenurodo garso kalbos",
+	"settings.search.nameShowsAudioHint": "Kai Versijai reikia garso kalbos, Leidimai, pavadinti tik MULTI ar DUAL arba be kalbos, praleidžiami prieš atsisiuntimą. Išjungus: pavadinimai su nurodyta kalba vis tiek eina pirmi, o failą įkeliant nusprendžia pats failas."
 }

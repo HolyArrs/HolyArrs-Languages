@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "关闭后，此人永远看不到。",
 	"settings.users.accessMovies": "电影",
 	"settings.users.accessShows": "剧集",
-	"settings.users.accessMusic": "音乐"
+	"settings.users.accessMusic": "音乐",
+	"settings.users.ownerServerChoice": "计入所有者",
+	"settings.users.ownerServerYours": "{servers} 只有一个配置文件，没有账户可选。它播放的内容已经计入你的账户，所以无需关联。",
+	"settings.users.ownerServerOthers": "{servers} 只有一个配置文件，它播放的内容计入所有者。无法关联给其他人。"
 }

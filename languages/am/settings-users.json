@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "ሲጠፋ ይህ ሰው በጭራሽ አያየውም።",
 	"settings.users.accessMovies": "ፊልሞች",
 	"settings.users.accessShows": "የቲቪ ትዕይንቶች",
-	"settings.users.accessMusic": "ሙዚቃ"
+	"settings.users.accessMusic": "ሙዚቃ",
+	"settings.users.ownerServerChoice": "ለባለቤቱ ይቆጠራል",
+	"settings.users.ownerServerYours": "{servers} አንድ መገለጫ አለው፣ የሚመረጥ መለያም የለም። የሚጫወተው አስቀድሞ ለእርስዎ ይቆጠራል፣ ስለዚህ ማገናኘት አያስፈልግም።",
+	"settings.users.ownerServerOthers": "{servers} አንድ መገለጫ አለው፣ የሚጫወተውም ለባለቤቱ ይቆጠራል። ከሌላ ሰው ጋር ሊገናኝ አይችልም።"
 }

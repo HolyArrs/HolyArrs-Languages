@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "İzleme listemdeki filmleri iste",
 	"accounts.wetrakr.shows": "İzleme listemdeki dizileri iste",
 	"accounts.wetrakr.onSite": "WeTrakr'ı aç",
-	"accounts.wetrakr.reading": "WeTrakr izleme listesi okunuyor"
+	"accounts.wetrakr.reading": "WeTrakr izleme listesi okunuyor",
+	"accounts.sso.callbackHttp": "Oturum açma http:// geri çağrısıyla çalışmaz. HolyArrs'ı https:// adresinden açın (örneğin bir ters proxy arkasında), sonra geri çağrı adresini yeniden kopyalayın."
 }

@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "ከየመመልከቻ ዝርዝሬ ፊልሞችን ጠይቅ",
 	"accounts.wetrakr.shows": "ከየመመልከቻ ዝርዝሬ የቲቪ ተከታታዮችን ጠይቅ",
 	"accounts.wetrakr.onSite": "WeTrakr ክፈት",
-	"accounts.wetrakr.reading": "የWeTrakr የመመልከቻ ዝርዝር በመነበብ ላይ"
+	"accounts.wetrakr.reading": "የWeTrakr የመመልከቻ ዝርዝር በመነበብ ላይ",
+	"accounts.sso.callbackHttp": "ከhttp:// መመለሻ አድራሻ ጋር መግባት አይሰራም። HolyArrsን በhttps:// አድራሻው ይክፈቱ (ለምሳሌ ከreverse proxy ጀርባ)፣ ከዚያ የመመለሻ አድራሻውን እንደገና ይቅዱ።"
 }

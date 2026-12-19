@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "ស្នើភាពយន្តពីបញ្ជីចង់មើលរបស់ខ្ញុំ",
 	"accounts.wetrakr.shows": "ស្នើកម្មវិធីភាគពីបញ្ជីចង់មើលរបស់ខ្ញុំ",
 	"accounts.wetrakr.onSite": "បើក WeTrakr",
-	"accounts.wetrakr.reading": "កំពុងអានបញ្ជីចង់មើល WeTrakr"
+	"accounts.wetrakr.reading": "កំពុងអានបញ្ជីចង់មើល WeTrakr",
+	"accounts.sso.callbackHttp": "ការចូលនឹងមិនដំណើរការជាមួយ callback http:// ទេ។ សូមបើក HolyArrs នៅអាសយដ្ឋាន https:// របស់វា (ឧទាហរណ៍ នៅពីក្រោយ reverse proxy) រួចចម្លង callback ម្តងទៀត។"
 }

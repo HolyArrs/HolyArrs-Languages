@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "I ffwrdd",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby a Kodi (NFO)",
-	"settings.naming.idFilesBoth": "Y ddau"
+	"settings.naming.idFilesBoth": "Y ddau",
+	"settings.naming.deletedTracks": "Traciau wedi'u dileu"
 }

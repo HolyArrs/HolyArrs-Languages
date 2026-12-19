@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "Torrenti i vjetër te {name} nuk u vendos dot në pauzë: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "Torrenti i vjetër u vendos në pauzë pasi zëvendësimi i tij u konfirmua te {name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "ky torrent i mëparshëm është ende në pauzë te qBittorrent. Vazhdojeni atje dhe provoni përsëri, ose zgjidhni një Publikim tjetër",
-	"server.downloads.the-decision-for-this-has-changed": "vendimi për këtë {noun} ka ndryshuar"
+	"server.downloads.the-decision-for-this-has-changed": "vendimi për këtë {noun} ka ndryshuar",
+	"server.accounts.the-callback-address-must-be-an": "adresa e callback-ut duhet të jetë adresë https://; hape HolyArrs përmes https://"
 }

@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Якщо вимкнено, ця людина ніколи цього не побачить.",
 	"settings.users.accessMovies": "Фільми",
 	"settings.users.accessShows": "Серіали",
-	"settings.users.accessMusic": "Музика"
+	"settings.users.accessMusic": "Музика",
+	"settings.users.ownerServerChoice": "зараховується власнику",
+	"settings.users.ownerServerYours": "У {servers} один профіль, і вибирати облікові записи нема з чого. Усе, що він відтворює, уже зараховується вам, тож зв’язок не потрібен.",
+	"settings.users.ownerServerOthers": "У {servers} один профіль, і все, що він відтворює, зараховується власнику. Його не можна зв’язати з кимось іншим."
 }

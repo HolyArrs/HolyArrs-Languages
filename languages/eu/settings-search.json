@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Argitaratutako albumak, bilaketa bana",
 	"settings.search.discographies": "Hartu diskografia osoak",
 	"settings.search.tolerance": "Albumaren argitalpen bati falta dakizkiokeen pistak",
-	"settings.search.toleranceHint": "0k pista guztiak eskatzen ditu; -1ek egiaztapena saltatzen du"
+	"settings.search.toleranceHint": "0k pista guztiak eskatzen ditu; -1ek egiaztapena saltatzen du",
+	"settings.search.nameShowsAudio": "Saltatu audioaren hizkuntza izendatzen ez duten Argitalpenak",
+	"settings.search.nameShowsAudioHint": "Bertsio batek audio-hizkuntza behar duenean, MULTI edo DUAL baino ez duten izena, edo hizkuntzarik gabeko Argitalpenak, deskargatu aurretik saltatzen dira. Desaktibatuta: hizkuntza erakusten duten izenak lehenengo datoz oraindik, eta fitxategiak erabakitzen du inportatzean."
 }

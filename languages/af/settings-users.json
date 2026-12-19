@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "As dit af is, sien hierdie persoon dit nooit nie.",
 	"settings.users.accessMovies": "Flieks",
 	"settings.users.accessShows": "TV-reekse",
-	"settings.users.accessMusic": "Musiek"
+	"settings.users.accessMusic": "Musiek",
+	"settings.users.ownerServerChoice": "tel vir die eienaar",
+	"settings.users.ownerServerYours": "{servers} het een profiel en geen rekeninge om uit te kies nie. Wat dit speel tel reeds vir jou, so dit het geen skakel nodig nie.",
+	"settings.users.ownerServerOthers": "{servers} het een profiel, en wat dit speel tel vir die eienaar. Dit kan nie aan iemand anders gekoppel word nie."
 }

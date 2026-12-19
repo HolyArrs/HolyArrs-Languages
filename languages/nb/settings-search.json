@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Utgitte album, ett søk hver",
 	"settings.search.discographies": "Ta hele diskografier",
 	"settings.search.tolerance": "Spor en albumutgivelse kan mangle",
-	"settings.search.toleranceHint": "0 krever hvert spor. -1 hopper over sjekken"
+	"settings.search.toleranceHint": "0 krever hvert spor. -1 hopper over sjekken",
+	"settings.search.nameShowsAudio": "Hopp over utgivelser som ikke oppgir lydspråket",
+	"settings.search.nameShowsAudioHint": "Når en Versjon trenger et lydspråk, hoppes utgivelser som bare heter MULTI eller DUAL, eller som mangler språk, over før nedlasting. Av: navn som viser språket kommer fortsatt først, og filen avgjør ved import."
 }

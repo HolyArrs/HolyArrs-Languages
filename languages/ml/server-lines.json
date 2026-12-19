@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "{name}-ൽ പഴയ torrent താൽക്കാലികമായി നിർത്താനായില്ല: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "{name}-ൽ പകരമുള്ളത് സ്ഥിരീകരിച്ചതിനുശേഷം പഴയ torrent താൽക്കാലികമായി നിർത്തി",
 	"server.downloads.this-earlier-torrent-is-still-paused": "ഈ മുൻ torrent ഇപ്പോഴും qBittorrent-ൽ താൽക്കാലികമായി നിർത്തിയ നിലയിലാണ്. അവിടെ അത് പുനരാരംഭിച്ച് വീണ്ടും ശ്രമിക്കുക, അല്ലെങ്കിൽ മറ്റൊരു റിലീസ് തിരഞ്ഞെടുക്കുക",
-	"server.downloads.the-decision-for-this-has-changed": "ഈ {noun}-നുള്ള തീരുമാനം മാറിയിരിക്കുന്നു"
+	"server.downloads.the-decision-for-this-has-changed": "ഈ {noun}-നുള്ള തീരുമാനം മാറിയിരിക്കുന്നു",
+	"server.accounts.the-callback-address-must-be-an": "കോൾബാക്ക് വിലാസം https:// വിലാസമായിരിക്കണം; HolyArrs https:// വഴി തുറക്കുക"
 }

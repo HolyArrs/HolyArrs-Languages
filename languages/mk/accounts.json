@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Барај филмови од мојата листа за гледање",
 	"accounts.wetrakr.shows": "Барај серии од мојата листа за гледање",
 	"accounts.wetrakr.onSite": "Отвори WeTrakr",
-	"accounts.wetrakr.reading": "Се чита листата за гледање на WeTrakr"
+	"accounts.wetrakr.reading": "Се чита листата за гледање на WeTrakr",
+	"accounts.sso.callbackHttp": "Најавата нема да работи со http:// повратен повик. Отворете го HolyArrs на неговата https:// адреса (на пример зад reverse proxy), па повторно копирајте го повратниот повик."
 }

@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "ጠፍቷል",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin፣ Emby እና Kodi (NFO)",
-	"settings.naming.idFilesBoth": "ሁለቱም"
+	"settings.naming.idFilesBoth": "ሁለቱም",
+	"settings.naming.deletedTracks": "የተሰረዙ ትራኮች"
 }

@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "Kon de oude torrent in {name} niet pauzeren: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "Oude torrent gepauzeerd nadat de vervanger in {name} was bevestigd",
 	"server.downloads.this-earlier-torrent-is-still-paused": "deze eerdere torrent staat in qBittorrent nog op pauze. Hervat hem daar en probeer het opnieuw, of kies een andere release",
-	"server.downloads.the-decision-for-this-has-changed": "de beslissing voor deze {noun} is veranderd"
+	"server.downloads.the-decision-for-this-has-changed": "de beslissing voor deze {noun} is veranderd",
+	"server.accounts.the-callback-address-must-be-an": "het callback-adres moet een https://-adres zijn; open HolyArrs via https://"
 }

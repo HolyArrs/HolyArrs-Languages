@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "ਰਿਲੀਜ਼ ਹੋਈਆਂ ਐਲਬਮਾਂ, ਹਰ ਇੱਕ ਲਈ ਇੱਕ ਖੋਜ",
 	"settings.search.discographies": "ਪੂਰੀਆਂ ਡਿਸਕੋਗ੍ਰਾਫ਼ੀਆਂ ਲਓ",
 	"settings.search.tolerance": "ਐਲਬਮ Release ਵਿੱਚ ਕਿੰਨੇ ਟਰੈਕ ਘੱਟ ਹੋ ਸਕਦੇ ਹਨ",
-	"settings.search.toleranceHint": "0 ਲਈ ਹਰ ਟਰੈਕ ਚਾਹੀਦਾ ਹੈ; -1 ਜਾਂਚ ਛੱਡਦਾ ਹੈ"
+	"settings.search.toleranceHint": "0 ਲਈ ਹਰ ਟਰੈਕ ਚਾਹੀਦਾ ਹੈ; -1 ਜਾਂਚ ਛੱਡਦਾ ਹੈ",
+	"settings.search.nameShowsAudio": "ਆਡੀਓ ਭਾਸ਼ਾ ਨਾ ਦੱਸਣ ਵਾਲੀਆਂ ਰਿਲੀਜ਼ ਛੱਡੋ",
+	"settings.search.nameShowsAudioHint": "ਜਦੋਂ ਵਰਜਨ ਨੂੰ ਆਡੀਓ ਭਾਸ਼ਾ ਚਾਹੀਦੀ ਹੋਵੇ, ਸਿਰਫ਼ MULTI ਜਾਂ DUAL ਨਾਮ ਵਾਲੀਆਂ ਜਾਂ ਬਿਨਾਂ ਭਾਸ਼ਾ ਵਾਲੀਆਂ ਰਿਲੀਜ਼ ਡਾਊਨਲੋਡ ਤੋਂ ਪਹਿਲਾਂ ਛੱਡ ਦਿੱਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਬੰਦ: ਭਾਸ਼ਾ ਦਿਖਾਉਣ ਵਾਲੇ ਨਾਮ ਫਿਰ ਵੀ ਪਹਿਲਾਂ ਆਉਂਦੇ ਹਨ, ਅਤੇ ਇੰਪੋਰਟ ਵੇਲੇ ਫ਼ਾਈਲ ਫ਼ੈਸਲਾ ਕਰਦੀ ਹੈ।"
 }

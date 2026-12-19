@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "გამორთულს ეს ადამიანი ვერასდროს ნახავს.",
 	"settings.users.accessMovies": "ფილმები",
 	"settings.users.accessShows": "სერიალები",
-	"settings.users.accessMusic": "მუსიკა"
+	"settings.users.accessMusic": "მუსიკა",
+	"settings.users.ownerServerChoice": "ითვლება მფლობელისთვის",
+	"settings.users.ownerServerYours": "{servers}-ს ერთი პროფილი აქვს და ასარჩევი ანგარიშები არ აქვს. რასაც ის უშვებს, უკვე თქვენთვის ითვლება, ამიტომ კავშირი საჭირო არ არის.",
+	"settings.users.ownerServerOthers": "{servers}-ს ერთი პროფილი აქვს და რასაც ის უშვებს, მფლობელისთვის ითვლება. მისი სხვასთან დაკავშირება შეუძლებელია."
 }

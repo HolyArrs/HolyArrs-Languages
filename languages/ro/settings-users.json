@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Dezactivat, această persoană nu îl vede niciodată.",
 	"settings.users.accessMovies": "Filme",
 	"settings.users.accessShows": "Seriale",
-	"settings.users.accessMusic": "Muzică"
+	"settings.users.accessMusic": "Muzică",
+	"settings.users.ownerServerChoice": "contează pentru proprietar",
+	"settings.users.ownerServerYours": "{servers} are un singur profil și niciun cont de ales. Ce redă deja contează pentru tine, deci nu are nevoie de legătură.",
+	"settings.users.ownerServerOthers": "{servers} are un singur profil, iar ce redă contează pentru proprietar. Nu poate fi legat de altcineva."
 }

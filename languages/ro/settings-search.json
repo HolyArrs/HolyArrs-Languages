@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Albume lansate, o căutare pentru fiecare",
 	"settings.search.discographies": "Alege discografii întregi",
 	"settings.search.tolerance": "Piese care pot lipsi dintr-o Lansare de album",
-	"settings.search.toleranceHint": "0 cere fiecare piesă; -1 sare peste verificare"
+	"settings.search.toleranceHint": "0 cere fiecare piesă; -1 sare peste verificare",
+	"settings.search.nameShowsAudio": "Omite Lansările care nu indică limba audio",
+	"settings.search.nameShowsAudioHint": "Când o Versiune are nevoie de o limbă audio, Lansările numite doar MULTI sau DUAL, sau fără limbă, sunt omise înainte de descărcare. Oprit: numele care arată limba vin tot primele, iar la import decide fișierul."
 }

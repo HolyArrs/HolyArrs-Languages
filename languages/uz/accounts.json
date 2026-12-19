@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Ko‘rish ro‘yxatimdagi filmlarni so‘rash",
 	"accounts.wetrakr.shows": "Ko‘rish ro‘yxatimdagi seriallarni so‘rash",
 	"accounts.wetrakr.onSite": "WeTrakr’ni ochish",
-	"accounts.wetrakr.reading": "WeTrakr ko‘rish ro‘yxati o‘qilmoqda"
+	"accounts.wetrakr.reading": "WeTrakr ko‘rish ro‘yxati o‘qilmoqda",
+	"accounts.sso.callbackHttp": "http:// callback bilan kirish ishlamaydi. HolyArrs'ni https:// manzilida oching (masalan, reverse proxy orqasida), so‘ng callback'ni qayta nusxalang."
 }

@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "אלבומים שיצאו, חיפוש אחד לכל אחד",
 	"settings.search.discographies": "לקחת דיסקוגרפיות שלמות",
 	"settings.search.tolerance": "רצועות שריליז של אלבום רשאי לחסר",
-	"settings.search.toleranceHint": "0 דורש כל רצועה; ‎-1 מדלג על הבדיקה"
+	"settings.search.toleranceHint": "0 דורש כל רצועה; ‎-1 מדלג על הבדיקה",
+	"settings.search.nameShowsAudio": "דלג על ריליזים שלא מציינים את שפת האודיו",
+	"settings.search.nameShowsAudioHint": "כשגרסה דורשת שפת אודיו, ריליזים ששמם כולל רק MULTI או DUAL, או בלי שפה, מדולגים לפני ההורדה. כבוי: שמות שמציגים את השפה עדיין באים קודם, והקובץ מחליט בייבוא."
 }

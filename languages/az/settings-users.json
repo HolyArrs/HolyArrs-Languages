@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Söndürülsə, bu şəxs onu heç vaxt görmür.",
 	"settings.users.accessMovies": "Filmlər",
 	"settings.users.accessShows": "Seriallar",
-	"settings.users.accessMusic": "Musiqi"
+	"settings.users.accessMusic": "Musiqi",
+	"settings.users.ownerServerChoice": "sahib üçün sayılır",
+	"settings.users.ownerServerYours": "{servers} serverində bir profil var, seçiləcək hesab yoxdur. Onun oynatdıqları artıq sizin üçün sayılır, ona görə bağlantı lazım deyil.",
+	"settings.users.ownerServerOthers": "{servers} serverində bir profil var, oynatdıqları sahib üçün sayılır. Onu başqasına bağlamaq olmaz."
 }

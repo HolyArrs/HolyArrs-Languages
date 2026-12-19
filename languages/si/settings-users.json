@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "අක්‍රිය නම් මෙම පුද්ගලයාට එය කිසිවිට නොපෙනේ.",
 	"settings.users.accessMovies": "චිත්‍රපට",
 	"settings.users.accessShows": "TV වැඩසටහන්",
-	"settings.users.accessMusic": "සංගීතය"
+	"settings.users.accessMusic": "සංගීතය",
+	"settings.users.ownerServerChoice": "හිමිකරුට ගණන් වේ",
+	"settings.users.ownerServerYours": "{servers} හි ඇත්තේ එක් පැතිකඩක් පමණි, තෝරන්න ගිණුම් නැත. එය වාදනය කරන දේ දැනටමත් ඔබට ගණන් වේ, එබැවින් සබැඳියක් අවශ්‍ය නැත.",
+	"settings.users.ownerServerOthers": "{servers} හි ඇත්තේ එක් පැතිකඩක් පමණි, එය වාදනය කරන දේ හිමිකරුට ගණන් වේ. එය වෙන කිසිවෙකුට සම්බන්ධ කළ නොහැක."
 }

@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "Pois",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby ja Kodi (NFO)",
-	"settings.naming.idFilesBoth": "Molemmat"
+	"settings.naming.idFilesBoth": "Molemmat",
+	"settings.naming.deletedTracks": "Poistetut raidat"
 }

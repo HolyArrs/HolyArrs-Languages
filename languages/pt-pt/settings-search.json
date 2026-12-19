@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Álbuns lançados, uma pesquisa para cada",
 	"settings.search.discographies": "Aceitar discografias inteiras",
 	"settings.search.tolerance": "Faixas que um lançamento de álbum pode não ter",
-	"settings.search.toleranceHint": "0 exige todas as faixas; -1 salta a verificação"
+	"settings.search.toleranceHint": "0 exige todas as faixas; -1 salta a verificação",
+	"settings.search.nameShowsAudio": "Saltar Lançamentos que não indicam a língua do áudio",
+	"settings.search.nameShowsAudioHint": "Quando uma Versão precisa de uma língua de áudio, os Lançamentos chamados só MULTI ou DUAL, ou sem língua, são saltados antes da transferência. Desligado: os nomes que mostram a língua continuam a vir primeiro, e o ficheiro decide na importação."
 }

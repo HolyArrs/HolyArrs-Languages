@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "オフ",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin、Emby、Kodi (NFO)",
-	"settings.naming.idFilesBoth": "両方"
+	"settings.naming.idFilesBoth": "両方",
+	"settings.naming.deletedTracks": "削除した曲"
 }

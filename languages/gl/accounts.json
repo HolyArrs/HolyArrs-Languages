@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Solicitar películas da miña lista de seguimento",
 	"accounts.wetrakr.shows": "Solicitar series da miña lista de seguimento",
 	"accounts.wetrakr.onSite": "Abrir WeTrakr",
-	"accounts.wetrakr.reading": "Lendo a lista de seguimento de WeTrakr"
+	"accounts.wetrakr.reading": "Lendo a lista de seguimento de WeTrakr",
+	"accounts.sso.callbackHttp": "O inicio de sesión non funcionará cun retorno en http://. Abre HolyArrs no seu enderezo https:// (por exemplo, detrás dun reverse proxy) e copia de novo o retorno."
 }

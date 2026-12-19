@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Megjelent albumok, egyenként egy keresés",
 	"settings.search.discographies": "Teljes diszkográfiák felvétele",
 	"settings.search.tolerance": "Ennyi számot hiányolhat egy album release-e",
-	"settings.search.toleranceHint": "A 0 minden számot megkövetel; a -1 kihagyja az ellenőrzést"
+	"settings.search.toleranceHint": "A 0 minden számot megkövetel; a -1 kihagyja az ellenőrzést",
+	"settings.search.nameShowsAudio": "Azon Release-ek kihagyása, amelyek nem nevezik meg a hangnyelvet",
+	"settings.search.nameShowsAudioHint": "Ha egy Változat hangnyelvet igényel, a csak MULTI vagy DUAL nevű, illetve nyelv nélküli Release-eket letöltés előtt kihagyja. Kikapcsolva: a nyelvet mutató nevek továbbra is elöl vannak, és importáláskor a fájl dönt."
 }

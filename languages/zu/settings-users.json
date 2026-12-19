@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Uma kuvaliwe, lo muntu akakuboni neze.",
 	"settings.users.accessMovies": "Amamuvi",
 	"settings.users.accessShows": "Izinhlelo ze-TV",
-	"settings.users.accessMusic": "Umculo"
+	"settings.users.accessMusic": "Umculo",
+	"settings.users.ownerServerChoice": "kubalwa kumnikazi",
+	"settings.users.ownerServerYours": "{servers} inephrofayela eyodwa futhi ayinawo ama-akhawunti okukhetha. Lokho okudlalayo sekubalwa kuwe, ngakho akudingeki ixhumanisi.",
+	"settings.users.ownerServerOthers": "{servers} inephrofayela eyodwa, futhi lokho okudlalayo kubalwa kumnikazi. Ayikwazi ukuxhunyaniswa nomunye umuntu."
 }

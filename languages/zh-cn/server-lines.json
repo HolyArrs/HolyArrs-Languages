@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "无法暂停 {name} 中的旧种子：{error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "在 {name} 中确认替代种子后，已暂停旧种子",
 	"server.downloads.this-earlier-torrent-is-still-paused": "这个之前的种子仍在 qBittorrent 中处于暂停状态。请在那里恢复后重试，或选择其他资源",
-	"server.downloads.the-decision-for-this-has-changed": "这个{noun}的决定已发生变化"
+	"server.downloads.the-decision-for-this-has-changed": "这个{noun}的决定已发生变化",
+	"server.accounts.the-callback-address-must-be-an": "回调地址必须是 https:// 地址；请通过 https:// 打开 HolyArrs"
 }

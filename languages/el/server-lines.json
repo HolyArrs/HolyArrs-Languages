@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "Δεν ήταν δυνατή η παύση του παλιού torrent στο {name}: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "Το παλιό torrent τέθηκε σε παύση μετά την επιβεβαίωση του αντικαταστάτη του στο {name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "αυτό το προηγούμενο torrent παραμένει σε παύση στο qBittorrent. Συνεχίστε το εκεί και δοκιμάστε ξανά ή επιλέξτε άλλη κυκλοφορία",
-	"server.downloads.the-decision-for-this-has-changed": "η απόφαση για αυτό το στοιχείο ({noun}) άλλαξε"
+	"server.downloads.the-decision-for-this-has-changed": "η απόφαση για αυτό το στοιχείο ({noun}) άλλαξε",
+	"server.accounts.the-callback-address-must-be-an": "η διεύθυνση callback πρέπει να είναι διεύθυνση https://· ανοίξτε το HolyArrs μέσω https://"
 }

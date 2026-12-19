@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Ако е исклучено, оваа личност никогаш не го гледа.",
 	"settings.users.accessMovies": "Филмови",
 	"settings.users.accessShows": "ТВ серии",
-	"settings.users.accessMusic": "Музика"
+	"settings.users.accessMusic": "Музика",
+	"settings.users.ownerServerChoice": "се брои за сопственикот",
+	"settings.users.ownerServerYours": "{servers} има еден профил и нема сметки за избор. Што пушта веќе се брои за вас, па не треба врска.",
+	"settings.users.ownerServerOthers": "{servers} има еден профил, а што пушта се брои за сопственикот. Не може да се поврзе со никој друг."
 }

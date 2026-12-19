@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Filme aus meiner Merkliste anfragen",
 	"accounts.wetrakr.shows": "Serien aus meiner Merkliste anfragen",
 	"accounts.wetrakr.onSite": "WeTrakr öffnen",
-	"accounts.wetrakr.reading": "WeTrakr-Merkliste wird gelesen"
+	"accounts.wetrakr.reading": "WeTrakr-Merkliste wird gelesen",
+	"accounts.sso.callbackHttp": "Die Anmeldung funktioniert nicht mit einer http://-Callback-Adresse. Öffne HolyArrs unter seiner https://-Adresse (zum Beispiel hinter einem Reverse-Proxy) und kopiere die Callback-Adresse dann noch einmal."
 }

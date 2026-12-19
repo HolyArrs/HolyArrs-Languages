@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "Выкл.",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby и Kodi (NFO)",
-	"settings.naming.idFilesBoth": "Оба"
+	"settings.naming.idFilesBoth": "Оба",
+	"settings.naming.deletedTracks": "Удалённые треки"
 }

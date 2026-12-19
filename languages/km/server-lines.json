@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "មិនអាចផ្អាក torrent ចាស់ក្នុង {name} បានទេ៖ {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "បានផ្អាក torrent ចាស់ បន្ទាប់ពីបញ្ជាក់ការជំនួសរបស់វាក្នុង {name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "torrent មុននេះនៅតែត្រូវបានផ្អាកក្នុង qBittorrent។ បន្តវានៅទីនោះ ហើយព្យាយាមម្ដងទៀត ឬជ្រើសរើសការចេញផ្សាយផ្សេង",
-	"server.downloads.the-decision-for-this-has-changed": "ការសម្រេចចិត្តសម្រាប់ {noun} នេះបានផ្លាស់ប្ដូរ"
+	"server.downloads.the-decision-for-this-has-changed": "ការសម្រេចចិត្តសម្រាប់ {noun} នេះបានផ្លាស់ប្ដូរ",
+	"server.accounts.the-callback-address-must-be-an": "អាសយដ្ឋាន callback ត្រូវតែជាអាសយដ្ឋាន https://; សូមបើក HolyArrs តាម https://"
 }

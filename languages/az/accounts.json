@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "İzləmə siyahımdakı filmləri sorğula",
 	"accounts.wetrakr.shows": "İzləmə siyahımdakı serialları sorğula",
 	"accounts.wetrakr.onSite": "WeTrakr-ı açın",
-	"accounts.wetrakr.reading": "WeTrakr izləmə siyahısı oxunur"
+	"accounts.wetrakr.reading": "WeTrakr izləmə siyahısı oxunur",
+	"accounts.sso.callbackHttp": "Sistemə giriş http:// geri çağırış ünvanı ilə işləməyəcək. HolyArrs-ı https:// ünvanında açın (məsələn, reverse proxy arxasında), sonra geri çağırış ünvanını yenidən kopyalayın."
 }

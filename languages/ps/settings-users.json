@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "که بند وي، دا کس یې هېڅکله نه ویني.",
 	"settings.users.accessMovies": "فلمونه",
 	"settings.users.accessShows": "تلویزیوني سریالونه",
-	"settings.users.accessMusic": "موسیقي"
+	"settings.users.accessMusic": "موسیقي",
+	"settings.users.ownerServerChoice": "د مالک لپاره شمېرل کېږي",
+	"settings.users.ownerServerYours": "{servers} یو پروفایل لري او د ټاکلو لپاره حسابونه نه لري. هغه څه چې دا یې غږوي لا دمخه ستاسو لپاره شمېرل کېږي، نو لینک ته اړتیا نشته.",
+	"settings.users.ownerServerOthers": "{servers} یو پروفایل لري، او هغه څه چې دا یې غږوي د مالک لپاره شمېرل کېږي. دا له بل چا سره نه شي لینک کېدای."
 }

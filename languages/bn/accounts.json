@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "আমার ওয়াচলিস্ট থেকে সিনেমা রিকোয়েস্ট করুন",
 	"accounts.wetrakr.shows": "আমার ওয়াচলিস্ট থেকে টিভি শো রিকোয়েস্ট করুন",
 	"accounts.wetrakr.onSite": "WeTrakr খুলুন",
-	"accounts.wetrakr.reading": "WeTrakr ওয়াচলিস্ট পড়া হচ্ছে"
+	"accounts.wetrakr.reading": "WeTrakr ওয়াচলিস্ট পড়া হচ্ছে",
+	"accounts.sso.callbackHttp": "http:// কলব্যাক ঠিকানায় সাইন ইন কাজ করবে না। HolyArrs-কে এর https:// ঠিকানায় খুলুন (যেমন রিভার্স প্রক্সির পেছনে), তারপর কলব্যাক ঠিকানা আবার কপি করুন।"
 }

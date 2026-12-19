@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "발매된 앨범, 앨범당 검색 1회",
 	"settings.search.discographies": "전체 디스코그래피 받기",
 	"settings.search.tolerance": "앨범 릴리스에서 빠져도 되는 트랙 수",
-	"settings.search.toleranceHint": "0이면 모든 트랙이 필요하고, -1이면 확인을 건너뜁니다"
+	"settings.search.toleranceHint": "0이면 모든 트랙이 필요하고, -1이면 확인을 건너뜁니다",
+	"settings.search.nameShowsAudio": "오디오 언어가 표기되지 않은 릴리스 건너뛰기",
+	"settings.search.nameShowsAudioHint": "버전에 오디오 언어가 필요하면 MULTI나 DUAL만 적혀 있거나 언어가 없는 릴리스는 다운로드 전에 건너뜁니다. 끄면: 언어가 표시된 이름이 계속 먼저 오고, 가져올 때 파일이 결정합니다."
 }

@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Išjungus šis žmogus to niekada nemato.",
 	"settings.users.accessMovies": "Filmai",
 	"settings.users.accessShows": "Serialai",
-	"settings.users.accessMusic": "Muzika"
+	"settings.users.accessMusic": "Muzika",
+	"settings.users.ownerServerChoice": "skaičiuojama savininkui",
+	"settings.users.ownerServerYours": "{servers} turi vieną profilį ir nėra paskyrų, iš kurių rinktis. Tai, ką jis groja, jau skaičiuojama jums, todėl nuorodos nereikia.",
+	"settings.users.ownerServerOthers": "{servers} turi vieną profilį, o tai, ką jis groja, skaičiuojama savininkui. Jo negalima susieti su niekuo kitu."
 }

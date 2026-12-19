@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "Ανενεργό",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby και Kodi (NFO)",
-	"settings.naming.idFilesBoth": "Και τα δύο"
+	"settings.naming.idFilesBoth": "Και τα δύο",
+	"settings.naming.deletedTracks": "Διαγραμμένα κομμάτια"
 }

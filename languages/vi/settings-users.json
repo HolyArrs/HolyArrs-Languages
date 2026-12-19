@@ -158,5 +158,8 @@
 	"settings.users.libraryAccessHint": "Khi tắt, người này không bao giờ thấy mục đó.",
 	"settings.users.accessMovies": "Phim",
 	"settings.users.accessShows": "Chương trình TV",
-	"settings.users.accessMusic": "Âm nhạc"
+	"settings.users.accessMusic": "Âm nhạc",
+	"settings.users.ownerServerChoice": "tính cho chủ sở hữu",
+	"settings.users.ownerServerYours": "{servers} có một hồ sơ và không có tài khoản để chọn. Những gì nó phát đã tính cho bạn rồi, nên không cần liên kết.",
+	"settings.users.ownerServerOthers": "{servers} có một hồ sơ, và những gì nó phát được tính cho chủ sở hữu. Không thể liên kết với ai khác."
 }

@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "آلبوم‌های منتشرشده، هر کدام یک جستجو",
 	"settings.search.discographies": "گرفتن کل دیسکوگرافی‌ها",
 	"settings.search.tolerance": "آهنگ‌هایی که ریلیز آلبوم می‌تواند نداشته باشد",
-	"settings.search.toleranceHint": "0 یعنی همه آهنگ‌ها لازم‌اند؛ -1 بررسی را رد می‌کند"
+	"settings.search.toleranceHint": "0 یعنی همه آهنگ‌ها لازم‌اند؛ -1 بررسی را رد می‌کند",
+	"settings.search.nameShowsAudio": "رد کردن ریلیزهایی که زبان صدا را نام نمی‌برند",
+	"settings.search.nameShowsAudioHint": "وقتی یک نسخه زبان صدا می‌خواهد، ریلیزهایی که فقط MULTI یا DUAL نام دارند یا زبانی ندارند، پیش از دانلود رد می‌شوند. خاموش: نام‌هایی که زبان را نشان می‌دهند همچنان اول می‌آیند و فایل هنگام ورود تصمیم می‌گیرد."
 }

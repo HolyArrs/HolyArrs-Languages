@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "Tidak dapat menjeda torrent lama di {name}: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "Torrent lama dijeda setelah penggantinya dikonfirmasi di {name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "torrent sebelumnya ini masih dijeda di qBittorrent. Lanjutkan di sana lalu coba lagi, atau pilih Rilis lain",
-	"server.downloads.the-decision-for-this-has-changed": "keputusan untuk {noun} ini telah berubah"
+	"server.downloads.the-decision-for-this-has-changed": "keputusan untuk {noun} ini telah berubah",
+	"server.accounts.the-callback-address-must-be-an": "alamat callback harus berupa alamat https://; buka HolyArrs lewat https://"
 }

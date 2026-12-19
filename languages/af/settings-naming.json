@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "Af",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby en Kodi (NFO)",
-	"settings.naming.idFilesBoth": "Albei"
+	"settings.naming.idFilesBoth": "Albei",
+	"settings.naming.deletedTracks": "Geskrapte snitte"
 }

@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "已發行的專輯，每張搜尋一次",
 	"settings.search.discographies": "采用完整的作品全集",
 	"settings.search.tolerance": "專輯資源可缺少的曲目數",
-	"settings.search.toleranceHint": "0 表示必須包含每首曲目；-1 表示跳過檢查"
+	"settings.search.toleranceHint": "0 表示必須包含每首曲目；-1 表示跳過檢查",
+	"settings.search.nameShowsAudio": "跳過名稱中沒有音訊語言的資源",
+	"settings.search.nameShowsAudioHint": "當某個版本需要音訊語言時，名稱裡只有 MULTI 或 DUAL、或沒有語言的資源會在下載前被跳過。關閉：標有語言的名稱仍然排在前面，匯入時由檔案決定。"
 }

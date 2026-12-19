@@ -57,5 +57,7 @@
 	"settings.search.albumsHint": "Álbumes publicados, una búsqueda cada uno",
 	"settings.search.discographies": "Tomar discografías completas",
 	"settings.search.tolerance": "Pistas que puede faltarle a un lanzamiento de álbum",
-	"settings.search.toleranceHint": "0 exige todas las pistas; -1 omite la comprobación"
+	"settings.search.toleranceHint": "0 exige todas las pistas; -1 omite la comprobación",
+	"settings.search.nameShowsAudio": "Omitir los lanzamientos que no indican el idioma del audio",
+	"settings.search.nameShowsAudioHint": "Cuando una Versión necesita un idioma de audio, los lanzamientos que solo se llaman MULTI o DUAL, o sin idioma, se omiten antes de descargar. Desactivado: los nombres que muestran el idioma siguen yendo primero, y el archivo decide al importar."
 }

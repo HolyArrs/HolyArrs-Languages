@@ -2934,5 +2934,6 @@
 	"server.downloads.could-not-pause-the-old-torrent": "Ezin izan da torrent zaharra pausatu hemen: {name}: {error}",
 	"server.downloads.paused-the-old-torrent-after-confirming": "Torrent zaharra pausatu da, bere ordezkoa baieztatu ondoren hemen: {name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "torrent zahar hau pausatuta dago oraindik qBittorrent-en. Berrekin han eta saiatu berriro, edo aukeratu beste argitalpen bat",
-	"server.downloads.the-decision-for-this-has-changed": "({noun}) honen erabakia aldatu da"
+	"server.downloads.the-decision-for-this-has-changed": "({noun}) honen erabakia aldatu da",
+	"server.accounts.the-callback-address-must-be-an": "itzulera-helbideak https:// helbidea izan behar du; ireki HolyArrs https:// bidez"
 }

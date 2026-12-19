@@ -115,5 +115,6 @@
 	"settings.naming.idFilesOff": "Kapalı",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby ve Kodi (NFO)",
-	"settings.naming.idFilesBoth": "İkisi de"
+	"settings.naming.idFilesBoth": "İkisi de",
+	"settings.naming.deletedTracks": "Silinen parçalar"
 }

@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "ನನ್ನ ವೀಕ್ಷಣಾ ಪಟ್ಟಿಯಿಂದ ಚಲನಚಿತ್ರಗಳನ್ನು ವಿನಂತಿಸಿ",
 	"accounts.wetrakr.shows": "ನನ್ನ ವೀಕ್ಷಣಾ ಪಟ್ಟಿಯಿಂದ ಟಿವಿ ಶೋಗಳನ್ನು ವಿನಂತಿಸಿ",
 	"accounts.wetrakr.onSite": "WeTrakr ತೆರೆಯಿರಿ",
-	"accounts.wetrakr.reading": "WeTrakr ವೀಕ್ಷಣಾ ಪಟ್ಟಿಯನ್ನು ಓದಲಾಗುತ್ತಿದೆ"
+	"accounts.wetrakr.reading": "WeTrakr ವೀಕ್ಷಣಾ ಪಟ್ಟಿಯನ್ನು ಓದಲಾಗುತ್ತಿದೆ",
+	"accounts.sso.callbackHttp": "http:// ಕಾಲ್‌ಬ್ಯಾಕ್‌ನೊಂದಿಗೆ ಸೈನ್ ಇನ್ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ. HolyArrs ಅನ್ನು ಅದರ https:// ವಿಳಾಸದಲ್ಲಿ ತೆರೆಯಿರಿ (ಉದಾಹರಣೆಗೆ reverse proxy ಹಿಂದೆ), ನಂತರ ಕಾಲ್‌ಬ್ಯಾಕ್ ಅನ್ನು ಮತ್ತೆ ನಕಲಿಸಿ."
 }

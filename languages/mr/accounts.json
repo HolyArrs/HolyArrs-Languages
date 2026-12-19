@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "माझ्या वॉचलिस्टमधील चित्रपटांची विनंती करा",
 	"accounts.wetrakr.shows": "माझ्या वॉचलिस्टमधील मालिकांची विनंती करा",
 	"accounts.wetrakr.onSite": "WeTrakr उघडा",
-	"accounts.wetrakr.reading": "WeTrakr वॉचलिस्ट वाचत आहे"
+	"accounts.wetrakr.reading": "WeTrakr वॉचलिस्ट वाचत आहे",
+	"accounts.sso.callbackHttp": "http:// callback सह साइन-इन चालणार नाही. HolyArrs त्याच्या https:// पत्त्यावर (उदा. reverse proxy मागे) उघडा आणि callback पुन्हा कॉपी करा."
 }

@@ -980,5 +980,6 @@
 	"accounts.wetrakr.movies": "Richiedi i film dalla mia watchlist",
 	"accounts.wetrakr.shows": "Richiedi le serie dalla mia watchlist",
 	"accounts.wetrakr.onSite": "Apri WeTrakr",
-	"accounts.wetrakr.reading": "Lettura della watchlist di WeTrakr"
+	"accounts.wetrakr.reading": "Lettura della watchlist di WeTrakr",
+	"accounts.sso.callbackHttp": "L'accesso non funzionerà con un callback http://. Apri HolyArrs al suo indirizzo https:// (per esempio dietro un reverse proxy), poi copia di nuovo il callback."
 }
