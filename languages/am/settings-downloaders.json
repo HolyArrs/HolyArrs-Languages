@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "አቆየውና ማሳየቱን ቀጥል",
 	"settings.downloaders.folderPaths": "የዱካ ካርታ",
 	"settings.downloaders.colTheirs": "{app} የሚያየው",
-	"settings.downloaders.colOurs": "HolyArrs የሚያየው"
+	"settings.downloaders.colOurs": "HolyArrs የሚያየው",
+	"settings.downloaders.space": "ለመፍታት ቦታ ያስቀምጡ",
+	"settings.downloaders.spaceOn": "ማውረድ ለመፍታትና ለማስመጣት በጣም ትንሽ ቦታ የሚተው ከሆነ ይጠብቁ።",
+	"settings.downloaders.spaceHint": "የአካባቢ አቃፊዎችን HolyArrs እንደሚያያቸው ይጠቀሙ። የመፍቻ አቃፊውን ባዶ ካደረጉ የማውረጃ ድራይቭ ይጠቀማል። HolyArrs ቦታ ማረጋገጥ ካልቻለ አዲስ ውርዶች ይጠብቃሉ።",
+	"settings.downloaders.estimate": "የተፈታው መጠን ግምት ከማህደሩ መቶኛ አንጻር",
+	"settings.downloaders.spaceFrom": "የውርድ አቃፊ",
+	"settings.downloaders.spaceTo": "የመፍቻ አቃፊ",
+	"settings.downloaders.copy": "በማስመጣት ጊዜ በመፍቻ ድራይቭ ላይ ለተጨማሪ ቅጂ ቦታ ፍቀድ።"
 }

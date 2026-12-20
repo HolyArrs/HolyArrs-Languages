@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 ta so'rov",
 	"downloads.hsum.requests": "{n} ta so'rov",
 	"downloads.hsum.change": "1 ta o'zgarish",
-	"downloads.hsum.changes": "{n} ta o'zgarish"
+	"downloads.hsum.changes": "{n} ta o'zgarish",
+	"downloads.space.wait": "Joy kutilmoqda",
+	"downloads.space.unknown": "Joyni tekshirib bo'lmadi. Sozlamalar > Yuklamalarni boshqarish bo'limidagi jildlarni tekshiring.",
+	"downloads.space.control": "HolyArrs bu o'tkazishni to'xtata yoki davom ettira olmadi. Yuklagichni tekshiring.",
+	"downloads.space.behind": "{name} kutilmoqda.",
+	"downloads.space.short": "Yana {size} kerak."
 }

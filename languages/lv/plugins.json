@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Avoti",
 	"plugins.cat.tools": "Rīki",
 	"plugins.download": "{n} lejupielāde",
-	"plugins.offline": "Bezsaistes režīms ir ieslēgts"
+	"plugins.offline": "Bezsaistes režīms ir ieslēgts",
+	"plugins.netLockCheckFailed": "HolyArrs nevarēja apstiprināt spraudņu tīkla slēdzi, kas ierobežo katru spraudni ar tā norādītajām vietnēm. Pārbaude šajā sistēmā neizdevās nenoskaidrota iemesla dēļ. HolyArrs žurnālā ir minēts neizdevies solis."
 }

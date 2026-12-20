@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 kérés",
 	"downloads.hsum.requests": "{n} kérés",
 	"downloads.hsum.change": "1 módosítás",
-	"downloads.hsum.changes": "{n} módosítás"
+	"downloads.hsum.changes": "{n} módosítás",
+	"downloads.space.wait": "Helyre vár",
+	"downloads.space.unknown": "A hely nem ellenőrizhető. Nézze meg a mappákat a Beállítások > Letöltések kezelése oldalon.",
+	"downloads.space.control": "A HolyArrs nem tudta szüneteltetni vagy folytatni ezt az átvitelt. Ellenőrizze a letöltőt.",
+	"downloads.space.behind": "Várakozás erre: {name}.",
+	"downloads.space.short": "Még {size} kell."
 }

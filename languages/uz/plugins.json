@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Manbalar",
 	"plugins.cat.tools": "Vositalar",
 	"plugins.download": "{n} ta yuklab olish",
-	"plugins.offline": "Oflayn rejim yoqilgan"
+	"plugins.offline": "Oflayn rejim yoqilgan",
+	"plugins.netLockCheckFailed": "HolyArrs har bir plaginni o'zi ko'rsatgan saytlar bilan cheklaydigan plaginlar tarmoq qulfini tasdiqlay olmadi. Tekshiruv bu tizimda aniqlab bo'lmagan sabab bilan muvaffaqiyatsiz bo'ldi. HolyArrs jurnalida muvaffaqiyatsiz bo'lgan qadam nomi bor."
 }

@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Palikti ir toliau rodyti",
 	"settings.downloaders.folderPaths": "Kelių susiejimas",
 	"settings.downloaders.colTheirs": "Ką mato {app}",
-	"settings.downloaders.colOurs": "Ką mato HolyArrs"
+	"settings.downloaders.colOurs": "Ką mato HolyArrs",
+	"settings.downloaders.space": "Rezervuoti vietą išpakavimui",
+	"settings.downloaders.spaceOn": "Laukti, kai atsisiuntimas paliktų per mažai vietos išpakuoti ir importuoti.",
+	"settings.downloaders.spaceHint": "Naudokite vietinius aplankus taip, kaip juos mato HolyArrs. Palikite išpakavimo aplanką tuščią, kad būtų naudojamas atsisiuntimų diskas. Nauji atsisiuntimai laukia, jei HolyArrs negali patikrinti vietos.",
+	"settings.downloaders.estimate": "Numatomas išpakuotas dydis kaip archyvo procentas",
+	"settings.downloaders.spaceFrom": "Atsisiuntimų aplankas",
+	"settings.downloaders.spaceTo": "Išpakavimo aplankas",
+	"settings.downloaders.copy": "Importuojant palikti vietos papildomai kopijai išpakavimo diske."
 }

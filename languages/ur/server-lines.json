@@ -2941,5 +2941,6 @@
 	"server.downloads.paused-the-old-torrent-after-confirming": "{name} میں اس کا متبادل تصدیق ہونے کے بعد پرانا ٹورنٹ روک دیا گیا",
 	"server.downloads.this-earlier-torrent-is-still-paused": "یہ پچھلا ٹورنٹ qBittorrent میں ابھی تک رکا ہوا ہے۔ وہاں اسے دوبارہ چلائیں اور پھر کوشش کریں، یا کوئی اور ریلیز چنیں",
 	"server.downloads.the-decision-for-this-has-changed": "اس {noun} کے لیے فیصلہ بدل گیا ہے",
-	"server.accounts.the-callback-address-must-be-an": "کال بیک ایڈریس https:// ایڈریس ہونا چاہیے؛ HolyArrs کو https:// پر کھولیں"
+	"server.accounts.the-callback-address-must-be-an": "کال بیک ایڈریس https:// ایڈریس ہونا چاہیے؛ HolyArrs کو https:// پر کھولیں",
+	"server.migrate.stop-looking-for-deleted-tracks": "حذف شدہ ٹریکس کی تلاش بند کریں"
 }

@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Behåll den och fortsätt visa den",
 	"settings.downloaders.folderPaths": "Sökvägsmappning",
 	"settings.downloaders.colTheirs": "Vad {app} ser",
-	"settings.downloaders.colOurs": "Vad HolyArrs ser"
+	"settings.downloaders.colOurs": "Vad HolyArrs ser",
+	"settings.downloaders.space": "Reservera utrymme för uppackning",
+	"settings.downloaders.spaceOn": "Vänta när en nedladdning skulle lämna för lite utrymme för att packa upp och importera.",
+	"settings.downloaders.spaceHint": "Använd lokala mappar så som HolyArrs ser dem. Lämna uppackningsmappen tom för att använda nedladdningsenheten. Nya nedladdningar väntar om HolyArrs inte kan kontrollera utrymmet.",
+	"settings.downloaders.estimate": "Uppskattad uppackad storlek som procent av arkivet",
+	"settings.downloaders.spaceFrom": "Nedladdningsmapp",
+	"settings.downloaders.spaceTo": "Uppackningsmapp",
+	"settings.downloaders.copy": "Lämna plats för en extra kopia på uppackningsenheten under import."
 }

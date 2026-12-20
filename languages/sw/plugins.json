@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Vyanzo",
 	"plugins.cat.tools": "Zana",
 	"plugins.download": "Upakuaji {n}",
-	"plugins.offline": "Hali ya nje ya mtandao imewashwa"
+	"plugins.offline": "Hali ya nje ya mtandao imewashwa",
+	"plugins.netLockCheckFailed": "HolyArrs haikuweza kuthibitisha kufuli ya mtandao ya programu jalizi, inayodhibiti kila programu jalizi kwa tovuti inazoorodhesha. Ukaguzi ulishindwa kwenye mfumo huu kwa sababu isiyoweza kubainishwa. Kumbukumbu za HolyArrs zinataja hatua iliyoshindwa."
 }

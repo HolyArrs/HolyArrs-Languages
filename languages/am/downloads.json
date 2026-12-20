@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 ጥያቄ",
 	"downloads.hsum.requests": "{n} ጥያቄዎች",
 	"downloads.hsum.change": "1 ለውጥ",
-	"downloads.hsum.changes": "{n} ለውጦች"
+	"downloads.hsum.changes": "{n} ለውጦች",
+	"downloads.space.wait": "ቦታ በመጠበቅ ላይ",
+	"downloads.space.unknown": "ቦታን ማረጋገጥ አልተቻለም። በቅንብሮች > የውርድ አያያዝ ውስጥ ያሉትን አቃፊዎች ይመልከቱ።",
+	"downloads.space.control": "HolyArrs ይህን ማስተላለፍ ማቆም ወይም መቀጠል አልቻለም። አውራጁን ይመልከቱ።",
+	"downloads.space.behind": "{name}ን በመጠበቅ ላይ።",
+	"downloads.space.short": "ተጨማሪ {size} ያስፈልጋል።"
 }

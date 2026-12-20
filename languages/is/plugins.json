@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Heimildir",
 	"plugins.cat.tools": "Verkfæri",
 	"plugins.download": "{n} niðurhal",
-	"plugins.offline": "Ótengdur hamur er á"
+	"plugins.offline": "Ótengdur hamur er á",
+	"plugins.netLockCheckFailed": "HolyArrs gat ekki staðfest netlás viðbóta, sem takmarkar hverja viðbót við vefsvæðin sem hún tilgreinir. Athugunin mistókst á þessu kerfi af ástæðu sem ekki tókst að finna. Í HolyArrs-skránni kemur fram hvaða skref mistókst."
 }

@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 అభ్యర్థన",
 	"downloads.hsum.requests": "{n} అభ్యర్థనలు",
 	"downloads.hsum.change": "1 మార్పు",
-	"downloads.hsum.changes": "{n} మార్పులు"
+	"downloads.hsum.changes": "{n} మార్పులు",
+	"downloads.space.wait": "స్థలం కోసం వేచి ఉంది",
+	"downloads.space.unknown": "స్థలాన్ని తనిఖీ చేయడం సాధ్యం కాదు. సెట్టింగ్‌లు > డౌన్‌లోడ్ నిర్వహణలో ఫోల్డర్‌లను తనిఖీ చేయండి.",
+	"downloads.space.control": "HolyArrs ఈ బదిలీని పాజ్ చేయలేకపోయింది లేదా కొనసాగించలేకపోయింది. డౌన్‌లోడర్‌ను తనిఖీ చేయండి.",
+	"downloads.space.behind": "{name} కోసం వేచి ఉంది.",
+	"downloads.space.short": "మరో {size} కావాలి."
 }

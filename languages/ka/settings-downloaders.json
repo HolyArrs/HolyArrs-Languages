@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "შენახვა და ჩვენების გაგრძელება",
 	"settings.downloaders.folderPaths": "გზების შესაბამისობა",
 	"settings.downloaders.colTheirs": "რას ხედავს {app}",
-	"settings.downloaders.colOurs": "რას ხედავს HolyArrs"
+	"settings.downloaders.colOurs": "რას ხედავს HolyArrs",
+	"settings.downloaders.space": "ადგილის დაჯავშნა ამოარქივებისთვის",
+	"settings.downloaders.spaceOn": "დაელოდე, როცა ჩამოტვირთვა ამოარქივებისა და იმპორტისთვის ძალიან ცოტა ადგილს დატოვებს.",
+	"settings.downloaders.spaceHint": "გამოიყენეთ ლოკალური საქაღალდეები ისე, როგორც მათ HolyArrs ხედავს. ამოარქივების საქაღალდე დატოვეთ ცარიელი, რომ ჩამოტვირთვის დისკი გამოიყენოს. ახალი ჩამოტვირთვები ელოდება, თუ HolyArrs ადგილს ვერ შეამოწმებს.",
+	"settings.downloaders.estimate": "ამოარქივებული ზომის შეფასება არქივის პროცენტად",
+	"settings.downloaders.spaceFrom": "ჩამოტვირთვის საქაღალდე",
+	"settings.downloaders.spaceTo": "ამოარქივების საქაღალდე",
+	"settings.downloaders.copy": "იმპორტისას დატოვე ადგილი დამატებითი ასლისთვის ამოარქივების დისკზე."
 }

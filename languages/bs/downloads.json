@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 zahtjev",
 	"downloads.hsum.requests": "{n} zahtjeva",
 	"downloads.hsum.change": "1 promjena",
-	"downloads.hsum.changes": "{n} promjena"
+	"downloads.hsum.changes": "{n} promjena",
+	"downloads.space.wait": "Čeka se na prostor",
+	"downloads.space.unknown": "Nije moguće provjeriti prostor. Provjerite foldere u Postavke > Rukovanje preuzimanjima.",
+	"downloads.space.control": "HolyArrs nije mogao pauzirati ili nastaviti ovaj prenos. Provjerite program za preuzimanje.",
+	"downloads.space.behind": "Čeka se {name}.",
+	"downloads.space.short": "Treba još {size}."
 }

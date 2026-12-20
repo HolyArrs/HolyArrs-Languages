@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "ఉంచి, చూపిస్తూ ఉండండి",
 	"settings.downloaders.folderPaths": "పాత్ మ్యాపింగ్",
 	"settings.downloaders.colTheirs": "{app} చూసేది",
-	"settings.downloaders.colOurs": "HolyArrs చూసేది"
+	"settings.downloaders.colOurs": "HolyArrs చూసేది",
+	"settings.downloaders.space": "అన్‌ప్యాక్ కోసం స్థలం కేటాయించు",
+	"settings.downloaders.spaceOn": "డౌన్‌లోడ్ వల్ల అన్‌ప్యాక్ మరియు ఇంపోర్ట్‌కు చాలా తక్కువ స్థలం మిగిలితే వేచి ఉండు.",
+	"settings.downloaders.spaceHint": "HolyArrs చూసే విధంగా లోకల్ ఫోల్డర్‌లను ఉపయోగించండి. డౌన్‌లోడ్ డ్రైవ్‌ను ఉపయోగించడానికి అన్‌ప్యాక్ ఫోల్డర్‌ను ఖాళీగా ఉంచండి. HolyArrs స్థలాన్ని తనిఖీ చేయలేకపోతే కొత్త డౌన్‌లోడ్‌లు వేచి ఉంటాయి.",
+	"settings.downloaders.estimate": "ఆర్కైవ్ శాతంగా అంచనా వేసిన అన్‌ప్యాక్ పరిమాణం",
+	"settings.downloaders.spaceFrom": "డౌన్‌లోడ్ ఫోల్డర్",
+	"settings.downloaders.spaceTo": "అన్‌ప్యాక్ ఫోల్డర్",
+	"settings.downloaders.copy": "ఇంపోర్ట్ సమయంలో అన్‌ప్యాక్ డ్రైవ్‌లో అదనపు కాపీకి స్థలం వదులు."
 }

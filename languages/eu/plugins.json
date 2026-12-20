@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Iturriak",
 	"plugins.cat.tools": "Tresnak",
 	"plugins.download": "{n} deskarga",
-	"plugins.offline": "Lineaz kanpoko modua aktibatuta dago"
+	"plugins.offline": "Lineaz kanpoko modua aktibatuta dago",
+	"plugins.netLockCheckFailed": "HolyArrsek ezin izan du pluginen sare-blokeoa baieztatu, plugin bakoitza zerrendatzen dituen webguneetara mugatzen duena. Egiaztapenak huts egin du sistema honetan, zergatia zehaztu ezin izan duen arrazoi batengatik. HolyArrsen erregistroak huts egin duen urratsa aipatzen du."
 }

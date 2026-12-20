@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Simpan dan tetap tampilkan",
 	"settings.downloaders.folderPaths": "Pemetaan path",
 	"settings.downloaders.colTheirs": "Yang dilihat {app}",
-	"settings.downloaders.colOurs": "Yang dilihat HolyArrs"
+	"settings.downloaders.colOurs": "Yang dilihat HolyArrs",
+	"settings.downloaders.space": "Sisihkan ruang untuk mengekstrak",
+	"settings.downloaders.spaceOn": "Tunggu saat unduhan akan menyisakan terlalu sedikit ruang untuk mengekstrak dan mengimpor.",
+	"settings.downloaders.spaceHint": "Gunakan folder lokal seperti yang dilihat HolyArrs. Biarkan folder ekstrak kosong untuk memakai drive unduhan. Unduhan baru menunggu jika HolyArrs tidak bisa memeriksa ruang.",
+	"settings.downloaders.estimate": "Perkiraan ukuran setelah diekstrak sebagai persentase dari arsip",
+	"settings.downloaders.spaceFrom": "Folder unduhan",
+	"settings.downloaders.spaceTo": "Folder ekstrak",
+	"settings.downloaders.copy": "Sisakan ruang untuk satu salinan tambahan di drive ekstrak saat mengimpor."
 }

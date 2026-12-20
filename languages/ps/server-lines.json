@@ -2941,5 +2941,6 @@
 	"server.downloads.paused-the-old-torrent-after-confirming": "په {name} کې د هغه د ځای ناستي تایید وروسته زوړ تورنټ ودرول شو",
 	"server.downloads.this-earlier-torrent-is-still-paused": "دا پخوانی تورنټ په qBittorrent کې لا هم ودرول شوی دی. هلته یې بیا پیل کړئ او بیا هڅه وکړئ، یا بل Release وټاکئ",
 	"server.downloads.the-decision-for-this-has-changed": "د دې {noun} لپاره پرېکړه بدله شوې ده",
-	"server.accounts.the-callback-address-must-be-an": "د callback پته باید https:// پته وي؛ HolyArrs د https:// له لارې پرانیزئ"
+	"server.accounts.the-callback-address-must-be-an": "د callback پته باید https:// پته وي؛ HolyArrs د https:// له لارې پرانیزئ",
+	"server.migrate.stop-looking-for-deleted-tracks": "د ړنګو شویو ټریکونو لټون ودروئ"
 }

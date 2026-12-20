@@ -2941,5 +2941,6 @@
 	"server.downloads.paused-the-old-torrent-after-confirming": "{name} daxilində əvəzedicisi təsdiqləndikdən sonra köhnə torrent dayandırıldı",
 	"server.downloads.this-earlier-torrent-is-still-paused": "bu əvvəlki torrent qBittorrent-də hələ də dayandırılıb. Orada davam etdirib yenidən cəhd edin və ya başqa Buraxılış seçin",
 	"server.downloads.the-decision-for-this-has-changed": "bu {noun} üçün qərar dəyişib",
-	"server.accounts.the-callback-address-must-be-an": "geri çağırış ünvanı https:// ünvanı olmalıdır; HolyArrs-ı https:// ilə açın"
+	"server.accounts.the-callback-address-must-be-an": "geri çağırış ünvanı https:// ünvanı olmalıdır; HolyArrs-ı https:// ilə açın",
+	"server.migrate.stop-looking-for-deleted-tracks": "Silinmiş trekləri axtarmağı dayandır"
 }

@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 verzoek",
 	"downloads.hsum.requests": "{n} verzoeken",
 	"downloads.hsum.change": "1 wijziging",
-	"downloads.hsum.changes": "{n} wijzigingen"
+	"downloads.hsum.changes": "{n} wijzigingen",
+	"downloads.space.wait": "Wachten op ruimte",
+	"downloads.space.unknown": "Kan de ruimte niet controleren. Controleer de mappen in Instellingen > Downloadafhandeling.",
+	"downloads.space.control": "HolyArrs kon deze overdracht niet pauzeren of hervatten. Controleer de Downloader.",
+	"downloads.space.behind": "Wachten op {name}.",
+	"downloads.space.short": "Heeft nog {size} nodig."
 }

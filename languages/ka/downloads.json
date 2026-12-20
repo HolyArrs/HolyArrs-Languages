@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 მოთხოვნა",
 	"downloads.hsum.requests": "{n} მოთხოვნა",
 	"downloads.hsum.change": "1 ცვლილება",
-	"downloads.hsum.changes": "{n} ცვლილება"
+	"downloads.hsum.changes": "{n} ცვლილება",
+	"downloads.space.wait": "ელოდება ადგილს",
+	"downloads.space.unknown": "ადგილის შემოწმება შეუძლებელია. შეამოწმეთ საქაღალდეები პარამეტრები > ჩამოტვირთვების დამუშავება.",
+	"downloads.space.control": "HolyArrs-მა ვერ შეაჩერა ან განაახლა ეს გადაცემა. შეამოწმეთ ჩამტვირთავი.",
+	"downloads.space.behind": "ელოდება: {name}.",
+	"downloads.space.short": "კიდევ {size} სჭირდება."
 }

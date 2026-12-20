@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Mantelo e seguir amosándoo",
 	"settings.downloaders.folderPaths": "Correspondencia de rutas",
 	"settings.downloaders.colTheirs": "O que ve {app}",
-	"settings.downloaders.colOurs": "O que ve HolyArrs"
+	"settings.downloaders.colOurs": "O que ve HolyArrs",
+	"settings.downloaders.space": "Reservar espazo para desempaquetar",
+	"settings.downloaders.spaceOn": "Agardar cando unha descarga deixaría moi pouco espazo para desempaquetar e importar.",
+	"settings.downloaders.spaceHint": "Usa cartafoles locais tal como os ve HolyArrs. Deixa baleiro o cartafol de desempaquetado para usar a unidade de descarga. As descargas novas agardan se HolyArrs non pode comprobar o espazo.",
+	"settings.downloaders.estimate": "Tamaño estimado desempaquetado como porcentaxe do arquivo",
+	"settings.downloaders.spaceFrom": "Cartafol de descargas",
+	"settings.downloaders.spaceTo": "Cartafol de desempaquetado",
+	"settings.downloaders.copy": "Deixar sitio para unha copia extra na unidade de desempaquetado durante a importación."
 }

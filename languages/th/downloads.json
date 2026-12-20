@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 คำขอ",
 	"downloads.hsum.requests": "{n} คำขอ",
 	"downloads.hsum.change": "1 การเปลี่ยนแปลง",
-	"downloads.hsum.changes": "{n} การเปลี่ยนแปลง"
+	"downloads.hsum.changes": "{n} การเปลี่ยนแปลง",
+	"downloads.space.wait": "กำลังรอพื้นที่",
+	"downloads.space.unknown": "ตรวจสอบพื้นที่ไม่ได้ ตรวจสอบโฟลเดอร์ใน ตั้งค่า > การจัดการดาวน์โหลด",
+	"downloads.space.control": "HolyArrs หยุดชั่วคราวหรือทำการโอนนี้ต่อไม่ได้ ตรวจสอบตัวดาวน์โหลด",
+	"downloads.space.behind": "กำลังรอ {name}",
+	"downloads.space.short": "ต้องการอีก {size}"
 }

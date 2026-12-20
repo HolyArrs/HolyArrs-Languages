@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "保留并继续显示",
 	"settings.downloaders.folderPaths": "路径映射",
 	"settings.downloaders.colTheirs": "{app} 看到的路径",
-	"settings.downloaders.colOurs": "HolyArrs 看到的路径"
+	"settings.downloaders.colOurs": "HolyArrs 看到的路径",
+	"settings.downloaders.space": "为解压预留空间",
+	"settings.downloaders.spaceOn": "当下载会导致没有足够空间解压和导入时，先等待。",
+	"settings.downloaders.spaceHint": "请使用 HolyArrs 能看到的本地文件夹。解压文件夹留空则使用下载所在的驱动器。如果 HolyArrs 无法检查空间，新下载会等待。",
+	"settings.downloaders.estimate": "解压后的预计大小（占压缩包的百分比）",
+	"settings.downloaders.spaceFrom": "下载文件夹",
+	"settings.downloaders.spaceTo": "解压文件夹",
+	"settings.downloaders.copy": "导入期间在解压驱动器上为额外的一份副本留出空间。"
 }

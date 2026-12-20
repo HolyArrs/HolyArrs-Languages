@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Сақтау және көрсете беру",
 	"settings.downloaders.folderPaths": "Жолдарды сәйкестендіру",
 	"settings.downloaders.colTheirs": "{app} не көреді",
-	"settings.downloaders.colOurs": "HolyArrs не көреді"
+	"settings.downloaders.colOurs": "HolyArrs не көреді",
+	"settings.downloaders.space": "Ашу үшін орын сақтау",
+	"settings.downloaders.spaceOn": "Жүктеу ашу мен импорттау үшін тым аз орын қалдыратын болса, күту.",
+	"settings.downloaders.spaceHint": "Жергілікті қалталарды HolyArrs көретіндей пайдаланыңыз. Жүктеу дискісін пайдалану үшін ашу қалтасын бос қалдырыңыз. HolyArrs орынды тексере алмаса, жаңа жүктеулер күтеді.",
+	"settings.downloaders.estimate": "Ашылған көлемнің архивке шаққандағы болжамды пайызы",
+	"settings.downloaders.spaceFrom": "Жүктеу қалтасы",
+	"settings.downloaders.spaceTo": "Ашу қалтасы",
+	"settings.downloaders.copy": "Импорт кезінде ашу дискісінде қосымша көшірмеге орын қалдыру."
 }

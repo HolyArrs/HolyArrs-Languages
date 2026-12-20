@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "১টি অনুরোধ",
 	"downloads.hsum.requests": "{n}টি অনুরোধ",
 	"downloads.hsum.change": "১টি পরিবর্তন",
-	"downloads.hsum.changes": "{n}টি পরিবর্তন"
+	"downloads.hsum.changes": "{n}টি পরিবর্তন",
+	"downloads.space.wait": "জায়গার জন্য অপেক্ষা করছে",
+	"downloads.space.unknown": "জায়গা যাচাই করা যাচ্ছে না। সেটিংস > ডাউনলোড ব্যবস্থাপনায় ফোল্ডারগুলো দেখুন।",
+	"downloads.space.control": "HolyArrs এই ট্রান্সফার থামাতে বা আবার চালু করতে পারেনি। ডাউনলোডার দেখুন।",
+	"downloads.space.behind": "{name}-এর জন্য অপেক্ষা করছে।",
+	"downloads.space.short": "আরও {size} দরকার।"
 }

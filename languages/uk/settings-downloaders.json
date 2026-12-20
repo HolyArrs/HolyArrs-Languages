@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Залишити й далі показувати",
 	"settings.downloaders.folderPaths": "Зіставлення шляхів",
 	"settings.downloaders.colTheirs": "Що бачить {app}",
-	"settings.downloaders.colOurs": "Що бачить HolyArrs"
+	"settings.downloaders.colOurs": "Що бачить HolyArrs",
+	"settings.downloaders.space": "Резервувати місце для розпакування",
+	"settings.downloaders.spaceOn": "Чекати, якщо після завантаження залишиться надто мало місця для розпакування та імпорту.",
+	"settings.downloaders.spaceHint": "Указуйте локальні папки так, як їх бачить HolyArrs. Залиште папку розпакування порожньою, щоб використовувати диск завантаження. Нові завантаження чекають, якщо HolyArrs не може перевірити місце.",
+	"settings.downloaders.estimate": "Очікуваний розмір після розпакування у відсотках від архіву",
+	"settings.downloaders.spaceFrom": "Папка завантаження",
+	"settings.downloaders.spaceTo": "Папка розпакування",
+	"settings.downloaders.copy": "Під час імпорту залишати місце для додаткової копії на диску розпакування."
 }

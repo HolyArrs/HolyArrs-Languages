@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Izvori",
 	"plugins.cat.tools": "Alati",
 	"plugins.download": "{n} preuzimanje",
-	"plugins.offline": "Izvanmrežni način je uključen"
+	"plugins.offline": "Izvanmrežni način je uključen",
+	"plugins.netLockCheckFailed": "HolyArrs nije mogao potvrditi mrežnu bravu dodataka, koja svaki dodatak ograničava na web-stranice koje navede. Provjera nije uspjela na ovom sustavu zbog razloga koji nije mogao utvrditi. HolyArrs zapisnik navodi korak koji nije uspio."
 }

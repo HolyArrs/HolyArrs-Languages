@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "រក្សាទុក ហើយបន្តបង្ហាញ",
 	"settings.downloaders.folderPaths": "ការផ្គូផ្គងផ្លូវ",
 	"settings.downloaders.colTheirs": "អ្វីដែល {app} ឃើញ",
-	"settings.downloaders.colOurs": "អ្វីដែល HolyArrs ឃើញ"
+	"settings.downloaders.colOurs": "អ្វីដែល HolyArrs ឃើញ",
+	"settings.downloaders.space": "បម្រុងទំហំទំនេរសម្រាប់ការពន្លា",
+	"settings.downloaders.spaceOn": "រង់ចាំនៅពេលការទាញយកនឹងទុកទំហំតិចពេកសម្រាប់ពន្លា និងនាំចូល។",
+	"settings.downloaders.spaceHint": "ប្រើថតមូលដ្ឋានដូចដែល HolyArrs មើលឃើញ។ ទុកថតពន្លាឱ្យនៅទទេ ដើម្បីប្រើដ្រាយទាញយក។ ការទាញយកថ្មីនឹងរង់ចាំ ប្រសិនបើ HolyArrs មិនអាចពិនិត្យទំហំបាន។",
+	"settings.downloaders.estimate": "ទំហំប៉ាន់ស្មានបន្ទាប់ពីពន្លាជាភាគរយនៃឯកសារបណ្ដុំ",
+	"settings.downloaders.spaceFrom": "ថតទាញយក",
+	"settings.downloaders.spaceTo": "ថតពន្លា",
+	"settings.downloaders.copy": "ទុកទំហំសម្រាប់ច្បាប់ចម្លងបន្ថែមលើដ្រាយពន្លាអំឡុងពេលនាំចូល។"
 }

@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "残して表示し続ける",
 	"settings.downloaders.folderPaths": "パスの対応付け",
 	"settings.downloaders.colTheirs": "{app} から見たパス",
-	"settings.downloaders.colOurs": "HolyArrs から見たパス"
+	"settings.downloaders.colOurs": "HolyArrs から見たパス",
+	"settings.downloaders.space": "展開用の空き容量を確保",
+	"settings.downloaders.spaceOn": "ダウンロードにより展開とインポートの空き容量が足りなくなる場合は待機する。",
+	"settings.downloaders.spaceHint": "HolyArrsから見えるローカルフォルダーを指定してください。展開フォルダーを空にすると、ダウンロード先のドライブを使います。HolyArrsが空き容量を確認できない場合、新しいダウンロードは待機します。",
+	"settings.downloaders.estimate": "展開後の推定サイズ（アーカイブに対する割合）",
+	"settings.downloaders.spaceFrom": "ダウンロードフォルダー",
+	"settings.downloaders.spaceTo": "展開フォルダー",
+	"settings.downloaders.copy": "インポート中、展開ドライブに追加コピー分の空きを確保する。"
 }

@@ -2941,5 +2941,6 @@
 	"server.downloads.paused-the-old-torrent-after-confirming": "Pausade den gamla torrenten efter att ersättaren bekräftats i {name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "den här tidigare torrenten är fortfarande pausad i qBittorrent. Återuppta den där och försök igen, eller välj en annan release",
 	"server.downloads.the-decision-for-this-has-changed": "beslutet för den här {noun} har ändrats",
-	"server.accounts.the-callback-address-must-be-an": "callback-adressen måste vara en https://-adress; öppna HolyArrs över https://"
+	"server.accounts.the-callback-address-must-be-an": "callback-adressen måste vara en https://-adress; öppna HolyArrs över https://",
+	"server.migrate.stop-looking-for-deleted-tracks": "Sluta leta efter raderade spår"
 }

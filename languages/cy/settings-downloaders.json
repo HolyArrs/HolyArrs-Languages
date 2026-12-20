@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Ei gadw a dal i'w ddangos",
 	"settings.downloaders.folderPaths": "Mapio llwybrau",
 	"settings.downloaders.colTheirs": "Beth mae {app} yn ei weld",
-	"settings.downloaders.colOurs": "Beth mae HolyArrs yn ei weld"
+	"settings.downloaders.colOurs": "Beth mae HolyArrs yn ei weld",
+	"settings.downloaders.space": "Neilltuo lle ar gyfer dadbacio",
+	"settings.downloaders.spaceOn": "Aros pan fyddai lawrlwythiad yn gadael rhy ychydig o le i ddadbacio a mewnforio.",
+	"settings.downloaders.spaceHint": "Defnyddiwch ffolderi lleol fel y mae HolyArrs yn eu gweld. Gadewch y ffolder dadbacio'n wag i ddefnyddio'r gyriant lawrlwytho. Mae lawrlwythiadau newydd yn aros os na all HolyArrs wirio'r lle.",
+	"settings.downloaders.estimate": "Maint amcangyfrifedig wedi'i ddadbacio fel canran o'r archif",
+	"settings.downloaders.spaceFrom": "Ffolder lawrlwytho",
+	"settings.downloaders.spaceTo": "Ffolder dadbacio",
+	"settings.downloaders.copy": "Caniatáu lle i gopi ychwanegol ar y gyriant dadbacio wrth fewnforio."
 }

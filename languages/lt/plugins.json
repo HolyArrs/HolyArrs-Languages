@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Šaltiniai",
 	"plugins.cat.tools": "Įrankiai",
 	"plugins.download": "{n} atsisiuntimas",
-	"plugins.offline": "Neprisijungus režimas įjungtas"
+	"plugins.offline": "Neprisijungus režimas įjungtas",
+	"plugins.netLockCheckFailed": "HolyArrs nepavyko patvirtinti papildinių tinklo užrakto, kuris riboja kiekvieną papildinį jo nurodytomis svetainėmis. Patikra šioje sistemoje nepavyko dėl nenustatytos priežasties. HolyArrs žurnale nurodytas nepavykęs veiksmas."
 }

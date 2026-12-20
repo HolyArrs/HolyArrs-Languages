@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Surse",
 	"plugins.cat.tools": "Unelte",
 	"plugins.download": "{n} descărcare",
-	"plugins.offline": "Modul offline este pornit"
+	"plugins.offline": "Modul offline este pornit",
+	"plugins.netLockCheckFailed": "HolyArrs nu a putut confirma blocarea de rețea a pluginurilor, care limitează fiecare plugin la site-urile pe care le listează. Verificarea a eșuat pe acest sistem dintr-un motiv pe care nu l-a putut stabili. Jurnalul HolyArrs numește pasul care a eșuat."
 }

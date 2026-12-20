@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "リクエスト 1 件",
 	"downloads.hsum.requests": "リクエスト {n} 件",
 	"downloads.hsum.change": "変更 1 件",
-	"downloads.hsum.changes": "変更 {n} 件"
+	"downloads.hsum.changes": "変更 {n} 件",
+	"downloads.space.wait": "空き容量を待機中",
+	"downloads.space.unknown": "空き容量を確認できません。設定 > ダウンロードの処理でフォルダーを確認してください。",
+	"downloads.space.control": "HolyArrsはこの転送を一時停止または再開できませんでした。ダウンローダーを確認してください。",
+	"downloads.space.behind": "{name}を待機中。",
+	"downloads.space.short": "あと{size}必要です。"
 }

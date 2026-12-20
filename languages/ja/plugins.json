@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "ソース",
 	"plugins.cat.tools": "ツール",
 	"plugins.download": "{n}件のダウンロード",
-	"plugins.offline": "オフラインモードがオンです"
+	"plugins.offline": "オフラインモードがオンです",
+	"plugins.netLockCheckFailed": "HolyArrsはプラグインのネットワークロックを確認できませんでした。このロックは、各プラグインを宣言したウェブサイトだけに制限します。このシステムでは原因を特定できない理由でチェックに失敗しました。失敗した手順はHolyArrsのログに記載されています。"
 }

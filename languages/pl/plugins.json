@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Źródła",
 	"plugins.cat.tools": "Narzędzia",
 	"plugins.download": "{n} pobranie",
-	"plugins.offline": "Tryb offline jest włączony"
+	"plugins.offline": "Tryb offline jest włączony",
+	"plugins.netLockCheckFailed": "HolyArrs nie mógł potwierdzić blokady sieciowej wtyczek, która ogranicza każdą wtyczkę do witryn, które wymienia. Sprawdzanie nie powiodło się w tym systemie z powodu, którego nie udało się ustalić. Dziennik HolyArrs wskazuje krok, który się nie powiódł."
 }

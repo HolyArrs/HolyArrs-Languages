@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 درخواست",
 	"downloads.hsum.requests": "{n} درخواستیں",
 	"downloads.hsum.change": "1 تبدیلی",
-	"downloads.hsum.changes": "{n} تبدیلیاں"
+	"downloads.hsum.changes": "{n} تبدیلیاں",
+	"downloads.space.wait": "جگہ کا انتظار",
+	"downloads.space.unknown": "جگہ جانچی نہیں جا سکتی۔ ترتیبات > ڈاؤن لوڈ ہینڈلنگ میں فولڈرز دیکھیں۔",
+	"downloads.space.control": "HolyArrs اس منتقلی کو روک یا دوبارہ شروع نہیں کر سکا۔ ڈاؤن لوڈر دیکھیں۔",
+	"downloads.space.behind": "{name} کا انتظار۔",
+	"downloads.space.short": "مزید {size} درکار ہے۔"
 }

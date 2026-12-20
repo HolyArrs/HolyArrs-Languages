@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Tienilo e continua a mostrarlo",
 	"settings.downloaders.folderPaths": "Mappatura dei percorsi",
 	"settings.downloaders.colTheirs": "Cosa vede {app}",
-	"settings.downloaders.colOurs": "Cosa vede HolyArrs"
+	"settings.downloaders.colOurs": "Cosa vede HolyArrs",
+	"settings.downloaders.space": "Riserva spazio per l'estrazione",
+	"settings.downloaders.spaceOn": "Attendi quando un download lascerebbe troppo poco spazio per estrarre e importare.",
+	"settings.downloaders.spaceHint": "Usa le cartelle locali come le vede HolyArrs. Lascia vuota la cartella di estrazione per usare l'unità di download. I nuovi download restano in attesa se HolyArrs non riesce a controllare lo spazio.",
+	"settings.downloaders.estimate": "Dimensione stimata dopo l'estrazione, in percentuale dell'archivio",
+	"settings.downloaders.spaceFrom": "Cartella di download",
+	"settings.downloaders.spaceTo": "Cartella di estrazione",
+	"settings.downloaders.copy": "Lascia spazio per una copia extra sull'unità di estrazione durante l'importazione."
 }

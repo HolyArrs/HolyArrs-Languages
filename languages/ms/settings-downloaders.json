@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Simpan dan terus tunjukkan",
 	"settings.downloaders.folderPaths": "Pemetaan laluan",
 	"settings.downloaders.colTheirs": "Apa yang {app} lihat",
-	"settings.downloaders.colOurs": "Apa yang HolyArrs lihat"
+	"settings.downloaders.colOurs": "Apa yang HolyArrs lihat",
+	"settings.downloaders.space": "Simpan ruang untuk menyahmampat",
+	"settings.downloaders.spaceOn": "Tunggu apabila muat turun akan meninggalkan terlalu sedikit ruang untuk menyahmampat dan mengimport.",
+	"settings.downloaders.spaceHint": "Gunakan folder tempatan seperti yang dilihat oleh HolyArrs. Biarkan folder nyahmampat kosong untuk menggunakan pemacu muat turun. Muat turun baharu menunggu jika HolyArrs tidak dapat menyemak ruang.",
+	"settings.downloaders.estimate": "Anggaran saiz selepas nyahmampat sebagai peratusan arkib",
+	"settings.downloaders.spaceFrom": "Folder muat turun",
+	"settings.downloaders.spaceTo": "Folder nyahmampat",
+	"settings.downloaders.copy": "Sediakan ruang untuk satu salinan tambahan pada pemacu nyahmampat semasa import."
 }

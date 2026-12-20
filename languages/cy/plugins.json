@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Ffynonellau",
 	"plugins.cat.tools": "Offer",
 	"plugins.download": "{n} lawrlwythiad",
-	"plugins.offline": "Mae'r modd all-lein ymlaen"
+	"plugins.offline": "Mae'r modd all-lein ymlaen",
+	"plugins.netLockCheckFailed": "Methodd HolyArrs â chadarnhau clo rhwydwaith yr ategion, sy'n cadw pob ategyn at y gwefannau y mae'n eu rhestru. Methodd y gwiriad ar y system hon am reswm na allai ei nodi. Mae log HolyArrs yn enwi'r cam a fethodd."
 }

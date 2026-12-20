@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "রাখুন এবং দেখাতে থাকুন",
 	"settings.downloaders.folderPaths": "পাথ ম্যাপিং",
 	"settings.downloaders.colTheirs": "{app} যা দেখে",
-	"settings.downloaders.colOurs": "HolyArrs যা দেখে"
+	"settings.downloaders.colOurs": "HolyArrs যা দেখে",
+	"settings.downloaders.space": "আনপ্যাকের জন্য জায়গা রাখুন",
+	"settings.downloaders.spaceOn": "কোনো ডাউনলোড আনপ্যাক ও ইমপোর্টের জন্য খুব কম জায়গা রাখলে অপেক্ষা করুন।",
+	"settings.downloaders.spaceHint": "HolyArrs যেভাবে দেখে সেভাবে লোকাল ফোল্ডার ব্যবহার করুন। ডাউনলোড ড্রাইভ ব্যবহার করতে আনপ্যাক ফোল্ডার ফাঁকা রাখুন। HolyArrs জায়গা যাচাই করতে না পারলে নতুন ডাউনলোড অপেক্ষা করবে।",
+	"settings.downloaders.estimate": "আর্কাইভের শতাংশ হিসেবে আনপ্যাক করা আনুমানিক আকার",
+	"settings.downloaders.spaceFrom": "ডাউনলোড ফোল্ডার",
+	"settings.downloaders.spaceTo": "আনপ্যাক ফোল্ডার",
+	"settings.downloaders.copy": "ইমপোর্টের সময় আনপ্যাক ড্রাইভে একটি অতিরিক্ত কপির জন্য জায়গা রাখুন।"
 }

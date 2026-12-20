@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "ထားပြီး ဆက်ပြရန်",
 	"settings.downloaders.folderPaths": "လမ်းကြောင်း ချိတ်ဆက်မှု",
 	"settings.downloaders.colTheirs": "{app} မြင်သည့်အရာ",
-	"settings.downloaders.colOurs": "HolyArrs မြင်သည့်အရာ"
+	"settings.downloaders.colOurs": "HolyArrs မြင်သည့်အရာ",
+	"settings.downloaders.space": "ဖြည်ရန် နေရာ ကြိုထားပါ",
+	"settings.downloaders.spaceOn": "ဒေါင်းလုဒ်ကြောင့် ဖြည်ရန်နှင့် ထည့်သွင်းရန် နေရာ နည်းလွန်းမည်ဆိုလျှင် စောင့်ပါ။",
+	"settings.downloaders.spaceHint": "HolyArrs မြင်သည့်အတိုင်း ဒေသတွင်း ဖိုလ်ဒါများကို သုံးပါ။ ဒေါင်းလုဒ်ဒရိုက်ကို သုံးလိုပါက ဖြည်ရန်ဖိုလ်ဒါကို ဗလာထားပါ။ HolyArrs က နေရာ မစစ်နိုင်ပါက ဒေါင်းလုဒ်အသစ်များ စောင့်နေပါမည်။",
+	"settings.downloaders.estimate": "ဖိုင်ထုပ်၏ ရာခိုင်နှုန်းအဖြစ် ခန့်မှန်း ဖြည်ပြီးအရွယ်အစား",
+	"settings.downloaders.spaceFrom": "ဒေါင်းလုဒ် ဖိုလ်ဒါ",
+	"settings.downloaders.spaceTo": "ဖြည်ရန် ဖိုလ်ဒါ",
+	"settings.downloaders.copy": "ထည့်သွင်းနေစဉ် ဖြည်ရန်ဒရိုက်တွင် အပိုမိတ္တူတစ်ခုအတွက် နေရာချန်ပါ။"
 }

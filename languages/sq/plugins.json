@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Burime",
 	"plugins.cat.tools": "Mjete",
 	"plugins.download": "{n} shkarkim",
-	"plugins.offline": "Mënyra jashtë linje është aktive"
+	"plugins.offline": "Mënyra jashtë linje është aktive",
+	"plugins.netLockCheckFailed": "HolyArrs nuk mundi ta konfirmojë bllokimin e rrjetit të shtesave, që e kufizon çdo shtesë te sajtet që ajo liston. Kontrolli dështoi në këtë sistem për një arsye që nuk u përcaktua. Regjistri i HolyArrs emërton hapin që dështoi."
 }

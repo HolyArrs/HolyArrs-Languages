@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Fuentes",
 	"plugins.cat.tools": "Herramientas",
 	"plugins.download": "{n} descarga",
-	"plugins.offline": "El modo sin conexión está activado"
+	"plugins.offline": "El modo sin conexión está activado",
+	"plugins.netLockCheckFailed": "HolyArrs no pudo confirmar el bloqueo de red de los plugins, que limita cada plugin a los sitios web que enumera. La comprobación falló en este sistema por un motivo que no pudo determinar. El registro de HolyArrs indica el paso que falló."
 }

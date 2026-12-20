@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "בקשה אחת",
 	"downloads.hsum.requests": "{n} בקשות",
 	"downloads.hsum.change": "שינוי אחד",
-	"downloads.hsum.changes": "{n} שינויים"
+	"downloads.hsum.changes": "{n} שינויים",
+	"downloads.space.wait": "ממתין למקום",
+	"downloads.space.unknown": "אי אפשר לבדוק את המקום. בדקו את התיקיות בהגדרות > טיפול בהורדות.",
+	"downloads.space.control": "HolyArrs לא הצליח להשהות או להמשיך את ההעברה הזו. בדקו את המוריד.",
+	"downloads.space.behind": "ממתין ל-{name}.",
+	"downloads.space.short": "דרושים עוד {size}."
 }

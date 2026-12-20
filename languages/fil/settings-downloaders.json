@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Itago ito at patuloy na ipakita",
 	"settings.downloaders.folderPaths": "Pagmamapa ng path",
 	"settings.downloaders.colTheirs": "Ang nakikita ng {app}",
-	"settings.downloaders.colOurs": "Ang nakikita ng HolyArrs"
+	"settings.downloaders.colOurs": "Ang nakikita ng HolyArrs",
+	"settings.downloaders.space": "Magtabi ng espasyo para sa pag-unpack",
+	"settings.downloaders.spaceOn": "Maghintay kapag ang isang download ay mag-iiwan ng masyadong kaunting espasyo para i-unpack at i-import.",
+	"settings.downloaders.spaceHint": "Gamitin ang mga lokal na folder ayon sa nakikita ng HolyArrs. Iwanang blangko ang unpack folder para gamitin ang download drive. Maghihintay ang mga bagong download kung hindi ma-check ng HolyArrs ang espasyo.",
+	"settings.downloaders.estimate": "Tinatayang laki pagkatapos i-unpack bilang porsyento ng archive",
+	"settings.downloaders.spaceFrom": "Download folder",
+	"settings.downloaders.spaceTo": "Unpack folder",
+	"settings.downloaders.copy": "Magbigay ng espasyo para sa dagdag na kopya sa unpack drive habang nag-i-import."
 }

@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Kaynaklar",
 	"plugins.cat.tools": "Araçlar",
 	"plugins.download": "{n} indirme",
-	"plugins.offline": "Çevrimdışı mod açık"
+	"plugins.offline": "Çevrimdışı mod açık",
+	"plugins.netLockCheckFailed": "HolyArrs, her eklentiyi listelediği web siteleriyle sınırlayan eklenti ağ kilidini doğrulayamadı. Denetim bu sistemde belirlenemeyen bir nedenle başarısız oldu. HolyArrs günlüğü başarısız olan adımı belirtir."
 }

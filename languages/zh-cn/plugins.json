@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "来源",
 	"plugins.cat.tools": "工具",
 	"plugins.download": "{n} 次下载",
-	"plugins.offline": "离线模式已开启"
+	"plugins.offline": "离线模式已开启",
+	"plugins.netLockCheckFailed": "HolyArrs 无法确认插件网络锁，该锁会把每个插件限制在它列出的网站范围内。此系统上的检查因无法查明的原因而失败。HolyArrs 日志会注明失败的步骤。"
 }

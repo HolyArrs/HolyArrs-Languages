@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "Eskaera 1",
 	"downloads.hsum.requests": "{n} eskaera",
 	"downloads.hsum.change": "Aldaketa 1",
-	"downloads.hsum.changes": "{n} aldaketa"
+	"downloads.hsum.changes": "{n} aldaketa",
+	"downloads.space.wait": "Lekuaren zain",
+	"downloads.space.unknown": "Ezin da lekua egiaztatu. Begiratu karpetak Ezarpenak > Deskargen kudeaketa atalean.",
+	"downloads.space.control": "HolyArrsek ezin izan du transferentzia hau pausatu edo berrekin. Begiratu deskarga-kudeatzailea.",
+	"downloads.space.behind": "{name}(r)en zain.",
+	"downloads.space.short": "{size} gehiago behar ditu."
 }

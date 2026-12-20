@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Viri",
 	"plugins.cat.tools": "Orodja",
 	"plugins.download": "{n} prenos",
-	"plugins.offline": "Način brez povezave je vklopljen"
+	"plugins.offline": "Način brez povezave je vklopljen",
+	"plugins.netLockCheckFailed": "HolyArrs ni mogel potrditi omrežne ključavnice vtičnikov, ki vsak vtičnik omeji na spletna mesta, ki jih navede. Preverjanje v tem sistemu ni uspelo zaradi razloga, ki ga ni mogel ugotoviti. Dnevnik HolyArrs navaja korak, ki ni uspel."
 }

@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Păstrează-l și continuă să-l arăți",
 	"settings.downloaders.folderPaths": "Maparea căilor",
 	"settings.downloaders.colTheirs": "Ce vede {app}",
-	"settings.downloaders.colOurs": "Ce vede HolyArrs"
+	"settings.downloaders.colOurs": "Ce vede HolyArrs",
+	"settings.downloaders.space": "Rezervă spațiu pentru despachetare",
+	"settings.downloaders.spaceOn": "Așteaptă când o descărcare ar lăsa prea puțin loc pentru despachetare și import.",
+	"settings.downloaders.spaceHint": "Folosește folderele locale așa cum le vede HolyArrs. Lasă folderul de despachetare gol pentru a folosi unitatea de descărcare. Descărcările noi așteaptă dacă HolyArrs nu poate verifica spațiul.",
+	"settings.downloaders.estimate": "Dimensiune estimată după despachetare, ca procent din arhivă",
+	"settings.downloaders.spaceFrom": "Folder de descărcare",
+	"settings.downloaders.spaceTo": "Folder de despachetare",
+	"settings.downloaders.copy": "Lasă loc pentru o copie în plus pe unitatea de despachetare în timpul importului."
 }

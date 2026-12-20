@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "منابع",
 	"plugins.cat.tools": "ابزارها",
 	"plugins.download": "{n} دانلود",
-	"plugins.offline": "حالت آفلاین روشن است"
+	"plugins.offline": "حالت آفلاین روشن است",
+	"plugins.netLockCheckFailed": "HolyArrs نتوانست قفل شبکه افزونه‌ها را تأیید کند؛ قفلی که هر افزونه را به وب‌سایت‌های فهرست‌شده‌اش محدود می‌کند. بررسی در این سیستم به دلیلی ناشناخته شکست خورد. گزارش HolyArrs مرحله ناموفق را نام می‌برد."
 }

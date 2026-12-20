@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Allikad",
 	"plugins.cat.tools": "Tööriistad",
 	"plugins.download": "{n} allalaadimine",
-	"plugins.offline": "Võrguühenduseta režiim on sees"
+	"plugins.offline": "Võrguühenduseta režiim on sees",
+	"plugins.netLockCheckFailed": "HolyArrs ei saanud kinnitada pluginate võrgulukku, mis piirab iga plugina oma loetletud veebisaitidega. Kontroll ebaõnnestus selles süsteemis põhjusel, mida ei õnnestunud tuvastada. HolyArrsi logis on nimetatud ebaõnnestunud samm."
 }

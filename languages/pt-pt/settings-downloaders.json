@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Manter e continuar a mostrar",
 	"settings.downloaders.folderPaths": "Mapeamento de caminhos",
 	"settings.downloaders.colTheirs": "O que o {app} vê",
-	"settings.downloaders.colOurs": "O que o HolyArrs vê"
+	"settings.downloaders.colOurs": "O que o HolyArrs vê",
+	"settings.downloaders.space": "Reservar espaço para descomprimir",
+	"settings.downloaders.spaceOn": "Aguardar quando uma transferência deixaria pouco espaço para descomprimir e importar.",
+	"settings.downloaders.spaceHint": "Utilize pastas locais tal como o HolyArrs as vê. Deixe a pasta de descompressão em branco para usar a unidade de transferência. As novas transferências aguardam se o HolyArrs não conseguir verificar o espaço.",
+	"settings.downloaders.estimate": "Tamanho estimado descomprimido como percentagem do arquivo",
+	"settings.downloaders.spaceFrom": "Pasta de downloads",
+	"settings.downloaders.spaceTo": "Pasta de descompressão",
+	"settings.downloaders.copy": "Reservar espaço para uma cópia extra na unidade de descompressão durante a importação."
 }

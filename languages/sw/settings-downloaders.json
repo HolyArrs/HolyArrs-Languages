@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Iweke na uendelee kuionyesha",
 	"settings.downloaders.folderPaths": "Upangaji wa njia",
 	"settings.downloaders.colTheirs": "Kile {app} inaona",
-	"settings.downloaders.colOurs": "Kile HolyArrs inaona"
+	"settings.downloaders.colOurs": "Kile HolyArrs inaona",
+	"settings.downloaders.space": "Hifadhi nafasi kwa ajili ya kufungua",
+	"settings.downloaders.spaceOn": "Subiri wakati upakuaji ungebakiza nafasi ndogo mno ya kufungua na kuingiza.",
+	"settings.downloaders.spaceHint": "Tumia folda za ndani kama HolyArrs inavyoziona. Acha folda ya kufungua bila kitu ili kutumia diski ya upakuaji. Vipakuliwa vipya vinasubiri HolyArrs ikishindwa kukagua nafasi.",
+	"settings.downloaders.estimate": "Ukubwa unaokadiriwa baada ya kufungua kama asilimia ya kumbukumbu",
+	"settings.downloaders.spaceFrom": "Folda ya upakuaji",
+	"settings.downloaders.spaceTo": "Folda ya kufungua",
+	"settings.downloaders.copy": "Acha nafasi kwa nakala ya ziada kwenye diski ya kufungua wakati wa kuingiza."
 }

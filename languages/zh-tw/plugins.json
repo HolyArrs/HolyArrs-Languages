@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "來源",
 	"plugins.cat.tools": "工具",
 	"plugins.download": "{n} 次下載",
-	"plugins.offline": "離線模式已開啟"
+	"plugins.offline": "離線模式已開啟",
+	"plugins.netLockCheckFailed": "HolyArrs 無法確認外掛程式網路鎖，該鎖會把每個外掛程式限制在它列出的網站範圍內。此系統上的檢查因無法查明的原因而失敗。HolyArrs 記錄檔會註明失敗的步驟。"
 }

@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "ඉල්ලීම් 1",
 	"downloads.hsum.requests": "ඉල්ලීම් {n}",
 	"downloads.hsum.change": "වෙනස් කිරීම් 1",
-	"downloads.hsum.changes": "වෙනස් කිරීම් {n}"
+	"downloads.hsum.changes": "වෙනස් කිරීම් {n}",
+	"downloads.space.wait": "ඉඩ සඳහා රැඳී සිටී",
+	"downloads.space.unknown": "ඉඩ පරීක්ෂා කළ නොහැක. සැකසුම් > බාගැනීම් හැසිරවීම තුළ ෆෝල්ඩර පරීක්ෂා කරන්න.",
+	"downloads.space.control": "HolyArrs ට මෙම මාරුව විරාම කිරීමට හෝ නැවත ආරම්භ කිරීමට නොහැකි විය. Downloader පරීක්ෂා කරන්න.",
+	"downloads.space.behind": "{name} සඳහා රැඳී සිටී.",
+	"downloads.space.short": "තවත් {size} අවශ්‍යයි."
 }

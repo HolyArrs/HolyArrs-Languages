@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Bronnen",
 	"plugins.cat.tools": "Tools",
 	"plugins.download": "{n} download",
-	"plugins.offline": "Offlinemodus staat aan"
+	"plugins.offline": "Offlinemodus staat aan",
+	"plugins.netLockCheckFailed": "HolyArrs kon het netwerkslot van de plug-ins niet bevestigen, dat elke plug-in beperkt tot de websites die hij opgeeft. De controle is op dit systeem mislukt om een reden die niet te achterhalen was. Het HolyArrs-logboek noemt de stap die mislukte."
 }

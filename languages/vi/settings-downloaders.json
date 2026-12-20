@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Giữ lại và tiếp tục hiển thị",
 	"settings.downloaders.folderPaths": "Ánh xạ đường dẫn",
 	"settings.downloaders.colTheirs": "Những gì {app} thấy",
-	"settings.downloaders.colOurs": "Những gì HolyArrs thấy"
+	"settings.downloaders.colOurs": "Những gì HolyArrs thấy",
+	"settings.downloaders.space": "Dành chỗ để giải nén",
+	"settings.downloaders.spaceOn": "Chờ khi một lượt tải sẽ để lại quá ít chỗ để giải nén và nhập.",
+	"settings.downloaders.spaceHint": "Dùng thư mục cục bộ như HolyArrs nhìn thấy. Để trống thư mục giải nén để dùng ổ đĩa tải xuống. Các lượt tải mới sẽ chờ nếu HolyArrs không kiểm tra được dung lượng.",
+	"settings.downloaders.estimate": "Kích thước ước tính sau khi giải nén theo phần trăm của tệp nén",
+	"settings.downloaders.spaceFrom": "Thư mục tải xuống",
+	"settings.downloaders.spaceTo": "Thư mục giải nén",
+	"settings.downloaders.copy": "Chừa chỗ cho một bản sao thêm trên ổ đĩa giải nén khi nhập."
 }

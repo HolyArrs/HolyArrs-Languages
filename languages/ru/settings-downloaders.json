@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Оставить и продолжать показывать",
 	"settings.downloaders.folderPaths": "Сопоставление путей",
 	"settings.downloaders.colTheirs": "Что видит {app}",
-	"settings.downloaders.colOurs": "Что видит HolyArrs"
+	"settings.downloaders.colOurs": "Что видит HolyArrs",
+	"settings.downloaders.space": "Резервировать место для распаковки",
+	"settings.downloaders.spaceOn": "Ждать, если после загрузки останется слишком мало места для распаковки и импорта.",
+	"settings.downloaders.spaceHint": "Указывайте локальные папки так, как их видит HolyArrs. Оставьте папку распаковки пустой, чтобы использовать диск загрузки. Новые загрузки ждут, если HolyArrs не может проверить место.",
+	"settings.downloaders.estimate": "Ожидаемый размер после распаковки в процентах от архива",
+	"settings.downloaders.spaceFrom": "Папка загрузки",
+	"settings.downloaders.spaceTo": "Папка распаковки",
+	"settings.downloaders.copy": "Оставлять место для лишней копии на диске распаковки при импорте."
 }

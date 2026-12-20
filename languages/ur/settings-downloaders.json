@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "رکھیں اور دکھاتے رہیں",
 	"settings.downloaders.folderPaths": "پاتھ میپنگ",
 	"settings.downloaders.colTheirs": "{app} کیا دیکھتا ہے",
-	"settings.downloaders.colOurs": "HolyArrs کیا دیکھتا ہے"
+	"settings.downloaders.colOurs": "HolyArrs کیا دیکھتا ہے",
+	"settings.downloaders.space": "کھولنے کے لیے جگہ محفوظ رکھیں",
+	"settings.downloaders.spaceOn": "جب ڈاؤن لوڈ کھولنے اور درآمد کے لیے بہت کم جگہ چھوڑے تو انتظار کریں۔",
+	"settings.downloaders.spaceHint": "لوکل فولڈرز اسی طرح استعمال کریں جیسے HolyArrs انہیں دیکھتا ہے۔ ڈاؤن لوڈ ڈرائیو استعمال کرنے کے لیے کھولنے کا فولڈر خالی چھوڑیں۔ اگر HolyArrs جگہ نہ جانچ سکے تو نئے ڈاؤن لوڈ انتظار کرتے ہیں۔",
+	"settings.downloaders.estimate": "آرکائیو کے فیصد کے طور پر کھولے جانے کے بعد کا اندازاً سائز",
+	"settings.downloaders.spaceFrom": "ڈاؤن لوڈ فولڈر",
+	"settings.downloaders.spaceTo": "کھولنے کا فولڈر",
+	"settings.downloaders.copy": "درآمد کے دوران کھولنے والی ڈرائیو پر ایک اضافی کاپی کے لیے جگہ چھوڑیں۔"
 }

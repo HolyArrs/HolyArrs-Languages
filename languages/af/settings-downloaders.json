@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Hou dit en wys dit steeds",
 	"settings.downloaders.folderPaths": "Padkartering",
 	"settings.downloaders.colTheirs": "Wat {app} sien",
-	"settings.downloaders.colOurs": "Wat HolyArrs sien"
+	"settings.downloaders.colOurs": "Wat HolyArrs sien",
+	"settings.downloaders.space": "Reserveer spasie vir uitpak",
+	"settings.downloaders.spaceOn": "Wag wanneer 'n aflaai te min spasie sou oorlaat om uit te pak en in te voer.",
+	"settings.downloaders.spaceHint": "Gebruik plaaslike vouers soos HolyArrs hulle sien. Los die uitpakvouer leeg om die aflaaistasie te gebruik. Nuwe aflaaie wag as HolyArrs nie spasie kan nagaan nie.",
+	"settings.downloaders.estimate": "Geskatte uitgepakte grootte as 'n persentasie van die argief",
+	"settings.downloaders.spaceFrom": "Aflaaivouer",
+	"settings.downloaders.spaceTo": "Uitpakvouer",
+	"settings.downloaders.copy": "Laat ruimte toe vir 'n ekstra kopie op die uitpakstasie tydens invoer."
 }

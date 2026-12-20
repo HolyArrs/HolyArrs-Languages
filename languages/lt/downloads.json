@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 prašymas",
 	"downloads.hsum.requests": "Prašymų: {n}",
 	"downloads.hsum.change": "1 pakeitimas",
-	"downloads.hsum.changes": "Pakeitimų: {n}"
+	"downloads.hsum.changes": "Pakeitimų: {n}",
+	"downloads.space.wait": "Laukiama vietos",
+	"downloads.space.unknown": "Nepavyksta patikrinti vietos. Patikrinkite aplankus nustatymuose Nustatymai > Atsisiuntimų tvarkymas.",
+	"downloads.space.control": "HolyArrs negalėjo pristabdyti ar tęsti šio perdavimo. Patikrinkite atsisiuntėją.",
+	"downloads.space.behind": "Laukiama: {name}.",
+	"downloads.space.short": "Reikia dar {size}."
 }

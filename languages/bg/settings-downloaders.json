@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Запази го и продължи да го показваш",
 	"settings.downloaders.folderPaths": "Съпоставяне на пътища",
 	"settings.downloaders.colTheirs": "Какво вижда {app}",
-	"settings.downloaders.colOurs": "Какво вижда HolyArrs"
+	"settings.downloaders.colOurs": "Какво вижда HolyArrs",
+	"settings.downloaders.space": "Резервиране на място за разархивиране",
+	"settings.downloaders.spaceOn": "Изчакване, когато изтеглянето би оставило твърде малко място за разархивиране и импортиране.",
+	"settings.downloaders.spaceHint": "Използвайте локални папки така, както ги вижда HolyArrs. Оставете папката за разархивиране празна, за да се ползва дискът за изтегляне. Новите изтегляния изчакват, ако HolyArrs не може да провери мястото.",
+	"settings.downloaders.estimate": "Очакван размер след разархивиране като процент от архива",
+	"settings.downloaders.spaceFrom": "Папка за изтегляне",
+	"settings.downloaders.spaceTo": "Папка за разархивиране",
+	"settings.downloaders.copy": "Оставяне на място за допълнително копие на диска за разархивиране при импортиране."
 }

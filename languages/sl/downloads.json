@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 zahteva",
 	"downloads.hsum.requests": "Zahteve: {n}",
 	"downloads.hsum.change": "1 sprememba",
-	"downloads.hsum.changes": "Spremembe: {n}"
+	"downloads.hsum.changes": "Spremembe: {n}",
+	"downloads.space.wait": "Čakanje na prostor",
+	"downloads.space.unknown": "Prostora ni mogoče preveriti. Preverite mape v Nastavitve > Obravnava prenosov.",
+	"downloads.space.control": "HolyArrs ni mogel začasno ustaviti ali nadaljevati tega prenosa. Preverite prenašalnik.",
+	"downloads.space.behind": "Čakanje na {name}.",
+	"downloads.space.short": "Potrebuje še {size}."
 }

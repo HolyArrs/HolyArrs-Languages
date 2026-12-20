@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Sumber",
 	"plugins.cat.tools": "Alat",
 	"plugins.download": "{n} muat turun",
-	"plugins.offline": "Mod luar talian dihidupkan"
+	"plugins.offline": "Mod luar talian dihidupkan",
+	"plugins.netLockCheckFailed": "HolyArrs tidak dapat mengesahkan kunci rangkaian pemalam, yang mengehadkan setiap pemalam kepada laman web yang disenaraikannya. Semakan gagal pada sistem ini atas sebab yang tidak dapat dikenal pasti. Log HolyArrs menamakan langkah yang gagal."
 }

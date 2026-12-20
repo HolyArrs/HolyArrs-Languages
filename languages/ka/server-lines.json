@@ -2941,5 +2941,6 @@
 	"server.downloads.paused-the-old-torrent-after-confirming": "ძველი ტორენტი შეჩერდა მას შემდეგ, რაც {name}-ში მისი შემცვლელი დადასტურდა",
 	"server.downloads.this-earlier-torrent-is-still-paused": "ეს ადრინდელი ტორენტი qBittorrent-ში ჯერ კიდევ შეჩერებულია. განაახლეთ იქ და სცადეთ ხელახლა, ან აირჩიეთ სხვა რელიზი",
 	"server.downloads.the-decision-for-this-has-changed": "ამ {noun}-ის გადაწყვეტილება შეიცვალა",
-	"server.accounts.the-callback-address-must-be-an": "callback მისამართი უნდა იყოს https:// მისამართი; გახსენით HolyArrs https://-ით"
+	"server.accounts.the-callback-address-must-be-an": "callback მისამართი უნდა იყოს https:// მისამართი; გახსენით HolyArrs https://-ით",
+	"server.migrate.stop-looking-for-deleted-tracks": "წაშლილი ტრეკების ძებნის შეწყვეტა"
 }

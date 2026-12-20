@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Saxla və göstərməyə davam et",
 	"settings.downloaders.folderPaths": "Yol uyğunlaşdırması",
 	"settings.downloaders.colTheirs": "{app} nə görür",
-	"settings.downloaders.colOurs": "HolyArrs nə görür"
+	"settings.downloaders.colOurs": "HolyArrs nə görür",
+	"settings.downloaders.space": "Açmaq üçün yer ayır",
+	"settings.downloaders.spaceOn": "Yükləmə açmaq və idxal etmək üçün çox az yer qoyacaqsa, gözlə.",
+	"settings.downloaders.spaceHint": "Yerli qovluqlardan HolyArrs-ın gördüyü kimi istifadə edin. Yükləmə diskindən istifadə etmək üçün açma qovluğunu boş buraxın. HolyArrs yeri yoxlaya bilməsə, yeni yükləmələr gözləyir.",
+	"settings.downloaders.estimate": "Açılmış ölçünün arxivə görə təxmini faizi",
+	"settings.downloaders.spaceFrom": "Yükləmə qovluğu",
+	"settings.downloaders.spaceTo": "Açma qovluğu",
+	"settings.downloaders.copy": "İdxal zamanı açma diskində əlavə surət üçün yer ayır."
 }

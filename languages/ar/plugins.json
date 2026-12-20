@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "المصادر",
 	"plugins.cat.tools": "الأدوات",
 	"plugins.download": "{n} تنزيل",
-	"plugins.offline": "وضع عدم الاتصال مفعّل"
+	"plugins.offline": "وضع عدم الاتصال مفعّل",
+	"plugins.netLockCheckFailed": "لم يتمكن HolyArrs من تأكيد قفل شبكة الإضافات، وهو يقصر كل إضافة على المواقع التي تذكرها. فشل الفحص على هذا النظام لسبب تعذر تحديده. يذكر سجل HolyArrs الخطوة التي فشلت."
 }

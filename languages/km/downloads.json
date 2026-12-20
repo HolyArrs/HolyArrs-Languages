@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "សំណើ 1",
 	"downloads.hsum.requests": "សំណើ {n}",
 	"downloads.hsum.change": "ការផ្លាស់ប្ដូរ 1",
-	"downloads.hsum.changes": "ការផ្លាស់ប្ដូរ {n}"
+	"downloads.hsum.changes": "ការផ្លាស់ប្ដូរ {n}",
+	"downloads.space.wait": "កំពុងរង់ចាំទំហំទំនេរ",
+	"downloads.space.unknown": "មិនអាចពិនិត្យទំហំទំនេរបានទេ។ សូមពិនិត្យថតក្នុងការកំណត់ > ការគ្រប់គ្រងការទាញយក។",
+	"downloads.space.control": "HolyArrs មិនអាចផ្អាក ឬបន្តការផ្ទេរនេះបានទេ។ សូមពិនិត្យកម្មវិធីទាញយក។",
+	"downloads.space.behind": "កំពុងរង់ចាំ {name}។",
+	"downloads.space.short": "ត្រូវការបន្ថែម {size}។"
 }

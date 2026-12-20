@@ -2941,5 +2941,6 @@
 	"server.downloads.paused-the-old-torrent-after-confirming": "Старый торрент приостановлен после подтверждения замены в {name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "этот прежний торрент всё ещё приостановлен в qBittorrent. Возобновите его там и повторите попытку или выберите другой релиз",
 	"server.downloads.the-decision-for-this-has-changed": "решение по этому: {noun} изменилось",
-	"server.accounts.the-callback-address-must-be-an": "callback-адрес должен быть адресом https://; откройте HolyArrs по https://"
+	"server.accounts.the-callback-address-must-be-an": "callback-адрес должен быть адресом https://; откройте HolyArrs по https://",
+	"server.migrate.stop-looking-for-deleted-tracks": "Не искать удалённые треки"
 }

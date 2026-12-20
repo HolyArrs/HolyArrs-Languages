@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 sol·licitud",
 	"downloads.hsum.requests": "{n} sol·licituds",
 	"downloads.hsum.change": "1 canvi",
-	"downloads.hsum.changes": "{n} canvis"
+	"downloads.hsum.changes": "{n} canvis",
+	"downloads.space.wait": "Esperant espai",
+	"downloads.space.unknown": "No es pot comprovar l'espai. Comproveu les carpetes a Configuració > Gestió de baixades.",
+	"downloads.space.control": "HolyArrs no ha pogut aturar ni reprendre aquesta transferència. Comproveu el gestor de baixades.",
+	"downloads.space.behind": "Esperant {name}.",
+	"downloads.space.short": "Calen {size} més."
 }

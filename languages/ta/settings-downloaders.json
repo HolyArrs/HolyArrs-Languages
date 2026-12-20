@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "வைத்து, தொடர்ந்து காட்டு",
 	"settings.downloaders.folderPaths": "பாதை பொருத்தம்",
 	"settings.downloaders.colTheirs": "{app} பார்ப்பது",
-	"settings.downloaders.colOurs": "HolyArrs பார்ப்பது"
+	"settings.downloaders.colOurs": "HolyArrs பார்ப்பது",
+	"settings.downloaders.space": "பிரிப்பதற்கு இடத்தை ஒதுக்கு",
+	"settings.downloaders.spaceOn": "பதிவிறக்கம் பிரிக்கவும் இறக்குமதி செய்யவும் மிகக் குறைந்த இடத்தை விட்டால் காத்திரு.",
+	"settings.downloaders.spaceHint": "HolyArrs பார்க்கும் விதத்தில் உள்ளூர் கோப்புறைகளைப் பயன்படுத்துங்கள். பதிவிறக்க இயக்ககத்தைப் பயன்படுத்த பிரிப்பு கோப்புறையை வெறுமையாக விடுங்கள். HolyArrs இடத்தைச் சரிபார்க்க முடியாவிட்டால் புதிய பதிவிறக்கங்கள் காத்திருக்கும்.",
+	"settings.downloaders.estimate": "காப்பகத்தின் சதவீதமாக மதிப்பிடப்பட்ட பிரிக்கப்பட்ட அளவு",
+	"settings.downloaders.spaceFrom": "பதிவிறக்கக் கோப்புறை",
+	"settings.downloaders.spaceTo": "பிரிப்புக் கோப்புறை",
+	"settings.downloaders.copy": "இறக்குமதியின் போது பிரிப்பு இயக்ககத்தில் கூடுதல் நகலுக்கு இடம் விடு."
 }

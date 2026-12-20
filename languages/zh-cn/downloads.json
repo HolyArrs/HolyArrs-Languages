@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 个请求",
 	"downloads.hsum.requests": "{n} 个请求",
 	"downloads.hsum.change": "1 项更改",
-	"downloads.hsum.changes": "{n} 项更改"
+	"downloads.hsum.changes": "{n} 项更改",
+	"downloads.space.wait": "等待空间",
+	"downloads.space.unknown": "无法检查空间。请在 设置 > 下载处理 中检查文件夹。",
+	"downloads.space.control": "HolyArrs 无法暂停或恢复此传输。请检查下载器。",
+	"downloads.space.behind": "正在等待 {name}。",
+	"downloads.space.short": "还需要 {size}。"
 }

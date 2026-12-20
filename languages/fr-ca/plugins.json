@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Sources",
 	"plugins.cat.tools": "Outils",
 	"plugins.download": "{n} téléchargement",
-	"plugins.offline": "Le mode hors ligne est activé"
+	"plugins.offline": "Le mode hors ligne est activé",
+	"plugins.netLockCheckFailed": "HolyArrs n'a pas pu confirmer le verrou réseau des plugiciels, qui limite chaque plugiciel aux sites web qu'il déclare. La vérification a échoué sur ce système pour une raison qu'il n'a pas pu déterminer. Le journal de HolyArrs indique l'étape qui a échoué."
 }

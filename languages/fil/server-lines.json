@@ -2941,5 +2941,6 @@
 	"server.downloads.paused-the-old-torrent-after-confirming": "Na-pause ang lumang torrent matapos makumpirma ang kapalit nito sa {name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "naka-pause pa rin sa qBittorrent ang naunang torrent na ito. I-resume ito roon at subukan ulit, o pumili ng ibang Release",
 	"server.downloads.the-decision-for-this-has-changed": "nagbago na ang desisyon para sa {noun} na ito",
-	"server.accounts.the-callback-address-must-be-an": "dapat https:// address ang callback address; buksan ang HolyArrs sa https://"
+	"server.accounts.the-callback-address-must-be-an": "dapat https:// address ang callback address; buksan ang HolyArrs sa https://",
+	"server.migrate.stop-looking-for-deleted-tracks": "Huwag nang hanapin ang mga binurang track"
 }

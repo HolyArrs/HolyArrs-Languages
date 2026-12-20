@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Mbaje dhe vazhdo ta shfaqësh",
 	"settings.downloaders.folderPaths": "Përputhja e shtigjeve",
 	"settings.downloaders.colTheirs": "Çfarë sheh {app}",
-	"settings.downloaders.colOurs": "Çfarë sheh HolyArrs"
+	"settings.downloaders.colOurs": "Çfarë sheh HolyArrs",
+	"settings.downloaders.space": "Rezervo hapësirë për shpaketim",
+	"settings.downloaders.spaceOn": "Prit kur një shkarkim do të linte shumë pak hapësirë për shpaketim dhe importim.",
+	"settings.downloaders.spaceHint": "Përdorni dosjet lokale ashtu siç i sheh HolyArrs. Lëreni bosh dosjen e shpaketimit për të përdorur diskun e shkarkimit. Shkarkimet e reja presin nëse HolyArrs nuk mund ta kontrollojë hapësirën.",
+	"settings.downloaders.estimate": "Madhësia e vlerësuar pas shpaketimit si përqindje e arkivit",
+	"settings.downloaders.spaceFrom": "Dosja e shkarkimeve",
+	"settings.downloaders.spaceTo": "Dosja e shpaketimit",
+	"settings.downloaders.copy": "Lër vend për një kopje shtesë në diskun e shpaketimit gjatë importimit."
 }

@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "स्रोत",
 	"plugins.cat.tools": "टूल",
 	"plugins.download": "{n} डाउनलोड",
-	"plugins.offline": "ऑफ़लाइन मोड चालू है"
+	"plugins.offline": "ऑफ़लाइन मोड चालू है",
+	"plugins.netLockCheckFailed": "HolyArrs प्लगइन नेटवर्क लॉक की पुष्टि नहीं कर सका, जो हर प्लगइन को उसकी सूची की वेबसाइटों तक सीमित रखता है। इस सिस्टम पर जाँच ऐसे कारण से विफल रही जिसे वह पहचान नहीं सका। HolyArrs लॉग उस चरण का नाम बताता है जो विफल हुआ।"
 }

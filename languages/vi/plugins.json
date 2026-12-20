@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Nguồn",
 	"plugins.cat.tools": "Công cụ",
 	"plugins.download": "{n} lượt tải",
-	"plugins.offline": "Chế độ ngoại tuyến đang bật"
+	"plugins.offline": "Chế độ ngoại tuyến đang bật",
+	"plugins.netLockCheckFailed": "HolyArrs không xác nhận được khóa mạng của plugin, thứ giới hạn mỗi plugin chỉ truy cập các trang web nó đã khai báo. Lần kiểm tra thất bại trên hệ thống này vì một lý do không xác định được. Nhật ký HolyArrs nêu tên bước đã thất bại."
 }

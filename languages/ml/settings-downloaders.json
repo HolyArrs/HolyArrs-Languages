@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "സൂക്ഷിച്ച് കാണിക്കുന്നത് തുടരുക",
 	"settings.downloaders.folderPaths": "പാത്ത് മാപ്പിംഗ്",
 	"settings.downloaders.colTheirs": "{app} കാണുന്നത്",
-	"settings.downloaders.colOurs": "HolyArrs കാണുന്നത്"
+	"settings.downloaders.colOurs": "HolyArrs കാണുന്നത്",
+	"settings.downloaders.space": "അൺപായ്ക്ക് ചെയ്യാൻ സ്ഥലം നീക്കിവെക്കുക",
+	"settings.downloaders.spaceOn": "ഒരു ഡൗൺലോഡ് അൺപായ്ക്കിനും ഇമ്പോർട്ടിനും വളരെ കുറച്ച് സ്ഥലം മാത്രം ബാക്കിവെക്കുമ്പോൾ കാത്തിരിക്കുക.",
+	"settings.downloaders.spaceHint": "HolyArrs കാണുന്ന രീതിയിൽ ലോക്കൽ ഫോൾഡറുകൾ ഉപയോഗിക്കുക. ഡൗൺലോഡ് ഡ്രൈവ് ഉപയോഗിക്കാൻ അൺപായ്ക്ക് ഫോൾഡർ ഒഴിച്ചിടുക. HolyArrs-ന് സ്ഥലം പരിശോധിക്കാൻ കഴിയുന്നില്ലെങ്കിൽ പുതിയ ഡൗൺലോഡുകൾ കാത്തിരിക്കും.",
+	"settings.downloaders.estimate": "ആർക്കൈവിന്റെ ശതമാനമായി അൺപായ്ക്ക് ചെയ്ത ഏകദേശ വലുപ്പം",
+	"settings.downloaders.spaceFrom": "ഡൗൺലോഡ് ഫോൾഡർ",
+	"settings.downloaders.spaceTo": "അൺപായ്ക്ക് ഫോൾഡർ",
+	"settings.downloaders.copy": "ഇമ്പോർട്ട് സമയത്ത് അൺപായ്ക്ക് ഡ്രൈവിൽ ഒരു അധിക പകർപ്പിന് സ്ഥലം ഒഴിച്ചിടുക."
 }

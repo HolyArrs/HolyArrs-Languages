@@ -2941,5 +2941,6 @@
 	"server.downloads.paused-the-old-torrent-after-confirming": "Старият торент е на пауза, след като заместникът му в {name} беше потвърден",
 	"server.downloads.this-earlier-torrent-is-still-paused": "този по-ранен торент все още е на пауза в qBittorrent. Продължете го там и опитайте отново или изберете друг релийз",
 	"server.downloads.the-decision-for-this-has-changed": "решението за този {noun} се промени",
-	"server.accounts.the-callback-address-must-be-an": "callback адресът трябва да е https:// адрес; отворете HolyArrs през https://"
+	"server.accounts.the-callback-address-must-be-an": "callback адресът трябва да е https:// адрес; отворете HolyArrs през https://",
+	"server.migrate.stop-looking-for-deleted-tracks": "Спиране на търсенето на изтрити песни"
 }

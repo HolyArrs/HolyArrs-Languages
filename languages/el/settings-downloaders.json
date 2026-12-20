@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Κράτα το και συνέχισε να το δείχνεις",
 	"settings.downloaders.folderPaths": "Αντιστοίχιση διαδρομών",
 	"settings.downloaders.colTheirs": "Τι βλέπει το {app}",
-	"settings.downloaders.colOurs": "Τι βλέπει το HolyArrs"
+	"settings.downloaders.colOurs": "Τι βλέπει το HolyArrs",
+	"settings.downloaders.space": "Δέσμευση χώρου για αποσυμπίεση",
+	"settings.downloaders.spaceOn": "Αναμονή όταν μια λήψη θα άφηνε πολύ λίγο χώρο για αποσυμπίεση και εισαγωγή.",
+	"settings.downloaders.spaceHint": "Χρησιμοποιήστε τοπικούς φακέλους όπως τους βλέπει το HolyArrs. Αφήστε τον φάκελο αποσυμπίεσης κενό για να χρησιμοποιηθεί ο δίσκος λήψης. Οι νέες λήψεις περιμένουν αν το HolyArrs δεν μπορεί να ελέγξει τον χώρο.",
+	"settings.downloaders.estimate": "Εκτιμώμενο μέγεθος μετά την αποσυμπίεση ως ποσοστό του αρχείου",
+	"settings.downloaders.spaceFrom": "Φάκελος λήψεων",
+	"settings.downloaders.spaceTo": "Φάκελος αποσυμπίεσης",
+	"settings.downloaders.copy": "Να υπάρχει χώρος για ένα επιπλέον αντίγραφο στον δίσκο αποσυμπίεσης κατά την εισαγωγή."
 }

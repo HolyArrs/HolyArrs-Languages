@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "احتفظ به واستمر في عرضه",
 	"settings.downloaders.folderPaths": "ربط المسارات",
 	"settings.downloaders.colTheirs": "ما يراه {app}",
-	"settings.downloaders.colOurs": "ما يراه HolyArrs"
+	"settings.downloaders.colOurs": "ما يراه HolyArrs",
+	"settings.downloaders.space": "حجز مساحة لفك الضغط",
+	"settings.downloaders.spaceOn": "الانتظار عندما يترك التنزيل مساحة غير كافية لفك الضغط والاستيراد.",
+	"settings.downloaders.spaceHint": "استخدم المجلدات المحلية كما يراها HolyArrs. اترك مجلد فك الضغط فارغًا لاستخدام محرك التنزيل. تنتظر التنزيلات الجديدة إذا تعذر على HolyArrs فحص المساحة.",
+	"settings.downloaders.estimate": "الحجم التقديري بعد فك الضغط كنسبة مئوية من الأرشيف",
+	"settings.downloaders.spaceFrom": "مجلد التنزيل",
+	"settings.downloaders.spaceTo": "مجلد فك الضغط",
+	"settings.downloaders.copy": "إتاحة مساحة لنسخة إضافية على محرك فك الضغط أثناء الاستيراد."
 }

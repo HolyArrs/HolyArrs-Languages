@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 request",
 	"downloads.hsum.requests": "{n} request",
 	"downloads.hsum.change": "1 pagbabago",
-	"downloads.hsum.changes": "{n} pagbabago"
+	"downloads.hsum.changes": "{n} pagbabago",
+	"downloads.space.wait": "Naghihintay ng espasyo",
+	"downloads.space.unknown": "Hindi ma-check ang espasyo. Tingnan ang mga folder sa Mga Setting > Pag-handle ng Download.",
+	"downloads.space.control": "Hindi napahinto o naipagpatuloy ng HolyArrs ang paglilipat na ito. Tingnan ang Downloader.",
+	"downloads.space.behind": "Naghihintay sa {name}.",
+	"downloads.space.short": "Kailangan pa ng {size}."
 }

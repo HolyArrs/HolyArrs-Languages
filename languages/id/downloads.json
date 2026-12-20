@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 permintaan",
 	"downloads.hsum.requests": "{n} permintaan",
 	"downloads.hsum.change": "1 perubahan",
-	"downloads.hsum.changes": "{n} perubahan"
+	"downloads.hsum.changes": "{n} perubahan",
+	"downloads.space.wait": "Menunggu ruang",
+	"downloads.space.unknown": "Tidak bisa memeriksa ruang. Periksa folder di Pengaturan > Penanganan Unduhan.",
+	"downloads.space.control": "HolyArrs tidak bisa menjeda atau melanjutkan transfer ini. Periksa Pengunduh.",
+	"downloads.space.behind": "Menunggu {name}.",
+	"downloads.space.short": "Butuh {size} lagi."
 }

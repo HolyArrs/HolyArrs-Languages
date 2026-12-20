@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 विनंती",
 	"downloads.hsum.requests": "{n} विनंत्या",
 	"downloads.hsum.change": "1 बदल",
-	"downloads.hsum.changes": "{n} बदल"
+	"downloads.hsum.changes": "{n} बदल",
+	"downloads.space.wait": "जागेची प्रतीक्षा",
+	"downloads.space.unknown": "जागा तपासता येत नाही. सेटिंग्ज > डाउनलोड हाताळणी मधील फोल्डर तपासा.",
+	"downloads.space.control": "HolyArrs हे हस्तांतरण थांबवू किंवा पुन्हा सुरू करू शकले नाही. डाउनलोडर तपासा.",
+	"downloads.space.behind": "{name} ची प्रतीक्षा.",
+	"downloads.space.short": "आणखी {size} हवे."
 }

@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Zadrži ga i nastavi prikazivati",
 	"settings.downloaders.folderPaths": "Mapiranje putanja",
 	"settings.downloaders.colTheirs": "Što vidi {app}",
-	"settings.downloaders.colOurs": "Što vidi HolyArrs"
+	"settings.downloaders.colOurs": "Što vidi HolyArrs",
+	"settings.downloaders.space": "Rezerviraj prostor za raspakiravanje",
+	"settings.downloaders.spaceOn": "Čekaj kad bi preuzimanje ostavilo premalo prostora za raspakiravanje i uvoz.",
+	"settings.downloaders.spaceHint": "Koristite lokalne mape onako kako ih HolyArrs vidi. Ostavite mapu za raspakiravanje praznu za korištenje diska za preuzimanje. Nova preuzimanja čekaju ako HolyArrs ne može provjeriti prostor.",
+	"settings.downloaders.estimate": "Procijenjena raspakirana veličina kao postotak arhive",
+	"settings.downloaders.spaceFrom": "Mapa za preuzimanje",
+	"settings.downloaders.spaceTo": "Mapa za raspakiravanje",
+	"settings.downloaders.copy": "Ostavi mjesta za dodatnu kopiju na disku za raspakiravanje tijekom uvoza."
 }
