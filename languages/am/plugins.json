@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "ምንጮች",
 	"plugins.cat.tools": "መሳሪያዎች",
 	"plugins.download": "{n} ማውረድ",
-	"plugins.offline": "ከመስመር ውጭ ሁነታ በርቷል"
+	"plugins.offline": "ከመስመር ውጭ ሁነታ በርቷል",
+	"plugins.netLockCheckFailed": "HolyArrs እያንዳንዱን ፕለጊን በዘረዘራቸው ድር ጣቢያዎች ብቻ የሚገድበውን የፕለጊን አውታረ መረብ መቆለፊያ ማረጋገጥ አልቻለም። ፍተሻው በዚህ ሲስተም ላይ ባልታወቀ ምክንያት አልተሳካም። የHolyArrs ምዝግብ ማስታወሻ የወደቀውን እርምጃ ይጠቅሳል።"
 }

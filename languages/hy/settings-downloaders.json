@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Պահել և շարունակել ցույց տալ",
 	"settings.downloaders.folderPaths": "Ուղիների համապատասխանեցում",
 	"settings.downloaders.colTheirs": "Ինչ է տեսնում {app}-ը",
-	"settings.downloaders.colOurs": "Ինչ է տեսնում HolyArrs-ը"
+	"settings.downloaders.colOurs": "Ինչ է տեսնում HolyArrs-ը",
+	"settings.downloaders.space": "Պահել տարածք բացելու համար",
+	"settings.downloaders.spaceOn": "Սպասել, երբ ներբեռնումը չափազանց քիչ տարածք կթողներ բացելու և ներմուծելու համար։",
+	"settings.downloaders.spaceHint": "Օգտագործեք լոկալ թղթապանակները այնպես, ինչպես դրանք տեսնում է HolyArrs-ը։ Թողեք բացման թղթապանակը դատարկ՝ ներբեռնման սկավառակն օգտագործելու համար։ Նոր ներբեռնումները սպասում են, եթե HolyArrs-ը չի կարող ստուգել տարածքը։",
+	"settings.downloaders.estimate": "Բացված մոտավոր չափը՝ արխիվի տոկոսով",
+	"settings.downloaders.spaceFrom": "Ներբեռնման թղթապանակ",
+	"settings.downloaders.spaceTo": "Բացման թղթապանակ",
+	"settings.downloaders.copy": "Ներմուծման ընթացքում թողնել տեղ լրացուցիչ պատճենի համար բացման սկավառակում։"
 }

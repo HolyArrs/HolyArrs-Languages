@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "유지하고 계속 표시",
 	"settings.downloaders.folderPaths": "경로 매핑",
 	"settings.downloaders.colTheirs": "{app}에서 보이는 경로",
-	"settings.downloaders.colOurs": "HolyArrs에서 보이는 경로"
+	"settings.downloaders.colOurs": "HolyArrs에서 보이는 경로",
+	"settings.downloaders.space": "압축 해제용 공간 확보",
+	"settings.downloaders.spaceOn": "다운로드 때문에 압축 해제와 가져오기에 필요한 공간이 부족해지면 대기합니다.",
+	"settings.downloaders.spaceHint": "HolyArrs가 보는 기준의 로컬 폴더를 사용하세요. 압축 해제 폴더를 비워 두면 다운로드 드라이브를 사용합니다. HolyArrs가 공간을 확인할 수 없으면 새 다운로드는 대기합니다.",
+	"settings.downloaders.estimate": "압축 해제 후 예상 크기(아카이브 대비 백분율)",
+	"settings.downloaders.spaceFrom": "다운로드 폴더",
+	"settings.downloaders.spaceTo": "압축 해제 폴더",
+	"settings.downloaders.copy": "가져오는 동안 압축 해제 드라이브에 추가 사본을 둘 공간을 남깁니다."
 }

@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Zdroje",
 	"plugins.cat.tools": "Nástroje",
 	"plugins.download": "{n} stažení",
-	"plugins.offline": "Režim offline je zapnutý"
+	"plugins.offline": "Režim offline je zapnutý",
+	"plugins.netLockCheckFailed": "HolyArrs nemohl potvrdit síťový zámek zásuvných modulů, který omezuje každý modul na weby, které uvádí. Kontrola na tomto systému selhala z důvodu, který se nepodařilo určit. Protokol HolyArrs uvádí krok, který selhal."
 }

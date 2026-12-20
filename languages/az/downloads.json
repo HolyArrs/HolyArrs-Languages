@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 sorğu",
 	"downloads.hsum.requests": "{n} sorğu",
 	"downloads.hsum.change": "1 dəyişiklik",
-	"downloads.hsum.changes": "{n} dəyişiklik"
+	"downloads.hsum.changes": "{n} dəyişiklik",
+	"downloads.space.wait": "Yer gözlənilir",
+	"downloads.space.unknown": "Yeri yoxlamaq mümkün deyil. Ayarlar > Yükləmələrin idarəsi bölməsində qovluqlara baxın.",
+	"downloads.space.control": "HolyArrs bu ötürməni dayandıra və ya davam etdirə bilmədi. Yükləyiciyə baxın.",
+	"downloads.space.behind": "{name} gözlənilir.",
+	"downloads.space.short": "Daha {size} lazımdır."
 }

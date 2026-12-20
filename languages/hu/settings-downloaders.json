@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Megtartás és további megjelenítés",
 	"settings.downloaders.folderPaths": "Útvonal-leképezés",
 	"settings.downloaders.colTheirs": "Amit a(z) {app} lát",
-	"settings.downloaders.colOurs": "Amit a HolyArrs lát"
+	"settings.downloaders.colOurs": "Amit a HolyArrs lát",
+	"settings.downloaders.space": "Hely foglalása a kicsomagoláshoz",
+	"settings.downloaders.spaceOn": "Várakozás, ha egy letöltés túl kevés helyet hagyna a kicsomagoláshoz és az importáláshoz.",
+	"settings.downloaders.spaceHint": "A helyi mappákat úgy adja meg, ahogy a HolyArrs látja őket. Hagyja üresen a kicsomagolási mappát, ha a letöltési meghajtót kell használni. Az új letöltések várakoznak, ha a HolyArrs nem tudja ellenőrizni a helyet.",
+	"settings.downloaders.estimate": "Becsült kicsomagolt méret az archívum százalékában",
+	"settings.downloaders.spaceFrom": "Letöltési mappa",
+	"settings.downloaders.spaceTo": "Kicsomagolási mappa",
+	"settings.downloaders.copy": "Import közben hagyjon helyet egy további másolatnak a kicsomagolási meghajtón."
 }

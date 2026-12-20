@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Jäta alles ja näita edasi",
 	"settings.downloaders.folderPaths": "Teede vastendus",
 	"settings.downloaders.colTheirs": "Mida {app} näeb",
-	"settings.downloaders.colOurs": "Mida HolyArrs näeb"
+	"settings.downloaders.colOurs": "Mida HolyArrs näeb",
+	"settings.downloaders.space": "Reserveeri ruum lahtipakkimiseks",
+	"settings.downloaders.spaceOn": "Oota, kui allalaadimine jätaks lahtipakkimiseks ja importimiseks liiga vähe ruumi.",
+	"settings.downloaders.spaceHint": "Kasuta kohalikke kaustu nii, nagu HolyArrs neid näeb. Jäta lahtipakkimiskaust tühjaks, et kasutada allalaadimisketast. Uued allalaadimised ootavad, kui HolyArrs ei saa ruumi kontrollida.",
+	"settings.downloaders.estimate": "Hinnanguline lahtipakitud suurus arhiivi protsendina",
+	"settings.downloaders.spaceFrom": "Allalaadimiste kaust",
+	"settings.downloaders.spaceTo": "Lahtipakkimise kaust",
+	"settings.downloaders.copy": "Jäta importimisel lahtipakkimisketta ruumi lisakoopia jaoks."
 }

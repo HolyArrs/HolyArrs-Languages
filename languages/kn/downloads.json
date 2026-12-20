@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 ವಿನಂತಿ",
 	"downloads.hsum.requests": "{n} ವಿನಂತಿಗಳು",
 	"downloads.hsum.change": "1 ಬದಲಾವಣೆ",
-	"downloads.hsum.changes": "{n} ಬದಲಾವಣೆಗಳು"
+	"downloads.hsum.changes": "{n} ಬದಲಾವಣೆಗಳು",
+	"downloads.space.wait": "ಜಾಗಕ್ಕಾಗಿ ಕಾಯುತ್ತಿದೆ",
+	"downloads.space.unknown": "ಜಾಗವನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿಲ್ಲ. ಸೆಟ್ಟಿಂಗ್‌ಗಳು > ಡೌನ್‌ಲೋಡ್ ನಿರ್ವಹಣೆಯಲ್ಲಿ ಫೋಲ್ಡರ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+	"downloads.space.control": "HolyArrs ಈ ವರ್ಗಾವಣೆಯನ್ನು ವಿರಾಮಗೊಳಿಸಲು ಅಥವಾ ಮುಂದುವರಿಸಲು ಆಗಲಿಲ್ಲ. ಡೌನ್‌ಲೋಡರ್ ಪರಿಶೀಲಿಸಿ.",
+	"downloads.space.behind": "{name} ಗಾಗಿ ಕಾಯುತ್ತಿದೆ.",
+	"downloads.space.short": "ಇನ್ನೂ {size} ಬೇಕು."
 }

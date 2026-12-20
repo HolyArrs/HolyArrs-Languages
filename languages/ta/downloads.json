@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 கோரிக்கை",
 	"downloads.hsum.requests": "{n} கோரிக்கைகள்",
 	"downloads.hsum.change": "1 மாற்றம்",
-	"downloads.hsum.changes": "{n} மாற்றங்கள்"
+	"downloads.hsum.changes": "{n} மாற்றங்கள்",
+	"downloads.space.wait": "இடத்திற்காகக் காத்திருக்கிறது",
+	"downloads.space.unknown": "இடத்தைச் சரிபார்க்க முடியவில்லை. அமைப்புகள் > பதிவிறக்கக் கையாளுதலில் உள்ள கோப்புறைகளைச் சரிபாருங்கள்.",
+	"downloads.space.control": "HolyArrs இந்த மாற்றத்தை இடைநிறுத்தவோ தொடரவோ முடியவில்லை. பதிவிறக்கியைச் சரிபாருங்கள்.",
+	"downloads.space.behind": "{name}க்காகக் காத்திருக்கிறது.",
+	"downloads.space.short": "இன்னும் {size} தேவை."
 }

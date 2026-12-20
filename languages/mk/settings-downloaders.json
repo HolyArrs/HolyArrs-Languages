@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Задржи го и продолжи да го прикажуваш",
 	"settings.downloaders.folderPaths": "Мапирање на патеки",
 	"settings.downloaders.colTheirs": "Што гледа {app}",
-	"settings.downloaders.colOurs": "Што гледа HolyArrs"
+	"settings.downloaders.colOurs": "Што гледа HolyArrs",
+	"settings.downloaders.space": "Резервирај простор за распакување",
+	"settings.downloaders.spaceOn": "Чекај кога преземањето би оставило премалку простор за распакување и увоз.",
+	"settings.downloaders.spaceHint": "Користете локални папки онака како што ги гледа HolyArrs. Оставете ја папката за распакување празна за да се користи дискот за преземање. Новите преземања чекаат ако HolyArrs не може да го провери просторот.",
+	"settings.downloaders.estimate": "Проценета распакувана големина како процент од архивата",
+	"settings.downloaders.spaceFrom": "Папка за преземање",
+	"settings.downloaders.spaceTo": "Папка за распакување",
+	"settings.downloaders.copy": "Остави простор за дополнителна копија на дискот за распакување при увоз."
 }

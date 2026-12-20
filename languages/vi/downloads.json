@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 yêu cầu",
 	"downloads.hsum.requests": "{n} yêu cầu",
 	"downloads.hsum.change": "1 thay đổi",
-	"downloads.hsum.changes": "{n} thay đổi"
+	"downloads.hsum.changes": "{n} thay đổi",
+	"downloads.space.wait": "Đang chờ dung lượng",
+	"downloads.space.unknown": "Không thể kiểm tra dung lượng. Hãy kiểm tra các thư mục trong Cài đặt > Xử lý tải xuống.",
+	"downloads.space.control": "HolyArrs không thể tạm dừng hoặc tiếp tục lượt truyền này. Hãy kiểm tra Trình tải.",
+	"downloads.space.behind": "Đang chờ {name}.",
+	"downloads.space.short": "Cần thêm {size}."
 }

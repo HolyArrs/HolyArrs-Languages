@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 cais",
 	"downloads.hsum.requests": "{n} cais",
 	"downloads.hsum.change": "1 newid",
-	"downloads.hsum.changes": "{n} newid"
+	"downloads.hsum.changes": "{n} newid",
+	"downloads.space.wait": "Aros am le",
+	"downloads.space.unknown": "Methu gwirio'r lle. Gwiriwch y ffolderi yn Gosodiadau > Trin Lawrlwythiadau.",
+	"downloads.space.control": "Methodd HolyArrs ag oedi nac ailddechrau'r trosglwyddiad hwn. Gwiriwch y lawrlwythwr.",
+	"downloads.space.behind": "Yn aros am {name}.",
+	"downloads.space.short": "Mae angen {size} yn rhagor."
 }

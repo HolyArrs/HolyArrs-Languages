@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "לשמור ולהמשיך להציג",
 	"settings.downloaders.folderPaths": "מיפוי נתיבים",
 	"settings.downloaders.colTheirs": "מה {app} רואה",
-	"settings.downloaders.colOurs": "מה HolyArrs רואה"
+	"settings.downloaders.colOurs": "מה HolyArrs רואה",
+	"settings.downloaders.space": "שמירת מקום לחילוץ",
+	"settings.downloaders.spaceOn": "להמתין כשהורדה תשאיר מעט מדי מקום לחילוץ ולייבוא.",
+	"settings.downloaders.spaceHint": "השתמשו בתיקיות מקומיות כפי ש-HolyArrs רואה אותן. השאירו את תיקיית החילוץ ריקה כדי להשתמש בכונן ההורדות. הורדות חדשות ממתינות אם HolyArrs לא יכול לבדוק מקום.",
+	"settings.downloaders.estimate": "הגודל המשוער לאחר החילוץ באחוזים מהארכיון",
+	"settings.downloaders.spaceFrom": "תיקיית הורדות",
+	"settings.downloaders.spaceTo": "תיקיית חילוץ",
+	"settings.downloaders.copy": "להשאיר מקום לעותק נוסף בכונן החילוץ בזמן הייבוא."
 }

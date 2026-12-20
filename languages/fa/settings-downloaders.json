@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "نگهش دار و همچنان نشانش بده",
 	"settings.downloaders.folderPaths": "نگاشت مسیر",
 	"settings.downloaders.colTheirs": "آنچه {app} می‌بیند",
-	"settings.downloaders.colOurs": "آنچه HolyArrs می‌بیند"
+	"settings.downloaders.colOurs": "آنچه HolyArrs می‌بیند",
+	"settings.downloaders.space": "رزرو فضا برای بازکردن آرشیو",
+	"settings.downloaders.spaceOn": "وقتی دانلود فضای کمی برای بازکردن آرشیو و درون‌ریزی باقی می‌گذارد، منتظر بمان.",
+	"settings.downloaders.spaceHint": "از پوشه‌های محلی همان‌طور که HolyArrs می‌بیند استفاده کنید. پوشه بازکردن آرشیو را خالی بگذارید تا از درایو دانلود استفاده شود. اگر HolyArrs نتواند فضا را بررسی کند، دانلودهای جدید منتظر می‌مانند.",
+	"settings.downloaders.estimate": "حجم تخمینی پس از بازکردن آرشیو، به درصدی از آرشیو",
+	"settings.downloaders.spaceFrom": "پوشه دانلود",
+	"settings.downloaders.spaceTo": "پوشه بازکردن آرشیو",
+	"settings.downloaders.copy": "هنگام درون‌ریزی برای یک نسخه اضافی در درایو بازکردن آرشیو جا بگذار."
 }

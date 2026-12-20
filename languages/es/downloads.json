@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 solicitud",
 	"downloads.hsum.requests": "{n} solicitudes",
 	"downloads.hsum.change": "1 cambio",
-	"downloads.hsum.changes": "{n} cambios"
+	"downloads.hsum.changes": "{n} cambios",
+	"downloads.space.wait": "Esperando espacio",
+	"downloads.space.unknown": "No se puede comprobar el espacio. Revisa las carpetas en Ajustes > Gestión de descargas.",
+	"downloads.space.control": "HolyArrs no pudo pausar ni reanudar esta transferencia. Revisa el gestor de descargas.",
+	"downloads.space.behind": "Esperando a {name}.",
+	"downloads.space.short": "Necesita {size} más."
 }

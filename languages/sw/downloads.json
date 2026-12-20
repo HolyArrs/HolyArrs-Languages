@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "Ombi 1",
 	"downloads.hsum.requests": "Maombi {n}",
 	"downloads.hsum.change": "Badiliko 1",
-	"downloads.hsum.changes": "Mabadiliko {n}"
+	"downloads.hsum.changes": "Mabadiliko {n}",
+	"downloads.space.wait": "Inasubiri nafasi",
+	"downloads.space.unknown": "Haiwezi kukagua nafasi. Kagua folda katika Mipangilio > Kushughulikia vipakuliwa.",
+	"downloads.space.control": "HolyArrs haikuweza kusitisha au kuendeleza uhamishaji huu. Kagua kipakuzi.",
+	"downloads.space.behind": "Inasubiri {name}.",
+	"downloads.space.short": "Inahitaji {size} zaidi."
 }

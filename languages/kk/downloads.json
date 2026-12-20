@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 сұраныс",
 	"downloads.hsum.requests": "{n} сұраныс",
 	"downloads.hsum.change": "1 өзгеріс",
-	"downloads.hsum.changes": "{n} өзгеріс"
+	"downloads.hsum.changes": "{n} өзгеріс",
+	"downloads.space.wait": "Орын күтілуде",
+	"downloads.space.unknown": "Орынды тексеру мүмкін емес. Баптаулар > Жүктеулерді өңдеу бөліміндегі қалталарды тексеріңіз.",
+	"downloads.space.control": "HolyArrs бұл тасымалды кідірте немесе жалғастыра алмады. Жүктеушіні тексеріңіз.",
+	"downloads.space.behind": "{name} күтілуде.",
+	"downloads.space.short": "Тағы {size} қажет."
 }

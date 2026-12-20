@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Kilder",
 	"plugins.cat.tools": "Værktøjer",
 	"plugins.download": "{n} download",
-	"plugins.offline": "Offlinetilstand er slået til"
+	"plugins.offline": "Offlinetilstand er slået til",
+	"plugins.netLockCheckFailed": "HolyArrs kunne ikke bekræfte plugin-netværkslåsen, som begrænser hvert plugin til de websteder, det angiver. Kontrollen mislykkedes på dette system af en årsag, den ikke kunne afgøre. HolyArrs-loggen nævner det trin, der mislykkedes."
 }

@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Sumber",
 	"plugins.cat.tools": "Alat",
 	"plugins.download": "{n} unduhan",
-	"plugins.offline": "Mode offline aktif"
+	"plugins.offline": "Mode offline aktif",
+	"plugins.netLockCheckFailed": "HolyArrs tidak bisa memastikan kunci jaringan plugin, yang membatasi tiap plugin hanya ke situs web yang didaftarkannya. Pemeriksaan gagal di sistem ini karena alasan yang tidak bisa ditentukan. Log HolyArrs menyebutkan langkah yang gagal."
 }

@@ -2941,5 +2941,6 @@
 	"server.downloads.paused-the-old-torrent-after-confirming": "{name}માં તેનું બદલાવ પુષ્ટિ થયા પછી જૂનું ટોરેન્ટ થોભાવ્યું",
 	"server.downloads.this-earlier-torrent-is-still-paused": "આ અગાઉનું ટોરેન્ટ qBittorrentમાં હજુ થોભાવેલું છે. ત્યાં તેને ફરી ચાલુ કરીને ફરી પ્રયાસ કરો, અથવા બીજી રિલીઝ પસંદ કરો",
 	"server.downloads.the-decision-for-this-has-changed": "આ {noun} માટેનો નિર્ણય બદલાઈ ગયો છે",
-	"server.accounts.the-callback-address-must-be-an": "કૉલબેક સરનામું https:// સરનામું હોવું જોઈએ; HolyArrs ને https:// પર ખોલો"
+	"server.accounts.the-callback-address-must-be-an": "કૉલબેક સરનામું https:// સરનામું હોવું જોઈએ; HolyArrs ને https:// પર ખોલો",
+	"server.migrate.stop-looking-for-deleted-tracks": "ડિલીટ થયેલા ટ્રેક શોધવાનું બંધ કરો"
 }

@@ -2941,5 +2941,6 @@
 	"server.downloads.paused-the-old-torrent-after-confirming": "{name} တွင် အစားထိုးမည့်အရာကို အတည်ပြုပြီးနောက် torrent အဟောင်းကို ခေတ္တရပ်ထားသည်",
 	"server.downloads.this-earlier-torrent-is-still-paused": "ဤအရင် torrent သည် qBittorrent တွင် ခေတ္တရပ်ထားဆဲဖြစ်သည်။ ထိုနေရာတွင် ပြန်စပြီး ထပ်စမ်းပါ၊ သို့မဟုတ် အခြား Release ကို ရွေးပါ",
 	"server.downloads.the-decision-for-this-has-changed": "ဤ {noun} အတွက် ဆုံးဖြတ်ချက် ပြောင်းလဲသွားပါပြီ",
-	"server.accounts.the-callback-address-must-be-an": "callback လိပ်စာသည် https:// လိပ်စာ ဖြစ်ရမည်၊ HolyArrs ကို https:// ဖြင့် ဖွင့်ပါ"
+	"server.accounts.the-callback-address-must-be-an": "callback လိပ်စာသည် https:// လိပ်စာ ဖြစ်ရမည်၊ HolyArrs ကို https:// ဖြင့် ဖွင့်ပါ",
+	"server.migrate.stop-looking-for-deleted-tracks": "ဖျက်ထားသော တေးပုဒ်များကို ရှာခြင်း ရပ်ပါ"
 }

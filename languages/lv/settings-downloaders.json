@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Paturēt un turpināt rādīt",
 	"settings.downloaders.folderPaths": "Ceļu kartēšana",
 	"settings.downloaders.colTheirs": "Ko redz {app}",
-	"settings.downloaders.colOurs": "Ko redz HolyArrs"
+	"settings.downloaders.colOurs": "Ko redz HolyArrs",
+	"settings.downloaders.space": "Rezervēt vietu izpakošanai",
+	"settings.downloaders.spaceOn": "Gaidīt, ja lejupielāde atstātu par maz vietas izpakošanai un importam.",
+	"settings.downloaders.spaceHint": "Izmantojiet vietējās mapes tā, kā tās redz HolyArrs. Atstājiet izpakošanas mapi tukšu, lai izmantotu lejupielādes disku. Jaunās lejupielādes gaida, ja HolyArrs nevar pārbaudīt vietu.",
+	"settings.downloaders.estimate": "Paredzamais izpakotais izmērs kā arhīva procents",
+	"settings.downloaders.spaceFrom": "Lejupielādes mape",
+	"settings.downloaders.spaceTo": "Izpakošanas mape",
+	"settings.downloaders.copy": "Importa laikā atstāt vietu papildu kopijai izpakošanas diskā."
 }

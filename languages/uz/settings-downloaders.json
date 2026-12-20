@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Saqlash va ko‘rsatishda davom etish",
 	"settings.downloaders.folderPaths": "Yo‘llarni moslash",
 	"settings.downloaders.colTheirs": "{app} nimani ko‘radi",
-	"settings.downloaders.colOurs": "HolyArrs nimani ko‘radi"
+	"settings.downloaders.colOurs": "HolyArrs nimani ko‘radi",
+	"settings.downloaders.space": "Ochish uchun joy zaxiralash",
+	"settings.downloaders.spaceOn": "Yuklama ochish va import qilish uchun juda kam joy qoldiradigan bo'lsa, kutish.",
+	"settings.downloaders.spaceHint": "Mahalliy jildlardan HolyArrs ko'rgandek foydalaning. Yuklash diskidan foydalanish uchun ochish jildini bo'sh qoldiring. HolyArrs joyni tekshira olmasa, yangi yuklamalar kutadi.",
+	"settings.downloaders.estimate": "Arxivga nisbatan foizda taxminiy ochilgan hajm",
+	"settings.downloaders.spaceFrom": "Yuklash jildi",
+	"settings.downloaders.spaceTo": "Ochish jildi",
+	"settings.downloaders.copy": "Import vaqtida ochish diskida qo'shimcha nusxa uchun joy qoldirish."
 }

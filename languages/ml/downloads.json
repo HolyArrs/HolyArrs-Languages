@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 അഭ്യർത്ഥന",
 	"downloads.hsum.requests": "{n} അഭ്യർത്ഥനകൾ",
 	"downloads.hsum.change": "1 മാറ്റം",
-	"downloads.hsum.changes": "{n} മാറ്റങ്ങൾ"
+	"downloads.hsum.changes": "{n} മാറ്റങ്ങൾ",
+	"downloads.space.wait": "സ്ഥലത്തിനായി കാത്തിരിക്കുന്നു",
+	"downloads.space.unknown": "സ്ഥലം പരിശോധിക്കാൻ കഴിയുന്നില്ല. ക്രമീകരണങ്ങൾ > ഡൗൺലോഡ് കൈകാര്യത്തിലെ ഫോൾഡറുകൾ പരിശോധിക്കുക.",
+	"downloads.space.control": "ഈ കൈമാറ്റം നിർത്താനോ തുടരാനോ HolyArrs-ന് കഴിഞ്ഞില്ല. ഡൗൺലോഡർ പരിശോധിക്കുക.",
+	"downloads.space.behind": "{name}-നായി കാത്തിരിക്കുന്നു.",
+	"downloads.space.short": "{size} കൂടി വേണം."
 }

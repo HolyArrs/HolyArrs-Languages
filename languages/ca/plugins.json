@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Fonts",
 	"plugins.cat.tools": "Eines",
 	"plugins.download": "{n} baixada",
-	"plugins.offline": "El mode fora de línia està activat"
+	"plugins.offline": "El mode fora de línia està activat",
+	"plugins.netLockCheckFailed": "HolyArrs no ha pogut confirmar el bloqueig de xarxa dels connectors, que limita cada connector als llocs web que declara. La comprovació ha fallat en aquest sistema per un motiu que no ha pogut determinar. El registre de HolyArrs indica el pas que ha fallat."
 }

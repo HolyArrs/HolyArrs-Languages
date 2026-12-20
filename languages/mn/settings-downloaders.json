@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Хадгалж, харуулсаар байх",
 	"settings.downloaders.folderPaths": "Замын харгалзуулалт",
 	"settings.downloaders.colTheirs": "{app} юу хардаг",
-	"settings.downloaders.colOurs": "HolyArrs юу хардаг"
+	"settings.downloaders.colOurs": "HolyArrs юу хардаг",
+	"settings.downloaders.space": "Задлахад зай нөөцлөх",
+	"settings.downloaders.spaceOn": "Татан авалт задлах, импортлоход хэт бага зай үлдээх бол хүлээх.",
+	"settings.downloaders.spaceHint": "Локал хавтсыг HolyArrs хэрхэн харж байгаагаар нь ашиглана уу. Татан авалтын дискийг ашиглахын тулд задлах хавтсыг хоосон үлдээнэ үү. HolyArrs зайг шалгаж чадахгүй бол шинэ татан авалтууд хүлээнэ.",
+	"settings.downloaders.estimate": "Задарсан хэмжээний тооцоо, архивын хувиар",
+	"settings.downloaders.spaceFrom": "Татан авалтын хавтас",
+	"settings.downloaders.spaceTo": "Задлах хавтас",
+	"settings.downloaders.copy": "Импортын үеэр задлах диск дээр нэмэлт хуулбарт зай үлдээнэ."
 }

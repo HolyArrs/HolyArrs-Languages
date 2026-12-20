@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 հարցում",
 	"downloads.hsum.requests": "{n} հարցում",
 	"downloads.hsum.change": "1 փոփոխություն",
-	"downloads.hsum.changes": "{n} փոփոխություն"
+	"downloads.hsum.changes": "{n} փոփոխություն",
+	"downloads.space.wait": "Սպասում է տարածքի",
+	"downloads.space.unknown": "Հնարավոր չէ ստուգել տարածքը։ Ստուգեք թղթապանակները Կարգավորումներ > Ներբեռնումների մշակում բաժնում։",
+	"downloads.space.control": "HolyArrs-ը չկարողացավ դադարեցնել կամ շարունակել այս փոխանցումը։ Ստուգեք ներբեռնիչը։",
+	"downloads.space.behind": "Սպասում է՝ {name}։",
+	"downloads.space.short": "Պահանջվում է ևս {size}։"
 }

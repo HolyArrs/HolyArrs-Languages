@@ -2941,5 +2941,6 @@
 	"server.downloads.paused-the-old-torrent-after-confirming": "{name} дахь орлуулагчийг баталгаажуулсны дараа хуучин торрентийг түр зогсоов",
 	"server.downloads.this-earlier-torrent-is-still-paused": "энэ өмнөх торрент qBittorrent дээр одоо ч түр зогссон хэвээр байна. Тэнд үргэлжлүүлээд дахин оролдох эсвэл өөр Хувилбар сонгоно уу",
 	"server.downloads.the-decision-for-this-has-changed": "энэ {noun}-ийн шийдвэр өөрчлөгдсөн",
-	"server.accounts.the-callback-address-must-be-an": "callback хаяг нь https:// хаяг байх ёстой; HolyArrs-ыг https:// -ээр нээнэ үү"
+	"server.accounts.the-callback-address-must-be-an": "callback хаяг нь https:// хаяг байх ёстой; HolyArrs-ыг https:// -ээр нээнэ үү",
+	"server.migrate.stop-looking-for-deleted-tracks": "Устгагдсан дууг хайхаа болих"
 }

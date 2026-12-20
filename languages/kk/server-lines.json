@@ -2941,5 +2941,6 @@
 	"server.downloads.paused-the-old-torrent-after-confirming": "{name} ішінде ауыстырушысы расталғаннан кейін ескі торрент кідіртілді",
 	"server.downloads.this-earlier-torrent-is-still-paused": "бұл бұрынғы торрент qBittorrent-те әлі де кідіртілген. Оны сол жерде жалғастырып, қайта көріңіз немесе басқа Шығарылым таңдаңыз",
 	"server.downloads.the-decision-for-this-has-changed": "осы {noun} туралы шешім өзгерді",
-	"server.accounts.the-callback-address-must-be-an": "кері шақыру мекенжайы https:// мекенжайы болуы керек; HolyArrs-ты https:// арқылы ашыңыз"
+	"server.accounts.the-callback-address-must-be-an": "кері шақыру мекенжайы https:// мекенжайы болуы керек; HolyArrs-ты https:// арқылы ашыңыз",
+	"server.migrate.stop-looking-for-deleted-tracks": "Жойылған тректерді іздеуді тоқтату"
 }

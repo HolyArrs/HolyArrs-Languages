@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 વિનંતી",
 	"downloads.hsum.requests": "{n} વિનંતીઓ",
 	"downloads.hsum.change": "1 ફેરફાર",
-	"downloads.hsum.changes": "{n} ફેરફારો"
+	"downloads.hsum.changes": "{n} ફેરફારો",
+	"downloads.space.wait": "જગ્યાની રાહ જોઈ રહ્યું છે",
+	"downloads.space.unknown": "જગ્યા ચકાસી શકાતી નથી. સેટિંગ્સ > ડાઉનલોડ સંભાળમાં ફોલ્ડર તપાસો.",
+	"downloads.space.control": "HolyArrs આ ટ્રાન્સફર થોભાવી કે ફરી શરૂ કરી શક્યું નહીં. ડાઉનલોડર તપાસો.",
+	"downloads.space.behind": "{name} ની રાહ જોઈ રહ્યું છે.",
+	"downloads.space.short": "વધુ {size} જોઈએ."
 }

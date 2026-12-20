@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Mga source",
 	"plugins.cat.tools": "Mga tool",
 	"plugins.download": "{n} download",
-	"plugins.offline": "Naka-on ang offline mode"
+	"plugins.offline": "Naka-on ang offline mode",
+	"plugins.netLockCheckFailed": "Hindi makumpirma ng HolyArrs ang network lock ng plugin, na naglilimita sa bawat plugin sa mga website na nakalista nito. Pumalya ang pagsusuri sa sistemang ito sa dahilang hindi matukoy. Nakasaad sa log ng HolyArrs ang hakbang na pumalya."
 }

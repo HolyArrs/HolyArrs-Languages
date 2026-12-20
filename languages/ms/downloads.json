@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 permintaan",
 	"downloads.hsum.requests": "{n} permintaan",
 	"downloads.hsum.change": "1 perubahan",
-	"downloads.hsum.changes": "{n} perubahan"
+	"downloads.hsum.changes": "{n} perubahan",
+	"downloads.space.wait": "Menunggu ruang",
+	"downloads.space.unknown": "Tidak dapat menyemak ruang. Semak folder di Tetapan > Pengendalian Muat Turun.",
+	"downloads.space.control": "HolyArrs tidak dapat menjeda atau menyambung semula pemindahan ini. Semak Pemuat turun.",
+	"downloads.space.behind": "Menunggu {name}.",
+	"downloads.space.short": "Memerlukan {size} lagi."
 }

@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Gorde eta erakusten jarraitu",
 	"settings.downloaders.folderPaths": "Bide-mapaketa",
 	"settings.downloaders.colTheirs": "{app}-(e)k ikusten duena",
-	"settings.downloaders.colOurs": "HolyArrs-ek ikusten duena"
+	"settings.downloaders.colOurs": "HolyArrs-ek ikusten duena",
+	"settings.downloaders.space": "Gorde lekua deskonprimitzeko",
+	"settings.downloaders.spaceOn": "Itxaron deskarga batek deskonprimitzeko eta inportatzeko leku gutxiegi utziko balu.",
+	"settings.downloaders.spaceHint": "Erabili karpeta lokalak HolyArrsek ikusten dituen bezala. Utzi deskonpresio-karpeta hutsik deskarga-unitatea erabiltzeko. Deskarga berriek itxaron egiten dute HolyArrsek lekua egiaztatu ezin badu.",
+	"settings.downloaders.estimate": "Deskonprimitutako tamaina estimatua artxiboaren ehunekotan",
+	"settings.downloaders.spaceFrom": "Deskargen karpeta",
+	"settings.downloaders.spaceTo": "Deskonpresio-karpeta",
+	"settings.downloaders.copy": "Utzi lekua kopia gehigarri baterako deskonpresio-unitatean inportatzean."
 }

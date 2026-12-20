@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Behold den og bliv ved med at vise den",
 	"settings.downloaders.folderPaths": "Stioversættelse",
 	"settings.downloaders.colTheirs": "Hvad {app} ser",
-	"settings.downloaders.colOurs": "Hvad HolyArrs ser"
+	"settings.downloaders.colOurs": "Hvad HolyArrs ser",
+	"settings.downloaders.space": "Reserver plads til udpakning",
+	"settings.downloaders.spaceOn": "Vent, når en download ville efterlade for lidt plads til at pakke ud og importere.",
+	"settings.downloaders.spaceHint": "Brug lokale mapper, som HolyArrs ser dem. Lad udpakningsmappen stå tom for at bruge download-drevet. Nye downloads venter, hvis HolyArrs ikke kan tjekke pladsen.",
+	"settings.downloaders.estimate": "Anslået udpakket størrelse som procent af arkivet",
+	"settings.downloaders.spaceFrom": "Download-mappe",
+	"settings.downloaders.spaceTo": "Udpakningsmappe",
+	"settings.downloaders.copy": "Afsæt plads til en ekstra kopi på udpakningsdrevet under import."
 }

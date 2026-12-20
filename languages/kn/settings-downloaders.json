@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "ಇರಿಸಿ ಮತ್ತು ತೋರಿಸುತ್ತಿರಿ",
 	"settings.downloaders.folderPaths": "ಪಾತ್ ಹೊಂದಾಣಿಕೆ",
 	"settings.downloaders.colTheirs": "{app} ನೋಡುವುದು",
-	"settings.downloaders.colOurs": "HolyArrs ನೋಡುವುದು"
+	"settings.downloaders.colOurs": "HolyArrs ನೋಡುವುದು",
+	"settings.downloaders.space": "ಅನ್‌ಪ್ಯಾಕ್‌ಗಾಗಿ ಜಾಗ ಕಾಯ್ದಿರಿಸಿ",
+	"settings.downloaders.spaceOn": "ಡೌನ್‌ಲೋಡ್ ಅನ್‌ಪ್ಯಾಕ್ ಮತ್ತು ಇಂಪೋರ್ಟ್‌ಗೆ ತುಂಬಾ ಕಡಿಮೆ ಜಾಗ ಬಿಟ್ಟರೆ ಕಾಯಿರಿ.",
+	"settings.downloaders.spaceHint": "HolyArrs ನೋಡುವ ರೀತಿಯಲ್ಲಿ ಸ್ಥಳೀಯ ಫೋಲ್ಡರ್‌ಗಳನ್ನು ಬಳಸಿ. ಡೌನ್‌ಲೋಡ್ ಡ್ರೈವ್ ಬಳಸಲು ಅನ್‌ಪ್ಯಾಕ್ ಫೋಲ್ಡರ್ ಅನ್ನು ಖಾಲಿ ಬಿಡಿ. HolyArrs ಜಾಗ ಪರಿಶೀಲಿಸಲು ಸಾಧ್ಯವಾಗದಿದ್ದರೆ ಹೊಸ ಡೌನ್‌ಲೋಡ್‌ಗಳು ಕಾಯುತ್ತವೆ.",
+	"settings.downloaders.estimate": "ಆರ್ಕೈವ್‌ನ ಶೇಕಡಾವಾರು ಆಗಿ ಅಂದಾಜು ಅನ್‌ಪ್ಯಾಕ್ ಗಾತ್ರ",
+	"settings.downloaders.spaceFrom": "ಡೌನ್‌ಲೋಡ್ ಫೋಲ್ಡರ್",
+	"settings.downloaders.spaceTo": "ಅನ್‌ಪ್ಯಾಕ್ ಫೋಲ್ಡರ್",
+	"settings.downloaders.copy": "ಇಂಪೋರ್ಟ್ ಸಮಯದಲ್ಲಿ ಅನ್‌ಪ್ಯಾಕ್ ಡ್ರೈವ್‌ನಲ್ಲಿ ಹೆಚ್ಚುವರಿ ನಕಲಿಗೆ ಜಾಗ ಬಿಡಿ."
 }

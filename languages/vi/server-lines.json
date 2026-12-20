@@ -2941,5 +2941,6 @@
 	"server.downloads.paused-the-old-torrent-after-confirming": "Đã tạm dừng torrent cũ sau khi xác nhận bản thay thế trong {name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "torrent trước đó vẫn đang tạm dừng trong qBittorrent. Hãy tiếp tục nó ở đó rồi thử lại, hoặc chọn Bản phát hành khác",
 	"server.downloads.the-decision-for-this-has-changed": "quyết định cho {noun} này đã thay đổi",
-	"server.accounts.the-callback-address-must-be-an": "địa chỉ callback phải là địa chỉ https://; hãy mở HolyArrs qua https://"
+	"server.accounts.the-callback-address-must-be-an": "địa chỉ callback phải là địa chỉ https://; hãy mở HolyArrs qua https://",
+	"server.migrate.stop-looking-for-deleted-tracks": "Không tìm lại bài hát đã xóa"
 }

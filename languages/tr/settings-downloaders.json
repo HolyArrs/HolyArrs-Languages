@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Tut ve göstermeye devam et",
 	"settings.downloaders.folderPaths": "Yol eşleme",
 	"settings.downloaders.colTheirs": "{app} ne görüyor",
-	"settings.downloaders.colOurs": "HolyArrs ne görüyor"
+	"settings.downloaders.colOurs": "HolyArrs ne görüyor",
+	"settings.downloaders.space": "Açma için yer ayır",
+	"settings.downloaders.spaceOn": "Bir indirme, açma ve içe aktarma için çok az yer bırakacaksa bekle.",
+	"settings.downloaders.spaceHint": "Yerel klasörleri HolyArrs'ın gördüğü şekilde kullanın. İndirme sürücüsünü kullanmak için açma klasörünü boş bırakın. HolyArrs yeri denetleyemezse yeni indirmeler bekler.",
+	"settings.downloaders.estimate": "Arşivin yüzdesi olarak tahmini açılmış boyut",
+	"settings.downloaders.spaceFrom": "İndirme klasörü",
+	"settings.downloaders.spaceTo": "Açma klasörü",
+	"settings.downloaders.copy": "İçe aktarma sırasında açma sürücüsünde fazladan bir kopya için yer bırak."
 }

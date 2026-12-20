@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Säilytä ja näytä edelleen",
 	"settings.downloaders.folderPaths": "Polkujen vastaavuus",
 	"settings.downloaders.colTheirs": "Mitä {app} näkee",
-	"settings.downloaders.colOurs": "Mitä HolyArrs näkee"
+	"settings.downloaders.colOurs": "Mitä HolyArrs näkee",
+	"settings.downloaders.space": "Varaa tilaa purkamiseen",
+	"settings.downloaders.spaceOn": "Odota, jos lataus jättäisi liian vähän tilaa purkamiseen ja tuontiin.",
+	"settings.downloaders.spaceHint": "Käytä paikallisia kansioita sellaisina kuin HolyArrs ne näkee. Jätä purkukansio tyhjäksi, niin käytetään latausasemaa. Uudet lataukset odottavat, jos HolyArrs ei voi tarkistaa tilaa.",
+	"settings.downloaders.estimate": "Arvioitu purettu koko prosenttina arkistosta",
+	"settings.downloaders.spaceFrom": "Latauskansio",
+	"settings.downloaders.spaceTo": "Purkukansio",
+	"settings.downloaders.copy": "Varaa tilaa ylimääräiselle kopiolle purka-asemalla tuonnin aikana."
 }

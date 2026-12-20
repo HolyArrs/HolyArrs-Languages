@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "ذرائع",
 	"plugins.cat.tools": "ٹولز",
 	"plugins.download": "{n} ڈاؤن لوڈ",
-	"plugins.offline": "آف لائن موڈ آن ہے"
+	"plugins.offline": "آف لائن موڈ آن ہے",
+	"plugins.netLockCheckFailed": "HolyArrs پلگ اِن نیٹ ورک لاک کی تصدیق نہیں کر سکا، جو ہر پلگ اِن کو اس کی بتائی گئی ویب سائٹس تک محدود رکھتا ہے۔ اس سسٹم پر جانچ ایسی وجہ سے ناکام ہوئی جس کا پتا نہیں چل سکا۔ HolyArrs لاگ ناکام مرحلے کا نام بتاتا ہے۔"
 }

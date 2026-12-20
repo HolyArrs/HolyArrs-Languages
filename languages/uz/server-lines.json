@@ -2941,5 +2941,6 @@
 	"server.downloads.paused-the-old-torrent-after-confirming": "{name} ichida o‘rniga qo‘yilgani tasdiqlangach, eski torrent to‘xtatildi",
 	"server.downloads.this-earlier-torrent-is-still-paused": "bu avvalgi torrent qBittorrent’da hali ham to‘xtatilgan. Uni o‘sha yerda davom ettirib, qayta urinib ko‘ring yoki boshqa Reliz tanlang",
 	"server.downloads.the-decision-for-this-has-changed": "bu {noun} bo‘yicha qaror o‘zgardi",
-	"server.accounts.the-callback-address-must-be-an": "callback manzili https:// manzil bo‘lishi kerak; HolyArrs'ni https:// orqali oching"
+	"server.accounts.the-callback-address-must-be-an": "callback manzili https:// manzil bo‘lishi kerak; HolyArrs'ni https:// orqali oching",
+	"server.migrate.stop-looking-for-deleted-tracks": "O'chirilgan treklarni qidirishni to'xtatish"
 }

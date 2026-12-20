@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Mənbələr",
 	"plugins.cat.tools": "Alətlər",
 	"plugins.download": "{n} endirmə",
-	"plugins.offline": "Oflayn rejim açıqdır"
+	"plugins.offline": "Oflayn rejim açıqdır",
+	"plugins.netLockCheckFailed": "HolyArrs hər plaginı yalnız siyahıya saldığı saytlarla məhdudlaşdıran plagin şəbəkə kilidini təsdiq edə bilmədi. Yoxlama bu sistemdə səbəbi müəyyən edilə bilməyən bir problemə görə alınmadı. HolyArrs jurnalı uğursuz olan addımı göstərir."
 }

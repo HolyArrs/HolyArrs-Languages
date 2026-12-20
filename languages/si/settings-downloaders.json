@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "තබාගෙන දිගටම පෙන්වන්න",
 	"settings.downloaders.folderPaths": "මාර්ග සිතියම්කරණය",
 	"settings.downloaders.colTheirs": "{app} දකින දේ",
-	"settings.downloaders.colOurs": "HolyArrs දකින දේ"
+	"settings.downloaders.colOurs": "HolyArrs දකින දේ",
+	"settings.downloaders.space": "දිග හැරීමට ඉඩ වෙන් කරන්න",
+	"settings.downloaders.spaceOn": "බාගැනීමක් නිසා දිග හැරීමට සහ ආනයනයට ඉඩ ඉතා අඩු වන විට රැඳී සිටින්න.",
+	"settings.downloaders.spaceHint": "HolyArrs දකින ආකාරයට දේශීය ෆෝල්ඩර භාවිත කරන්න. බාගැනීම් ඩ්‍රයිවය භාවිත කිරීමට දිග හැරීමේ ෆෝල්ඩරය හිස්ව තබන්න. HolyArrs ට ඉඩ පරීක්ෂා කළ නොහැකි නම් නව බාගැනීම් රැඳී සිටී.",
+	"settings.downloaders.estimate": "ලේඛනාගාරයේ ප්‍රතිශතයක් ලෙස දිග හැරූ ඇස්තමේන්තු ප්‍රමාණය",
+	"settings.downloaders.spaceFrom": "බාගැනීම් ෆෝල්ඩරය",
+	"settings.downloaders.spaceTo": "දිග හැරීමේ ෆෝල්ඩරය",
+	"settings.downloaders.copy": "ආනයනය අතරතුර දිග හැරීමේ ඩ්‍රයිවයේ අමතර පිටපතකට ඉඩ තබන්න."
 }

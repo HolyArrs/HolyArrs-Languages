@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 anmodning",
 	"downloads.hsum.requests": "{n} anmodninger",
 	"downloads.hsum.change": "1 ændring",
-	"downloads.hsum.changes": "{n} ændringer"
+	"downloads.hsum.changes": "{n} ændringer",
+	"downloads.space.wait": "Venter på plads",
+	"downloads.space.unknown": "Kan ikke tjekke pladsen. Tjek mapperne i Indstillinger > Download-håndtering.",
+	"downloads.space.control": "HolyArrs kunne ikke sætte denne overførsel på pause eller genoptage den. Tjek downloaderen.",
+	"downloads.space.behind": "Venter på {name}.",
+	"downloads.space.short": "Mangler {size} mere."
 }

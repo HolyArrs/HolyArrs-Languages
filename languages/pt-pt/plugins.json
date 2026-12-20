@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Fontes",
 	"plugins.cat.tools": "Ferramentas",
 	"plugins.download": "{n} transferência",
-	"plugins.offline": "O modo offline está ativado"
+	"plugins.offline": "O modo offline está ativado",
+	"plugins.netLockCheckFailed": "O HolyArrs não conseguiu confirmar o bloqueio de rede dos plugins, que limita cada plugin aos sites que enumera. A verificação falhou neste sistema por um motivo que não foi possível identificar. O registo do HolyArrs indica o passo que falhou."
 }

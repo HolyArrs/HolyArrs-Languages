@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 заявка",
 	"downloads.hsum.requests": "{n} заявки",
 	"downloads.hsum.change": "1 промяна",
-	"downloads.hsum.changes": "{n} промени"
+	"downloads.hsum.changes": "{n} промени",
+	"downloads.space.wait": "Изчакване за място",
+	"downloads.space.unknown": "Не може да се провери мястото. Проверете папките в Настройки > Обработка на изтегляния.",
+	"downloads.space.control": "HolyArrs не успя да постави на пауза или да поднови този трансфер. Проверете програмата за изтегляне.",
+	"downloads.space.behind": "Изчакване на {name}.",
+	"downloads.space.short": "Нужни са още {size}."
 }

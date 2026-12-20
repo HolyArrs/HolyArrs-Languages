@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Ponechat a dál zobrazovat",
 	"settings.downloaders.folderPaths": "Mapování cest",
 	"settings.downloaders.colTheirs": "Co vidí {app}",
-	"settings.downloaders.colOurs": "Co vidí HolyArrs"
+	"settings.downloaders.colOurs": "Co vidí HolyArrs",
+	"settings.downloaders.space": "Rezervovat místo pro rozbalení",
+	"settings.downloaders.spaceOn": "Počkat, když by po stažení zbylo příliš málo místa na rozbalení a import.",
+	"settings.downloaders.spaceHint": "Používejte místní složky tak, jak je vidí HolyArrs. Nechte složku pro rozbalení prázdnou, použije se disk pro stahování. Nová stahování čekají, pokud HolyArrs nemůže zkontrolovat místo.",
+	"settings.downloaders.estimate": "Odhadovaná velikost po rozbalení v procentech archivu",
+	"settings.downloaders.spaceFrom": "Složka pro stahování",
+	"settings.downloaders.spaceTo": "Složka pro rozbalení",
+	"settings.downloaders.copy": "Při importu nechat místo pro další kopii na disku pro rozbalení."
 }

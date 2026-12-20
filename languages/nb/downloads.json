@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 forespørsel",
 	"downloads.hsum.requests": "{n} forespørsler",
 	"downloads.hsum.change": "1 endring",
-	"downloads.hsum.changes": "{n} endringer"
+	"downloads.hsum.changes": "{n} endringer",
+	"downloads.space.wait": "Venter på plass",
+	"downloads.space.unknown": "Kan ikke sjekke plassen. Sjekk mappene i Innstillinger > Nedlastingshåndtering.",
+	"downloads.space.control": "HolyArrs kunne ikke sette denne overføringen på pause eller fortsette den. Sjekk nedlasteren.",
+	"downloads.space.behind": "Venter på {name}.",
+	"downloads.space.short": "Trenger {size} til."
 }

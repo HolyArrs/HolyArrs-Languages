@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "۱ غوښتنه",
 	"downloads.hsum.requests": "{n} غوښتنې",
 	"downloads.hsum.change": "۱ بدلون",
-	"downloads.hsum.changes": "{n} بدلونونه"
+	"downloads.hsum.changes": "{n} بدلونونه",
+	"downloads.space.wait": "د ځای انتظار",
+	"downloads.space.unknown": "ځای نشي ازمویل کېدای. په تنظیمات > د ډاونلوډ سمبالښت کې فولدرونه وګورئ.",
+	"downloads.space.control": "HolyArrs نشو کولای دا لېږد ودروي یا بیا پیل کړي. ډاونلوډر وګورئ.",
+	"downloads.space.behind": "د {name} انتظار.",
+	"downloads.space.short": "نور {size} په کار دي."
 }

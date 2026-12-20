@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 žiadosť",
 	"downloads.hsum.requests": "Žiadostí: {n}",
 	"downloads.hsum.change": "1 zmena",
-	"downloads.hsum.changes": "Zmien: {n}"
+	"downloads.hsum.changes": "Zmien: {n}",
+	"downloads.space.wait": "Čaká sa na miesto",
+	"downloads.space.unknown": "Miesto sa nedá skontrolovať. Skontrolujte priečinky v Nastavenia > Spracovanie sťahovaní.",
+	"downloads.space.control": "HolyArrs nemohol tento prenos pozastaviť ani obnoviť. Skontrolujte sťahovač.",
+	"downloads.space.behind": "Čaká sa na {name}.",
+	"downloads.space.short": "Chýba ešte {size}."
 }

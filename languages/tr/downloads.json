@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 istek",
 	"downloads.hsum.requests": "{n} istek",
 	"downloads.hsum.change": "1 değişiklik",
-	"downloads.hsum.changes": "{n} değişiklik"
+	"downloads.hsum.changes": "{n} değişiklik",
+	"downloads.space.wait": "Yer bekleniyor",
+	"downloads.space.unknown": "Yer denetlenemiyor. Ayarlar > İndirme işleme bölümündeki klasörleri kontrol edin.",
+	"downloads.space.control": "HolyArrs bu aktarımı duraklatamadı veya sürdüremedi. İndiriciyi kontrol edin.",
+	"downloads.space.behind": "{name} bekleniyor.",
+	"downloads.space.short": "{size} daha gerekiyor."
 }

@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Halda og sýna áfram",
 	"settings.downloaders.folderPaths": "Slóðavörpun",
 	"settings.downloaders.colTheirs": "Það sem {app} sér",
-	"settings.downloaders.colOurs": "Það sem HolyArrs sér"
+	"settings.downloaders.colOurs": "Það sem HolyArrs sér",
+	"settings.downloaders.space": "Taka frá pláss fyrir afpökkun",
+	"settings.downloaders.spaceOn": "Bíða þegar niðurhal myndi skilja eftir of lítið pláss til að afpakka og flytja inn.",
+	"settings.downloaders.spaceHint": "Notaðu staðbundnar möppur eins og HolyArrs sér þær. Skildu afpökkunarmöppuna eftir auða til að nota niðurhalsdrifið. Ný niðurhöl bíða ef HolyArrs getur ekki athugað pláss.",
+	"settings.downloaders.estimate": "Áætluð afpökkuð stærð sem hlutfall af safninu",
+	"settings.downloaders.spaceFrom": "Niðurhalsmappa",
+	"settings.downloaders.spaceTo": "Afpökkunarmappa",
+	"settings.downloaders.copy": "Gera ráð fyrir plássi fyrir aukaafrit á afpökkunardrifinu við innflutning."
 }

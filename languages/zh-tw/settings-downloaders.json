@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "保留並繼續顯示",
 	"settings.downloaders.folderPaths": "路徑對應",
 	"settings.downloaders.colTheirs": "{app} 看到的路徑",
-	"settings.downloaders.colOurs": "HolyArrs 看到的路徑"
+	"settings.downloaders.colOurs": "HolyArrs 看到的路徑",
+	"settings.downloaders.space": "為解壓縮預留空間",
+	"settings.downloaders.spaceOn": "當下載會導致沒有足夠空間解壓縮和匯入時，先等待。",
+	"settings.downloaders.spaceHint": "請使用 HolyArrs 能看到的本機資料夾。解壓縮資料夾留空則使用下載所在的磁碟機。如果 HolyArrs 無法檢查空間，新下載會等待。",
+	"settings.downloaders.estimate": "解壓縮後的預計大小（佔壓縮檔的百分比）",
+	"settings.downloaders.spaceFrom": "下載資料夾",
+	"settings.downloaders.spaceTo": "解壓縮資料夾",
+	"settings.downloaders.copy": "匯入期間在解壓縮磁碟機上為額外的一份複本留出空間。"
 }

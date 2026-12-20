@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 запрос",
 	"downloads.hsum.requests": "Запросов: {n}",
 	"downloads.hsum.change": "1 изменение",
-	"downloads.hsum.changes": "Изменений: {n}"
+	"downloads.hsum.changes": "Изменений: {n}",
+	"downloads.space.wait": "Ожидание места",
+	"downloads.space.unknown": "Не удаётся проверить место. Проверьте папки в Настройки > Обработка загрузок.",
+	"downloads.space.control": "HolyArrs не смог приостановить или возобновить эту передачу. Проверьте загрузчик.",
+	"downloads.space.behind": "Ожидание: {name}.",
+	"downloads.space.short": "Нужно ещё {size}."
 }

@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "राख्नुहोस् र देखाइरहनुहोस्",
 	"settings.downloaders.folderPaths": "पाथ म्यापिङ",
 	"settings.downloaders.colTheirs": "{app} ले के देख्छ",
-	"settings.downloaders.colOurs": "HolyArrs ले के देख्छ"
+	"settings.downloaders.colOurs": "HolyArrs ले के देख्छ",
+	"settings.downloaders.space": "अनप्याकका लागि ठाउँ छुट्ट्याउनुहोस्",
+	"settings.downloaders.spaceOn": "डाउनलोडले अनप्याक र इम्पोर्टका लागि धेरै कम ठाउँ छोड्ने भएमा पर्खनुहोस्।",
+	"settings.downloaders.spaceHint": "HolyArrs ले देख्ने गरी लोकल फोल्डरहरू प्रयोग गर्नुहोस्। डाउनलोड ड्राइभ प्रयोग गर्न अनप्याक फोल्डर खाली छोड्नुहोस्। HolyArrs ले ठाउँ जाँच गर्न सकेन भने नयाँ डाउनलोडहरू पर्खन्छन्।",
+	"settings.downloaders.estimate": "अर्काइभको प्रतिशतका रूपमा अनुमानित अनप्याक साइज",
+	"settings.downloaders.spaceFrom": "डाउनलोड फोल्डर",
+	"settings.downloaders.spaceTo": "अनप्याक फोल्डर",
+	"settings.downloaders.copy": "इम्पोर्टका बेला अनप्याक ड्राइभमा थप एउटा प्रतिलिपिका लागि ठाउँ छोड्नुहोस्।"
 }

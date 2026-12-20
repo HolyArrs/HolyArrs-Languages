@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 хүсэлт",
 	"downloads.hsum.requests": "{n} хүсэлт",
 	"downloads.hsum.change": "1 өөрчлөлт",
-	"downloads.hsum.changes": "{n} өөрчлөлт"
+	"downloads.hsum.changes": "{n} өөрчлөлт",
+	"downloads.space.wait": "Зай хүлээж байна",
+	"downloads.space.unknown": "Зайг шалгах боломжгүй. Тохиргоо > Татан авалтын зохицуулалт дахь хавтсуудыг шалгана уу.",
+	"downloads.space.control": "HolyArrs энэ шилжүүлгийг түр зогсоох эсвэл үргэлжлүүлж чадсангүй. Татагчийг шалгана уу.",
+	"downloads.space.behind": "{name}-г хүлээж байна.",
+	"downloads.space.short": "Дахиад {size} хэрэгтэй."
 }

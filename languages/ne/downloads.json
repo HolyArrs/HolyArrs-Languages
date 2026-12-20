@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 अनुरोध",
 	"downloads.hsum.requests": "{n} अनुरोध",
 	"downloads.hsum.change": "1 परिवर्तन",
-	"downloads.hsum.changes": "{n} परिवर्तन"
+	"downloads.hsum.changes": "{n} परिवर्तन",
+	"downloads.space.wait": "ठाउँको प्रतीक्षा गर्दै",
+	"downloads.space.unknown": "ठाउँ जाँच गर्न सकिएन। सेटिङ > डाउनलोड व्यवस्थापनमा फोल्डरहरू जाँच गर्नुहोस्।",
+	"downloads.space.control": "HolyArrs ले यो स्थानान्तरण रोक्न वा पुनः सुरु गर्न सकेन। डाउनलोडर जाँच गर्नुहोस्।",
+	"downloads.space.behind": "{name} को प्रतीक्षा गर्दै।",
+	"downloads.space.short": "थप {size} चाहिन्छ।"
 }

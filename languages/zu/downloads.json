@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "isicelo esingu-1",
 	"downloads.hsum.requests": "izicelo ezingu-{n}",
 	"downloads.hsum.change": "ushintsho olu-1",
-	"downloads.hsum.changes": "izinguquko ezingu-{n}"
+	"downloads.hsum.changes": "izinguquko ezingu-{n}",
+	"downloads.space.wait": "Ilindele isikhala",
+	"downloads.space.unknown": "Ayikwazi ukuhlola isikhala. Hlola amafolda ku-Izilungiselelo > Ukuphatha okulandwayo.",
+	"downloads.space.control": "I-HolyArrs ayikwazanga ukumisa noma ukuqhubeka nalokhu kudluliselwa. Hlola i-Downloader.",
+	"downloads.space.behind": "Ilindele u-{name}.",
+	"downloads.space.short": "Idinga i-{size} engeziwe."
 }

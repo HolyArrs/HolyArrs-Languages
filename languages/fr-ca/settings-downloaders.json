@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Le garder et continuer à l'afficher",
 	"settings.downloaders.folderPaths": "Correspondance des chemins",
 	"settings.downloaders.colTheirs": "Ce que voit {app}",
-	"settings.downloaders.colOurs": "Ce que voit HolyArrs"
+	"settings.downloaders.colOurs": "Ce que voit HolyArrs",
+	"settings.downloaders.space": "Réserver de l'espace pour la décompression",
+	"settings.downloaders.spaceOn": "Attendre quand un téléchargement laisserait trop peu de place pour décompresser et importer.",
+	"settings.downloaders.spaceHint": "Utilisez des dossiers locaux tels que HolyArrs les voit. Laissez le dossier de décompression vide pour utiliser le disque de téléchargement. Les nouveaux téléchargements attendent si HolyArrs ne peut pas vérifier l'espace.",
+	"settings.downloaders.estimate": "Taille estimée après décompression, en pourcentage de l'archive",
+	"settings.downloaders.spaceFrom": "Dossier de téléchargement",
+	"settings.downloaders.spaceTo": "Dossier de décompression",
+	"settings.downloaders.copy": "Prévoir la place d'une copie supplémentaire sur le disque de décompression pendant l'importation."
 }

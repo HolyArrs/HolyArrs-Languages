@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "وې ساته او ښودل یې جاري وساته",
 	"settings.downloaders.folderPaths": "د لارو نقشه",
 	"settings.downloaders.colTheirs": "{app} څه ویني",
-	"settings.downloaders.colOurs": "HolyArrs څه ویني"
+	"settings.downloaders.colOurs": "HolyArrs څه ویني",
+	"settings.downloaders.space": "د خلاصولو لپاره ځای خوندي کړئ",
+	"settings.downloaders.spaceOn": "کله چې ډاونلوډ د خلاصولو او واردولو لپاره ډېر لږ ځای پرېږدي، انتظار وکړئ.",
+	"settings.downloaders.spaceHint": "ځایي فولدرونه هغسې وکاروئ لکه چې HolyArrs یې ویني. د ډاونلوډ ډرایو کارولو لپاره د خلاصولو فولدر تش پرېږدئ. که HolyArrs ځای ونه شي ازمویلی، نوي ډاونلوډونه انتظار کوي.",
+	"settings.downloaders.estimate": "د آرشیف د سلنې په توګه د خلاص شوي حجم اټکل",
+	"settings.downloaders.spaceFrom": "د ډاونلوډ فولدر",
+	"settings.downloaders.spaceTo": "د خلاصولو فولدر",
+	"settings.downloaders.copy": "د واردولو پر مهال د خلاصولو ډرایو کې د یو اضافي کاپي لپاره ځای پرېږدئ."
 }

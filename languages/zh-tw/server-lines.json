@@ -2941,5 +2941,6 @@
 	"server.downloads.paused-the-old-torrent-after-confirming": "在 {name} 中確認替代種子後，已暫停舊種子",
 	"server.downloads.this-earlier-torrent-is-still-paused": "這個先前的種子仍在 qBittorrent 中處於暫停狀態。請在那裡恢復後重試，或選擇其他資源",
 	"server.downloads.the-decision-for-this-has-changed": "這個{noun}的決定已發生變化",
-	"server.accounts.the-callback-address-must-be-an": "回呼位址必須是 https:// 位址；請透過 https:// 開啟 HolyArrs"
+	"server.accounts.the-callback-address-must-be-an": "回呼位址必須是 https:// 位址；請透過 https:// 開啟 HolyArrs",
+	"server.migrate.stop-looking-for-deleted-tracks": "不再尋找已刪除的曲目"
 }

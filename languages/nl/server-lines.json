@@ -2941,5 +2941,6 @@
 	"server.downloads.paused-the-old-torrent-after-confirming": "Oude torrent gepauzeerd nadat de vervanger in {name} was bevestigd",
 	"server.downloads.this-earlier-torrent-is-still-paused": "deze eerdere torrent staat in qBittorrent nog op pauze. Hervat hem daar en probeer het opnieuw, of kies een andere release",
 	"server.downloads.the-decision-for-this-has-changed": "de beslissing voor deze {noun} is veranderd",
-	"server.accounts.the-callback-address-must-be-an": "het callback-adres moet een https://-adres zijn; open HolyArrs via https://"
+	"server.accounts.the-callback-address-must-be-an": "het callback-adres moet een https://-adres zijn; open HolyArrs via https://",
+	"server.migrate.stop-looking-for-deleted-tracks": "Verwijderde nummers niet meer zoeken"
 }

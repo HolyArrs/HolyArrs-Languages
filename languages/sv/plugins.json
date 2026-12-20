@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Källor",
 	"plugins.cat.tools": "Verktyg",
 	"plugins.download": "{n} nedladdning",
-	"plugins.offline": "Offlineläget är på"
+	"plugins.offline": "Offlineläget är på",
+	"plugins.netLockCheckFailed": "HolyArrs kunde inte bekräfta insticksmodulernas nätverkslås, som begränsar varje insticksmodul till de webbplatser den anger. Kontrollen misslyckades på det här systemet av en orsak som inte gick att fastställa. HolyArrs-loggen anger steget som misslyckades."
 }

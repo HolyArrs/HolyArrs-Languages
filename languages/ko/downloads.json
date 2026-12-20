@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "요청 1개",
 	"downloads.hsum.requests": "요청 {n}개",
 	"downloads.hsum.change": "변경 1개",
-	"downloads.hsum.changes": "변경 {n}개"
+	"downloads.hsum.changes": "변경 {n}개",
+	"downloads.space.wait": "공간 대기 중",
+	"downloads.space.unknown": "공간을 확인할 수 없습니다. 설정 > 다운로드 처리에서 폴더를 확인하세요.",
+	"downloads.space.control": "HolyArrs가 이 전송을 일시 중지하거나 다시 시작하지 못했습니다. 다운로더를 확인하세요.",
+	"downloads.space.behind": "{name} 대기 중.",
+	"downloads.space.short": "{size}가 더 필요합니다."
 }

@@ -2941,5 +2941,6 @@
 	"server.downloads.paused-the-old-torrent-after-confirming": "Torrentul vechi a fost pus pe pauză după confirmarea înlocuitorului său în {name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "acest torrent anterior este încă pus pe pauză în qBittorrent. Reia-l acolo și încearcă din nou sau alege altă Lansare",
 	"server.downloads.the-decision-for-this-has-changed": "decizia pentru acest {noun} s-a schimbat",
-	"server.accounts.the-callback-address-must-be-an": "adresa de callback trebuie să fie o adresă https://; deschide HolyArrs prin https://"
+	"server.accounts.the-callback-address-must-be-an": "adresa de callback trebuie să fie o adresă https://; deschide HolyArrs prin https://",
+	"server.migrate.stop-looking-for-deleted-tracks": "Nu mai căuta piesele șterse"
 }

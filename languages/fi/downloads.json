@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 pyyntö",
 	"downloads.hsum.requests": "{n} pyyntöä",
 	"downloads.hsum.change": "1 muutos",
-	"downloads.hsum.changes": "{n} muutosta"
+	"downloads.hsum.changes": "{n} muutosta",
+	"downloads.space.wait": "Odotetaan tilaa",
+	"downloads.space.unknown": "Tilaa ei voi tarkistaa. Tarkista kansiot kohdassa Asetukset > Latausten käsittely.",
+	"downloads.space.control": "HolyArrs ei voinut keskeyttää tai jatkaa tätä siirtoa. Tarkista lataaja.",
+	"downloads.space.behind": "Odotetaan: {name}.",
+	"downloads.space.short": "Tarvitaan vielä {size}."
 }

@@ -2941,5 +2941,6 @@
 	"server.downloads.paused-the-old-torrent-after-confirming": "Стари торент је паузиран након потврде замене у {name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "овај ранији торент је и даље паузиран у qBittorrent-у. Наставите га тамо и покушајте поново или изаберите друго Издање",
 	"server.downloads.the-decision-for-this-has-changed": "одлука за ово ({noun}) се променила",
-	"server.accounts.the-callback-address-must-be-an": "адреса повратног позива мора бити https:// адреса; отворите HolyArrs преко https://"
+	"server.accounts.the-callback-address-must-be-an": "адреса повратног позива мора бити https:// адреса; отворите HolyArrs преко https://",
+	"server.migrate.stop-looking-for-deleted-tracks": "Престани да тражиш обрисане нумере"
 }

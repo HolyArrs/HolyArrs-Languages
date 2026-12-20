@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Behalten und weiter anzeigen",
 	"settings.downloaders.folderPaths": "Pfadzuordnung",
 	"settings.downloaders.colTheirs": "Was {app} sieht",
-	"settings.downloaders.colOurs": "Was HolyArrs sieht"
+	"settings.downloaders.colOurs": "Was HolyArrs sieht",
+	"settings.downloaders.space": "Platz zum Entpacken reservieren",
+	"settings.downloaders.spaceOn": "Warten, wenn ein Download zu wenig Platz zum Entpacken und Importieren übrig ließe.",
+	"settings.downloaders.spaceHint": "Nutze lokale Ordner so, wie HolyArrs sie sieht. Lass den Entpackordner leer, um das Download-Laufwerk zu nutzen. Neue Downloads warten, wenn HolyArrs den Speicherplatz nicht prüfen kann.",
+	"settings.downloaders.estimate": "Geschätzte entpackte Größe in Prozent des Archivs",
+	"settings.downloaders.spaceFrom": "Download-Ordner",
+	"settings.downloaders.spaceTo": "Entpackordner",
+	"settings.downloaders.copy": "Beim Import Platz für eine zusätzliche Kopie auf dem Entpacklaufwerk einplanen."
 }

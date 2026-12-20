@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 prośba",
 	"downloads.hsum.requests": "Prośby: {n}",
 	"downloads.hsum.change": "1 zmiana",
-	"downloads.hsum.changes": "Zmiany: {n}"
+	"downloads.hsum.changes": "Zmiany: {n}",
+	"downloads.space.wait": "Oczekiwanie na miejsce",
+	"downloads.space.unknown": "Nie można sprawdzić miejsca. Sprawdź foldery w Ustawienia > Obsługa pobierania.",
+	"downloads.space.control": "HolyArrs nie mógł wstrzymać ani wznowić tego transferu. Sprawdź downloader.",
+	"downloads.space.behind": "Oczekiwanie na: {name}.",
+	"downloads.space.short": "Brakuje jeszcze {size}."
 }

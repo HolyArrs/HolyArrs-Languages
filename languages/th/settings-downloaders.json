@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "เก็บไว้และแสดงต่อ",
 	"settings.downloaders.folderPaths": "การจับคู่พาธ",
 	"settings.downloaders.colTheirs": "สิ่งที่ {app} เห็น",
-	"settings.downloaders.colOurs": "สิ่งที่ HolyArrs เห็น"
+	"settings.downloaders.colOurs": "สิ่งที่ HolyArrs เห็น",
+	"settings.downloaders.space": "สำรองพื้นที่สำหรับแตกไฟล์",
+	"settings.downloaders.spaceOn": "รอเมื่อการดาวน์โหลดจะเหลือพื้นที่น้อยเกินไปสำหรับแตกไฟล์และนำเข้า",
+	"settings.downloaders.spaceHint": "ใช้โฟลเดอร์ในเครื่องตามที่ HolyArrs มองเห็น เว้นโฟลเดอร์แตกไฟล์ไว้ว่างเพื่อใช้ไดรฟ์ดาวน์โหลด ดาวน์โหลดใหม่จะรอหาก HolyArrs ตรวจสอบพื้นที่ไม่ได้",
+	"settings.downloaders.estimate": "ขนาดโดยประมาณหลังแตกไฟล์เป็นเปอร์เซ็นต์ของไฟล์เก็บถาวร",
+	"settings.downloaders.spaceFrom": "โฟลเดอร์ดาวน์โหลด",
+	"settings.downloaders.spaceTo": "โฟลเดอร์แตกไฟล์",
+	"settings.downloaders.copy": "เว้นพื้นที่สำหรับสำเนาเพิ่มอีกหนึ่งชุดบนไดรฟ์แตกไฟล์ระหว่างการนำเข้า"
 }

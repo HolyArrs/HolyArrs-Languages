@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Ponechať a ďalej zobrazovať",
 	"settings.downloaders.folderPaths": "Mapovanie ciest",
 	"settings.downloaders.colTheirs": "Čo vidí {app}",
-	"settings.downloaders.colOurs": "Čo vidí HolyArrs"
+	"settings.downloaders.colOurs": "Čo vidí HolyArrs",
+	"settings.downloaders.space": "Rezervovať miesto na rozbalenie",
+	"settings.downloaders.spaceOn": "Počkať, keď by po stiahnutí ostalo príliš málo miesta na rozbalenie a import.",
+	"settings.downloaders.spaceHint": "Používajte miestne priečinky tak, ako ich vidí HolyArrs. Nechajte priečinok na rozbalenie prázdny, použije sa disk na sťahovanie. Nové sťahovania čakajú, ak HolyArrs nevie skontrolovať miesto.",
+	"settings.downloaders.estimate": "Odhadovaná veľkosť po rozbalení v percentách archívu",
+	"settings.downloaders.spaceFrom": "Priečinok na sťahovanie",
+	"settings.downloaders.spaceTo": "Priečinok na rozbalenie",
+	"settings.downloaders.copy": "Pri importe nechať miesto na ďalšiu kópiu na disku na rozbalenie."
 }

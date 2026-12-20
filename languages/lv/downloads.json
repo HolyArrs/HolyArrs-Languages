@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 pieprasījums",
 	"downloads.hsum.requests": "{n} pieprasījumi",
 	"downloads.hsum.change": "1 izmaiņa",
-	"downloads.hsum.changes": "{n} izmaiņas"
+	"downloads.hsum.changes": "{n} izmaiņas",
+	"downloads.space.wait": "Gaida vietu",
+	"downloads.space.unknown": "Nevar pārbaudīt vietu. Pārbaudiet mapes sadaļā Iestatījumi > Lejupielāžu apstrāde.",
+	"downloads.space.control": "HolyArrs nevarēja apturēt vai atsākt šo pārsūtīšanu. Pārbaudiet lejupielādētāju.",
+	"downloads.space.behind": "Gaida: {name}.",
+	"downloads.space.short": "Vajag vēl {size}."
 }

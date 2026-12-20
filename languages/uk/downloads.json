@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 запит",
 	"downloads.hsum.requests": "Запитів: {n}",
 	"downloads.hsum.change": "1 зміна",
-	"downloads.hsum.changes": "Змін: {n}"
+	"downloads.hsum.changes": "Змін: {n}",
+	"downloads.space.wait": "Очікування місця",
+	"downloads.space.unknown": "Не вдається перевірити місце. Перевірте папки в Налаштування > Обробка завантажень.",
+	"downloads.space.control": "HolyArrs не зміг призупинити або відновити цю передачу. Перевірте завантажувач.",
+	"downloads.space.behind": "Очікування: {name}.",
+	"downloads.space.short": "Потрібно ще {size}."
 }

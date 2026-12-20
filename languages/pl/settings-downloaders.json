@@ -199,5 +199,12 @@
 	"settings.downloaders.completedKeep": "Zachowaj i dalej pokazuj",
 	"settings.downloaders.folderPaths": "Mapowanie ścieżek",
 	"settings.downloaders.colTheirs": "Co widzi {app}",
-	"settings.downloaders.colOurs": "Co widzi HolyArrs"
+	"settings.downloaders.colOurs": "Co widzi HolyArrs",
+	"settings.downloaders.space": "Zarezerwuj miejsce na rozpakowanie",
+	"settings.downloaders.spaceOn": "Czekaj, gdy pobieranie zostawiłoby za mało miejsca na rozpakowanie i import.",
+	"settings.downloaders.spaceHint": "Używaj folderów lokalnych tak, jak widzi je HolyArrs. Zostaw folder rozpakowywania pusty, aby użyć dysku pobierania. Nowe pobierania czekają, jeśli HolyArrs nie może sprawdzić miejsca.",
+	"settings.downloaders.estimate": "Szacowany rozmiar po rozpakowaniu jako procent archiwum",
+	"settings.downloaders.spaceFrom": "Folder pobierania",
+	"settings.downloaders.spaceTo": "Folder rozpakowywania",
+	"settings.downloaders.copy": "Przy imporcie zostaw miejsce na dodatkową kopię na dysku rozpakowywania."
 }

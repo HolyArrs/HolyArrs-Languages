@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Izvori",
 	"plugins.cat.tools": "Alati",
 	"plugins.download": "{n} preuzimanje",
-	"plugins.offline": "Offline način je uključen"
+	"plugins.offline": "Offline način je uključen",
+	"plugins.netLockCheckFailed": "HolyArrs nije mogao potvrditi mrežnu zaključanost dodataka, koja svaki dodatak ograničava na web stranice koje navede. Provjera nije uspjela na ovom sistemu iz razloga koji nije mogao utvrditi. HolyArrs zapisnik navodi korak koji nije uspio."
 }

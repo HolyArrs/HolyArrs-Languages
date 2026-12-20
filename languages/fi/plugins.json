@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "Lähteet",
 	"plugins.cat.tools": "Työkalut",
 	"plugins.download": "{n} lataus",
-	"plugins.offline": "Offline-tila on käytössä"
+	"plugins.offline": "Offline-tila on käytössä",
+	"plugins.netLockCheckFailed": "HolyArrs ei voinut vahvistaa lisäosien verkkolukkoa, joka rajoittaa jokaisen lisäosan sen luettelemiin verkkosivustoihin. Tarkistus epäonnistui tässä järjestelmässä syystä, jota ei saatu selville. HolyArrsin loki kertoo, mikä vaihe epäonnistui."
 }

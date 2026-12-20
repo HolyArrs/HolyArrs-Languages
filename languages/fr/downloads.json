@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 demande",
 	"downloads.hsum.requests": "{n} demandes",
 	"downloads.hsum.change": "1 modification",
-	"downloads.hsum.changes": "{n} modifications"
+	"downloads.hsum.changes": "{n} modifications",
+	"downloads.space.wait": "En attente d'espace",
+	"downloads.space.unknown": "Impossible de vérifier l'espace. Vérifiez les dossiers dans Paramètres > Gestion des téléchargements.",
+	"downloads.space.control": "HolyArrs n'a pas pu mettre ce transfert en pause ni le reprendre. Vérifiez le client de téléchargement.",
+	"downloads.space.behind": "En attente de {name}.",
+	"downloads.space.short": "Il manque encore {size}."
 }

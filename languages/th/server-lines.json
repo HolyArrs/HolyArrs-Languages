@@ -2941,5 +2941,6 @@
 	"server.downloads.paused-the-old-torrent-after-confirming": "หยุดทอร์เรนต์เก่าชั่วคราวแล้ว หลังยืนยันตัวแทนใน {name}",
 	"server.downloads.this-earlier-torrent-is-still-paused": "ทอร์เรนต์ก่อนหน้านี้ยังหยุดชั่วคราวอยู่ใน qBittorrent ให้ไปกลับมาทำงานต่อที่นั่นแล้วลองอีกครั้ง หรือเลือกรีลีสอื่น",
 	"server.downloads.the-decision-for-this-has-changed": "การตัดสินใจสำหรับ{noun}นี้เปลี่ยนไปแล้ว",
-	"server.accounts.the-callback-address-must-be-an": "ที่อยู่ callback ต้องเป็นที่อยู่ https://; เปิด HolyArrs ผ่าน https://"
+	"server.accounts.the-callback-address-must-be-an": "ที่อยู่ callback ต้องเป็นที่อยู่ https://; เปิด HolyArrs ผ่าน https://",
+	"server.migrate.stop-looking-for-deleted-tracks": "เลิกหาแทร็กที่ลบแล้ว"
 }

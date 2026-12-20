@@ -482,5 +482,6 @@
 	"plugins.cat.sources": "מקורות",
 	"plugins.cat.tools": "כלים",
 	"plugins.download": "הורדה {n}",
-	"plugins.offline": "מצב לא מקוון פועל"
+	"plugins.offline": "מצב לא מקוון פועל",
+	"plugins.netLockCheckFailed": "HolyArrs לא הצליח לאשר את נעילת הרשת של התוספים, שמגבילה כל תוסף לאתרים שהוא מצהיר עליהם. הבדיקה נכשלה במערכת הזו מסיבה שלא ניתן היה לזהות. יומן HolyArrs מציין את השלב שנכשל."
 }

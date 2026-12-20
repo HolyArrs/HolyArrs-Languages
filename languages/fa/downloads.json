@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "۱ درخواست",
 	"downloads.hsum.requests": "{n} درخواست",
 	"downloads.hsum.change": "۱ تغییر",
-	"downloads.hsum.changes": "{n} تغییر"
+	"downloads.hsum.changes": "{n} تغییر",
+	"downloads.space.wait": "در انتظار فضا",
+	"downloads.space.unknown": "بررسی فضا ممکن نیست. پوشه‌ها را در تنظیمات > مدیریت دانلودها بررسی کنید.",
+	"downloads.space.control": "HolyArrs نتوانست این انتقال را متوقف یا از سر بگیرد. دانلودر را بررسی کنید.",
+	"downloads.space.behind": "در انتظار {name}.",
+	"downloads.space.short": "{size} دیگر لازم است."
 }

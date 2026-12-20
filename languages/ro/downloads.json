@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 cerere",
 	"downloads.hsum.requests": "{n} cereri",
 	"downloads.hsum.change": "1 modificare",
-	"downloads.hsum.changes": "{n} modificări"
+	"downloads.hsum.changes": "{n} modificări",
+	"downloads.space.wait": "Se așteaptă spațiu",
+	"downloads.space.unknown": "Spațiul nu poate fi verificat. Verifică folderele din Setări > Gestionare descărcări.",
+	"downloads.space.control": "HolyArrs nu a putut opri sau relua acest transfer. Verifică programul de descărcare.",
+	"downloads.space.behind": "Se așteaptă {name}.",
+	"downloads.space.short": "Mai are nevoie de {size}."
 }

@@ -1566,5 +1566,10 @@
 	"downloads.hsum.request": "1 अनुरोध",
 	"downloads.hsum.requests": "{n} अनुरोध",
 	"downloads.hsum.change": "1 बदलाव",
-	"downloads.hsum.changes": "{n} बदलाव"
+	"downloads.hsum.changes": "{n} बदलाव",
+	"downloads.space.wait": "जगह का इंतज़ार",
+	"downloads.space.unknown": "जगह जाँची नहीं जा सकती। सेटिंग > डाउनलोड हैंडलिंग में फ़ोल्डर देखें।",
+	"downloads.space.control": "HolyArrs इस ट्रांसफ़र को रोक या दोबारा शुरू नहीं कर सका। डाउनलोडर देखें।",
+	"downloads.space.behind": "{name} का इंतज़ार।",
+	"downloads.space.short": "{size} और चाहिए।"
 }

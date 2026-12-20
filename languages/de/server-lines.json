@@ -2941,5 +2941,6 @@
 	"server.downloads.paused-the-old-torrent-after-confirming": "Den alten Torrent pausiert, nachdem sein Ersatz in {name} bestätigt wurde",
 	"server.downloads.this-earlier-torrent-is-still-paused": "dieser frühere Torrent ist in qBittorrent noch pausiert. Setze ihn dort fort und versuche es erneut, oder wähle ein anderes Release",
 	"server.downloads.the-decision-for-this-has-changed": "die Entscheidung für diese(n) {noun} hat sich geändert",
-	"server.accounts.the-callback-address-must-be-an": "die Callback-Adresse muss eine https://-Adresse sein; öffne HolyArrs über https://"
+	"server.accounts.the-callback-address-must-be-an": "die Callback-Adresse muss eine https://-Adresse sein; öffne HolyArrs über https://",
+	"server.migrate.stop-looking-for-deleted-tracks": "Gelöschte Tracks nicht mehr suchen"
 }

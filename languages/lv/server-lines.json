@@ -2941,5 +2941,6 @@
 	"server.downloads.paused-the-old-torrent-after-confirming": "Vecais torrents apturēts pēc tam, kad {name} apstiprināts tā aizstājējs",
 	"server.downloads.this-earlier-torrent-is-still-paused": "šis iepriekšējais torrents qBittorrent joprojām ir apturēts. Atsāciet to tur un mēģiniet vēlreiz vai izvēlieties citu Izlaidumu",
 	"server.downloads.the-decision-for-this-has-changed": "lēmums par šo: {noun} ir mainījies",
-	"server.accounts.the-callback-address-must-be-an": "atzvana adresei jābūt https:// adresei; atveriet HolyArrs, izmantojot https://"
+	"server.accounts.the-callback-address-must-be-an": "atzvana adresei jābūt https:// adresei; atveriet HolyArrs, izmantojot https://",
+	"server.migrate.stop-looking-for-deleted-tracks": "Vairs nemeklēt dzēstos ierakstus"
 }
