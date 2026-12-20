@@ -1,0 +1,5 @@
+{
+	"settings.cleanup.noLibraries": "Library မရှိသေးပါ",
+	"settings.cleanup.noLibrariesText": "အရင် Library တစ်ခုထည့်ပြီးမှ ဘာကိုရှင်းမည်ဆိုသည့် စည်းမျဉ်းများ သတ်မှတ်ပါ။",
+	"settings.cleanup.addLibrary": "Library ထည့်ရန်"
+}

@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Jellyseerr немесе Ombi сияқты қолданбаларды қосыңыз. Кім сұрай алатыны және мақұлдаулар мына жерде:",
+	"settings.requestApps.whoLink": "Пайдаланушылар және қолжетімділік › Сұраныстар",
+	"settings.requestApps.howTitle": "Қалай қосуға болады",
+	"settings.requestApps.how": "Сұраныс қолданбасында HolyArrs-ты осы сервердің мекенжайы мен API кілті бар Sonarr немесе Radarr сервері ретінде қосыңыз. Сонда оның сұраныстары HolyArrs-қа басқалары сияқты түседі.",
+	"settings.requestApps.keyLink": "API кілтін API кілттері бөлімінен алыңыз ›",
+	"settings.downloadApps.intro": "Жүктеу және индексер қолданбалары бір рет, Жүктеулер бөлімінде бапталады.",
+	"settings.downloadApps.downloaders": "Жүктегіштер",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd және басқа жүктеу қолданбалары",
+	"settings.downloadApps.indexers": "Индексерлер",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett және HolyArrs іздейтін сайттар"
+}

@@ -1,0 +1,5 @@
+{
+	"settings.cleanup.noLibraries": "لا توجد مكتبات بعد",
+	"settings.cleanup.noLibrariesText": "أضف مكتبة أولًا، ثم حدّد قواعد ما يجب تنظيفه.",
+	"settings.cleanup.addLibrary": "إضافة مكتبة"
+}

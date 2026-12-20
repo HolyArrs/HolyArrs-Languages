@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "連接 Jellyseerr 或 Ombi 等應用程式。誰能請求與核准設定位於",
+	"settings.requestApps.whoLink": "使用者與存取 › 請求",
+	"settings.requestApps.howTitle": "如何連接",
+	"settings.requestApps.how": "在請求應用程式中，以此伺服器的位址與 API 金鑰，將 HolyArrs 新增為 Sonarr 或 Radarr 伺服器。之後它的請求會像其他請求一樣進入 HolyArrs。",
+	"settings.requestApps.keyLink": "在 API 金鑰中取得 API 金鑰 ›",
+	"settings.downloadApps.intro": "下載與索引器應用程式只需在「下載」中設定一次。",
+	"settings.downloadApps.downloaders": "下載器",
+	"settings.downloadApps.downloadersWhat": "qBittorrent、SABnzbd 與其他下載應用程式",
+	"settings.downloadApps.indexers": "索引器",
+	"settings.downloadApps.indexersWhat": "Prowlarr、Jackett 以及 HolyArrs 搜尋的網站"
+}

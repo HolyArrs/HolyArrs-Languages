@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Połącz aplikacje takie jak Jellyseerr lub Ombi. Kto może prosić i zatwierdzenia są w",
+	"settings.requestApps.whoLink": "Użytkownicy i dostęp › Prośby",
+	"settings.requestApps.howTitle": "Jak je połączyć",
+	"settings.requestApps.how": "W aplikacji do próśb dodaj HolyArrs jako serwer Sonarr lub Radarr z adresem tego serwera i kluczem API. Jej prośby trafią wtedy do HolyArrs jak każde inne.",
+	"settings.requestApps.keyLink": "Utwórz klucz API w Klucze API ›",
+	"settings.downloadApps.intro": "Aplikacje do pobierania i indeksery ustawia się raz, w Pobieraniu.",
+	"settings.downloadApps.downloaders": "Downloadery",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd i inne aplikacje do pobierania",
+	"settings.downloadApps.indexers": "Indeksery",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett i strony przeszukiwane przez HolyArrs"
+}

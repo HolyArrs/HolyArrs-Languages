@@ -1,0 +1,5 @@
+{
+	"settings.cleanup.noLibraries": "Brak bibliotek",
+	"settings.cleanup.noLibrariesText": "Najpierw dodaj bibliotekę, potem ustaw reguły porządkowania.",
+	"settings.cleanup.addLibrary": "Dodaj bibliotekę"
+}

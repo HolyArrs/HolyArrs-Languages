@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Csatlakoztass olyan alkalmazásokat, mint a Jellyseerr vagy az Ombi. Hogy ki kérhet, és a jóváhagyások itt vannak:",
+	"settings.requestApps.whoLink": "Felhasználók és hozzáférés › Kérések",
+	"settings.requestApps.howTitle": "Hogyan csatlakoztass egyet",
+	"settings.requestApps.how": "A kérő alkalmazásban add hozzá a HolyArrst Sonarr- vagy Radarr-szerverként ennek a szervernek a címével és egy API-kulccsal. A kérései ezután ugyanúgy a HolyArrsba érkeznek, mint bármely más.",
+	"settings.requestApps.keyLink": "API-kulcs létrehozása az API-kulcsok alatt ›",
+	"settings.downloadApps.intro": "A letöltő és indexelő alkalmazásokat egyszer kell beállítani, a Letöltések alatt.",
+	"settings.downloadApps.downloaders": "Letöltők",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd és más letöltő alkalmazások",
+	"settings.downloadApps.indexers": "Indexelők",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett és az oldalak, ahol a HolyArrs keres"
+}

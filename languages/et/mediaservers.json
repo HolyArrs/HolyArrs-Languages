@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Ava rakenduses {name}",
+	"mediaservers.owned.title": "Loe teegid omatuks",
+	"mediaservers.owned.hint": "Iga film ja sari siin sisse lülitatud teegis loetakse omatuks vaates Avasta, pealkirjalehtedel, otsingus ja Soovides ning seda ei soovita uuesti. HolyArrs ei vaja faile, seega sobib see debrid-, .strm- ja kaugteekidele.",
+	"mediaservers.owned.none": "Sellel serveril pole filmi- ega sarjateeke.",
+	"mediaservers.owned.notRead": "Veel lugemata",
+	"mediaservers.owned.saved": "Salvestatud",
+	"mediaservers.owned.savedReading": "Salvestatud. Teeke loetakse praegu",
+	"mediaservers.owned.saveFailed": "Omatud teeke ei saanud salvestada",
+	"mediaservers.read.title": "Meediakogud, mida HolyArrs loeb",
+	"mediaservers.read.hint": "Vaatamisajalugu, vaikerajad ja sildid loetakse ainult siin sisse lülitatud meediakogudest, et Plexi koormus jääks väikeseks.",
+	"mediaservers.read.saveFailed": "Loetavaid meediakogusid ei saanud salvestada"
+}

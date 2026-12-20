@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Pievieno lietotnes, piemēram, Jellyseerr vai Ombi. Kas drīkst pieprasīt un apstiprinājumi ir sadaļā",
+	"settings.requestApps.whoLink": "Lietotāji un piekļuve › Pieprasījumi",
+	"settings.requestApps.howTitle": "Kā pievienot",
+	"settings.requestApps.how": "Pieprasījumu lietotnē pievieno HolyArrs kā Sonarr vai Radarr serveri ar šī servera adresi un API atslēgu. Tās pieprasījumi tad nonāk HolyArrs tāpat kā citi.",
+	"settings.requestApps.keyLink": "Iegūt API atslēgu sadaļā API atslēgas ›",
+	"settings.downloadApps.intro": "Lejupielāžu un indeksētāju lietotnes iestata vienreiz, sadaļā Lejupielādes.",
+	"settings.downloadApps.downloaders": "Lejupielādētāji",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd un citas lejupielāžu lietotnes",
+	"settings.downloadApps.indexers": "Indeksētāji",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett un vietnes, kurās HolyArrs meklē"
+}

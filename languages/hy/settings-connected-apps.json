@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Միացրեք Jellyseerr-ի կամ Ombi-ի նման հավելվածներ։ Ով կարող է հարցում անել և հաստատումները գտնվում են",
+	"settings.requestApps.whoLink": "Օգտատերեր և մուտք › Հարցումներ",
+	"settings.requestApps.howTitle": "Ինչպես միացնել",
+	"settings.requestApps.how": "Հարցումների հավելվածում ավելացրեք HolyArrs-ը որպես Sonarr կամ Radarr սերվեր՝ այս սերվերի հասցեով և API բանալիով։ Դրա հարցումներն այնուհետև կհասնեն HolyArrs, ինչպես մյուսները։",
+	"settings.requestApps.keyLink": "Ստացեք API բանալի API բանալիներ բաժնում ›",
+	"settings.downloadApps.intro": "Ներբեռնման և ինդեքսավորման հավելվածները կարգավորվում են մեկ անգամ՝ Ներբեռնումներում։",
+	"settings.downloadApps.downloaders": "Ներբեռնիչներ",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd և այլ ներբեռնման հավելվածներ",
+	"settings.downloadApps.indexers": "Ինդեքսավորիչներ",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett և կայքերը, որտեղ որոնում է HolyArrs-ը"
+}

@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Jellyseerr বা Ombi-র মতো অ্যাপ সংযুক্ত করুন। কে রিকোয়েস্ট করতে পারে আর অনুমোদন আছে এখানে:",
+	"settings.requestApps.whoLink": "ব্যবহারকারী ও অ্যাক্সেস › রিকোয়েস্ট",
+	"settings.requestApps.howTitle": "কীভাবে একটি সংযুক্ত করবেন",
+	"settings.requestApps.how": "রিকোয়েস্ট অ্যাপে, এই সার্ভারের ঠিকানা আর একটি API কী দিয়ে HolyArrs-কে Sonarr বা Radarr সার্ভার হিসেবে যোগ করুন। তখন এর রিকোয়েস্ট অন্য যেকোনোটির মতো HolyArrs-এ আসে।",
+	"settings.requestApps.keyLink": "API কী-তে একটি API কী নিন ›",
+	"settings.downloadApps.intro": "ডাউনলোড আর ইনডেক্সার অ্যাপ একবারই সেট করা হয়, ডাউনলোডে।",
+	"settings.downloadApps.downloaders": "ডাউনলোডার",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd আর অন্যান্য ডাউনলোড অ্যাপ",
+	"settings.downloadApps.indexers": "ইনডেক্সার",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett আর যে সাইটগুলোতে HolyArrs খোঁজে"
+}

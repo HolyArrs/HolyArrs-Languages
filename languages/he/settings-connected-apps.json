@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "חיבור אפליקציות כמו Jellyseerr או Ombi. מי יכול לבקש ואישורים נמצאים ב",
+	"settings.requestApps.whoLink": "משתמשים וגישה › בקשות",
+	"settings.requestApps.howTitle": "איך לחבר אפליקציה",
+	"settings.requestApps.how": "באפליקציית הבקשות, יש להוסיף את HolyArrs כשרת Sonarr או Radarr עם הכתובת של השרת הזה ומפתח API. הבקשות שלה יגיעו אז ל־HolyArrs כמו כל בקשה אחרת.",
+	"settings.requestApps.keyLink": "קבלת מפתח API במפתחות API ›",
+	"settings.downloadApps.intro": "אפליקציות הורדה ואינדקסרים מוגדרים פעם אחת, בהורדות.",
+	"settings.downloadApps.downloaders": "מורידים",
+	"settings.downloadApps.downloadersWhat": "qBittorrent,‏ SABnzbd ואפליקציות הורדה אחרות",
+	"settings.downloadApps.indexers": "אינדקסרים",
+	"settings.downloadApps.indexersWhat": "Prowlarr,‏ Jackett והאתרים ש־HolyArrs מחפש בהם"
+}

@@ -1,0 +1,11 @@
+# Signing keys never belong here.
+*.key
+*.pem
+*.priv
+
+__pycache__/
+*.pyc
+lang-out/
+.omc/
+.DS_Store
+Thumbs.db

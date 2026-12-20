@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Ühenda rakendusi nagu Jellyseerr või Ombi. Kes saab soove esitada ja kinnitused on jaotises",
+	"settings.requestApps.whoLink": "Kasutajad ja ligipääs › Soovid",
+	"settings.requestApps.howTitle": "Kuidas ühendada",
+	"settings.requestApps.how": "Lisa soovirakenduses HolyArrs Sonarri või Radarri serverina selle serveri aadressi ja API-võtmega. Selle soovid jõuavad siis HolyArrsi nagu kõik teised.",
+	"settings.requestApps.keyLink": "Hangi API-võti jaotises API-võtmed ›",
+	"settings.downloadApps.intro": "Allalaadimis- ja indekseerijarakendused seadistatakse üks kord, jaotises Allalaadimised.",
+	"settings.downloadApps.downloaders": "Allalaadijad",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd ja teised allalaadimisrakendused",
+	"settings.downloadApps.indexers": "Indekseerijad",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett ja saidid, kust HolyArrs otsib"
+}

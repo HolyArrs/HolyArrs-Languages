@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask about a translation
+    url: https://community.holyarrs.com/c/help/6
+    about: Questions and better words, on the HolyArrs Community.
+  - name: Report a security problem
+    url: https://github.com/HolyArrs/.github/blob/main/SECURITY.md
+    about: Please report security problems privately, not as an issue.

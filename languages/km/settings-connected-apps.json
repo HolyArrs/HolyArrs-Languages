@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "ភ្ជាប់កម្មវិធីដូចជា Jellyseerr ឬ Ombi។ អ្នកណាអាចស្នើ និងការយល់ព្រម មាននៅក្នុង",
+	"settings.requestApps.whoLink": "អ្នកប្រើ និងការចូលប្រើ › សំណើ",
+	"settings.requestApps.howTitle": "របៀបភ្ជាប់មួយ",
+	"settings.requestApps.how": "នៅក្នុងកម្មវិធីសំណើ បន្ថែម HolyArrs ជាម៉ាស៊ីនមេ Sonarr ឬ Radarr ដោយប្រើអាសយដ្ឋានរបស់ម៉ាស៊ីនមេនេះ និងកូនសោ API។ សំណើរបស់វានឹងមកដល់ HolyArrs ដូចសំណើផ្សេងទៀត។",
+	"settings.requestApps.keyLink": "យកកូនសោ API នៅក្នុង កូនសោ API ›",
+	"settings.downloadApps.intro": "កម្មវិធីទាញយក និងអ៊ីនដិចស័រ ត្រូវបានរៀបចំម្ដងប៉ុណ្ណោះ នៅក្នុងការទាញយក។",
+	"settings.downloadApps.downloaders": "កម្មវិធីទាញយក",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd និងកម្មវិធីទាញយកផ្សេងទៀត",
+	"settings.downloadApps.indexers": "អ៊ីនដិចស័រ",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett និងគេហទំព័រដែល HolyArrs ស្វែងរក"
+}

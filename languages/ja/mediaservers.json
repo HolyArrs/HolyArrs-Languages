@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "{name}で開く",
+	"mediaservers.owned.title": "ライブラリを所有として数える",
+	"mediaservers.owned.hint": "ここでオンにしたライブラリの映画と番組はすべて、探索、作品ページ、検索、リクエストで所有として扱われ、再びリクエストされません。HolyArrs はファイルを必要としないため、debrid、.strm、リモートのライブラリに向いています。",
+	"mediaservers.owned.none": "このサーバーには映画や番組のライブラリがありません。",
+	"mediaservers.owned.notRead": "まだ読み込んでいません",
+	"mediaservers.owned.saved": "保存しました",
+	"mediaservers.owned.savedReading": "保存しました。ライブラリを読み込んでいます",
+	"mediaservers.owned.saveFailed": "所有ライブラリを保存できませんでした",
+	"mediaservers.read.title": "HolyArrs が読み込むライブラリ",
+	"mediaservers.read.hint": "Plex の負荷を抑えるため、視聴履歴、デフォルトトラック、ラベルはここでオンにしたライブラリだけを読み込みます。",
+	"mediaservers.read.saveFailed": "読み込むライブラリを保存できませんでした"
+}

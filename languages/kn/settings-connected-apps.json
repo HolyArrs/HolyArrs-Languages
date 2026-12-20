@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Jellyseerr ಅಥವಾ Ombi ನಂತಹ ಆ್ಯಪ್‌ಗಳನ್ನು ಸಂಪರ್ಕಿಸಿ. ಯಾರು ವಿನಂತಿಸಬಹುದು ಮತ್ತು ಅನುಮೋದನೆಗಳು ಇಲ್ಲಿವೆ:",
+	"settings.requestApps.whoLink": "ಬಳಕೆದಾರರು ಮತ್ತು ಪ್ರವೇಶ › ವಿನಂತಿಗಳು",
+	"settings.requestApps.howTitle": "ಒಂದನ್ನು ಸಂಪರ್ಕಿಸುವುದು ಹೇಗೆ",
+	"settings.requestApps.how": "ವಿನಂತಿ ಆ್ಯಪ್‌ನಲ್ಲಿ, ಈ ಸರ್ವರ್‌ನ ವಿಳಾಸ ಮತ್ತು API ಕೀಯೊಂದಿಗೆ HolyArrs ಅನ್ನು Sonarr ಅಥವಾ Radarr ಸರ್ವರ್ ಆಗಿ ಸೇರಿಸಿ. ಅದರ ವಿನಂತಿಗಳು ನಂತರ ಇತರವುಗಳಂತೆ HolyArrs ಗೆ ಬರುತ್ತವೆ.",
+	"settings.requestApps.keyLink": "API ಕೀಗಳು ನಲ್ಲಿ API ಕೀ ಪಡೆಯಿರಿ ›",
+	"settings.downloadApps.intro": "ಡೌನ್‌ಲೋಡ್ ಮತ್ತು ಇಂಡೆಕ್ಸರ್ ಆ್ಯಪ್‌ಗಳನ್ನು ಒಮ್ಮೆ, ಡೌನ್‌ಲೋಡ್‌ಗಳಲ್ಲಿ ಹೊಂದಿಸಲಾಗುತ್ತದೆ.",
+	"settings.downloadApps.downloaders": "ಡೌನ್‌ಲೋಡರ್‌ಗಳು",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd ಮತ್ತು ಇತರ ಡೌನ್‌ಲೋಡ್ ಆ್ಯಪ್‌ಗಳು",
+	"settings.downloadApps.indexers": "ಇಂಡೆಕ್ಸರ್‌ಗಳು",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett ಮತ್ತು HolyArrs ಹುಡುಕುವ ಸೈಟ್‌ಗಳು"
+}

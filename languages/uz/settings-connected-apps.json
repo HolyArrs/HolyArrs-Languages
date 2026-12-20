@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Jellyseerr yoki Ombi kabi ilovalarni ulang. Kim so‘rashi mumkinligi va tasdiqlar bu yerda:",
+	"settings.requestApps.whoLink": "Foydalanuvchilar va kirish › So‘rovlar",
+	"settings.requestApps.howTitle": "Qanday ulash",
+	"settings.requestApps.how": "So‘rov ilovasida HolyArrs’ni shu server manzili va API kaliti bilan Sonarr yoki Radarr serveri sifatida qo‘shing. Shundan so‘ng uning so‘rovlari boshqalari kabi HolyArrs’ga tushadi.",
+	"settings.requestApps.keyLink": "API kalitini API kalitlari bo‘limida oling ›",
+	"settings.downloadApps.intro": "Yuklab olish va indekser ilovalari bir marta, Yuklab olishlar bo‘limida sozlanadi.",
+	"settings.downloadApps.downloaders": "Yuklagichlar",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd va boshqa yuklab olish ilovalari",
+	"settings.downloadApps.indexers": "Indekserlar",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett va HolyArrs qidiradigan saytlar"
+}

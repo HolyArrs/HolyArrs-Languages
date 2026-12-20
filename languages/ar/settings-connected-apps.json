@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "اربط تطبيقات مثل Jellyseerr أو Ombi. من يمكنه الطلب والموافقات موجودة في",
+	"settings.requestApps.whoLink": "المستخدمون والوصول › الطلبات",
+	"settings.requestApps.howTitle": "كيفية ربط تطبيق",
+	"settings.requestApps.how": "في تطبيق الطلبات، أضف HolyArrs كخادم Sonarr أو Radarr باستخدام عنوان هذا الخادم ومفتاح API. ستصل طلباته بعد ذلك إلى HolyArrs كأي طلبات أخرى.",
+	"settings.requestApps.keyLink": "احصل على مفتاح API في مفاتيح API ›",
+	"settings.downloadApps.intro": "تُعدّ تطبيقات التنزيل والمفهرسات مرة واحدة، في التنزيلات.",
+	"settings.downloadApps.downloaders": "برامج التنزيل",
+	"settings.downloadApps.downloadersWhat": "qBittorrent وSABnzbd وتطبيقات تنزيل أخرى",
+	"settings.downloadApps.indexers": "المفهرسات",
+	"settings.downloadApps.indexersWhat": "Prowlarr وJackett والمواقع التي يبحث فيها HolyArrs"
+}

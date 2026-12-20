@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Yhdistä sovelluksia, kuten Jellyseerr tai Ombi. Pyyntöoikeudet ja hyväksynnät löytyvät kohdasta",
+	"settings.requestApps.whoLink": "Käyttäjät ja käyttöoikeudet › Pyynnöt",
+	"settings.requestApps.howTitle": "Näin yhdistät sovelluksen",
+	"settings.requestApps.how": "Lisää pyyntösovelluksessa HolyArrs Sonarr- tai Radarr-palvelimeksi tämän palvelimen osoitteella ja API-avaimella. Sen pyynnöt tulevat sitten HolyArrsiin kuten muutkin.",
+	"settings.requestApps.keyLink": "Hae API-avain kohdasta API-avaimet ›",
+	"settings.downloadApps.intro": "Lataus- ja indeksointisovellukset määritetään kerran, Latauksissa.",
+	"settings.downloadApps.downloaders": "Lataajat",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd ja muut latausohjelmat",
+	"settings.downloadApps.indexers": "Indeksoijat",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett ja sivustot, joilta HolyArrs hakee"
+}

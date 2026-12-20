@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Jellyseerr કે Ombi જેવી ઍપ જોડો. કોણ રિક્વેસ્ટ કરી શકે અને મંજૂરીઓ અહીં છે:",
+	"settings.requestApps.whoLink": "યુઝર અને ઍક્સેસ › રિક્વેસ્ટ",
+	"settings.requestApps.howTitle": "એક કેવી રીતે જોડવી",
+	"settings.requestApps.how": "રિક્વેસ્ટ ઍપમાં, આ સર્વરના સરનામા અને API કી સાથે HolyArrs ને Sonarr કે Radarr સર્વર તરીકે ઉમેરો. પછી તેની રિક્વેસ્ટ બીજી કોઈ પણ રિક્વેસ્ટની જેમ HolyArrs માં આવે છે.",
+	"settings.requestApps.keyLink": "API કી માં API કી મેળવો ›",
+	"settings.downloadApps.intro": "ડાઉનલોડ અને ઇન્ડેક્સર ઍપ એક જ વાર, ડાઉનલોડમાં, સેટ થાય છે.",
+	"settings.downloadApps.downloaders": "ડાઉનલોડર",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd અને બીજી ડાઉનલોડ ઍપ",
+	"settings.downloadApps.indexers": "ઇન્ડેક્સર",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett અને HolyArrs જે સાઇટોમાં શોધે છે તે"
+}

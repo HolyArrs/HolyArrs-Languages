@@ -1,0 +1,54 @@
+# Checks every translation against HolyArrs' English on each pull request and
+# push: same {slots} and <markers>. Lines not translated yet are listed, not
+# failed (they show in English). Nothing is signed or uploaded here.
+name: HolyArrs Languages - Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: list
+          persist-credentials: false
+      # The translations are for the version being built: the newest release branch, else main.
+      - name: Find the HolyArrs branch
+        id: app
+        run: |
+          ref=$(git ls-remote --heads https://github.com/HolyArrs/HolyArrs 'release/*' | sed 's|.*refs/heads/||' | grep -E '^release/[0-9]+\.[0-9]+\.[0-9]+$' | sort -V | tail -1)
+          echo "ref=${ref:-main}" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: HolyArrs/HolyArrs
+          ref: ${{ steps.app.outputs.ref }}
+          path: holyarrs
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: "24.22.1"
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Test the signing script
+        run: |
+          python -m pip install --disable-pip-version-check "cryptography==44.0.2"
+          python list/.github/scripts/languages_test.py
+      - name: Check the README language table
+        run: cd list && node .github/scripts/readme_table.mjs --check
+      - name: Check the translations
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund --prefix holyarrs/app/frontend
+          bash list/.github/scripts/build.sh "$PWD/holyarrs" 0.0.0 allow-missing
+      - name: Check the wording
+        env:
+          HOLYARRS_APP: ${{ github.workspace }}/holyarrs
+        run: node --test list/.github/scripts/wording.test.mjs

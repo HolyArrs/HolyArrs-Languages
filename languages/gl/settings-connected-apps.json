@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Conecta apps como Jellyseerr ou Ombi. Quen pode solicitar e as aprobacións están en",
+	"settings.requestApps.whoLink": "Usuarios e acceso › Solicitudes",
+	"settings.requestApps.howTitle": "Como conectar unha",
+	"settings.requestApps.how": "Na app de solicitudes, engade HolyArrs como servidor de Sonarr ou Radarr co enderezo deste servidor e unha clave de API. As súas solicitudes chegan entón a HolyArrs coma calquera outra.",
+	"settings.requestApps.keyLink": "Obtén unha clave de API en Claves de API ›",
+	"settings.downloadApps.intro": "As apps de descarga e de indexadores configúranse unha soa vez, en Descargas.",
+	"settings.downloadApps.downloaders": "Xestores de descargas",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd e outras apps de descarga",
+	"settings.downloadApps.indexers": "Indexadores",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett e os sitios nos que busca HolyArrs"
+}

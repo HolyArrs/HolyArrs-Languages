@@ -1,0 +1,5 @@
+{
+	"settings.cleanup.noLibraries": "ยังไม่มีไลบรารี",
+	"settings.cleanup.noLibrariesText": "เพิ่มไลบรารีก่อน แล้วตั้งกฎว่าจะล้างอะไร",
+	"settings.cleanup.addLibrary": "เพิ่มไลบรารี"
+}

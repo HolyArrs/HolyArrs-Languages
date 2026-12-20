@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "د Jellyseerr یا Ombi په څیر اپونه ونښلوئ. څوک غوښتنه کولی شي او تاییدونه په دې کې دي:",
+	"settings.requestApps.whoLink": "کاروونکي او لاسرسی › غوښتنې",
+	"settings.requestApps.howTitle": "څنګه یو ونښلوئ",
+	"settings.requestApps.how": "د غوښتنو په اپ کې، HolyArrs د Sonarr یا Radarr سرور په توګه د دې سرور له پتې او API کیلي سره ورزیات کړئ. بیا یې غوښتنې د نورو په څیر HolyArrs ته رسیږي.",
+	"settings.requestApps.keyLink": "په API کیلي ګانو کې یوه API کیلي ترلاسه کړئ ›",
+	"settings.downloadApps.intro": "د ډاونلوډ او انډېکسر اپونه یو ځل په ډاونلوډونو کې تنظیمیږي.",
+	"settings.downloadApps.downloaders": "ډاونلوډرونه",
+	"settings.downloadApps.downloadersWhat": "qBittorrent، SABnzbd او نور د ډاونلوډ اپونه",
+	"settings.downloadApps.indexers": "انډېکسرونه",
+	"settings.downloadApps.indexersWhat": "Prowlarr، Jackett او هغه سایټونه چې HolyArrs پکې لټون کوي"
+}

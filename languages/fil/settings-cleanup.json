@@ -1,0 +1,5 @@
+{
+	"settings.cleanup.noLibraries": "Wala pang library",
+	"settings.cleanup.noLibrariesText": "Magdagdag muna ng library, saka magtakda ng mga rule kung ano ang lilinisin.",
+	"settings.cleanup.addLibrary": "Magdagdag ng library"
+}
