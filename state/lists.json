@@ -1,6 +1,6 @@
 {
   "languages.json": {
-    "counter": 49,
+    "counter": 50,
     "released": [
       "1.3.0",
       "1.3.15",
@@ -35,6 +35,6 @@
       "1.4.8",
       "1.4.9"
     ],
-    "sha256": "082ea39952fa69c319b07a0edb7fca38d06bc05df7b5bd8292cfa20a9752e61f"
+    "sha256": "b2abf1079d2416b8b4a957b0165dbe55e2ac2ffc3c8017052ec5a3741e14a6f4"
   }
 }
