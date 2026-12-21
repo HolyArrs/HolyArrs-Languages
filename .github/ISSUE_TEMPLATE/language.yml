@@ -1,4 +1,5 @@
 name: New language or translation fix
+type: Task
 description: Ask for a language HolyArrs doesn't have, or report a wrong or missing line.
 title: "[Language]: "
 body:
