@@ -38,9 +38,11 @@ Needs HolyArrs 1.4.7 or newer. Older versions use the older list.
 
 You don't need to do anything for English. It is built in and stays there.
 
-1. Pick your language during setup, or later in **My account › Language**.
-2. HolyArrs downloads that language's pack and switches straight away. Each person picks their own.
-3. The pack stays on the server for everyone. The owner can remove it in **Add-ons › Languages**.
+1. Pick your language during setup, or open **Add-ons › Languages** later. Only the owner sees **Add-ons** in the menu.
+2. Press **Download** next to the language, then **Use**. HolyArrs switches straight away.
+3. Everyone picks their own in **Settings › Look & Language**, from the languages on the server.
+
+The pack stays on the server for everyone. The owner can remove it in **Add-ons › Languages**.
 
 <details>
 <summary><b>Questions people ask</b></summary>
@@ -112,7 +114,7 @@ A pack is one language's lines for one HolyArrs version, packed small. There is 
     <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="docs/assets/language-runtime-light-narrow.svg">
     <source media="(max-width: 600px)" srcset="docs/assets/language-runtime-dark-narrow.svg">
     <source media="(prefers-color-scheme: light)" srcset="docs/assets/language-runtime-light.svg">
-    <img src="docs/assets/language-runtime-dark.svg" width="100%" alt="How a language pack works: each person picks a language and HolyArrs downloads that signed, text-only pack, checks its fingerprint and shows your screens in your language, with any missing line in English. Code, packs not on the list and changed packs are refused.">
+    <img src="docs/assets/language-runtime-dark.svg" width="100%" alt="How a language pack works: the owner adds a language and HolyArrs downloads that signed, text-only pack and checks its fingerprint. Each person picks their own language, and any missing line shows in English. Code, packs not on the list and changed packs are refused.">
   </picture>
 </p>
 
