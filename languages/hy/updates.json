@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version}-ը կտեսնի, որ իր տվյալներն ավելի նոր են, և փոխարենը էջ ցույց կտա։ Այնտեղ մուտքագրեք մեկանգամյա կոդը <code>docker logs <container></code>-ից և սեղմեք <b>Վերադարձնել թարմացումից առաջվա տվյալները</b>։ Այնուհետև HolyArrs-ը կգործարկվի այդ տվյալներով։",
 	"updates.goBack.title": "Վերադառնալ {version}",
 	"updates.newSince": "Նոր՝ ձերից հետո",
-	"updates.privacy": "Յուրաքանչյուր ստուգման ժամանակ HolyArrs-ը api.github.com-ից խնդրում է նորագույն թողարկումը՝ ուղարկելով միայն User-Agent: HolyArrs/{version} վերնագիրը։ Ոչ հաշիվ, ոչ ձեր մեդիայի ցանկ, ոչ այլ տվյալներ։",
+	"updates.privacy": "Յուրաքանչյուր ստուգման ժամանակ HolyArrs-ը նորագույն տարբերակը հարցնում է updates.holyarrs.com-ից, իսկ եթե այն չի պատասխանում, api.github.com-ից։ Եթե ունեք ձեր սեփական Թողարկումների հոսքը, հարցնում է այդ հասցեից, իսկ updates.holyarrs.com-ից՝ միայն հավելվածում թարմացումներ տեղադրելու համար։ Ուղարկում է միայն User-Agent: HolyArrs/{version} վերնագիրը։ Ոչ հաշիվ, ոչ ձեր մեդիայի ցանկ, ոչ այլ տվյալներ։",
 	"updates.reader.none": "Լավ որոնում դեռ չկա",
 	"updates.releases.fewer": "Ցույց տալ ավելի քիչ",
 	"updates.releases.loading": "Թողարկումները բեռնվում են…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Հավելվածի թարմացումների ստուգում",
 	"updates.outside.on": "Միացված",
 	"updates.outside.off": "Անջատված",
-	"updates.outside.offline": "Անջատված՝ անցանց ռեժիմ"
+	"updates.outside.offline": "Անջատված՝ անցանց ռեժիմ",
+	"updates.inApp.goBackData": "Վերադառնա՞լ {version}։ HolyArrs-ը կվերագործարկվի ձեր այն տվյալներով, որոնք եղել են թարմացումից անմիջապես առաջ ({when})։ Դրանից հետո արված փոփոխությունները կկորչեն։",
+	"updates.inApp.goingBack": "Վերականգնվում են թարմացումից առաջ եղած ձեր տվյալները…",
+	"updates.inApp.goBackStopped": "Չհաջողվեց վերադառնալ՝ {message}"
 }

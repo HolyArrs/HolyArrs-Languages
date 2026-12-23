@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} ziet dat de gegevens nieuwer zijn en toont in plaats daarvan een pagina. Typ daar de eenmalige code uit <code>docker logs <container></code> en klik op <b>De gegevens van voor de update terugzetten</b>. HolyArrs start daarna met die gegevens.",
 	"updates.goBack.title": "Teruggaan naar {version}",
 	"updates.newSince": "Nieuw sinds jouw versie",
-	"updates.privacy": "Bij elke controle vraagt HolyArrs aan api.github.com naar de nieuwste versie en stuurt alleen de header User-Agent: HolyArrs/{version} mee. Geen account, geen lijst van je media, geen andere gegevens.",
+	"updates.privacy": "Bij elke controle vraagt HolyArrs aan updates.holyarrs.com naar de nieuwste versie, of aan api.github.com als er geen antwoord komt. Met je eigen Releasefeed vraagt het dat in plaats daarvan aan dat adres, en aan updates.holyarrs.com alleen om updates in de app te installeren. Het stuurt alleen de header User-Agent: HolyArrs/{version} mee. Geen account, geen lijst van je media, geen andere gegevens.",
 	"updates.reader.none": "Nog geen goede opzoeking",
 	"updates.releases.fewer": "Minder tonen",
 	"updates.releases.loading": "Versies laden…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Zoeken naar app-updates",
 	"updates.outside.on": "Aan",
 	"updates.outside.off": "Uit",
-	"updates.outside.offline": "Uit: offlinemodus"
+	"updates.outside.offline": "Uit: offlinemodus",
+	"updates.inApp.goBackData": "Teruggaan naar {version}? HolyArrs herstart met je gegevens van vlak voor de update ({when}). Wijzigingen sinds die tijd gaan verloren.",
+	"updates.inApp.goingBack": "Je gegevens van voor de update worden teruggezet…",
+	"updates.inApp.goBackStopped": "Teruggaan mislukt: {message}"
 }

@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Sesongmapper endret for {n} tittel",
 	"library.report.seasonFolders.many": "Sesongmapper endret for {n} titler",
 	"library.report.seasonFolders.partOne": "Sesongmapper endret for {ok} av {total} tittel",
-	"library.report.seasonFolders.partMany": "Sesongmapper endret for {ok} av {total} titler"
+	"library.report.seasonFolders.partMany": "Sesongmapper endret for {ok} av {total} titler",
+	"library.missingSubs.typeMore": "Viser de første {n}. Skriv for å finne resten."
 }

@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "ce torrent précédent est toujours en pause dans qBittorrent. Reprenez-le là-bas et réessayez, ou choisissez une autre release",
 	"server.downloads.the-decision-for-this-has-changed": "la décision pour ce {noun} a changé",
 	"server.accounts.the-callback-address-must-be-an": "l'adresse de rappel doit être une adresse https://; ouvrez HolyArrs en https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Ne plus chercher les pistes supprimées"
+	"server.migrate.stop-looking-for-deleted-tracks": "Ne plus chercher les pistes supprimées",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "devancée par {release} sur le protocole (Usenet n'a pas besoin de seeders)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} est laissé à l'autre copie ; cette copie 4K attend 2160p",
+	"server.downloads.the-release-was-turned-down-before": "la release a été écartée avant son envoi",
+	"server.updates.an-update-is-being-installed-try": "une mise à jour est en cours d'installation ; réessayez quand c'est terminé",
+	"server.updates.only-the-owner-can-put-back": "seul le propriétaire peut restaurer les données d'avant la mise à jour",
+	"server.updates.the-backup-from-before-the-update": "la sauvegarde d'avant la mise à jour n'est pas encore prête ; réessayez dans quelques minutes ou consultez le journal",
+	"server.updates.the-older-version-cannot-read-the": "l'ancienne version ne peut pas lire les données d'avant la mise à jour, rien n'a donc été modifié ; voir le journal"
 }

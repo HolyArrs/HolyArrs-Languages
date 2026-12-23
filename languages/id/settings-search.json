@@ -59,5 +59,5 @@
 	"settings.search.tolerance": "Lagu yang boleh kurang dari sebuah Rilis album",
 	"settings.search.toleranceHint": "0 butuh setiap lagu; -1 melewati pemeriksaan",
 	"settings.search.nameShowsAudio": "Lewati Rilis yang tidak menyebut bahasa audio",
-	"settings.search.nameShowsAudioHint": "Saat sebuah Versi butuh bahasa audio, Rilis yang hanya bernama MULTI atau DUAL, atau tanpa bahasa, dilewati sebelum diunduh. Nonaktif: nama yang menunjukkan bahasa tetap didahulukan, dan file yang menentukan saat impor."
+	"settings.search.nameShowsAudioHint": "Saat sebuah Versi atau Aturan Kualitasnya butuh bahasa audio, Rilis yang hanya bernama MULTI atau DUAL, atau tanpa bahasa, dilewati sebelum diunduh. Aturan yang membolehkan bahasa asli tetap mengambilnya. Nonaktif: nama yang menunjukkan bahasa tetap didahulukan, dan file yang menentukan saat impor."
 }

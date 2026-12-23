@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Zmieniono foldery sezonów dla {n} tytułu",
 	"library.report.seasonFolders.many": "Zmieniono foldery sezonów dla {n} tytułów",
 	"library.report.seasonFolders.partOne": "Zmieniono foldery sezonów dla {ok} z {total} tytułu",
-	"library.report.seasonFolders.partMany": "Zmieniono foldery sezonów dla {ok} z {total} tytułów"
+	"library.report.seasonFolders.partMany": "Zmieniono foldery sezonów dla {ok} z {total} tytułów",
+	"library.missingSubs.typeMore": "Pokazano pierwsze: {n}. Zacznij pisać, aby znaleźć resztę."
 }

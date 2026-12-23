@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Հնարավոր չէ ստուգել տարածքը։ Ստուգեք թղթապանակները Կարգավորումներ > Ներբեռնումների մշակում բաժնում։",
 	"downloads.space.control": "HolyArrs-ը չկարողացավ դադարեցնել կամ շարունակել այս փոխանցումը։ Ստուգեք ներբեռնիչը։",
 	"downloads.space.behind": "Սպասում է՝ {name}։",
-	"downloads.space.short": "Պահանջվում է ևս {size}։"
+	"downloads.space.short": "Պահանջվում է ևս {size}։",
+	"downloads.filePoints.language": "Չունի Ընտրության կանոններով ցանկալի լեզուն"
 }

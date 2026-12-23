@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "torrent hii ya awali bado imesitishwa kwenye qBittorrent. Iendeleze huko kisha ujaribu tena, au chagua Toleo lingine",
 	"server.downloads.the-decision-for-this-has-changed": "uamuzi kwa {noun} hiki umebadilika",
 	"server.accounts.the-callback-address-must-be-an": "anwani ya callback lazima iwe anwani ya https://; fungua HolyArrs kupitia https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Acha kutafuta nyimbo zilizofutwa"
+	"server.migrate.stop-looking-for-deleted-tracks": "Acha kutafuta nyimbo zilizofutwa",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "ilishindwa na {release} kwa itifaki (Usenet haihitaji seeders)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} imeachiwa nakala nyingine; nakala hii ya 4K inasubiri 2160p",
+	"server.downloads.the-release-was-turned-down-before": "Toleo lilikataliwa kabla ya kutumwa",
+	"server.updates.an-update-is-being-installed-try": "sasisho linasakinishwa; jaribu tena litakapokamilika",
+	"server.updates.only-the-owner-can-put-back": "mmiliki pekee anaweza kurejesha data ya kabla ya sasisho",
+	"server.updates.the-backup-from-before-the-update": "nakala ya akiba ya kabla ya sasisho bado haiko tayari; jaribu tena baada ya dakika chache, au angalia kumbukumbu",
+	"server.updates.the-older-version-cannot-read-the": "toleo la zamani haliwezi kusoma data ya kabla ya sasisho, kwa hivyo hakuna kilichobadilishwa; angalia kumbukumbu"
 }

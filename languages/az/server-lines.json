@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "bu əvvəlki torrent qBittorrent-də hələ də dayandırılıb. Orada davam etdirib yenidən cəhd edin və ya başqa Buraxılış seçin",
 	"server.downloads.the-decision-for-this-has-changed": "bu {noun} üçün qərar dəyişib",
 	"server.accounts.the-callback-address-must-be-an": "geri çağırış ünvanı https:// ünvanı olmalıdır; HolyArrs-ı https:// ilə açın",
-	"server.migrate.stop-looking-for-deleted-tracks": "Silinmiş trekləri axtarmağı dayandır"
+	"server.migrate.stop-looking-for-deleted-tracks": "Silinmiş trekləri axtarmağı dayandır",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "{release} buraxılışına uduzdu: protokol (Usenet üçün sider lazım deyil)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} digər nüsxə üçün saxlanılıb; bu 4K nüsxə 2160p gözləyir",
+	"server.downloads.the-release-was-turned-down-before": "buraxılış göndərilməzdən əvvəl rədd edildi",
+	"server.updates.an-update-is-being-installed-try": "yeniləmə quraşdırılır; bitəndən sonra yenidən cəhd edin",
+	"server.updates.only-the-owner-can-put-back": "yeniləmədən əvvəlki məlumatları yalnız sahib geri qaytara bilər",
+	"server.updates.the-backup-from-before-the-update": "yeniləmədən əvvəlki ehtiyat nüsxə hələ hazır deyil; bir neçə dəqiqədən sonra yenidən cəhd edin və ya jurnala baxın",
+	"server.updates.the-older-version-cannot-read-the": "köhnə versiya yeniləmədən əvvəlki məlumatları oxuya bilmir, ona görə heç nə dəyişmədi; jurnala baxın"
 }

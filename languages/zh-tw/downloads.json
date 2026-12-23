@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "無法檢查空間。請在 設定 > 下載處理 中檢查資料夾。",
 	"downloads.space.control": "HolyArrs 無法暫停或繼續此傳輸。請檢查下載器。",
 	"downloads.space.behind": "正在等待 {name}。",
-	"downloads.space.short": "還需要 {size}。"
+	"downloads.space.short": "還需要 {size}。",
+	"downloads.filePoints.language": "不是挑選規則想要的語言"
 }

@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Cartelle delle stagioni cambiate su {n} titolo",
 	"library.report.seasonFolders.many": "Cartelle delle stagioni cambiate su {n} titoli",
 	"library.report.seasonFolders.partOne": "Cartelle delle stagioni cambiate su {ok} di {total} titolo",
-	"library.report.seasonFolders.partMany": "Cartelle delle stagioni cambiate su {ok} di {total} titoli"
+	"library.report.seasonFolders.partMany": "Cartelle delle stagioni cambiate su {ok} di {total} titoli",
+	"library.missingSubs.typeMore": "Mostro i primi {n}. Scrivi per trovare gli altri."
 }

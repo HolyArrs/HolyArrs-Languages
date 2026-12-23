@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Nepavyksta patikrinti vietos. Patikrinkite aplankus nustatymuose Nustatymai > Atsisiuntimų tvarkymas.",
 	"downloads.space.control": "HolyArrs negalėjo pristabdyti ar tęsti šio perdavimo. Patikrinkite atsisiuntėją.",
 	"downloads.space.behind": "Laukiama: {name}.",
-	"downloads.space.short": "Reikia dar {size}."
+	"downloads.space.short": "Reikia dar {size}.",
+	"downloads.filePoints.language": "Neatitinka Pasirinkimo taisyklėse norimos kalbos"
 }

@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "ez a korábbi torrent még mindig szünetel a qBittorrentben. Folytasd ott, majd próbáld újra, vagy válassz másik release-t",
 	"server.downloads.the-decision-for-this-has-changed": "a döntés megváltozott ennél: {noun}",
 	"server.accounts.the-callback-address-must-be-an": "a visszahívási címnek https:// címnek kell lennie; nyissa meg a HolyArrs-t https:// címen",
-	"server.migrate.stop-looking-for-deleted-tracks": "Ne keresse tovább a törölt számokat"
+	"server.migrate.stop-looking-for-deleted-tracks": "Ne keresse tovább a törölt számokat",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "alulmaradt ezzel szemben: {release}, szempont: protokoll (a Usenethez nem kell seeder)",
+	"server.mediafiles.is-left-to-the-other-copy": "a(z) {step} a másik példányra marad; ez a 4K példány a 2160p-re vár",
+	"server.downloads.the-release-was-turned-down-before": "a release-t még az elküldése előtt elvetették",
+	"server.updates.an-update-is-being-installed-try": "éppen települ egy frissítés; próbáld újra, ha befejeződött",
+	"server.updates.only-the-owner-can-put-back": "csak a tulajdonos állíthatja vissza a frissítés előtti adatokat",
+	"server.updates.the-backup-from-before-the-update": "a frissítés előtti biztonsági mentés még nincs kész; próbáld újra néhány perc múlva, vagy nézd meg a naplót",
+	"server.updates.the-older-version-cannot-read-the": "a régebbi verzió nem tudja beolvasni a frissítés előtti adatokat, ezért semmi sem változott; lásd a naplót"
 }

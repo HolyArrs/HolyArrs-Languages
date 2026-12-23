@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Yeri yoxlamaq mümkün deyil. Ayarlar > Yükləmələrin idarəsi bölməsində qovluqlara baxın.",
 	"downloads.space.control": "HolyArrs bu ötürməni dayandıra və ya davam etdirə bilmədi. Yükləyiciyə baxın.",
 	"downloads.space.behind": "{name} gözlənilir.",
-	"downloads.space.short": "Daha {size} lazımdır."
+	"downloads.space.short": "Daha {size} lazımdır.",
+	"downloads.filePoints.language": "Seçim qaydalarının istədiyi dildə deyil"
 }

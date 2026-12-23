@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "جگہ جانچی نہیں جا سکتی۔ ترتیبات > ڈاؤن لوڈ ہینڈلنگ میں فولڈرز دیکھیں۔",
 	"downloads.space.control": "HolyArrs اس منتقلی کو روک یا دوبارہ شروع نہیں کر سکا۔ ڈاؤن لوڈر دیکھیں۔",
 	"downloads.space.behind": "{name} کا انتظار۔",
-	"downloads.space.short": "مزید {size} درکار ہے۔"
+	"downloads.space.short": "مزید {size} درکار ہے۔",
+	"downloads.filePoints.language": "انتخاب کے اصولوں میں مانگی گئی زبان موجود نہیں"
 }

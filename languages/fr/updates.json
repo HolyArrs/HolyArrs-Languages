@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} voit que ses données sont plus récentes et affiche une page à la place. Saisissez-y le code à usage unique de <code>docker logs <container></code> et appuyez sur <b>Remettre les données d'avant la mise à jour</b>. HolyArrs démarre alors sur ces données.",
 	"updates.goBack.title": "Revenir à {version}",
 	"updates.newSince": "Nouveau depuis votre version",
-	"updates.privacy": "À chaque vérification, HolyArrs demande à api.github.com la dernière release, en envoyant seulement l'en-tête User-Agent: HolyArrs/{version}. Pas de compte, pas de liste de vos médias, aucune autre donnée.",
+	"updates.privacy": "À chaque vérification, HolyArrs demande la dernière version à updates.holyarrs.com, ou à api.github.com en l'absence de réponse. Avec votre propre Flux des versions, il interroge cette adresse à la place, et updates.holyarrs.com seulement pour installer les mises à jour dans l'app. Il envoie seulement l'en-tête User-Agent: HolyArrs/{version}. Pas de compte, pas de liste de vos médias, aucune autre donnée.",
 	"updates.reader.none": "Pas encore de bonne recherche",
 	"updates.releases.fewer": "Afficher moins",
 	"updates.releases.loading": "Chargement des releases…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Recherche de mises à jour de l'app",
 	"updates.outside.on": "Activé",
 	"updates.outside.off": "Désactivé",
-	"updates.outside.offline": "Désactivé : mode hors ligne"
+	"updates.outside.offline": "Désactivé : mode hors ligne",
+	"updates.inApp.goBackData": "Revenir à {version} ? HolyArrs redémarre avec vos données d'avant la mise à jour ({when}). Les changements faits depuis sont perdus.",
+	"updates.inApp.goingBack": "Restauration de vos données d'avant la mise à jour…",
+	"updates.inApp.goBackStopped": "Impossible de revenir en arrière : {message}"
 }

@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "{n} атауға маусым қалталары орнатылды",
 	"library.report.seasonFolders.many": "{n} атауға маусым қалталары орнатылды",
 	"library.report.seasonFolders.partOne": "{total} атаудың {ok} үшін маусым қалталары орнатылды",
-	"library.report.seasonFolders.partMany": "{total} атаудың {ok} үшін маусым қалталары орнатылды"
+	"library.report.seasonFolders.partMany": "{total} атаудың {ok} үшін маусым қалталары орнатылды",
+	"library.missingSubs.typeMore": "Алғашқы {n} көрсетілген. Қалғанын табу үшін теріңіз."
 }

@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Hapësira nuk mund të kontrollohet. Kontrolloni dosjet te Cilësimet > Trajtimi i shkarkimeve.",
 	"downloads.space.control": "HolyArrs nuk mundi ta pezullojë ose ta rifillojë këtë transferim. Kontrolloni shkarkuesin.",
 	"downloads.space.behind": "Po pritet {name}.",
-	"downloads.space.short": "Duhen edhe {size}."
+	"downloads.space.short": "Duhen edhe {size}.",
+	"downloads.filePoints.language": "Nuk ka gjuhën që duan rregullat e zgjedhjes"
 }

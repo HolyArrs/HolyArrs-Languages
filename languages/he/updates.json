@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} מזהה שהנתונים חדשים ממנו ומציג עמוד במקום. שם הקלד את הקוד החד־פעמי מתוך <code>docker logs <container></code> ולחץ על <b>החזרת הנתונים מלפני העדכון</b>. אז HolyArrs מופעל על הנתונים האלה.",
 	"updates.goBack.title": "חזרה ל־{version}",
 	"updates.newSince": "חדש מאז הגרסה שלך",
-	"updates.privacy": "בכל בדיקה HolyArrs שואל את api.github.com מהי הגרסה החדשה ביותר, ושולח רק את הכותרת User-Agent: HolyArrs/{version}. בלי חשבון, בלי רשימת המדיה שלך, בלי נתונים אחרים.",
+	"updates.privacy": "בכל בדיקה HolyArrs שואל את updates.holyarrs.com מהי הגרסה החדשה ביותר, או את api.github.com אם אין תשובה. אם הגדרת פיד גרסאות משלך, הוא שואל את הכתובת הזו במקומם, ופונה אל updates.holyarrs.com רק כדי להתקין עדכונים באפליקציה. הוא שולח רק את הכותרת User-Agent: HolyArrs/{version}. בלי חשבון, בלי רשימת המדיה שלך, בלי נתונים אחרים.",
 	"updates.reader.none": "עדיין אין חיפוש טוב",
 	"updates.releases.fewer": "הצג פחות",
 	"updates.releases.loading": "טוען גרסאות…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "בדיקות עדכונים לאפליקציה",
 	"updates.outside.on": "פועל",
 	"updates.outside.off": "כבוי",
-	"updates.outside.offline": "כבוי: מצב לא מקוון"
+	"updates.outside.offline": "כבוי: מצב לא מקוון",
+	"updates.inApp.goBackData": "לחזור ל־{version}? HolyArrs יופעל מחדש עם הנתונים שלכם מרגע לפני העדכון ({when}). שינויים שנעשו מאז יאבדו.",
+	"updates.inApp.goingBack": "משחזר את הנתונים שלכם מלפני העדכון…",
+	"updates.inApp.goBackStopped": "החזרה נכשלה: {message}"
 }

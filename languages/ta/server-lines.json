@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "இந்த முந்தைய டொரண்ட் qBittorrent இல் இன்னும் இடைநிறுத்தப்பட்டுள்ளது. அங்கே அதைத் தொடர்ந்து மீண்டும் முயலுங்கள், அல்லது வேறொரு வெளியீட்டைத் தேர்ந்தெடுங்கள்",
 	"server.downloads.the-decision-for-this-has-changed": "இந்த {noun} க்கான முடிவு மாறிவிட்டது",
 	"server.accounts.the-callback-address-must-be-an": "கால்பேக் முகவரி https:// முகவரியாக இருக்க வேண்டும்; HolyArrs ஐ https:// வழியாகத் திறக்கவும்",
-	"server.migrate.stop-looking-for-deleted-tracks": "நீக்கிய டிராக்குகளை இனி தேடாதே"
+	"server.migrate.stop-looking-for-deleted-tracks": "நீக்கிய டிராக்குகளை இனி தேடாதே",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "நெறிமுறை அடிப்படையில் {release}-இடம் தோற்றது (Usenet க்குச் சீடர்கள் தேவையில்லை)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} மற்ற நகலுக்கு விடப்பட்டது; இந்த 4K நகல் 2160p க்காகக் காத்திருக்கிறது",
+	"server.downloads.the-release-was-turned-down-before": "அனுப்பப்படுவதற்கு முன்பே வெளியீடு நிராகரிக்கப்பட்டது",
+	"server.updates.an-update-is-being-installed-try": "ஒரு அப்டேட் நிறுவப்படுகிறது; அது முடிந்ததும் மீண்டும் முயலுங்கள்",
+	"server.updates.only-the-owner-can-put-back": "அப்டேட்டுக்கு முந்தைய தரவை உரிமையாளர் மட்டுமே மீட்கலாம்",
+	"server.updates.the-backup-from-before-the-update": "அப்டேட்டுக்கு முந்தைய காப்புப்பிரதி இன்னும் தயாராகவில்லை; சில நிமிடங்களில் மீண்டும் முயலுங்கள், அல்லது பதிவைப் பாருங்கள்",
+	"server.updates.the-older-version-cannot-read-the": "அப்டேட்டுக்கு முந்தைய தரவைப் பழைய பதிப்பால் படிக்க முடியாது, அதனால் எதுவும் மாறவில்லை; பதிவைப் பாருங்கள்"
 }

@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Folderi sezona promijenjeni za {n} naslov",
 	"library.report.seasonFolders.many": "Folderi sezona promijenjeni za {n} naslova",
 	"library.report.seasonFolders.partOne": "Folderi sezona promijenjeni za {ok} od {total} naslova",
-	"library.report.seasonFolders.partMany": "Folderi sezona promijenjeni za {ok} od {total} naslova"
+	"library.report.seasonFolders.partMany": "Folderi sezona promijenjeni za {ok} od {total} naslova",
+	"library.missingSubs.typeMore": "Prikazuje se prvih {n}. Upiši naziv da pronađeš ostale."
 }

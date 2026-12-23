@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "ਜਗ੍ਹਾ ਦੀ ਜਾਂਚ ਨਹੀਂ ਹੋ ਸਕਦੀ। ਸੈਟਿੰਗਾਂ > ਡਾਊਨਲੋਡ ਸੰਭਾਲ ਵਿੱਚ ਫੋਲਡਰ ਵੇਖੋ।",
 	"downloads.space.control": "HolyArrs ਇਹ ਟ੍ਰਾਂਸਫ਼ਰ ਰੋਕ ਜਾਂ ਮੁੜ ਸ਼ੁਰੂ ਨਹੀਂ ਕਰ ਸਕਿਆ। ਡਾਊਨਲੋਡਰ ਵੇਖੋ।",
 	"downloads.space.behind": "{name} ਦੀ ਉਡੀਕ।",
-	"downloads.space.short": "ਹੋਰ {size} ਚਾਹੀਦਾ ਹੈ।"
+	"downloads.space.short": "ਹੋਰ {size} ਚਾਹੀਦਾ ਹੈ।",
+	"downloads.filePoints.language": "ਚੋਣ ਨਿਯਮਾਂ ਵਿੱਚ ਮੰਗੀ ਭਾਸ਼ਾ ਨਹੀਂ ਹੈ"
 }

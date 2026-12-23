@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} ser att dess data är nyare och visar en sida i stället. Skriv där engångskoden från <code>docker logs <container></code> och tryck på <b>Återställ data från före uppdateringen</b>. HolyArrs startar sedan med de data.",
 	"updates.goBack.title": "Gå tillbaka till {version}",
 	"updates.newSince": "Nytt sedan din version",
-	"updates.privacy": "Vid varje kontroll frågar HolyArrs api.github.com efter den nyaste releasen och skickar bara headern User-Agent: HolyArrs/{version}. Inget konto, ingen lista över dina media, inga andra data.",
+	"updates.privacy": "Vid varje kontroll frågar HolyArrs updates.holyarrs.com efter den nyaste versionen, eller api.github.com om det inte kommer något svar. Med ett eget Releaseflöde frågar HolyArrs den adressen i stället, och updates.holyarrs.com bara för att installera uppdateringar i appen. Bara headern User-Agent: HolyArrs/{version} skickas. Inget konto, ingen lista över dina media, inga andra data.",
 	"updates.reader.none": "Ingen bra uppslagning ännu",
 	"updates.releases.fewer": "Visa färre",
 	"updates.releases.loading": "Laddar releaser…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Sökning efter appuppdateringar",
 	"updates.outside.on": "På",
 	"updates.outside.off": "Av",
-	"updates.outside.offline": "Av: offlineläge"
+	"updates.outside.offline": "Av: offlineläge",
+	"updates.inApp.goBackData": "Gå tillbaka till {version}? HolyArrs startar om med dina data från precis före uppdateringen ({when}). Ändringar sedan dess går förlorade.",
+	"updates.inApp.goingBack": "Återställer dina data från före uppdateringen…",
+	"updates.inApp.goBackStopped": "Det gick inte att gå tillbaka: {message}"
 }

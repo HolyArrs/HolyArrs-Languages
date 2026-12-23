@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Kausikansioita muutettu {n} nimikkeelle",
 	"library.report.seasonFolders.many": "Kausikansioita muutettu {n} nimikkeelle",
 	"library.report.seasonFolders.partOne": "Kausikansioita muutettu {ok}/{total} nimikkeelle",
-	"library.report.seasonFolders.partMany": "Kausikansioita muutettu {ok}/{total} nimikkeelle"
+	"library.report.seasonFolders.partMany": "Kausikansioita muutettu {ok}/{total} nimikkeelle",
+	"library.missingSubs.typeMore": "Näytetään ensimmäiset {n}. Kirjoita löytääksesi loput."
 }

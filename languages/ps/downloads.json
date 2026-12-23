@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "ځای نشي ازمویل کېدای. په تنظیمات > د ډاونلوډ سمبالښت کې فولدرونه وګورئ.",
 	"downloads.space.control": "HolyArrs نشو کولای دا لېږد ودروي یا بیا پیل کړي. ډاونلوډر وګورئ.",
 	"downloads.space.behind": "د {name} انتظار.",
-	"downloads.space.short": "نور {size} په کار دي."
+	"downloads.space.short": "نور {size} په کار دي.",
+	"downloads.filePoints.language": "د ټاکلو د قواعدو غوښتل شوې ژبه نه لري"
 }

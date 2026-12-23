@@ -59,5 +59,5 @@
 	"settings.search.tolerance": "Albom Relizida yetishmasligi mumkin bo'lgan treklar",
 	"settings.search.toleranceHint": "0 har bir trekni talab qiladi; -1 tekshiruvni o'tkazib yuboradi",
 	"settings.search.nameShowsAudio": "Nomida audio tili ko‘rsatilmagan relizlarni o‘tkazib yubor",
-	"settings.search.nameShowsAudioHint": "Versiya uchun audio tili kerak bo‘lsa, nomida faqat MULTI yoki DUAL bo‘lgan yoki tili yo‘q relizlar yuklashdan oldin o‘tkazib yuboriladi. O‘chiq: tilni ko‘rsatadigan nomlar baribir birinchi turadi, tilni importda fayl hal qiladi."
+	"settings.search.nameShowsAudioHint": "Versiya yoki uning Sifat qoidalari uchun audio tili kerak bo‘lsa, nomida faqat MULTI yoki DUAL bo‘lgan yoki tili yo‘q relizlar yuklashdan oldin o‘tkazib yuboriladi. Asl til ham bo‘ladigan qoidalar ularni baribir oladi. O‘chiq: tilni ko‘rsatadigan nomlar baribir birinchi turadi, tilni importda fayl hal qiladi."
 }

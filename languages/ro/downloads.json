@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Spațiul nu poate fi verificat. Verifică folderele din Setări > Gestionare descărcări.",
 	"downloads.space.control": "HolyArrs nu a putut opri sau relua acest transfer. Verifică programul de descărcare.",
 	"downloads.space.behind": "Se așteaptă {name}.",
-	"downloads.space.short": "Mai are nevoie de {size}."
+	"downloads.space.short": "Mai are nevoie de {size}.",
+	"downloads.filePoints.language": "Nu are limba cerută de regulile de alegere"
 }

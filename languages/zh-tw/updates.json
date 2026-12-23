@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} 會發現資料比它更新，並顯示一個頁面。在那裡輸入 <code>docker logs <container></code> 中的一次性代碼，再點選<b>還原更新前的資料</b>。HolyArrs 隨後會用這份資料啟動。",
 	"updates.goBack.title": "回退到 {version}",
 	"updates.newSince": "你之後的新版本",
-	"updates.privacy": "每次檢查時，HolyArrs 會向 api.github.com 詢問最新發佈，只傳送請求標頭 User-Agent: HolyArrs/{version}。不涉及帳號，也不傳送你的媒體清單或其他資料。",
+	"updates.privacy": "每次檢查時，HolyArrs 會向 updates.holyarrs.com 詢問最新版本；如果沒有回應，就改問 api.github.com。如果你設定了自己的發佈訂閱來源，則改為詢問該位址，只有在應用程式內安裝更新時才會使用 updates.holyarrs.com。只傳送請求標頭 User-Agent: HolyArrs/{version}。不涉及帳號，也不傳送你的媒體清單或其他資料。",
 	"updates.reader.none": "暫無可用的查詢結果",
 	"updates.releases.fewer": "收起",
 	"updates.releases.loading": "正在載入發佈版本…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "應用程式更新檢查",
 	"updates.outside.on": "開啟",
 	"updates.outside.off": "關閉",
-	"updates.outside.offline": "關閉：離線模式"
+	"updates.outside.offline": "關閉：離線模式",
+	"updates.inApp.goBackData": "回退到 {version}？HolyArrs 會重新啟動，並還原更新前（{when}）的資料。此後的更改將丟失。",
+	"updates.inApp.goingBack": "正在還原更新前的資料…",
+	"updates.inApp.goBackStopped": "無法回退：{message}"
 }

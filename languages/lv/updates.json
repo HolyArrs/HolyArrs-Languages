@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} redz, ka dati ir jaunāki, un rāda lapu. Tur ieraksti vienreizējo kodu no <code>docker logs <container></code> un nospied <b>Atjaunot datus no laika pirms atjaunināšanas</b>. Pēc tam HolyArrs startē ar šiem datiem.",
 	"updates.goBack.title": "Atgriezties pie {version}",
 	"updates.newSince": "Jaunums salīdzinājumā ar tavu",
-	"updates.privacy": "Katrā pārbaudē HolyArrs vaicā api.github.com pēc jaunākā izlaiduma, sūtot tikai galveni User-Agent: HolyArrs/{version}. Nekāda konta, tavu mediju saraksta vai citu datu.",
+	"updates.privacy": "Katrā pārbaudē HolyArrs vaicā updates.holyarrs.com pēc jaunākās versijas vai, ja tas neatbild, api.github.com. Ja izmanto savu Izlaidumu plūsmu, tiek vaicāts tās adresei, bet updates.holyarrs.com tikai atjauninājumu instalēšanai lietotnē. Tiek sūtīta tikai galvene User-Agent: HolyArrs/{version}. Nekāda konta, tavu mediju saraksta vai citu datu.",
 	"updates.reader.none": "Vēl nav labas uzmeklēšanas",
 	"updates.releases.fewer": "Rādīt mazāk",
 	"updates.releases.loading": "Ielādē izlaidumus…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Lietotnes atjauninājumu pārbaude",
 	"updates.outside.on": "Ieslēgts",
 	"updates.outside.off": "Izslēgts",
-	"updates.outside.offline": "Izslēgts: bezsaistes režīms"
+	"updates.outside.offline": "Izslēgts: bezsaistes režīms",
+	"updates.inApp.goBackData": "Atgriezties pie {version}? HolyArrs restartēsies ar taviem datiem, kādi tie bija tieši pirms atjaunināšanas ({when}). Vēlākās izmaiņas tiks zaudētas.",
+	"updates.inApp.goingBack": "Atjauno tavus datus no laika pirms atjaunināšanas…",
+	"updates.inApp.goBackStopped": "Neizdevās atgriezties: {message}"
 }

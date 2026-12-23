@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "پوشه‌های فصل {n} عنوان تغییر کرد",
 	"library.report.seasonFolders.many": "پوشه‌های فصل {n} عنوان تغییر کرد",
 	"library.report.seasonFolders.partOne": "پوشه‌های فصل {ok} از {total} عنوان تغییر کرد",
-	"library.report.seasonFolders.partMany": "پوشه‌های فصل {ok} از {total} عنوان تغییر کرد"
+	"library.report.seasonFolders.partMany": "پوشه‌های فصل {ok} از {total} عنوان تغییر کرد",
+	"library.missingSubs.typeMore": "{n} مورد اول نشان داده می‌شود. برای پیدا کردن بقیه تایپ کن."
 }

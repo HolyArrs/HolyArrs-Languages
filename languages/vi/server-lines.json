@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "torrent trước đó vẫn đang tạm dừng trong qBittorrent. Hãy tiếp tục nó ở đó rồi thử lại, hoặc chọn Bản phát hành khác",
 	"server.downloads.the-decision-for-this-has-changed": "quyết định cho {noun} này đã thay đổi",
 	"server.accounts.the-callback-address-must-be-an": "địa chỉ callback phải là địa chỉ https://; hãy mở HolyArrs qua https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Không tìm lại bài hát đã xóa"
+	"server.migrate.stop-looking-for-deleted-tracks": "Không tìm lại bài hát đã xóa",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "thua {release} về giao thức (Usenet không cần seeder)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} được để cho bản kia; bản 4K này chờ 2160p",
+	"server.downloads.the-release-was-turned-down-before": "bản phát hành đã bị loại trước khi được gửi đi",
+	"server.updates.an-update-is-being-installed-try": "đang cài một bản cập nhật; hãy thử lại khi cài xong",
+	"server.updates.only-the-owner-can-put-back": "chỉ chủ sở hữu mới khôi phục được dữ liệu từ trước khi cập nhật",
+	"server.updates.the-backup-from-before-the-update": "bản sao lưu từ trước khi cập nhật chưa sẵn sàng; hãy thử lại sau vài phút, hoặc xem nhật ký",
+	"server.updates.the-older-version-cannot-read-the": "phiên bản cũ hơn không đọc được dữ liệu từ trước khi cập nhật, nên không có gì thay đổi; xem nhật ký"
 }

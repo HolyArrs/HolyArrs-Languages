@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "دا پخوانی تورنټ په qBittorrent کې لا هم ودرول شوی دی. هلته یې بیا پیل کړئ او بیا هڅه وکړئ، یا بل Release وټاکئ",
 	"server.downloads.the-decision-for-this-has-changed": "د دې {noun} لپاره پرېکړه بدله شوې ده",
 	"server.accounts.the-callback-address-must-be-an": "د callback پته باید https:// پته وي؛ HolyArrs د https:// له لارې پرانیزئ",
-	"server.migrate.stop-looking-for-deleted-tracks": "د ړنګو شویو ټریکونو لټون ودروئ"
+	"server.migrate.stop-looking-for-deleted-tracks": "د ړنګو شویو ټریکونو لټون ودروئ",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "په پروټوکول کې له {release} څخه وروسته پاتې شو (Usenet سیډرانو ته اړتیا نه لري)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} بلې کاپي ته پرېښودل شوی؛ دا 4K کاپي د 2160p انتظار کوي",
+	"server.downloads.the-release-was-turned-down-before": "خپرونه له لېږلو مخکې رد شوه",
+	"server.updates.an-update-is-being-installed-try": "یو تازه کول نصبېږي؛ کله چې بشپړ شي بیا هڅه وکړئ",
+	"server.updates.only-the-owner-can-put-back": "یوازې مالک کولای شي له تازه کېدو مخکې معلومات بېرته راوړي",
+	"server.updates.the-backup-from-before-the-update": "له تازه کېدو مخکې بیک اپ لا چمتو نه دی؛ څو دقیقې وروسته بیا هڅه وکړئ، یا لاګ وګورئ",
+	"server.updates.the-older-version-cannot-read-the": "زړه نسخه له تازه کېدو مخکې معلومات نه شي لوستلای، نو هېڅ بدل نه شول؛ لاګ وګورئ"
 }

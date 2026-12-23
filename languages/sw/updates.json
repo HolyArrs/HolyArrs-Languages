@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} inaona kuwa data yake ni mpya zaidi na inaonyesha ukurasa badala yake. Hapo, andika msimbo wa mara moja kutoka <code>docker logs <container></code> na ubonyeze <b>Rudisha data ya kabla ya sasisho</b>. HolyArrs kisha inaanza kwa data hiyo.",
 	"updates.goBack.title": "Rudi kwenye {version}",
 	"updates.newSince": "Mpya tangu lako",
-	"updates.privacy": "Kila inapoangalia, HolyArrs huuliza api.github.com toleo jipya zaidi, ikituma kichwa User-Agent: HolyArrs/{version} tu. Hakuna akaunti, hakuna orodha ya media yako, hakuna data nyingine.",
+	"updates.privacy": "Kila inapoangalia, HolyArrs huuliza updates.holyarrs.com toleo jipya zaidi, au api.github.com ikiwa hakuna jibu. Ukiwa na Mlisho wa matoleo wako mwenyewe, huuliza anwani hiyo badala yake, na hutumia updates.holyarrs.com kusakinisha masasisho ndani ya programu tu. Hutuma kichwa User-Agent: HolyArrs/{version} tu. Hakuna akaunti, hakuna orodha ya media yako, hakuna data nyingine.",
 	"updates.reader.none": "Bado hakuna utafutaji mzuri",
 	"updates.releases.fewer": "Onyesha machache",
 	"updates.releases.loading": "Inapakia matoleo…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Ukaguzi wa masasisho ya programu",
 	"updates.outside.on": "Imewashwa",
 	"updates.outside.off": "Zima",
-	"updates.outside.offline": "Zima: hali ya nje ya mtandao"
+	"updates.outside.offline": "Zima: hali ya nje ya mtandao",
+	"updates.inApp.goBackData": "Urudi kwenye {version}? HolyArrs itaanza upya na data yako ya kabla tu ya sasisho ({when}). Mabadiliko tangu wakati huo yatapotea.",
+	"updates.inApp.goingBack": "Inarejesha data yako ya kabla ya sasisho…",
+	"updates.inApp.goBackStopped": "Imeshindwa kurudi nyuma: {message}"
 }

@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "þetta fyrra torrent er enn í bið í qBittorrent. Haltu því áfram þar og reyndu aftur, eða veldu aðra útgáfu",
 	"server.downloads.the-decision-for-this-has-changed": "ákvörðunin fyrir þetta {noun} hefur breyst",
 	"server.accounts.the-callback-address-must-be-an": "callback-vistfangið verður að vera https:// vistfang; opnaðu HolyArrs yfir https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Hætta að leita að eyddum lögum"
+	"server.migrate.stop-looking-for-deleted-tracks": "Hætta að leita að eyddum lögum",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "tapaði fyrir {release} á samskiptareglu (Usenet þarf enga deilendur)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} er látið hinu eintakinu eftir; þetta 4K-eintak bíður eftir 2160p",
+	"server.downloads.the-release-was-turned-down-before": "útgáfunni var hafnað áður en hún var send",
+	"server.updates.an-update-is-being-installed-try": "verið er að setja upp uppfærslu; reyndu aftur þegar því er lokið",
+	"server.updates.only-the-owner-can-put-back": "aðeins eigandinn getur endurheimt gögnin frá því fyrir uppfærsluna",
+	"server.updates.the-backup-from-before-the-update": "afritið frá því fyrir uppfærsluna er ekki tilbúið enn; reyndu aftur eftir nokkrar mínútur eða sjáðu annálinn",
+	"server.updates.the-older-version-cannot-read-the": "eldri útgáfan getur ekki lesið gögnin frá því fyrir uppfærsluna, svo engu var breytt; sjá annálinn"
 }

@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "این تورنت قبلی هنوز در qBittorrent متوقف است. آن را همان‌جا ادامه بده و دوباره امتحان کن، یا ریلیز دیگری انتخاب کن",
 	"server.downloads.the-decision-for-this-has-changed": "تصمیم برای این {noun} تغییر کرده است",
 	"server.accounts.the-callback-address-must-be-an": "آدرس callback باید آدرس https:// باشد؛ HolyArrs را از طریق https:// باز کنید",
-	"server.migrate.stop-looking-for-deleted-tracks": "دیگر دنبال آهنگ‌های حذف‌شده نگرد"
+	"server.migrate.stop-looking-for-deleted-tracks": "دیگر دنبال آهنگ‌های حذف‌شده نگرد",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "به {release} باخت در پروتکل (Usenet به سیدر نیاز ندارد)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} برای نسخه دیگر گذاشته شده؛ این نسخه 4K منتظر 2160p می‌ماند",
+	"server.downloads.the-release-was-turned-down-before": "ریلیز پیش از فرستاده شدن رد شد",
+	"server.updates.an-update-is-being-installed-try": "یک به‌روزرسانی در حال نصب است؛ وقتی تمام شد دوباره امتحان کن",
+	"server.updates.only-the-owner-can-put-back": "فقط مالک می‌تواند داده‌های پیش از به‌روزرسانی را برگرداند",
+	"server.updates.the-backup-from-before-the-update": "پشتیبان پیش از به‌روزرسانی هنوز آماده نیست؛ چند دقیقه بعد دوباره امتحان کن یا گزارش را ببین",
+	"server.updates.the-older-version-cannot-read-the": "نسخه قدیمی‌تر نمی‌تواند داده‌های پیش از به‌روزرسانی را بخواند، پس چیزی تغییر نکرد؛ گزارش را ببین"
 }

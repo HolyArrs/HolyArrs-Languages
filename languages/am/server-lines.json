@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "ይህ የቀድሞ torrent በqBittorrent ውስጥ አሁንም ቆሞ ነው። እዚያ ቀጥለው እንደገና ይሞክሩ፣ ወይም ሌላ ልቀት ይምረጡ",
 	"server.downloads.the-decision-for-this-has-changed": "ለዚህ {noun} ውሳኔው ተቀይሯል",
 	"server.accounts.the-callback-address-must-be-an": "የመመለሻ አድራሻው https:// አድራሻ መሆን አለበት፤ HolyArrsን በhttps:// ይክፈቱ",
-	"server.migrate.stop-looking-for-deleted-tracks": "የተሰረዙ ትራኮችን መፈለግ አቁም"
+	"server.migrate.stop-looking-for-deleted-tracks": "የተሰረዙ ትራኮችን መፈለግ አቁም",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "በ{release} ተበልጧል፦ ፕሮቶኮል (Usenet ሲደሮች አያስፈልጉትም)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} ለሌላው ቅጂ ተትቷል፤ ይህ 4K ቅጂ 2160p ይጠብቃል",
+	"server.downloads.the-release-was-turned-down-before": "ልቀቱ ከመላኩ በፊት ውድቅ ተደርጓል",
+	"server.updates.an-update-is-being-installed-try": "ዝማኔ በመጫን ላይ ነው፤ ሲጨርስ እንደገና ይሞክሩ",
+	"server.updates.only-the-owner-can-put-back": "ከዝማኔው በፊት የነበረውን ውሂብ መመለስ የሚችለው ባለቤቱ ብቻ ነው",
+	"server.updates.the-backup-from-before-the-update": "ከዝማኔው በፊት የተወሰደው መጠባበቂያ ገና ዝግጁ አይደለም፤ ከጥቂት ደቂቃዎች በኋላ እንደገና ይሞክሩ ወይም የምዝግብ ማስታወሻውን ይመልከቱ",
+	"server.updates.the-older-version-cannot-read-the": "አሮጌው ስሪት ከዝማኔው በፊት የነበረውን ውሂብ ማንበብ አይችልም፣ ስለዚህ ምንም አልተቀየረም፤ የምዝግብ ማስታወሻውን ይመልከቱ"
 }

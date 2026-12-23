@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Fascikle sezona promenjene za {n} naslov",
 	"library.report.seasonFolders.many": "Fascikle sezona promenjene za {n} naslova",
 	"library.report.seasonFolders.partOne": "Fascikle sezona promenjene za {ok} od {total} naslova",
-	"library.report.seasonFolders.partMany": "Fascikle sezona promenjene za {ok} od {total} naslova"
+	"library.report.seasonFolders.partMany": "Fascikle sezona promenjene za {ok} od {total} naslova",
+	"library.missingSubs.typeMore": "Приказује се првих {n}. Куцај да пронађеш остале."
 }

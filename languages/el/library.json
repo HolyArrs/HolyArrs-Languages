@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Άλλαξαν οι φάκελοι σεζόν σε {n} τίτλο",
 	"library.report.seasonFolders.many": "Άλλαξαν οι φάκελοι σεζόν σε {n} τίτλους",
 	"library.report.seasonFolders.partOne": "Άλλαξαν οι φάκελοι σεζόν σε {ok} από {total} τίτλο",
-	"library.report.seasonFolders.partMany": "Άλλαξαν οι φάκελοι σεζόν σε {ok} από {total} τίτλους"
+	"library.report.seasonFolders.partMany": "Άλλαξαν οι φάκελοι σεζόν σε {ok} από {total} τίτλους",
+	"library.missingSubs.typeMore": "Εμφανίζονται οι πρώτοι {n}. Πληκτρολογήστε για να βρείτε τους υπόλοιπους."
 }

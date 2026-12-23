@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "სეზონის საქაღალდეები დაყენდა {n} სათაურზე",
 	"library.report.seasonFolders.many": "სეზონის საქაღალდეები დაყენდა {n} სათაურზე",
 	"library.report.seasonFolders.partOne": "სეზონის საქაღალდეები დაყენდა {ok} / {total} სათაურზე",
-	"library.report.seasonFolders.partMany": "სეზონის საქაღალდეები დაყენდა {ok} / {total} სათაურზე"
+	"library.report.seasonFolders.partMany": "სეზონის საქაღალდეები დაყენდა {ok} / {total} სათაურზე",
+	"library.missingSubs.typeMore": "ნაჩვენებია პირველი {n}. დანარჩენის საპოვნელად აკრიფეთ."
 }

@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "{n}件のタイトルのシーズンフォルダーを変更しました",
 	"library.report.seasonFolders.many": "{n}件のタイトルのシーズンフォルダーを変更しました",
 	"library.report.seasonFolders.partOne": "{total}件中{ok}件のタイトルのシーズンフォルダーを変更しました",
-	"library.report.seasonFolders.partMany": "{total}件中{ok}件のタイトルのシーズンフォルダーを変更しました"
+	"library.report.seasonFolders.partMany": "{total}件中{ok}件のタイトルのシーズンフォルダーを変更しました",
+	"library.missingSubs.typeMore": "最初の {n} 件を表示しています。残りは入力して探せます。"
 }

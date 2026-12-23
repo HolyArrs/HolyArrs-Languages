@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "{n} ટાઇટલ પર સીઝન ફોલ્ડર સેટ",
 	"library.report.seasonFolders.many": "{n} ટાઇટલ પર સીઝન ફોલ્ડર સેટ",
 	"library.report.seasonFolders.partOne": "{total} માંથી {ok} ટાઇટલ પર સીઝન ફોલ્ડર સેટ",
-	"library.report.seasonFolders.partMany": "{total} માંથી {ok} ટાઇટલ પર સીઝન ફોલ્ડર સેટ"
+	"library.report.seasonFolders.partMany": "{total} માંથી {ok} ટાઇટલ પર સીઝન ફોલ્ડર સેટ",
+	"library.missingSubs.typeMore": "પહેલા {n} બતાવે છે. બાકીના શોધવા માટે ટાઇપ કરો."
 }

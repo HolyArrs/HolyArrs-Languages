@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "naka-pause pa rin sa qBittorrent ang naunang torrent na ito. I-resume ito roon at subukan ulit, o pumili ng ibang Release",
 	"server.downloads.the-decision-for-this-has-changed": "nagbago na ang desisyon para sa {noun} na ito",
 	"server.accounts.the-callback-address-must-be-an": "dapat https:// address ang callback address; buksan ang HolyArrs sa https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Huwag nang hanapin ang mga binurang track"
+	"server.migrate.stop-looking-for-deleted-tracks": "Huwag nang hanapin ang mga binurang track",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "natalo sa {release} sa protocol (hindi kailangan ng Usenet ng seeders)",
+	"server.mediafiles.is-left-to-the-other-copy": "nakalaan ang {step} sa kabilang kopya; naghihintay ng 2160p ang 4K na kopyang ito",
+	"server.downloads.the-release-was-turned-down-before": "tinanggihan ang Release bago ito naipadala",
+	"server.updates.an-update-is-being-installed-try": "may ini-install na update; subukan ulit kapag tapos na",
+	"server.updates.only-the-owner-can-put-back": "ang owner lang ang makakapagbalik ng data mula bago ang update",
+	"server.updates.the-backup-from-before-the-update": "hindi pa handa ang backup mula bago ang update; subukan ulit sa loob ng ilang minuto, o tingnan ang log",
+	"server.updates.the-older-version-cannot-read-the": "hindi mabasa ng mas lumang bersyon ang data mula bago ang update, kaya walang binago; tingnan ang log"
 }

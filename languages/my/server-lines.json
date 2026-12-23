@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "ဤအရင် torrent သည် qBittorrent တွင် ခေတ္တရပ်ထားဆဲဖြစ်သည်။ ထိုနေရာတွင် ပြန်စပြီး ထပ်စမ်းပါ၊ သို့မဟုတ် အခြား Release ကို ရွေးပါ",
 	"server.downloads.the-decision-for-this-has-changed": "ဤ {noun} အတွက် ဆုံးဖြတ်ချက် ပြောင်းလဲသွားပါပြီ",
 	"server.accounts.the-callback-address-must-be-an": "callback လိပ်စာသည် https:// လိပ်စာ ဖြစ်ရမည်၊ HolyArrs ကို https:// ဖြင့် ဖွင့်ပါ",
-	"server.migrate.stop-looking-for-deleted-tracks": "ဖျက်ထားသော တေးပုဒ်များကို ရှာခြင်း ရပ်ပါ"
+	"server.migrate.stop-looking-for-deleted-tracks": "ဖျက်ထားသော တေးပုဒ်များကို ရှာခြင်း ရပ်ပါ",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "protocol တွင် {release} ကို ရှုံးသည် (Usenet အတွက် seeder မလိုပါ)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} ကို အခြားမိတ္တူအတွက် ချန်ထားသည်; ဤ 4K မိတ္တူသည် 2160p ကို စောင့်နေသည်",
+	"server.downloads.the-release-was-turned-down-before": "မပို့မီ Release ကို ငြင်းပယ်ခဲ့သည်",
+	"server.updates.an-update-is-being-installed-try": "အပ်ဒိတ်တစ်ခု ထည့်သွင်းနေသည်; ပြီးသွားလျှင် ထပ်ကြိုးစားပါ",
+	"server.updates.only-the-owner-can-put-back": "ပိုင်ရှင်သာ အပ်ဒိတ်မလုပ်မီက ဒေတာကို ပြန်ယူနိုင်သည်",
+	"server.updates.the-backup-from-before-the-update": "အပ်ဒိတ်မလုပ်မီက backup အဆင်သင့် မဖြစ်သေးပါ; မိနစ်အနည်းငယ်နေ ထပ်ကြိုးစားပါ သို့မဟုတ် log ကို ကြည့်ပါ",
+	"server.updates.the-older-version-cannot-read-the": "ဗားရှင်းဟောင်းက အပ်ဒိတ်မလုပ်မီက ဒေတာကို မဖတ်နိုင်သဖြင့် ဘာမှ မပြောင်းခဲ့ပါ; log ကို ကြည့်ပါ"
 }

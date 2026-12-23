@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} ውሂቡ አዲስ መሆኑን ያያል እና በምትኩ ገጽ ያሳያል። እዚያ ከ<code>docker logs <container></code> የሚገኘውን የአንድ ጊዜ ኮድ ጻፍ እና <b>ከዝማኔው በፊት የነበረውን ውሂብ መልስ</b> ን ተጫን። HolyArrs ከዚያ በዚያ ውሂብ ይጀምራል።",
 	"updates.goBack.title": "ወደ {version} ተመለስ",
 	"updates.newSince": "ካንተው በኋላ አዲስ",
-	"updates.privacy": "በእያንዳንዱ ማረጋገጫ HolyArrs api.github.comን አዲሱን ልቀት ይጠይቃል፣ User-Agent: HolyArrs/{version} የሚለውን ራስጌ ብቻ በመላክ። መለያ የለም፣ የሚዲያህ ዝርዝር የለም፣ ሌላ ውሂብ የለም።",
+	"updates.privacy": "በእያንዳንዱ ማረጋገጫ HolyArrs ስለ አዲሱ ስሪት updates.holyarrs.comን ይጠይቃል፣ ያ ካልመለሰ ደግሞ api.github.comን። የራስህን የልቀት ፊድ ካዘጋጀህ በምትካቸው ያንን አድራሻ ይጠይቃል፣ updates.holyarrs.comን የሚጠይቀው በመተግበሪያው ውስጥ ዝማኔዎችን ለመጫን ብቻ ነው። የሚልከው User-Agent: HolyArrs/{version} የሚለውን ራስጌ ብቻ ነው። መለያ የለም፣ የሚዲያህ ዝርዝር የለም፣ ሌላ ውሂብ የለም።",
 	"updates.reader.none": "እስካሁን ጥሩ ፍለጋ የለም",
 	"updates.releases.fewer": "ያነሰ አሳይ",
 	"updates.releases.loading": "ልቀቶችን በመጫን ላይ…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "የመተግበሪያ ዝማኔ ፍተሻዎች",
 	"updates.outside.on": "በርቷል",
 	"updates.outside.off": "ጠፍቷል",
-	"updates.outside.offline": "ጠፍቷል፦ ከመስመር ውጭ ሁነታ"
+	"updates.outside.offline": "ጠፍቷል፦ ከመስመር ውጭ ሁነታ",
+	"updates.inApp.goBackData": "ወደ {version} መመለስ ትፈልጋለህ? HolyArrs ከዝማኔው በፊት ({when}) በነበረው ውሂብህ እንደገና ይጀምራል። ከዚያ ወዲህ የተደረጉ ለውጦች ይጠፋሉ።",
+	"updates.inApp.goingBack": "ከዝማኔው በፊት የነበረውን ውሂብህን በመመለስ ላይ…",
+	"updates.inApp.goBackStopped": "መመለስ አልተቻለም፦ {message}"
 }

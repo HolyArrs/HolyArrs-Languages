@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "{n} бүтээлд улирлын хавтас тохируулав",
 	"library.report.seasonFolders.many": "{n} бүтээлд улирлын хавтас тохируулав",
 	"library.report.seasonFolders.partOne": "{total}-оос {ok} бүтээлд улирлын хавтас тохируулав",
-	"library.report.seasonFolders.partMany": "{total}-оос {ok} бүтээлд улирлын хавтас тохируулав"
+	"library.report.seasonFolders.partMany": "{total}-оос {ok} бүтээлд улирлын хавтас тохируулав",
+	"library.missingSubs.typeMore": "Эхний {n}-г харуулж байна. Бусдыг нь олохын тулд бичнэ үү."
 }

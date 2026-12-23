@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} は、データのほうが新しいことを検出して、代わりにページを表示します。そこで <code>docker logs <container></code> に出る 1 回限りのコードを入力し、<b>アップデート前のデータを戻す</b>を押します。HolyArrs はそのデータで起動します。",
 	"updates.goBack.title": "{version} に戻す",
 	"updates.newSince": "お使いのバージョン以降の新着",
-	"updates.privacy": "確認のたびに、HolyArrs は api.github.com に最新のリリースを問い合わせます。送るのはヘッダー User-Agent: HolyArrs/{version} だけです。アカウントも、メディアの一覧も、そのほかのデータも送りません。",
+	"updates.privacy": "確認のたびに、HolyArrs は updates.holyarrs.com に最新のバージョンを問い合わせます。応答がなければ api.github.com に問い合わせます。独自のリリースフィードを設定している場合は、代わりにそのアドレスに問い合わせ、updates.holyarrs.com はアプリ内でアップデートをインストールするときだけ使います。送るのはヘッダー User-Agent: HolyArrs/{version} だけです。アカウントも、メディアの一覧も、そのほかのデータも送りません。",
 	"updates.reader.none": "まだ良い参照結果がありません",
 	"updates.releases.fewer": "表示を減らす",
 	"updates.releases.loading": "リリースを読み込み中…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "アプリのアップデート確認",
 	"updates.outside.on": "オン",
 	"updates.outside.off": "オフ",
-	"updates.outside.offline": "オフ: オフラインモード"
+	"updates.outside.offline": "オフ: オフラインモード",
+	"updates.inApp.goBackData": "{version} に戻しますか?HolyArrs が再起動し、アップデート直前({when})のデータに戻ります。その後の変更は失われます。",
+	"updates.inApp.goingBack": "アップデート前のデータに戻しています…",
+	"updates.inApp.goBackStopped": "元に戻せませんでした: {message}"
 }

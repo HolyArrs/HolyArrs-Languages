@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "ovaj raniji torrent je i dalje pauziran u qBittorrentu. Nastavite ga tamo i pokušajte ponovo ili odaberite drugo izdanje",
 	"server.downloads.the-decision-for-this-has-changed": "odluka za ovo ({noun}) se promijenila",
 	"server.accounts.the-callback-address-must-be-an": "adresa povratnog poziva mora biti https:// adresa; otvori HolyArrs preko https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Prestani tražiti obrisane pjesme"
+	"server.migrate.stop-looking-for-deleted-tracks": "Prestani tražiti obrisane pjesme",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "izgubilo od {release}: protokol (Usenetu ne trebaju seederi)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} se prepušta drugoj kopiji; ova 4K kopija čeka 2160p",
+	"server.downloads.the-release-was-turned-down-before": "izdanje je odbačeno prije slanja",
+	"server.updates.an-update-is-being-installed-try": "ažuriranje se upravo instalira; pokušaj ponovo kad završi",
+	"server.updates.only-the-owner-can-put-back": "samo vlasnik može vratiti podatke od prije ažuriranja",
+	"server.updates.the-backup-from-before-the-update": "sigurnosna kopija od prije ažuriranja još nije spremna; pokušaj ponovo za nekoliko minuta ili vidi zapisnik",
+	"server.updates.the-older-version-cannot-read-the": "starija verzija ne može pročitati podatke od prije ažuriranja, pa ništa nije promijenjeno; vidi zapisnik"
 }

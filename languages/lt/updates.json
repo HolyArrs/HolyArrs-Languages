@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} pamato, kad jo duomenys naujesni, ir parodo puslapį. Ten įveskite vienkartinį kodą iš <code>docker logs <container></code> ir spauskite <b>Grąžinti duomenis iš prieš naujinimą</b>. Tada HolyArrs paleidžiamas su tais duomenimis.",
 	"updates.goBack.title": "Grįžti į {version}",
 	"updates.newSince": "Nauja nuo jūsų versijos",
-	"updates.privacy": "Kiekvieno tikrinimo metu HolyArrs klausia api.github.com naujausio leidimo, siųsdamas tik antraštę User-Agent: HolyArrs/{version}. Jokios paskyros, jokio jūsų medijos sąrašo, jokių kitų duomenų.",
+	"updates.privacy": "Kiekvieno tikrinimo metu HolyArrs klausia updates.holyarrs.com apie naujausią versiją, o jei šis neatsako, api.github.com. Jei naudojate savo Leidimų srautą, klausiama to adreso, o updates.holyarrs.com naudojamas tik atnaujinimams programėlėje diegti. Siunčiama tik antraštė User-Agent: HolyArrs/{version}. Jokios paskyros, jokio jūsų medijos sąrašo, jokių kitų duomenų.",
 	"updates.reader.none": "Gero radinio dar nėra",
 	"updates.releases.fewer": "Rodyti mažiau",
 	"updates.releases.loading": "Įkeliami leidimai…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Programėlės atnaujinimų tikrinimas",
 	"updates.outside.on": "Įjungta",
 	"updates.outside.off": "Išjungta",
-	"updates.outside.offline": "Išjungta: neprisijungus režimas"
+	"updates.outside.offline": "Išjungta: neprisijungus režimas",
+	"updates.inApp.goBackData": "Grįžti į {version}? HolyArrs bus paleista iš naujo su jūsų duomenimis, buvusiais prieš pat atnaujinimą ({when}). Vėlesni pakeitimai bus prarasti.",
+	"updates.inApp.goingBack": "Grąžinami jūsų duomenys, buvę prieš atnaujinimą…",
+	"updates.inApp.goBackStopped": "Nepavyko grįžti: {message}"
 }

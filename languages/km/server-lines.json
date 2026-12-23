@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "torrent មុននេះនៅតែត្រូវបានផ្អាកក្នុង qBittorrent។ បន្តវានៅទីនោះ ហើយព្យាយាមម្ដងទៀត ឬជ្រើសរើសការចេញផ្សាយផ្សេង",
 	"server.downloads.the-decision-for-this-has-changed": "ការសម្រេចចិត្តសម្រាប់ {noun} នេះបានផ្លាស់ប្ដូរ",
 	"server.accounts.the-callback-address-must-be-an": "អាសយដ្ឋាន callback ត្រូវតែជាអាសយដ្ឋាន https://; សូមបើក HolyArrs តាម https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "ឈប់ស្វែងរកបទដែលបានលុប"
+	"server.migrate.stop-looking-for-deleted-tracks": "ឈប់ស្វែងរកបទដែលបានលុប",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "ចាញ់ {release} លើពិធីការ (Usenet មិនត្រូវការ seeders ទេ)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} ទុកឲ្យច្បាប់ចម្លងមួយទៀត; ច្បាប់ចម្លង 4K នេះរង់ចាំ 2160p",
+	"server.downloads.the-release-was-turned-down-before": "ការចេញផ្សាយត្រូវបានបដិសេធមុនពេលផ្ញើ",
+	"server.updates.an-update-is-being-installed-try": "កំពុងដំឡើងបច្ចុប្បន្នភាព; ព្យាយាមម្ដងទៀតពេលវារួចរាល់",
+	"server.updates.only-the-owner-can-put-back": "មានតែម្ចាស់ប៉ុណ្ណោះអាចស្ដារទិន្នន័យពីមុនការធ្វើបច្ចុប្បន្នភាព",
+	"server.updates.the-backup-from-before-the-update": "ការបម្រុងទុកពីមុនការធ្វើបច្ចុប្បន្នភាពមិនទាន់រួចរាល់ទេ; ព្យាយាមម្ដងទៀតក្នុងពីរបីនាទី ឬមើលកំណត់ហេតុ",
+	"server.updates.the-older-version-cannot-read-the": "កំណែចាស់មិនអាចអានទិន្នន័យពីមុនការធ្វើបច្ចុប្បន្នភាពបានទេ ដូច្នេះគ្មានអ្វីត្រូវបានប្ដូរទេ; សូមមើលកំណត់ហេតុ"
 }

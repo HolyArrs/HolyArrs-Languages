@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Սեզոնի թղթապանակները սահմանվեցին {n} անվանման համար",
 	"library.report.seasonFolders.many": "Սեզոնի թղթապանակները սահմանվեցին {n} անվանման համար",
 	"library.report.seasonFolders.partOne": "Սեզոնի թղթապանակները սահմանվեցին {ok}՝ {total} անվանումից",
-	"library.report.seasonFolders.partMany": "Սեզոնի թղթապանակները սահմանվեցին {ok}՝ {total} անվանումից"
+	"library.report.seasonFolders.partMany": "Սեզոնի թղթապանակները սահմանվեցին {ok}՝ {total} անվանումից",
+	"library.missingSubs.typeMore": "Ցուցադրվում են առաջին {n}-ը։ Մուտքագրեք՝ մնացածը գտնելու համար։"
 }

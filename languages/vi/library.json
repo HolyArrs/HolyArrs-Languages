@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Đã đổi thư mục mùa cho {n} tựa",
 	"library.report.seasonFolders.many": "Đã đổi thư mục mùa cho {n} tựa",
 	"library.report.seasonFolders.partOne": "Đã đổi thư mục mùa cho {ok}/{total} tựa",
-	"library.report.seasonFolders.partMany": "Đã đổi thư mục mùa cho {ok}/{total} tựa"
+	"library.report.seasonFolders.partMany": "Đã đổi thư mục mùa cho {ok}/{total} tựa",
+	"library.missingSubs.typeMore": "Đang hiện {n} mục đầu tiên. Nhập để tìm phần còn lại."
 }

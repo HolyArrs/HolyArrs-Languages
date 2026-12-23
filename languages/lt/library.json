@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Sezonų aplankai pakeisti {n} kūriniui",
 	"library.report.seasonFolders.many": "Sezonų aplankai pakeisti {n} kūriniams",
 	"library.report.seasonFolders.partOne": "Sezonų aplankai pakeisti {ok} iš {total} kūrinio",
-	"library.report.seasonFolders.partMany": "Sezonų aplankai pakeisti {ok} iš {total} kūrinių"
+	"library.report.seasonFolders.partMany": "Sezonų aplankai pakeisti {ok} iš {total} kūrinių",
+	"library.missingSubs.typeMore": "Rodomi pirmieji {n}. Rašykite, kad rastumėte kitus."
 }

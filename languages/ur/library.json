@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "{n} ٹائٹل پر سیزن فولڈرز سیٹ",
 	"library.report.seasonFolders.many": "{n} ٹائٹلز پر سیزن فولڈرز سیٹ",
 	"library.report.seasonFolders.partOne": "{total} میں سے {ok} ٹائٹل پر سیزن فولڈرز سیٹ",
-	"library.report.seasonFolders.partMany": "{total} میں سے {ok} ٹائٹلز پر سیزن فولڈرز سیٹ"
+	"library.report.seasonFolders.partMany": "{total} میں سے {ok} ٹائٹلز پر سیزن فولڈرز سیٹ",
+	"library.missingSubs.typeMore": "پہلے {n} دکھائے جا رہے ہیں۔ باقی تلاش کرنے کے لیے ٹائپ کریں۔"
 }

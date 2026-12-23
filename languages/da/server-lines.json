@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "denne tidligere torrent er stadig på pause i qBittorrent. Genoptag den der og prøv igen, eller vælg en anden Udgivelse",
 	"server.downloads.the-decision-for-this-has-changed": "beslutningen for denne {noun} er ændret",
 	"server.accounts.the-callback-address-must-be-an": "callback-adressen skal være en https://-adresse; åbn HolyArrs over https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Stop med at lede efter slettede numre"
+	"server.migrate.stop-looking-for-deleted-tracks": "Stop med at lede efter slettede numre",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "tabte til {release} på protokol (Usenet kræver ingen seedere)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} overlades til den anden kopi; denne 4K-kopi venter på 2160p",
+	"server.downloads.the-release-was-turned-down-before": "Udgivelsen blev afvist, før den blev sendt",
+	"server.updates.an-update-is-being-installed-try": "en opdatering er ved at blive installeret. Prøv igen, når den er færdig",
+	"server.updates.only-the-owner-can-put-back": "kun ejeren kan gendanne dataene fra før opdateringen",
+	"server.updates.the-backup-from-before-the-update": "backuppen fra før opdateringen er ikke klar endnu. Prøv igen om et par minutter, eller se loggen",
+	"server.updates.the-older-version-cannot-read-the": "den ældre version kan ikke læse dataene fra før opdateringen, så intet blev ændret. Se loggen"
 }

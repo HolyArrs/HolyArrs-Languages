@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "በ{n} ርዕስ ላይ የምዕራፍ አቃፊዎች ተዘጋጅተዋል",
 	"library.report.seasonFolders.many": "በ{n} ርዕሶች ላይ የምዕራፍ አቃፊዎች ተዘጋጅተዋል",
 	"library.report.seasonFolders.partOne": "ከ{total} ርዕስ በ{ok} ላይ የምዕራፍ አቃፊዎች ተዘጋጅተዋል",
-	"library.report.seasonFolders.partMany": "ከ{total} ርዕሶች በ{ok} ላይ የምዕራፍ አቃፊዎች ተዘጋጅተዋል"
+	"library.report.seasonFolders.partMany": "ከ{total} ርዕሶች በ{ok} ላይ የምዕራፍ አቃፊዎች ተዘጋጅተዋል",
+	"library.missingSubs.typeMore": "የመጀመሪያዎቹ {n} ብቻ ይታያሉ። ቀሪዎቹን ለማግኘት ይተይቡ።"
 }

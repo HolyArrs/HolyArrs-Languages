@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "бұл бұрынғы торрент qBittorrent-те әлі де кідіртілген. Оны сол жерде жалғастырып, қайта көріңіз немесе басқа Шығарылым таңдаңыз",
 	"server.downloads.the-decision-for-this-has-changed": "осы {noun} туралы шешім өзгерді",
 	"server.accounts.the-callback-address-must-be-an": "кері шақыру мекенжайы https:// мекенжайы болуы керек; HolyArrs-ты https:// арқылы ашыңыз",
-	"server.migrate.stop-looking-for-deleted-tracks": "Жойылған тректерді іздеуді тоқтату"
+	"server.migrate.stop-looking-for-deleted-tracks": "Жойылған тректерді іздеуді тоқтату",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "протокол бойынша {release} релизінен ұтылды (Usenet үшін сидер керек емес)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} басқа көшірмеге қалдырылды; бұл 4K көшірме 2160p күтеді",
+	"server.downloads.the-release-was-turned-down-before": "релиз жіберілмей тұрып қабылданбады",
+	"server.updates.an-update-is-being-installed-try": "жаңарту орнатылып жатыр; аяқталғанда қайталап көріңіз",
+	"server.updates.only-the-owner-can-put-back": "жаңартуға дейінгі деректерді тек иесі қалпына келтіре алады",
+	"server.updates.the-backup-from-before-the-update": "жаңартуға дейінгі сақтық көшірме әлі дайын емес; бірнеше минуттан кейін қайта көріңіз немесе журналды қараңыз",
+	"server.updates.the-older-version-cannot-read-the": "ескі нұсқа жаңартуға дейінгі деректерді оқи алмайды, сондықтан ештеңе өзгертілмеді; журналды қараңыз"
 }

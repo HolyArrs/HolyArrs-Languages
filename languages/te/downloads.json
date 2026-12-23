@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "స్థలాన్ని తనిఖీ చేయడం సాధ్యం కాదు. సెట్టింగ్‌లు > డౌన్‌లోడ్ నిర్వహణలో ఫోల్డర్‌లను తనిఖీ చేయండి.",
 	"downloads.space.control": "HolyArrs ఈ బదిలీని పాజ్ చేయలేకపోయింది లేదా కొనసాగించలేకపోయింది. డౌన్‌లోడర్‌ను తనిఖీ చేయండి.",
 	"downloads.space.behind": "{name} కోసం వేచి ఉంది.",
-	"downloads.space.short": "మరో {size} కావాలి."
+	"downloads.space.short": "మరో {size} కావాలి.",
+	"downloads.filePoints.language": "ఎంపిక నియమాలు కోరే భాష లేదు"
 }

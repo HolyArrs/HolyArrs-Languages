@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Säsongsmappar ändrade för {n} titel",
 	"library.report.seasonFolders.many": "Säsongsmappar ändrade för {n} titlar",
 	"library.report.seasonFolders.partOne": "Säsongsmappar ändrade för {ok} av {total} titel",
-	"library.report.seasonFolders.partMany": "Säsongsmappar ändrade för {ok} av {total} titlar"
+	"library.report.seasonFolders.partMany": "Säsongsmappar ändrade för {ok} av {total} titlar",
+	"library.missingSubs.typeMore": "Visar de första {n}. Skriv för att hitta resten."
 }

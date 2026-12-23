@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Folda za misimu zimewekwa kwenye jina {n}",
 	"library.report.seasonFolders.many": "Folda za misimu zimewekwa kwenye majina {n}",
 	"library.report.seasonFolders.partOne": "Folda za misimu zimewekwa kwenye jina {ok} kati ya {total}",
-	"library.report.seasonFolders.partMany": "Folda za misimu zimewekwa kwenye majina {ok} kati ya {total}"
+	"library.report.seasonFolders.partMany": "Folda za misimu zimewekwa kwenye majina {ok} kati ya {total}",
+	"library.missingSubs.typeMore": "Inaonyesha majina {n} ya kwanza. Andika ili kupata mengine."
 }

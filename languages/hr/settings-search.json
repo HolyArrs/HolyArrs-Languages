@@ -59,5 +59,5 @@
 	"settings.search.tolerance": "Pjesme koje albumu smiju nedostajati",
 	"settings.search.toleranceHint": "0 traži svaku pjesmu; -1 preskače provjeru",
 	"settings.search.nameShowsAudio": "Preskoči Izdanja koja ne navode jezik zvuka",
-	"settings.search.nameShowsAudioHint": "Kad Verzija traži jezik zvuka, Izdanja označena samo kao MULTI ili DUAL, ili bez jezika, preskaču se prije preuzimanja. Isključeno: nazivi koji pokazuju jezik i dalje idu prvi, a datoteka odlučuje pri uvozu."
+	"settings.search.nameShowsAudioHint": "Kad Verzija ili njezina Pravila kvalitete traže jezik zvuka, Izdanja označena samo kao MULTI ili DUAL, ili bez jezika, preskaču se prije preuzimanja. Pravila kojima odgovara izvorni jezik i dalje ih prihvaćaju. Isključeno: nazivi koji pokazuju jezik i dalje idu prvi, a datoteka odlučuje pri uvozu."
 }

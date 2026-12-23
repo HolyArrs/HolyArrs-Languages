@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "{n} టైటిల్‌పై సీజన్ ఫోల్డర్‌లు మారాయి",
 	"library.report.seasonFolders.many": "{n} టైటిల్స్‌పై సీజన్ ఫోల్డర్‌లు మారాయి",
 	"library.report.seasonFolders.partOne": "{total}లో {ok} టైటిల్‌పై సీజన్ ఫోల్డర్‌లు మారాయి",
-	"library.report.seasonFolders.partMany": "{total}లో {ok} టైటిల్స్‌పై సీజన్ ఫోల్డర్‌లు మారాయి"
+	"library.report.seasonFolders.partMany": "{total}లో {ok} టైటిల్స్‌పై సీజన్ ఫోల్డర్‌లు మారాయి",
+	"library.missingSubs.typeMore": "మొదటి {n} చూపిస్తోంది. మిగతావి కనుగొనడానికి టైప్ చేయండి."
 }

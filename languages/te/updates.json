@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} తన డేటా కొత్తదని చూసి, బదులుగా ఒక పేజీ చూపిస్తుంది. అక్కడ, <code>docker logs <container></code> నుండి ఒకసారి వాడే కోడ్ టైప్ చేసి <b>అప్‌డేట్ ముందు డేటాను తిరిగి పెట్టండి</b> నొక్కండి. తర్వాత HolyArrs ఆ డేటాతో మొదలవుతుంది.",
 	"updates.goBack.title": "{version}కు తిరిగి వెళ్లండి",
 	"updates.newSince": "మీదాని తర్వాత కొత్తవి",
-	"updates.privacy": "ప్రతి తనిఖీలో HolyArrs కొత్త రిలీజ్ కోసం api.github.comను అడుగుతుంది, User-Agent: HolyArrs/{version} హెడర్ మాత్రమే పంపుతుంది. ఖాతా లేదు, మీ మీడియా జాబితా లేదు, మరే డేటా లేదు.",
+	"updates.privacy": "ప్రతి తనిఖీలో HolyArrs కొత్త వెర్షన్ కోసం updates.holyarrs.comను అడుగుతుంది, అది సమాధానం ఇవ్వకపోతే api.github.comను అడుగుతుంది. మీ సొంత రిలీజ్ ఫీడ్ ఉంటే బదులుగా ఆ చిరునామాను అడుగుతుంది, యాప్‌లో అప్‌డేట్‌లు ఇన్‌స్టాల్ చేయడానికి మాత్రమే updates.holyarrs.comను వాడుతుంది. User-Agent: HolyArrs/{version} హెడర్ మాత్రమే పంపుతుంది. ఖాతా లేదు, మీ మీడియా జాబితా లేదు, మరే డేటా లేదు.",
 	"updates.reader.none": "ఇంకా సరైన లుకప్ లేదు",
 	"updates.releases.fewer": "తక్కువ చూపించు",
 	"updates.releases.loading": "రిలీజ్‌లు లోడ్ అవుతున్నాయి…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "యాప్ అప్‌డేట్ తనిఖీలు",
 	"updates.outside.on": "ఆన్",
 	"updates.outside.off": "ఆఫ్",
-	"updates.outside.offline": "ఆఫ్: ఆఫ్‌లైన్ మోడ్"
+	"updates.outside.offline": "ఆఫ్: ఆఫ్‌లైన్ మోడ్",
+	"updates.inApp.goBackData": "{version}కు తిరిగి వెళ్లాలా? అప్‌డేట్‌కు కాస్త ముందు ({when}) ఉన్న మీ డేటాతో HolyArrs రీస్టార్ట్ అవుతుంది. అప్పటి నుండి చేసిన మార్పులు పోతాయి.",
+	"updates.inApp.goingBack": "అప్‌డేట్‌కు ముందు ఉన్న మీ డేటాను పునరుద్ధరిస్తోంది…",
+	"updates.inApp.goBackStopped": "తిరిగి వెళ్లలేకపోయాం: {message}"
 }

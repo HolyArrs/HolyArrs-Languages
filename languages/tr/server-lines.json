@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "bu önceki torrent qBittorrent'te hâlâ duraklatılmış durumda. Orada devam ettirip tekrar deneyin ya da başka bir sürüm seçin",
 	"server.downloads.the-decision-for-this-has-changed": "bu {noun} için karar değişti",
 	"server.accounts.the-callback-address-must-be-an": "geri çağrı adresi bir https:// adresi olmalı; HolyArrs'ı https:// üzerinden açın",
-	"server.migrate.stop-looking-for-deleted-tracks": "Silinen parçaları artık arama"
+	"server.migrate.stop-looking-for-deleted-tracks": "Silinen parçaları artık arama",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "protokol bakımından {release} karşısında kaybetti (Usenet için seeder gerekmez)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} diğer kopyaya bırakıldı; bu 4K kopya 2160p bekliyor",
+	"server.downloads.the-release-was-turned-down-before": "sürüm adayı gönderilmeden önce reddedildi",
+	"server.updates.an-update-is-being-installed-try": "bir güncelleme yükleniyor; bitince tekrar dene",
+	"server.updates.only-the-owner-can-put-back": "güncellemeden önceki verileri yalnızca sahip geri yükleyebilir",
+	"server.updates.the-backup-from-before-the-update": "güncellemeden önceki yedek henüz hazır değil; birkaç dakika sonra tekrar dene ya da günlüğe bak",
+	"server.updates.the-older-version-cannot-read-the": "eski sürüm, güncellemeden önceki verileri okuyamıyor, bu yüzden hiçbir şey değişmedi; günlüğe bak"
 }

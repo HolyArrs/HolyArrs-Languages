@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "Nakikita ng {version} na mas bago ang data nito at pahina ang ipapakita. Doon, i-type ang isang beses na code mula sa <code>docker logs <container></code> at pindutin ang <b>Ibalik ang data mula bago ang update</b>. Magsisimula na ang HolyArrs sa data na iyon.",
 	"updates.goBack.title": "Bumalik sa {version}",
 	"updates.newSince": "Bago mula sa sa iyo",
-	"updates.privacy": "Sa bawat pagsusuri, nagtatanong ang HolyArrs sa api.github.com ng pinakabagong release, at ang header na User-Agent: HolyArrs/{version} lang ang ipinapadala. Walang account, walang listahan ng media mo, walang ibang data.",
+	"updates.privacy": "Sa bawat pagsusuri, nagtatanong ang HolyArrs sa updates.holyarrs.com ng pinakabagong bersyon, o sa api.github.com kung hindi iyon sumagot. Kung may sarili kang Release feed, sa address na iyon ito nagtatanong, at sa updates.holyarrs.com lang para mag-install ng mga update sa app. Ang header na User-Agent: HolyArrs/{version} lang ang ipinapadala. Walang account, walang listahan ng media mo, walang ibang data.",
 	"updates.reader.none": "Wala pang magandang lookup",
 	"updates.releases.fewer": "Ipakita nang mas kaunti",
 	"updates.releases.loading": "Nilo-load ang mga release…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Pag-check ng update ng app",
 	"updates.outside.on": "On",
 	"updates.outside.off": "Naka-off",
-	"updates.outside.offline": "Naka-off: offline mode"
+	"updates.outside.offline": "Naka-off: offline mode",
+	"updates.inApp.goBackData": "Bumalik sa {version}? Magre-restart ang HolyArrs gamit ang data mo bago mismo ang update ({when}). Mawawala ang mga pagbabago mula noon.",
+	"updates.inApp.goingBack": "Ibinabalik ang data mo mula bago ang update…",
+	"updates.inApp.goBackStopped": "Hindi nakabalik: {message}"
 }

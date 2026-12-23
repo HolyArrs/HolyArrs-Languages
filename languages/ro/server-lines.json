@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "acest torrent anterior este încă pus pe pauză în qBittorrent. Reia-l acolo și încearcă din nou sau alege altă Lansare",
 	"server.downloads.the-decision-for-this-has-changed": "decizia pentru acest {noun} s-a schimbat",
 	"server.accounts.the-callback-address-must-be-an": "adresa de callback trebuie să fie o adresă https://; deschide HolyArrs prin https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Nu mai căuta piesele șterse"
+	"server.migrate.stop-looking-for-deleted-tracks": "Nu mai căuta piesele șterse",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "a pierdut în fața {release} la protocol (Usenet nu are nevoie de seederi)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} rămâne pentru cealaltă copie; această copie 4K așteaptă 2160p",
+	"server.downloads.the-release-was-turned-down-before": "Lansarea a fost respinsă înainte de a fi trimisă",
+	"server.updates.an-update-is-being-installed-try": "se instalează o actualizare; încearcă din nou când se termină",
+	"server.updates.only-the-owner-can-put-back": "doar proprietarul poate restaura datele de dinainte de actualizare",
+	"server.updates.the-backup-from-before-the-update": "copia de rezervă de dinainte de actualizare nu este gata încă; încearcă din nou în câteva minute sau vezi jurnalul",
+	"server.updates.the-older-version-cannot-read-the": "versiunea mai veche nu poate citi datele de dinainte de actualizare, deci nu s-a schimbat nimic; vezi jurnalul"
 }

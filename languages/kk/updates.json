@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} деректердің жаңарақ екенін көріп, оның орнына бет көрсетеді. Онда <code>docker logs <container></code> ішіндегі бір реттік кодты жазып, <b>Жаңартуға дейінгі деректерді қайтару</b> батырмасын басыңыз. Содан кейін HolyArrs сол деректермен іске қосылады.",
 	"updates.goBack.title": "{version} нұсқасына қайту",
 	"updates.newSince": "Сіздікінен кейінгі жаңалықтар",
-	"updates.privacy": "Әр тексерісте HolyArrs api.github.com сайтынан ең жаңа релизді сұрайды және тек User-Agent: HolyArrs/{version} тақырыбын жібереді. Тіркелгі жоқ, медиа тізіміңіз жоқ, басқа деректер жоқ.",
+	"updates.privacy": "Әр тексерісте HolyArrs ең жаңа нұсқаны updates.holyarrs.com сайтынан, ол жауап бермесе, api.github.com сайтынан сұрайды. Өз Релиз арнаңыз болса, олардың орнына сол мекенжайдан сұрайды, ал updates.holyarrs.com сайтына тек қолданбадағы жаңартуларды орнату үшін жүгінеді. Тек User-Agent: HolyArrs/{version} тақырыбын жібереді. Тіркелгі жоқ, медиа тізіміңіз жоқ, басқа деректер жоқ.",
 	"updates.reader.none": "Әзірге жақсы іздеу жоқ",
 	"updates.releases.fewer": "Азырақ көрсету",
 	"updates.releases.loading": "Релиздер жүктелуде…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Қолданба жаңартуларын тексеру",
 	"updates.outside.on": "Қосулы",
 	"updates.outside.off": "Өшірулі",
-	"updates.outside.offline": "Өшірулі: желіден тыс режим"
+	"updates.outside.offline": "Өшірулі: желіден тыс режим",
+	"updates.inApp.goBackData": "{version} нұсқасына қайту керек пе? HolyArrs жаңартудың дәл алдындағы ({when}) деректеріңізбен қайта іске қосылады. Содан бергі өзгерістер жоғалады.",
+	"updates.inApp.goingBack": "Жаңартуға дейінгі деректеріңіз қалпына келтірілуде…",
+	"updates.inApp.goBackStopped": "Қайту мүмкін болмады: {message}"
 }

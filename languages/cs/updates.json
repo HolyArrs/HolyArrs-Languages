@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} zjistí, že jeho data jsou novější, a místo aplikace zobrazí stránku. Tam zadejte jednorázový kód z <code>docker logs <container></code> a stiskněte <b>Vrátit data z doby před aktualizací</b>. HolyArrs pak naběhne s těmito daty.",
 	"updates.goBack.title": "Vrátit se na {version}",
 	"updates.newSince": "Novinky oproti vaší verzi",
-	"updates.privacy": "Při každé kontrole se HolyArrs zeptá api.github.com na nejnovější vydání a pošle jen hlavičku User-Agent: HolyArrs/{version}. Žádný účet, žádný seznam vašich médií, žádná další data.",
+	"updates.privacy": "Při každé kontrole se HolyArrs zeptá updates.holyarrs.com na nejnovější verzi, nebo api.github.com, pokud první adresa neodpoví. S vlastním Kanálem vydání se ptá na jeho adrese a updates.holyarrs.com použije jen k instalaci aktualizací v aplikaci. Posílá jen hlavičku User-Agent: HolyArrs/{version}. Žádný účet, žádný seznam vašich médií, žádná další data.",
 	"updates.reader.none": "Zatím žádné dobré vyhledání",
 	"updates.releases.fewer": "Zobrazit méně",
 	"updates.releases.loading": "Načítají se vydání…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Kontroly aktualizací aplikace",
 	"updates.outside.on": "Zapnuto",
 	"updates.outside.off": "Vypnuto",
-	"updates.outside.offline": "Vypnuto: režim offline"
+	"updates.outside.offline": "Vypnuto: režim offline",
+	"updates.inApp.goBackData": "Vrátit se na {version}? HolyArrs se restartuje s vašimi daty těsně před aktualizací ({when}). Pozdější změny se ztratí.",
+	"updates.inApp.goingBack": "Vracím vaše data z doby před aktualizací…",
+	"updates.inApp.goBackStopped": "Návrat se nezdařil: {message}"
 }

@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} தரவு தன்னைவிடப் புதியது எனக் கண்டு, அதற்குப் பதில் ஒரு பக்கத்தைக் காட்டும். அங்கே <code>docker logs <container></code> இல் உள்ள ஒருமுறைக் குறியீட்டைத் தட்டச்சிட்டு <b>புதுப்பிப்புக்கு முந்தைய தரவை மீட்டமை</b> என்பதை அழுத்துங்கள். பிறகு HolyArrs அந்தத் தரவுடன் தொடங்கும்.",
 	"updates.goBack.title": "{version} க்குத் திரும்பு",
 	"updates.newSince": "உங்களுடையதற்குப் பிறகு புதியவை",
-	"updates.privacy": "ஒவ்வொரு சோதனையிலும் HolyArrs, User-Agent: HolyArrs/{version} தலைப்பை மட்டும் அனுப்பி, புதிய வெளியீட்டுக்காக api.github.com ஐக் கேட்கும். கணக்கு இல்லை, உங்கள் ஊடகப் பட்டியல் இல்லை, வேறு தரவு இல்லை.",
+	"updates.privacy": "ஒவ்வொரு சோதனையிலும் HolyArrs புதிய பதிப்புக்காக updates.holyarrs.com ஐக் கேட்கும், அது பதிலளிக்காவிட்டால் api.github.com ஐக் கேட்கும். உங்கள் சொந்த வெளியீட்டு ஊட்டம் இருந்தால் அதற்குப் பதிலாக அந்த முகவரியைக் கேட்கும், ஆப்பில் அப்டேட்களை நிறுவ மட்டும் updates.holyarrs.com ஐப் பயன்படுத்தும். User-Agent: HolyArrs/{version} தலைப்பை மட்டுமே அனுப்பும். கணக்கு இல்லை, உங்கள் ஊடகப் பட்டியல் இல்லை, வேறு தரவு இல்லை.",
 	"updates.reader.none": "நல்ல தேடல் இன்னும் இல்லை",
 	"updates.releases.fewer": "குறைவாகக் காட்டு",
 	"updates.releases.loading": "வெளியீடுகளை ஏற்றுகிறது…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "ஆப் அப்டேட் சரிபார்ப்பு",
 	"updates.outside.on": "இயக்கம்",
 	"updates.outside.off": "அணை",
-	"updates.outside.offline": "அணை: ஆஃப்லைன் பயன்முறை"
+	"updates.outside.offline": "அணை: ஆஃப்லைன் பயன்முறை",
+	"updates.inApp.goBackData": "{version} க்குத் திரும்பவா? அப்டேட்டுக்குச் சற்று முன்பிருந்த ({when}) உங்கள் தரவுடன் HolyArrs மறுதொடங்கும். அதற்குப் பிறகான மாற்றங்கள் இழக்கப்படும்.",
+	"updates.inApp.goingBack": "அப்டேட்டுக்கு முந்தைய உங்கள் தரவு மீட்கப்படுகிறது…",
+	"updates.inApp.goBackStopped": "திரும்ப முடியவில்லை: {message}"
 }

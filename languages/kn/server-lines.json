@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "ಈ ಹಿಂದಿನ ಟೊರೆಂಟ್ qBittorrent ನಲ್ಲಿ ಇನ್ನೂ ವಿರಾಮದಲ್ಲಿದೆ. ಅಲ್ಲಿ ಅದನ್ನು ಮುಂದುವರಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ, ಅಥವಾ ಬೇರೆ ರಿಲೀಸ್ ಆರಿಸಿ",
 	"server.downloads.the-decision-for-this-has-changed": "ಈ {noun} ಗೆ ತೆಗೆದುಕೊಂಡ ನಿರ್ಧಾರ ಬದಲಾಗಿದೆ",
 	"server.accounts.the-callback-address-must-be-an": "ಕಾಲ್‌ಬ್ಯಾಕ್ ವಿಳಾಸ https:// ವಿಳಾಸವಾಗಿರಬೇಕು; HolyArrs ಅನ್ನು https:// ಮೂಲಕ ತೆರೆಯಿರಿ",
-	"server.migrate.stop-looking-for-deleted-tracks": "ಅಳಿಸಿದ ಟ್ರ್ಯಾಕ್‌ಗಳನ್ನು ಹುಡುಕುವುದು ನಿಲ್ಲಿಸಿ"
+	"server.migrate.stop-looking-for-deleted-tracks": "ಅಳಿಸಿದ ಟ್ರ್ಯಾಕ್‌ಗಳನ್ನು ಹುಡುಕುವುದು ನಿಲ್ಲಿಸಿ",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "ಪ್ರೊಟೊಕಾಲ್‌ನಲ್ಲಿ {release} ಎದುರು ಸೋತಿದೆ (Usenet ಗೆ ಸೀಡರ್‌ಗಳು ಬೇಕಿಲ್ಲ)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} ಅನ್ನು ಇನ್ನೊಂದು ಪ್ರತಿಗೆ ಬಿಡಲಾಗಿದೆ; ಈ 4K ಪ್ರತಿ 2160p ಗಾಗಿ ಕಾಯುತ್ತದೆ",
+	"server.downloads.the-release-was-turned-down-before": "ಕಳುಹಿಸುವ ಮೊದಲೇ ರಿಲೀಸ್ ತಿರಸ್ಕರಿಸಲಾಗಿದೆ",
+	"server.updates.an-update-is-being-installed-try": "ಅಪ್‌ಡೇಟ್ ಇನ್‌ಸ್ಟಾಲ್ ಆಗುತ್ತಿದೆ; ಅದು ಮುಗಿದ ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+	"server.updates.only-the-owner-can-put-back": "ಅಪ್‌ಡೇಟ್‌ಗೆ ಮೊದಲಿನ ಡೇಟಾವನ್ನು ಮಾಲೀಕರು ಮಾತ್ರ ಮರುಸ್ಥಾಪಿಸಬಹುದು",
+	"server.updates.the-backup-from-before-the-update": "ಅಪ್‌ಡೇಟ್‌ಗೆ ಮೊದಲಿನ ಬ್ಯಾಕಪ್ ಇನ್ನೂ ಸಿದ್ಧವಾಗಿಲ್ಲ; ಕೆಲವು ನಿಮಿಷಗಳಲ್ಲಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ, ಅಥವಾ ಲಾಗ್ ನೋಡಿ",
+	"server.updates.the-older-version-cannot-read-the": "ಅಪ್‌ಡೇಟ್‌ಗೆ ಮೊದಲಿನ ಡೇಟಾವನ್ನು ಹಳೆಯ ಆವೃತ್ತಿ ಓದಲಾಗದು, ಆದ್ದರಿಂದ ಏನೂ ಬದಲಾಗಲಿಲ್ಲ; ಲಾಗ್ ನೋಡಿ"
 }

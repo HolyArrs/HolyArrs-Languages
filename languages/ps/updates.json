@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} ویني چې معلومات یې نوي دي او پر ځای یې یوه پاڼه ښيي. هلته له <code>docker logs <container></code> څخه یو ځلي کوډ ولیکئ او <b>له تازه کېدو مخکې معلومات بېرته راوړئ</b> کېکاږئ. بیا HolyArrs په هغو معلوماتو پیلېږي.",
 	"updates.goBack.title": "{version} ته بېرته لاړ شئ",
 	"updates.newSince": "ستاسو له نسخې وروسته نوي",
-	"updates.privacy": "په هره کتنه کې HolyArrs له api.github.com څخه نوې خپرونه غواړي، یوازې د User-Agent: HolyArrs/{version} سرلیک لېږي. نه حساب، نه ستاسو د رسنیو لیست، نه نور معلومات.",
+	"updates.privacy": "په هره کتنه کې HolyArrs له updates.holyarrs.com څخه د تر ټولو نوې نسخې پوښتنه کوي، یا که هغه ځواب ورنه کړي، له api.github.com څخه. که خپل د خپرونو فیډ مو ټاکلی وي، د دوی پر ځای له هماغه پتې پوښتنه کوي، او updates.holyarrs.com یوازې په اپ کې د تازه کېدو د نصبولو لپاره کاروي. یوازې د User-Agent: HolyArrs/{version} سرلیک لېږي. نه حساب، نه ستاسو د رسنیو لیست، نه نور معلومات.",
 	"updates.reader.none": "تر اوسه ښه لټون نشته",
 	"updates.releases.fewer": "لږ وښایاست",
 	"updates.releases.loading": "خپرونې پورته کېږي…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "د اپ د تازه کېدو کتنه",
 	"updates.outside.on": "فعال",
 	"updates.outside.off": "بند",
-	"updates.outside.offline": "بند: آفلاین حالت"
+	"updates.outside.offline": "بند: آفلاین حالت",
+	"updates.inApp.goBackData": "{version} ته بېرته لاړ شئ؟ HolyArrs له تازه کېدو سمدستي مخکې ({when}) ستاسو له معلوماتو سره بیا پیلېږي. له هغه وخت راهیسې بدلونونه له منځه ځي.",
+	"updates.inApp.goingBack": "له تازه کېدو مخکې ستاسو معلومات بېرته راوړل کېږي…",
+	"updates.inApp.goBackStopped": "بېرته نه شو تلای: {message}"
 }

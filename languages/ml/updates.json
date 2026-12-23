@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} അതിന്റെ ഡാറ്റ പുതിയതാണെന്ന് കണ്ട് പകരം ഒരു പേജ് കാണിക്കും. അവിടെ <code>docker logs <container></code>-ൽ നിന്നുള്ള ഒറ്റത്തവണ കോഡ് ടൈപ്പ് ചെയ്ത് <b>അപ്‌ഡേറ്റിന് മുമ്പുള്ള ഡാറ്റ തിരികെ വെക്കുക</b> അമർത്തുക. തുടർന്ന് HolyArrs ആ ഡാറ്റയിൽ തുടങ്ങും.",
 	"updates.goBack.title": "{version}-ലേക്ക് തിരികെ പോകുക",
 	"updates.newSince": "നിങ്ങളുടേതിന് ശേഷം പുതിയത്",
-	"updates.privacy": "ഓരോ പരിശോധനയിലും HolyArrs ഏറ്റവും പുതിയ റിലീസിനായി api.github.com-നോട് ചോദിക്കും, User-Agent: HolyArrs/{version} എന്ന ഹെഡർ മാത്രം അയച്ച്. അക്കൗണ്ടില്ല, നിങ്ങളുടെ മീഡിയയുടെ ലിസ്റ്റില്ല, മറ്റ് ഡാറ്റയില്ല.",
+	"updates.privacy": "ഓരോ പരിശോധനയിലും HolyArrs ഏറ്റവും പുതിയ പതിപ്പിനായി updates.holyarrs.com-നോട് ചോദിക്കും, അത് മറുപടി നൽകിയില്ലെങ്കിൽ api.github.com-നോടും. നിങ്ങളുടെ സ്വന്തം റിലീസ് ഫീഡ് ഉണ്ടെങ്കിൽ പകരം ആ വിലാസത്തോട് ചോദിക്കും, ആപ്പിനുള്ളിൽ അപ്‌ഡേറ്റുകൾ ഇൻസ്റ്റാൾ ചെയ്യാൻ മാത്രം updates.holyarrs.com ഉപയോഗിക്കും. User-Agent: HolyArrs/{version} എന്ന ഹെഡർ മാത്രമേ അയയ്ക്കൂ. അക്കൗണ്ടില്ല, നിങ്ങളുടെ മീഡിയയുടെ ലിസ്റ്റില്ല, മറ്റ് ഡാറ്റയില്ല.",
 	"updates.reader.none": "ഇതുവരെ നല്ല ലുക്കപ്പില്ല",
 	"updates.releases.fewer": "കുറച്ച് കാണിക്കുക",
 	"updates.releases.loading": "റിലീസുകൾ ലോഡ് ചെയ്യുന്നു…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "ആപ്പ് അപ്‌ഡേറ്റ് പരിശോധന",
 	"updates.outside.on": "ഓൺ",
 	"updates.outside.off": "ഓഫ്",
-	"updates.outside.offline": "ഓഫ്: ഓഫ്‌ലൈൻ മോഡ്"
+	"updates.outside.offline": "ഓഫ്: ഓഫ്‌ലൈൻ മോഡ്",
+	"updates.inApp.goBackData": "{version}-ലേക്ക് തിരികെ പോകണോ? അപ്‌ഡേറ്റിന് തൊട്ടുമുമ്പുള്ള ({when}) നിങ്ങളുടെ ഡാറ്റയുമായി HolyArrs റീസ്റ്റാർട്ട് ആകും. അതിനുശേഷമുള്ള മാറ്റങ്ങൾ നഷ്ടപ്പെടും.",
+	"updates.inApp.goingBack": "അപ്‌ഡേറ്റിന് മുമ്പുള്ള നിങ്ങളുടെ ഡാറ്റ പുനഃസ്ഥാപിക്കുന്നു…",
+	"updates.inApp.goBackStopped": "തിരികെ പോകാനായില്ല: {message}"
 }

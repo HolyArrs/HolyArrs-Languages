@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "জায়গা যাচাই করা যাচ্ছে না। সেটিংস > ডাউনলোড ব্যবস্থাপনায় ফোল্ডারগুলো দেখুন।",
 	"downloads.space.control": "HolyArrs এই ট্রান্সফার থামাতে বা আবার চালু করতে পারেনি। ডাউনলোডার দেখুন।",
 	"downloads.space.behind": "{name}-এর জন্য অপেক্ষা করছে।",
-	"downloads.space.short": "আরও {size} দরকার।"
+	"downloads.space.short": "আরও {size} দরকার।",
+	"downloads.filePoints.language": "বাছাইয়ের নিয়মে চাওয়া ভাষা নেই"
 }

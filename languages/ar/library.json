@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "غُيّرت مجلدات المواسم على {n} عنوان",
 	"library.report.seasonFolders.many": "غُيّرت مجلدات المواسم على {n} عناوين",
 	"library.report.seasonFolders.partOne": "غُيّرت مجلدات المواسم على {ok} من {total} عنوان",
-	"library.report.seasonFolders.partMany": "غُيّرت مجلدات المواسم على {ok} من {total} عناوين"
+	"library.report.seasonFolders.partMany": "غُيّرت مجلدات المواسم على {ok} من {total} عناوين",
+	"library.missingSubs.typeMore": "تُعرض أول {n} فقط. اكتب للعثور على الباقي."
 }

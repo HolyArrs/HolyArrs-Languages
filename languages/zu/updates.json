@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "I-{version} ibona ukuthi idatha yayo intsha kakhulu bese ibonisa ikhasi esikhundleni. Lapho, bhala ikhodi yesikhashana evela ku-<code>docker logs <container></code> bese ucindezela <b>Buyisela idatha yangaphambi kwesibuyekezo</b>. I-HolyArrs ibe isiqala ngaleyo datha.",
 	"updates.goBack.title": "Buyela ku-{version}",
 	"updates.newSince": "Okusha kusukela kweyakho",
-	"updates.privacy": "Kuko konke ukuhlola i-HolyArrs ibuza i-api.github.com ukukhishwa okusha kakhulu, ithumela kuphela i-header User-Agent: HolyArrs/{version}. Ayikho i-akhawunti, alukho uhlu lwemidiya yakho, ayikho enye idatha.",
+	"updates.privacy": "Kuko konke ukuhlola i-HolyArrs ibuza i-updates.holyarrs.com inguqulo entsha kakhulu, noma i-api.github.com uma leyo ingaphenduli. Uma usebenzisa Okuphakelayo kokukhishwa kwakho, ibuza lelo kheli esikhundleni salokho, bese isebenzisa i-updates.holyarrs.com kuphela ukufaka izibuyekezo ku-app. Ithumela kuphela i-header User-Agent: HolyArrs/{version}. Ayikho i-akhawunti, alukho uhlu lwemidiya yakho, ayikho enye idatha.",
 	"updates.reader.none": "Akukabikho ukusesha okuhle",
 	"updates.releases.fewer": "Bonisa okumbalwa",
 	"updates.releases.loading": "Kulayishwa ukukhishwa…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Ukuhlola izibuyekezo ze-app",
 	"updates.outside.on": "Kuvuliwe",
 	"updates.outside.off": "Kucishiwe",
-	"updates.outside.offline": "Kucishiwe: imodi yangaphandle kwe-inthanethi"
+	"updates.outside.offline": "Kucishiwe: imodi yangaphandle kwe-inthanethi",
+	"updates.inApp.goBackData": "Buyela ku-{version}? I-HolyArrs izoqala kabusha ngedatha yakho yangaphambi nje kwesibuyekezo ({when}). Izinguquko kusukela ngaleso sikhathi zizolahleka.",
+	"updates.inApp.goingBack": "Kubuyiselwa idatha yakho yangaphambi kwesibuyekezo…",
+	"updates.inApp.goBackStopped": "Ayikwazanga ukubuyela emuva: {message}"
 }

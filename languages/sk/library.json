@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Priečinky sérií zmenené pre {n} titul",
 	"library.report.seasonFolders.many": "Priečinky sérií zmenené pre {n} titulov",
 	"library.report.seasonFolders.partOne": "Priečinky sérií zmenené pre {ok} z {total} titulu",
-	"library.report.seasonFolders.partMany": "Priečinky sérií zmenené pre {ok} z {total} titulov"
+	"library.report.seasonFolders.partMany": "Priečinky sérií zmenené pre {ok} z {total} titulov",
+	"library.missingSubs.typeMore": "Zobrazuje sa prvých {n}. Ostatné nájdete písaním."
 }

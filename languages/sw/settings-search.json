@@ -59,5 +59,5 @@
 	"settings.search.tolerance": "Nyimbo ambazo Toleo la albamu linaweza kukosa",
 	"settings.search.toleranceHint": "0 inahitaji kila wimbo; -1 huruka ukaguzi",
 	"settings.search.nameShowsAudio": "Ruka matoleo yasiyotaja lugha ya sauti",
-	"settings.search.nameShowsAudioHint": "Toleo likihitaji lugha ya sauti, matoleo yenye jina la MULTI au DUAL pekee, au bila lugha, huruka kabla ya kupakua. Imezimwa: majina yanayoonyesha lugha bado huja kwanza, na faili huamua wakati wa kuingiza."
+	"settings.search.nameShowsAudioHint": "Toleo au Sheria zake za ubora zinapohitaji lugha ya sauti, matoleo yenye jina la MULTI au DUAL pekee, au bila lugha, hurukwa kabla ya kupakua. Sheria zinazokubali lugha asili bado huyachukua. Imezimwa: majina yanayoonyesha lugha bado huja kwanza, na faili huamua wakati wa kuingiza."
 }

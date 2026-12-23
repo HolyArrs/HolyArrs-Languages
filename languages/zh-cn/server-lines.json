@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "这个之前的种子仍在 qBittorrent 中处于暂停状态。请在那里恢复后重试，或选择其他资源",
 	"server.downloads.the-decision-for-this-has-changed": "这个{noun}的决定已发生变化",
 	"server.accounts.the-callback-address-must-be-an": "回调地址必须是 https:// 地址；请通过 https:// 打开 HolyArrs",
-	"server.migrate.stop-looking-for-deleted-tracks": "不再寻找已删除的曲目"
+	"server.migrate.stop-looking-for-deleted-tracks": "不再寻找已删除的曲目",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "在协议上输给 {release}（Usenet 不需要做种）",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} 留给另一个副本；这个 4K 副本等待 2160p",
+	"server.downloads.the-release-was-turned-down-before": "该资源在发送之前已被排除",
+	"server.updates.an-update-is-being-installed-try": "正在安装更新；完成后再试",
+	"server.updates.only-the-owner-can-put-back": "只有所有者可以恢复更新前的数据",
+	"server.updates.the-backup-from-before-the-update": "更新前的备份还没准备好；请几分钟后再试，或查看日志",
+	"server.updates.the-older-version-cannot-read-the": "旧版本无法读取更新前的数据，因此没有做任何更改；请查看日志"
 }

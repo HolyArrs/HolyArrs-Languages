@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} melihat datanya lebih baru dan menampilkan sebuah halaman. Di sana, ketik kode sekali pakai dari <code>docker logs <container></code> lalu tekan <b>Kembalikan data sebelum pembaruan</b>. HolyArrs lalu berjalan dengan data itu.",
 	"updates.goBack.title": "Kembali ke {version}",
 	"updates.newSince": "Baru sejak versimu",
-	"updates.privacy": "Setiap pemeriksaan, HolyArrs bertanya ke api.github.com tentang rilis terbaru, hanya mengirim header User-Agent: HolyArrs/{version}. Tanpa akun, tanpa daftar media kamu, tanpa data lain.",
+	"updates.privacy": "Setiap pemeriksaan, HolyArrs bertanya ke updates.holyarrs.com tentang versi terbaru, atau ke api.github.com jika tidak ada jawaban. Jika kamu memakai Feed rilis sendiri, HolyArrs bertanya ke alamat itu, dan ke updates.holyarrs.com hanya untuk memasang pembaruan di aplikasi. Yang dikirim hanya header User-Agent: HolyArrs/{version}. Tanpa akun, tanpa daftar media kamu, tanpa data lain.",
 	"updates.reader.none": "Belum ada pencarian yang berhasil",
 	"updates.releases.fewer": "Tampilkan lebih sedikit",
 	"updates.releases.loading": "Memuat rilis…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Pemeriksaan pembaruan aplikasi",
 	"updates.outside.on": "Aktif",
 	"updates.outside.off": "Mati",
-	"updates.outside.offline": "Mati: mode offline"
+	"updates.outside.offline": "Mati: mode offline",
+	"updates.inApp.goBackData": "Kembali ke {version}? HolyArrs dimulai ulang dengan data Anda dari sesaat sebelum pembaruan ({when}). Perubahan sejak saat itu hilang.",
+	"updates.inApp.goingBack": "Mengembalikan data Anda dari sebelum pembaruan…",
+	"updates.inApp.goBackStopped": "Tidak bisa kembali: {message}"
 }

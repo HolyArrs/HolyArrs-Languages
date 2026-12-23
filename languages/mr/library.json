@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "{n} शीर्षकावर सीझन फोल्डर्स सेट केले",
 	"library.report.seasonFolders.many": "{n} शीर्षकांवर सीझन फोल्डर्स सेट केले",
 	"library.report.seasonFolders.partOne": "{total} पैकी {ok} शीर्षकावर सीझन फोल्डर्स सेट केले",
-	"library.report.seasonFolders.partMany": "{total} पैकी {ok} शीर्षकांवर सीझन फोल्डर्स सेट केले"
+	"library.report.seasonFolders.partMany": "{total} पैकी {ok} शीर्षकांवर सीझन फोल्डर्स सेट केले",
+	"library.missingSubs.typeMore": "पहिले {n} दाखवत आहे. बाकीचे शोधण्यासाठी टाइप करा."
 }

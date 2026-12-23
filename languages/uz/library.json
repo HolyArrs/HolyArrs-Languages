@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "{n} ta nomga mavsum jildlari o‘rnatildi",
 	"library.report.seasonFolders.many": "{n} ta nomga mavsum jildlari o‘rnatildi",
 	"library.report.seasonFolders.partOne": "{total} ta nomdan {ok} tasiga mavsum jildlari o‘rnatildi",
-	"library.report.seasonFolders.partMany": "{total} ta nomdan {ok} tasiga mavsum jildlari o‘rnatildi"
+	"library.report.seasonFolders.partMany": "{total} ta nomdan {ok} tasiga mavsum jildlari o‘rnatildi",
+	"library.missingSubs.typeMore": "Birinchi {n} tasi ko‘rsatilgan. Qolganini topish uchun yozing."
 }

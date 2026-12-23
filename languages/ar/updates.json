@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "يرى {version} أن بياناته أحدث ويعرض صفحة بدلًا من ذلك. اكتب هناك الرمز لمرة واحدة من <code>docker logs <container></code> واضغط <b>أعد البيانات التي كانت قبل التحديث</b>. بعدها يبدأ HolyArrs بتلك البيانات.",
 	"updates.goBack.title": "الرجوع إلى {version}",
 	"updates.newSince": "الجديد منذ إصدارك",
-	"updates.privacy": "عند كل فحص يسأل HolyArrs الموقع api.github.com عن أحدث إصدار، ولا يرسل سوى الترويسة User-Agent: HolyArrs/{version}. لا حساب، ولا قائمة بوسائطك، ولا أي بيانات أخرى.",
+	"updates.privacy": "عند كل فحص يسأل HolyArrs الموقع updates.holyarrs.com عن أحدث إصدار، أو api.github.com إذا لم يرد الأول. وإذا حددت خلاصة الإصدارات الخاصة بك، يسأل ذلك العنوان بدلًا منهما، ولا يسأل updates.holyarrs.com إلا لتثبيت التحديثات داخل التطبيق. ولا يرسل سوى الترويسة User-Agent: HolyArrs/{version}. لا حساب، ولا قائمة بوسائطك، ولا أي بيانات أخرى.",
 	"updates.reader.none": "لا يوجد بحث جيد بعد",
 	"updates.releases.fewer": "عرض أقل",
 	"updates.releases.loading": "جارٍ تحميل الإصدارات…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "التحقق من تحديثات التطبيق",
 	"updates.outside.on": "مفعّل",
 	"updates.outside.off": "إيقاف",
-	"updates.outside.offline": "إيقاف: وضع عدم الاتصال"
+	"updates.outside.offline": "إيقاف: وضع عدم الاتصال",
+	"updates.inApp.goBackData": "الرجوع إلى {version}؟ سيُعاد تشغيل HolyArrs ببياناتك كما كانت قبل التحديث مباشرة ({when}). تُفقد التغييرات التي حدثت منذ ذلك الحين.",
+	"updates.inApp.goingBack": "جارٍ استعادة بياناتك كما كانت قبل التحديث…",
+	"updates.inApp.goBackStopped": "تعذّر الرجوع: {message}"
 }

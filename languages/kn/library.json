@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "{n} ಶೀರ್ಷಿಕೆಗೆ ಸೀಸನ್ ಫೋಲ್ಡರ್‌ಗಳನ್ನು ಹೊಂದಿಸಲಾಗಿದೆ",
 	"library.report.seasonFolders.many": "{n} ಶೀರ್ಷಿಕೆಗಳಿಗೆ ಸೀಸನ್ ಫೋಲ್ಡರ್‌ಗಳನ್ನು ಹೊಂದಿಸಲಾಗಿದೆ",
 	"library.report.seasonFolders.partOne": "{total} ರಲ್ಲಿ {ok} ಶೀರ್ಷಿಕೆಗೆ ಸೀಸನ್ ಫೋಲ್ಡರ್‌ಗಳನ್ನು ಹೊಂದಿಸಲಾಗಿದೆ",
-	"library.report.seasonFolders.partMany": "{total} ರಲ್ಲಿ {ok} ಶೀರ್ಷಿಕೆಗಳಿಗೆ ಸೀಸನ್ ಫೋಲ್ಡರ್‌ಗಳನ್ನು ಹೊಂದಿಸಲಾಗಿದೆ"
+	"library.report.seasonFolders.partMany": "{total} ರಲ್ಲಿ {ok} ಶೀರ್ಷಿಕೆಗಳಿಗೆ ಸೀಸನ್ ಫೋಲ್ಡರ್‌ಗಳನ್ನು ಹೊಂದಿಸಲಾಗಿದೆ",
+	"library.missingSubs.typeMore": "ಮೊದಲ {n} ತೋರಿಸಲಾಗುತ್ತಿದೆ. ಉಳಿದವುಗಳನ್ನು ಹುಡುಕಲು ಟೈಪ್ ಮಾಡಿ."
 }

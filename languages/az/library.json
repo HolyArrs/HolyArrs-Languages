@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "{n} başlıqda mövsüm qovluqları təyin edildi",
 	"library.report.seasonFolders.many": "{n} başlıqda mövsüm qovluqları təyin edildi",
 	"library.report.seasonFolders.partOne": "{total} başlıqdan {ok}-də mövsüm qovluqları təyin edildi",
-	"library.report.seasonFolders.partMany": "{total} başlıqdan {ok}-də mövsüm qovluqları təyin edildi"
+	"library.report.seasonFolders.partMany": "{total} başlıqdan {ok}-də mövsüm qovluqları təyin edildi",
+	"library.missingSubs.typeMore": "İlk {n} göstərilir. Qalanlarını tapmaq üçün yazın."
 }

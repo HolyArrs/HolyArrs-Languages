@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Non se pode comprobar o espazo. Revisa os cartafoles en Axustes > Xestión de descargas.",
 	"downloads.space.control": "HolyArrs non puido pausar nin retomar esta transferencia. Revisa o descargador.",
 	"downloads.space.behind": "Agardando por {name}.",
-	"downloads.space.short": "Precisa {size} máis."
+	"downloads.space.short": "Precisa {size} máis.",
+	"downloads.filePoints.language": "Non ten o idioma que piden as regras de escolla"
 }

@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "этот прежний торрент всё ещё приостановлен в qBittorrent. Возобновите его там и повторите попытку или выберите другой релиз",
 	"server.downloads.the-decision-for-this-has-changed": "решение по этому: {noun} изменилось",
 	"server.accounts.the-callback-address-must-be-an": "callback-адрес должен быть адресом https://; откройте HolyArrs по https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Не искать удалённые треки"
+	"server.migrate.stop-looking-for-deleted-tracks": "Не искать удалённые треки",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "уступил {release} по протоколу (для Usenet сиды не нужны)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} остаётся другой копии; эта копия 4K ждёт 2160p",
+	"server.downloads.the-release-was-turned-down-before": "релиз отклонили до отправки",
+	"server.updates.an-update-is-being-installed-try": "сейчас устанавливается обновление; повторите, когда установка закончится",
+	"server.updates.only-the-owner-can-put-back": "вернуть данные, сохранённые до обновления, может только владелец",
+	"server.updates.the-backup-from-before-the-update": "резервная копия, сделанная до обновления, ещё не готова; повторите через несколько минут или см. журнал",
+	"server.updates.the-older-version-cannot-read-the": "старая версия не может прочитать данные, сохранённые до обновления, поэтому ничего не изменено; см. журнал"
 }

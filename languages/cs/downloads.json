@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Místo nelze zkontrolovat. Zkontrolujte složky v Nastavení > Zpracování stahování.",
 	"downloads.space.control": "HolyArrs nemohl tento přenos pozastavit ani obnovit. Zkontrolujte stahovač.",
 	"downloads.space.behind": "Čeká se na {name}.",
-	"downloads.space.short": "Chybí ještě {size}."
+	"downloads.space.short": "Chybí ještě {size}.",
+	"downloads.filePoints.language": "Není v jazyce, který chtějí Pravidla výběru"
 }

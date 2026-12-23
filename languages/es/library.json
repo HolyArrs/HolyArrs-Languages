@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Carpetas de temporada cambiadas en {n} título",
 	"library.report.seasonFolders.many": "Carpetas de temporada cambiadas en {n} títulos",
 	"library.report.seasonFolders.partOne": "Carpetas de temporada cambiadas en {ok} de {total} título",
-	"library.report.seasonFolders.partMany": "Carpetas de temporada cambiadas en {ok} de {total} títulos"
+	"library.report.seasonFolders.partMany": "Carpetas de temporada cambiadas en {ok} de {total} títulos",
+	"library.missingSubs.typeMore": "Se muestran los primeros {n}. Escribe para encontrar el resto."
 }

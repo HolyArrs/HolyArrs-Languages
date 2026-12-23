@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} bertsioak bere datuak berriagoak direla ikusten du eta orri bat erakusten du. Han, idatzi <code>docker logs <container></code> komandoko aldi bakarreko kodea eta sakatu <b>Berreskuratu eguneraketa aurreko datuak</b>. Orduan HolyArrs datu horiekin abiarazten da.",
 	"updates.goBack.title": "Itzuli {version} bertsiora",
 	"updates.newSince": "Berria zurea ondoren",
-	"updates.privacy": "Egiaztapen bakoitzean HolyArrs-ek argitalpen berriena eskatzen dio api.github.com-i, User-Agent: HolyArrs/{version} goiburua soilik bidalita. Ez konturik, ez zure multimedia-zerrendarik, ez beste daturik.",
+	"updates.privacy": "Egiaztapen bakoitzean HolyArrs-ek bertsio berriena eskatzen dio updates.holyarrs.com-i, edo api.github.com-i, hark erantzuten ez badu. Zure Argitalpenen jarioa erabiltzen baduzu, helbide horri eskatzen dio, eta updates.holyarrs.com-i eguneraketak aplikazioan instalatzeko bakarrik. User-Agent: HolyArrs/{version} goiburua soilik bidaltzen du. Ez konturik, ez zure multimedia-zerrendarik, ez beste daturik.",
 	"updates.reader.none": "Oraindik ez dago kontsulta onik",
 	"updates.releases.fewer": "Erakutsi gutxiago",
 	"updates.releases.loading": "Argitalpenak kargatzen…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Aplikazioaren eguneraketa-egiaztapenak",
 	"updates.outside.on": "Aktibatuta",
 	"updates.outside.off": "Desaktibatuta",
-	"updates.outside.offline": "Desaktibatuta: lineaz kanpoko modua"
+	"updates.outside.offline": "Desaktibatuta: lineaz kanpoko modua",
+	"updates.inApp.goBackData": "{version} bertsiora itzuli? HolyArrs berrabiarazi egingo da, eguneratu aurre-aurreko zure datuekin ({when}). Ordutik egindako aldaketak galdu egingo dira.",
+	"updates.inApp.goingBack": "Eguneratu aurreko zure datuak berreskuratzen…",
+	"updates.inApp.goBackStopped": "Ezin izan da atzera egin: {message}"
 }

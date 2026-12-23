@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Évadmappák módosítva {n} címen",
 	"library.report.seasonFolders.many": "Évadmappák módosítva {n} címen",
 	"library.report.seasonFolders.partOne": "Évadmappák módosítva {ok}/{total} címen",
-	"library.report.seasonFolders.partMany": "Évadmappák módosítva {ok}/{total} címen"
+	"library.report.seasonFolders.partMany": "Évadmappák módosítva {ok}/{total} címen",
+	"library.missingSubs.typeMore": "Az első {n} látható. A többi gépeléssel kereshető meg."
 }

@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Cartafoles de tempada definidos en {n} título",
 	"library.report.seasonFolders.many": "Cartafoles de tempada definidos en {n} títulos",
 	"library.report.seasonFolders.partOne": "Cartafoles de tempada definidos en {ok} de {total} título",
-	"library.report.seasonFolders.partMany": "Cartafoles de tempada definidos en {ok} de {total} títulos"
+	"library.report.seasonFolders.partMany": "Cartafoles de tempada definidos en {ok} de {total} títulos",
+	"library.missingSubs.typeMore": "Móstranse os primeiros {n}. Escribe para atopar o resto."
 }

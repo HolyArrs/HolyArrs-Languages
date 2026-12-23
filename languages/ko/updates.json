@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version}은(는) 데이터가 더 최신임을 확인하고 안내 페이지를 표시합니다. 거기에 <code>docker logs <container></code>의 일회용 코드를 입력하고 <b>업데이트 이전 데이터 되돌리기</b>를 누르세요. 그러면 HolyArrs가 그 데이터로 시작합니다.",
 	"updates.goBack.title": "{version}(으)로 되돌리기",
 	"updates.newSince": "내 버전 이후 새 소식",
-	"updates.privacy": "확인할 때마다 HolyArrs는 api.github.com에 최신 릴리스를 문의하며, User-Agent: HolyArrs/{version} 헤더만 보냅니다. 계정, 미디어 목록, 그 밖의 데이터는 보내지 않습니다.",
+	"updates.privacy": "확인할 때마다 HolyArrs는 updates.holyarrs.com에 최신 버전을 문의하고, 응답이 없으면 api.github.com에 문의합니다. 직접 지정한 릴리스 피드가 있으면 대신 그 주소에 문의하고, updates.holyarrs.com은 앱에서 업데이트를 설치할 때만 사용합니다. User-Agent: HolyArrs/{version} 헤더만 보냅니다. 계정, 미디어 목록, 그 밖의 데이터는 보내지 않습니다.",
 	"updates.reader.none": "아직 알맞은 조회 결과 없음",
 	"updates.releases.fewer": "접기",
 	"updates.releases.loading": "릴리스를 불러오는 중…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "앱 업데이트 확인",
 	"updates.outside.on": "켜짐",
 	"updates.outside.off": "꺼짐",
-	"updates.outside.offline": "꺼짐: 오프라인 모드"
+	"updates.outside.offline": "꺼짐: 오프라인 모드",
+	"updates.inApp.goBackData": "{version}(으)로 되돌릴까요? HolyArrs가 업데이트 직전({when})의 데이터로 다시 시작됩니다. 그 이후의 변경 내용은 사라집니다.",
+	"updates.inApp.goingBack": "업데이트 전 데이터로 되돌리는 중…",
+	"updates.inApp.goBackStopped": "되돌리지 못했습니다: {message}"
 }

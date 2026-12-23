@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Теки сезонів змінено для {n} назви",
 	"library.report.seasonFolders.many": "Теки сезонів змінено для {n} назв",
 	"library.report.seasonFolders.partOne": "Теки сезонів змінено для {ok} з {total} назви",
-	"library.report.seasonFolders.partMany": "Теки сезонів змінено для {ok} з {total} назв"
+	"library.report.seasonFolders.partMany": "Теки сезонів змінено для {ok} з {total} назв",
+	"library.missingSubs.typeMore": "Показано перші {n}. Почни вводити назву, щоб знайти решту."
 }

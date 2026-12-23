@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "ቦታን ማረጋገጥ አልተቻለም። በቅንብሮች > የውርድ አያያዝ ውስጥ ያሉትን አቃፊዎች ይመልከቱ።",
 	"downloads.space.control": "HolyArrs ይህን ማስተላለፍ ማቆም ወይም መቀጠል አልቻለም። አውራጁን ይመልከቱ።",
 	"downloads.space.behind": "{name}ን በመጠበቅ ላይ።",
-	"downloads.space.short": "ተጨማሪ {size} ያስፈልጋል።"
+	"downloads.space.short": "ተጨማሪ {size} ያስፈልጋል።",
+	"downloads.filePoints.language": "የምርጫ ደንቦቹ የሚፈልጉት ቋንቋ የለውም"
 }

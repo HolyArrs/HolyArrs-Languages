@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} ma'lumotlari yangiroq ekanini ko'radi va o'rniga sahifa ko'rsatadi. U yerda <code>docker logs <container></code> dagi bir martalik kodni yozing va <b>Yangilanishdan oldingi ma'lumotlarni qaytarish</b> tugmasini bosing. Shunda HolyArrs o'sha ma'lumotlar bilan ishga tushadi.",
 	"updates.goBack.title": "{version} ga qaytish",
 	"updates.newSince": "Sizdan keyingi yangiliklar",
-	"updates.privacy": "Har bir tekshiruvda HolyArrs api.github.com dan eng yangi relizni so'raydi va faqat User-Agent: HolyArrs/{version} sarlavhasini yuboradi. Hisob yo'q, mediangiz ro'yxati yo'q, boshqa ma'lumot yo'q.",
+	"updates.privacy": "Har bir tekshiruvda HolyArrs eng yangi versiyani updates.holyarrs.com dan, u javob bermasa, api.github.com dan so'raydi. O'zingizning Relizlar lentangiz bo'lsa, ularning o'rniga o'sha manzildan so'raydi, updates.holyarrs.com ga esa faqat ilova ichidagi yangilanishlarni o'rnatish uchun murojaat qiladi. Faqat User-Agent: HolyArrs/{version} sarlavhasini yuboradi. Hisob yo'q, mediangiz ro'yxati yo'q, boshqa ma'lumot yo'q.",
 	"updates.reader.none": "Hali yaxshi qidiruv yo'q",
 	"updates.releases.fewer": "Kamroq ko'rsatish",
 	"updates.releases.loading": "Relizlar yuklanmoqda…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Ilova yangilanishlarini tekshirish",
 	"updates.outside.on": "Yoqilgan",
 	"updates.outside.off": "O'chiq",
-	"updates.outside.offline": "O'chiq: oflayn rejim"
+	"updates.outside.offline": "O'chiq: oflayn rejim",
+	"updates.inApp.goBackData": "{version} ga qaytilsinmi? HolyArrs yangilanishdan sal oldingi ({when}) ma'lumotlaringiz bilan qayta ishga tushadi. O'shandan beri kiritilgan o'zgarishlar yo'qoladi.",
+	"updates.inApp.goingBack": "Yangilanishdan oldingi ma'lumotlaringiz qaytarilmoqda…",
+	"updates.inApp.goBackStopped": "Qaytib bo'lmadi: {message}"
 }

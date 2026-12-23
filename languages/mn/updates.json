@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} өгөгдөл нь шинэ болохыг хараад оронд нь хуудас харуулна. Тэнд <code>docker logs <container></code>-с нэг удаагийн кодыг бичээд <b>Put back the data from before the update</b> дарна уу. Дараа нь HolyArrs тэр өгөгдлөөр эхэлнэ.",
 	"updates.goBack.title": "{version} руу буцах",
 	"updates.newSince": "Таныхаас хойшхи шинэ",
-	"updates.privacy": "Шалгах бүрт HolyArrs api.github.com-оос хамгийн шинэ релизийг асууж, зөвхөн User-Agent: HolyArrs/{version} толгойг илгээдэг. Бүртгэл, медиагийн жагсаалт болон бусад өгөгдөл илгээхгүй.",
+	"updates.privacy": "Шалгах бүрт HolyArrs updates.holyarrs.com-оос хамгийн шинэ хувилбарыг асууж, хариу ирэхгүй бол api.github.com-оос асууна. Өөрийн Хувилбарын суваг тохируулсан бол оронд нь тэр хаягаас асуух ба updates.holyarrs.com-ыг зөвхөн апп дотор шинэчлэлт суулгахад ашиглана. Зөвхөн User-Agent: HolyArrs/{version} толгойг илгээдэг. Бүртгэл, медиагийн жагсаалт болон бусад өгөгдөл илгээхгүй.",
 	"updates.reader.none": "Сайн хайлт хараахан алга",
 	"updates.releases.fewer": "Цөөнийг харуулах",
 	"updates.releases.loading": "Релизүүдийг ачаалж байна…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Апп шинэчлэлт шалгах",
 	"updates.outside.on": "Асаалттай",
 	"updates.outside.off": "Унтраалттай",
-	"updates.outside.offline": "Унтраалттай: офлайн горим"
+	"updates.outside.offline": "Унтраалттай: офлайн горим",
+	"updates.inApp.goBackData": "{version} руу буцах уу? HolyArrs шинэчлэлтийн яг өмнөх ({when}) өгөгдлөөр тань дахин эхэлнэ. Түүнээс хойших өөрчлөлтүүд алга болно.",
+	"updates.inApp.goingBack": "Шинэчлэлтийн өмнөх өгөгдлийг тань сэргээж байна…",
+	"updates.inApp.goBackStopped": "Буцаж чадсангүй: {message}"
 }

@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Nie można sprawdzić miejsca. Sprawdź foldery w Ustawienia > Obsługa pobierania.",
 	"downloads.space.control": "HolyArrs nie mógł wstrzymać ani wznowić tego transferu. Sprawdź downloader.",
 	"downloads.space.behind": "Oczekiwanie na: {name}.",
-	"downloads.space.short": "Brakuje jeszcze {size}."
+	"downloads.space.short": "Brakuje jeszcze {size}.",
+	"downloads.filePoints.language": "Nie jest w języku, którego chcą Reguły wyboru"
 }

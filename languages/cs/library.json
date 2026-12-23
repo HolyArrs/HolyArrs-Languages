@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Složky sérií změněny pro {n} titul",
 	"library.report.seasonFolders.many": "Složky sérií změněny pro {n} titulů",
 	"library.report.seasonFolders.partOne": "Složky sérií změněny pro {ok} z {total} titulu",
-	"library.report.seasonFolders.partMany": "Složky sérií změněny pro {ok} z {total} titulů"
+	"library.report.seasonFolders.partMany": "Složky sérií změněny pro {ok} z {total} titulů",
+	"library.missingSubs.typeMore": "Zobrazuje se prvních {n}. Ostatní najdete psaním."
 }

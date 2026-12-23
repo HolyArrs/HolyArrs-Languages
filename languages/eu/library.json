@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Denboraldien karpetak aldatuta: {n} izenburu",
 	"library.report.seasonFolders.many": "Denboraldien karpetak aldatuta: {n} izenburu",
 	"library.report.seasonFolders.partOne": "Denboraldien karpetak aldatuta: {ok}/{total} izenburu",
-	"library.report.seasonFolders.partMany": "Denboraldien karpetak aldatuta: {ok}/{total} izenburu"
+	"library.report.seasonFolders.partMany": "Denboraldien karpetak aldatuta: {ok}/{total} izenburu",
+	"library.missingSubs.typeMore": "Lehenengo {n} erakusten. Idatzi gainerakoak aurkitzeko."
 }

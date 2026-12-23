@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "תיקיות העונה שונו ל־{n} כותר",
 	"library.report.seasonFolders.many": "תיקיות העונה שונו ל־{n} כותרים",
 	"library.report.seasonFolders.partOne": "תיקיות העונה שונו ל־{ok} מתוך {total} כותר",
-	"library.report.seasonFolders.partMany": "תיקיות העונה שונו ל־{ok} מתוך {total} כותרים"
+	"library.report.seasonFolders.partMany": "תיקיות העונה שונו ל־{ok} מתוך {total} כותרים",
+	"library.missingSubs.typeMore": "מוצגים {n} הראשונים. הקלד כדי למצוא את השאר."
 }

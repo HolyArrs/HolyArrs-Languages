@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Папки за сезони поставени на {n} наслов",
 	"library.report.seasonFolders.many": "Папки за сезони поставени на {n} наслови",
 	"library.report.seasonFolders.partOne": "Папки за сезони поставени на {ok} од {total} наслов",
-	"library.report.seasonFolders.partMany": "Папки за сезони поставени на {ok} од {total} наслови"
+	"library.report.seasonFolders.partMany": "Папки за сезони поставени на {ok} од {total} наслови",
+	"library.missingSubs.typeMore": "Се прикажуваат првите {n}. Пишувај за да ги најдеш останатите."
 }

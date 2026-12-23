@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Tidak dapat menyemak ruang. Semak folder di Tetapan > Pengendalian Muat Turun.",
 	"downloads.space.control": "HolyArrs tidak dapat menjeda atau menyambung semula pemindahan ini. Semak Pemuat turun.",
 	"downloads.space.behind": "Menunggu {name}.",
-	"downloads.space.short": "Memerlukan {size} lagi."
+	"downloads.space.short": "Memerlukan {size} lagi.",
+	"downloads.filePoints.language": "Bukan bahasa yang dikehendaki Peraturan pilihan"
 }

@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} ತನ್ನ ಡೇಟಾ ಹೊಸದು ಎಂದು ಕಂಡು ಒಂದು ಪುಟವನ್ನು ತೋರಿಸುತ್ತದೆ. ಅಲ್ಲಿ <code>docker logs <container></code> ನಿಂದ ಒಂದು-ಬಾರಿಯ ಕೋಡ್ ಟೈಪ್ ಮಾಡಿ <b>ಅಪ್‌ಡೇಟ್‌ಗೆ ಮೊದಲಿನ ಡೇಟಾವನ್ನು ಮರಳಿ ಇಡಿ</b> ಒತ್ತಿರಿ. ನಂತರ HolyArrs ಆ ಡೇಟಾದಿಂದ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ.",
 	"updates.goBack.title": "{version} ಗೆ ಹಿಂದಿರುಗಿ",
 	"updates.newSince": "ನಿಮ್ಮದರ ನಂತರ ಹೊಸದು",
-	"updates.privacy": "ಪ್ರತಿ ಪರಿಶೀಲನೆಯಲ್ಲಿ HolyArrs ಹೊಸ ಬಿಡುಗಡೆಗಾಗಿ api.github.com ಅನ್ನು ಕೇಳುತ್ತದೆ, User-Agent: HolyArrs/{version} ಹೆಡರ್ ಮಾತ್ರ ಕಳುಹಿಸುತ್ತದೆ. ಖಾತೆ ಇಲ್ಲ, ನಿಮ್ಮ ಮೀಡಿಯಾ ಪಟ್ಟಿ ಇಲ್ಲ, ಬೇರೆ ಯಾವ ಡೇಟಾ ಇಲ್ಲ.",
+	"updates.privacy": "ಪ್ರತಿ ಪರಿಶೀಲನೆಯಲ್ಲಿ HolyArrs ಹೊಸ ಆವೃತ್ತಿಗಾಗಿ updates.holyarrs.com ಅನ್ನು ಕೇಳುತ್ತದೆ, ಅದು ಉತ್ತರಿಸದಿದ್ದರೆ api.github.com ಅನ್ನು ಕೇಳುತ್ತದೆ. ನಿಮ್ಮದೇ ರಿಲೀಸ್ ಫೀಡ್ ಇದ್ದರೆ ಬದಲಿಗೆ ಆ ವಿಳಾಸವನ್ನು ಕೇಳುತ್ತದೆ, ಮತ್ತು ಆ್ಯಪ್‌ನಲ್ಲಿ ಅಪ್‌ಡೇಟ್‌ಗಳನ್ನು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಲು ಮಾತ್ರ updates.holyarrs.com ಅನ್ನು ಬಳಸುತ್ತದೆ. User-Agent: HolyArrs/{version} ಹೆಡರ್ ಮಾತ್ರ ಕಳುಹಿಸುತ್ತದೆ. ಖಾತೆ ಇಲ್ಲ, ನಿಮ್ಮ ಮೀಡಿಯಾ ಪಟ್ಟಿ ಇಲ್ಲ, ಬೇರೆ ಯಾವ ಡೇಟಾ ಇಲ್ಲ.",
 	"updates.reader.none": "ಇನ್ನೂ ಸರಿಯಾದ ಹುಡುಕಾಟ ಇಲ್ಲ",
 	"updates.releases.fewer": "ಕಡಿಮೆ ತೋರಿಸಿ",
 	"updates.releases.loading": "ಬಿಡುಗಡೆಗಳು ಲೋಡ್ ಆಗುತ್ತಿವೆ…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "ಆ್ಯಪ್ ಅಪ್‌ಡೇಟ್ ಪರಿಶೀಲನೆ",
 	"updates.outside.on": "ಆನ್",
 	"updates.outside.off": "ಆಫ್",
-	"updates.outside.offline": "ಆಫ್: ಆಫ್‌ಲೈನ್ ಮೋಡ್"
+	"updates.outside.offline": "ಆಫ್: ಆಫ್‌ಲೈನ್ ಮೋಡ್",
+	"updates.inApp.goBackData": "{version} ಗೆ ಹಿಂದಿರುಗಬೇಕೇ? ಅಪ್‌ಡೇಟ್‌ಗೆ ಸ್ವಲ್ಪ ಮೊದಲಿನ ({when}) ನಿಮ್ಮ ಡೇಟಾದೊಂದಿಗೆ HolyArrs ಮರುಪ್ರಾರಂಭವಾಗುತ್ತದೆ. ಅಂದಿನಿಂದ ಮಾಡಿದ ಬದಲಾವಣೆಗಳು ಕಳೆದುಹೋಗುತ್ತವೆ.",
+	"updates.inApp.goingBack": "ಅಪ್‌ಡೇಟ್‌ಗೆ ಮೊದಲಿನ ನಿಮ್ಮ ಡೇಟಾವನ್ನು ಮರುಸ್ಥಾಪಿಸಲಾಗುತ್ತಿದೆ…",
+	"updates.inApp.goBackStopped": "ಹಿಂದಿರುಗಲು ಆಗಲಿಲ್ಲ: {message}"
 }

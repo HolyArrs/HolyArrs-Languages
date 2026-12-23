@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "இடத்தைச் சரிபார்க்க முடியவில்லை. அமைப்புகள் > பதிவிறக்கக் கையாளுதலில் உள்ள கோப்புறைகளைச் சரிபாருங்கள்.",
 	"downloads.space.control": "HolyArrs இந்த மாற்றத்தை இடைநிறுத்தவோ தொடரவோ முடியவில்லை. பதிவிறக்கியைச் சரிபாருங்கள்.",
 	"downloads.space.behind": "{name}க்காகக் காத்திருக்கிறது.",
-	"downloads.space.short": "இன்னும் {size} தேவை."
+	"downloads.space.short": "இன்னும் {size} தேவை.",
+	"downloads.filePoints.language": "தேர்வு விதிகள் கேட்கும் மொழி இல்லை"
 }

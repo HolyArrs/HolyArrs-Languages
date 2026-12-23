@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "{n} शीर्षकमा सिजन फोल्डर राखियो",
 	"library.report.seasonFolders.many": "{n} शीर्षकमा सिजन फोल्डर राखियो",
 	"library.report.seasonFolders.partOne": "{total} मध्ये {ok} शीर्षकमा सिजन फोल्डर राखियो",
-	"library.report.seasonFolders.partMany": "{total} मध्ये {ok} शीर्षकमा सिजन फोल्डर राखियो"
+	"library.report.seasonFolders.partMany": "{total} मध्ये {ok} शीर्षकमा सिजन फोल्डर राखियो",
+	"library.missingSubs.typeMore": "पहिलो {n} देखाउँदै। बाँकी खोज्न टाइप गर्नुहोस्।"
 }

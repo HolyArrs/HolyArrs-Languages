@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} دیکھے گا کہ اس کا ڈیٹا نیا ہے اور اس کے بجائے ایک صفحہ دکھائے گا۔ وہاں <code>docker logs <container></code> سے ایک بار کا کوڈ لکھیں اور <b>اپ ڈیٹ سے پہلے کا ڈیٹا واپس رکھیں</b> دبائیں۔ پھر HolyArrs اسی ڈیٹا پر شروع ہوتا ہے۔",
 	"updates.goBack.title": "{version} پر واپس جائیں",
 	"updates.newSince": "آپ کے ورژن کے بعد نیا",
-	"updates.privacy": "ہر چیک پر HolyArrs سب سے نئی ریلیز کے لیے api.github.com سے پوچھتا ہے اور صرف ہیڈر User-Agent: HolyArrs/{version} بھیجتا ہے۔ نہ اکاؤنٹ، نہ آپ کے میڈیا کی فہرست، نہ کوئی اور ڈیٹا۔",
+	"updates.privacy": "ہر چیک پر HolyArrs سب سے نئے ورژن کے لیے updates.holyarrs.com سے پوچھتا ہے، اور وہاں سے جواب نہ ملے تو api.github.com سے۔ آپ کی اپنی ریلیز فیڈ ہو تو وہ اسی پتے سے پوچھتا ہے، اور updates.holyarrs.com سے صرف ایپ میں اپ ڈیٹس انسٹال کرنے کے لیے۔ وہ صرف ہیڈر User-Agent: HolyArrs/{version} بھیجتا ہے۔ نہ اکاؤنٹ، نہ آپ کے میڈیا کی فہرست، نہ کوئی اور ڈیٹا۔",
 	"updates.reader.none": "ابھی کوئی اچھا نتیجہ نہیں",
 	"updates.releases.fewer": "کم دکھائیں",
 	"updates.releases.loading": "ریلیزز لوڈ ہو رہی ہیں…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "ایپ اپ ڈیٹ کی جانچ",
 	"updates.outside.on": "آن",
 	"updates.outside.off": "بند",
-	"updates.outside.offline": "بند: آف لائن موڈ"
+	"updates.outside.offline": "بند: آف لائن موڈ",
+	"updates.inApp.goBackData": "{version} پر واپس جائیں؟ HolyArrs اپ ڈیٹ سے ذرا پہلے ({when}) کے آپ کے ڈیٹا کے ساتھ دوبارہ شروع ہوگا۔ اس کے بعد کی تبدیلیاں ضائع ہو جائیں گی۔",
+	"updates.inApp.goingBack": "اپ ڈیٹ سے پہلے کا آپ کا ڈیٹا واپس لایا جا رہا ہے…",
+	"updates.inApp.goBackStopped": "واپس نہیں جا سکے: {message}"
 }

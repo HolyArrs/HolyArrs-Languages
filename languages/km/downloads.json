@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "មិនអាចពិនិត្យទំហំទំនេរបានទេ។ សូមពិនិត្យថតក្នុងការកំណត់ > ការគ្រប់គ្រងការទាញយក។",
 	"downloads.space.control": "HolyArrs មិនអាចផ្អាក ឬបន្តការផ្ទេរនេះបានទេ។ សូមពិនិត្យកម្មវិធីទាញយក។",
 	"downloads.space.behind": "កំពុងរង់ចាំ {name}។",
-	"downloads.space.short": "ត្រូវការបន្ថែម {size}។"
+	"downloads.space.short": "ត្រូវការបន្ថែម {size}។",
+	"downloads.filePoints.language": "ខ្វះភាសាដែលច្បាប់ជ្រើសរើសចង់បាន"
 }

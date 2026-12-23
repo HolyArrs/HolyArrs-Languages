@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "د فصل فولډرونه په {n} سرلیک وټاکل شول",
 	"library.report.seasonFolders.many": "د فصل فولډرونه په {n} سرلیکونو وټاکل شول",
 	"library.report.seasonFolders.partOne": "د فصل فولډرونه په {ok} له {total} سرلیک څخه وټاکل شول",
-	"library.report.seasonFolders.partMany": "د فصل فولډرونه په {ok} له {total} سرلیکونو څخه وټاکل شول"
+	"library.report.seasonFolders.partMany": "د فصل فولډرونه په {ok} له {total} سرلیکونو څخه وټاکل شول",
+	"library.missingSubs.typeMore": "لومړي {n} ښودل شوي. د پاتې نورو د موندلو لپاره ولیکئ."
 }

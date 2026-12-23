@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Seizoensmappen gewijzigd voor {n} titel",
 	"library.report.seasonFolders.many": "Seizoensmappen gewijzigd voor {n} titels",
 	"library.report.seasonFolders.partOne": "Seizoensmappen gewijzigd voor {ok} van {total} titel",
-	"library.report.seasonFolders.partMany": "Seizoensmappen gewijzigd voor {ok} van {total} titels"
+	"library.report.seasonFolders.partMany": "Seizoensmappen gewijzigd voor {ok} van {total} titels",
+	"library.missingSubs.typeMore": "De eerste {n} worden getoond. Typ om de rest te vinden."
 }

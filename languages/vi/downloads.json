@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Không thể kiểm tra dung lượng. Hãy kiểm tra các thư mục trong Cài đặt > Xử lý tải xuống.",
 	"downloads.space.control": "HolyArrs không thể tạm dừng hoặc tiếp tục lượt truyền này. Hãy kiểm tra Trình tải.",
 	"downloads.space.behind": "Đang chờ {name}.",
-	"downloads.space.short": "Cần thêm {size}."
+	"downloads.space.short": "Cần thêm {size}.",
+	"downloads.filePoints.language": "Thiếu ngôn ngữ mà Quy tắc chọn muốn"
 }

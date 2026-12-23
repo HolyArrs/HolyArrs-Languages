@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "{n} தலைப்பில் சீசன் கோப்புறைகள் மாற்றப்பட்டன",
 	"library.report.seasonFolders.many": "{n} தலைப்புகளில் சீசன் கோப்புறைகள் மாற்றப்பட்டன",
 	"library.report.seasonFolders.partOne": "{total} இல் {ok} தலைப்பில் சீசன் கோப்புறைகள் மாற்றப்பட்டன",
-	"library.report.seasonFolders.partMany": "{total} இல் {ok} தலைப்புகளில் சீசன் கோப்புறைகள் மாற்றப்பட்டன"
+	"library.report.seasonFolders.partMany": "{total} இல் {ok} தலைப்புகளில் சீசன் கோப்புறைகள் மாற்றப்பட்டன",
+	"library.missingSubs.typeMore": "முதல் {n} காட்டப்படுகின்றன. மீதியைக் கண்டறிய தட்டச்சிடுங்கள்."
 }

@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "La {version} vede che i suoi dati sono più recenti e mostra una pagina al posto dell'app. Lì scrivi il codice monouso da <code>docker logs <container></code> e premi <b>Ripristina i dati di prima dell'aggiornamento</b>. Poi HolyArrs parte con quei dati.",
 	"updates.goBack.title": "Torna alla {version}",
 	"updates.newSince": "Novità rispetto alla tua",
-	"updates.privacy": "A ogni controllo HolyArrs chiede ad api.github.com l'ultima versione, inviando solo l'intestazione User-Agent: HolyArrs/{version}. Nessun account, nessun elenco dei tuoi contenuti, nessun altro dato.",
+	"updates.privacy": "A ogni controllo HolyArrs chiede a updates.holyarrs.com l'ultima versione, o ad api.github.com se non risponde. Con un tuo Feed delle versioni chiede invece a quell'indirizzo, e a updates.holyarrs.com solo per installare gli aggiornamenti nell'app. Invia solo l'intestazione User-Agent: HolyArrs/{version}. Nessun account, nessun elenco dei tuoi contenuti, nessun altro dato.",
 	"updates.reader.none": "Ancora nessuna ricerca valida",
 	"updates.releases.fewer": "Mostra meno",
 	"updates.releases.loading": "Caricamento delle versioni…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Controllo aggiornamenti dell'app",
 	"updates.outside.on": "Attivo",
 	"updates.outside.off": "Spento",
-	"updates.outside.offline": "Spento: modalità offline"
+	"updates.outside.offline": "Spento: modalità offline",
+	"updates.inApp.goBackData": "Tornare alla {version}? HolyArrs si riavvia con i tuoi dati di subito prima dell'aggiornamento ({when}). Le modifiche fatte da allora vanno perse.",
+	"updates.inApp.goingBack": "Ripristino dei tuoi dati di prima dell'aggiornamento…",
+	"updates.inApp.goBackStopped": "Impossibile tornare indietro: {message}"
 }

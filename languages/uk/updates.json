@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} бачить, що його дані новіші, і замість роботи показує сторінку. Введи на ній одноразовий код із <code>docker logs <container></code> і натисни <b>Повернути дані, що були до оновлення</b>. Після цього HolyArrs запуститься на цих даних.",
 	"updates.goBack.title": "Повернутися до {version}",
 	"updates.newSince": "Нове порівняно з твоєю",
-	"updates.privacy": "Під час кожної перевірки HolyArrs запитує в api.github.com найновіший реліз, надсилаючи лише заголовок User-Agent: HolyArrs/{version}. Ніякого облікового запису, списку твоїх медіа чи інших даних.",
+	"updates.privacy": "Під час кожної перевірки HolyArrs запитує найновішу версію в updates.holyarrs.com, а якщо відповіді немає, в api.github.com. Якщо задано власну «Стрічку релізів», запит іде на її адресу, а до updates.holyarrs.com лише для встановлення оновлень у застосунку. Надсилається лише заголовок User-Agent: HolyArrs/{version}. Ніякого облікового запису, списку твоїх медіа чи інших даних.",
 	"updates.reader.none": "Хорошого пошуку ще немає",
 	"updates.releases.fewer": "Показати менше",
 	"updates.releases.loading": "Завантаження версій…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Перевірка оновлень застосунку",
 	"updates.outside.on": "Увімк.",
 	"updates.outside.off": "Вимк.",
-	"updates.outside.offline": "Вимк.: офлайн-режим"
+	"updates.outside.offline": "Вимк.: офлайн-режим",
+	"updates.inApp.goBackData": "Повернутися до {version}? HolyArrs перезапуститься з вашими даними, збереженими безпосередньо перед оновленням ({when}). Пізніші зміни буде втрачено.",
+	"updates.inApp.goingBack": "Повертаємо ваші дані, збережені до оновлення…",
+	"updates.inApp.goBackStopped": "Не вдалося повернутися: {message}"
 }

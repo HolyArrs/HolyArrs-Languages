@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Folder musim diubah pada {n} judul",
 	"library.report.seasonFolders.many": "Folder musim diubah pada {n} judul",
 	"library.report.seasonFolders.partOne": "Folder musim diubah pada {ok} dari {total} judul",
-	"library.report.seasonFolders.partMany": "Folder musim diubah pada {ok} dari {total} judul"
+	"library.report.seasonFolders.partMany": "Folder musim diubah pada {ok} dari {total} judul",
+	"library.missingSubs.typeMore": "Menampilkan {n} pertama. Ketik untuk mencari sisanya."
 }

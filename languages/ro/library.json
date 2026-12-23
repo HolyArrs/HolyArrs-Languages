@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Dosare de sezon schimbate pe {n} titlu",
 	"library.report.seasonFolders.many": "Dosare de sezon schimbate pe {n} titluri",
 	"library.report.seasonFolders.partOne": "Dosare de sezon schimbate pe {ok} din {total} titlu",
-	"library.report.seasonFolders.partMany": "Dosare de sezon schimbate pe {ok} din {total} titluri"
+	"library.report.seasonFolders.partMany": "Dosare de sezon schimbate pe {ok} din {total} titluri",
+	"library.missingSubs.typeMore": "Se afișează primele {n}. Scrie ca să le găsești pe celelalte."
 }

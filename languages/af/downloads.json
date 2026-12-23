@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Kan nie spasie nagaan nie. Kyk na die vouers in Instellings > Aflaaihantering.",
 	"downloads.space.control": "HolyArrs kon nie hierdie oordrag laat pouseer of hervat nie. Kyk na die Aflaaier.",
 	"downloads.space.behind": "Wag vir {name}.",
-	"downloads.space.short": "Het nog {size} nodig."
+	"downloads.space.short": "Het nog {size} nodig.",
+	"downloads.filePoints.language": "Mis die taal wat die Kies-reëls wil hê"
 }

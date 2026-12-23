@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Seisoengidse gestel op {n} titel",
 	"library.report.seasonFolders.many": "Seisoengidse gestel op {n} titels",
 	"library.report.seasonFolders.partOne": "Seisoengidse gestel op {ok} van {total} titel",
-	"library.report.seasonFolders.partMany": "Seisoengidse gestel op {ok} van {total} titels"
+	"library.report.seasonFolders.partMany": "Seisoengidse gestel op {ok} van {total} titels",
+	"library.missingSubs.typeMore": "Wys die eerste {n}. Tik om die res te vind."
 }

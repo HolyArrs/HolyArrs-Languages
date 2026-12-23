@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "{n} ടൈറ്റിലിന്റെ സീസൺ ഫോൾഡറുകൾ മാറ്റി",
 	"library.report.seasonFolders.many": "{n} ടൈറ്റിലുകളുടെ സീസൺ ഫോൾഡറുകൾ മാറ്റി",
 	"library.report.seasonFolders.partOne": "{total}-ൽ {ok} ടൈറ്റിലിന്റെ സീസൺ ഫോൾഡറുകൾ മാറ്റി",
-	"library.report.seasonFolders.partMany": "{total}-ൽ {ok} ടൈറ്റിലുകളുടെ സീസൺ ഫോൾഡറുകൾ മാറ്റി"
+	"library.report.seasonFolders.partMany": "{total}-ൽ {ok} ടൈറ്റിലുകളുടെ സീസൺ ഫോൾഡറുകൾ മാറ്റി",
+	"library.missingSubs.typeMore": "ആദ്യത്തെ {n} എണ്ണം കാണിക്കുന്നു. ബാക്കിയുള്ളവ കണ്ടെത്താൻ ടൈപ്പ് ചെയ്യുക."
 }

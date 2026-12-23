@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "Η {version} βλέπει ότι τα δεδομένα είναι νεότερα και εμφανίζει μια σελίδα. Εκεί, πληκτρολογήστε τον κωδικό μίας χρήσης από το <code>docker logs <container></code> και πατήστε <b>Επαναφορά των δεδομένων πριν από την ενημέρωση</b>. Μετά το HolyArrs ξεκινά με αυτά τα δεδομένα.",
 	"updates.goBack.title": "Επιστροφή στην {version}",
 	"updates.newSince": "Νέα από την έκδοσή σας",
-	"updates.privacy": "Σε κάθε έλεγχο το HolyArrs ρωτά το api.github.com για την τελευταία κυκλοφορία και στέλνει μόνο την κεφαλίδα User-Agent: HolyArrs/{version}. Χωρίς λογαριασμό, χωρίς λίστα των πολυμέσων σας, χωρίς άλλα δεδομένα.",
+	"updates.privacy": "Σε κάθε έλεγχο το HolyArrs ρωτά το updates.holyarrs.com για τη νεότερη έκδοση, ή το api.github.com αν εκείνο δεν απαντήσει. Αν έχετε δική σας Ροή εκδόσεων, ρωτά εκείνη τη διεύθυνση, και το updates.holyarrs.com μόνο για να εγκαταστήσει ενημερώσεις στην εφαρμογή. Στέλνει μόνο την κεφαλίδα User-Agent: HolyArrs/{version}. Χωρίς λογαριασμό, χωρίς λίστα των πολυμέσων σας, χωρίς άλλα δεδομένα.",
 	"updates.reader.none": "Δεν υπάρχει ακόμη έγκυρη αναζήτηση",
 	"updates.releases.fewer": "Εμφάνιση λιγότερων",
 	"updates.releases.loading": "Φόρτωση κυκλοφοριών…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Έλεγχοι ενημερώσεων εφαρμογής",
 	"updates.outside.on": "Ενεργό",
 	"updates.outside.off": "Ανενεργό",
-	"updates.outside.offline": "Ανενεργό: λειτουργία εκτός σύνδεσης"
+	"updates.outside.offline": "Ανενεργό: λειτουργία εκτός σύνδεσης",
+	"updates.inApp.goBackData": "Επιστροφή στην {version}; Το HolyArrs θα επανεκκινηθεί με τα δεδομένα σας όπως ήταν λίγο πριν από την ενημέρωση ({when}). Οι αλλαγές που έγιναν από τότε θα χαθούν.",
+	"updates.inApp.goingBack": "Επαναφορά των δεδομένων που είχατε πριν από την ενημέρωση…",
+	"updates.inApp.goBackStopped": "Η επιστροφή απέτυχε: {message}"
 }

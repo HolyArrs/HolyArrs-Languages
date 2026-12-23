@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Папките за сезони са променени за {n} заглавие",
 	"library.report.seasonFolders.many": "Папките за сезони са променени за {n} заглавия",
 	"library.report.seasonFolders.partOne": "Папките за сезони са променени за {ok} от {total} заглавие",
-	"library.report.seasonFolders.partMany": "Папките за сезони са променени за {ok} от {total} заглавия"
+	"library.report.seasonFolders.partMany": "Папките за сезони са променени за {ok} от {total} заглавия",
+	"library.missingSubs.typeMore": "Показват се първите {n}. Пишете, за да намерите останалите."
 }
