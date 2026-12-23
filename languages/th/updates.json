@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} จะเห็นว่าข้อมูลใหม่กว่าและแสดงหน้าหนึ่งแทน ที่นั่นให้พิมพ์รหัสใช้ครั้งเดียวจาก <code>docker logs <container></code> แล้วกด <b>นำข้อมูลก่อนอัปเดตกลับมา</b> จากนั้น HolyArrs จะเริ่มด้วยข้อมูลนั้น",
 	"updates.goBack.title": "ย้อนกลับไป {version}",
 	"updates.newSince": "ใหม่ตั้งแต่เวอร์ชันของคุณ",
-	"updates.privacy": "ทุกครั้งที่ตรวจ HolyArrs จะถาม api.github.com หารีลีสล่าสุด โดยส่งเพียงเฮดเดอร์ User-Agent: HolyArrs/{version} ไม่มีบัญชี ไม่มีรายการสื่อของคุณ และไม่มีข้อมูลอื่น",
+	"updates.privacy": "ทุกครั้งที่ตรวจ HolyArrs จะถาม updates.holyarrs.com หาเวอร์ชันล่าสุด หรือถาม api.github.com ถ้าที่แรกไม่ตอบ ถ้าคุณตั้งฟีดการเผยแพร่ของตัวเอง จะถามที่อยู่นั้นแทน และใช้ updates.holyarrs.com เฉพาะตอนติดตั้งอัปเดตในแอป โดยส่งเพียงเฮดเดอร์ User-Agent: HolyArrs/{version} ไม่มีบัญชี ไม่มีรายการสื่อของคุณ และไม่มีข้อมูลอื่น",
 	"updates.reader.none": "ยังไม่มีการค้นหาที่ดี",
 	"updates.releases.fewer": "แสดงน้อยลง",
 	"updates.releases.loading": "กำลังโหลดรีลีส…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "การตรวจหาอัปเดตแอป",
 	"updates.outside.on": "เปิด",
 	"updates.outside.off": "ปิด",
-	"updates.outside.offline": "ปิด: โหมดออฟไลน์"
+	"updates.outside.offline": "ปิด: โหมดออฟไลน์",
+	"updates.inApp.goBackData": "ย้อนกลับไป {version} ไหม HolyArrs จะรีสตาร์ตพร้อมข้อมูลของคุณจากช่วงก่อนอัปเดต ({when}) และการเปลี่ยนแปลงหลังจากนั้นจะหายไป",
+	"updates.inApp.goingBack": "กำลังกู้คืนข้อมูลของคุณจากก่อนอัปเดต…",
+	"updates.inApp.goBackStopped": "ย้อนกลับไม่สำเร็จ: {message}"
 }

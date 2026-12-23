@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Pastas de temporada alteradas em {n} título",
 	"library.report.seasonFolders.many": "Pastas de temporada alteradas em {n} títulos",
 	"library.report.seasonFolders.partOne": "Pastas de temporada alteradas em {ok} de {total} título",
-	"library.report.seasonFolders.partMany": "Pastas de temporada alteradas em {ok} de {total} títulos"
+	"library.report.seasonFolders.partMany": "Pastas de temporada alteradas em {ok} de {total} títulos",
+	"library.missingSubs.typeMore": "A mostrar os primeiros {n}. Escreva para encontrar os restantes."
 }

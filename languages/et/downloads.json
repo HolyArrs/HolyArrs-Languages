@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Ruumi ei saa kontrollida. Kontrolli kaustu jaotises Seaded > Allalaadimiste käsitlemine.",
 	"downloads.space.control": "HolyArrs ei saanud seda ülekannet peatada ega jätkata. Kontrolli allalaadijat.",
 	"downloads.space.behind": "Ootab: {name}.",
-	"downloads.space.short": "Vaja on veel {size}."
+	"downloads.space.short": "Vaja on veel {size}.",
+	"downloads.filePoints.language": "Puudub valikureeglite soovitud keel"
 }

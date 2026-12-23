@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} sér að gögnin eru nýrri og sýnir síðu í staðinn. Þar slærðu inn einnota kóðann úr <code>docker logs <container></code> og ýtir á <b>Setja gögnin frá því fyrir uppfærslu aftur</b>. HolyArrs ræsist þá á þeim gögnum.",
 	"updates.goBack.title": "Fara aftur í {version}",
 	"updates.newSince": "Nýtt frá þinni útgáfu",
-	"updates.privacy": "Við hverja athugun spyr HolyArrs api.github.com um nýjustu útgáfu og sendir aðeins hausinn User-Agent: HolyArrs/{version}. Enginn aðgangur, enginn listi yfir efnið þitt, engin önnur gögn.",
+	"updates.privacy": "Við hverja athugun spyr HolyArrs updates.holyarrs.com um nýjustu útgáfu, eða api.github.com ef ekkert svar berst. Með þínum eigin Útgáfustraumi spyr HolyArrs það vistfang í staðinn, og updates.holyarrs.com aðeins til að setja upp uppfærslur í appinu. Það sendir aðeins hausinn User-Agent: HolyArrs/{version}. Enginn aðgangur, enginn listi yfir efnið þitt, engin önnur gögn.",
 	"updates.reader.none": "Engin góð uppfletting enn",
 	"updates.releases.fewer": "Sýna færri",
 	"updates.releases.loading": "Hleð útgáfum…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Leit að uppfærslum á appinu",
 	"updates.outside.on": "Á",
 	"updates.outside.off": "Slökkt",
-	"updates.outside.offline": "Slökkt: ótengdur hamur"
+	"updates.outside.offline": "Slökkt: ótengdur hamur",
+	"updates.inApp.goBackData": "Fara aftur í {version}? HolyArrs endurræsist með gögnunum þínum frá því rétt fyrir uppfærsluna ({when}). Breytingar síðan þá tapast.",
+	"updates.inApp.goingBack": "Endurheimti gögnin þín frá því fyrir uppfærsluna…",
+	"updates.inApp.goBackStopped": "Ekki tókst að fara til baka: {message}"
 }

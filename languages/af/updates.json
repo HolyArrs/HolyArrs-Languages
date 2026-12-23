@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} sien dat sy data nuwer is en wys eerder 'n bladsy. Tik daar die eenmalige kode van <code>docker logs <container></code> en druk <b>Sit die data van voor die bywerking terug</b>. HolyArrs begin dan op daardie data.",
 	"updates.goBack.title": "Gaan terug na {version}",
 	"updates.newSince": "Nuut sedert joune",
-	"updates.privacy": "By elke kyk vra HolyArrs api.github.com vir die nuutste vrystelling en stuur net die kopskrif User-Agent: HolyArrs/{version}. Geen rekening, geen lys van jou media, geen ander data nie.",
+	"updates.privacy": "By elke kyk vra HolyArrs updates.holyarrs.com vir die nuutste weergawe, of api.github.com as dit nie antwoord nie. Met jou eie Vrystellingsvoer vra dit daardie adres in plaas daarvan, en updates.holyarrs.com net om bywerkings in die app te installeer. Dit stuur net die kopskrif User-Agent: HolyArrs/{version}. Geen rekening, geen lys van jou media, geen ander data nie.",
 	"updates.reader.none": "Nog geen goeie opsoek nie",
 	"updates.releases.fewer": "Wys minder",
 	"updates.releases.loading": "Laai vrystellings…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "App-bywerkingkontroles",
 	"updates.outside.on": "Aan",
 	"updates.outside.off": "Af",
-	"updates.outside.offline": "Af: vanlyn-modus"
+	"updates.outside.offline": "Af: vanlyn-modus",
+	"updates.inApp.goBackData": "Gaan terug na {version}? HolyArrs herbegin met jou data van net voor die bywerking ({when}). Veranderinge sedertdien gaan verlore.",
+	"updates.inApp.goingBack": "Herstel tans jou data van voor die bywerking…",
+	"updates.inApp.goBackStopped": "Kon nie teruggaan nie: {message}"
 }

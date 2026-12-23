@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} می‌بیند که داده‌ها جدیدتر هستند و به‌جای برنامه یک صفحه نشان می‌دهد. آنجا کد یک‌بارمصرف را از <code>docker logs <container></code> وارد کن و <b>بازگرداندن داده‌های پیش از به‌روزرسانی</b> را بزن. بعد HolyArrs با همان داده‌ها شروع می‌شود.",
 	"updates.goBack.title": "برگشت به {version}",
 	"updates.newSince": "تازه‌های بعد از نسخه تو",
-	"updates.privacy": "در هر بررسی، HolyArrs از api.github.com جدیدترین ریلیز را می‌پرسد و فقط هدر User-Agent: HolyArrs/{version} را می‌فرستد. بدون حساب، بدون فهرست رسانه‌هایت، بدون داده دیگر.",
+	"updates.privacy": "در هر بررسی، HolyArrs جدیدترین نسخه را از updates.holyarrs.com می‌پرسد، یا اگر پاسخ ندهد از api.github.com. اگر فید انتشار خودت را تنظیم کرده باشی، به‌جای آن‌ها از همان نشانی می‌پرسد و فقط برای نصب به‌روزرسانی‌ها درون برنامه سراغ updates.holyarrs.com می‌رود. فقط هدر User-Agent: HolyArrs/{version} را می‌فرستد. بدون حساب، بدون فهرست رسانه‌هایت، بدون داده دیگر.",
 	"updates.reader.none": "هنوز جستجوی خوبی نیست",
 	"updates.releases.fewer": "نمایش کمتر",
 	"updates.releases.loading": "در حال بارگیری ریلیزها…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "بررسی به‌روزرسانی برنامه",
 	"updates.outside.on": "روشن",
 	"updates.outside.off": "خاموش",
-	"updates.outside.offline": "خاموش: حالت آفلاین"
+	"updates.outside.offline": "خاموش: حالت آفلاین",
+	"updates.inApp.goBackData": "به {version} برمی‌گردید؟ HolyArrs با داده‌های شما از درست پیش از به‌روزرسانی ({when}) دوباره راه‌اندازی می‌شود. تغییرهای بعد از آن از بین می‌روند.",
+	"updates.inApp.goingBack": "در حال برگرداندن داده‌های پیش از به‌روزرسانی…",
+	"updates.inApp.goBackStopped": "برگشت انجام نشد: {message}"
 }

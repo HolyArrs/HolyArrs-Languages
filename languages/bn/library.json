@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "{n}টি টাইটেলে সিজন ফোল্ডার বদলানো হয়েছে",
 	"library.report.seasonFolders.many": "{n}টি টাইটেলে সিজন ফোল্ডার বদলানো হয়েছে",
 	"library.report.seasonFolders.partOne": "{total}টির মধ্যে {ok}টি টাইটেলে সিজন ফোল্ডার বদলানো হয়েছে",
-	"library.report.seasonFolders.partMany": "{total}টির মধ্যে {ok}টি টাইটেলে সিজন ফোল্ডার বদলানো হয়েছে"
+	"library.report.seasonFolders.partMany": "{total}টির মধ্যে {ok}টি টাইটেলে সিজন ফোল্ডার বদলানো হয়েছে",
+	"library.missingSubs.typeMore": "প্রথম {n}টি দেখানো হচ্ছে। বাকিগুলো খুঁজতে টাইপ করুন।"
 }

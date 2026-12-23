@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Hooaja kaustu muudeti {n} pealkirjale",
 	"library.report.seasonFolders.many": "Hooaja kaustu muudeti {n} pealkirjale",
 	"library.report.seasonFolders.partOne": "Hooaja kaustu muudeti {ok}/{total} pealkirjale",
-	"library.report.seasonFolders.partMany": "Hooaja kaustu muudeti {ok}/{total} pealkirjale"
+	"library.report.seasonFolders.partMany": "Hooaja kaustu muudeti {ok}/{total} pealkirjale",
+	"library.missingSubs.typeMore": "Näitan esimest {n}. Ülejäänute leidmiseks kirjuta."
 }

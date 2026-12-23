@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Mape sezon spremenjene za {n} naslov",
 	"library.report.seasonFolders.many": "Mape sezon spremenjene za naslove: {n}",
 	"library.report.seasonFolders.partOne": "Mape sezon spremenjene za {ok} od {total} naslova",
-	"library.report.seasonFolders.partMany": "Mape sezon spremenjene za {ok} od {total} naslovov"
+	"library.report.seasonFolders.partMany": "Mape sezon spremenjene za {ok} od {total} naslovov",
+	"library.missingSubs.typeMore": "Prikazanih je prvih {n}. Za ostale začni tipkati."
 }

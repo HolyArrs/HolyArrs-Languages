@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Carpetes de temporada canviades a {n} títol",
 	"library.report.seasonFolders.many": "Carpetes de temporada canviades a {n} títols",
 	"library.report.seasonFolders.partOne": "Carpetes de temporada canviades a {ok} de {total} títol",
-	"library.report.seasonFolders.partMany": "Carpetes de temporada canviades a {ok} de {total} títols"
+	"library.report.seasonFolders.partMany": "Carpetes de temporada canviades a {ok} de {total} títols",
+	"library.missingSubs.typeMore": "Es mostren els primers {n}. Escriu per trobar la resta."
 }

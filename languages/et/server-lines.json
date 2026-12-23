@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "see varasem torrent on qBittorrentis endiselt peatatud. Jätka seal ja proovi uuesti või vali mõni muu väljalase",
 	"server.downloads.the-decision-for-this-has-changed": "otsus selle ({noun}) kohta on muutunud",
 	"server.accounts.the-callback-address-must-be-an": "tagasikutsumise aadress peab olema https:// aadress; ava HolyArrs https:// kaudu",
-	"server.migrate.stop-looking-for-deleted-tracks": "Ära otsi kustutatud lugusid"
+	"server.migrate.stop-looking-for-deleted-tracks": "Ära otsi kustutatud lugusid",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "kaotas väljalaskele {release}: protokoll (Usenet ei vaja seedereid)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} jääb teisele koopiale; see 4K koopia ootab kvaliteeti 2160p",
+	"server.downloads.the-release-was-turned-down-before": "väljalase lükati tagasi enne selle saatmist",
+	"server.updates.an-update-is-being-installed-try": "uuendust paigaldatakse; proovi uuesti, kui see on valmis",
+	"server.updates.only-the-owner-can-put-back": "uuenduseelseid andmeid saab taastada ainult omanik",
+	"server.updates.the-backup-from-before-the-update": "uuenduseelne varukoopia pole veel valmis; proovi mõne minuti pärast uuesti või vaata logi",
+	"server.updates.the-older-version-cannot-read-the": "vanem versioon ei saa uuenduseelseid andmeid lugeda, seega midagi ei muudetud; vaata logi"
 }

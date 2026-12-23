@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version}, verilerinin daha yeni olduğunu görür ve bunun yerine bir sayfa gösterir. Orada <code>docker logs <container></code> çıktısındaki tek kullanımlık kodu yaz ve <b>Güncellemeden önceki verileri geri yükle</b> düğmesine bas. HolyArrs sonra bu verilerle başlar.",
 	"updates.goBack.title": "{version} sürümüne dön",
 	"updates.newSince": "Seninkinden bu yana yeni",
-	"updates.privacy": "Her denetimde HolyArrs, api.github.com'dan en yeni sürümü sorar ve yalnızca şu başlığı gönderir: User-Agent: HolyArrs/{version}. Hesap yok, medya listen yok, başka veri yok.",
+	"updates.privacy": "Her denetimde HolyArrs en yeni sürümü updates.holyarrs.com'a, yanıt alamazsa api.github.com'a sorar. Kendi Sürüm feed'in varsa bunların yerine o adrese sorar, updates.holyarrs.com'a ise yalnızca uygulama içi güncellemeleri yüklemek için bağlanır. Yalnızca şu başlığı gönderir: User-Agent: HolyArrs/{version}. Hesap yok, medya listen yok, başka veri yok.",
 	"updates.reader.none": "Henüz iyi bir sorgu yok",
 	"updates.releases.fewer": "Daha az göster",
 	"updates.releases.loading": "Sürümler yükleniyor…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Uygulama güncelleme denetimleri",
 	"updates.outside.on": "Açık",
 	"updates.outside.off": "Kapalı",
-	"updates.outside.offline": "Kapalı: çevrimdışı mod"
+	"updates.outside.offline": "Kapalı: çevrimdışı mod",
+	"updates.inApp.goBackData": "{version} sürümüne dönülsün mü? HolyArrs, güncellemeden hemen önceki verilerinizle ({when}) yeniden başlar. O zamandan sonraki değişiklikler kaybolur.",
+	"updates.inApp.goingBack": "Güncellemeden önceki verileriniz geri yükleniyor…",
+	"updates.inApp.goBackStopped": "Geri dönülemedi: {message}"
 }

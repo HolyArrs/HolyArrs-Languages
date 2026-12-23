@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "هذا التورنت السابق لا يزال موقوفًا مؤقتًا في qBittorrent. استأنفه هناك وحاول مرة أخرى، أو اختر إصدارًا آخر",
 	"server.downloads.the-decision-for-this-has-changed": "تغيّر القرار الخاص بهذا الـ {noun}",
 	"server.accounts.the-callback-address-must-be-an": "يجب أن يكون عنوان رد الاتصال عنوان https://؛ افتح HolyArrs عبر https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "التوقف عن البحث عن المقاطع المحذوفة"
+	"server.migrate.stop-looking-for-deleted-tracks": "التوقف عن البحث عن المقاطع المحذوفة",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "خسر أمام {release} في البروتوكول (لا يحتاج Usenet إلى مشاركين)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} متروك للنسخة الأخرى؛ نسخة 4K هذه تنتظر 2160p",
+	"server.downloads.the-release-was-turned-down-before": "تم استبعاد الإصدار قبل إرساله",
+	"server.updates.an-update-is-being-installed-try": "يجري تثبيت تحديث؛ حاول مرة أخرى عند انتهائه",
+	"server.updates.only-the-owner-can-put-back": "المالك وحده يستطيع استعادة بيانات ما قبل التحديث",
+	"server.updates.the-backup-from-before-the-update": "النسخة الاحتياطية لما قبل التحديث ليست جاهزة بعد؛ حاول مرة أخرى بعد بضع دقائق، أو راجع السجل",
+	"server.updates.the-older-version-cannot-read-the": "لا يستطيع الإصدار الأقدم قراءة بيانات ما قبل التحديث، لذا لم يتغير شيء؛ راجع السجل"
 }

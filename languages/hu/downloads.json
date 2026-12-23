@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "A hely nem ellenőrizhető. Nézze meg a mappákat a Beállítások > Letöltések kezelése oldalon.",
 	"downloads.space.control": "A HolyArrs nem tudta szüneteltetni vagy folytatni ezt az átvitelt. Ellenőrizze a letöltőt.",
 	"downloads.space.behind": "Várakozás erre: {name}.",
-	"downloads.space.short": "Még {size} kell."
+	"downloads.space.short": "Még {size} kell.",
+	"downloads.filePoints.language": "Nem felel meg a Kiválasztási szabályokban kívánt nyelvnek"
 }

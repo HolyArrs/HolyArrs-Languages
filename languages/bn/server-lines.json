@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "এই আগের টরেন্টটি qBittorrent-এ এখনও থামানো আছে। সেখানে চালু করে আবার চেষ্টা করুন, অথবা অন্য রিলিজ বেছে নিন",
 	"server.downloads.the-decision-for-this-has-changed": "এই {noun}-এর সিদ্ধান্ত বদলে গেছে",
 	"server.accounts.the-callback-address-must-be-an": "কলব্যাক ঠিকানা অবশ্যই https:// ঠিকানা হতে হবে; HolyArrs https:// দিয়ে খুলুন",
-	"server.migrate.stop-looking-for-deleted-tracks": "মুছে ফেলা ট্র্যাক আর খুঁজবে না"
+	"server.migrate.stop-looking-for-deleted-tracks": "মুছে ফেলা ট্র্যাক আর খুঁজবে না",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "{release}-এর কাছে হেরেছে: প্রোটোকল (Usenet-এ সিডার লাগে না)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} অন্য কপির জন্য রাখা হয়েছে; এই 4K কপি 2160p-এর অপেক্ষায় আছে",
+	"server.downloads.the-release-was-turned-down-before": "পাঠানোর আগেই রিলিজটি বাতিল করা হয়েছে",
+	"server.updates.an-update-is-being-installed-try": "একটি আপডেট ইনস্টল হচ্ছে; শেষ হলে আবার চেষ্টা করুন",
+	"server.updates.only-the-owner-can-put-back": "শুধু ওনার আপডেটের আগের ডেটা ফিরিয়ে আনতে পারেন",
+	"server.updates.the-backup-from-before-the-update": "আপডেটের আগের ব্যাকআপ এখনো প্রস্তুত নয়; কয়েক মিনিট পরে আবার চেষ্টা করুন, অথবা লগ দেখুন",
+	"server.updates.the-older-version-cannot-read-the": "পুরোনো সংস্করণটি আপডেটের আগের ডেটা পড়তে পারে না, তাই কিছুই বদলানো হয়নি; লগ দেখুন"
 }

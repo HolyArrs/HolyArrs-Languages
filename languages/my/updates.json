@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} သည် ၎င်း၏ဒေတာ ပိုသစ်ကြောင်း မြင်ပြီး စာမျက်နှာတစ်ခု ပြမည်။ ထိုနေရာတွင် <code>docker logs <container></code> မှ တစ်ကြိမ်သုံးကုဒ်ကို ရိုက်ပြီး <b>အပ်ဒိတ်မတိုင်မီ ဒေတာကို ပြန်ထားရန်</b> ကို နှိပ်ပါ။ ထို့နောက် HolyArrs သည် ထိုဒေတာဖြင့် စတင်မည်။",
 	"updates.goBack.title": "{version} သို့ ပြန်သွားရန်",
 	"updates.newSince": "သင့်ဗားရှင်းနောက်ပိုင်း အသစ်များ",
-	"updates.privacy": "စစ်တိုင်း HolyArrs သည် api.github.com ထံ နောက်ဆုံးထုတ်ဝေမှုကို မေးပြီး User-Agent: HolyArrs/{version} header ကိုသာ ပို့သည်။ အကောင့်မရှိ၊ သင့်မီဒီယာစာရင်း မပါ၊ အခြားဒေတာ မပါ။",
+	"updates.privacy": "စစ်တိုင်း HolyArrs သည် updates.holyarrs.com ထံ နောက်ဆုံးဗားရှင်းကို မေးပြီး ၎င်းက မဖြေလျှင် api.github.com ကို မေးသည်။ သင့်ကိုယ်ပိုင် Release feed ရှိလျှင် ထိုလိပ်စာကိုသာ မေးပြီး အက်ပ်ထဲတွင် အပ်ဒိတ်များ ထည့်သွင်းရန်အတွက်သာ updates.holyarrs.com ကို သုံးသည်။ User-Agent: HolyArrs/{version} header ကိုသာ ပို့သည်။ အကောင့်မရှိ၊ သင့်မီဒီယာစာရင်း မပါ၊ အခြားဒေတာ မပါ။",
 	"updates.reader.none": "ကောင်းသော ရှာဖွေမှု မရှိသေးပါ",
 	"updates.releases.fewer": "နည်းနည်းသာ ပြရန်",
 	"updates.releases.loading": "ထုတ်ဝေမှုများ ဖွင့်နေသည်…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "အက်ပ် အပ်ဒိတ် စစ်ဆေးခြင်း",
 	"updates.outside.on": "ဖွင့်",
 	"updates.outside.off": "ပိတ်",
-	"updates.outside.offline": "ပိတ်: အော့ဖ်လိုင်းမုဒ်"
+	"updates.outside.offline": "ပိတ်: အော့ဖ်လိုင်းမုဒ်",
+	"updates.inApp.goBackData": "{version} သို့ ပြန်သွားမလား? HolyArrs သည် အပ်ဒိတ်မလုပ်မီလေးက ({when}) သင့်ဒေတာဖြင့် ပြန်စမည်။ ထိုအချိန်မှစ၍ ပြောင်းလဲမှုများ ပျောက်မည်။",
+	"updates.inApp.goingBack": "အပ်ဒိတ်မလုပ်မီက သင့်ဒေတာကို ပြန်ယူနေသည်…",
+	"updates.inApp.goBackStopped": "ပြန်သွား၍ မရပါ: {message}"
 }

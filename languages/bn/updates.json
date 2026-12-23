@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} দেখে যে ডেটা নতুন, তাই একটি পেজ দেখায়। সেখানে <code>docker logs <container></code> থেকে একবারের কোডটি লিখে <b>আপডেটের আগের ডেটা ফিরিয়ে আনুন</b> চাপুন। তারপর HolyArrs ওই ডেটা নিয়ে চালু হয়।",
 	"updates.goBack.title": "{version}-এ ফিরে যান",
 	"updates.newSince": "আপনারটির পর নতুন",
-	"updates.privacy": "প্রতিবার চেকের সময় HolyArrs api.github.com-কে সবচেয়ে নতুন রিলিজ জিজ্ঞেস করে, শুধু User-Agent: HolyArrs/{version} হেডার পাঠিয়ে। কোনো অ্যাকাউন্ট নয়, আপনার মিডিয়ার তালিকা নয়, অন্য কোনো ডেটা নয়।",
+	"updates.privacy": "প্রতিবার চেকের সময় HolyArrs updates.holyarrs.com-কে সবচেয়ে নতুন সংস্করণ জিজ্ঞেস করে, সেখান থেকে উত্তর না এলে api.github.com-কে। আপনার নিজের রিলিজ ফিড থাকলে সেই ঠিকানাকেই জিজ্ঞেস করে, আর updates.holyarrs.com-কে শুধু অ্যাপে আপডেট ইনস্টল করার জন্য। শুধু User-Agent: HolyArrs/{version} হেডার পাঠায়। কোনো অ্যাকাউন্ট নয়, আপনার মিডিয়ার তালিকা নয়, অন্য কোনো ডেটা নয়।",
 	"updates.reader.none": "এখনো ভালো লুকআপ নেই",
 	"updates.releases.fewer": "কম দেখান",
 	"updates.releases.loading": "রিলিজ লোড হচ্ছে…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "অ্যাপ আপডেট যাচাই",
 	"updates.outside.on": "চালু",
 	"updates.outside.off": "বন্ধ",
-	"updates.outside.offline": "বন্ধ: অফলাইন মোড"
+	"updates.outside.offline": "বন্ধ: অফলাইন মোড",
+	"updates.inApp.goBackData": "{version}-এ ফিরে যাবেন? আপডেটের ঠিক আগের ({when}) ডেটা নিয়ে HolyArrs রিস্টার্ট হবে। তার পরের বদলগুলো হারিয়ে যাবে।",
+	"updates.inApp.goingBack": "আপডেটের আগের ডেটা ফিরিয়ে আনা হচ্ছে…",
+	"updates.inApp.goBackStopped": "ফিরে যাওয়া যায়নি: {message}"
 }

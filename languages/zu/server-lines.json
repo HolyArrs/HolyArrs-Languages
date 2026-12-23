@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "le torrent yangaphambilini isamisiwe ku-qBittorrent. Iqhubeke lapho bese uzama futhi, noma ukhethe Ukukhishwa okunye",
 	"server.downloads.the-decision-for-this-has-changed": "isinqumo sale {noun} sishintshile",
 	"server.accounts.the-callback-address-must-be-an": "i-address ye-callback kumele ibe i-address ye-https://; vula i-HolyArrs nge-https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Yeka ukufuna amathrekhi asusiwe"
+	"server.migrate.stop-looking-for-deleted-tracks": "Yeka ukufuna amathrekhi asusiwe",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "yehlulwe yi-{release}: iphrothokholi (i-Usenet ayidingi ama-seeder)",
+	"server.mediafiles.is-left-to-the-other-copy": "i-{step} ishiyelwe enye ikhophi; le khophi ye-4K ilinde i-2160p",
+	"server.downloads.the-release-was-turned-down-before": "i-Release yenqatshwe ngaphambi kokuthunyelwa",
+	"server.updates.an-update-is-being-installed-try": "kufakwa isibuyekezo; zama futhi uma sekuqediwe",
+	"server.updates.only-the-owner-can-put-back": "umnikazi kuphela ongabuyisela idatha yangaphambi kwesibuyekezo",
+	"server.updates.the-backup-from-before-the-update": "isipele sangaphambi kwesibuyekezo asikakalungi; zama futhi emizuzwini embalwa, noma ubone ilogi",
+	"server.updates.the-older-version-cannot-read-the": "inguqulo endala ayikwazi ukufunda idatha yangaphambi kwesibuyekezo, ngakho akukho okushintshiwe; bona ilogi"
 }

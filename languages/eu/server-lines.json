@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "torrent zahar hau pausatuta dago oraindik qBittorrent-en. Berrekin han eta saiatu berriro, edo aukeratu beste argitalpen bat",
 	"server.downloads.the-decision-for-this-has-changed": "({noun}) honen erabakia aldatu da",
 	"server.accounts.the-callback-address-must-be-an": "itzulera-helbideak https:// helbidea izan behar du; ireki HolyArrs https:// bidez",
-	"server.migrate.stop-looking-for-deleted-tracks": "Utzi ezabatutako pistak bilatzeari"
+	"server.migrate.stop-looking-for-deleted-tracks": "Utzi ezabatutako pistak bilatzeari",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "{release} argitalpenaren aurka galdu du: protokoloa (Usenetek ez du emailerik behar)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} beste kopiarentzat uzten da; 4K kopia hau 2160p-ren zain dago",
+	"server.downloads.the-release-was-turned-down-before": "argitalpena bidali aurretik baztertu zen",
+	"server.updates.an-update-is-being-installed-try": "eguneraketa bat instalatzen ari da; saiatu berriro amaitzen denean",
+	"server.updates.only-the-owner-can-put-back": "jabeak bakarrik berreskura ditzake eguneratu aurreko datuak",
+	"server.updates.the-backup-from-before-the-update": "eguneratu aurreko babeskopia ez dago prest oraindik; saiatu berriro minutu batzuk barru, edo ikusi erregistroa",
+	"server.updates.the-older-version-cannot-read-the": "bertsio zaharragoak ezin ditu eguneratu aurreko datuak irakurri, beraz ez da ezer aldatu; ikusi erregistroa"
 }

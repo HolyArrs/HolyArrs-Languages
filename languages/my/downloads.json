@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "နေရာကို စစ်၍ မရပါ။ ဆက်တင်များ > ဒေါင်းလုဒ် ကိုင်တွယ်ပုံ ထဲရှိ ဖိုလ်ဒါများကို စစ်ကြည့်ပါ။",
 	"downloads.space.control": "HolyArrs က ဤလွှဲပြောင်းမှုကို ခဏရပ်ရန် သို့မဟုတ် ပြန်စရန် မလုပ်နိုင်ခဲ့ပါ။ Downloader ကို စစ်ကြည့်ပါ။",
 	"downloads.space.behind": "{name} ကို စောင့်နေသည်။",
-	"downloads.space.short": "နောက်ထပ် {size} လိုသည်။"
+	"downloads.space.short": "နောက်ထပ် {size} လိုသည်။",
+	"downloads.filePoints.language": "ရွေးချယ်စည်းမျဉ်းများ လိုချင်သော ဘာသာစကား မပါပါ"
 }

@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Kan ikke tjekke pladsen. Tjek mapperne i Indstillinger > Download-håndtering.",
 	"downloads.space.control": "HolyArrs kunne ikke sætte denne overførsel på pause eller genoptage den. Tjek downloaderen.",
 	"downloads.space.behind": "Venter på {name}.",
-	"downloads.space.short": "Mangler {size} mere."
+	"downloads.space.short": "Mangler {size} mere.",
+	"downloads.filePoints.language": "Har ikke det sprog, Valgreglerne ønsker"
 }

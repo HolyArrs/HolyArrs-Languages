@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "энэ өмнөх торрент qBittorrent дээр одоо ч түр зогссон хэвээр байна. Тэнд үргэлжлүүлээд дахин оролдох эсвэл өөр Хувилбар сонгоно уу",
 	"server.downloads.the-decision-for-this-has-changed": "энэ {noun}-ийн шийдвэр өөрчлөгдсөн",
 	"server.accounts.the-callback-address-must-be-an": "callback хаяг нь https:// хаяг байх ёстой; HolyArrs-ыг https:// -ээр нээнэ үү",
-	"server.migrate.stop-looking-for-deleted-tracks": "Устгагдсан дууг хайхаа болих"
+	"server.migrate.stop-looking-for-deleted-tracks": "Устгагдсан дууг хайхаа болих",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "протоколоор {release}-д ялагдсан (Usenet-д сийдер хэрэггүй)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step}-г нөгөө хуулбарт үлдээсэн; энэ 4K хуулбар 2160p-г хүлээж байна",
+	"server.downloads.the-release-was-turned-down-before": "илгээхээс өмнө гаргалтаас татгалзсан",
+	"server.updates.an-update-is-being-installed-try": "шинэчлэлт суулгаж байна; дууссаны дараа дахин оролдоно уу",
+	"server.updates.only-the-owner-can-put-back": "зөвхөн эзэн шинэчлэлтийн өмнөх өгөгдлийг сэргээж чадна",
+	"server.updates.the-backup-from-before-the-update": "шинэчлэлтийн өмнөх нөөц хараахан бэлэн болоогүй; хэдэн минутын дараа дахин оролдох эсвэл логийг харна уу",
+	"server.updates.the-older-version-cannot-read-the": "хуучин хувилбар шинэчлэлтийн өмнөх өгөгдлийг уншиж чадахгүй тул юу ч өөрчлөөгүй; логийг харна уу"
 }

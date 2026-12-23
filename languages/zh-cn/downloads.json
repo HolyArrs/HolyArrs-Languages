@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "无法检查空间。请在 设置 > 下载处理 中检查文件夹。",
 	"downloads.space.control": "HolyArrs 无法暂停或恢复此传输。请检查下载器。",
 	"downloads.space.behind": "正在等待 {name}。",
-	"downloads.space.short": "还需要 {size}。"
+	"downloads.space.short": "还需要 {size}。",
+	"downloads.filePoints.language": "不是挑选规则想要的语言"
 }

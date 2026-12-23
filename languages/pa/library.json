@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "{n} ਸਿਰਲੇਖ 'ਤੇ ਸੀਜ਼ਨ ਫ਼ੋਲਡਰ ਸੈੱਟ",
 	"library.report.seasonFolders.many": "{n} ਸਿਰਲੇਖਾਂ 'ਤੇ ਸੀਜ਼ਨ ਫ਼ੋਲਡਰ ਸੈੱਟ",
 	"library.report.seasonFolders.partOne": "{total} ਵਿੱਚੋਂ {ok} ਸਿਰਲੇਖ 'ਤੇ ਸੀਜ਼ਨ ਫ਼ੋਲਡਰ ਸੈੱਟ",
-	"library.report.seasonFolders.partMany": "{total} ਵਿੱਚੋਂ {ok} ਸਿਰਲੇਖਾਂ 'ਤੇ ਸੀਜ਼ਨ ਫ਼ੋਲਡਰ ਸੈੱਟ"
+	"library.report.seasonFolders.partMany": "{total} ਵਿੱਚੋਂ {ok} ਸਿਰਲੇਖਾਂ 'ਤੇ ਸੀਜ਼ਨ ਫ਼ੋਲਡਰ ਸੈੱਟ",
+	"library.missingSubs.typeMore": "ਪਹਿਲੇ {n} ਦਿਖਾ ਰਹੇ ਹਾਂ। ਬਾਕੀ ਲੱਭਣ ਲਈ ਟਾਈਪ ਕਰੋ।"
 }

@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Kan ikke sjekke plassen. Sjekk mappene i Innstillinger > Nedlastingshåndtering.",
 	"downloads.space.control": "HolyArrs kunne ikke sette denne overføringen på pause eller fortsette den. Sjekk nedlasteren.",
 	"downloads.space.behind": "Venter på {name}.",
-	"downloads.space.short": "Trenger {size} til."
+	"downloads.space.short": "Trenger {size} til.",
+	"downloads.filePoints.language": "Mangler språket valgreglene ønsker"
 }

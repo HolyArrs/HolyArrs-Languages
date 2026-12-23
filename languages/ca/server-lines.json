@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "aquest torrent anterior continua en pausa a qBittorrent. Reprèn-lo allà i torna-ho a provar, o tria un altre Llançament",
 	"server.downloads.the-decision-for-this-has-changed": "la decisió per a aquest {noun} ha canviat",
 	"server.accounts.the-callback-address-must-be-an": "l'adreça de retorn ha de ser una adreça https://; obre HolyArrs per https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Deixa de buscar pistes esborrades"
+	"server.migrate.stop-looking-for-deleted-tracks": "Deixa de buscar pistes esborrades",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "ha perdut contra {release} per protocol (Usenet no necessita llavors)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} es deixa per a l'altra còpia; aquesta còpia 4K espera 2160p",
+	"server.downloads.the-release-was-turned-down-before": "el Llançament s'ha descartat abans d'enviar-lo",
+	"server.updates.an-update-is-being-installed-try": "s'està instal·lant una actualització; torna-ho a provar quan acabi",
+	"server.updates.only-the-owner-can-put-back": "només el propietari pot restaurar les dades d'abans de l'actualització",
+	"server.updates.the-backup-from-before-the-update": "la còpia de seguretat d'abans de l'actualització encara no està a punt; torna-ho a provar d'aquí a uns minuts o mira el registre",
+	"server.updates.the-older-version-cannot-read-the": "la versió anterior no pot llegir les dades d'abans de l'actualització, així que no s'ha canviat res; mira el registre"
 }

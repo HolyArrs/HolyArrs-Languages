@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Não é possível verificar o espaço. Verifique as pastas em Definições > Tratamento de downloads.",
 	"downloads.space.control": "O HolyArrs não conseguiu pausar nem retomar esta transferência. Verifique o gestor de downloads.",
 	"downloads.space.behind": "A aguardar {name}.",
-	"downloads.space.short": "Precisa de mais {size}."
+	"downloads.space.short": "Precisa de mais {size}.",
+	"downloads.filePoints.language": "Não tem a língua que as regras de escolha pedem"
 }

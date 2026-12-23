@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "මාතෘකා {n}ක වාර ෆෝල්ඩර සැකසුවා",
 	"library.report.seasonFolders.many": "මාතෘකා {n}ක වාර ෆෝල්ඩර සැකසුවා",
 	"library.report.seasonFolders.partOne": "මාතෘකා {total} න් {ok} ක වාර ෆෝල්ඩර සැකසුවා",
-	"library.report.seasonFolders.partMany": "මාතෘකා {total} න් {ok} ක වාර ෆෝල්ඩර සැකසුවා"
+	"library.report.seasonFolders.partMany": "මාතෘකා {total} න් {ok} ක වාර ෆෝල්ඩර සැකසුවා",
+	"library.missingSubs.typeMore": "පළමු {n} පෙන්වයි. ඉතිරිය සොයා ගැනීමට ටයිප් කරන්න."
 }

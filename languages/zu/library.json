@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Amafolda amasizini asethwe esihlokweni esingu-{n}",
 	"library.report.seasonFolders.many": "Amafolda amasizini asethwe ezihlokweni ezingu-{n}",
 	"library.report.seasonFolders.partOne": "Amafolda amasizini asethwe esihlokweni esingu-{ok} kwangu-{total}",
-	"library.report.seasonFolders.partMany": "Amafolda amasizini asethwe ezihlokweni ezingu-{ok} kwangu-{total}"
+	"library.report.seasonFolders.partMany": "Amafolda amasizini asethwe ezihlokweni ezingu-{ok} kwangu-{total}",
+	"library.missingSubs.typeMore": "Kuboniswa izihloko zokuqala ezingu-{n}. Thayipha ukuze uthole ezinye."
 }

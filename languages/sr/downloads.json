@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Није могуће проверити простор. Проверите фасцикле у Подешавања > Обрада преузимања.",
 	"downloads.space.control": "HolyArrs није могао да паузира или настави овај пренос. Проверите преузимач.",
 	"downloads.space.behind": "Чека се {name}.",
-	"downloads.space.short": "Треба још {size}."
+	"downloads.space.short": "Треба још {size}.",
+	"downloads.filePoints.language": "Није на језику који траже Правила избора"
 }

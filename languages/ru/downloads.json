@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Не удаётся проверить место. Проверьте папки в Настройки > Обработка загрузок.",
 	"downloads.space.control": "HolyArrs не смог приостановить или возобновить эту передачу. Проверьте загрузчик.",
 	"downloads.space.behind": "Ожидание: {name}.",
-	"downloads.space.short": "Нужно ещё {size}."
+	"downloads.space.short": "Нужно ещё {size}.",
+	"downloads.filePoints.language": "Не на языке, который нужен по правилам отбора"
 }

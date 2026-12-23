@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Папки сезонов изменены для {n} названия",
 	"library.report.seasonFolders.many": "Папки сезонов изменены для {n} названий",
 	"library.report.seasonFolders.partOne": "Папки сезонов изменены для {ok} из {total} названия",
-	"library.report.seasonFolders.partMany": "Папки сезонов изменены для {ok} из {total} названий"
+	"library.report.seasonFolders.partMany": "Папки сезонов изменены для {ok} из {total} названий",
+	"library.missingSubs.typeMore": "Показаны первые {n}. Начните вводить название, чтобы найти остальные."
 }

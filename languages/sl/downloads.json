@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Prostora ni mogoče preveriti. Preverite mape v Nastavitve > Obravnava prenosov.",
 	"downloads.space.control": "HolyArrs ni mogel začasno ustaviti ali nadaljevati tega prenosa. Preverite prenašalnik.",
 	"downloads.space.behind": "Čakanje na {name}.",
-	"downloads.space.short": "Potrebuje še {size}."
+	"downloads.space.short": "Potrebuje še {size}.",
+	"downloads.filePoints.language": "Ni v jeziku, ki ga želijo pravila izbire"
 }

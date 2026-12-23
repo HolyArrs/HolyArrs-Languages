@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} thấy dữ liệu mới hơn nên hiện một trang thay thế. Tại đó, nhập mã dùng một lần từ <code>docker logs <container></code> rồi nhấn <b>Khôi phục dữ liệu trước khi cập nhật</b>. Sau đó HolyArrs khởi động với dữ liệu đó.",
 	"updates.goBack.title": "Quay lại {version}",
 	"updates.newSince": "Mới so với bản của bạn",
-	"updates.privacy": "Mỗi lần kiểm tra, HolyArrs hỏi api.github.com về bản phát hành mới nhất, chỉ gửi header User-Agent: HolyArrs/{version}. Không tài khoản, không danh sách media của bạn, không dữ liệu nào khác.",
+	"updates.privacy": "Mỗi lần kiểm tra, HolyArrs hỏi updates.holyarrs.com về phiên bản mới nhất, hoặc api.github.com nếu nơi đó không phản hồi. Nếu bạn dùng Nguồn cấp bản phát hành riêng, HolyArrs sẽ hỏi địa chỉ đó, và chỉ dùng updates.holyarrs.com để cài cập nhật trong ứng dụng. HolyArrs chỉ gửi header User-Agent: HolyArrs/{version}. Không tài khoản, không danh sách media của bạn, không dữ liệu nào khác.",
 	"updates.reader.none": "Chưa có kết quả tra cứu tốt",
 	"updates.releases.fewer": "Hiện ít hơn",
 	"updates.releases.loading": "Đang tải các bản phát hành…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Kiểm tra cập nhật ứng dụng",
 	"updates.outside.on": "Bật",
 	"updates.outside.off": "Tắt",
-	"updates.outside.offline": "Tắt: chế độ ngoại tuyến"
+	"updates.outside.offline": "Tắt: chế độ ngoại tuyến",
+	"updates.inApp.goBackData": "Quay lại {version}? HolyArrs sẽ khởi động lại với dữ liệu của bạn ngay trước khi cập nhật ({when}). Các thay đổi từ thời điểm đó đến nay sẽ mất.",
+	"updates.inApp.goingBack": "Đang khôi phục dữ liệu của bạn từ trước khi cập nhật…",
+	"updates.inApp.goBackStopped": "Không thể quay lại: {message}"
 }

@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "जगह जाँची नहीं जा सकती। सेटिंग > डाउनलोड हैंडलिंग में फ़ोल्डर देखें।",
 	"downloads.space.control": "HolyArrs इस ट्रांसफ़र को रोक या दोबारा शुरू नहीं कर सका। डाउनलोडर देखें।",
 	"downloads.space.behind": "{name} का इंतज़ार।",
-	"downloads.space.short": "{size} और चाहिए।"
+	"downloads.space.short": "{size} और चाहिए।",
+	"downloads.filePoints.language": "चुनाव के नियमों में माँगी गई भाषा नहीं है"
 }

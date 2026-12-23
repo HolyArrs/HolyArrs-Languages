@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "אי אפשר לבדוק את המקום. בדקו את התיקיות בהגדרות > טיפול בהורדות.",
 	"downloads.space.control": "HolyArrs לא הצליח להשהות או להמשיך את ההעברה הזו. בדקו את המוריד.",
 	"downloads.space.behind": "ממתין ל-{name}.",
-	"downloads.space.short": "דרושים עוד {size}."
+	"downloads.space.short": "דרושים עוד {size}.",
+	"downloads.filePoints.language": "לא בשפה הרצויה לפי כללי הבחירה"
 }

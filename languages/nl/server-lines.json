@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "deze eerdere torrent staat in qBittorrent nog op pauze. Hervat hem daar en probeer het opnieuw, of kies een andere release",
 	"server.downloads.the-decision-for-this-has-changed": "de beslissing voor deze {noun} is veranderd",
 	"server.accounts.the-callback-address-must-be-an": "het callback-adres moet een https://-adres zijn; open HolyArrs via https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Verwijderde nummers niet meer zoeken"
+	"server.migrate.stop-looking-for-deleted-tracks": "Verwijderde nummers niet meer zoeken",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "verloor van {release} op protocol (Usenet heeft geen seeders nodig)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} wordt aan de andere kopie overgelaten; deze 4K-kopie wacht op 2160p",
+	"server.downloads.the-release-was-turned-down-before": "de release werd afgekeurd voordat hij werd verzonden",
+	"server.updates.an-update-is-being-installed-try": "er wordt al een update geïnstalleerd; probeer het opnieuw als die klaar is",
+	"server.updates.only-the-owner-can-put-back": "alleen de eigenaar kan de gegevens van voor de update terugzetten",
+	"server.updates.the-backup-from-before-the-update": "de backup van voor de update is nog niet klaar; probeer het over een paar minuten opnieuw of bekijk de log",
+	"server.updates.the-older-version-cannot-read-the": "de oudere versie kan de gegevens van voor de update niet lezen, dus er is niets gewijzigd; zie de log"
 }

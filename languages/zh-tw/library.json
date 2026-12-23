@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "已為 {n} 部作品變更季資料夾",
 	"library.report.seasonFolders.many": "已為 {n} 部作品變更季資料夾",
 	"library.report.seasonFolders.partOne": "已為 {total} 部中的 {ok} 部作品變更季資料夾",
-	"library.report.seasonFolders.partMany": "已為 {total} 部中的 {ok} 部作品變更季資料夾"
+	"library.report.seasonFolders.partMany": "已為 {total} 部中的 {ok} 部作品變更季資料夾",
+	"library.missingSubs.typeMore": "僅顯示前 {n} 個。輸入文字可尋找其餘項目。"
 }

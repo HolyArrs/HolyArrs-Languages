@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "ทอร์เรนต์ก่อนหน้านี้ยังหยุดชั่วคราวอยู่ใน qBittorrent ให้ไปกลับมาทำงานต่อที่นั่นแล้วลองอีกครั้ง หรือเลือกรีลีสอื่น",
 	"server.downloads.the-decision-for-this-has-changed": "การตัดสินใจสำหรับ{noun}นี้เปลี่ยนไปแล้ว",
 	"server.accounts.the-callback-address-must-be-an": "ที่อยู่ callback ต้องเป็นที่อยู่ https://; เปิด HolyArrs ผ่าน https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "เลิกหาแทร็กที่ลบแล้ว"
+	"server.migrate.stop-looking-for-deleted-tracks": "เลิกหาแทร็กที่ลบแล้ว",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "แพ้ {release} ด้านโปรโตคอล (Usenet ไม่ต้องใช้ซีด)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} เว้นไว้ให้อีกสำเนา ส่วนสำเนา 4K นี้รอ 2160p",
+	"server.downloads.the-release-was-turned-down-before": "รีลีสถูกปฏิเสธก่อนที่จะส่ง",
+	"server.updates.an-update-is-being-installed-try": "กำลังติดตั้งอัปเดตอยู่ ลองอีกครั้งเมื่อเสร็จแล้ว",
+	"server.updates.only-the-owner-can-put-back": "เฉพาะเจ้าของที่กู้คืนข้อมูลจากก่อนอัปเดตได้",
+	"server.updates.the-backup-from-before-the-update": "ข้อมูลสำรองจากก่อนอัปเดตยังไม่พร้อม ลองอีกครั้งในอีกไม่กี่นาที หรือดูบันทึก",
+	"server.updates.the-older-version-cannot-read-the": "เวอร์ชันเก่าอ่านข้อมูลจากก่อนอัปเดตไม่ได้ จึงไม่มีอะไรเปลี่ยน ดูบันทึก"
 }

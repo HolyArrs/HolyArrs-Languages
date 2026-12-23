@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} huomaa, että sen tiedot ovat uudempia, ja näyttää sen sijaan sivun. Kirjoita siellä kertakäyttökoodi, jonka näet komennolla <code>docker logs <container></code>, ja paina <b>Palauta tiedot ennen päivitystä</b>. HolyArrs käynnistyy sitten näillä tiedoilla.",
 	"updates.goBack.title": "Palaa versioon {version}",
 	"updates.newSince": "Uutta sinun versiosi jälkeen",
-	"updates.privacy": "Jokaisella tarkistuksella HolyArrs kysyy api.github.com-palvelusta uusinta julkaisua ja lähettää vain otsakkeen User-Agent: HolyArrs/{version}. Ei tiliä, ei luetteloa mediastasi, ei muita tietoja.",
+	"updates.privacy": "Jokaisella tarkistuksella HolyArrs kysyy uusinta versiota osoitteesta updates.holyarrs.com tai osoitteesta api.github.com, jos vastausta ei tule. Jos käytät omaa Julkaisusyötettä, HolyArrs kysyy sen sijaan siitä osoitteesta ja käyttää osoitetta updates.holyarrs.com vain päivitysten asentamiseen sovelluksessa. Se lähettää vain otsakkeen User-Agent: HolyArrs/{version}. Ei tiliä, ei luetteloa mediastasi, ei muita tietoja.",
 	"updates.reader.none": "Ei vielä hyvää hakua",
 	"updates.releases.fewer": "Näytä vähemmän",
 	"updates.releases.loading": "Ladataan julkaisuja…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Sovelluksen päivitystarkistukset",
 	"updates.outside.on": "Käytössä",
 	"updates.outside.off": "Pois",
-	"updates.outside.offline": "Pois: offline-tila"
+	"updates.outside.offline": "Pois: offline-tila",
+	"updates.inApp.goBackData": "Palataanko versioon {version}? HolyArrs käynnistyy uudelleen tiedoilla, jotka olivat käytössä juuri ennen päivitystä ({when}). Sen jälkeen tehdyt muutokset menetetään.",
+	"updates.inApp.goingBack": "Palautetaan päivitystä edeltäviä tietojasi…",
+	"updates.inApp.goBackStopped": "Palaaminen ei onnistunut: {message}"
 }

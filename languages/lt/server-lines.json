@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "šis ankstesnis torentas qBittorrent vis dar pristabdytas. Tęskite jį ten ir bandykite dar kartą arba pasirinkite kitą Leidimą",
 	"server.downloads.the-decision-for-this-has-changed": "sprendimas dėl šio ({noun}) pasikeitė",
 	"server.accounts.the-callback-address-must-be-an": "atgalinis adresas turi būti https:// adresas; atidarykite HolyArrs per https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Nebeieškoti ištrintų takelių"
+	"server.migrate.stop-looking-for-deleted-tracks": "Nebeieškoti ištrintų takelių",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "pralaimėjo {release} pagal protokolą (Usenet siuntėjų nereikia)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} paliekama kitai kopijai; ši 4K kopija laukia 2160p",
+	"server.downloads.the-release-was-turned-down-before": "Leidimas buvo atmestas prieš jį išsiunčiant",
+	"server.updates.an-update-is-being-installed-try": "diegiamas atnaujinimas; bandykite dar kartą, kai baigsis",
+	"server.updates.only-the-owner-can-put-back": "tik savininkas gali grąžinti prieš atnaujinimą buvusius duomenis",
+	"server.updates.the-backup-from-before-the-update": "prieš atnaujinimą daryta atsarginė kopija dar neparuošta; bandykite dar kartą po kelių minučių arba žr. žurnalą",
+	"server.updates.the-older-version-cannot-read-the": "senesnė versija negali perskaityti prieš atnaujinimą buvusių duomenų, todėl niekas nepakeista; žr. žurnalą"
 }

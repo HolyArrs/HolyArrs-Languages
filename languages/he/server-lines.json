@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "הטורנט הקודם הזה עדיין מושהה ב-qBittorrent. המשך אותו שם ונסה שוב, או בחר ריליז אחר",
 	"server.downloads.the-decision-for-this-has-changed": "ההחלטה עבור ה{noun} הזה השתנתה",
 	"server.accounts.the-callback-address-must-be-an": "כתובת ה-callback חייבת להיות כתובת https://; פתחו את HolyArrs ב-https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "להפסיק לחפש רצועות שנמחקו"
+	"server.migrate.stop-looking-for-deleted-tracks": "להפסיק לחפש רצועות שנמחקו",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "הפסיד ל-{release} לפי פרוטוקול (Usenet לא צריך מפיצים)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} נשאר לעותק השני; עותק ה־4K הזה ממתין ל־2160p",
+	"server.downloads.the-release-was-turned-down-before": "הריליז נפסל לפני שנשלח",
+	"server.updates.an-update-is-being-installed-try": "עדכון מותקן כעת; נסה שוב כשההתקנה תסתיים",
+	"server.updates.only-the-owner-can-put-back": "רק הבעלים יכול לשחזר את הנתונים מלפני העדכון",
+	"server.updates.the-backup-from-before-the-update": "הגיבוי מלפני העדכון עוד לא מוכן; נסה שוב בעוד כמה דקות, או ראה את היומן",
+	"server.updates.the-older-version-cannot-read-the": "הגרסה הישנה יותר לא יכולה לקרוא את הנתונים מלפני העדכון, לכן לא שונה דבר; ראה את היומן"
 }

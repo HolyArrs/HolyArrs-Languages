@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "այս նախորդ թորենթը դեռ դադարեցված է qBittorrent-ում։ Շարունակեք այն այնտեղ և կրկին փորձեք, կամ ընտրեք այլ Թողարկում",
 	"server.downloads.the-decision-for-this-has-changed": "այս {noun}-ի որոշումը փոխվել է",
 	"server.accounts.the-callback-address-must-be-an": "callback հասցեն պետք է https:// հասցե լինի; բացեք HolyArrs-ը https://-ով",
-	"server.migrate.stop-looking-for-deleted-tracks": "Դադարեցնել ջնջված թրեքերի որոնումը"
+	"server.migrate.stop-looking-for-deleted-tracks": "Դադարեցնել ջնջված թրեքերի որոնումը",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "զիջեց {release}-ին՝ ըստ արձանագրության (Usenet-ին սիդերներ պետք չեն)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step}-ը թողնված է մյուս օրինակին. այս 4K օրինակը սպասում է 2160p-ին",
+	"server.downloads.the-release-was-turned-down-before": "Թողարկումը մերժվել է մինչև ուղարկվելը",
+	"server.updates.an-update-is-being-installed-try": "թարմացում է տեղադրվում. փորձեք կրկին, երբ ավարտվի",
+	"server.updates.only-the-owner-can-put-back": "միայն տերը կարող է վերականգնել թարմացումից առաջ եղած տվյալները",
+	"server.updates.the-backup-from-before-the-update": "թարմացումից առաջ արված պահուստային պատճենը դեռ պատրաստ չէ. փորձեք կրկին մի քանի րոպեից կամ տեսեք մատյանը",
+	"server.updates.the-older-version-cannot-read-the": "ավելի հին տարբերակը չի կարող կարդալ թարմացումից առաջ եղած տվյալները, ուստի ոչինչ չփոխվեց. տեսեք մատյանը"
 }

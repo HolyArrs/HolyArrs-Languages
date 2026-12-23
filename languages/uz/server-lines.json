@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "bu avvalgi torrent qBittorrent’da hali ham to‘xtatilgan. Uni o‘sha yerda davom ettirib, qayta urinib ko‘ring yoki boshqa Reliz tanlang",
 	"server.downloads.the-decision-for-this-has-changed": "bu {noun} bo‘yicha qaror o‘zgardi",
 	"server.accounts.the-callback-address-must-be-an": "callback manzili https:// manzil bo‘lishi kerak; HolyArrs'ni https:// orqali oching",
-	"server.migrate.stop-looking-for-deleted-tracks": "O'chirilgan treklarni qidirishni to'xtatish"
+	"server.migrate.stop-looking-for-deleted-tracks": "O'chirilgan treklarni qidirishni to'xtatish",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "protokol bo'yicha {release} relizidan ortda qoldi (Usenet uchun sider kerak emas)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} boshqa nusxaga qoldirildi; bu 4K nusxa 2160p ni kutadi",
+	"server.downloads.the-release-was-turned-down-before": "reliz yuborilishidan oldin rad etildi",
+	"server.updates.an-update-is-being-installed-try": "yangilanish o‘rnatilmoqda; tugagach qayta urinib ko‘ring",
+	"server.updates.only-the-owner-can-put-back": "yangilanishdan oldingi ma’lumotlarni faqat egasi qaytara oladi",
+	"server.updates.the-backup-from-before-the-update": "yangilanishdan oldingi zaxira nusxa hali tayyor emas; bir necha daqiqadan so‘ng qayta urinib ko‘ring yoki jurnalga qarang",
+	"server.updates.the-older-version-cannot-read-the": "eski versiya yangilanishdan oldingi ma’lumotlarni o‘qiy olmaydi, shuning uchun hech narsa o‘zgartirilmadi; jurnalga qarang"
 }

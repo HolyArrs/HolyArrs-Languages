@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} detecta que les seves dades són més noves i mostra una pàgina en lloc d'obrir-se. Allà, escriu el codi d'un sol ús de <code>docker logs <container></code> i prem <b>Recupera les dades d'abans de l'actualització</b>. Després HolyArrs s'inicia amb aquestes dades.",
 	"updates.goBack.title": "Torna a {version}",
 	"updates.newSince": "Novetats des de la teva",
-	"updates.privacy": "En cada comprovació, HolyArrs pregunta a api.github.com per l'última versió i només envia la capçalera User-Agent: HolyArrs/{version}. Sense compte, sense llista dels teus mitjans, sense cap altra dada.",
+	"updates.privacy": "En cada comprovació, HolyArrs pregunta a updates.holyarrs.com per l'última versió, o a api.github.com si no respon. Amb el teu propi Feed de llançaments pregunta a aquesta adreça en comptes d'això, i a updates.holyarrs.com només per instal·lar actualitzacions a l'app. Només envia la capçalera User-Agent: HolyArrs/{version}. Sense compte, sense llista dels teus mitjans, sense cap altra dada.",
 	"updates.reader.none": "Encara no hi ha cap bona consulta",
 	"updates.releases.fewer": "Mostra'n menys",
 	"updates.releases.loading": "Carregant versions…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Comprovacions d'actualització de l'app",
 	"updates.outside.on": "Activat",
 	"updates.outside.off": "Desactivat",
-	"updates.outside.offline": "Desactivat: mode fora de línia"
+	"updates.outside.offline": "Desactivat: mode fora de línia",
+	"updates.inApp.goBackData": "Tornar a {version}? HolyArrs es reinicia amb les teves dades de just abans de l'actualització ({when}). Els canvis fets des de llavors es perden.",
+	"updates.inApp.goingBack": "Restaurant les teves dades d'abans de l'actualització…",
+	"updates.inApp.goBackStopped": "No s'ha pogut tornar enrere: {message}"
 }

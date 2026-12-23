@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} დაინახავს, რომ მონაცემები უფრო ახალია, და გვერდს აჩვენებს. იქ აკრიფეთ ერთჯერადი კოდი <code>docker logs <container></code>-დან და დააჭირეთ <b>განახლებამდელი მონაცემების დაბრუნება</b>. შემდეგ HolyArrs ამ მონაცემებით გაეშვება.",
 	"updates.goBack.title": "{version}-ზე დაბრუნება",
 	"updates.newSince": "ახალი თქვენი ვერსიის შემდეგ",
-	"updates.privacy": "ყოველ შემოწმებაზე HolyArrs ითხოვს უახლეს რელიზს api.github.com-დან და აგზავნის მხოლოდ სათაურს User-Agent: HolyArrs/{version}. არც ანგარიში, არც თქვენი მედიის სია, არც სხვა მონაცემები.",
+	"updates.privacy": "ყოველ შემოწმებაზე HolyArrs ითხოვს უახლეს ვერსიას updates.holyarrs.com-დან, ან api.github.com-დან, თუ ის არ პასუხობს. თუ საკუთარი რელიზების ფიდი გაქვთ, ამის ნაცვლად იმ მისამართს მიმართავს, updates.holyarrs.com-ს კი მხოლოდ აპში განახლებების დასაყენებლად. იგზავნება მხოლოდ სათაური User-Agent: HolyArrs/{version}. არც ანგარიში, არც თქვენი მედიის სია, არც სხვა მონაცემები.",
 	"updates.reader.none": "კარგი ძიება ჯერ არ არის",
 	"updates.releases.fewer": "ნაკლების ჩვენება",
 	"updates.releases.loading": "რელიზები იტვირთება…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "აპის განახლების შემოწმება",
 	"updates.outside.on": "ჩართული",
 	"updates.outside.off": "გამორთული",
-	"updates.outside.offline": "გამორთული: ხაზგარეშე რეჟიმი"
+	"updates.outside.offline": "გამორთული: ხაზგარეშე რეჟიმი",
+	"updates.inApp.goBackData": "დავბრუნდეთ {version}-ზე? HolyArrs გადაიტვირთება თქვენი მონაცემებით, როგორიც უშუალოდ განახლებამდე იყო ({when}). მას შემდეგ შეტანილი ცვლილებები დაიკარგება.",
+	"updates.inApp.goingBack": "ბრუნდება თქვენი განახლებამდელი მონაცემები…",
+	"updates.inApp.goBackStopped": "დაბრუნება ვერ მოხერხდა: {message}"
 }

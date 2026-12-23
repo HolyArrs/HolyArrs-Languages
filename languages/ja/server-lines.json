@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "この以前のトレントは qBittorrent でまだ一時停止中です。そこで再開してからもう一度試すか、別のリリースを選んでください",
 	"server.downloads.the-decision-for-this-has-changed": "この{noun}の判断が変わりました",
 	"server.accounts.the-callback-address-must-be-an": "コールバックアドレスは https:// アドレスにしてください。HolyArrs を https:// で開いてください",
-	"server.migrate.stop-looking-for-deleted-tracks": "削除した曲は探さない"
+	"server.migrate.stop-looking-for-deleted-tracks": "削除した曲は探さない",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "プロトコルで {release} に及びませんでした (Usenet にシーダーは不要)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} はもう一方のコピーに任せます。この 4K コピーは 2160p を待ちます",
+	"server.downloads.the-release-was-turned-down-before": "リリースは送信される前に不採用になりました",
+	"server.updates.an-update-is-being-installed-try": "アップデートをインストール中です。終わってからもう一度お試しください",
+	"server.updates.only-the-owner-can-put-back": "アップデート前のデータに戻せるのは、オーナーだけです",
+	"server.updates.the-backup-from-before-the-update": "アップデート前のバックアップはまだ準備できていません。数分後にもう一度試すか、ログを確認してください",
+	"server.updates.the-older-version-cannot-read-the": "古いバージョンではアップデート前のデータを読み取れないため、何も変更していません。ログを確認してください"
 }

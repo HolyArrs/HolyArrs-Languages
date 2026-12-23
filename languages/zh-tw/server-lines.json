@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "這個先前的種子仍在 qBittorrent 中處於暫停狀態。請在那裡恢復後重試，或選擇其他資源",
 	"server.downloads.the-decision-for-this-has-changed": "這個{noun}的決定已發生變化",
 	"server.accounts.the-callback-address-must-be-an": "回呼位址必須是 https:// 位址；請透過 https:// 開啟 HolyArrs",
-	"server.migrate.stop-looking-for-deleted-tracks": "不再尋找已刪除的曲目"
+	"server.migrate.stop-looking-for-deleted-tracks": "不再尋找已刪除的曲目",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "在協定上輸給 {release}（Usenet 不需要做種）",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} 留給另一個副本；這個 4K 副本等待 2160p",
+	"server.downloads.the-release-was-turned-down-before": "該資源在傳送之前已被排除",
+	"server.updates.an-update-is-being-installed-try": "正在安裝更新；完成後再試",
+	"server.updates.only-the-owner-can-put-back": "只有擁有者可以還原更新前的資料",
+	"server.updates.the-backup-from-before-the-update": "更新前的備份還沒準備好；請幾分鐘後再試，或查看記錄",
+	"server.updates.the-older-version-cannot-read-the": "舊版本無法讀取更新前的資料，因此沒有做任何變更；請查看記錄"
 }

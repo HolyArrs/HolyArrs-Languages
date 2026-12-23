@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "يتعذر فحص المساحة. تحقق من المجلدات في الإعدادات > معالجة التنزيلات.",
 	"downloads.space.control": "تعذر على HolyArrs إيقاف هذا النقل مؤقتًا أو استئنافه. تحقق من برنامج التنزيل.",
 	"downloads.space.behind": "في انتظار {name}.",
-	"downloads.space.short": "يحتاج إلى {size} إضافية."
+	"downloads.space.short": "يحتاج إلى {size} إضافية.",
+	"downloads.filePoints.language": "لا يطابق اللغة المطلوبة في قواعد الاختيار"
 }

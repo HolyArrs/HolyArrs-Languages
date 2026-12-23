@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} məlumatların daha yeni olduğunu görür və əvəzində bir səhifə göstərir. Orada <code>docker logs <container></code> çıxışındakı birdəfəlik kodu yazın və <b>Yeniləmədən əvvəlki məlumatları geri qaytar</b> düyməsini basın. Sonra HolyArrs həmin məlumatlarla başlayır.",
 	"updates.goBack.title": "{version} versiyasına qayıt",
 	"updates.newSince": "Sizinkindən sonra yeni",
-	"updates.privacy": "Hər yoxlamada HolyArrs api.github.com-dan ən yeni buraxılışı soruşur və yalnız User-Agent: HolyArrs/{version} başlığını göndərir. Hesab yox, media siyahınız yox, başqa məlumat yox.",
+	"updates.privacy": "Hər yoxlamada HolyArrs ən yeni versiyanı updates.holyarrs.com-dan, o cavab verməsə, api.github.com-dan soruşur. Öz Buraxılış lentiniz varsa, onların əvəzinə həmin ünvandan soruşur, updates.holyarrs.com-a isə yalnız tətbiqdə yeniləmələri quraşdırmaq üçün müraciət edir. Yalnız User-Agent: HolyArrs/{version} başlığını göndərir. Hesab yox, media siyahınız yox, başqa məlumat yox.",
 	"updates.reader.none": "Hələ yaxşı axtarış yoxdur",
 	"updates.releases.fewer": "Daha az göstər",
 	"updates.releases.loading": "Buraxılışlar yüklənir…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Tətbiq yeniləmə yoxlamaları",
 	"updates.outside.on": "Açıq",
 	"updates.outside.off": "Sönülü",
-	"updates.outside.offline": "Sönülü: oflayn rejim"
+	"updates.outside.offline": "Sönülü: oflayn rejim",
+	"updates.inApp.goBackData": "{version} versiyasına qayıdılsın? HolyArrs yeniləmədən bir az əvvəlki ({when}) məlumatlarınızla yenidən başlayacaq. O vaxtdan bəri edilən dəyişikliklər itəcək.",
+	"updates.inApp.goingBack": "Yeniləmədən əvvəlki məlumatlarınız geri qaytarılır…",
+	"updates.inApp.goBackStopped": "Geri qayıtmaq alınmadı: {message}"
 }

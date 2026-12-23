@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "ten wcześniejszy torrent jest nadal wstrzymany w qBittorrent. Wznów go tam i spróbuj ponownie albo wybierz inny release",
 	"server.downloads.the-decision-for-this-has-changed": "decyzja dotycząca: {noun} uległa zmianie",
 	"server.accounts.the-callback-address-must-be-an": "adres callbacku musi być adresem https://; otwórz HolyArrs przez https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Nie szukaj usuniętych utworów"
+	"server.migrate.stop-looking-for-deleted-tracks": "Nie szukaj usuniętych utworów",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "przegrał z {release} pod względem protokołu (Usenet nie potrzebuje seedów)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} zostaje dla drugiej kopii; ta kopia 4K czeka na 2160p",
+	"server.downloads.the-release-was-turned-down-before": "release został odrzucony, zanim go wysłano",
+	"server.updates.an-update-is-being-installed-try": "trwa instalowanie aktualizacji; spróbuj ponownie, gdy się skończy",
+	"server.updates.only-the-owner-can-put-back": "tylko właściciel może przywrócić dane sprzed aktualizacji",
+	"server.updates.the-backup-from-before-the-update": "kopia zapasowa sprzed aktualizacji nie jest jeszcze gotowa; spróbuj ponownie za kilka minut lub zobacz log",
+	"server.updates.the-older-version-cannot-read-the": "starsza wersja nie może odczytać danych sprzed aktualizacji, więc nic nie zmieniono; zobacz log"
 }

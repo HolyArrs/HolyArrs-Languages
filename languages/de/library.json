@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Staffelordner für {n} Titel geändert",
 	"library.report.seasonFolders.many": "Staffelordner für {n} Titel geändert",
 	"library.report.seasonFolders.partOne": "Staffelordner für {ok} von {total} Titel geändert",
-	"library.report.seasonFolders.partMany": "Staffelordner für {ok} von {total} Titeln geändert"
+	"library.report.seasonFolders.partMany": "Staffelordner für {ok} von {total} Titeln geändert",
+	"library.missingSubs.typeMore": "Die ersten {n} werden angezeigt. Tippe, um den Rest zu finden."
 }

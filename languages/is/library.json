@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Þáttaraðamöppum breytt á {n} titil",
 	"library.report.seasonFolders.many": "Þáttaraðamöppum breytt á {n} titla",
 	"library.report.seasonFolders.partOne": "Þáttaraðamöppum breytt á {ok} af {total} titli",
-	"library.report.seasonFolders.partMany": "Þáttaraðamöppum breytt á {ok} af {total} titlum"
+	"library.report.seasonFolders.partMany": "Þáttaraðamöppum breytt á {ok} af {total} titlum",
+	"library.missingSubs.typeMore": "Sýni fyrstu {n}. Skrifaðu til að finna afganginn."
 }

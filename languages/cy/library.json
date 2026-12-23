@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Ffolderi tymor wedi'u gosod ar {n} teitl",
 	"library.report.seasonFolders.many": "Ffolderi tymor wedi'u gosod ar {n} teitl",
 	"library.report.seasonFolders.partOne": "Ffolderi tymor wedi'u gosod ar {ok} o {total} teitl",
-	"library.report.seasonFolders.partMany": "Ffolderi tymor wedi'u gosod ar {ok} o {total} teitl"
+	"library.report.seasonFolders.partMany": "Ffolderi tymor wedi'u gosod ar {ok} o {total} teitl",
+	"library.missingSubs.typeMore": "Yn dangos y {n} cyntaf. Teipiwch i ddod o hyd i'r gweddill."
 }

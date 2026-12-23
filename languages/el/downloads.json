@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Δεν είναι δυνατός ο έλεγχος χώρου. Ελέγξτε τους φακέλους στις Ρυθμίσεις > Χειρισμός λήψεων.",
 	"downloads.space.control": "Το HolyArrs δεν μπόρεσε να θέσει σε παύση ή να συνεχίσει αυτή τη μεταφορά. Ελέγξτε το πρόγραμμα λήψης.",
 	"downloads.space.behind": "Αναμονή για {name}.",
-	"downloads.space.short": "Χρειάζονται ακόμη {size}."
+	"downloads.space.short": "Χρειάζονται ακόμη {size}.",
+	"downloads.filePoints.language": "Δεν έχει τη γλώσσα που ζητούν οι κανόνες επιλογής"
 }

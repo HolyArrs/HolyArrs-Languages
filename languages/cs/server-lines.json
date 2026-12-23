@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "tento dřívější torrent je v qBittorrentu stále pozastavený. Obnovte ho tam a zkuste to znovu, nebo vyberte jiné release",
 	"server.downloads.the-decision-for-this-has-changed": "rozhodnutí pro {noun} se změnilo",
 	"server.accounts.the-callback-address-must-be-an": "adresa zpětného volání musí být adresa https://; otevřete HolyArrs přes https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Nehledat smazané skladby"
+	"server.migrate.stop-looking-for-deleted-tracks": "Nehledat smazané skladby",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "prohrál s {release}: protokol (Usenet nepotřebuje seedery)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} se nechává druhé kopii; tato 4K kopie čeká na 2160p",
+	"server.downloads.the-release-was-turned-down-before": "vydání bylo zamítnuto ještě před odesláním",
+	"server.updates.an-update-is-being-installed-try": "právě se instaluje aktualizace; zkuste to znovu, až skončí",
+	"server.updates.only-the-owner-can-put-back": "data z doby před aktualizací může vrátit jen vlastník",
+	"server.updates.the-backup-from-before-the-update": "záloha z doby před aktualizací ještě není připravená; zkuste to znovu za pár minut, nebo viz protokol",
+	"server.updates.the-older-version-cannot-read-the": "starší verze nedokáže přečíst data z doby před aktualizací, takže se nic nezměnilo; viz protokol"
 }

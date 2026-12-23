@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Ekki er hægt að athuga pláss. Athugaðu möppurnar í Stillingar > Meðferð niðurhala.",
 	"downloads.space.control": "HolyArrs gat ekki sett þessa tilfærslu í bið eða haldið henni áfram. Athugaðu niðurhalarann.",
 	"downloads.space.behind": "Bíður eftir {name}.",
-	"downloads.space.short": "Þarf {size} í viðbót."
+	"downloads.space.short": "Þarf {size} í viðbót.",
+	"downloads.filePoints.language": "Vantar tungumálið sem valreglurnar vilja"
 }

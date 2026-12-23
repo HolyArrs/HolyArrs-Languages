@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "ეს ადრინდელი ტორენტი qBittorrent-ში ჯერ კიდევ შეჩერებულია. განაახლეთ იქ და სცადეთ ხელახლა, ან აირჩიეთ სხვა რელიზი",
 	"server.downloads.the-decision-for-this-has-changed": "ამ {noun}-ის გადაწყვეტილება შეიცვალა",
 	"server.accounts.the-callback-address-must-be-an": "callback მისამართი უნდა იყოს https:// მისამართი; გახსენით HolyArrs https://-ით",
-	"server.migrate.stop-looking-for-deleted-tracks": "წაშლილი ტრეკების ძებნის შეწყვეტა"
+	"server.migrate.stop-looking-for-deleted-tracks": "წაშლილი ტრეკების ძებნის შეწყვეტა",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "ჩამორჩა {release}-ს, კრიტერიუმი: პროტოკოლი (Usenet-ს სიდერები არ სჭირდება)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} მეორე ასლს რჩება; ეს 4K ასლი 2160p-ს ელოდება",
+	"server.downloads.the-release-was-turned-down-before": "რელიზი გაგზავნამდე უარყვეს",
+	"server.updates.an-update-is-being-installed-try": "მიმდინარეობს განახლების დაყენება; სცადეთ, როცა დასრულდება",
+	"server.updates.only-the-owner-can-put-back": "განახლებამდელი მონაცემების დაბრუნება მხოლოდ მფლობელს შეუძლია",
+	"server.updates.the-backup-from-before-the-update": "განახლებამდელი სარეზერვო ასლი ჯერ მზად არ არის; სცადეთ რამდენიმე წუთში ან იხილეთ ჟურნალი",
+	"server.updates.the-older-version-cannot-read-the": "ძველი ვერსია განახლებამდელ მონაცემებს ვერ კითხულობს, ამიტომ არაფერი შეცვლილა; იხილეთ ჟურნალი"
 }

@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "{n} टाइटल पर सीज़न फ़ोल्डर बदले गए",
 	"library.report.seasonFolders.many": "{n} टाइटल पर सीज़न फ़ोल्डर बदले गए",
 	"library.report.seasonFolders.partOne": "{total} में से {ok} टाइटल पर सीज़न फ़ोल्डर बदले गए",
-	"library.report.seasonFolders.partMany": "{total} में से {ok} टाइटल पर सीज़न फ़ोल्डर बदले गए"
+	"library.report.seasonFolders.partMany": "{total} में से {ok} टाइटल पर सीज़न फ़ोल्डर बदले गए",
+	"library.missingSubs.typeMore": "पहले {n} दिख रहे हैं। बाकी खोजने के लिए टाइप करें।"
 }

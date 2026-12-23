@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Haiwezi kukagua nafasi. Kagua folda katika Mipangilio > Kushughulikia vipakuliwa.",
 	"downloads.space.control": "HolyArrs haikuweza kusitisha au kuendeleza uhamishaji huu. Kagua kipakuzi.",
 	"downloads.space.behind": "Inasubiri {name}.",
-	"downloads.space.short": "Inahitaji {size} zaidi."
+	"downloads.space.short": "Inahitaji {size} zaidi.",
+	"downloads.filePoints.language": "Haina lugha inayotakiwa na sheria za Kuchagua"
 }

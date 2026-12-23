@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Dosjet e sezoneve u caktuan për {n} titull",
 	"library.report.seasonFolders.many": "Dosjet e sezoneve u caktuan për {n} tituj",
 	"library.report.seasonFolders.partOne": "Dosjet e sezoneve u caktuan për {ok} nga {total} titull",
-	"library.report.seasonFolders.partMany": "Dosjet e sezoneve u caktuan për {ok} nga {total} tituj"
+	"library.report.seasonFolders.partMany": "Dosjet e sezoneve u caktuan për {ok} nga {total} tituj",
+	"library.missingSubs.typeMore": "Po shfaqen {n} të parët. Shkruaj për të gjetur të tjerët."
 }

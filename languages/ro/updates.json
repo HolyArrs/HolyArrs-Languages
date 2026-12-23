@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} vede că datele sunt mai noi și afișează în schimb o pagină. Acolo, introdu codul unic din <code>docker logs <container></code> și apasă <b>Pune la loc datele de dinainte de actualizare</b>. Apoi HolyArrs pornește cu acele date.",
 	"updates.goBack.title": "Revino la {version}",
 	"updates.newSince": "Nou față de versiunea ta",
-	"updates.privacy": "La fiecare verificare HolyArrs întreabă api.github.com care este cea mai nouă versiune, trimițând doar antetul User-Agent: HolyArrs/{version}. Fără cont, fără lista media ta, fără alte date.",
+	"updates.privacy": "La fiecare verificare HolyArrs întreabă updates.holyarrs.com care este cea mai nouă versiune, sau api.github.com dacă nu primește răspuns. Cu propriul tău Flux de versiuni întreabă în schimb acea adresă, iar updates.holyarrs.com doar ca să instaleze actualizări în aplicație. Trimite doar antetul User-Agent: HolyArrs/{version}. Fără cont, fără lista media ta, fără alte date.",
 	"updates.reader.none": "Nicio căutare reușită încă",
 	"updates.releases.fewer": "Arată mai puține",
 	"updates.releases.loading": "Se încarcă versiunile…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Verificarea actualizărilor aplicației",
 	"updates.outside.on": "Pornit",
 	"updates.outside.off": "Oprit",
-	"updates.outside.offline": "Oprit: mod offline"
+	"updates.outside.offline": "Oprit: mod offline",
+	"updates.inApp.goBackData": "Revii la {version}? HolyArrs repornește cu datele tale de chiar înainte de actualizare ({when}). Modificările făcute de atunci se pierd.",
+	"updates.inApp.goingBack": "Se restaurează datele tale de dinainte de actualizare…",
+	"updates.inApp.goBackStopped": "Nu s-a putut reveni: {message}"
 }

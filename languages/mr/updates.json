@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} ला दिसते की त्याचा डेटा नवीन आहे आणि त्याऐवजी एक पान दाखवते. तिथे <code>docker logs <container></code> मधील एकदाचा कोड टाइप करा आणि <b>अपडेटच्या आधीचा डेटा परत आणा</b> दाबा. मग HolyArrs त्या डेटावर सुरू होते.",
 	"updates.goBack.title": "{version} वर परत जा",
 	"updates.newSince": "तुमच्या आवृत्तीनंतर नवीन",
-	"updates.privacy": "प्रत्येक तपासणीत HolyArrs सर्वात नवीन रिलीजसाठी api.github.com ला विचारते, आणि फक्त User-Agent: HolyArrs/{version} हेडर पाठवते. खाते नाही, तुमच्या मीडियाची यादी नाही, दुसरा कोणताही डेटा नाही.",
+	"updates.privacy": "प्रत्येक तपासणीत HolyArrs सर्वात नवीन आवृत्तीसाठी updates.holyarrs.com ला विचारते, आणि तिथून उत्तर न आल्यास api.github.com ला. तुमचा स्वतःचा रिलीज फीड असेल तर ते त्या पत्त्यालाच विचारते, आणि updates.holyarrs.com ला फक्त ॲपमध्ये अपडेट इंस्टॉल करण्यासाठी. ते फक्त User-Agent: HolyArrs/{version} हेडर पाठवते. खाते नाही, तुमच्या मीडियाची यादी नाही, दुसरा कोणताही डेटा नाही.",
 	"updates.reader.none": "अजून चांगला शोध नाही",
 	"updates.releases.fewer": "कमी दाखवा",
 	"updates.releases.loading": "रिलीज लोड होत आहेत…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "ॲप अपडेट तपासणी",
 	"updates.outside.on": "चालू",
 	"updates.outside.off": "बंद",
-	"updates.outside.offline": "बंद: ऑफलाइन मोड"
+	"updates.outside.offline": "बंद: ऑफलाइन मोड",
+	"updates.inApp.goBackData": "{version} वर परत जायचे? HolyArrs अपडेटच्या अगदी आधीच्या ({when}) तुमच्या डेटासह पुन्हा सुरू होईल. तेव्हापासूनचे बदल हरवतील.",
+	"updates.inApp.goingBack": "अपडेटपूर्वीचा तुमचा डेटा परत आणत आहे…",
+	"updates.inApp.goBackStopped": "परत जाता आले नाही: {message}"
 }

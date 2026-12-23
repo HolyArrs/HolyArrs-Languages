@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} ser at dataene er nyere og viser en side i stedet. Skriv inn engangskoden fra <code>docker logs <container></code> der, og trykk <b>Sett tilbake dataene fra før oppdateringen</b>. HolyArrs starter deretter på de dataene.",
 	"updates.goBack.title": "Gå tilbake til {version}",
 	"updates.newSince": "Nytt siden din versjon",
-	"updates.privacy": "Ved hver sjekk spør HolyArrs api.github.com om den nyeste utgivelsen og sender bare headeren User-Agent: HolyArrs/{version}. Ingen konto, ingen liste over mediene dine, ingen andre data.",
+	"updates.privacy": "Ved hver sjekk spør HolyArrs updates.holyarrs.com om den nyeste versjonen, eller api.github.com hvis det ikke kommer svar. Med din egen Utgivelsesfeed spør HolyArrs den adressen i stedet, og updates.holyarrs.com bare for å installere oppdateringer i appen. Bare headeren User-Agent: HolyArrs/{version} sendes. Ingen konto, ingen liste over mediene dine, ingen andre data.",
 	"updates.reader.none": "Ingen gyldig oppslag ennå",
 	"updates.releases.fewer": "Vis færre",
 	"updates.releases.loading": "Laster utgivelser…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Sjekk etter appoppdateringer",
 	"updates.outside.on": "På",
 	"updates.outside.off": "Av",
-	"updates.outside.offline": "Av: frakoblet modus"
+	"updates.outside.offline": "Av: frakoblet modus",
+	"updates.inApp.goBackData": "Gå tilbake til {version}? HolyArrs starter på nytt med dataene dine fra rett før oppdateringen ({when}). Endringer siden da går tapt.",
+	"updates.inApp.goingBack": "Gjenoppretter dataene dine fra før oppdateringen…",
+	"updates.inApp.goBackStopped": "Kunne ikke gå tilbake: {message}"
 }

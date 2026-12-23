@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} erkennt, dass die Daten neuer sind, und zeigt stattdessen eine Seite. Gib dort den einmaligen Code aus <code>docker logs <container></code> ein und drück auf <b>Daten von vor dem Update zurückspielen</b>. Danach startet HolyArrs mit diesen Daten.",
 	"updates.goBack.title": "Zurück zu {version}",
 	"updates.newSince": "Neu seit deiner Version",
-	"updates.privacy": "Bei jeder Prüfung fragt HolyArrs api.github.com nach dem neuesten Release und sendet nur den Header User-Agent: HolyArrs/{version}. Kein Konto, keine Liste deiner Medien, keine anderen Daten.",
+	"updates.privacy": "Bei jeder Prüfung fragt HolyArrs updates.holyarrs.com nach der neuesten Version, oder api.github.com, wenn keine Antwort kommt. Mit deinem eigenen Release-Feed fragt es stattdessen diese Adresse und updates.holyarrs.com nur, um Updates in der App zu installieren. Es sendet nur den Header User-Agent: HolyArrs/{version}. Kein Konto, keine Liste deiner Medien, keine anderen Daten.",
 	"updates.reader.none": "Noch keine brauchbare Abfrage",
 	"updates.releases.fewer": "Weniger anzeigen",
 	"updates.releases.loading": "Releases werden geladen …",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Suche nach App-Updates",
 	"updates.outside.on": "An",
 	"updates.outside.off": "Aus",
-	"updates.outside.offline": "Aus: Offline-Modus"
+	"updates.outside.offline": "Aus: Offline-Modus",
+	"updates.inApp.goBackData": "Zurück zu {version}? HolyArrs startet neu, mit deinen Daten von direkt vor dem Update ({when}). Änderungen seitdem gehen verloren.",
+	"updates.inApp.goingBack": "Deine Daten von vor dem Update werden wiederhergestellt…",
+	"updates.inApp.goBackStopped": "Zurückgehen fehlgeschlagen: {message}"
 }

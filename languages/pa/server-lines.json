@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "ਇਹ ਪਿਛਲਾ ਟੋਰੈਂਟ qBittorrent ਵਿੱਚ ਹਾਲੇ ਵੀ ਰੁਕਿਆ ਹੋਇਆ ਹੈ। ਉੱਥੇ ਇਸਨੂੰ ਮੁੜ ਚਾਲੂ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ, ਜਾਂ ਕੋਈ ਹੋਰ ਰਿਲੀਜ਼ ਚੁਣੋ",
 	"server.downloads.the-decision-for-this-has-changed": "ਇਸ {noun} ਲਈ ਫ਼ੈਸਲਾ ਬਦਲ ਗਿਆ ਹੈ",
 	"server.accounts.the-callback-address-must-be-an": "callback ਪਤਾ https:// ਪਤਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ; HolyArrs ਨੂੰ https:// ਰਾਹੀਂ ਖੋਲ੍ਹੋ",
-	"server.migrate.stop-looking-for-deleted-tracks": "ਮਿਟਾਏ ਟਰੈਕ ਲੱਭਣੇ ਬੰਦ ਕਰੋ"
+	"server.migrate.stop-looking-for-deleted-tracks": "ਮਿਟਾਏ ਟਰੈਕ ਲੱਭਣੇ ਬੰਦ ਕਰੋ",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "ਪ੍ਰੋਟੋਕੋਲ ਵਿੱਚ {release} ਤੋਂ ਪਿੱਛੇ ਰਿਹਾ (Usenet ਨੂੰ ਸੀਡਰ ਨਹੀਂ ਚਾਹੀਦੇ)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} ਦੂਜੀ ਕਾਪੀ ਲਈ ਛੱਡਿਆ ਗਿਆ ਹੈ; ਇਹ 4K ਕਾਪੀ 2160p ਦੀ ਉਡੀਕ ਕਰ ਰਹੀ ਹੈ",
+	"server.downloads.the-release-was-turned-down-before": "ਭੇਜੇ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਰਿਲੀਜ਼ ਨਾਮਨਜ਼ੂਰ ਕਰ ਦਿੱਤੀ ਗਈ",
+	"server.updates.an-update-is-being-installed-try": "ਇੱਕ ਅੱਪਡੇਟ ਇੰਸਟਾਲ ਹੋ ਰਿਹਾ ਹੈ; ਪੂਰਾ ਹੋਣ 'ਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ",
+	"server.updates.only-the-owner-can-put-back": "ਸਿਰਫ਼ ਮਾਲਕ ਹੀ ਅੱਪਡੇਟ ਤੋਂ ਪਹਿਲਾਂ ਦਾ ਡਾਟਾ ਵਾਪਸ ਲਿਆ ਸਕਦਾ ਹੈ",
+	"server.updates.the-backup-from-before-the-update": "ਅੱਪਡੇਟ ਤੋਂ ਪਹਿਲਾਂ ਦਾ ਬੈਕਅੱਪ ਹਾਲੇ ਤਿਆਰ ਨਹੀਂ; ਕੁਝ ਮਿੰਟਾਂ ਬਾਅਦ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ, ਜਾਂ ਲੌਗ ਦੇਖੋ",
+	"server.updates.the-older-version-cannot-read-the": "ਪੁਰਾਣਾ ਵਰਜ਼ਨ ਅੱਪਡੇਟ ਤੋਂ ਪਹਿਲਾਂ ਦਾ ਡਾਟਾ ਨਹੀਂ ਪੜ੍ਹ ਸਕਦਾ, ਇਸ ਲਈ ਕੁਝ ਨਹੀਂ ਬਦਲਿਆ ਗਿਆ; ਲੌਗ ਦੇਖੋ"
 }

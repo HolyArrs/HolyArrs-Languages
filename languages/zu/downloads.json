@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Ayikwazi ukuhlola isikhala. Hlola amafolda ku-Izilungiselelo > Ukuphatha okulandwayo.",
 	"downloads.space.control": "I-HolyArrs ayikwazanga ukumisa noma ukuqhubeka nalokhu kudluliselwa. Hlola i-Downloader.",
 	"downloads.space.behind": "Ilindele u-{name}.",
-	"downloads.space.short": "Idinga i-{size} engeziwe."
+	"downloads.space.short": "Idinga i-{size} engeziwe.",
+	"downloads.filePoints.language": "Alinalo ulimi olufunwa yimithetho yokuKhetha"
 }

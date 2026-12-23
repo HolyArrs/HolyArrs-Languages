@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Nevar pārbaudīt vietu. Pārbaudiet mapes sadaļā Iestatījumi > Lejupielāžu apstrāde.",
 	"downloads.space.control": "HolyArrs nevarēja apturēt vai atsākt šo pārsūtīšanu. Pārbaudiet lejupielādētāju.",
 	"downloads.space.behind": "Gaida: {name}.",
-	"downloads.space.short": "Vajag vēl {size}."
+	"downloads.space.short": "Vajag vēl {size}.",
+	"downloads.filePoints.language": "Neatbilst Izvēles noteikumos vēlamajai valodai"
 }

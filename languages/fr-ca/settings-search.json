@@ -59,5 +59,5 @@
 	"settings.search.tolerance": "Pistes pouvant manquer dans une Release d'album",
 	"settings.search.toleranceHint": "0 exige toutes les pistes; -1 saute la vérification",
 	"settings.search.nameShowsAudio": "Ignorer les Parutions qui n'indiquent pas la langue audio",
-	"settings.search.nameShowsAudioHint": "Quand une Version exige une langue audio, les Parutions nommées seulement MULTI ou DUAL, ou sans langue, sont ignorées avant le téléchargement. Désactivé : les noms qui montrent la langue passent quand même en premier, et le fichier tranche à l'importation."
+	"settings.search.nameShowsAudioHint": "Quand une Version ou ses Règles de qualité exigent une langue audio, les Parutions nommées seulement MULTI ou DUAL, ou sans langue, sont ignorées avant le téléchargement. Les règles qui acceptent la langue originale les prennent quand même. Désactivé : les noms qui montrent la langue passent quand même en premier, et le fichier tranche à l'importation."
 }

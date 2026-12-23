@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "जागा तपासता येत नाही. सेटिंग्ज > डाउनलोड हाताळणी मधील फोल्डर तपासा.",
 	"downloads.space.control": "HolyArrs हे हस्तांतरण थांबवू किंवा पुन्हा सुरू करू शकले नाही. डाउनलोडर तपासा.",
 	"downloads.space.behind": "{name} ची प्रतीक्षा.",
-	"downloads.space.short": "आणखी {size} हवे."
+	"downloads.space.short": "आणखी {size} हवे.",
+	"downloads.filePoints.language": "निवड नियमांना हवी असलेली भाषा नाही"
 }

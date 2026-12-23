@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} увидит, что данные новее, и покажет страницу. Введите на ней одноразовый код из <code>docker logs <container></code> и нажмите <b>Вернуть данные, какими они были до обновления</b>. После этого HolyArrs запустится на этих данных.",
 	"updates.goBack.title": "Вернуться к {version}",
 	"updates.newSince": "Новое после вашей версии",
-	"updates.privacy": "При каждой проверке HolyArrs спрашивает у api.github.com новейший релиз и отправляет только заголовок User-Agent: HolyArrs/{version}. Ни учётной записи, ни списка вашей медиатеки, никаких других данных.",
+	"updates.privacy": "При каждой проверке HolyArrs запрашивает новейшую версию у updates.holyarrs.com, а если ответа нет, у api.github.com. Если задана своя «Лента релизов», запрос идёт на её адрес, а к updates.holyarrs.com только для установки обновлений в приложении. Отправляется только заголовок User-Agent: HolyArrs/{version}. Ни учётной записи, ни списка вашей медиатеки, никаких других данных.",
 	"updates.reader.none": "Хорошего поиска пока нет",
 	"updates.releases.fewer": "Показать меньше",
 	"updates.releases.loading": "Загрузка релизов…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Проверка обновлений приложения",
 	"updates.outside.on": "Вкл.",
 	"updates.outside.off": "Выкл.",
-	"updates.outside.offline": "Выкл.: офлайн-режим"
+	"updates.outside.offline": "Выкл.: офлайн-режим",
+	"updates.inApp.goBackData": "Вернуться к {version}? HolyArrs перезапустится с вашими данными, сохранёнными прямо перед обновлением ({when}). Более поздние изменения будут потеряны.",
+	"updates.inApp.goingBack": "Возвращаем ваши данные, какими они были до обновления…",
+	"updates.inApp.goBackStopped": "Не удалось вернуться: {message}"
 }

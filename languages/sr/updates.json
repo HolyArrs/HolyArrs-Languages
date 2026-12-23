@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} види да су му подаци новији и уместо тога приказује страницу. Тамо унеси једнократни код из <code>docker logs <container></code> и притисни <b>Врати податке од пре ажурирања</b>. HolyArrs се затим покреће на тим подацима.",
 	"updates.goBack.title": "Врати се на {version}",
 	"updates.newSince": "Ново од твоје верзије",
-	"updates.privacy": "При свакој провери HolyArrs пита api.github.com за најновије издање, шаљући само заглавље User-Agent: HolyArrs/{version}. Без налога, без списка твојих медија, без других података.",
+	"updates.privacy": "При свакој провери HolyArrs пита updates.holyarrs.com за најновију верзију, или api.github.com ако нема одговора. Ако поставиш свој „Фид издања“, пита ту адресу, а updates.holyarrs.com само за инсталирање ажурирања у апликацији. Шаље само заглавље User-Agent: HolyArrs/{version}. Без налога, без списка твојих медија, без других података.",
 	"updates.reader.none": "Још нема добре претраге",
 	"updates.releases.fewer": "Прикажи мање",
 	"updates.releases.loading": "Учитавам издања…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Провере ажурирања апликације",
 	"updates.outside.on": "Укључено",
 	"updates.outside.off": "Искључено",
-	"updates.outside.offline": "Искључено: офлајн режим"
+	"updates.outside.offline": "Искључено: офлајн режим",
+	"updates.inApp.goBackData": "Вратити се на {version}? HolyArrs се поново покреће са твојим подацима непосредно пре ажурирања ({when}). Промене после тога се губе.",
+	"updates.inApp.goingBack": "Враћање твојих података од пре ажурирања…",
+	"updates.inApp.goBackStopped": "Враћање није успело: {message}"
 }

@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "បានកំណត់ថតរដូវកាលលើចំណងជើង {n}",
 	"library.report.seasonFolders.many": "បានកំណត់ថតរដូវកាលលើចំណងជើង {n}",
 	"library.report.seasonFolders.partOne": "បានកំណត់ថតរដូវកាលលើចំណងជើង {ok} នៃ {total}",
-	"library.report.seasonFolders.partMany": "បានកំណត់ថតរដូវកាលលើចំណងជើង {ok} នៃ {total}"
+	"library.report.seasonFolders.partMany": "បានកំណត់ថតរដូវកាលលើចំណងជើង {ok} នៃ {total}",
+	"library.missingSubs.typeMore": "កំពុងបង្ហាញ {n} ដំបូង។ វាយដើម្បីរកអ្វីដែលនៅសល់។"
 }

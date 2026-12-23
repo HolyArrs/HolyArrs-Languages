@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "torrent sebelumnya ini masih dijeda di qBittorrent. Lanjutkan di sana lalu coba lagi, atau pilih Rilis lain",
 	"server.downloads.the-decision-for-this-has-changed": "keputusan untuk {noun} ini telah berubah",
 	"server.accounts.the-callback-address-must-be-an": "alamat callback harus berupa alamat https://; buka HolyArrs lewat https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Berhenti mencari trek yang dihapus"
+	"server.migrate.stop-looking-for-deleted-tracks": "Berhenti mencari trek yang dihapus",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "kalah dari {release} dalam hal protokol (Usenet tidak butuh seeder)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} diserahkan ke salinan lain; salinan 4K ini menunggu 2160p",
+	"server.downloads.the-release-was-turned-down-before": "Rilis ditolak sebelum dikirim",
+	"server.updates.an-update-is-being-installed-try": "pembaruan sedang dipasang; coba lagi saat selesai",
+	"server.updates.only-the-owner-can-put-back": "hanya pemilik yang bisa mengembalikan data dari sebelum pembaruan",
+	"server.updates.the-backup-from-before-the-update": "backup dari sebelum pembaruan belum siap; coba lagi dalam beberapa menit, atau lihat log",
+	"server.updates.the-older-version-cannot-read-the": "versi lama tidak bisa membaca data dari sebelum pembaruan, jadi tidak ada yang diubah; lihat log"
 }

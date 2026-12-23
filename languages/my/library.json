@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "ခေါင်းစဉ် {n} ခုတွင် ရာသီဖိုင်တွဲများ သတ်မှတ်ပြီး",
 	"library.report.seasonFolders.many": "ခေါင်းစဉ် {n} ခုတွင် ရာသီဖိုင်တွဲများ သတ်မှတ်ပြီး",
 	"library.report.seasonFolders.partOne": "ခေါင်းစဉ် {total} ခုထဲမှ {ok} ခုတွင် ရာသီဖိုင်တွဲများ သတ်မှတ်ပြီး",
-	"library.report.seasonFolders.partMany": "ခေါင်းစဉ် {total} ခုထဲမှ {ok} ခုတွင် ရာသီဖိုင်တွဲများ သတ်မှတ်ပြီး"
+	"library.report.seasonFolders.partMany": "ခေါင်းစဉ် {total} ခုထဲမှ {ok} ခုတွင် ရာသီဖိုင်တွဲများ သတ်မှတ်ပြီး",
+	"library.missingSubs.typeMore": "ပထမ {n} ခုကို ပြနေသည်။ ကျန်တာကို ရှာရန် ရိုက်ထည့်ပါ။"
 }

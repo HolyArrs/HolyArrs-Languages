@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "A(z) {version} észleli, hogy az adatok újabbak, és helyette egy oldalt mutat. Ott adja meg az egyszeri kódot a <code>docker logs <container></code> kimenetéből, és nyomja meg a <b>Frissítés előtti adatok visszaállítása</b> gombot. A HolyArrs ezután ezekkel az adatokkal indul.",
 	"updates.goBack.title": "Vissza a(z) {version} verzióra",
 	"updates.newSince": "Újdonságok az Ön verziója óta",
-	"updates.privacy": "Minden ellenőrzéskor a HolyArrs lekérdezi az api.github.com-ot a legújabb kiadásról, és csak a User-Agent: HolyArrs/{version} fejlécet küldi el. Nincs fiók, nincs lista a médiáiról, nincs más adat.",
+	"updates.privacy": "Minden ellenőrzéskor a HolyArrs az updates.holyarrs.com címen kérdezi le a legújabb verziót, vagy ha az nem válaszol, az api.github.com címen. Saját Kiadási hírcsatorna esetén ezek helyett azt a címet kérdezi le, az updates.holyarrs.com címet pedig csak az alkalmazáson belüli frissítések telepítéséhez. Csak a User-Agent: HolyArrs/{version} fejlécet küldi el. Nincs fiók, nincs lista a médiáiról, nincs más adat.",
 	"updates.reader.none": "Még nincs jó lekérdezés",
 	"updates.releases.fewer": "Kevesebb megjelenítése",
 	"updates.releases.loading": "Kiadások betöltése…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Alkalmazásfrissítés keresése",
 	"updates.outside.on": "Be",
 	"updates.outside.off": "Ki",
-	"updates.outside.offline": "Ki: offline mód"
+	"updates.outside.offline": "Ki: offline mód",
+	"updates.inApp.goBackData": "Visszatérsz a(z) {version} verzióra? A HolyArrs újraindul a közvetlenül a frissítés előtti adataiddal ({when}). Az azóta történt módosítások elvesznek.",
+	"updates.inApp.goingBack": "A frissítés előtti adataid visszaállítása…",
+	"updates.inApp.goBackStopped": "Nem sikerült visszatérni: {message}"
 }

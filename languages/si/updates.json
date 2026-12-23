@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} එහි දත්ත අලුත් බව දැක ඒ වෙනුවට පිටුවක් පෙන්වයි. එහි <code>docker logs <container></code> වෙතින් එක්-වරක කේතය ටයිප් කර <b>යාවත්කාලීනයට පෙර දත්ත නැවත දමන්න</b> ඔබන්න. ඉන්පසු HolyArrs එම දත්ත මත ආරම්භ වේ.",
 	"updates.goBack.title": "{version} වෙත ආපසු යන්න",
 	"updates.newSince": "ඔබේ අනුවාදයෙන් පසු නව",
-	"updates.privacy": "සෑම පරීක්ෂාවකදීම HolyArrs නවතම නිකුතුව api.github.com වෙතින් අසයි, යවන්නේ User-Agent: HolyArrs/{version} header එක පමණි. ගිණුමක් නැත, ඔබේ මාධ්‍ය ලැයිස්තුවක් නැත, වෙනත් දත්ත නැත.",
+	"updates.privacy": "සෑම පරීක්ෂාවකදීම HolyArrs නවතම අනුවාදය updates.holyarrs.com වෙතින් අසයි, එයින් පිළිතුරක් නොලැබුණොත් api.github.com වෙතින් අසයි. ඔබේම නිකුතු feed එකක් ඇත්නම් අසන්නේ එම ලිපිනයෙන් වන අතර, updates.holyarrs.com භාවිත කරන්නේ යෙදුම තුළ යාවත්කාලීන ස්ථාපනය කිරීමට පමණි. යවන්නේ User-Agent: HolyArrs/{version} header එක පමණි. ගිණුමක් නැත, ඔබේ මාධ්‍ය ලැයිස්තුවක් නැත, වෙනත් දත්ත නැත.",
 	"updates.reader.none": "තවම හොඳ සෙවුමක් නැත",
 	"updates.releases.fewer": "අඩුවෙන් පෙන්වන්න",
 	"updates.releases.loading": "නිකුතු පූරණය වෙමින්…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "යෙදුම් යාවත්කාලීන පරීක්ෂා",
 	"updates.outside.on": "සක්‍රිය",
 	"updates.outside.off": "අක්‍රිය",
-	"updates.outside.offline": "අක්‍රිය: නොබැඳි ප්‍රකාරය"
+	"updates.outside.offline": "අක්‍රිය: නොබැඳි ප්‍රකාරය",
+	"updates.inApp.goBackData": "{version} වෙත ආපසු යන්නද? යාවත්කාලීන කිරීමට මොහොතකට පෙර ({when}) තිබූ ඔබේ දත්ත සමඟ HolyArrs යළි ආරම්භ වේ. එතැන් සිට කළ වෙනස්කම් නැති වේ.",
+	"updates.inApp.goingBack": "යාවත්කාලීන කිරීමට පෙර තිබූ ඔබේ දත්ත ආපසු ගෙන එමින්…",
+	"updates.inApp.goBackStopped": "ආපසු යා නොහැකි විය: {message}"
 }

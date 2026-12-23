@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Ezin da lekua egiaztatu. Begiratu karpetak Ezarpenak > Deskargen kudeaketa atalean.",
 	"downloads.space.control": "HolyArrsek ezin izan du transferentzia hau pausatu edo berrekin. Begiratu deskarga-kudeatzailea.",
 	"downloads.space.behind": "{name}(r)en zain.",
-	"downloads.space.short": "{size} gehiago behar ditu."
+	"downloads.space.short": "{size} gehiago behar ditu.",
+	"downloads.filePoints.language": "Ez du Aukeraketa-arauek nahi duten hizkuntza"
 }

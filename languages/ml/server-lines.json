@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "ഈ മുൻ torrent ഇപ്പോഴും qBittorrent-ൽ താൽക്കാലികമായി നിർത്തിയ നിലയിലാണ്. അവിടെ അത് പുനരാരംഭിച്ച് വീണ്ടും ശ്രമിക്കുക, അല്ലെങ്കിൽ മറ്റൊരു റിലീസ് തിരഞ്ഞെടുക്കുക",
 	"server.downloads.the-decision-for-this-has-changed": "ഈ {noun}-നുള്ള തീരുമാനം മാറിയിരിക്കുന്നു",
 	"server.accounts.the-callback-address-must-be-an": "കോൾബാക്ക് വിലാസം https:// വിലാസമായിരിക്കണം; HolyArrs https:// വഴി തുറക്കുക",
-	"server.migrate.stop-looking-for-deleted-tracks": "ഇല്ലാതാക്കിയ ട്രാക്കുകൾ തിരയുന്നത് നിർത്തുക"
+	"server.migrate.stop-looking-for-deleted-tracks": "ഇല്ലാതാക്കിയ ട്രാക്കുകൾ തിരയുന്നത് നിർത്തുക",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "പ്രോട്ടോക്കോളിൽ {release}-നോട് പിന്നിലായി (Usenet-ന് സീഡർമാർ വേണ്ട)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} മറ്റേ പകർപ്പിന് വിട്ടു; ഈ 4K പകർപ്പ് 2160p-ക്കായി കാത്തിരിക്കുന്നു",
+	"server.downloads.the-release-was-turned-down-before": "അയയ്ക്കുന്നതിന് മുമ്പ് റിലീസ് ഒഴിവാക്കി",
+	"server.updates.an-update-is-being-installed-try": "ഒരു അപ്‌ഡേറ്റ് ഇൻസ്റ്റാൾ ചെയ്യുന്നു; അത് പൂർത്തിയായ ശേഷം വീണ്ടും ശ്രമിക്കുക",
+	"server.updates.only-the-owner-can-put-back": "അപ്‌ഡേറ്റിന് മുമ്പുള്ള ഡാറ്റ ഉടമയ്ക്ക് മാത്രമേ പുനഃസ്ഥാപിക്കാനാകൂ",
+	"server.updates.the-backup-from-before-the-update": "അപ്‌ഡേറ്റിന് മുമ്പുള്ള ബാക്കപ്പ് ഇതുവരെ തയ്യാറായിട്ടില്ല; കുറച്ച് മിനിറ്റുകൾക്ക് ശേഷം വീണ്ടും ശ്രമിക്കുക, അല്ലെങ്കിൽ ലോഗ് കാണുക",
+	"server.updates.the-older-version-cannot-read-the": "അപ്‌ഡേറ്റിന് മുമ്പുള്ള ഡാറ്റ പഴയ പതിപ്പിന് വായിക്കാനാകില്ല, അതിനാൽ ഒന്നും മാറ്റിയില്ല; ലോഗ് കാണുക"
 }

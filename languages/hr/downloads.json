@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Nije moguće provjeriti prostor. Provjerite mape u Postavke > Obrada preuzimanja.",
 	"downloads.space.control": "HolyArrs nije mogao pauzirati ni nastaviti ovaj prijenos. Provjerite preuzimatelja.",
 	"downloads.space.behind": "Čeka se {name}.",
-	"downloads.space.short": "Treba još {size}."
+	"downloads.space.short": "Treba još {size}.",
+	"downloads.filePoints.language": "Nije na jeziku koji traže pravila odabira"
 }

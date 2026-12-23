@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "hierdie vroeëre torrent is nog in qBittorrent gepouseer. Hervat dit daar en probeer weer, of kies 'n ander Vrystelling",
 	"server.downloads.the-decision-for-this-has-changed": "die besluit vir hierdie {noun} het verander",
 	"server.accounts.the-callback-address-must-be-an": "die terugroepadres moet 'n https://-adres wees; maak HolyArrs oop oor https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Hou op soek na verwyderde snitte"
+	"server.migrate.stop-looking-for-deleted-tracks": "Hou op soek na verwyderde snitte",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "het teen {release} verloor op protokol (Usenet het geen saaiers nodig nie)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} word vir die ander kopie gelos; hierdie 4K-kopie wag vir 2160p",
+	"server.downloads.the-release-was-turned-down-before": "die Vrystelling is afgekeur voordat dit gestuur is",
+	"server.updates.an-update-is-being-installed-try": "'n bywerking word tans geïnstalleer; probeer weer wanneer dit klaar is",
+	"server.updates.only-the-owner-can-put-back": "net die eienaar kan die data van voor die bywerking herstel",
+	"server.updates.the-backup-from-before-the-update": "die rugsteun van voor die bywerking is nog nie gereed nie; probeer oor 'n paar minute weer, of sien die log",
+	"server.updates.the-older-version-cannot-read-the": "die ouer weergawe kan nie die data van voor die bywerking lees nie, dus is niks verander nie; sien die log"
 }

@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} sheh që të dhënat janë më të reja dhe shfaq një faqe. Atje, shkruaj kodin njëpërdorimësh nga <code>docker logs <container></code> dhe shtyp <b>Rikthe të dhënat nga para përditësimit</b>. Pastaj HolyArrs niset me ato të dhëna.",
 	"updates.goBack.title": "Kthehu te {version}",
 	"updates.newSince": "E re që nga versioni yt",
-	"updates.privacy": "Në çdo kontroll HolyArrs i kërkon api.github.com publikimin më të ri, duke dërguar vetëm kokën User-Agent: HolyArrs/{version}. Pa llogari, pa listë të mediave të tua, pa të dhëna të tjera.",
+	"updates.privacy": "Në çdo kontroll HolyArrs pyet updates.holyarrs.com për versionin më të ri, ose api.github.com nëse ai nuk përgjigjet. Me Burimin tënd të versioneve pyet atë adresë, kurse updates.holyarrs.com vetëm për të instaluar përditësime në aplikacion. Dërgon vetëm kokën User-Agent: HolyArrs/{version}. Pa llogari, pa listë të mediave të tua, pa të dhëna të tjera.",
 	"updates.reader.none": "Ende pa kërkim të mirë",
 	"updates.releases.fewer": "Shfaq më pak",
 	"updates.releases.loading": "Po ngarkohen publikimet…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Kontrolle për përditësime të aplikacionit",
 	"updates.outside.on": "Aktiv",
 	"updates.outside.off": "Fikur",
-	"updates.outside.offline": "Fikur: mënyra jashtë linje"
+	"updates.outside.offline": "Fikur: mënyra jashtë linje",
+	"updates.inApp.goBackData": "Kthehu te {version}? HolyArrs riniset me të dhënat e tua nga pak para përditësimit ({when}). Ndryshimet e bëra që atëherë humbasin.",
+	"updates.inApp.goingBack": "Po rikthehen të dhënat e tua nga para përditësimit…",
+	"updates.inApp.goBackStopped": "Nuk u kthye dot: {message}"
 }

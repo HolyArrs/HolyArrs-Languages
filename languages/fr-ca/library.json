@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "Dossiers de saison réglés sur {n} titre",
 	"library.report.seasonFolders.many": "Dossiers de saison réglés sur {n} titres",
 	"library.report.seasonFolders.partOne": "Dossiers de saison réglés sur {ok} titre sur {total}",
-	"library.report.seasonFolders.partMany": "Dossiers de saison réglés sur {ok} titres sur {total}"
+	"library.report.seasonFolders.partMany": "Dossiers de saison réglés sur {ok} titres sur {total}",
+	"library.missingSubs.typeMore": "Affichage des {n} premiers. Tapez pour trouver les autres."
 }

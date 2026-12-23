@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} mendapati datanya lebih baharu dan memaparkan halaman sebaliknya. Di situ, taip kod sekali guna daripada <code>docker logs <container></code> dan tekan <b>Pulihkan data sebelum kemas kini</b>. HolyArrs kemudian bermula dengan data itu.",
 	"updates.goBack.title": "Kembali ke {version}",
 	"updates.newSince": "Baharu sejak versi anda",
-	"updates.privacy": "Pada setiap semakan HolyArrs bertanya api.github.com tentang keluaran terbaharu, dengan hanya menghantar pengepala User-Agent: HolyArrs/{version}. Tiada akaun, tiada senarai media anda, tiada data lain.",
+	"updates.privacy": "Pada setiap semakan, HolyArrs bertanya updates.holyarrs.com tentang versi terbaharu, atau api.github.com jika tiada jawapan. Jika anda menggunakan Suapan keluaran sendiri, HolyArrs bertanya alamat itu, dan updates.holyarrs.com hanya untuk memasang kemas kini dalam aplikasi. Ia hanya menghantar pengepala User-Agent: HolyArrs/{version}. Tiada akaun, tiada senarai media anda, tiada data lain.",
 	"updates.reader.none": "Belum ada carian yang baik",
 	"updates.releases.fewer": "Tunjuk kurang",
 	"updates.releases.loading": "Memuatkan keluaran…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Semakan kemas kini aplikasi",
 	"updates.outside.on": "Hidup",
 	"updates.outside.off": "Mati",
-	"updates.outside.offline": "Mati: mod luar talian"
+	"updates.outside.offline": "Mati: mod luar talian",
+	"updates.inApp.goBackData": "Kembali ke {version}? HolyArrs dimulakan semula dengan data anda dari sejurus sebelum kemas kini ({when}). Perubahan sejak itu akan hilang.",
+	"updates.inApp.goingBack": "Mengembalikan data anda dari sebelum kemas kini…",
+	"updates.inApp.goBackStopped": "Tidak dapat kembali: {message}"
 }

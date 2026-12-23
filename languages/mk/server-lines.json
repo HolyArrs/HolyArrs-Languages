@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "овој претходен торент сè уште е паузиран во qBittorrent. Продолжете го таму и обидете се повторно или изберете друго Издание",
 	"server.downloads.the-decision-for-this-has-changed": "одлуката за ова {noun} се промени",
 	"server.accounts.the-callback-address-must-be-an": "адресата за повратен повик мора да биде https:// адреса; отворете го HolyArrs преку https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Престани да бараш избришани песни"
+	"server.migrate.stop-looking-for-deleted-tracks": "Престани да бараш избришани песни",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "загуби од {release} според протокол (на Usenet не му требаат сидери)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} ѝ се остава на другата копија; оваа 4K копија чека 2160p",
+	"server.downloads.the-release-was-turned-down-before": "изданието беше одбиено пред да се испрати",
+	"server.updates.an-update-is-being-installed-try": "се инсталира ажурирање; обидете се повторно кога ќе заврши",
+	"server.updates.only-the-owner-can-put-back": "само сопственикот може да ги врати податоците од пред ажурирањето",
+	"server.updates.the-backup-from-before-the-update": "резервната копија од пред ажурирањето сè уште не е подготвена; обидете се повторно за неколку минути или видете го дневникот",
+	"server.updates.the-older-version-cannot-read-the": "постарата верзија не може да ги прочита податоците од пред ажурирањето, па ништо не е сменето; видете го дневникот"
 }

@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "ky torrent i mëparshëm është ende në pauzë te qBittorrent. Vazhdojeni atje dhe provoni përsëri, ose zgjidhni një Publikim tjetër",
 	"server.downloads.the-decision-for-this-has-changed": "vendimi për këtë {noun} ka ndryshuar",
 	"server.accounts.the-callback-address-must-be-an": "adresa e callback-ut duhet të jetë adresë https://; hape HolyArrs përmes https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Ndalo kërkimin e këngëve të fshira"
+	"server.migrate.stop-looking-for-deleted-tracks": "Ndalo kërkimin e këngëve të fshira",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "humbi ndaj {release} për protokollin (Usenet nuk ka nevojë për seeders)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} i lihet kopjes tjetër; kjo kopje 4K pret 2160p",
+	"server.downloads.the-release-was-turned-down-before": "publikimi u refuzua para se të dërgohej",
+	"server.updates.an-update-is-being-installed-try": "po instalohet një përditësim; provo sërish kur të mbarojë",
+	"server.updates.only-the-owner-can-put-back": "vetëm pronari mund të rikthejë të dhënat nga para përditësimit",
+	"server.updates.the-backup-from-before-the-update": "kopja rezervë nga para përditësimit nuk është gati ende; provo sërish pas pak minutash ose shiko regjistrin",
+	"server.updates.the-older-version-cannot-read-the": "versioni më i vjetër nuk mund t'i lexojë të dhënat nga para përditësimit, ndaj nuk u ndryshua asgjë; shiko regjistrin"
 }

@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "αυτό το προηγούμενο torrent παραμένει σε παύση στο qBittorrent. Συνεχίστε το εκεί και δοκιμάστε ξανά ή επιλέξτε άλλη κυκλοφορία",
 	"server.downloads.the-decision-for-this-has-changed": "η απόφαση για αυτό το στοιχείο ({noun}) άλλαξε",
 	"server.accounts.the-callback-address-must-be-an": "η διεύθυνση callback πρέπει να είναι διεύθυνση https://· ανοίξτε το HolyArrs μέσω https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Διακοπή αναζήτησης διαγραμμένων κομματιών"
+	"server.migrate.stop-looking-for-deleted-tracks": "Διακοπή αναζήτησης διαγραμμένων κομματιών",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "έχασε από {release}: πρωτόκολλο (το Usenet δεν χρειάζεται seeders)",
+	"server.mediafiles.is-left-to-the-other-copy": "το {step} μένει για το άλλο αντίγραφο· αυτό το αντίγραφο 4K περιμένει 2160p",
+	"server.downloads.the-release-was-turned-down-before": "η κυκλοφορία απορρίφθηκε πριν σταλεί",
+	"server.updates.an-update-is-being-installed-try": "εγκαθίσταται μια ενημέρωση· δοκιμάστε ξανά όταν τελειώσει",
+	"server.updates.only-the-owner-can-put-back": "μόνο ο ιδιοκτήτης μπορεί να επαναφέρει τα δεδομένα που υπήρχαν πριν από την ενημέρωση",
+	"server.updates.the-backup-from-before-the-update": "το αντίγραφο ασφαλείας που έγινε πριν από την ενημέρωση δεν είναι έτοιμο ακόμα· δοκιμάστε ξανά σε λίγα λεπτά ή δείτε το αρχείο καταγραφής",
+	"server.updates.the-older-version-cannot-read-the": "η παλαιότερη έκδοση δεν μπορεί να διαβάσει τα δεδομένα που υπήρχαν πριν από την ενημέρωση, οπότε δεν άλλαξε τίποτα· δείτε το αρχείο καταγραφής"
 }

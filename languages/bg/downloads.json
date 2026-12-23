@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Не може да се провери мястото. Проверете папките в Настройки > Обработка на изтегляния.",
 	"downloads.space.control": "HolyArrs не успя да постави на пауза или да поднови този трансфер. Проверете програмата за изтегляне.",
 	"downloads.space.behind": "Изчакване на {name}.",
-	"downloads.space.short": "Нужни са още {size}."
+	"downloads.space.short": "Нужни са още {size}.",
+	"downloads.filePoints.language": "Не е на езика, който искат правилата за избор"
 }

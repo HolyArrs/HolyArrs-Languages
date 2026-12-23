@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} näeb, et selle andmed on uuemad, ja näitab selle asemel lehte. Sisesta seal ühekordne kood käsust <code>docker logs <container></code> ja vajuta <b>Taasta andmed enne uuendust</b>. Seejärel käivitub HolyArrs nende andmetega.",
 	"updates.goBack.title": "Pöördu tagasi versioonile {version}",
 	"updates.newSince": "Uut sinu versiooni järel",
-	"updates.privacy": "Iga kontrolli ajal küsib HolyArrs aadressilt api.github.com uusimat väljalaset ja saadab ainult päise User-Agent: HolyArrs/{version}. Kontot, nimekirja sinu meediast ega muid andmeid ei saadeta.",
+	"updates.privacy": "Iga kontrolli ajal küsib HolyArrs uusimat versiooni aadressilt updates.holyarrs.com või, kui sealt vastust ei tule, aadressilt api.github.com. Oma Väljalaskevoo korral küsib see hoopis sellelt aadressilt ja kasutab aadressi updates.holyarrs.com ainult uuenduste paigaldamiseks rakenduses. Saadetakse ainult päis User-Agent: HolyArrs/{version}. Kontot, nimekirja sinu meediast ega muid andmeid ei saadeta.",
 	"updates.reader.none": "Head otsingut veel pole",
 	"updates.releases.fewer": "Näita vähem",
 	"updates.releases.loading": "Laadin väljalaskeid…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Rakenduse uuenduste kontroll",
 	"updates.outside.on": "Sees",
 	"updates.outside.off": "Väljas",
-	"updates.outside.offline": "Väljas: võrguühenduseta režiim"
+	"updates.outside.offline": "Väljas: võrguühenduseta režiim",
+	"updates.inApp.goBackData": "Kas pöörduda tagasi versioonile {version}? HolyArrs taaskäivitub sinu andmetega vahetult uuenduse eelsest ajast ({when}). Sellest ajast tehtud muudatused lähevad kaotsi.",
+	"updates.inApp.goingBack": "Taastan sinu uuenduseelseid andmeid…",
+	"updates.inApp.goBackStopped": "Tagasipöördumine ebaõnnestus: {message}"
 }

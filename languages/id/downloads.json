@@ -1571,5 +1571,6 @@
 	"downloads.space.unknown": "Tidak bisa memeriksa ruang. Periksa folder di Pengaturan > Penanganan Unduhan.",
 	"downloads.space.control": "HolyArrs tidak bisa menjeda atau melanjutkan transfer ini. Periksa Pengunduh.",
 	"downloads.space.behind": "Menunggu {name}.",
-	"downloads.space.short": "Butuh {size} lagi."
+	"downloads.space.short": "Butuh {size} lagi.",
+	"downloads.filePoints.language": "Bukan bahasa yang diinginkan Aturan pilihan"
 }

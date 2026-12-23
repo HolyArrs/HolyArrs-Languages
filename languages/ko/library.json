@@ -552,5 +552,6 @@
 	"library.report.seasonFolders.one": "작품 {n}개의 시즌 폴더를 변경했습니다",
 	"library.report.seasonFolders.many": "작품 {n}개의 시즌 폴더를 변경했습니다",
 	"library.report.seasonFolders.partOne": "작품 {total}개 중 {ok}개의 시즌 폴더를 변경했습니다",
-	"library.report.seasonFolders.partMany": "작품 {total}개 중 {ok}개의 시즌 폴더를 변경했습니다"
+	"library.report.seasonFolders.partMany": "작품 {total}개 중 {ok}개의 시즌 폴더를 변경했습니다",
+	"library.missingSubs.typeMore": "처음 {n}개를 표시합니다. 나머지는 입력해서 찾으세요."
 }

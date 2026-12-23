@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "Mae {version} yn gweld bod ei ddata'n fwy newydd ac yn dangos tudalen yn lle hynny. Yno, teipiwch y cod un-tro o <code>docker logs <container></code> a phwyso <b>Rhoi'r data o cyn y diweddariad yn ôl</b>. Yna mae HolyArrs yn dechrau ar y data hwnnw.",
 	"updates.goBack.title": "Mynd yn ôl i {version}",
 	"updates.newSince": "Newydd ers eich un chi",
-	"updates.privacy": "Ar bob gwiriad mae HolyArrs yn gofyn i api.github.com am y rhyddhad mwyaf newydd, gan anfon dim ond y pennawd User-Agent: HolyArrs/{version}. Dim cyfrif, dim rhestr o'ch cyfryngau, dim data arall.",
+	"updates.privacy": "Ar bob gwiriad mae HolyArrs yn gofyn i updates.holyarrs.com am y fersiwn ddiweddaraf, neu i api.github.com os nad yw hwnnw'n ateb. Gyda'ch Ffrwd rhyddhadau eich hun mae'n gofyn i'r cyfeiriad hwnnw yn lle hynny, ac i updates.holyarrs.com dim ond i osod diweddariadau yn yr ap. Dim ond y pennawd User-Agent: HolyArrs/{version} mae'n ei anfon. Dim cyfrif, dim rhestr o'ch cyfryngau, dim data arall.",
 	"updates.reader.none": "Dim chwiliad da eto",
 	"updates.releases.fewer": "Dangos llai",
 	"updates.releases.loading": "Yn llwytho rhyddhadau…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Gwiriadau diweddaru'r ap",
 	"updates.outside.on": "Ymlaen",
 	"updates.outside.off": "I ffwrdd",
-	"updates.outside.offline": "I ffwrdd: modd all-lein"
+	"updates.outside.offline": "I ffwrdd: modd all-lein",
+	"updates.inApp.goBackData": "Mynd yn ôl i {version}? Bydd HolyArrs yn ailgychwyn gyda'ch data o ychydig cyn y diweddariad ({when}). Bydd newidiadau ers hynny'n cael eu colli.",
+	"updates.inApp.goingBack": "Yn adfer eich data fel yr oedd cyn y diweddariad…",
+	"updates.inApp.goBackStopped": "Methu mynd yn ôl: {message}"
 }

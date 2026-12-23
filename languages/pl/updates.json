@@ -20,7 +20,7 @@
 	"updates.goBack.step3": "{version} widzi, że jego dane są nowsze, i zamiast aplikacji pokazuje stronę. Wpisz tam kod jednorazowy z <code>docker logs <container></code> i kliknij <b>Przywróć dane sprzed aktualizacji</b>. Potem HolyArrs wystartuje na tych danych.",
 	"updates.goBack.title": "Powrót do {version}",
 	"updates.newSince": "Nowe od twojej wersji",
-	"updates.privacy": "Przy każdym sprawdzeniu HolyArrs pyta api.github.com o najnowszą wersję, wysyłając tylko nagłówek User-Agent: HolyArrs/{version}. Bez konta, bez listy twoich multimediów, bez żadnych innych danych.",
+	"updates.privacy": "Przy każdym sprawdzeniu HolyArrs pyta updates.holyarrs.com o najnowszą wersję, a gdy nie ma odpowiedzi, api.github.com. Jeśli ustawisz własny Kanał wersji, pyta pod jego adresem, a updates.holyarrs.com tylko po to, by instalować aktualizacje w aplikacji. Wysyła tylko nagłówek User-Agent: HolyArrs/{version}. Bez konta, bez listy twoich multimediów, bez żadnych innych danych.",
 	"updates.reader.none": "Brak dobrego odczytu",
 	"updates.releases.fewer": "Pokaż mniej",
 	"updates.releases.loading": "Wczytywanie wersji…",
@@ -72,5 +72,8 @@
 	"updates.outside.app": "Sprawdzanie aktualizacji aplikacji",
 	"updates.outside.on": "Włączone",
 	"updates.outside.off": "Wyłączone",
-	"updates.outside.offline": "Wyłączone: tryb offline"
+	"updates.outside.offline": "Wyłączone: tryb offline",
+	"updates.inApp.goBackData": "Wrócić do {version}? HolyArrs uruchomi się ponownie z twoimi danymi sprzed samej aktualizacji ({when}). Późniejsze zmiany przepadną.",
+	"updates.inApp.goingBack": "Przywracanie twoich danych sprzed aktualizacji…",
+	"updates.inApp.goBackStopped": "Nie udało się wrócić: {message}"
 }

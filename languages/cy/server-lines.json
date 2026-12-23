@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "mae'r torrent cynharach hwn yn dal wedi'i oedi yn qBittorrent. Ailddechreuwch ef yno a rhowch gynnig arall arni, neu dewiswch Ryddhad arall",
 	"server.downloads.the-decision-for-this-has-changed": "mae'r penderfyniad ar gyfer y {noun} hwn wedi newid",
 	"server.accounts.the-callback-address-must-be-an": "rhaid i'r cyfeiriad galw'n ôl fod yn gyfeiriad https://; agorwch HolyArrs dros https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Peidio â chwilio am draciau wedi'u dileu"
+	"server.migrate.stop-looking-for-deleted-tracks": "Peidio â chwilio am draciau wedi'u dileu",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "collodd i {release} ar y protocol (nid oes angen hadwyr ar Usenet)",
+	"server.mediafiles.is-left-to-the-other-copy": "gadewir {step} i'r copi arall; mae'r copi 4K hwn yn aros am 2160p",
+	"server.downloads.the-release-was-turned-down-before": "gwrthodwyd y Rhyddhad cyn iddo gael ei anfon",
+	"server.updates.an-update-is-being-installed-try": "mae diweddariad yn cael ei osod; ceisiwch eto pan fydd wedi gorffen",
+	"server.updates.only-the-owner-can-put-back": "dim ond y perchennog all adfer y data fel yr oedd cyn y diweddariad",
+	"server.updates.the-backup-from-before-the-update": "nid yw'r copi wrth gefn o'r cyfnod cyn y diweddariad yn barod eto; ceisiwch eto ymhen ychydig funudau, neu gweler y log",
+	"server.updates.the-older-version-cannot-read-the": "ni all y fersiwn hŷn ddarllen y data o'r cyfnod cyn y diweddariad, felly ni newidiwyd dim; gweler y log"
 }

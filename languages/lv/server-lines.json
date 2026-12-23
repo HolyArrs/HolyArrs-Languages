@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "šis iepriekšējais torrents qBittorrent joprojām ir apturēts. Atsāciet to tur un mēģiniet vēlreiz vai izvēlieties citu Izlaidumu",
 	"server.downloads.the-decision-for-this-has-changed": "lēmums par šo: {noun} ir mainījies",
 	"server.accounts.the-callback-address-must-be-an": "atzvana adresei jābūt https:// adresei; atveriet HolyArrs, izmantojot https://",
-	"server.migrate.stop-looking-for-deleted-tracks": "Vairs nemeklēt dzēstos ierakstus"
+	"server.migrate.stop-looking-for-deleted-tracks": "Vairs nemeklēt dzēstos ierakstus",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "zaudēja {release} pēc protokola (Usenet nevajag sējēju)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} paliek otrai kopijai; šī 4K kopija gaida 2160p",
+	"server.downloads.the-release-was-turned-down-before": "Izlaidums tika noraidīts, pirms tas tika nosūtīts",
+	"server.updates.an-update-is-being-installed-try": "tiek instalēts atjauninājums; mēģini vēlreiz, kad tas būs pabeigts",
+	"server.updates.only-the-owner-can-put-back": "tikai īpašnieks var atjaunot datus no laika pirms atjaunināšanas",
+	"server.updates.the-backup-from-before-the-update": "dublējums no laika pirms atjaunināšanas vēl nav gatavs; mēģini vēlreiz pēc dažām minūtēm vai skati žurnālu",
+	"server.updates.the-older-version-cannot-read-the": "vecākā versija nevar nolasīt datus no laika pirms atjaunināšanas, tāpēc nekas netika mainīts; skati žurnālu"
 }

@@ -2942,5 +2942,12 @@
 	"server.downloads.this-earlier-torrent-is-still-paused": "ఈ ముందటి torrent ఇంకా qBittorrentలో పాజ్‌లోనే ఉంది. అక్కడ దాన్ని కొనసాగించి మళ్లీ ప్రయత్నించండి, లేదా వేరే రిలీజ్ ఎంచుకోండి",
 	"server.downloads.the-decision-for-this-has-changed": "ఈ {noun} విషయంలో నిర్ణయం మారింది",
 	"server.accounts.the-callback-address-must-be-an": "కాల్‌బ్యాక్ చిరునామా https:// చిరునామా అయి ఉండాలి; HolyArrs ను https:// ద్వారా తెరవండి",
-	"server.migrate.stop-looking-for-deleted-tracks": "తొలగించిన ట్రాక్‌ల కోసం వెతకడం ఆపు"
+	"server.migrate.stop-looking-for-deleted-tracks": "తొలగించిన ట్రాక్‌ల కోసం వెతకడం ఆపు",
+	"server.mediafiles.lost-to-on-protocol-usenet-needs-no": "ప్రోటోకాల్ విషయంలో {release} చేతిలో ఓడింది (Usenetకు సీడర్లు అవసరం లేదు)",
+	"server.mediafiles.is-left-to-the-other-copy": "{step} మరో కాపీకి వదిలేయబడింది; ఈ 4K కాపీ 2160p కోసం వేచి ఉంది",
+	"server.downloads.the-release-was-turned-down-before": "పంపకముందే రిలీజ్ తిరస్కరించబడింది",
+	"server.updates.an-update-is-being-installed-try": "ఒక అప్‌డేట్ ఇన్‌స్టాల్ అవుతోంది; అది పూర్తయ్యాక మళ్ళీ ప్రయత్నించండి",
+	"server.updates.only-the-owner-can-put-back": "యజమాని మాత్రమే అప్‌డేట్‌కు ముందు ఉన్న డేటాను పునరుద్ధరించగలరు",
+	"server.updates.the-backup-from-before-the-update": "అప్‌డేట్‌కు ముందు తీసిన బ్యాకప్ ఇంకా సిద్ధంగా లేదు; కొన్ని నిమిషాల్లో మళ్ళీ ప్రయత్నించండి, లేదా లాగ్ చూడండి",
+	"server.updates.the-older-version-cannot-read-the": "అప్‌డేట్‌కు ముందు ఉన్న డేటాను పాత వెర్షన్ చదవలేదు, కాబట్టి ఏదీ మారలేదు; లాగ్ చూడండి"
 }
