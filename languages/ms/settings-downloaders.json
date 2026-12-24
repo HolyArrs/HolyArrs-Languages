@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Anggaran saiz selepas nyahmampat sebagai peratusan arkib",
 	"settings.downloaders.spaceFrom": "Folder muat turun",
 	"settings.downloaders.spaceTo": "Folder nyahmampat",
-	"settings.downloaders.copy": "Sediakan ruang untuk satu salinan tambahan pada pemacu nyahmampat semasa import."
+	"settings.downloaders.copy": "Sediakan ruang untuk satu salinan tambahan pada pemacu nyahmampat apabila tiada salinan ke pemacu Pustaka diketahui.",
+	"settings.downloaders.builtInHead": "Terbina dalam HolyArrs"
 }

@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "HolyArrs اس فولڈر میں جو فائلیں جانتا ہے ان میں سے زیادہ تر ایک ساتھ غائب ہو گئی ہیں۔ اگر کوئی ڈرائیو یا شیئر ماؤنٹ نہیں ہے تو پہلے اسے ماؤنٹ کریں۔",
 	"library.disk.checked": "ملائی گئی فائلیں: {n}",
 	"library.disk.unread": "فائلیں جنہیں دیکھا نہ جا سکا: {n}",
-	"library.disk.ok": "HolyArrs جو کچھ جانتا ہے وہ سب ڈسک پر ہے۔",
+	"library.disk.ok": "یہاں کچھ بھی ٹھیک کرنے کی ضرورت نہیں۔",
 	"library.disk.gone": "ڈسک پر نہیں: {n}",
 	"library.disk.back": "دوبارہ ڈسک پر: {n}",
 	"library.disk.titles": "عنوانات جن کی ڈسک پر کوئی فائل نہیں: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "{n} ٹائٹلز پر سیزن فولڈرز سیٹ",
 	"library.report.seasonFolders.partOne": "{total} میں سے {ok} ٹائٹل پر سیزن فولڈرز سیٹ",
 	"library.report.seasonFolders.partMany": "{total} میں سے {ok} ٹائٹلز پر سیزن فولڈرز سیٹ",
-	"library.missingSubs.typeMore": "پہلے {n} دکھائے جا رہے ہیں۔ باقی تلاش کرنے کے لیے ٹائپ کریں۔"
+	"library.missingSubs.typeMore": "پہلے {n} دکھائے جا رہے ہیں۔ باقی تلاش کرنے کے لیے ٹائپ کریں۔",
+	"library.disk.still": "پہلے غائب نشان زد: {n}",
+	"library.disk.stillLeft": "اب بھی غائب ہیں اور تلاش نہیں ہو رہی: {n}۔ ان کے لیے \"اپ ٹو ڈیٹ رکھیں\" بند ہے، یا کاپی محفوظ یا مصروف ہے۔",
+	"library.disk.lookAgain": "انہیں دوبارہ تلاش کریں",
+	"library.disk.confirmLookAgain": "درج فائلیں دوبارہ تلاش کریں ({n})؟ ملنے پر HolyArrs نئی کاپیاں ڈاؤن لوڈ کرتا ہے۔ اگر کوئی ڈرائیو یا شیئر mount نہیں ہے تو پہلے اسے mount کریں۔",
+	"library.disk.lookingAgain": "دوبارہ تلاش جاری: {n}"
 }

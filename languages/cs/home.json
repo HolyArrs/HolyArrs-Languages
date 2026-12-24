@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "V knihovně",
 	"home.requestAdding": "Právě se přidává",
 	"home.requestLooking": "Hledá se release",
-	"home.requestMore": "+{n} dalších"
+	"home.requestMore": "+{n} dalších",
+	"home.newTitlesTwoWeeks": "nové tituly za dva týdny",
+	"home.newTitles": "nové tituly",
+	"home.workingLow": "funguje",
+	"home.ofTotal": "z {n}",
+	"home.nFailing": "Selhává: {n}",
+	"home.failing": "Selhává",
+	"home.failingLow": "selhává",
+	"home.warnings": "Varování",
+	"home.warnShort": "Var.",
+	"home.notices": "Upozornění",
+	"home.moreWaiting": "Další čekající: {n}",
+	"home.sizeOnDisk": "{size} na disku",
+	"home.carousel": "karusel",
+	"home.grabbedToday": "Dnes staženo: {n}",
+	"home.importedLow": "importováno",
+	"home.failedLow": "selhalo",
+	"home.nIndexer": "Indexery: {n}"
 }

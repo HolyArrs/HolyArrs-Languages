@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "लाइब्रेरीमा",
 	"home.requestAdding": "अहिले थपिँदै छ",
 	"home.requestLooking": "रिलिज खोजिँदै छ",
-	"home.requestMore": "थप {n}"
+	"home.requestMore": "थप {n}",
+	"home.newTitlesTwoWeeks": "दुई हप्तामा नयाँ शीर्षक",
+	"home.newTitles": "नयाँ शीर्षक",
+	"home.workingLow": "चलिरहेका",
+	"home.ofTotal": "{n} मध्ये",
+	"home.nFailing": "{n} असफल हुँदै",
+	"home.failing": "असफल हुँदै",
+	"home.failingLow": "असफल हुँदै",
+	"home.warnings": "चेतावनीहरू",
+	"home.warnShort": "चेतावनी",
+	"home.notices": "सूचनाहरू",
+	"home.moreWaiting": "थप {n} पर्खिरहेका",
+	"home.sizeOnDisk": "डिस्कमा {size}",
+	"home.carousel": "घुम्ने सूची",
+	"home.grabbedToday": "आज {n} डाउनलोडमा पठाइए",
+	"home.importedLow": "इम्पोर्ट भएका",
+	"home.failedLow": "असफल",
+	"home.nIndexer": "{n} इन्डेक्सर"
 }

@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby i Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Oba",
-	"settings.naming.deletedTracks": "Обрисане нумере"
+	"settings.naming.deletedTracks": "Обрисане нумере",
+	"settings.naming.deletedEarlier": "Датотеке већ означене као недостајуће остају какве јесу. Да потражиш и њих, користи „Провери датотеке на диску“ на фасцикли. Наводи оне за које је укључено „Одржавај ажурним“.",
+	"settings.naming.deletedEarlierLink": "Отвори фасцикле библиотеке"
 }

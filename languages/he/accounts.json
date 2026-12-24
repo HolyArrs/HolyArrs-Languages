@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "בקשת סדרות מרשימת הצפייה שלי",
 	"accounts.wetrakr.onSite": "פתיחת WeTrakr",
 	"accounts.wetrakr.reading": "קורא את רשימת הצפייה ב־WeTrakr",
-	"accounts.sso.callbackHttp": "הכניסה לא תעבוד עם callback בכתובת http://. פתחו את HolyArrs בכתובת https:// שלו (למשל מאחורי reverse proxy) והעתיקו שוב את ה-callback."
+	"accounts.sso.callbackHttp": "הכניסה לא תעבוד עם callback בכתובת http://. פתחו את HolyArrs בכתובת https:// שלו (למשל מאחורי reverse proxy) והעתיקו שוב את ה-callback.",
+	"accounts.theme.hub.resetDone": "{name} חזרה למקור",
+	"accounts.theme.hub.listFailed": "לא ניתן לקרוא את רשימת ערכות הנושא"
 }

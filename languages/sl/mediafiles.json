@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Datoteka napovednika že obstaja",
 	"mediafiles.trailer.none": "Za ta naslov ni bilo najdenega napovednika",
 	"mediafiles.trailer.failed": "Prenos ni uspel. Poskusi pozneje.",
-	"mediafiles.trailer.couldNot": "Prenosa ni bilo mogoče začeti"
+	"mediafiles.trailer.couldNot": "Prenosa ni bilo mogoče začeti",
+	"mediafiles.match.title": "Spremeni ujemanje",
+	"mediafiles.match.search": "Ime ali ID pravega",
+	"mediafiles.match.note.movie": "Izberi pravi film. Tvoje datoteke, kopije in izbire ostanejo, nobena datoteka se ne premakne.",
+	"mediafiles.match.note.show": "Izberi pravo serijo. Tvoje izbire ostanejo, nobena datoteka se ne premakne in vsaka gre na isto številko sezone in epizode.",
+	"mediafiles.match.note.artist": "Izberi pravega izvajalca. Tvoje izbire ostanejo, nobena datoteka se ne premakne, datoteke pa se razporedijo v albume novega izvajalca.",
+	"mediafiles.match.now": "Trenutno ujemanje",
+	"mediafiles.match.useName": "Uporabi {name}",
+	"mediafiles.match.failed": "Ujemanja ni bilo mogoče spremeniti",
+	"mediafiles.match.done": "Zdaj se ujema z {name}",
+	"mediafiles.match.doneBody.movie": "»Preimenuj datoteke« da njegovim datotekam novo ime",
+	"mediafiles.match.doneBody.show": "Datoteke brez ustrezne epizode so navedene na zavihku Knjižnica",
+	"mediafiles.match.doneBody.artist": "Njegove datoteke se razporejajo v nove albume"
 }

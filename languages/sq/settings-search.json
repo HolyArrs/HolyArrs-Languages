@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Këngë që mund t'i mungojnë një Release albumi",
 	"settings.search.toleranceHint": "0 kërkon çdo këngë; -1 e anashkalon kontrollin",
 	"settings.search.nameShowsAudio": "Kapërce publikimet që nuk e tregojnë gjuhën e audios",
-	"settings.search.nameShowsAudioHint": "Kur një version ose Rregullat e tij të cilësisë kërkojnë gjuhë audioje, publikimet me emër vetëm MULTI ose DUAL, ose pa gjuhë, kapërcehen para shkarkimit. Rregullat që e pranojnë gjuhën origjinale i marrin gjithsesi. Joaktiv: emrat që e tregojnë gjuhën vijnë prapë të parët, dhe skedari vendos gjatë importit."
+	"settings.search.nameShowsAudioHint": "Kur një version ose Rregullat e tij të cilësisë kërkojnë gjuhë audioje, publikimet me emër vetëm MULTI ose DUAL, ose pa gjuhë, kapërcehen para shkarkimit. Rregullat që e pranojnë gjuhën origjinale i marrin gjithsesi. Joaktiv: emrat që e tregojnë gjuhën vijnë prapë të parët, dhe skedari vendos gjatë importit.",
+	"settings.search.groups": "Grupet e publikimit të ndjekura",
+	"settings.search.groupsHint": "Ndiq një grup publikimi sipas emrit. Publikimet e tij të reja shfaqen te Historiku, nën {tab}."
 }

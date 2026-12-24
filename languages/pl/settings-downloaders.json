@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Szacowany rozmiar po rozpakowaniu jako procent archiwum",
 	"settings.downloaders.spaceFrom": "Folder pobierania",
 	"settings.downloaders.spaceTo": "Folder rozpakowywania",
-	"settings.downloaders.copy": "Przy imporcie zostaw miejsce na dodatkową kopię na dysku rozpakowywania."
+	"settings.downloaders.copy": "Zostaw miejsce na dodatkową kopię na dysku rozpakowywania, gdy nie znamy kopii na dysk biblioteki.",
+	"settings.downloaders.builtInHead": "Wbudowany HolyArrs"
 }

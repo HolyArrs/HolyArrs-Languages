@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Karamihan sa mga file na alam ng HolyArrs sa folder na ito ay biglang nawala nang sabay-sabay. Kung hindi naka-mount ang drive o share, i-mount muna ito.",
 	"library.disk.checked": "Mga file na naihambing: {n}",
 	"library.disk.unread": "Mga file na hindi matingnan: {n}",
-	"library.disk.ok": "Nasa disk ang lahat ng alam ng HolyArrs.",
+	"library.disk.ok": "Walang kailangang ayusin dito.",
 	"library.disk.gone": "Wala sa disk: {n}",
 	"library.disk.back": "Nasa disk muli: {n}",
 	"library.disk.titles": "Mga title na walang file sa disk: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Nabago ang mga folder ng season sa {n} title",
 	"library.report.seasonFolders.partOne": "Nabago ang mga folder ng season sa {ok} sa {total} title",
 	"library.report.seasonFolders.partMany": "Nabago ang mga folder ng season sa {ok} sa {total} title",
-	"library.missingSubs.typeMore": "Ipinapakita ang unang {n}. Mag-type para mahanap ang iba pa."
+	"library.missingSubs.typeMore": "Ipinapakita ang unang {n}. Mag-type para mahanap ang iba pa.",
+	"library.disk.still": "Dating namarkahang nawawala: {n}",
+	"library.disk.stillLeft": "Nawawala pa at hindi hinahanap: {n}. Naka-off ang Panatilihing napapanahon sa mga ito, o protektado o abala ang kopya.",
+	"library.disk.lookAgain": "Hanapin ulit ang mga ito",
+	"library.disk.confirmLookAgain": "Hanapin ulit ang mga nakalistang file ({n})? Magda-download ang HolyArrs ng mga bagong kopya kapag nakita nito. Kung may drive o share na hindi naka-mount, i-mount muna.",
+	"library.disk.lookingAgain": "Hinahanap ulit: {n}"
 }

@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Во Библиотеката",
 	"home.requestAdding": "Се додава сега",
 	"home.requestLooking": "Се бара издание",
-	"home.requestMore": "+{n} повеќе"
+	"home.requestMore": "+{n} повеќе",
+	"home.newTitlesTwoWeeks": "нови наслови за две недели",
+	"home.newTitles": "нови наслови",
+	"home.workingLow": "работат",
+	"home.ofTotal": "од {n}",
+	"home.nFailing": "Со грешки: {n}",
+	"home.failing": "Со грешки",
+	"home.failingLow": "со грешки",
+	"home.warnings": "Предупредувања",
+	"home.warnShort": "Предупр.",
+	"home.notices": "Известувања",
+	"home.moreWaiting": "Чекаат уште: {n}",
+	"home.sizeOnDisk": "{size} на дискот",
+	"home.carousel": "вртелешка",
+	"home.grabbedToday": "Земени денес: {n}",
+	"home.importedLow": "увезени",
+	"home.failedLow": "неуспешни",
+	"home.nIndexer": "{n} индексер"
 }

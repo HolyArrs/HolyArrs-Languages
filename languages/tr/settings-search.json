@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Bir albüm sürüm adayında eksik olabilecek parça",
 	"settings.search.toleranceHint": "0 her parçayı ister; -1 denetimi atlar",
 	"settings.search.nameShowsAudio": "Ses dilini belirtmeyen sürüm adaylarını atla",
-	"settings.search.nameShowsAudioHint": "Bir versiyon veya onun Kalite kuralları ses dili gerektirdiğinde, adı yalnızca MULTI veya DUAL olan ya da dili olmayan sürüm adayları indirmeden önce atlanır. Özgün dilin yeterli olduğu kurallar bunları yine alır. Kapalı: dili gösteren adlar yine önce gelir, dili içe aktarmada dosya belirler."
+	"settings.search.nameShowsAudioHint": "Bir versiyon veya onun Kalite kuralları ses dili gerektirdiğinde, adı yalnızca MULTI veya DUAL olan ya da dili olmayan sürüm adayları indirmeden önce atlanır. Özgün dilin yeterli olduğu kurallar bunları yine alır. Kapalı: dili gösteren adlar yine önce gelir, dili içe aktarmada dosya belirler.",
+	"settings.search.groups": "Takip edilen sürüm grupları",
+	"settings.search.groupsHint": "Bir sürüm grubunu adıyla takip et. Yeni sürüm adayları Geçmiş'te, {tab} altında görünür."
 }

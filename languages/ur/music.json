@@ -462,5 +462,7 @@
 	"music.linkNFiles": "{n} فائلیں جوڑیں",
 	"music.linkedCount": "جڑی ہوئی",
 	"music.notMatchedCount": "بے جوڑ",
-	"music.linkDone": "ہو گیا"
+	"music.linkDone": "ہو گیا",
+	"music.genreShown": "دکھائی جا رہی",
+	"music.genreHidden": "چھپی ہوئی"
 }

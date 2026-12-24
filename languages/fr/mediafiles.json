@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Un fichier de bande-annonce est déjà présent",
 	"mediafiles.trailer.none": "Aucune bande-annonce trouvée pour ce titre",
 	"mediafiles.trailer.failed": "Téléchargement impossible. Réessayez plus tard.",
-	"mediafiles.trailer.couldNot": "Impossible de lancer le téléchargement"
+	"mediafiles.trailer.couldNot": "Impossible de lancer le téléchargement",
+	"mediafiles.match.title": "Changer la correspondance",
+	"mediafiles.match.search": "Nom ou identifiant du bon titre",
+	"mediafiles.match.note.movie": "Choisissez le bon film. Vos fichiers, copies et choix restent, et aucun fichier ne bouge.",
+	"mediafiles.match.note.show": "Choisissez la bonne série. Vos choix restent, aucun fichier ne bouge, et chaque fichier va au même numéro de saison et d'épisode.",
+	"mediafiles.match.note.artist": "Choisissez le bon artiste. Vos choix restent, aucun fichier ne bouge, et les fichiers sont placés dans les albums du nouvel artiste.",
+	"mediafiles.match.now": "Correspondance actuelle",
+	"mediafiles.match.useName": "Utiliser {name}",
+	"mediafiles.match.failed": "Impossible de changer la correspondance",
+	"mediafiles.match.done": "Désormais associé à {name}",
+	"mediafiles.match.doneBody.movie": "Renommer les fichiers donne le nouveau nom à ses fichiers",
+	"mediafiles.match.doneBody.show": "Les fichiers sans épisode correspondant sont listés dans l'onglet Bibliothèque",
+	"mediafiles.match.doneBody.artist": "Ses fichiers sont en cours de placement dans les nouveaux albums"
 }

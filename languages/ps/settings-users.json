@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "تل دواړه کاپي ترلاسه کړئ",
 	"settings.users.bothCopiesHint": "هره غوښتنه عادي او 4K کاپي دواړه ورزیاتوي، پرته له دې چې هغوی وټاکي.",
 	"settings.users.libraryAccess": "کتابتون ته لاسرسی",
-	"settings.users.libraryAccessHint": "که بند وي، دا کس یې هېڅکله نه ویني.",
+	"settings.users.libraryAccessHint": "که بند وي، دا کس یې هېڅکله نه ویني، حتی په سپړنه کې هم نه، او نه یې غوښتلی شي.",
 	"settings.users.accessMovies": "فلمونه",
 	"settings.users.accessShows": "تلویزیوني سریالونه",
 	"settings.users.accessMusic": "موسیقي",

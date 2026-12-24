@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "Fitxategiak kendu direnean soilik",
 	"settings.mediaServers.pathFrom": "HolyArrs bidea",
 	"settings.mediaServers.pathTo": "Karpeta bera zerbitzarian",
-	"settings.mediaServers.pathHint": "Zerbitzariak zure fitxategiak beste bide batean ikusten baditu soilik",
+	"settings.mediaServers.pathHint": "Zerbitzariak zure fitxategiak beste bide batean ikusten baditu soilik. Karpeta bat baino gehiago bat badatoz, zehatzenak irabazten du.",
 	"settings.mediaServers.webUrl": "Nabigatzaileetarako helbidea",
 	"settings.mediaServers.webUrlHint": "Jendeak zerbitzaria telefonoan edo ordenagailuan irekitzen duen helbidea. Ireki hemen botoia gehitzen die zerbitzariak dituen izenburuen orriei. Utzi hutsik goiko helbidea erabiltzeko, HolyArrs-ek bakarrik iritsi badezake ez bada (adibidez http://jellyfin:8096).",
 	"settings.mediaServers.local": "Iritsi sare lokalera",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "{total} erreprodukziotik {done} irakurrita",
 	"settings.mediaServers.playback.tautulli.done": "Inportazioa amaituta. Gehitutako erreprodukzioak: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "Gelditu",
-	"settings.mediaServers.playback.tautulli.stopped": "Inportazioa geldituta. Gehitutako erreprodukzioak: {added}. Exekutatu berriro jarraitzeko."
+	"settings.mediaServers.playback.tautulli.stopped": "Inportazioa geldituta. Gehitutako erreprodukzioak: {added}. Exekutatu berriro jarraitzeko.",
+	"settings.mediaServers.pathPair": "{n}. bide-parea",
+	"settings.mediaServers.removePath": "Kendu {n}. bide-parea"
 }

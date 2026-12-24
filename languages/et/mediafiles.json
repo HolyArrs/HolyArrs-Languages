@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Treilerifail on juba olemas",
 	"mediafiles.trailer.none": "Sellele pealkirjale treilerit ei leitud",
 	"mediafiles.trailer.failed": "Allalaadimine ebaõnnestus. Proovi hiljem uuesti.",
-	"mediafiles.trailer.couldNot": "Allalaadimist ei saanud alustada"
+	"mediafiles.trailer.couldNot": "Allalaadimist ei saanud alustada",
+	"mediafiles.match.title": "Muuda vastet",
+	"mediafiles.match.search": "Õige nimi või tunnus",
+	"mediafiles.match.note.movie": "Vali õige film. Sinu failid, koopiad ja valikud jäävad alles ning ükski fail ei liigu.",
+	"mediafiles.match.note.show": "Vali õige sari. Sinu valikud jäävad alles, ükski fail ei liigu ja iga fail läheb sama hooaja ja episoodi numbri alla.",
+	"mediafiles.match.note.artist": "Vali õige artist. Sinu valikud jäävad alles, ükski fail ei liigu ja failid paigutatakse uue artisti albumitele.",
+	"mediafiles.match.now": "Praegune vaste",
+	"mediafiles.match.useName": "Kasuta: {name}",
+	"mediafiles.match.failed": "Vastet ei saanud muuta",
+	"mediafiles.match.done": "Nüüd seotud: {name}",
+	"mediafiles.match.doneBody.movie": "Nimeta failid ümber annab failidele uue nime",
+	"mediafiles.match.doneBody.show": "Sobiva episoodita failid on loetletud vahekaardil Meediakogu",
+	"mediafiles.match.doneBody.artist": "Selle faile paigutatakse uutele albumitele"
 }

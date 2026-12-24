@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Treyler fayli allaqachon bor",
 	"mediafiles.trailer.none": "Bu sarlavha uchun treyler topilmadi",
 	"mediafiles.trailer.failed": "Yuklab bo‘lmadi. Keyinroq qayta urinib ko‘ring.",
-	"mediafiles.trailer.couldNot": "Yuklab olishni boshlab bo‘lmadi"
+	"mediafiles.trailer.couldNot": "Yuklab olishni boshlab bo‘lmadi",
+	"mediafiles.match.title": "Moslikni o‘zgartirish",
+	"mediafiles.match.search": "To‘g‘risining nomi yoki id raqami",
+	"mediafiles.match.note.movie": "To‘g‘ri filmni tanlang. Fayllaringiz, nusxalaringiz va tanlovlaringiz qoladi, hech bir fayl ko‘chmaydi.",
+	"mediafiles.match.note.show": "To‘g‘ri serialni tanlang. Tanlovlaringiz qoladi, hech bir fayl ko‘chmaydi va har bir fayl o‘sha mavsum va qism raqamiga o‘tadi.",
+	"mediafiles.match.note.artist": "To‘g‘ri ijrochini tanlang. Tanlovlaringiz qoladi, hech bir fayl ko‘chmaydi va fayllar yangi ijrochining albomlariga joylanadi.",
+	"mediafiles.match.now": "Hozirgi moslik",
+	"mediafiles.match.useName": "{name} ni ishlatish",
+	"mediafiles.match.failed": "Moslikni o‘zgartirib bo‘lmadi",
+	"mediafiles.match.done": "Endi {name} bilan moslangan",
+	"mediafiles.match.doneBody.movie": "Fayllarni qayta nomlash uning fayllariga yangi nom beradi",
+	"mediafiles.match.doneBody.show": "Mos qismi yo‘q fayllar Kutubxona varag‘ida ko‘rsatiladi",
+	"mediafiles.match.doneBody.artist": "Uning fayllari yangi albomlarga joylanmoqda"
 }

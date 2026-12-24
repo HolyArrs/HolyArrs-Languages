@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Shumica e skedarëve që di HolyArrs në këtë dosje janë zhdukur njëherësh. Nëse një disk ose ndarje nuk është montuar, montoje më parë.",
 	"library.disk.checked": "Skedarë të krahasuar: {n}",
 	"library.disk.unread": "Skedarë që nuk u panë dot: {n}",
-	"library.disk.ok": "Gjithçka që di HolyArrs është në disk.",
+	"library.disk.ok": "Këtu nuk ka asgjë për të rregulluar.",
 	"library.disk.gone": "Jo në disk: {n}",
 	"library.disk.back": "Sërish në disk: {n}",
 	"library.disk.titles": "Tituj pa skedar në disk: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Dosjet e sezoneve u caktuan për {n} tituj",
 	"library.report.seasonFolders.partOne": "Dosjet e sezoneve u caktuan për {ok} nga {total} titull",
 	"library.report.seasonFolders.partMany": "Dosjet e sezoneve u caktuan për {ok} nga {total} tituj",
-	"library.missingSubs.typeMore": "Po shfaqen {n} të parët. Shkruaj për të gjetur të tjerët."
+	"library.missingSubs.typeMore": "Po shfaqen {n} të parët. Shkruaj për të gjetur të tjerët.",
+	"library.disk.still": "Të shënuar më parë si mungues: {n}",
+	"library.disk.stillLeft": "Ende mungojnë dhe nuk po kërkohen: {n}. Mbaje të përditësuar është joaktive për ta, ose kopja është e mbrojtur ose e zënë.",
+	"library.disk.lookAgain": "Kërkoji sërish",
+	"library.disk.confirmLookAgain": "Të kërkohen sërish skedarët e listuar ({n})? HolyArrs shkarkon kopje të reja kur i gjen. Nëse një disk ose dosje e ndarë nuk është e montuar, montoje më parë.",
+	"library.disk.lookingAgain": "Po kërkohen sërish: {n}"
 }

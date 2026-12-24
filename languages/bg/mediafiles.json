@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Вече има файл с трейлър",
 	"mediafiles.trailer.none": "Не е намерен трейлър за това заглавие",
 	"mediafiles.trailer.failed": "Изтеглянето не успя. Опитайте отново по-късно.",
-	"mediafiles.trailer.couldNot": "Изтеглянето не можа да започне"
+	"mediafiles.trailer.couldNot": "Изтеглянето не можа да започне",
+	"mediafiles.match.title": "Смяна на съвпадението",
+	"mediafiles.match.search": "Име или ID на правилното",
+	"mediafiles.match.note.movie": "Изберете правилния филм. Файловете, копията и изборите ви остават и никой файл не се мести.",
+	"mediafiles.match.note.show": "Изберете правилния сериал. Изборите ви остават, никой файл не се мести и всеки файл отива на същия номер на сезон и епизод.",
+	"mediafiles.match.note.artist": "Изберете правилния изпълнител. Изборите ви остават, никой файл не се мести, а файловете се разпределят по албумите на новия изпълнител.",
+	"mediafiles.match.now": "Съпоставено сега",
+	"mediafiles.match.useName": "Избиране на {name}",
+	"mediafiles.match.failed": "Съвпадението не можа да се смени",
+	"mediafiles.match.done": "Вече е съпоставено с {name}",
+	"mediafiles.match.doneBody.movie": "„Преименуване на файловете“ дава на файловете му новото име",
+	"mediafiles.match.doneBody.show": "Файловете без съвпадащ епизод са изброени в раздела „Библиотека“",
+	"mediafiles.match.doneBody.artist": "Файловете му се разпределят по новите албуми"
 }

@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Վերջին ստուգումը՝ {when}",
 	"health.sx.updating": "Թարմացվում է",
 	"health.sx.copy": "Պատճենել",
-	"health.sx.noticeSub": "Ցույց է տալիս ծանուցում, երբ թարմացում կա"
+	"health.sx.noticeSub": "Ցույց է տալիս ծանուցում, երբ թարմացում կա",
+	"health.ip.notReported": "դեռ չի հաղորդվել",
+	"health.ip.sameWord": "նույնն է",
+	"health.ip.differentWord": "տարբեր է",
+	"health.ip.vpnOn": "Ներբեռնումներն անցնում են HolyArrs-ից տարբեր հասցեով։ Կարծես ձեր VPN-ը միացված է։",
+	"health.ip.showsOnce": "Կցուցադրվի, երբ Ներբեռնիչը հասնի թրեքերներին կամ փիրերին։"
 }

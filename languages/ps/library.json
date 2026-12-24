@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "ډېری هغه فایلونه چې HolyArrs په دې فولډر کې پېژني یوځل ورک شوي. که ډرایو یا شریک فولډر نه وي نښلول شوی، لومړی یې ونښلوئ.",
 	"library.disk.checked": "پرتله شوي فایلونه: {n}",
 	"library.disk.unread": "هغه فایلونه چې ونه کتل شول: {n}",
-	"library.disk.ok": "هر څه چې HolyArrs پېژني په ډیسک کې دي.",
+	"library.disk.ok": "دلته د سمولو لپاره هېڅ نشته.",
 	"library.disk.gone": "په ډیسک کې نشته: {n}",
 	"library.disk.back": "بیا په ډیسک کې: {n}",
 	"library.disk.titles": "هغه سرلیکونه چې په ډیسک کې فایل نه لري: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "د فصل فولډرونه په {n} سرلیکونو وټاکل شول",
 	"library.report.seasonFolders.partOne": "د فصل فولډرونه په {ok} له {total} سرلیک څخه وټاکل شول",
 	"library.report.seasonFolders.partMany": "د فصل فولډرونه په {ok} له {total} سرلیکونو څخه وټاکل شول",
-	"library.missingSubs.typeMore": "لومړي {n} ښودل شوي. د پاتې نورو د موندلو لپاره ولیکئ."
+	"library.missingSubs.typeMore": "لومړي {n} ښودل شوي. د پاتې نورو د موندلو لپاره ولیکئ.",
+	"library.disk.still": "مخکې ورک نښه شوي: {n}",
+	"library.disk.stillLeft": "لا هم ورک دي او نه لټول کېږي: {n}. «تازه یې وساتئ» ورته بند دی، یا کاپي خوندي یا بوخته ده.",
+	"library.disk.lookAgain": "بیا یې ولټوئ",
+	"library.disk.confirmLookAgain": "لیست شوي فایلونه بیا ولټول شي ({n})؟ HolyArrs چې یې ومومي نوې کاپۍ ډاونلوډ کوي. که ډرایو یا شریک فولډر mount نه وي، لومړی یې mount کړئ.",
+	"library.disk.lookingAgain": "بیا لټول کېږي: {n}"
 }

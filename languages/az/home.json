@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Kitabxanada",
 	"home.requestAdding": "İndi əlavə olunur",
 	"home.requestLooking": "Buraxılış axtarılır",
-	"home.requestMore": "+{n} daha"
+	"home.requestMore": "+{n} daha",
+	"home.newTitlesTwoWeeks": "iki həftədə yeni başlıq",
+	"home.newTitles": "yeni başlıq",
+	"home.workingLow": "işləyir",
+	"home.ofTotal": "/ {n}",
+	"home.nFailing": "{n} nasaz",
+	"home.failing": "Nasaz",
+	"home.failingLow": "nasaz",
+	"home.warnings": "Xəbərdarlıqlar",
+	"home.warnShort": "Xəbər.",
+	"home.notices": "Bildirişlər",
+	"home.moreWaiting": "Daha {n} gözləyir",
+	"home.sizeOnDisk": "diskdə {size}",
+	"home.carousel": "karusel",
+	"home.grabbedToday": "bu gün {n} götürülüb",
+	"home.importedLow": "idxal edilib",
+	"home.failedLow": "uğursuz",
+	"home.nIndexer": "{n} indeksator"
 }

@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Serien aus meiner Merkliste anfragen",
 	"accounts.wetrakr.onSite": "WeTrakr öffnen",
 	"accounts.wetrakr.reading": "WeTrakr-Merkliste wird gelesen",
-	"accounts.sso.callbackHttp": "Die Anmeldung funktioniert nicht mit einer http://-Callback-Adresse. Öffne HolyArrs unter seiner https://-Adresse (zum Beispiel hinter einem Reverse-Proxy) und kopiere die Callback-Adresse dann noch einmal."
+	"accounts.sso.callbackHttp": "Die Anmeldung funktioniert nicht mit einer http://-Callback-Adresse. Öffne HolyArrs unter seiner https://-Adresse (zum Beispiel hinter einem Reverse-Proxy) und kopiere die Callback-Adresse dann noch einmal.",
+	"accounts.theme.hub.resetDone": "{name} ist wieder im Original",
+	"accounts.theme.hub.listFailed": "Die Themenliste konnte nicht gelesen werden"
 }

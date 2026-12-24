@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "آرکائیو کے فیصد کے طور پر کھولے جانے کے بعد کا اندازاً سائز",
 	"settings.downloaders.spaceFrom": "ڈاؤن لوڈ فولڈر",
 	"settings.downloaders.spaceTo": "کھولنے کا فولڈر",
-	"settings.downloaders.copy": "درآمد کے دوران کھولنے والی ڈرائیو پر ایک اضافی کاپی کے لیے جگہ چھوڑیں۔"
+	"settings.downloaders.copy": "جب لائبریری ڈرائیو پر کاپی کا علم نہ ہو تو کھولنے والی ڈرائیو پر ایک اضافی کاپی کی جگہ چھوڑیں۔",
+	"settings.downloaders.builtInHead": "HolyArrs کا بلٹ ان"
 }

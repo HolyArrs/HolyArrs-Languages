@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "Ieslēgt",
 	"settings.alerts.turnedOn": "{name} ir ieslēgts",
 	"settings.alerts.emailLead": "Pasta serveri, ko HolyArrs izmanto, lai sūtītu paziņojumus e-pastā.",
-	"settings.alerts.everyPlace": "Katrai vietai"
+	"settings.alerts.everyPlace": "Katrai vietai",
+	"settings.alerts.secPort": "{name} (ports {port})"
 }

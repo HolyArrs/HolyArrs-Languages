@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Treyler faylı artıq var",
 	"mediafiles.trailer.none": "Bu başlıq üçün treyler tapılmadı",
 	"mediafiles.trailer.failed": "Yükləmək mümkün olmadı. Sonra yenidən cəhd edin.",
-	"mediafiles.trailer.couldNot": "Yükləməni başlatmaq mümkün olmadı"
+	"mediafiles.trailer.couldNot": "Yükləməni başlatmaq mümkün olmadı",
+	"mediafiles.match.title": "Uyğunluğu dəyiş",
+	"mediafiles.match.search": "Düzgün olanın adı və ya id-si",
+	"mediafiles.match.note.movie": "Düzgün filmi seçin. Fayllarınız, nüsxələriniz və seçimləriniz qalır, heç bir fayl köçürülmür.",
+	"mediafiles.match.note.show": "Düzgün serialı seçin. Seçimləriniz qalır, heç bir fayl köçürülmür və hər fayl eyni mövsüm və bölüm nömrəsinə keçir.",
+	"mediafiles.match.note.artist": "Düzgün ifaçını seçin. Seçimləriniz qalır, heç bir fayl köçürülmür və fayllar yeni ifaçının albomlarına yerləşdirilir.",
+	"mediafiles.match.now": "Hazırkı uyğunluq",
+	"mediafiles.match.useName": "{name} istifadə et",
+	"mediafiles.match.failed": "Uyğunluğu dəyişmək alınmadı",
+	"mediafiles.match.done": "İndi {name} ilə uyğunlaşdırılıb",
+	"mediafiles.match.doneBody.movie": "Faylların adını dəyiş əməliyyatı onun fayllarına yeni adı verir",
+	"mediafiles.match.doneBody.show": "Uyğun bölümü olmayan fayllar Kitabxana tabında göstərilir",
+	"mediafiles.match.doneBody.artist": "Onun faylları yeni albomlara yerləşdirilir"
 }

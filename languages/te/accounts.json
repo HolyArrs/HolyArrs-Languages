@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "నా వాచ్‌లిస్ట్ నుండి TV షోలను రిక్వెస్ట్ చేయి",
 	"accounts.wetrakr.onSite": "WeTrakr తెరువు",
 	"accounts.wetrakr.reading": "WeTrakr వాచ్‌లిస్ట్ చదువుతోంది",
-	"accounts.sso.callbackHttp": "http:// కాల్‌బ్యాక్‌తో సైన్-ఇన్ పనిచేయదు. HolyArrs ను దాని https:// చిరునామాలో (ఉదాహరణకు రివర్స్ ప్రాక్సీ వెనుక) తెరిచి, కాల్‌బ్యాక్‌ను మళ్లీ కాపీ చేయండి."
+	"accounts.sso.callbackHttp": "http:// కాల్‌బ్యాక్‌తో సైన్-ఇన్ పనిచేయదు. HolyArrs ను దాని https:// చిరునామాలో (ఉదాహరణకు రివర్స్ ప్రాక్సీ వెనుక) తెరిచి, కాల్‌బ్యాక్‌ను మళ్లీ కాపీ చేయండి.",
+	"accounts.theme.hub.resetDone": "{name} మళ్లీ అసలు రూపంలోకి వచ్చింది",
+	"accounts.theme.hub.listFailed": "థీమ్ జాబితాను చదవలేకపోయాం"
 }

@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "खोल्नुहोस्",
 	"settings.alerts.turnedOn": "{name} खुला छ",
 	"settings.alerts.emailLead": "HolyArrs ले इमेलबाट Alerts पठाउन प्रयोग गर्ने मेल सर्भरहरू।",
-	"settings.alerts.everyPlace": "हरेक ठाउँका लागि"
+	"settings.alerts.everyPlace": "हरेक ठाउँका लागि",
+	"settings.alerts.secPort": "{name} (पोर्ट {port})"
 }

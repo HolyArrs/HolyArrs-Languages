@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Fail treler sudah ada",
 	"mediafiles.trailer.none": "Tiada treler ditemui untuk tajuk ini",
 	"mediafiles.trailer.failed": "Tidak dapat memuat turunnya. Cuba lagi nanti.",
-	"mediafiles.trailer.couldNot": "Tidak dapat memulakan muat turun"
+	"mediafiles.trailer.couldNot": "Tidak dapat memulakan muat turun",
+	"mediafiles.match.title": "Tukar padanan",
+	"mediafiles.match.search": "Nama atau id yang betul",
+	"mediafiles.match.note.movie": "Pilih filem yang betul. Fail, salinan dan pilihan anda kekal, dan tiada fail dialihkan.",
+	"mediafiles.match.note.show": "Pilih siri yang betul. Pilihan anda kekal, tiada fail dialihkan, dan setiap fail masuk ke nombor musim dan episod yang sama.",
+	"mediafiles.match.note.artist": "Pilih artis yang betul. Pilihan anda kekal, tiada fail dialihkan, dan fail diletakkan dalam album artis baharu.",
+	"mediafiles.match.now": "Padanan sekarang",
+	"mediafiles.match.useName": "Guna {name}",
+	"mediafiles.match.failed": "Tidak dapat menukar padanan",
+	"mediafiles.match.done": "Kini dipadankan dengan {name}",
+	"mediafiles.match.doneBody.movie": "Namakan semula fail memberikan nama baharu kepada failnya",
+	"mediafiles.match.doneBody.show": "Fail tanpa episod yang sepadan disenaraikan dalam tab Pustaka",
+	"mediafiles.match.doneBody.artist": "Failnya sedang diletakkan dalam album baharu"
 }

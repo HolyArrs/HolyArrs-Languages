@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Autentificarea a eșuat",
 	"downloads.hp.signedIn": "Autentificat",
 	"downloads.hp.signedOut": "Deconectat",
-	"downloads.hp.siloPaths": "Verifică dacă Silo poate vedea acest dosar. Dacă căile diferă, verifică maparea căilor în Setări > Servere media.",
+	"downloads.hp.siloPaths": "Verifică dacă Silo poate vedea acest dosar. Dacă acolo calea este alta, adaugă o pereche de căi în Setări > Servere media.",
 	"downloads.hp.todayAt": "Azi, {time}",
 	"downloads.hp.when": "Când",
 	"downloads.hp.why": "De ce",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs nu a putut opri sau relua acest transfer. Verifică programul de descărcare.",
 	"downloads.space.behind": "Se așteaptă {name}.",
 	"downloads.space.short": "Mai are nevoie de {size}.",
-	"downloads.filePoints.language": "Nu are limba cerută de regulile de alegere"
+	"downloads.filePoints.language": "Nu are limba cerută de regulile de alegere",
+	"downloads.cm.showMore": "Arată mai mult ({shown} din {total})",
+	"downloads.hl.matchChanged": "Acum potrivit cu {to}, era {from}",
+	"downloads.hl.addedYou": "Adăugat în Bibliotecă de tine",
+	"downloads.hl.addedAskYou": "Adăugat după o cerere de-a ta",
+	"downloads.hpage.view": "Mod de afișare a istoricului",
+	"downloads.hpage.groups": "De la grupurile pe care le urmărești"
 }

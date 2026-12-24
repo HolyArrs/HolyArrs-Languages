@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Прив'язати файли: {n}",
 	"music.linkedCount": "прив'язано",
 	"music.notMatchedCount": "не зіставлено",
-	"music.linkDone": "Готово"
+	"music.linkDone": "Готово",
+	"music.genreShown": "показано",
+	"music.genreHidden": "приховано"
 }

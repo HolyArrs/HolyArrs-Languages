@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "常に両方のコピーを取得",
 	"settings.users.bothCopiesHint": "リクエストのたびに、選ばなくても通常版と 4K 版の両方を追加します。",
 	"settings.users.libraryAccess": "ライブラリへのアクセス",
-	"settings.users.libraryAccessHint": "オフにすると、この人には表示されません。",
+	"settings.users.libraryAccessHint": "オフにすると、この人には「探索」でも一切表示されず、リクエストもできません。",
 	"settings.users.accessMovies": "映画",
 	"settings.users.accessShows": "テレビ番組",
 	"settings.users.accessMusic": "音楽",

@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "تشغيل",
 	"settings.alerts.turnedOn": "{name} يعمل",
 	"settings.alerts.emailLead": "خوادم البريد التي يستخدمها HolyArrs لإرسال التنبيهات عبر البريد الإلكتروني.",
-	"settings.alerts.everyPlace": "لكل مكان"
+	"settings.alerts.everyPlace": "لكل مكان",
+	"settings.alerts.secPort": "{name} (المنفذ {port})"
 }

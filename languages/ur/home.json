@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "لائبریری میں ہے",
 	"home.requestAdding": "ابھی شامل ہو رہا ہے",
 	"home.requestLooking": "ریلیز تلاش ہو رہی ہے",
-	"home.requestMore": "+{n} مزید"
+	"home.requestMore": "+{n} مزید",
+	"home.newTitlesTwoWeeks": "دو ہفتوں میں نئے ٹائٹلز",
+	"home.newTitles": "نئے ٹائٹلز",
+	"home.workingLow": "چل رہے ہیں",
+	"home.ofTotal": "{n} میں سے",
+	"home.nFailing": "{n} ناکام ہو رہے ہیں",
+	"home.failing": "ناکام ہو رہے",
+	"home.failingLow": "ناکام ہو رہے",
+	"home.warnings": "انتباہات",
+	"home.warnShort": "انتباہ",
+	"home.notices": "اطلاعات",
+	"home.moreWaiting": "مزید {n} منتظر",
+	"home.sizeOnDisk": "ڈسک پر {size}",
+	"home.carousel": "گھومتی فہرست",
+	"home.grabbedToday": "آج {n} ڈاؤن لوڈ کو بھیجے گئے",
+	"home.importedLow": "امپورٹ ہوئے",
+	"home.failedLow": "ناکام",
+	"home.nIndexer": "{n} انڈیکسر"
 }

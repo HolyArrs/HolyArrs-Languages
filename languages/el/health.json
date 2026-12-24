@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Τελευταίος έλεγχος {when}",
 	"health.sx.updating": "Γίνεται ενημέρωση",
 	"health.sx.copy": "Αντιγραφή",
-	"health.sx.noticeSub": "Εμφανίζει ειδοποίηση όταν κυκλοφορεί νέα"
+	"health.sx.noticeSub": "Εμφανίζει ειδοποίηση όταν κυκλοφορεί νέα",
+	"health.ip.notReported": "δεν έχει αναφερθεί ακόμη",
+	"health.ip.sameWord": "ίδια",
+	"health.ip.differentWord": "διαφορετική",
+	"health.ip.vpnOn": "Οι λήψεις περνούν από διαφορετική διεύθυνση από το HolyArrs. Το VPN σας φαίνεται ενεργό.",
+	"health.ip.showsOnce": "Εμφανίζεται όταν το Πρόγραμμα λήψης φτάσει σε trackers ή peers."
 }

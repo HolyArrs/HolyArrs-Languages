@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "La mayoría de los archivos que HolyArrs conoce en esta carpeta han desaparecido de golpe. Si una unidad o un recurso compartido no está montado, móntalo primero.",
 	"library.disk.checked": "Archivos comparados: {n}",
 	"library.disk.unread": "Archivos que no se pudieron revisar: {n}",
-	"library.disk.ok": "Todo lo que HolyArrs conoce está en el disco.",
+	"library.disk.ok": "Aquí no hay nada que arreglar.",
 	"library.disk.gone": "No están en el disco: {n}",
 	"library.disk.back": "De nuevo en el disco: {n}",
 	"library.disk.titles": "Títulos sin archivo en el disco: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Carpetas de temporada cambiadas en {n} títulos",
 	"library.report.seasonFolders.partOne": "Carpetas de temporada cambiadas en {ok} de {total} título",
 	"library.report.seasonFolders.partMany": "Carpetas de temporada cambiadas en {ok} de {total} títulos",
-	"library.missingSubs.typeMore": "Se muestran los primeros {n}. Escribe para encontrar el resto."
+	"library.missingSubs.typeMore": "Se muestran los primeros {n}. Escribe para encontrar el resto.",
+	"library.disk.still": "Marcados antes como faltantes: {n}",
+	"library.disk.stillLeft": "Siguen faltando y no se buscan: {n}. Tienen Mantener al día desactivado, o la copia está protegida u ocupada.",
+	"library.disk.lookAgain": "Volver a buscarlos",
+	"library.disk.confirmLookAgain": "¿Volver a buscar los archivos de la lista ({n})? HolyArrs descarga copias nuevas cuando las encuentra. Si una unidad o un recurso compartido no está montado, móntalo primero.",
+	"library.disk.lookingAgain": "Buscando de nuevo: {n}"
 }

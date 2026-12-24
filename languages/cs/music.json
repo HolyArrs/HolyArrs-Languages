@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Propojit soubory: {n}",
 	"music.linkedCount": "propojeno",
 	"music.notMatchedCount": "nepřiřazeno",
-	"music.linkDone": "Hotovo"
+	"music.linkDone": "Hotovo",
+	"music.genreShown": "zobrazeno",
+	"music.genreHidden": "skryto"
 }

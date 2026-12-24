@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Задарсан хэмжээний тооцоо, архивын хувиар",
 	"settings.downloaders.spaceFrom": "Татан авалтын хавтас",
 	"settings.downloaders.spaceTo": "Задлах хавтас",
-	"settings.downloaders.copy": "Импортын үеэр задлах диск дээр нэмэлт хуулбарт зай үлдээнэ."
+	"settings.downloaders.copy": "Сангийн диск рүү хуулах нь тодорхойгүй үед задлах диск дээр нэмэлт хуулбарын зай үлдээнэ.",
+	"settings.downloaders.builtInHead": "HolyArrs-ын суурилагдсан"
 }

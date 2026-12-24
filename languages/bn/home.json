@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "লাইব্রেরিতে",
 	"home.requestAdding": "এখন যোগ করা হচ্ছে",
 	"home.requestLooking": "রিলিজ খোঁজা হচ্ছে",
-	"home.requestMore": "+আরও {n}টি"
+	"home.requestMore": "+আরও {n}টি",
+	"home.newTitlesTwoWeeks": "দুই সপ্তাহে নতুন টাইটেল",
+	"home.newTitles": "নতুন টাইটেল",
+	"home.workingLow": "সচল",
+	"home.ofTotal": "{n}টির মধ্যে",
+	"home.nFailing": "{n}টি ব্যর্থ",
+	"home.failing": "ব্যর্থ",
+	"home.failingLow": "ব্যর্থ",
+	"home.warnings": "সতর্কতা",
+	"home.warnShort": "সতর্ক",
+	"home.notices": "বিজ্ঞপ্তি",
+	"home.moreWaiting": "আরও {n}টি অপেক্ষায়",
+	"home.sizeOnDisk": "ডিস্কে {size}",
+	"home.carousel": "ক্যারোসেল",
+	"home.grabbedToday": "আজ {n}টি নেওয়া হয়েছে",
+	"home.importedLow": "ইমপোর্ট হয়েছে",
+	"home.failedLow": "ব্যর্থ",
+	"home.nIndexer": "{n}টি ইনডেক্সার"
 }

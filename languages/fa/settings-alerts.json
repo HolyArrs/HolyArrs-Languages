@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "روشن کردن",
 	"settings.alerts.turnedOn": "{name} روشن است",
 	"settings.alerts.emailLead": "سرورهای ایمیلی که HolyArrs برای فرستادن هشدارها با ایمیل استفاده می‌کند.",
-	"settings.alerts.everyPlace": "برای هر جا"
+	"settings.alerts.everyPlace": "برای هر جا",
+	"settings.alerts.secPort": "{name} (پورت {port})"
 }

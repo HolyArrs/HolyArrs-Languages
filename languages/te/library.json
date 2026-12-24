@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "ఈ ఫోల్డర్‌లో HolyArrs కి తెలిసిన చాలా ఫైళ్లు ఒకేసారి మాయమయ్యాయి. డ్రైవ్ లేదా షేర్ మౌంట్ కాకపోతే, ముందుగా దాన్ని మౌంట్ చేయండి.",
 	"library.disk.checked": "పోల్చిన ఫైళ్లు: {n}",
 	"library.disk.unread": "చూడలేకపోయిన ఫైళ్లు: {n}",
-	"library.disk.ok": "HolyArrs కి తెలిసినవన్నీ డిస్క్‌లో ఉన్నాయి.",
+	"library.disk.ok": "ఇక్కడ సరిచేయాల్సినది ఏమీ లేదు.",
 	"library.disk.gone": "డిస్క్‌లో లేవు: {n}",
 	"library.disk.back": "మళ్లీ డిస్క్‌లో: {n}",
 	"library.disk.titles": "డిస్క్‌లో ఫైల్ లేని టైటిల్స్: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "{n} టైటిల్స్‌పై సీజన్ ఫోల్డర్‌లు మారాయి",
 	"library.report.seasonFolders.partOne": "{total}లో {ok} టైటిల్‌పై సీజన్ ఫోల్డర్‌లు మారాయి",
 	"library.report.seasonFolders.partMany": "{total}లో {ok} టైటిల్స్‌పై సీజన్ ఫోల్డర్‌లు మారాయి",
-	"library.missingSubs.typeMore": "మొదటి {n} చూపిస్తోంది. మిగతావి కనుగొనడానికి టైప్ చేయండి."
+	"library.missingSubs.typeMore": "మొదటి {n} చూపిస్తోంది. మిగతావి కనుగొనడానికి టైప్ చేయండి.",
+	"library.disk.still": "ఇంతకుముందే లేనివిగా గుర్తించినవి: {n}",
+	"library.disk.stillLeft": "ఇంకా లేవు, వెతకడం లేదు: {n}. వాటికి తాజాగా ఉంచు ఆఫ్‌లో ఉంది, లేదా కాపీ రక్షణలో ఉంది లేదా వాడుకలో ఉంది.",
+	"library.disk.lookAgain": "వాటిని మళ్లీ వెతుకు",
+	"library.disk.confirmLookAgain": "జాబితాలోని ఫైల్‌లను మళ్లీ వెతకాలా ({n})? దొరికినప్పుడు HolyArrs కొత్త కాపీలను డౌన్‌లోడ్ చేస్తుంది. ఏదైనా డ్రైవ్ లేదా షేర్ మౌంట్ కాకపోతే, ముందు దాన్ని మౌంట్ చేయండి.",
+	"library.disk.lookingAgain": "మళ్లీ వెతుకుతున్నవి: {n}"
 }

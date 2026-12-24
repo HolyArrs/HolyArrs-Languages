@@ -462,5 +462,7 @@
 	"music.linkNFiles": "{n} ፋይሎችን አገናኝ",
 	"music.linkedCount": "ተገናኝቷል",
 	"music.notMatchedCount": "አልተዛመደም",
-	"music.linkDone": "ተጠናቋል"
+	"music.linkDone": "ተጠናቋል",
+	"music.genreShown": "ይታያል",
+	"music.genreHidden": "ተደብቋል"
 }

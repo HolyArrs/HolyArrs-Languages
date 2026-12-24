@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Більшість файлів, які HolyArrs знає в цій теці, зникли разом. Якщо диск або спільну теку не підключено, спершу підключіть їх.",
 	"library.disk.checked": "Порівняно файлів: {n}",
 	"library.disk.unread": "Файлів, які не вдалося переглянути: {n}",
-	"library.disk.ok": "Усе, що знає HolyArrs, є на диску.",
+	"library.disk.ok": "Тут нічого не треба виправляти.",
 	"library.disk.gone": "Немає на диску: {n}",
 	"library.disk.back": "Знову на диску: {n}",
 	"library.disk.titles": "Назви без файлу на диску: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Теки сезонів змінено для {n} назв",
 	"library.report.seasonFolders.partOne": "Теки сезонів змінено для {ok} з {total} назви",
 	"library.report.seasonFolders.partMany": "Теки сезонів змінено для {ok} з {total} назв",
-	"library.missingSubs.typeMore": "Показано перші {n}. Почни вводити назву, щоб знайти решту."
+	"library.missingSubs.typeMore": "Показано перші {n}. Почни вводити назву, щоб знайти решту.",
+	"library.disk.still": "Раніше позначені відсутніми: {n}",
+	"library.disk.stillLeft": "Досі відсутні, і їх не шукають: {n}. Для них вимкнено «Стежити за оновленнями», або копія захищена чи зайнята.",
+	"library.disk.lookAgain": "Шукати їх знову",
+	"library.disk.confirmLookAgain": "Знову шукати перелічені файли ({n})? HolyArrs завантажить нові копії, коли знайде їх. Якщо диск або мережеву теку не підключено, спершу підключи їх.",
+	"library.disk.lookingAgain": "Знову шукаємо: {n}"
 }

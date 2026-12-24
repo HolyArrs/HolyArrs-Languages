@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "L'inici de sessió ha fallat",
 	"downloads.hp.signedIn": "Sessió iniciada",
 	"downloads.hp.signedOut": "Sessió tancada",
-	"downloads.hp.siloPaths": "Comprova que Silo pugui veure aquesta carpeta. Si els camins són diferents, revisa l'assignació de camins a Configuració > Servidors multimèdia.",
+	"downloads.hp.siloPaths": "Comprova que Silo pugui veure aquesta carpeta. Si allà la ruta és diferent, afegeix un parell de rutes a Configuració > Servidors multimèdia.",
 	"downloads.hp.todayAt": "Avui, {time}",
 	"downloads.hp.when": "Quan",
 	"downloads.hp.why": "Per què",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs no ha pogut aturar ni reprendre aquesta transferència. Comproveu el gestor de baixades.",
 	"downloads.space.behind": "Esperant {name}.",
 	"downloads.space.short": "Calen {size} més.",
-	"downloads.filePoints.language": "No té l'idioma que demanen les regles d'elecció"
+	"downloads.filePoints.language": "No té l'idioma que demanen les regles d'elecció",
+	"downloads.cm.showMore": "Mostra'n més ({shown} de {total})",
+	"downloads.hl.matchChanged": "Ara coincideix amb {to}, abans era {from}",
+	"downloads.hl.addedYou": "Afegit a la Biblioteca per tu",
+	"downloads.hl.addedAskYou": "Afegit després que ho demanessis",
+	"downloads.hpage.view": "Vista de l'historial",
+	"downloads.hpage.groups": "Dels grups que segueixes"
 }

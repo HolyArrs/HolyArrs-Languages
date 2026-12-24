@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Geschätzte entpackte Größe in Prozent des Archivs",
 	"settings.downloaders.spaceFrom": "Download-Ordner",
 	"settings.downloaders.spaceTo": "Entpackordner",
-	"settings.downloaders.copy": "Beim Import Platz für eine zusätzliche Kopie auf dem Entpacklaufwerk einplanen."
+	"settings.downloaders.copy": "Platz für eine zusätzliche Kopie auf dem Entpacklaufwerk einplanen, wenn keine Kopie auf das Bibliothekslaufwerk bekannt ist.",
+	"settings.downloaders.builtInHead": "HolyArrs Eingebaut"
 }

@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "เข้าสู่ระบบล้มเหลว",
 	"downloads.hp.signedIn": "เข้าสู่ระบบแล้ว",
 	"downloads.hp.signedOut": "ออกจากระบบแล้ว",
-	"downloads.hp.siloPaths": "ตรวจว่า Silo มองเห็นโฟลเดอร์นี้ หากพาธต่างกัน ให้ตรวจการจับคู่พาธในการตั้งค่า > มีเดียเซิร์ฟเวอร์",
+	"downloads.hp.siloPaths": "ตรวจว่า Silo มองเห็นโฟลเดอร์นี้ หากพาธบนเซิร์ฟเวอร์ต่างออกไป ให้เพิ่มคู่พาธในการตั้งค่า > มีเดียเซิร์ฟเวอร์",
 	"downloads.hp.todayAt": "วันนี้ {time}",
 	"downloads.hp.when": "เมื่อไร",
 	"downloads.hp.why": "ทำไม",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs หยุดชั่วคราวหรือทำการโอนนี้ต่อไม่ได้ ตรวจสอบตัวดาวน์โหลด",
 	"downloads.space.behind": "กำลังรอ {name}",
 	"downloads.space.short": "ต้องการอีก {size}",
-	"downloads.filePoints.language": "ไม่มีภาษาที่กฎการเลือกต้องการ"
+	"downloads.filePoints.language": "ไม่มีภาษาที่กฎการเลือกต้องการ",
+	"downloads.cm.showMore": "แสดงเพิ่ม ({shown} จาก {total})",
+	"downloads.hl.matchChanged": "ตอนนี้จับคู่กับ {to} เดิมคือ {from}",
+	"downloads.hl.addedYou": "คุณเพิ่มเข้าไลบรารี",
+	"downloads.hl.addedAskYou": "เพิ่มตามคำขอของคุณ",
+	"downloads.hpage.view": "มุมมองประวัติ",
+	"downloads.hpage.groups": "จากกลุ่มที่คุณติดตาม"
 }

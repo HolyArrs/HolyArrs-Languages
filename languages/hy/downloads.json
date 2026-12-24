@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Մուտքը ձախողվեց",
 	"downloads.hp.signedIn": "Մուտք գործեց",
 	"downloads.hp.signedOut": "Դուրս եկավ",
-	"downloads.hp.siloPaths": "Ստուգեք, որ Silo-ն տեսնում է այս թղթապանակը։ Եթե ուղիները տարբեր են, ստուգեք ուղիների համապատասխանեցումը Կարգավորումներ > Մեդիա սերվերներ բաժնում։",
+	"downloads.hp.siloPaths": "Ստուգեք, որ Silo-ն տեսնում է այս թղթապանակը։ Եթե այնտեղ դրա ուղին այլ է, ավելացրեք ուղիների զույգ Կարգավորումներ > Մեդիա սերվերներ բաժնում։",
 	"downloads.hp.todayAt": "Այսօր, {time}",
 	"downloads.hp.when": "Երբ",
 	"downloads.hp.why": "Ինչու",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs-ը չկարողացավ դադարեցնել կամ շարունակել այս փոխանցումը։ Ստուգեք ներբեռնիչը։",
 	"downloads.space.behind": "Սպասում է՝ {name}։",
 	"downloads.space.short": "Պահանջվում է ևս {size}։",
-	"downloads.filePoints.language": "Չունի Ընտրության կանոններով ցանկալի լեզուն"
+	"downloads.filePoints.language": "Չունի Ընտրության կանոններով ցանկալի լեզուն",
+	"downloads.cm.showMore": "Ցույց տալ ավելին ({shown}՝ {total}-ից)",
+	"downloads.hl.matchChanged": "Այժմ համապատասխանեցված է {to}-ին, նախկինում՝ {from}",
+	"downloads.hl.addedYou": "Դուք եք ավելացրել Գրադարան",
+	"downloads.hl.addedAskYou": "Ավելացվել է ձեր հարցումից հետո",
+	"downloads.hpage.view": "Պատմության տեսք",
+	"downloads.hpage.groups": "Ձեր հետևած խմբերից"
 }

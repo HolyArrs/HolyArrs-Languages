@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Deskonprimitutako tamaina estimatua artxiboaren ehunekotan",
 	"settings.downloaders.spaceFrom": "Deskargen karpeta",
 	"settings.downloaders.spaceTo": "Deskonpresio-karpeta",
-	"settings.downloaders.copy": "Utzi lekua kopia gehigarri baterako deskonpresio-unitatean inportatzean."
+	"settings.downloaders.copy": "Utzi lekua kopia gehigarri baterako deskonpresio-unitatean, liburutegiko unitaterako kopiarik ezagutzen ez denean.",
+	"settings.downloaders.builtInHead": "HolyArrsen barnekoak"
 }

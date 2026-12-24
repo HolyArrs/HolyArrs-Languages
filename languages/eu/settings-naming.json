@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby eta Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Biak",
-	"settings.naming.deletedTracks": "Ezabatutako pistak"
+	"settings.naming.deletedTracks": "Ezabatutako pistak",
+	"settings.naming.deletedEarlier": "Dagoeneko falta direla markatutako fitxategiak dauden bezala geratzen dira. Horiek ere bilatzeko, erabili Egiaztatu fitxategiak diskoarekin karpetan. Eguneratuta mantendu aktibatuta dutenak zerrendatzen ditu.",
+	"settings.naming.deletedEarlierLink": "Ireki liburutegiko karpetak"
 }

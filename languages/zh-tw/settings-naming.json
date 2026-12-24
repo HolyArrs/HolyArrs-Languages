@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin、Emby 和 Kodi (NFO)",
 	"settings.naming.idFilesBoth": "兩者",
-	"settings.naming.deletedTracks": "已刪除的曲目"
+	"settings.naming.deletedTracks": "已刪除的曲目",
+	"settings.naming.deletedEarlier": "已標記為缺少的檔案保持原狀。要連它們一起尋找，請對該資料夾使用「核對磁碟上的檔案」。它會列出已開啟持續追蹤的那些。",
+	"settings.naming.deletedEarlierLink": "開啟媒體庫資料夾"
 }

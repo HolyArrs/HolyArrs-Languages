@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "हमेशा दोनों कॉपी पाएं",
 	"settings.users.bothCopiesHint": "हर रिक्वेस्ट सामान्य और 4K दोनों कॉपी जोड़ती है, बिना उनके चुने।",
 	"settings.users.libraryAccess": "लाइब्रेरी तक पहुँच",
-	"settings.users.libraryAccessHint": "बंद होने पर यह व्यक्ति इसे कभी नहीं देखता।",
+	"settings.users.libraryAccessHint": "बंद होने पर यह व्यक्ति इसे कभी नहीं देखता, एक्सप्लोर में भी नहीं, और इसकी रिक्वेस्ट नहीं कर सकता।",
 	"settings.users.accessMovies": "फ़िल्में",
 	"settings.users.accessShows": "टीवी शो",
 	"settings.users.accessMusic": "संगीत",

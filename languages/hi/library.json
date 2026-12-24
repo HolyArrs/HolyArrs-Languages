@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "HolyArrs इस फ़ोल्डर में जो फ़ाइलें जानता है, उनमें से ज़्यादातर एक साथ गायब हो गई हैं। अगर कोई ड्राइव या शेयर माउंट नहीं है, तो पहले उसे माउंट करें।",
 	"library.disk.checked": "मिलाई गई फ़ाइलें: {n}",
 	"library.disk.unread": "फ़ाइलें जिन्हें देखा नहीं जा सका: {n}",
-	"library.disk.ok": "HolyArrs जो कुछ जानता है, वह सब डिस्क पर है।",
+	"library.disk.ok": "यहाँ कुछ ठीक करने की ज़रूरत नहीं है।",
 	"library.disk.gone": "डिस्क पर नहीं: {n}",
 	"library.disk.back": "फिर से डिस्क पर: {n}",
 	"library.disk.titles": "टाइटल जिनकी डिस्क पर कोई फ़ाइल नहीं: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "{n} टाइटल पर सीज़न फ़ोल्डर बदले गए",
 	"library.report.seasonFolders.partOne": "{total} में से {ok} टाइटल पर सीज़न फ़ोल्डर बदले गए",
 	"library.report.seasonFolders.partMany": "{total} में से {ok} टाइटल पर सीज़न फ़ोल्डर बदले गए",
-	"library.missingSubs.typeMore": "पहले {n} दिख रहे हैं। बाकी खोजने के लिए टाइप करें।"
+	"library.missingSubs.typeMore": "पहले {n} दिख रहे हैं। बाकी खोजने के लिए टाइप करें।",
+	"library.disk.still": "पहले गायब बताई गई: {n}",
+	"library.disk.stillLeft": "अब भी गायब और खोजी नहीं जा रहीं: {n}। उनके लिए अप-टू-डेट रखें बंद है, या कॉपी सुरक्षित या व्यस्त है।",
+	"library.disk.lookAgain": "इन्हें फिर खोजें",
+	"library.disk.confirmLookAgain": "सूची की फ़ाइलें फिर खोजें ({n})? मिलने पर HolyArrs नई कॉपी डाउनलोड करता है। अगर कोई ड्राइव या शेयर माउंट नहीं है, तो पहले उसे माउंट करें।",
+	"library.disk.lookingAgain": "फिर खोजी जा रही हैं: {n}"
 }

@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "ಸೈನ್ ಇನ್ ವಿಫಲವಾಗಿದೆ",
 	"downloads.hp.signedIn": "ಸೈನ್ ಇನ್ ಆಗಿದೆ",
 	"downloads.hp.signedOut": "ಸೈನ್ ಔಟ್ ಆಗಿದೆ",
-	"downloads.hp.siloPaths": "Silo ಈ ಫೋಲ್ಡರ್ ನೋಡಬಲ್ಲದೇ ಎಂದು ಪರಿಶೀಲಿಸಿ. ಪಾತ್‌ಗಳು ಬೇರೆಯಾಗಿದ್ದರೆ, ಸೆಟ್ಟಿಂಗ್‌ಗಳು > ಮೀಡಿಯಾ ಸರ್ವರ್‌ಗಳಲ್ಲಿ ಪಾತ್ ಹೊಂದಾಣಿಕೆಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+	"downloads.hp.siloPaths": "Silo ಈ ಫೋಲ್ಡರ್ ನೋಡಬಲ್ಲದೇ ಎಂದು ಪರಿಶೀಲಿಸಿ. ಅಲ್ಲಿ ಅದರ ಪಾತ್ ಬೇರೆಯಾಗಿದ್ದರೆ, ಸೆಟ್ಟಿಂಗ್‌ಗಳು > ಮೀಡಿಯಾ ಸರ್ವರ್‌ಗಳಲ್ಲಿ ಒಂದು ಪಾತ್ ಜೋಡಿ ಸೇರಿಸಿ.",
 	"downloads.hp.todayAt": "ಇಂದು, {time}",
 	"downloads.hp.when": "ಯಾವಾಗ",
 	"downloads.hp.why": "ಏಕೆ",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs ಈ ವರ್ಗಾವಣೆಯನ್ನು ವಿರಾಮಗೊಳಿಸಲು ಅಥವಾ ಮುಂದುವರಿಸಲು ಆಗಲಿಲ್ಲ. ಡೌನ್‌ಲೋಡರ್ ಪರಿಶೀಲಿಸಿ.",
 	"downloads.space.behind": "{name} ಗಾಗಿ ಕಾಯುತ್ತಿದೆ.",
 	"downloads.space.short": "ಇನ್ನೂ {size} ಬೇಕು.",
-	"downloads.filePoints.language": "ಆಯ್ಕೆ ನಿಯಮಗಳು ಬಯಸುವ ಭಾಷೆ ಇಲ್ಲ"
+	"downloads.filePoints.language": "ಆಯ್ಕೆ ನಿಯಮಗಳು ಬಯಸುವ ಭಾಷೆ ಇಲ್ಲ",
+	"downloads.cm.showMore": "ಇನ್ನಷ್ಟು ತೋರಿಸಿ ({total} ರಲ್ಲಿ {shown})",
+	"downloads.hl.matchChanged": "ಈಗ {to} ಗೆ ಹೊಂದಿಸಲಾಗಿದೆ, ಮೊದಲು {from} ಇತ್ತು",
+	"downloads.hl.addedYou": "ನೀವು ಲೈಬ್ರರಿಗೆ ಸೇರಿಸಿದ್ದು",
+	"downloads.hl.addedAskYou": "ನಿಮ್ಮ ವಿನಂತಿಯ ನಂತರ ಸೇರಿಸಲಾಗಿದೆ",
+	"downloads.hpage.view": "ಇತಿಹಾಸದ ನೋಟ",
+	"downloads.hpage.groups": "ನೀವು ಫಾಲೋ ಮಾಡುವ ಗುಂಪುಗಳಿಂದ"
 }

@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Ipo kwenye Maktaba",
 	"home.requestAdding": "Inaongezwa sasa",
 	"home.requestLooking": "Inatafuta toleo",
-	"home.requestMore": "+{n} zaidi"
+	"home.requestMore": "+{n} zaidi",
+	"home.newTitlesTwoWeeks": "mada mpya katika wiki mbili",
+	"home.newTitles": "mada mpya",
+	"home.workingLow": "inafanya kazi",
+	"home.ofTotal": "kati ya {n}",
+	"home.nFailing": "{n} zinashindwa",
+	"home.failing": "Zinashindwa",
+	"home.failingLow": "zinashindwa",
+	"home.warnings": "Maonyo",
+	"home.warnShort": "Onyo",
+	"home.notices": "Taarifa",
+	"home.moreWaiting": "{n} zaidi zinasubiri",
+	"home.sizeOnDisk": "{size} kwenye diski",
+	"home.carousel": "jukwaa la picha",
+	"home.grabbedToday": "{n} zimechukuliwa leo",
+	"home.importedLow": "imeletwa",
+	"home.failedLow": "imeshindwa",
+	"home.nIndexer": "indeksa {n}"
 }

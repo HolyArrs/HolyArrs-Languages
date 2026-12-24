@@ -462,5 +462,7 @@
 	"music.linkNFiles": "I-link ang {n} file",
 	"music.linkedCount": "naka-link",
 	"music.notMatchedCount": "hindi tugma",
-	"music.linkDone": "Tapos"
+	"music.linkDone": "Tapos",
+	"music.genreShown": "ipinapakita",
+	"music.genreHidden": "nakatago"
 }

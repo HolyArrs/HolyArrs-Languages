@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Nummers die een albumrelease mag missen",
 	"settings.search.toleranceHint": "0 vereist elk nummer; -1 slaat de controle over",
 	"settings.search.nameShowsAudio": "Releases overslaan die de audiotaal niet noemen",
-	"settings.search.nameShowsAudioHint": "Als een versie of de Kwaliteitsregels ervan een audiotaal nodig hebben, worden releases die alleen MULTI of DUAL heten, of zonder taal, vóór het downloaden overgeslagen. Regels waarbij de originele taal prima is, nemen ze nog steeds. Uit: namen die de taal tonen komen nog steeds eerst, en het bestand beslist bij het importeren."
+	"settings.search.nameShowsAudioHint": "Als een versie of de Kwaliteitsregels ervan een audiotaal nodig hebben, worden releases die alleen MULTI of DUAL heten, of zonder taal, vóór het downloaden overgeslagen. Regels waarbij de originele taal prima is, nemen ze nog steeds. Uit: namen die de taal tonen komen nog steeds eerst, en het bestand beslist bij het importeren.",
+	"settings.search.groups": "Gevolgde releasegroepen",
+	"settings.search.groupsHint": "Volg een releasegroep op naam. De nieuwe releases verschijnen in Geschiedenis, onder {tab}."
 }

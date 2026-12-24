@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Dalam Pustaka",
 	"home.requestAdding": "Menambahnya sekarang",
 	"home.requestLooking": "Mencari keluaran",
-	"home.requestMore": "+{n} lagi"
+	"home.requestMore": "+{n} lagi",
+	"home.newTitlesTwoWeeks": "tajuk baharu dalam dua minggu",
+	"home.newTitles": "tajuk baharu",
+	"home.workingLow": "berfungsi",
+	"home.ofTotal": "daripada {n}",
+	"home.nFailing": "{n} gagal",
+	"home.failing": "Bermasalah",
+	"home.failingLow": "bermasalah",
+	"home.warnings": "Amaran",
+	"home.warnShort": "Amaran",
+	"home.notices": "Notis",
+	"home.moreWaiting": "{n} lagi menunggu",
+	"home.sizeOnDisk": "{size} pada cakera",
+	"home.carousel": "karusel",
+	"home.grabbedToday": "{n} diambil hari ini",
+	"home.importedLow": "diimport",
+	"home.failedLow": "gagal",
+	"home.nIndexer": "{n} pengindeks"
 }

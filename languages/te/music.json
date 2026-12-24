@@ -462,5 +462,7 @@
 	"music.linkNFiles": "{n} ఫైల్‌లు లింక్ చేయి",
 	"music.linkedCount": "లింక్ అయ్యాయి",
 	"music.notMatchedCount": "సరిపోలలేదు",
-	"music.linkDone": "పూర్తి"
+	"music.linkDone": "పూర్తి",
+	"music.genreShown": "చూపబడింది",
+	"music.genreHidden": "దాచబడింది"
 }

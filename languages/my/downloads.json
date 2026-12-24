@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "ဝင်ရောက်မှု မအောင်မြင်",
 	"downloads.hp.signedIn": "ဝင်ရောက်ပြီ",
 	"downloads.hp.signedOut": "ထွက်ပြီ",
-	"downloads.hp.siloPaths": "Silo က ဤဖိုင်တွဲကို မြင်နိုင်ကြောင်း စစ်ဆေးပါ။ လမ်းကြောင်းများ ကွဲပြားလျှင် ဆက်တင်များ > မီဒီယာ ဆာဗာများ ရှိ လမ်းကြောင်း ချိတ်ဆက်မှုကို စစ်ဆေးပါ။",
+	"downloads.hp.siloPaths": "Silo က ဤဖိုင်တွဲကို မြင်နိုင်ကြောင်း စစ်ဆေးပါ။ ထိုနေရာတွင် ၎င်း၏ path မတူပါက ဆက်တင်များ > မီဒီယာဆာဗာများ တွင် path အတွဲ ထည့်ပါ။",
 	"downloads.hp.todayAt": "ယနေ့၊ {time}",
 	"downloads.hp.when": "အချိန်",
 	"downloads.hp.why": "အကြောင်းရင်း",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs က ဤလွှဲပြောင်းမှုကို ခဏရပ်ရန် သို့မဟုတ် ပြန်စရန် မလုပ်နိုင်ခဲ့ပါ။ Downloader ကို စစ်ကြည့်ပါ။",
 	"downloads.space.behind": "{name} ကို စောင့်နေသည်။",
 	"downloads.space.short": "နောက်ထပ် {size} လိုသည်။",
-	"downloads.filePoints.language": "ရွေးချယ်စည်းမျဉ်းများ လိုချင်သော ဘာသာစကား မပါပါ"
+	"downloads.filePoints.language": "ရွေးချယ်စည်းမျဉ်းများ လိုချင်သော ဘာသာစကား မပါပါ",
+	"downloads.cm.showMore": "ပိုပြရန် ({total} အနက် {shown})",
+	"downloads.hl.matchChanged": "ယခု {to} နှင့် တွဲထားသည်၊ ယခင်က {from}",
+	"downloads.hl.addedYou": "သင် စာကြည့်တိုက်သို့ ထည့်ခဲ့သည်",
+	"downloads.hl.addedAskYou": "သင်၏ တောင်းဆိုမှုအပြီး ထည့်ခဲ့သည်",
+	"downloads.hpage.view": "မှတ်တမ်း မြင်ကွင်း",
+	"downloads.hpage.groups": "သင် လိုက်ကြည့်သော အဖွဲ့များမှ"
 }

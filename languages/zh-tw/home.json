@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "已在媒體庫中",
 	"home.requestAdding": "正在新增",
 	"home.requestLooking": "正在尋找資源",
-	"home.requestMore": "還有 {n} 個"
+	"home.requestMore": "還有 {n} 個",
+	"home.newTitlesTwoWeeks": "兩週內的新作品",
+	"home.newTitles": "部新作品",
+	"home.workingLow": "正常",
+	"home.ofTotal": "共 {n}",
+	"home.nFailing": "{n} 項失敗",
+	"home.failing": "失敗中",
+	"home.failingLow": "失敗",
+	"home.warnings": "警告",
+	"home.warnShort": "警告",
+	"home.notices": "通知",
+	"home.moreWaiting": "還有 {n} 項等待中",
+	"home.sizeOnDisk": "佔用磁碟 {size}",
+	"home.carousel": "輪播",
+	"home.grabbedToday": "今天取得 {n} 個",
+	"home.importedLow": "已匯入",
+	"home.failedLow": "失敗",
+	"home.nIndexer": "{n} 個索引器"
 }

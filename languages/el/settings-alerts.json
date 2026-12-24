@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "Ενεργοποίηση",
 	"settings.alerts.turnedOn": "Η {name} είναι ενεργή",
 	"settings.alerts.emailLead": "Οι διακομιστές αλληλογραφίας που χρησιμοποιεί το HolyArrs για να στέλνει Ειδοποιήσεις μέσω email.",
-	"settings.alerts.everyPlace": "Για κάθε θέση"
+	"settings.alerts.everyPlace": "Για κάθε θέση",
+	"settings.alerts.secPort": "{name} (θύρα {port})"
 }

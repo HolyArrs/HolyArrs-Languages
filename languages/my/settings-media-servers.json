@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "ဖိုင်များ ဖယ်ရှားခံရသောအခါသာ",
 	"settings.mediaServers.pathFrom": "HolyArrs path",
 	"settings.mediaServers.pathTo": "ဆာဗာပေါ်ရှိ တူညီသော ဖိုင်တွဲ",
-	"settings.mediaServers.pathHint": "ဆာဗာက သင့်ဖိုင်များကို အခြား path အောက်တွင် မြင်လျှင်သာ",
+	"settings.mediaServers.pathHint": "ဆာဗာက သင့်ဖိုင်များကို အခြား path အောက်တွင် မြင်လျှင်သာ။ ဖိုင်တွဲများစွာ ကိုက်ညီပါက အတိကျဆုံးတစ်ခုကို ယူမည်။",
 	"settings.mediaServers.webUrl": "Browser များအတွက် လိပ်စာ",
 	"settings.mediaServers.webUrlHint": "လူများက ၎င်းတို့၏ ဖုန်း သို့မဟုတ် ကွန်ပျူတာတွင် ဆာဗာကို ဖွင့်သည့်နေရာ။ ၎င်းတွင်ရှိသော ခေါင်းစဉ်စာမျက်နှာများသို့ ဖွင့်ရန်ခလုတ် ထည့်ပေးသည်။ အထက်ပါလိပ်စာကို သုံးရန် အလွတ်ထားပါ၊ HolyArrs တစ်ခုတည်းသာ ရောက်နိုင်လျှင်မှလွဲ၍ (ဥပမာ http://jellyfin:8096)။",
 	"settings.mediaServers.local": "Local network သို့ ရောက်ရန်",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "ဖွင့်ကြည့်မှု {total} ခုအနက် {done} ခု ဖတ်ပြီး",
 	"settings.mediaServers.playback.tautulli.done": "တင်သွင်းမှု ပြီးပါပြီ။ ထည့်ပြီး ဖွင့်ကြည့်မှုများ: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "ရပ်",
-	"settings.mediaServers.playback.tautulli.stopped": "တင်သွင်းမှု ရပ်ထားသည်။ ထည့်ပြီး ဖွင့်ကြည့်မှုများ: {added}။ ဆက်လုပ်ရန် ထပ်မံ run ပါ။"
+	"settings.mediaServers.playback.tautulli.stopped": "တင်သွင်းမှု ရပ်ထားသည်။ ထည့်ပြီး ဖွင့်ကြည့်မှုများ: {added}။ ဆက်လုပ်ရန် ထပ်မံ run ပါ။",
+	"settings.mediaServers.pathPair": "path အတွဲ {n}",
+	"settings.mediaServers.removePath": "path အတွဲ {n} ကို ဖယ်ရှားရန်"
 }

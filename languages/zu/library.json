@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Amafayela amaningi i-HolyArrs ewaziyo kule folda ahambe ngesikhathi esisodwa. Uma idrayivu noma isabelo singaxhunyiwe, sixhume kuqala.",
 	"library.disk.checked": "Amafayela aqhathanisiwe: {n}",
 	"library.disk.unread": "Amafayela angakwazanga ukubhekwa: {n}",
-	"library.disk.ok": "Konke i-HolyArrs ekwaziyo kusediskini.",
+	"library.disk.ok": "Akukho okudinga ukulungiswa lapha.",
 	"library.disk.gone": "Akekho ediskini: {n}",
 	"library.disk.back": "Asebuyele ediskini: {n}",
 	"library.disk.titles": "Izihloko ezingenalo ifayela ediskini: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Amafolda amasizini asethwe ezihlokweni ezingu-{n}",
 	"library.report.seasonFolders.partOne": "Amafolda amasizini asethwe esihlokweni esingu-{ok} kwangu-{total}",
 	"library.report.seasonFolders.partMany": "Amafolda amasizini asethwe ezihlokweni ezingu-{ok} kwangu-{total}",
-	"library.missingSubs.typeMore": "Kuboniswa izihloko zokuqala ezingu-{n}. Thayipha ukuze uthole ezinye."
+	"library.missingSubs.typeMore": "Kuboniswa izihloko zokuqala ezingu-{n}. Thayipha ukuze uthole ezinye.",
+	"library.disk.still": "Okwakumakwe njengokungekho ngaphambili: {n}",
+	"library.disk.stillLeft": "Kusashoda futhi akufunwa: {n}. Gcina kusesikhathini kuvaliwe kukho, noma ikhophi ivikelwe noma imatasa.",
+	"library.disk.lookAgain": "Kufune futhi",
+	"library.disk.confirmLookAgain": "Funa futhi amafayela asohlwini ({n})? I-HolyArrs ilanda amakhophi amasha lapho iwathola. Uma idrayivu noma i-share ingaxhunyiwe (mount), qala uyixhume.",
+	"library.disk.lookingAgain": "Kufunwa futhi: {n}"
 }

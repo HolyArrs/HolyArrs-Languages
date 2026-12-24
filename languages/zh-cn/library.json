@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "HolyArrs 记录的此文件夹中的大部分文件同时不见了。如果有驱动器或共享未挂载，请先挂载。",
 	"library.disk.checked": "已对比文件：{n}",
 	"library.disk.unread": "无法查看的文件：{n}",
-	"library.disk.ok": "HolyArrs 记录的所有内容都在磁盘上。",
+	"library.disk.ok": "这里没有需要处理的问题。",
 	"library.disk.gone": "不在磁盘上：{n}",
 	"library.disk.back": "重新出现在磁盘上：{n}",
 	"library.disk.titles": "磁盘上没有文件的作品：{n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "已为 {n} 部作品更改季文件夹",
 	"library.report.seasonFolders.partOne": "已为 {total} 部中的 {ok} 部作品更改季文件夹",
 	"library.report.seasonFolders.partMany": "已为 {total} 部中的 {ok} 部作品更改季文件夹",
-	"library.missingSubs.typeMore": "仅显示前 {n} 个。输入文字可查找其余条目。"
+	"library.missingSubs.typeMore": "仅显示前 {n} 个。输入文字可查找其余条目。",
+	"library.disk.still": "此前标记为缺失：{n}",
+	"library.disk.stillLeft": "仍缺失且未在查找：{n}。它们已关闭持续追踪，或副本受保护、正忙。",
+	"library.disk.lookAgain": "重新查找",
+	"library.disk.confirmLookAgain": "要重新查找列出的文件吗（{n}）？HolyArrs 找到后会下载新副本。如果有驱动器或共享未挂载，请先挂载。",
+	"library.disk.lookingAgain": "正在重新查找：{n}"
 }

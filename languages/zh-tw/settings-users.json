@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "一律取得兩份副本",
 	"settings.users.bothCopiesHint": "每個請求都會同時新增標準與 4K 副本，無需選擇。",
 	"settings.users.libraryAccess": "媒體庫存取",
-	"settings.users.libraryAccessHint": "關閉後，此人永遠看不到。",
+	"settings.users.libraryAccessHint": "關閉後，此人永遠看不到它，在「探索」中也看不到，也無法請求。",
 	"settings.users.accessMovies": "電影",
 	"settings.users.accessShows": "影集",
 	"settings.users.accessMusic": "音樂",

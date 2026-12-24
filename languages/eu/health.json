@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Azken egiaztapena: {when}",
 	"health.sx.updating": "Eguneratzen",
 	"health.sx.copy": "Kopiatu",
-	"health.sx.noticeSub": "Oharra erakusten du bat dagoenean"
+	"health.sx.noticeSub": "Oharra erakusten du bat dagoenean",
+	"health.ip.notReported": "oraindik daturik ez",
+	"health.ip.sameWord": "bera",
+	"health.ip.differentWord": "desberdina",
+	"health.ip.vpnOn": "Deskargak HolyArrsen helbidea ez den beste batetik ateratzen dira. Zure VPNa piztuta dagoela dirudi.",
+	"health.ip.showsOnce": "Deskarga-kudeatzailea trackerretara edo parekoetara iristean agertzen da."
 }

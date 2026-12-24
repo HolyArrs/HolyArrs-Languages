@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby na Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Zote mbili",
-	"settings.naming.deletedTracks": "Nyimbo zilizofutwa"
+	"settings.naming.deletedTracks": "Nyimbo zilizofutwa",
+	"settings.naming.deletedEarlier": "Faili zilizokwisha wekwa alama ya kukosekana zinabaki hivyo. Ili kuzitafuta pia, tumia Linganisha faili na diski kwenye folda. Inaorodhesha zile ambazo Weka cha kisasa imewashwa.",
+	"settings.naming.deletedEarlierLink": "Fungua folda za Maktaba"
 }

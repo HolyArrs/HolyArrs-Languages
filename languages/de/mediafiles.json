@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Es gibt schon eine Trailer-Datei",
 	"mediafiles.trailer.none": "Kein Trailer für diesen Titel gefunden",
 	"mediafiles.trailer.failed": "Herunterladen fehlgeschlagen. Versuche es später erneut.",
-	"mediafiles.trailer.couldNot": "Download konnte nicht gestartet werden"
+	"mediafiles.trailer.couldNot": "Download konnte nicht gestartet werden",
+	"mediafiles.match.title": "Zuordnung ändern",
+	"mediafiles.match.search": "Name oder ID des richtigen Titels",
+	"mediafiles.match.note.movie": "Wähle den richtigen Film. Deine Dateien, Kopien und Einstellungen bleiben, und keine Datei wird verschoben.",
+	"mediafiles.match.note.show": "Wähle die richtige Serie. Deine Einstellungen bleiben, keine Datei wird verschoben, und jede Datei geht zur selben Staffel- und Folgennummer.",
+	"mediafiles.match.note.artist": "Wähle den richtigen Künstler. Deine Einstellungen bleiben, keine Datei wird verschoben, und die Dateien kommen in die Alben des neuen Künstlers.",
+	"mediafiles.match.now": "Aktuell zugeordnet",
+	"mediafiles.match.useName": "{name} verwenden",
+	"mediafiles.match.failed": "Zuordnung konnte nicht geändert werden",
+	"mediafiles.match.done": "Jetzt {name} zugeordnet",
+	"mediafiles.match.doneBody.movie": "Dateien umbenennen gibt den Dateien den neuen Namen",
+	"mediafiles.match.doneBody.show": "Dateien ohne passende Folge stehen im Tab Bibliothek",
+	"mediafiles.match.doneBody.artist": "Die Dateien werden in die neuen Alben eingeordnet"
 }

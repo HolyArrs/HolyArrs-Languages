@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "展開後の推定サイズ（アーカイブに対する割合）",
 	"settings.downloaders.spaceFrom": "ダウンロードフォルダー",
 	"settings.downloaders.spaceTo": "展開フォルダー",
-	"settings.downloaders.copy": "インポート中、展開ドライブに追加コピー分の空きを確保する。"
+	"settings.downloaders.copy": "ライブラリのドライブへコピーするかわからないときは、展開ドライブに追加コピー分の空きを確保する。",
+	"settings.downloaders.builtInHead": "HolyArrs 内蔵"
 }

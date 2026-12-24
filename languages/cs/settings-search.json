@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Skladby, které release alba smí chybět",
 	"settings.search.toleranceHint": "0 vyžaduje každou skladbu; -1 kontrolu přeskočí",
 	"settings.search.nameShowsAudio": "Přeskakovat vydání, která neuvádějí jazyk zvuku",
-	"settings.search.nameShowsAudioHint": "Když Verze nebo její Pravidla kvality vyžadují jazyk zvuku, vydání nazvaná jen MULTI nebo DUAL, nebo bez jazyka, se před stažením přeskočí. Pravidla, kterým stačí původní jazyk, je dál berou. Vypnuto: názvy, které jazyk ukazují, jdou dál první a o souboru rozhodne import."
+	"settings.search.nameShowsAudioHint": "Když Verze nebo její Pravidla kvality vyžadují jazyk zvuku, vydání nazvaná jen MULTI nebo DUAL, nebo bez jazyka, se před stažením přeskočí. Pravidla, kterým stačí původní jazyk, je dál berou. Vypnuto: názvy, které jazyk ukazují, jdou dál první a o souboru rozhodne import.",
+	"settings.search.groups": "Sledované skupiny release",
+	"settings.search.groupsHint": "Sledujte skupinu release podle názvu. Její nová release se zobrazí v Historii pod {tab}."
 }

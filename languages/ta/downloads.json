@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "உள்நுழைவு தோல்வி",
 	"downloads.hp.signedIn": "உள்நுழைந்தார்",
 	"downloads.hp.signedOut": "வெளியேறினார்",
-	"downloads.hp.siloPaths": "Silo-ஆல் இந்தக் கோப்புறையைப் பார்க்க முடிகிறதா எனச் சரிபார்க்கவும். பாதைகள் வேறுபட்டால், அமைப்புகள் > ஊடக சேவையகங்கள் என்பதில் பாதை பொருத்தத்தைச் சரிபார்க்கவும்.",
+	"downloads.hp.siloPaths": "Silo-ஆல் இந்தக் கோப்புறையைப் பார்க்க முடிகிறதா எனச் சரிபார்க்கவும். அங்கே அதன் பாதை வேறாக இருந்தால், அமைப்புகள் > ஊடக சேவையகங்கள் என்பதில் ஒரு பாதை இணையைச் சேருங்கள்.",
 	"downloads.hp.todayAt": "இன்று, {time}",
 	"downloads.hp.when": "எப்போது",
 	"downloads.hp.why": "ஏன்",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs இந்த மாற்றத்தை இடைநிறுத்தவோ தொடரவோ முடியவில்லை. பதிவிறக்கியைச் சரிபாருங்கள்.",
 	"downloads.space.behind": "{name}க்காகக் காத்திருக்கிறது.",
 	"downloads.space.short": "இன்னும் {size} தேவை.",
-	"downloads.filePoints.language": "தேர்வு விதிகள் கேட்கும் மொழி இல்லை"
+	"downloads.filePoints.language": "தேர்வு விதிகள் கேட்கும் மொழி இல்லை",
+	"downloads.cm.showMore": "மேலும் காட்டு ({total} இல் {shown})",
+	"downloads.hl.matchChanged": "இப்போது {to} உடன் பொருத்தப்பட்டது, முன்பு {from}",
+	"downloads.hl.addedYou": "நீங்கள் நூலகத்தில் சேர்த்தது",
+	"downloads.hl.addedAskYou": "உங்கள் கோரிக்கைக்குப் பின் சேர்க்கப்பட்டது",
+	"downloads.hpage.view": "வரலாற்றுக் காட்சி",
+	"downloads.hpage.groups": "நீங்கள் பின்தொடரும் குழுக்களிலிருந்து"
 }

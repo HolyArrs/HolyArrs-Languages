@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Síðast athugað {when}",
 	"health.sx.updating": "Uppfæri",
 	"health.sx.copy": "Afrita",
-	"health.sx.noticeSub": "Sýnir tilkynningu þegar ný er komin"
+	"health.sx.noticeSub": "Sýnir tilkynningu þegar ný er komin",
+	"health.ip.notReported": "ekki enn tilkynnt",
+	"health.ip.sameWord": "sama",
+	"health.ip.differentWord": "annað",
+	"health.ip.vpnOn": "Niðurhöl fara um annað vistfang en HolyArrs. VPN virðist vera virkt.",
+	"health.ip.showsOnce": "Birtist þegar niðurhalarinn nær í rekjara eða jafningja."
 }

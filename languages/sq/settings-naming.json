@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby dhe Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Të dyja",
-	"settings.naming.deletedTracks": "Këngët e fshira"
+	"settings.naming.deletedTracks": "Këngët e fshira",
+	"settings.naming.deletedEarlier": "Skedarët e shënuar tashmë si mungues mbeten siç janë. Për t'i kërkuar edhe ata, përdor Kontrollo skedarët me diskun te dosja. Ai rendit ata që kanë Mbaje të përditësuar aktive.",
+	"settings.naming.deletedEarlierLink": "Hap dosjet e Bibliotekës"
 }

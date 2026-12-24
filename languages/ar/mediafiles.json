@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "يوجد ملف إعلان تشويقي بالفعل",
 	"mediafiles.trailer.none": "لم يُعثر على إعلان تشويقي لهذا العنوان",
 	"mediafiles.trailer.failed": "تعذّر تنزيله. حاول مرة أخرى لاحقًا.",
-	"mediafiles.trailer.couldNot": "تعذّر بدء التنزيل"
+	"mediafiles.trailer.couldNot": "تعذّر بدء التنزيل",
+	"mediafiles.match.title": "تغيير المطابقة",
+	"mediafiles.match.search": "اسم العمل الصحيح أو معرّفه",
+	"mediafiles.match.note.movie": "اختر الفيلم الصحيح. تبقى ملفاتك ونسخك واختياراتك، ولا يُنقل أي ملف.",
+	"mediafiles.match.note.show": "اختر المسلسل الصحيح. تبقى اختياراتك، ولا يُنقل أي ملف، ويذهب كل ملف إلى رقم الموسم والحلقة نفسه.",
+	"mediafiles.match.note.artist": "اختر الفنان الصحيح. تبقى اختياراتك، ولا يُنقل أي ملف، وتوضع الملفات في ألبومات الفنان الجديد.",
+	"mediafiles.match.now": "المطابقة الحالية",
+	"mediafiles.match.useName": "استخدم {name}",
+	"mediafiles.match.failed": "تعذّر تغيير المطابقة",
+	"mediafiles.match.done": "صار مطابقًا لـ {name}",
+	"mediafiles.match.doneBody.movie": "إعادة تسمية الملفات تعطي ملفاته الاسم الجديد",
+	"mediafiles.match.doneBody.show": "الملفات التي لا حلقة مطابقة لها مذكورة في تبويب المكتبة",
+	"mediafiles.match.doneBody.artist": "يجري وضع ملفاته في الألبومات الجديدة"
 }

@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Ennyi számot hiányolhat egy album release-e",
 	"settings.search.toleranceHint": "A 0 minden számot megkövetel; a -1 kihagyja az ellenőrzést",
 	"settings.search.nameShowsAudio": "Azon Release-ek kihagyása, amelyek nem nevezik meg a hangnyelvet",
-	"settings.search.nameShowsAudioHint": "Ha egy Változathoz vagy annak Minőségi szabályaihoz hangnyelv kell, a csak MULTI vagy DUAL nevű, illetve nyelv nélküli Release-eket letöltés előtt kihagyja. Azok a szabályok, amelyeknek az eredeti nyelv is megfelel, továbbra is elfogadják ezeket. Kikapcsolva: a nyelvet mutató nevek továbbra is elöl vannak, és importáláskor a fájl dönt."
+	"settings.search.nameShowsAudioHint": "Ha egy Változathoz vagy annak Minőségi szabályaihoz hangnyelv kell, a csak MULTI vagy DUAL nevű, illetve nyelv nélküli Release-eket letöltés előtt kihagyja. Azok a szabályok, amelyeknek az eredeti nyelv is megfelel, továbbra is elfogadják ezeket. Kikapcsolva: a nyelvet mutató nevek továbbra is elöl vannak, és importáláskor a fájl dönt.",
+	"settings.search.groups": "Követett kiadócsoportok",
+	"settings.search.groupsHint": "Kövessen egy kiadócsoportot név szerint. Az új release-ei az Előzményekben jelennek meg, itt: {tab}."
 }

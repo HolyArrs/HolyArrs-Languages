@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Huling sinuri {when}",
 	"health.sx.updating": "Nag-a-update",
 	"health.sx.copy": "Kopyahin",
-	"health.sx.noticeSub": "Nagpapakita ng paalala kapag may lumabas"
+	"health.sx.noticeSub": "Nagpapakita ng paalala kapag may lumabas",
+	"health.ip.notReported": "hindi pa naiuulat",
+	"health.ip.sameWord": "pareho",
+	"health.ip.differentWord": "magkaiba",
+	"health.ip.vpnOn": "Dumadaan ang mga download sa ibang address kaysa sa HolyArrs. Mukhang naka-on ang VPN mo.",
+	"health.ip.showsOnce": "Lalabas kapag naabot na ng Downloader ang mga tracker o peer."
 }

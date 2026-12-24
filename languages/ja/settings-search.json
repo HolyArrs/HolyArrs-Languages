@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "アルバムのリリースで欠けていてよい曲数",
 	"settings.search.toleranceHint": "0 は全曲必須、-1 は確認しません",
 	"settings.search.nameShowsAudio": "音声言語が書かれていないリリースをスキップ",
-	"settings.search.nameShowsAudioHint": "バージョンかその品質ルールに音声言語が必要なとき、MULTI や DUAL とだけ書かれたリリースや言語のないリリースは、ダウンロード前にスキップされます。原語でもよいルールでは、引き続き対象になります。オフ: 言語が分かる名前は引き続き先に並び、インポート時にファイルで判断します。"
+	"settings.search.nameShowsAudioHint": "バージョンかその品質ルールに音声言語が必要なとき、MULTI や DUAL とだけ書かれたリリースや言語のないリリースは、ダウンロード前にスキップされます。原語でもよいルールでは、引き続き対象になります。オフ: 言語が分かる名前は引き続き先に並び、インポート時にファイルで判断します。",
+	"settings.search.groups": "フォロー中のリリースグループ",
+	"settings.search.groupsHint": "リリースグループを名前でフォローします。新しいリリースは履歴の「{tab}」に表示されます。"
 }

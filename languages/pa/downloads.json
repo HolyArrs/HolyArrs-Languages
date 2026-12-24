@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "ਸਾਈਨ ਇਨ ਫੇਲ੍ਹ",
 	"downloads.hp.signedIn": "ਸਾਈਨ ਇਨ ਕੀਤਾ",
 	"downloads.hp.signedOut": "ਸਾਈਨ ਆਊਟ ਕੀਤਾ",
-	"downloads.hp.siloPaths": "ਜਾਂਚੋ ਕਿ Silo ਇਹ ਫੋਲਡਰ ਦੇਖ ਸਕਦਾ ਹੈ। ਜੇ ਪਾਥ ਵੱਖਰੇ ਹਨ, ਤਾਂ ਸੈਟਿੰਗਾਂ > ਮੀਡੀਆ ਸਰਵਰ ਵਿੱਚ ਪਾਥ ਮੈਪਿੰਗ ਜਾਂਚੋ।",
+	"downloads.hp.siloPaths": "ਜਾਂਚੋ ਕਿ Silo ਇਹ ਫੋਲਡਰ ਦੇਖ ਸਕਦਾ ਹੈ। ਜੇ ਉੱਥੇ ਇਸਦਾ ਪਾਥ ਵੱਖਰਾ ਹੈ, ਤਾਂ ਸੈਟਿੰਗਾਂ > ਮੀਡੀਆ ਸਰਵਰ ਵਿੱਚ ਪਾਥ ਜੋੜੀ ਜੋੜੋ।",
 	"downloads.hp.todayAt": "ਅੱਜ, {time}",
 	"downloads.hp.when": "ਕਦੋਂ",
 	"downloads.hp.why": "ਕਿਉਂ",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs ਇਹ ਟ੍ਰਾਂਸਫ਼ਰ ਰੋਕ ਜਾਂ ਮੁੜ ਸ਼ੁਰੂ ਨਹੀਂ ਕਰ ਸਕਿਆ। ਡਾਊਨਲੋਡਰ ਵੇਖੋ।",
 	"downloads.space.behind": "{name} ਦੀ ਉਡੀਕ।",
 	"downloads.space.short": "ਹੋਰ {size} ਚਾਹੀਦਾ ਹੈ।",
-	"downloads.filePoints.language": "ਚੋਣ ਨਿਯਮਾਂ ਵਿੱਚ ਮੰਗੀ ਭਾਸ਼ਾ ਨਹੀਂ ਹੈ"
+	"downloads.filePoints.language": "ਚੋਣ ਨਿਯਮਾਂ ਵਿੱਚ ਮੰਗੀ ਭਾਸ਼ਾ ਨਹੀਂ ਹੈ",
+	"downloads.cm.showMore": "ਹੋਰ ਦਿਖਾਓ ({total} ਵਿੱਚੋਂ {shown})",
+	"downloads.hl.matchChanged": "ਹੁਣ {to} ਨਾਲ ਮਿਲਾਇਆ ਗਿਆ ਹੈ, ਪਹਿਲਾਂ {from} ਸੀ",
+	"downloads.hl.addedYou": "ਤੁਸੀਂ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਜੋੜਿਆ",
+	"downloads.hl.addedAskYou": "ਤੁਹਾਡੀ ਬੇਨਤੀ ਤੋਂ ਬਾਅਦ ਜੋੜਿਆ",
+	"downloads.hpage.view": "ਇਤਿਹਾਸ ਦਾ ਦ੍ਰਿਸ਼",
+	"downloads.hpage.groups": "ਤੁਹਾਡੇ ਫਾਲੋ ਕੀਤੇ ਗਰੁੱਪਾਂ ਤੋਂ"
 }

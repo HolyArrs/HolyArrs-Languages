@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Vincular {n} ficheiros",
 	"music.linkedCount": "vinculados",
 	"music.notMatchedCount": "sen asignar",
-	"music.linkDone": "Feito"
+	"music.linkDone": "Feito",
+	"music.genreShown": "visible",
+	"music.genreHidden": "agochado"
 }

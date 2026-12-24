@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Laging kunin ang parehong kopya",
 	"settings.users.bothCopiesHint": "Bawat request ay nagdadagdag ng standard at 4K na kopya, nang hindi na sila pumipili.",
 	"settings.users.libraryAccess": "Access sa Library",
-	"settings.users.libraryAccessHint": "Kapag naka-off, hindi ito kailanman makikita ng taong ito.",
+	"settings.users.libraryAccessHint": "Kapag naka-off, hindi ito kailanman makikita ng taong ito, kahit sa Explore, at hindi niya ito mare-request.",
 	"settings.users.accessMovies": "Mga pelikula",
 	"settings.users.accessShows": "Mga TV show",
 	"settings.users.accessMusic": "Musika",

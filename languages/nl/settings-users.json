@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Altijd beide kopieën krijgen",
 	"settings.users.bothCopiesHint": "Elk verzoek voegt de standaard- en de 4K-kopie toe, zonder dat ze hoeven te kiezen.",
 	"settings.users.libraryAccess": "Toegang tot de bibliotheek",
-	"settings.users.libraryAccessHint": "Uitgeschakeld ziet deze persoon het nooit.",
+	"settings.users.libraryAccessHint": "Uitgeschakeld ziet deze persoon het nooit, ook niet in Ontdekken, en kan die het niet aanvragen.",
 	"settings.users.accessMovies": "Films",
 	"settings.users.accessShows": "Series",
 	"settings.users.accessMusic": "Muziek",

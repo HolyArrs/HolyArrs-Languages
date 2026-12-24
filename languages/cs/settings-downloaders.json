@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Odhadovaná velikost po rozbalení v procentech archivu",
 	"settings.downloaders.spaceFrom": "Složka pro stahování",
 	"settings.downloaders.spaceTo": "Složka pro rozbalení",
-	"settings.downloaders.copy": "Při importu nechat místo pro další kopii na disku pro rozbalení."
+	"settings.downloaders.copy": "Ponechat místo na další kopii na disku pro rozbalování, když není známa žádná kopie na disk knihovny.",
+	"settings.downloaders.builtInHead": "Vestavěný HolyArrs"
 }

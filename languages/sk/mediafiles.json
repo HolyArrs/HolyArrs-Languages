@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Súbor traileru tam už je",
 	"mediafiles.trailer.none": "Pre tento titul sa nenašiel žiadny trailer",
 	"mediafiles.trailer.failed": "Nepodarilo sa ho stiahnuť. Skúste to neskôr.",
-	"mediafiles.trailer.couldNot": "Sťahovanie sa nepodarilo spustiť"
+	"mediafiles.trailer.couldNot": "Sťahovanie sa nepodarilo spustiť",
+	"mediafiles.match.title": "Zmeniť priradenie",
+	"mediafiles.match.search": "Názov alebo id toho správneho",
+	"mediafiles.match.note.movie": "Vyberte správny film. Vaše súbory, kópie a voľby zostanú a žiadny súbor sa nepresunie.",
+	"mediafiles.match.note.show": "Vyberte správny seriál. Vaše voľby zostanú, žiadny súbor sa nepresunie a každý súbor prejde na rovnaké číslo série a epizódy.",
+	"mediafiles.match.note.artist": "Vyberte správneho interpreta. Vaše voľby zostanú, žiadny súbor sa nepresunie a súbory sa zaradia do albumov nového interpreta.",
+	"mediafiles.match.now": "Terajšie priradenie",
+	"mediafiles.match.useName": "Použiť: {name}",
+	"mediafiles.match.failed": "Priradenie sa nepodarilo zmeniť",
+	"mediafiles.match.done": "Teraz priradené k {name}",
+	"mediafiles.match.doneBody.movie": "Premenovanie súborov dá jeho súborom nový názov",
+	"mediafiles.match.doneBody.show": "Súbory bez zodpovedajúcej epizódy sú uvedené na karte Knižnica",
+	"mediafiles.match.doneBody.artist": "Jeho súbory sa zaraďujú do nových albumov"
 }

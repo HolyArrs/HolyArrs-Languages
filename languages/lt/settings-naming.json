@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby ir Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Abu",
-	"settings.naming.deletedTracks": "Ištrinti takeliai"
+	"settings.naming.deletedTracks": "Ištrinti takeliai",
+	"settings.naming.deletedEarlier": "Jau kaip trūkstami pažymėti failai lieka kaip yra. Norėdami ieškoti ir jų, aplanke naudokite Patikrinti failus diske. Jis išvardija tuos, kuriems įjungta Laikyti naujausią.",
+	"settings.naming.deletedEarlierLink": "Atidaryti bibliotekos aplankus"
 }

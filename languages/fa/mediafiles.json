@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "یک فایل تریلر از قبل آنجاست",
 	"mediafiles.trailer.none": "تریلری برای این عنوان پیدا نشد",
 	"mediafiles.trailer.failed": "دانلود نشد. بعداً دوباره امتحان کنید.",
-	"mediafiles.trailer.couldNot": "شروع دانلود ممکن نشد"
+	"mediafiles.trailer.couldNot": "شروع دانلود ممکن نشد",
+	"mediafiles.match.title": "تغییر تطبیق",
+	"mediafiles.match.search": "نام یا شناسه مورد درست",
+	"mediafiles.match.note.movie": "فیلم درست را انتخاب کن. فایل‌ها، کپی‌ها و انتخاب‌هایت می‌مانند و هیچ فایلی جابه‌جا نمی‌شود.",
+	"mediafiles.match.note.show": "سریال درست را انتخاب کن. انتخاب‌هایت می‌مانند، هیچ فایلی جابه‌جا نمی‌شود و هر فایل به همان شماره فصل و قسمت می‌رود.",
+	"mediafiles.match.note.artist": "هنرمند درست را انتخاب کن. انتخاب‌هایت می‌مانند، هیچ فایلی جابه‌جا نمی‌شود و فایل‌ها روی آلبوم‌های هنرمند جدید قرار می‌گیرند.",
+	"mediafiles.match.now": "تطبیق فعلی",
+	"mediafiles.match.useName": "استفاده از {name}",
+	"mediafiles.match.failed": "تغییر تطبیق ممکن نشد",
+	"mediafiles.match.done": "اکنون با {name} مطابق شده",
+	"mediafiles.match.doneBody.movie": "«تغییر نام فایل‌ها» نام جدید را به فایل‌هایش می‌دهد",
+	"mediafiles.match.doneBody.show": "فایل‌هایی که قسمت مطابق ندارند در زبانه کتابخانه فهرست شده‌اند",
+	"mediafiles.match.doneBody.artist": "فایل‌هایش دارند روی آلبوم‌های جدید قرار می‌گیرند"
 }

@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Υπάρχει ήδη αρχείο τρέιλερ",
 	"mediafiles.trailer.none": "Δεν βρέθηκε τρέιλερ για αυτόν τον τίτλο",
 	"mediafiles.trailer.failed": "Η λήψη απέτυχε. Δοκιμάστε ξανά αργότερα.",
-	"mediafiles.trailer.couldNot": "Δεν ήταν δυνατή η έναρξη της λήψης"
+	"mediafiles.trailer.couldNot": "Δεν ήταν δυνατή η έναρξη της λήψης",
+	"mediafiles.match.title": "Αλλαγή αντιστοίχισης",
+	"mediafiles.match.search": "Όνομα ή id του σωστού",
+	"mediafiles.match.note.movie": "Διαλέξτε τη σωστή ταινία. Τα αρχεία, τα αντίγραφα και οι επιλογές σας μένουν, και κανένα αρχείο δεν μετακινείται.",
+	"mediafiles.match.note.show": "Διαλέξτε τη σωστή σειρά. Οι επιλογές σας μένουν, κανένα αρχείο δεν μετακινείται και κάθε αρχείο πηγαίνει στον ίδιο αριθμό σεζόν και επεισοδίου.",
+	"mediafiles.match.note.artist": "Διαλέξτε τον σωστό καλλιτέχνη. Οι επιλογές σας μένουν, κανένα αρχείο δεν μετακινείται και τα αρχεία τοποθετούνται στα άλμπουμ του νέου καλλιτέχνη.",
+	"mediafiles.match.now": "Τρέχουσα αντιστοίχιση",
+	"mediafiles.match.useName": "Χρήση: {name}",
+	"mediafiles.match.failed": "Δεν ήταν δυνατή η αλλαγή της αντιστοίχισης",
+	"mediafiles.match.done": "Τώρα αντιστοιχισμένο με {name}",
+	"mediafiles.match.doneBody.movie": "Η Μετονομασία αρχείων δίνει στα αρχεία το νέο όνομα",
+	"mediafiles.match.doneBody.show": "Τα αρχεία χωρίς αντίστοιχο επεισόδιο εμφανίζονται στην καρτέλα Βιβλιοθήκη",
+	"mediafiles.match.doneBody.artist": "Τα αρχεία του τοποθετούνται στα νέα άλμπουμ"
 }

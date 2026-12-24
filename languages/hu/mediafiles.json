@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Már van előzetesfájl",
 	"mediafiles.trailer.none": "Ehhez a címhez nem található előzetes",
 	"mediafiles.trailer.failed": "Nem sikerült letölteni. Próbáld újra később.",
-	"mediafiles.trailer.couldNot": "Nem sikerült elindítani a letöltést"
+	"mediafiles.trailer.couldNot": "Nem sikerült elindítani a letöltést",
+	"mediafiles.match.title": "Egyezés módosítása",
+	"mediafiles.match.search": "A helyes cím neve vagy azonosítója",
+	"mediafiles.match.note.movie": "Válassza ki a helyes filmet. A fájlok, példányok és választások megmaradnak, és egy fájl sem mozdul.",
+	"mediafiles.match.note.show": "Válassza ki a helyes sorozatot. A választások megmaradnak, egy fájl sem mozdul, és minden fájl ugyanahhoz az évad- és epizódszámhoz kerül.",
+	"mediafiles.match.note.artist": "Válassza ki a helyes előadót. A választások megmaradnak, egy fájl sem mozdul, és a fájlok az új előadó albumaihoz kerülnek.",
+	"mediafiles.match.now": "Jelenlegi egyezés",
+	"mediafiles.match.useName": "{name} használata",
+	"mediafiles.match.failed": "Az egyezést nem sikerült módosítani",
+	"mediafiles.match.done": "Most ezzel egyezik: {name}",
+	"mediafiles.match.doneBody.movie": "A Fájlok átnevezése új nevet ad a fájljainak",
+	"mediafiles.match.doneBody.show": "A megfelelő epizód nélküli fájlok a Médiatár fülön láthatók",
+	"mediafiles.match.doneBody.artist": "A fájljai az új albumokhoz kerülnek"
 }

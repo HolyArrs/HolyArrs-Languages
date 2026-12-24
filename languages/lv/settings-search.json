@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Ieraksti, kuru albuma Izlaidumam var trūkt",
 	"settings.search.toleranceHint": "0 prasa katru ierakstu; -1 izlaiž pārbaudi",
 	"settings.search.nameShowsAudio": "Izlaist Izlaidumus, kuros nav norādīta audio valoda",
-	"settings.search.nameShowsAudioHint": "Ja Versijai vai tās Kvalitātes noteikumiem vajadzīga audio valoda, Izlaidumi, kuru nosaukumā ir tikai MULTI vai DUAL vai nav valodas, tiek izlaisti pirms lejupielādes. Noteikumi, kuriem der oriģinālvaloda, tos joprojām pieņem. Izslēgts: nosaukumi ar norādītu valodu joprojām ir pirmie, bet importējot lēmumu pieņem fails."
+	"settings.search.nameShowsAudioHint": "Ja Versijai vai tās Kvalitātes noteikumiem vajadzīga audio valoda, Izlaidumi, kuru nosaukumā ir tikai MULTI vai DUAL vai nav valodas, tiek izlaisti pirms lejupielādes. Noteikumi, kuriem der oriģinālvaloda, tos joprojām pieņem. Izslēgts: nosaukumi ar norādītu valodu joprojām ir pirmie, bet importējot lēmumu pieņem fails.",
+	"settings.search.groups": "Grupas, kuru izlaidumiem seko",
+	"settings.search.groupsHint": "Seko izlaidumu grupai pēc nosaukuma. Tās jaunie izlaidumi parādās Vēsturē, sadaļā {tab}."
 }

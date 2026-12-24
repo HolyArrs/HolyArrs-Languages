@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "HolyArrs-ın bu qovluqda bildiyi faylların çoxu birdən yox olub. Disk və ya paylaşım qoşulmayıbsa, əvvəlcə onu qoşun.",
 	"library.disk.checked": "Müqayisə olunan fayllar: {n}",
 	"library.disk.unread": "Baxıla bilməyən fayllar: {n}",
-	"library.disk.ok": "HolyArrs-ın bildiyi hər şey diskdədir.",
+	"library.disk.ok": "Burada düzəldiləsi bir şey yoxdur.",
 	"library.disk.gone": "Diskdə yoxdur: {n}",
 	"library.disk.back": "Yenidən diskdə: {n}",
 	"library.disk.titles": "Diskdə faylı olmayan başlıqlar: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "{n} başlıqda mövsüm qovluqları təyin edildi",
 	"library.report.seasonFolders.partOne": "{total} başlıqdan {ok}-də mövsüm qovluqları təyin edildi",
 	"library.report.seasonFolders.partMany": "{total} başlıqdan {ok}-də mövsüm qovluqları təyin edildi",
-	"library.missingSubs.typeMore": "İlk {n} göstərilir. Qalanlarını tapmaq üçün yazın."
+	"library.missingSubs.typeMore": "İlk {n} göstərilir. Qalanlarını tapmaq üçün yazın.",
+	"library.disk.still": "Əvvəllər çatışmayan kimi işarələnib: {n}",
+	"library.disk.stillLeft": "Hələ də çatışmır və axtarılmır: {n}. Onlar üçün Aktual saxla söndürülüb, ya da nüsxə qorunur və ya məşğuldur.",
+	"library.disk.lookAgain": "Onları yenidən axtar",
+	"library.disk.confirmLookAgain": "Siyahıdakı fayllar ({n}) yenidən axtarılsın? HolyArrs tapanda yeni nüsxələr yükləyir. Disk və ya paylaşım qoşulmayıbsa, əvvəlcə onu qoşun.",
+	"library.disk.lookingAgain": "Yenidən axtarılır: {n}"
 }

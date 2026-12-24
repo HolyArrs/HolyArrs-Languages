@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "รับทั้งสองสำเนาเสมอ",
 	"settings.users.bothCopiesHint": "ทุกคำขอจะเพิ่มทั้งสำเนามาตรฐานและสำเนา 4K โดยไม่ต้องเลือก",
 	"settings.users.libraryAccess": "การเข้าถึงคลัง",
-	"settings.users.libraryAccessHint": "เมื่อปิด คนนี้จะไม่เห็นเลย",
+	"settings.users.libraryAccessHint": "เมื่อปิด คนนี้จะไม่เห็นเลย แม้ในหน้าสำรวจ และขอไม่ได้",
 	"settings.users.accessMovies": "ภาพยนตร์",
 	"settings.users.accessShows": "รายการทีวี",
 	"settings.users.accessMusic": "เพลง",

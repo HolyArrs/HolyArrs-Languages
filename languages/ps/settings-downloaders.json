@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "د آرشیف د سلنې په توګه د خلاص شوي حجم اټکل",
 	"settings.downloaders.spaceFrom": "د ډاونلوډ فولدر",
 	"settings.downloaders.spaceTo": "د خلاصولو فولدر",
-	"settings.downloaders.copy": "د واردولو پر مهال د خلاصولو ډرایو کې د یو اضافي کاپي لپاره ځای پرېږدئ."
+	"settings.downloaders.copy": "کله چې د کتابتون ډرایو ته کاپي معلومه نه وي، د خلاصولو ډرایو کې د یوې اضافي کاپۍ ځای پرېږدئ.",
+	"settings.downloaders.builtInHead": "د HolyArrs دننني"
 }

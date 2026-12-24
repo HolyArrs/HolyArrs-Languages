@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Snitte wat 'n album-Release mag kortkom",
 	"settings.search.toleranceHint": "0 vereis elke snit; -1 slaan die kontrole oor",
 	"settings.search.nameShowsAudio": "Slaan Vrystellings oor wat nie die klanktaal noem nie",
-	"settings.search.nameShowsAudioHint": "As 'n Weergawe of sy Kwaliteitreëls 'n klanktaal vereis, word Vrystellings wat net MULTI of DUAL heet, of geen taal het nie, voor aflaai oorgeslaan. Reëls waar die oorspronklike taal reg is, neem hulle steeds. Af: name wat die taal wys kom steeds eerste, en die lêer besluit by invoer."
+	"settings.search.nameShowsAudioHint": "As 'n Weergawe of sy Kwaliteitreëls 'n klanktaal vereis, word Vrystellings wat net MULTI of DUAL heet, of geen taal het nie, voor aflaai oorgeslaan. Reëls waar die oorspronklike taal reg is, neem hulle steeds. Af: name wat die taal wys kom steeds eerste, en die lêer besluit by invoer.",
+	"settings.search.groups": "Gevolgde releasegroepe",
+	"settings.search.groupsHint": "Volg 'n releasegroep op naam. Sy nuwe vrystellings verskyn in Geskiedenis, onder {tab}."
 }

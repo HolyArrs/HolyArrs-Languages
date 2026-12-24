@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Nazadnje preverjeno {when}",
 	"health.sx.updating": "Posodabljanje",
 	"health.sx.copy": "Kopiraj",
-	"health.sx.noticeSub": "Pokaže obvestilo, ko je na voljo"
+	"health.sx.noticeSub": "Pokaže obvestilo, ko je na voljo",
+	"health.ip.notReported": "še ni sporočeno",
+	"health.ip.sameWord": "enak",
+	"health.ip.differentWord": "drugačen",
+	"health.ip.vpnOn": "Prenosi gredo prek drugega naslova kot HolyArrs. Videti je, da je tvoj VPN vklopljen.",
+	"health.ip.showsOnce": "Prikaže se, ko Prenašalnik doseže sledilnike ali vrstnike."
 }

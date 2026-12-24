@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Ultima verificare {when}",
 	"health.sx.updating": "Se actualizează",
 	"health.sx.copy": "Copiază",
-	"health.sx.noticeSub": "Arată o notificare când apare una"
+	"health.sx.noticeSub": "Arată o notificare când apare una",
+	"health.ip.notReported": "încă neraportată",
+	"health.ip.sameWord": "aceeași",
+	"health.ip.differentWord": "diferită",
+	"health.ip.vpnOn": "Descărcările trec printr-o altă adresă decât HolyArrs. VPN-ul tău pare pornit.",
+	"health.ip.showsOnce": "Apare după ce programul de descărcare ajunge la trackere sau la peeri."
 }

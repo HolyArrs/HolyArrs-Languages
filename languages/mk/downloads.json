@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Најавата не успеа",
 	"downloads.hp.signedIn": "Најавен",
 	"downloads.hp.signedOut": "Одјавен",
-	"downloads.hp.siloPaths": "Проверете дали Silo ја гледа оваа папка. Ако патеките се разликуваат, проверете го мапирањето на патеки во Поставки > Медиа сервери.",
+	"downloads.hp.siloPaths": "Проверете дали Silo ја гледа оваа папка. Ако патеката таму е различна, додајте пар патеки во Поставки > Медиа сервери.",
 	"downloads.hp.todayAt": "Денес, {time}",
 	"downloads.hp.when": "Кога",
 	"downloads.hp.why": "Зошто",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs не успеа да го паузира или продолжи овој пренос. Проверете го преземачот.",
 	"downloads.space.behind": "Се чека {name}.",
 	"downloads.space.short": "Потребни се уште {size}.",
-	"downloads.filePoints.language": "Не е на јазик што го бараат правилата за избор"
+	"downloads.filePoints.language": "Не е на јазик што го бараат правилата за избор",
+	"downloads.cm.showMore": "Прикажи повеќе ({shown} од {total})",
+	"downloads.hl.matchChanged": "Сега е споено со {to}, беше {from}",
+	"downloads.hl.addedYou": "Додадено во Библиотеката од вас",
+	"downloads.hl.addedAskYou": "Додадено по ваше барање",
+	"downloads.hpage.view": "Приказ на историјата",
+	"downloads.hpage.groups": "Од групи што ги следите"
 }

@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "હંમેશાં બંને કૉપી મેળવો",
 	"settings.users.bothCopiesHint": "દરેક રિક્વેસ્ટ સ્ટાન્ડર્ડ અને 4K બંને કૉપી ઉમેરે છે, તેમને પસંદ કર્યા વિના.",
 	"settings.users.libraryAccess": "લાઇબ્રેરી ઍક્સેસ",
-	"settings.users.libraryAccessHint": "બંધ હોય તો આ વ્યક્તિ તે ક્યારેય જોતી નથી.",
+	"settings.users.libraryAccessHint": "બંધ હોય તો આ વ્યક્તિ તે ક્યારેય જોતી નથી, શોધખોળમાં પણ નહીં, અને તેની વિનંતી કરી શકતી નથી.",
 	"settings.users.accessMovies": "મૂવી",
 	"settings.users.accessShows": "TV શો",
 	"settings.users.accessMusic": "મ્યુઝિક",

@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Die meeste lêers wat HolyArrs in hierdie vouer ken, is skielik weg. As 'n skyf of deelplek nie gekoppel is nie, koppel dit eers.",
 	"library.disk.checked": "Lêers vergelyk: {n}",
 	"library.disk.unread": "Lêers wat nie bekyk kon word nie: {n}",
-	"library.disk.ok": "Alles wat HolyArrs ken, is op die skyf.",
+	"library.disk.ok": "Niks hier hoef reggemaak te word nie.",
 	"library.disk.gone": "Nie op die skyf nie: {n}",
 	"library.disk.back": "Weer op die skyf: {n}",
 	"library.disk.titles": "Titels sonder 'n lêer op die skyf: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Seisoengidse gestel op {n} titels",
 	"library.report.seasonFolders.partOne": "Seisoengidse gestel op {ok} van {total} titel",
 	"library.report.seasonFolders.partMany": "Seisoengidse gestel op {ok} van {total} titels",
-	"library.missingSubs.typeMore": "Wys die eerste {n}. Tik om die res te vind."
+	"library.missingSubs.typeMore": "Wys die eerste {n}. Tik om die res te vind.",
+	"library.disk.still": "Vroeër as vermis gemerk: {n}",
+	"library.disk.stillLeft": "Steeds vermis en nie gesoek nie: {n}. Hou op datum is daarvoor af, of die kopie is beskerm of besig.",
+	"library.disk.lookAgain": "Soek weer daarvoor",
+	"library.disk.confirmLookAgain": "Weer na die gelyste lêers soek ({n})? HolyArrs laai nuwe kopieë af wanneer dit hulle kry. As 'n skyf of deelvouer nie gemonteer is nie, monteer dit eers.",
+	"library.disk.lookingAgain": "Soek weer vir: {n}"
 }

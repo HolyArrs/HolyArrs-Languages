@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Rep sempre les dues còpies",
 	"settings.users.bothCopiesHint": "Cada sol·licitud afegeix la còpia estàndard i la 4K, sense haver de triar.",
 	"settings.users.libraryAccess": "Accés a la biblioteca",
-	"settings.users.libraryAccessHint": "Si està desactivat, aquesta persona no ho veu mai.",
+	"settings.users.libraryAccessHint": "Si està desactivat, aquesta persona no ho veu mai, ni tan sols a Explora, i no ho pot sol·licitar.",
 	"settings.users.accessMovies": "Pel·lícules",
 	"settings.users.accessShows": "Sèries",
 	"settings.users.accessMusic": "Música",

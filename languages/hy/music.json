@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Կապել {n} ֆայլ",
 	"music.linkedCount": "կապված",
 	"music.notMatchedCount": "չհամընկած",
-	"music.linkDone": "Պատրաստ է"
+	"music.linkDone": "Պատրաստ է",
+	"music.genreShown": "ցուցադրված",
+	"music.genreHidden": "թաքցված"
 }

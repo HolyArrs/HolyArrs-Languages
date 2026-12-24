@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "یوازې کله چې فایلونه لرې شوي وي",
 	"settings.mediaServers.pathFrom": "د HolyArrs لاره",
 	"settings.mediaServers.pathTo": "په سرور کې همغه فولډر",
-	"settings.mediaServers.pathHint": "یوازې که سرور ستاسو فایلونه په بله لاره ګوري",
+	"settings.mediaServers.pathHint": "یوازې که سرور ستاسو فایلونه په بله لاره ګوري. که څو فولډرونه سمون وخوري، تر ټولو دقیق یې ګټي.",
 	"settings.mediaServers.webUrl": "د براوزرونو لپاره پته",
 	"settings.mediaServers.webUrlHint": "چېرې چې خلک سرور په ټلیفون یا کمپیوټر خلاصوي. د هغو سرلیکونو په پاڼو کې چې لري یې د خلاصولو تڼۍ زیاتوي. د پورتنۍ پتې کارولو لپاره یې خالي پرېږدئ، مګر دا چې یوازې HolyArrs ورته رسېدلی شي (لکه http://jellyfin:8096).",
 	"settings.mediaServers.local": "ځایي شبکې ته رسېدل",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "له {total} څخه {done} غږونې لوستل شوې",
 	"settings.mediaServers.playback.tautulli.done": "واردول بشپړ شول. ورزیاتې شوې غږونې: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "درول",
-	"settings.mediaServers.playback.tautulli.stopped": "واردول ودرول شول. ورزیاتې شوې غږونې: {added}. د دوام لپاره یې بیا وچلوئ."
+	"settings.mediaServers.playback.tautulli.stopped": "واردول ودرول شول. ورزیاتې شوې غږونې: {added}. د دوام لپاره یې بیا وچلوئ.",
+	"settings.mediaServers.pathPair": "د لارو جوړه {n}",
+	"settings.mediaServers.removePath": "د لارو جوړه {n} لرې کړئ"
 }

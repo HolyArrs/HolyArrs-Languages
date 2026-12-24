@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "సైన్-ఇన్ విఫలమైంది",
 	"downloads.hp.signedIn": "సైన్ ఇన్ అయ్యారు",
 	"downloads.hp.signedOut": "సైన్ అవుట్ అయ్యారు",
-	"downloads.hp.siloPaths": "Silo ఈ ఫోల్డర్‌ను చూడగలదేమో తనిఖీ చేయండి. పాత్‌లు వేరైతే, సెట్టింగ్‌లు > మీడియా సర్వర్‌లులో పాత్ మ్యాపింగ్ తనిఖీ చేయండి.",
+	"downloads.hp.siloPaths": "Silo ఈ ఫోల్డర్‌ను చూడగలదేమో తనిఖీ చేయండి. అక్కడ దాని పాత్ వేరుగా ఉంటే, సెట్టింగ్‌లు > మీడియా సర్వర్‌లులో ఒక పాత్ జత జోడించండి.",
 	"downloads.hp.todayAt": "ఈరోజు, {time}",
 	"downloads.hp.when": "ఎప్పుడు",
 	"downloads.hp.why": "ఎందుకు",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs ఈ బదిలీని పాజ్ చేయలేకపోయింది లేదా కొనసాగించలేకపోయింది. డౌన్‌లోడర్‌ను తనిఖీ చేయండి.",
 	"downloads.space.behind": "{name} కోసం వేచి ఉంది.",
 	"downloads.space.short": "మరో {size} కావాలి.",
-	"downloads.filePoints.language": "ఎంపిక నియమాలు కోరే భాష లేదు"
+	"downloads.filePoints.language": "ఎంపిక నియమాలు కోరే భాష లేదు",
+	"downloads.cm.showMore": "మరిన్ని చూపు ({total}లో {shown})",
+	"downloads.hl.matchChanged": "ఇప్పుడు {to}కు సరిపోల్చబడింది, ఇంతకుముందు {from}",
+	"downloads.hl.addedYou": "మీరు లైబ్రరీకి జోడించారు",
+	"downloads.hl.addedAskYou": "మీ అభ్యర్థన తర్వాత జోడించబడింది",
+	"downloads.hpage.view": "చరిత్ర వీక్షణ",
+	"downloads.hpage.groups": "మీరు ఫాలో చేసే గ్రూప్‌ల నుండి"
 }

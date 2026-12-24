@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby, Kodi (NFO)",
 	"settings.naming.idFilesBoth": "రెండూ",
-	"settings.naming.deletedTracks": "తొలగించిన ట్రాక్‌లు"
+	"settings.naming.deletedTracks": "తొలగించిన ట్రాక్‌లు",
+	"settings.naming.deletedEarlier": "ఇప్పటికే లేనివిగా గుర్తించిన ఫైల్‌లు అలాగే ఉంటాయి. వాటిని కూడా వెతకాలంటే ఫోల్డర్‌పై ఫైళ్లను డిస్క్‌తో పోల్చండి వాడండి. తాజాగా ఉంచు ఆన్‌లో ఉన్నవాటిని అది చూపిస్తుంది.",
+	"settings.naming.deletedEarlierLink": "లైబ్రరీ ఫోల్డర్‌లు తెరవండి"
 }

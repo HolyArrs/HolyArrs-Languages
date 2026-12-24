@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "இயக்கு",
 	"settings.alerts.turnedOn": "{name} இயங்குகிறது",
 	"settings.alerts.emailLead": "மின்னஞ்சல் மூலம் அறிவிப்புகளை அனுப்ப HolyArrs பயன்படுத்தும் அஞ்சல் சேவையகங்கள்.",
-	"settings.alerts.everyPlace": "ஒவ்வொரு இடத்துக்கும்"
+	"settings.alerts.everyPlace": "ஒவ்வொரு இடத்துக்கும்",
+	"settings.alerts.secPort": "{name} (போர்ட் {port})"
 }

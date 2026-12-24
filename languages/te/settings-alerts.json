@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "ఆన్ చేయి",
 	"settings.alerts.turnedOn": "{name} ఆన్‌లో ఉంది",
 	"settings.alerts.emailLead": "ఈమెయిల్ ద్వారా హెచ్చరికలు పంపడానికి HolyArrs వాడే మెయిల్ సర్వర్లు.",
-	"settings.alerts.everyPlace": "ప్రతి స్థలానికి"
+	"settings.alerts.everyPlace": "ప్రతి స్థలానికి",
+	"settings.alerts.secPort": "{name} (పోర్ట్ {port})"
 }

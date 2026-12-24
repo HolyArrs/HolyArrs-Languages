@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "চালু করুন",
 	"settings.alerts.turnedOn": "{name} চালু আছে",
 	"settings.alerts.emailLead": "যে মেইল সার্ভার দিয়ে HolyArrs ইমেইলে অ্যালার্ট পাঠায়।",
-	"settings.alerts.everyPlace": "প্রতিটি জায়গার জন্য"
+	"settings.alerts.everyPlace": "প্রতিটি জায়গার জন্য",
+	"settings.alerts.secPort": "{name} (পোর্ট {port})"
 }

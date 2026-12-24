@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "כבר יש קובץ טריילר",
 	"mediafiles.trailer.none": "לא נמצא טריילר לכותר הזה",
 	"mediafiles.trailer.failed": "ההורדה נכשלה. אפשר לנסות שוב מאוחר יותר.",
-	"mediafiles.trailer.couldNot": "לא ניתן להתחיל את ההורדה"
+	"mediafiles.trailer.couldNot": "לא ניתן להתחיל את ההורדה",
+	"mediafiles.match.title": "שינוי התאמה",
+	"mediafiles.match.search": "השם או המזהה של הנכון",
+	"mediafiles.match.note.movie": "בחרו את הסרט הנכון. הקבצים, העותקים והבחירות נשארים, ואף קובץ לא זז.",
+	"mediafiles.match.note.show": "בחרו את הסדרה הנכונה. הבחירות נשארות, אף קובץ לא זז, וכל קובץ עובר לאותו מספר עונה ופרק.",
+	"mediafiles.match.note.artist": "בחרו את האמן הנכון. הבחירות נשארות, אף קובץ לא זז, והקבצים משובצים באלבומים של האמן החדש.",
+	"mediafiles.match.now": "מותאם כעת",
+	"mediafiles.match.useName": "להשתמש ב-{name}",
+	"mediafiles.match.failed": "לא ניתן לשנות את ההתאמה",
+	"mediafiles.match.done": "הותאם כעת ל-{name}",
+	"mediafiles.match.doneBody.movie": "\"שינוי שמות קבצים\" נותן לקבצים שלו את השם החדש",
+	"mediafiles.match.doneBody.show": "קבצים בלי פרק מתאים מופיעים בלשונית הספרייה",
+	"mediafiles.match.doneBody.artist": "הקבצים שלו משובצים כעת באלבומים החדשים"
 }

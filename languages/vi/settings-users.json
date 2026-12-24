@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Luôn nhận cả hai bản",
 	"settings.users.bothCopiesHint": "Mỗi yêu cầu thêm cả bản tiêu chuẩn và bản 4K, không cần họ chọn.",
 	"settings.users.libraryAccess": "Quyền xem thư viện",
-	"settings.users.libraryAccessHint": "Khi tắt, người này không bao giờ thấy mục đó.",
+	"settings.users.libraryAccessHint": "Khi tắt, người này không bao giờ thấy mục đó, kể cả trong Khám phá, và không thể yêu cầu.",
 	"settings.users.accessMovies": "Phim",
 	"settings.users.accessShows": "Chương trình TV",
 	"settings.users.accessMusic": "Âm nhạc",

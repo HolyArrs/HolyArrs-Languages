@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "HolyArrs'ın bu klasörde bildiği dosyaların çoğu bir anda yok oldu. Bir sürücü veya paylaşım bağlı değilse önce onu bağlayın.",
 	"library.disk.checked": "Karşılaştırılan dosyalar: {n}",
 	"library.disk.unread": "Bakılamayan dosyalar: {n}",
-	"library.disk.ok": "HolyArrs'ın bildiği her şey diskte.",
+	"library.disk.ok": "Burada düzeltilecek bir şey yok.",
 	"library.disk.gone": "Diskte yok: {n}",
 	"library.disk.back": "Yeniden diskte: {n}",
 	"library.disk.titles": "Diskte dosyası olmayan başlıklar: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "{n} başlıkta sezon klasörleri değiştirildi",
 	"library.report.seasonFolders.partOne": "{total} başlıktan {ok} tanesinde sezon klasörleri değiştirildi",
 	"library.report.seasonFolders.partMany": "{total} başlıktan {ok} tanesinde sezon klasörleri değiştirildi",
-	"library.missingSubs.typeMore": "İlk {n} gösteriliyor. Gerisini bulmak için yaz."
+	"library.missingSubs.typeMore": "İlk {n} gösteriliyor. Gerisini bulmak için yaz.",
+	"library.disk.still": "Daha önce eksik işaretlenen: {n}",
+	"library.disk.stillLeft": "Hâlâ eksik ve aranmayan: {n}. Onlar için Güncel tut kapalı ya da kopya korumalı veya meşgul.",
+	"library.disk.lookAgain": "Onları yeniden ara",
+	"library.disk.confirmLookAgain": "Listelenen dosyalar ({n}) yeniden aransın mı? HolyArrs bulduğunda yeni kopyalar indirir. Bir sürücü veya paylaşım bağlı değilse önce onu bağla.",
+	"library.disk.lookingAgain": "Yeniden aranan: {n}"
 }

@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "May trailer file na roon",
 	"mediafiles.trailer.none": "Walang nahanap na trailer para sa title na ito",
 	"mediafiles.trailer.failed": "Hindi ma-download. Subukan ulit mamaya.",
-	"mediafiles.trailer.couldNot": "Hindi masimulan ang download"
+	"mediafiles.trailer.couldNot": "Hindi masimulan ang download",
+	"mediafiles.match.title": "Palitan ang match",
+	"mediafiles.match.search": "Pangalan o id ng tama",
+	"mediafiles.match.note.movie": "Piliin ang tamang pelikula. Mananatili ang mga file, kopya at pinili mo, at walang file na lilipat.",
+	"mediafiles.match.note.show": "Piliin ang tamang show. Mananatili ang mga pinili mo, walang file na lilipat, at mapupunta ang bawat file sa parehong numero ng season at episode.",
+	"mediafiles.match.note.artist": "Piliin ang tamang artist. Mananatili ang mga pinili mo, walang file na lilipat, at ilalagay ang mga file sa mga album ng bagong artist.",
+	"mediafiles.match.now": "Naka-match ngayon",
+	"mediafiles.match.useName": "Gamitin ang {name}",
+	"mediafiles.match.failed": "Hindi napalitan ang match",
+	"mediafiles.match.done": "Naka-match na ngayon sa {name}",
+	"mediafiles.match.doneBody.movie": "Ibinibigay ng Palitan ang pangalan ng mga file ang bagong pangalan sa mga file nito",
+	"mediafiles.match.doneBody.show": "Nakalista sa tab na Library ang mga file na walang tumutugmang episode",
+	"mediafiles.match.doneBody.artist": "Inilalagay na ang mga file nito sa mga bagong album"
 }

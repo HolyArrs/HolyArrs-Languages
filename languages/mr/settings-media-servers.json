@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "फक्त फाइल्स काढल्या गेल्यावर",
 	"settings.mediaServers.pathFrom": "HolyArrs पाथ",
 	"settings.mediaServers.pathTo": "सर्व्हरवरील तेच फोल्डर",
-	"settings.mediaServers.pathHint": "सर्व्हरला तुमच्या फाइल्स दुसऱ्या पाथखाली दिसत असतील तरच",
+	"settings.mediaServers.pathHint": "सर्व्हरला तुमच्या फाइल्स दुसऱ्या पाथखाली दिसत असतील तरच. अनेक फोल्डर जुळल्यास सर्वात नेमके फोल्डर निवडले जाते.",
 	"settings.mediaServers.webUrl": "ब्राउझरसाठी पत्ता",
 	"settings.mediaServers.webUrlHint": "लोक त्यांच्या फोन किंवा संगणकावर सर्व्हर कुठे उघडतात. त्याच्याकडे असलेल्या शीर्षक पानांवर Open in बटण जोडते. वरचा पत्ता वापरण्यासाठी रिकामे सोडा, जोपर्यंत फक्त HolyArrs तिथे पोहोचू शकत नाही (जसे http://jellyfin:8096).",
 	"settings.mediaServers.local": "स्थानिक नेटवर्कपर्यंत पोहोचा",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "{total} पैकी {done} प्ले वाचले",
 	"settings.mediaServers.playback.tautulli.done": "इंपोर्ट पूर्ण झाले. जोडलेले प्ले: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "थांबवा",
-	"settings.mediaServers.playback.tautulli.stopped": "इंपोर्ट थांबवले. जोडलेले प्ले: {added}. पुढे चालू ठेवण्यासाठी पुन्हा चालवा."
+	"settings.mediaServers.playback.tautulli.stopped": "इंपोर्ट थांबवले. जोडलेले प्ले: {added}. पुढे चालू ठेवण्यासाठी पुन्हा चालवा.",
+	"settings.mediaServers.pathPair": "पाथ जोडी {n}",
+	"settings.mediaServers.removePath": "पाथ जोडी {n} काढा"
 }

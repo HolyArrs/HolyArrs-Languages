@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Í safninu",
 	"home.requestAdding": "Bæti því við núna",
 	"home.requestLooking": "Leita að útgáfu",
-	"home.requestMore": "+{n} í viðbót"
+	"home.requestMore": "+{n} í viðbót",
+	"home.newTitlesTwoWeeks": "nýir titlar á tveimur vikum",
+	"home.newTitles": "nýir titlar",
+	"home.workingLow": "virka",
+	"home.ofTotal": "af {n}",
+	"home.nFailing": "{n} með bilun",
+	"home.failing": "Með bilun",
+	"home.failingLow": "með bilun",
+	"home.warnings": "Viðvaranir",
+	"home.warnShort": "Viðvörun",
+	"home.notices": "Tilkynningar",
+	"home.moreWaiting": "{n} í viðbót bíða",
+	"home.sizeOnDisk": "{size} á diski",
+	"home.carousel": "hringekja",
+	"home.grabbedToday": "{n} sótt í dag",
+	"home.importedLow": "flutt inn",
+	"home.failedLow": "mistókst",
+	"home.nIndexer": "{n} indexer"
 }

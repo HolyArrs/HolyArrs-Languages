@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "بیشتر فایل‌هایی که HolyArrs در این پوشه می‌شناسد یکباره ناپدید شده‌اند. اگر درایو یا پوشه اشتراکی متصل نیست، اول آن را متصل کنید.",
 	"library.disk.checked": "فایل‌های مقایسه‌شده: {n}",
 	"library.disk.unread": "فایل‌هایی که بررسی نشدند: {n}",
-	"library.disk.ok": "هر آنچه HolyArrs می‌شناسد روی دیسک هست.",
+	"library.disk.ok": "اینجا چیزی برای درست کردن نیست.",
 	"library.disk.gone": "روی دیسک نیست: {n}",
 	"library.disk.back": "دوباره روی دیسک: {n}",
 	"library.disk.titles": "عنوان‌های بدون فایل روی دیسک: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "پوشه‌های فصل {n} عنوان تغییر کرد",
 	"library.report.seasonFolders.partOne": "پوشه‌های فصل {ok} از {total} عنوان تغییر کرد",
 	"library.report.seasonFolders.partMany": "پوشه‌های فصل {ok} از {total} عنوان تغییر کرد",
-	"library.missingSubs.typeMore": "{n} مورد اول نشان داده می‌شود. برای پیدا کردن بقیه تایپ کن."
+	"library.missingSubs.typeMore": "{n} مورد اول نشان داده می‌شود. برای پیدا کردن بقیه تایپ کن.",
+	"library.disk.still": "قبلاً کم‌شده علامت خورده: {n}",
+	"library.disk.stillLeft": "هنوز کم‌شده و دنبالشان گشته نمی‌شود: {n}. «به‌روز نگه داشتن» برایشان خاموش است، یا کپی محافظت‌شده یا مشغول است.",
+	"library.disk.lookAgain": "دوباره دنبالشان بگرد",
+	"library.disk.confirmLookAgain": "دوباره دنبال فایل‌های فهرست‌شده بگردم ({n})؟ HolyArrs وقتی پیدایشان کند کپی‌های تازه دانلود می‌کند. اگر درایو یا پوشه اشتراکی mount نشده، اول آن را mount کن.",
+	"library.disk.lookingAgain": "جستجوی دوباره برای: {n}"
 }

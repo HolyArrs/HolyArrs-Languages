@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Madhësia e vlerësuar pas shpaketimit si përqindje e arkivit",
 	"settings.downloaders.spaceFrom": "Dosja e shkarkimeve",
 	"settings.downloaders.spaceTo": "Dosja e shpaketimit",
-	"settings.downloaders.copy": "Lër vend për një kopje shtesë në diskun e shpaketimit gjatë importimit."
+	"settings.downloaders.copy": "Lër vend për një kopje shtesë në diskun e shpaketimit kur nuk dihet ndonjë kopjim në diskun e Bibliotekës.",
+	"settings.downloaders.builtInHead": "HolyArrs i integruar"
 }

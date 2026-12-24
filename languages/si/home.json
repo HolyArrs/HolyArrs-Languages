@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "පුස්තකාලයේ ඇත",
 	"home.requestAdding": "දැන් එක් කරමින්",
 	"home.requestLooking": "නිකුතුවක් සොයමින්",
-	"home.requestMore": "තවත් +{n}"
+	"home.requestMore": "තවත් +{n}",
+	"home.newTitlesTwoWeeks": "සති දෙකක නව මාතෘකා",
+	"home.newTitles": "නව මාතෘකා",
+	"home.workingLow": "ක්‍රියා කරයි",
+	"home.ofTotal": "{n} න්",
+	"home.nFailing": "{n}ක් අසාර්ථකයි",
+	"home.failing": "අසාර්ථක වන",
+	"home.failingLow": "අසාර්ථක වේ",
+	"home.warnings": "අනතුරු ඇඟවීම්",
+	"home.warnShort": "අනතුරු",
+	"home.notices": "දැනුම්දීම්",
+	"home.moreWaiting": "තවත් {n}ක් රැඳී සිටී",
+	"home.sizeOnDisk": "තැටියේ {size}",
+	"home.carousel": "carousel",
+	"home.grabbedToday": "අද {n}ක් ගත්තා",
+	"home.importedLow": "ආයාත කළා",
+	"home.failedLow": "අසාර්ථකයි",
+	"home.nIndexer": "ඉන්ඩෙක්සර් {n}"
 }

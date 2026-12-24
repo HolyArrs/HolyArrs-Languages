@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "HolyArrs энэ хавтсанд мэддэг файлуудын ихэнх нь нэг дор алга болжээ. Диск эсвэл хуваалцсан хавтас холбогдоогүй бол эхлээд холбоно уу.",
 	"library.disk.checked": "Харьцуулсан файл: {n}",
 	"library.disk.unread": "Харж чадаагүй файл: {n}",
-	"library.disk.ok": "HolyArrs-ын мэддэг бүх зүйл дискэн дээр байна.",
+	"library.disk.ok": "Энд засах зүйл алга.",
 	"library.disk.gone": "Дискэн дээр байхгүй: {n}",
 	"library.disk.back": "Дахин дискэн дээр: {n}",
 	"library.disk.titles": "Дискэн дээр файлгүй гарчиг: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "{n} бүтээлд улирлын хавтас тохируулав",
 	"library.report.seasonFolders.partOne": "{total}-оос {ok} бүтээлд улирлын хавтас тохируулав",
 	"library.report.seasonFolders.partMany": "{total}-оос {ok} бүтээлд улирлын хавтас тохируулав",
-	"library.missingSubs.typeMore": "Эхний {n}-г харуулж байна. Бусдыг нь олохын тулд бичнэ үү."
+	"library.missingSubs.typeMore": "Эхний {n}-г харуулж байна. Бусдыг нь олохын тулд бичнэ үү.",
+	"library.disk.still": "Өмнө нь дутуу гэж тэмдэглэсэн: {n}",
+	"library.disk.stillLeft": "Дутуу хэвээр бөгөөд хайгаагүй: {n}. Тэдгээрт Шинэчилж байх унтраалттай, эсвэл хуулбар хамгаалагдсан буюу завгүй байна.",
+	"library.disk.lookAgain": "Тэдгээрийг дахин хайх",
+	"library.disk.confirmLookAgain": "Жагсаасан файлуудыг дахин хайх уу ({n})? HolyArrs олмогцоо шинэ хуулбар татна. Диск эсвэл хуваалцсан хавтас mount хийгдээгүй бол эхлээд mount хийнэ үү.",
+	"library.disk.lookingAgain": "Дахин хайж байна: {n}"
 }

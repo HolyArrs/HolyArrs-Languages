@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Mag-request ng mga TV show mula sa watchlist ko",
 	"accounts.wetrakr.onSite": "Buksan ang WeTrakr",
 	"accounts.wetrakr.reading": "Binabasa ang WeTrakr watchlist",
-	"accounts.sso.callbackHttp": "Hindi gagana ang pag-sign in sa http:// callback. Buksan ang HolyArrs sa https:// address nito (halimbawa sa likod ng reverse proxy), saka kopyahin muli ang callback."
+	"accounts.sso.callbackHttp": "Hindi gagana ang pag-sign in sa http:// callback. Buksan ang HolyArrs sa https:// address nito (halimbawa sa likod ng reverse proxy), saka kopyahin muli ang callback.",
+	"accounts.theme.hub.resetDone": "Bumalik sa orihinal ang {name}",
+	"accounts.theme.hub.listFailed": "Hindi nabasa ang listahan ng theme"
 }

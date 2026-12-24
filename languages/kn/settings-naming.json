@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby ಮತ್ತು Kodi (NFO)",
 	"settings.naming.idFilesBoth": "ಎರಡೂ",
-	"settings.naming.deletedTracks": "ಅಳಿಸಿದ ಟ್ರ್ಯಾಕ್‌ಗಳು"
+	"settings.naming.deletedTracks": "ಅಳಿಸಿದ ಟ್ರ್ಯಾಕ್‌ಗಳು",
+	"settings.naming.deletedEarlier": "ಈಗಾಗಲೇ ಕಾಣೆ ಎಂದು ಗುರುತಿಸಿದ ಫೈಲ್‌ಗಳು ಹಾಗೆಯೇ ಇರುತ್ತವೆ. ಅವನ್ನೂ ಹುಡುಕಲು ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ಫೈಲ್‌ಗಳನ್ನು ಡಿಸ್ಕ್‌ನೊಂದಿಗೆ ಹೋಲಿಸಿ ಬಳಸಿ. ನವೀಕೃತವಾಗಿಡಿ ಆನ್ ಇರುವವುಗಳನ್ನು ಅದು ಪಟ್ಟಿ ಮಾಡುತ್ತದೆ.",
+	"settings.naming.deletedEarlierLink": "ಲೈಬ್ರರಿ ಫೋಲ್ಡರ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ"
 }

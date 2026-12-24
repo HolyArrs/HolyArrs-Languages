@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "സൈൻ-ഇൻ പരാജയപ്പെട്ടു",
 	"downloads.hp.signedIn": "സൈൻ ഇൻ ചെയ്തു",
 	"downloads.hp.signedOut": "സൈൻ ഔട്ട് ചെയ്തു",
-	"downloads.hp.siloPaths": "Silo-യ്ക്ക് ഈ ഫോൾഡർ കാണാനാകുന്നുണ്ടോ എന്ന് പരിശോധിക്കുക. പാത്തുകൾ വ്യത്യസ്തമാണെങ്കിൽ, ക്രമീകരണങ്ങൾ > മീഡിയ സെർവറുകൾ എന്നതിൽ പാത്ത് മാപ്പിംഗ് പരിശോധിക്കുക.",
+	"downloads.hp.siloPaths": "Silo-യ്ക്ക് ഈ ഫോൾഡർ കാണാനാകുന്നുണ്ടോ എന്ന് പരിശോധിക്കുക. അവിടെ അതിന്റെ പാത്ത് വ്യത്യസ്തമാണെങ്കിൽ, ക്രമീകരണങ്ങൾ > മീഡിയ സെർവറുകൾ എന്നതിൽ ഒരു പാത്ത് ജോഡി ചേർക്കുക.",
 	"downloads.hp.todayAt": "ഇന്ന്, {time}",
 	"downloads.hp.when": "എപ്പോൾ",
 	"downloads.hp.why": "എന്തുകൊണ്ട്",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "ഈ കൈമാറ്റം നിർത്താനോ തുടരാനോ HolyArrs-ന് കഴിഞ്ഞില്ല. ഡൗൺലോഡർ പരിശോധിക്കുക.",
 	"downloads.space.behind": "{name}-നായി കാത്തിരിക്കുന്നു.",
 	"downloads.space.short": "{size} കൂടി വേണം.",
-	"downloads.filePoints.language": "തിരഞ്ഞെടുക്കൽ നിയമങ്ങൾ ആവശ്യപ്പെടുന്ന ഭാഷയില്ല"
+	"downloads.filePoints.language": "തിരഞ്ഞെടുക്കൽ നിയമങ്ങൾ ആവശ്യപ്പെടുന്ന ഭാഷയില്ല",
+	"downloads.cm.showMore": "കൂടുതൽ കാണിക്കുക ({total}-ൽ {shown})",
+	"downloads.hl.matchChanged": "ഇപ്പോൾ {to} ആയി പൊരുത്തപ്പെടുത്തി, മുമ്പ് {from} ആയിരുന്നു",
+	"downloads.hl.addedYou": "നിങ്ങൾ ലൈബ്രറിയിൽ ചേർത്തു",
+	"downloads.hl.addedAskYou": "നിങ്ങളുടെ അഭ്യർത്ഥനയെ തുടർന്ന് ചേർത്തു",
+	"downloads.hpage.view": "ചരിത്ര കാഴ്ച",
+	"downloads.hpage.groups": "നിങ്ങൾ ഫോളോ ചെയ്യുന്ന ഗ്രൂപ്പുകളിൽ നിന്ന്"
 }

@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "መጨረሻ የተፈተሸው {when}",
 	"health.sx.updating": "በማዘመን ላይ",
 	"health.sx.copy": "ቅዳ",
-	"health.sx.noticeSub": "ሲወጣ ማሳወቂያ ያሳያል"
+	"health.sx.noticeSub": "ሲወጣ ማሳወቂያ ያሳያል",
+	"health.ip.notReported": "እስካሁን አልተዘገበም",
+	"health.ip.sameWord": "ተመሳሳይ",
+	"health.ip.differentWord": "የተለየ",
+	"health.ip.vpnOn": "ውርዶች ከHolyArrs በተለየ አድራሻ ያልፋሉ። VPNዎ የበራ ይመስላል።",
+	"health.ip.showsOnce": "አውራጁ ትራከሮችን ወይም አቻዎችን ሲያገኝ ይታያል።"
 }

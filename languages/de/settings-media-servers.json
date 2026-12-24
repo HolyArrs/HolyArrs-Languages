@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "Nur wenn Dateien entfernt wurden",
 	"settings.mediaServers.pathFrom": "HolyArrs-Pfad",
 	"settings.mediaServers.pathTo": "Derselbe Ordner auf dem Server",
-	"settings.mediaServers.pathHint": "Nur wenn der Server deine Dateien unter einem anderen Pfad sieht",
+	"settings.mediaServers.pathHint": "Nur wenn der Server deine Dateien unter einem anderen Pfad sieht. Passen mehrere Ordner, gewinnt der genaueste.",
 	"settings.mediaServers.webUrl": "Adresse für Browser",
 	"settings.mediaServers.webUrlHint": "Unter dieser Adresse öffnen alle den Server auf Handy oder Computer. Titelseiten, die der Server hat, bekommen einen Öffnen-Knopf. Leer lassen, um die Adresse oben zu nutzen, außer nur HolyArrs erreicht sie (wie http://jellyfin:8096).",
 	"settings.mediaServers.local": "Lokales Netzwerk erreichen",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "{done} von {total} Wiedergaben gelesen",
 	"settings.mediaServers.playback.tautulli.done": "Import abgeschlossen. Hinzugefügte Wiedergaben: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "Stoppen",
-	"settings.mediaServers.playback.tautulli.stopped": "Import gestoppt. Hinzugefügte Wiedergaben: {added}. Starte ihn erneut, um fortzufahren."
+	"settings.mediaServers.playback.tautulli.stopped": "Import gestoppt. Hinzugefügte Wiedergaben: {added}. Starte ihn erneut, um fortzufahren.",
+	"settings.mediaServers.pathPair": "Pfadpaar {n}",
+	"settings.mediaServers.removePath": "Pfadpaar {n} entfernen"
 }

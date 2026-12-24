@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "预告片文件已存在",
 	"mediafiles.trailer.none": "未找到此条目的预告片",
 	"mediafiles.trailer.failed": "无法下载。请稍后再试。",
-	"mediafiles.trailer.couldNot": "无法开始下载"
+	"mediafiles.trailer.couldNot": "无法开始下载",
+	"mediafiles.match.title": "更改匹配",
+	"mediafiles.match.search": "正确作品的名称或 ID",
+	"mediafiles.match.note.movie": "选择正确的电影。你的文件、副本和选择都会保留，不会移动任何文件。",
+	"mediafiles.match.note.show": "选择正确的剧集。你的选择会保留，不会移动任何文件，每个文件仍对应相同的季号和集号。",
+	"mediafiles.match.note.artist": "选择正确的艺人。你的选择会保留，不会移动任何文件，这些文件会归到新艺人的专辑上。",
+	"mediafiles.match.now": "当前匹配",
+	"mediafiles.match.useName": "使用 {name}",
+	"mediafiles.match.failed": "无法更改匹配",
+	"mediafiles.match.done": "现在匹配到 {name}",
+	"mediafiles.match.doneBody.movie": "使用“重命名文件”可让它的文件换成新名称",
+	"mediafiles.match.doneBody.show": "没有对应单集的文件会列在“媒体库”标签页中",
+	"mediafiles.match.doneBody.artist": "正在把它的文件归到新专辑上"
 }

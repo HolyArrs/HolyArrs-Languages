@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Spor, en Udgivelse af et album må mangle",
 	"settings.search.toleranceHint": "0 kræver hvert spor; -1 springer tjekket over",
 	"settings.search.nameShowsAudio": "Spring udgivelser over, der ikke nævner lydsproget",
-	"settings.search.nameShowsAudioHint": "Når en Version eller dens Kvalitetsregler kræver et lydsprog, springes udgivelser, der kun hedder MULTI eller DUAL, eller som ikke har noget sprog, over før download. Regler, hvor originalsproget er fint, tager dem stadig. Fra: navne, der viser sproget, kommer stadig først, og filen afgør det ved import."
+	"settings.search.nameShowsAudioHint": "Når en Version eller dens Kvalitetsregler kræver et lydsprog, springes udgivelser, der kun hedder MULTI eller DUAL, eller som ikke har noget sprog, over før download. Regler, hvor originalsproget er fint, tager dem stadig. Fra: navne, der viser sproget, kommer stadig først, og filen afgør det ved import.",
+	"settings.search.groups": "Fulgte udgivergrupper",
+	"settings.search.groupsHint": "Følg en udgivergruppe efter navn. Dens nye udgivelser vises i Historik under {tab}."
 }

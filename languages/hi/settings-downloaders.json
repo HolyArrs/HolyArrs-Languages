@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "आर्काइव के प्रतिशत के रूप में अनुमानित अनपैक आकार",
 	"settings.downloaders.spaceFrom": "डाउनलोड फ़ोल्डर",
 	"settings.downloaders.spaceTo": "अनपैक फ़ोल्डर",
-	"settings.downloaders.copy": "इंपोर्ट के दौरान अनपैक ड्राइव पर एक अतिरिक्त कॉपी के लिए जगह रखें।"
+	"settings.downloaders.copy": "जब लाइब्रेरी ड्राइव पर कोई कॉपी पता न हो, तो अनपैक ड्राइव पर एक अतिरिक्त कॉपी की जगह रखें।",
+	"settings.downloaders.builtInHead": "HolyArrs बिल्ट-इन"
 }

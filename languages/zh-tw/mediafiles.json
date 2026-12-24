@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "已有預告片檔案",
 	"mediafiles.trailer.none": "找不到此項目的預告片",
 	"mediafiles.trailer.failed": "無法下載。請稍後再試。",
-	"mediafiles.trailer.couldNot": "無法開始下載"
+	"mediafiles.trailer.couldNot": "無法開始下載",
+	"mediafiles.match.title": "更改比對",
+	"mediafiles.match.search": "正確作品的名稱或 ID",
+	"mediafiles.match.note.movie": "選擇正確的電影。你的檔案、複本和選擇都會保留，不會移動任何檔案。",
+	"mediafiles.match.note.show": "選擇正確的影集。你的選擇會保留，不會移動任何檔案，每個檔案仍對應相同的季數和集數。",
+	"mediafiles.match.note.artist": "選擇正確的藝人。你的選擇會保留，不會移動任何檔案，這些檔案會歸到新藝人的專輯上。",
+	"mediafiles.match.now": "目前比對",
+	"mediafiles.match.useName": "使用 {name}",
+	"mediafiles.match.failed": "無法更改比對",
+	"mediafiles.match.done": "現在比對到 {name}",
+	"mediafiles.match.doneBody.movie": "使用「重新命名檔案」可讓它的檔案換成新名稱",
+	"mediafiles.match.doneBody.show": "沒有對應單集的檔案會列在「媒體庫」分頁中",
+	"mediafiles.match.doneBody.artist": "正在把它的檔案歸到新專輯上"
 }

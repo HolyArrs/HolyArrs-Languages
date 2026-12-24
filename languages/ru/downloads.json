@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Вход не удался",
 	"downloads.hp.signedIn": "Вход выполнен",
 	"downloads.hp.signedOut": "Выход выполнен",
-	"downloads.hp.siloPaths": "Проверьте, видит ли Silo эту папку. Если пути различаются, проверьте сопоставление путей в разделе Настройки > Медиасерверы.",
+	"downloads.hp.siloPaths": "Проверьте, видит ли Silo эту папку. Если путь там другой, добавьте пару путей в «Настройки > Медиасерверы».",
 	"downloads.hp.todayAt": "Сегодня, {time}",
 	"downloads.hp.when": "Когда",
 	"downloads.hp.why": "Почему",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs не смог приостановить или возобновить эту передачу. Проверьте загрузчик.",
 	"downloads.space.behind": "Ожидание: {name}.",
 	"downloads.space.short": "Нужно ещё {size}.",
-	"downloads.filePoints.language": "Не на языке, который нужен по правилам отбора"
+	"downloads.filePoints.language": "Не на языке, который нужен по правилам отбора",
+	"downloads.cm.showMore": "Показать ещё ({shown} из {total})",
+	"downloads.hl.matchChanged": "Теперь сопоставлено с {to}, раньше было {from}",
+	"downloads.hl.addedYou": "Добавлено в Медиатеку вами",
+	"downloads.hl.addedAskYou": "Добавлено по вашему запросу",
+	"downloads.hpage.view": "Вид истории",
+	"downloads.hpage.groups": "От групп, за которыми вы следите"
 }

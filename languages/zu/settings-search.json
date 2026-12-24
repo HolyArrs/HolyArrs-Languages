@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Amathrekhi Okukhishiwe kwe-albhamu okungase kungabi nawo",
 	"settings.search.toleranceHint": "0 idinga wonke amathrekhi; -1 yeqa ukuhlola",
 	"settings.search.nameShowsAudio": "Yeqa okukhishiwe okungaqondisi ulimi lomsindo",
-	"settings.search.nameShowsAudioHint": "Uma inguqulo noma iMithetho yayo yekhwalithi idinga ulimi lomsindo, okukhishiwe okuqanjwe kuphela ngokuthi MULTI noma DUAL, noma okungenalo ulimi, kuyeqiwa ngaphambi kokulanda. Imithetho evumela ulimi lokuqala isakuthatha. Kuvaliwe: amagama abonisa ulimi asafika kuqala, futhi ifayela linquma lapho kungeniswa."
+	"settings.search.nameShowsAudioHint": "Uma inguqulo noma iMithetho yayo yekhwalithi idinga ulimi lomsindo, okukhishiwe okuqanjwe kuphela ngokuthi MULTI noma DUAL, noma okungenalo ulimi, kuyeqiwa ngaphambi kokulanda. Imithetho evumela ulimi lokuqala isakuthatha. Kuvaliwe: amagama abonisa ulimi asafika kuqala, futhi ifayela linquma lapho kungeniswa.",
+	"settings.search.groups": "Amaqembu e-release alandelwayo",
+	"settings.search.groupsHint": "Landela iqembu le-release ngegama. Okukhishwe kwalo okusha kuvela kuMlando, ngaphansi kwe-{tab}."
 }

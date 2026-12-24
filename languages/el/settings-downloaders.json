@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Εκτιμώμενο μέγεθος μετά την αποσυμπίεση ως ποσοστό του αρχείου",
 	"settings.downloaders.spaceFrom": "Φάκελος λήψεων",
 	"settings.downloaders.spaceTo": "Φάκελος αποσυμπίεσης",
-	"settings.downloaders.copy": "Να υπάρχει χώρος για ένα επιπλέον αντίγραφο στον δίσκο αποσυμπίεσης κατά την εισαγωγή."
+	"settings.downloaders.copy": "Να υπάρχει χώρος για ένα επιπλέον αντίγραφο στον δίσκο αποσυμπίεσης όταν δεν είναι γνωστή αντιγραφή στον δίσκο της βιβλιοθήκης.",
+	"settings.downloaders.builtInHead": "Ενσωματωμένο HolyArrs"
 }

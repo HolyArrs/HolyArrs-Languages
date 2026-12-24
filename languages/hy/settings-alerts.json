@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "Միացնել",
 	"settings.alerts.turnedOn": "{name}-ը միացված է",
 	"settings.alerts.emailLead": "Փոստի սերվերները, որոնցով HolyArrs-ը ծանուցումներ է ուղարկում էլփոստով։",
-	"settings.alerts.everyPlace": "Յուրաքանչյուր վայրի համար"
+	"settings.alerts.everyPlace": "Յուրաքանչյուր վայրի համար",
+	"settings.alerts.secPort": "{name} (պորտ {port})"
 }

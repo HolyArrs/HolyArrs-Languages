@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Utoljára ellenőrizve: {when}",
 	"health.sx.updating": "Frissítés folyamatban",
 	"health.sx.copy": "Másolás",
-	"health.sx.noticeSub": "Értesítést mutat, ha új verzió érhető el"
+	"health.sx.noticeSub": "Értesítést mutat, ha új verzió érhető el",
+	"health.ip.notReported": "még nincs jelentve",
+	"health.ip.sameWord": "azonos",
+	"health.ip.differentWord": "eltérő",
+	"health.ip.vpnOn": "A letöltések más címen mennek, mint a HolyArrs. A VPN bekapcsoltnak tűnik.",
+	"health.ip.showsOnce": "Akkor jelenik meg, amikor a Letöltő eléri a trackereket vagy a peereket."
 }

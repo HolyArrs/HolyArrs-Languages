@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "শেষ চেক {when}",
 	"health.sx.updating": "আপডেট হচ্ছে",
 	"health.sx.copy": "কপি",
-	"health.sx.noticeSub": "নতুন সংস্করণ বেরোলে নোটিশ দেখায়"
+	"health.sx.noticeSub": "নতুন সংস্করণ বেরোলে নোটিশ দেখায়",
+	"health.ip.notReported": "এখনো জানা যায়নি",
+	"health.ip.sameWord": "একই",
+	"health.ip.differentWord": "আলাদা",
+	"health.ip.vpnOn": "ডাউনলোড HolyArrs থেকে ভিন্ন ঠিকানা দিয়ে যায়। আপনার VPN চালু আছে বলে মনে হচ্ছে।",
+	"health.ip.showsOnce": "ডাউনলোডার ট্র্যাকার বা পিয়ারে পৌঁছালে দেখা যাবে।"
 }

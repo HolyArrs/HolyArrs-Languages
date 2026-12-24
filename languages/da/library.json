@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "De fleste filer, HolyArrs kender i denne mappe, er væk på én gang. Hvis et drev eller en deling ikke er monteret, så montér den først.",
 	"library.disk.checked": "Filer sammenlignet: {n}",
 	"library.disk.unread": "Filer, der ikke kunne ses: {n}",
-	"library.disk.ok": "Alt, hvad HolyArrs kender, ligger på disken.",
+	"library.disk.ok": "Der er intet, der skal ordnes her.",
 	"library.disk.gone": "Ikke på disken: {n}",
 	"library.disk.back": "På disken igen: {n}",
 	"library.disk.titles": "Titler uden fil på disken: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Sæsonmapper ændret for {n} titler",
 	"library.report.seasonFolders.partOne": "Sæsonmapper ændret for {ok} af {total} titel",
 	"library.report.seasonFolders.partMany": "Sæsonmapper ændret for {ok} af {total} titler",
-	"library.missingSubs.typeMore": "Viser de første {n}. Skriv for at finde resten."
+	"library.missingSubs.typeMore": "Viser de første {n}. Skriv for at finde resten.",
+	"library.disk.still": "Tidligere markeret som manglende: {n}",
+	"library.disk.stillLeft": "Mangler stadig og søges ikke: {n}. Hold opdateret er slået fra for dem, eller kopien er beskyttet eller optaget.",
+	"library.disk.lookAgain": "Søg efter dem igen",
+	"library.disk.confirmLookAgain": "Søg efter de viste filer igen ({n})? HolyArrs downloader nye kopier, når den finder dem. Hvis et drev eller et share ikke er monteret, så montér det først.",
+	"library.disk.lookingAgain": "Søger igen efter: {n}"
 }

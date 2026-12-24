@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Sisselogimine ebaõnnestus",
 	"downloads.hp.signedIn": "Sisse logitud",
 	"downloads.hp.signedOut": "Välja logitud",
-	"downloads.hp.siloPaths": "Kontrolli, et Silo näeks seda kausta. Kui teed erinevad, kontrolli teede vastendust jaotises Seaded > Meediaserverid.",
+	"downloads.hp.siloPaths": "Kontrolli, et Silo näeks seda kausta. Kui tee on seal teistsugune, lisa teepaar jaotises Seaded > Meediaserverid.",
 	"downloads.hp.todayAt": "Täna, {time}",
 	"downloads.hp.when": "Millal",
 	"downloads.hp.why": "Miks",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs ei saanud seda ülekannet peatada ega jätkata. Kontrolli allalaadijat.",
 	"downloads.space.behind": "Ootab: {name}.",
 	"downloads.space.short": "Vaja on veel {size}.",
-	"downloads.filePoints.language": "Puudub valikureeglite soovitud keel"
+	"downloads.filePoints.language": "Puudub valikureeglite soovitud keel",
+	"downloads.cm.showMore": "Näita veel ({shown}/{total})",
+	"downloads.hl.matchChanged": "Nüüd seotud: {to}, varem {from}",
+	"downloads.hl.addedYou": "Sinu lisatud meediakogusse",
+	"downloads.hl.addedAskYou": "Lisatud pärast sinu taotlust",
+	"downloads.hpage.view": "Ajaloo vaade",
+	"downloads.hpage.groups": "Gruppidelt, mida jälgid"
 }

@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "In die Biblioteek",
 	"home.requestAdding": "Word nou bygevoeg",
 	"home.requestLooking": "Soek 'n Uitgawe",
-	"home.requestMore": "+{n} meer"
+	"home.requestMore": "+{n} meer",
+	"home.newTitlesTwoWeeks": "nuwe titels in twee weke",
+	"home.newTitles": "nuwe titels",
+	"home.workingLow": "werk",
+	"home.ofTotal": "van {n}",
+	"home.nFailing": "{n} faal",
+	"home.failing": "Faal",
+	"home.failingLow": "faal",
+	"home.warnings": "Waarskuwings",
+	"home.warnShort": "Let op",
+	"home.notices": "Kennisgewings",
+	"home.moreWaiting": "nog {n} wag",
+	"home.sizeOnDisk": "{size} op skyf",
+	"home.carousel": "karrousel",
+	"home.grabbedToday": "{n} vandag gevat",
+	"home.importedLow": "ingevoer",
+	"home.failedLow": "misluk",
+	"home.nIndexer": "{n} indekseerder"
 }

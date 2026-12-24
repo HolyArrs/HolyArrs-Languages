@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Viimeksi tarkistettu {when}",
 	"health.sx.updating": "Päivitetään",
 	"health.sx.copy": "Kopioi",
-	"health.sx.noticeSub": "Näyttää ilmoituksen, kun uusi on saatavilla"
+	"health.sx.noticeSub": "Näyttää ilmoituksen, kun uusi on saatavilla",
+	"health.ip.notReported": "ei vielä ilmoitettu",
+	"health.ip.sameWord": "sama",
+	"health.ip.differentWord": "eri",
+	"health.ip.vpnOn": "Lataukset kulkevat eri osoitteen kautta kuin HolyArrs. VPN näyttää olevan päällä.",
+	"health.ip.showsOnce": "Näkyy, kun lataaja tavoittaa seurantapalvelimet tai vertaiset."
 }

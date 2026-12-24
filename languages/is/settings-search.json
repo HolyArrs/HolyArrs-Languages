@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Lög sem plötuútgáfa má vanta",
 	"settings.search.toleranceHint": "0 krefst allra laga; -1 sleppir athuguninni",
 	"settings.search.nameShowsAudio": "Sleppa útgáfum sem nefna ekki hljóðmálið",
-	"settings.search.nameShowsAudioHint": "Þegar afbrigði eða gæðareglur þess krefjast hljóðmáls er útgáfum sem heita aðeins MULTI eða DUAL, eða hafa ekkert mál, sleppt fyrir niðurhal. Reglur þar sem upprunalega tungumálið er í lagi taka þær samt. Slökkt: nöfn sem sýna málið koma samt fyrst, og skráin ræður við innflutning."
+	"settings.search.nameShowsAudioHint": "Þegar afbrigði eða gæðareglur þess krefjast hljóðmáls er útgáfum sem heita aðeins MULTI eða DUAL, eða hafa ekkert mál, sleppt fyrir niðurhal. Reglur þar sem upprunalega tungumálið er í lagi taka þær samt. Slökkt: nöfn sem sýna málið koma samt fyrst, og skráin ræður við innflutning.",
+	"settings.search.groups": "Útgáfuhópar sem þú fylgir",
+	"settings.search.groupsHint": "Fylgdu útgáfuhópi eftir nafni. Nýjar útgáfur hans birtast í Ferli, undir {tab}."
 }

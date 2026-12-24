@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin وEmby وKodi (NFO)",
 	"settings.naming.idFilesBoth": "كلاهما",
-	"settings.naming.deletedTracks": "المسارات المحذوفة"
+	"settings.naming.deletedTracks": "المسارات المحذوفة",
+	"settings.naming.deletedEarlier": "الملفات المعلَّمة ناقصة من قبل تبقى كما هي. للبحث عنها أيضًا، استخدم مطابقة الملفات مع القرص على المجلد. تعرض ما كانت مواكبة الجديد مفعّلة له.",
+	"settings.naming.deletedEarlierLink": "افتح مجلدات المكتبة"
 }

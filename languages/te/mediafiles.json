@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "ట్రైలర్ ఫైల్ ఇప్పటికే ఉంది",
 	"mediafiles.trailer.none": "ఈ టైటిల్‌కు ట్రైలర్ దొరకలేదు",
 	"mediafiles.trailer.failed": "డౌన్‌లోడ్ చేయలేకపోయింది. తర్వాత మళ్లీ ప్రయత్నించండి.",
-	"mediafiles.trailer.couldNot": "డౌన్‌లోడ్ ప్రారంభించలేకపోయింది"
+	"mediafiles.trailer.couldNot": "డౌన్‌లోడ్ ప్రారంభించలేకపోయింది",
+	"mediafiles.match.title": "సరిపోలిక మార్చు",
+	"mediafiles.match.search": "సరైనదాని పేరు లేదా id",
+	"mediafiles.match.note.movie": "సరైన సినిమాను ఎంచుకోండి. మీ ఫైల్‌లు, కాపీలు, ఎంపికలు అలాగే ఉంటాయి, ఏ ఫైల్ కదలదు.",
+	"mediafiles.match.note.show": "సరైన షోను ఎంచుకోండి. మీ ఎంపికలు అలాగే ఉంటాయి, ఏ ఫైల్ కదలదు, ప్రతి ఫైల్ అదే సీజన్, ఎపిసోడ్ నంబర్‌కు వెళ్తుంది.",
+	"mediafiles.match.note.artist": "సరైన కళాకారుడిని ఎంచుకోండి. మీ ఎంపికలు అలాగే ఉంటాయి, ఏ ఫైల్ కదలదు, ఫైల్‌లు కొత్త కళాకారుడి ఆల్బమ్‌లలో ఉంచబడతాయి.",
+	"mediafiles.match.now": "ప్రస్తుత సరిపోలిక",
+	"mediafiles.match.useName": "{name} వాడు",
+	"mediafiles.match.failed": "సరిపోలికను మార్చలేకపోయాం",
+	"mediafiles.match.done": "ఇప్పుడు {name}కు సరిపోల్చబడింది",
+	"mediafiles.match.doneBody.movie": "ఫైల్‌ల పేరు మార్చు వాడితే దాని ఫైల్‌లకు కొత్త పేరు వస్తుంది",
+	"mediafiles.match.doneBody.show": "సరిపోలే ఎపిసోడ్ లేని ఫైల్‌లు లైబ్రరీ ట్యాబ్‌లో కనిపిస్తాయి",
+	"mediafiles.match.doneBody.artist": "దాని ఫైల్‌లు కొత్త ఆల్బమ్‌లలో ఉంచబడుతున్నాయి"
 }

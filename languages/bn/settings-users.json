@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "সবসময় দুটো কপিই পান",
 	"settings.users.bothCopiesHint": "প্রতিটি রিকোয়েস্টে স্ট্যান্ডার্ড আর 4K কপি দুটোই যোগ হয়, তাঁদের বাছতে হয় না।",
 	"settings.users.libraryAccess": "লাইব্রেরিতে প্রবেশ",
-	"settings.users.libraryAccessHint": "বন্ধ থাকলে এই ব্যক্তি এটি কখনও দেখেন না।",
+	"settings.users.libraryAccessHint": "বন্ধ থাকলে এই ব্যক্তি এটি কখনো দেখেন না, এক্সপ্লোরেও না, এবং এর রিকোয়েস্টও করতে পারেন না।",
 	"settings.users.accessMovies": "সিনেমা",
 	"settings.users.accessShows": "টিভি শো",
 	"settings.users.accessMusic": "সংগীত",

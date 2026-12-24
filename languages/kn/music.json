@@ -462,5 +462,7 @@
 	"music.linkNFiles": "{n} ಫೈಲ್‌ಗಳನ್ನು ಲಿಂಕ್ ಮಾಡಿ",
 	"music.linkedCount": "ಲಿಂಕ್ ಆಗಿದೆ",
 	"music.notMatchedCount": "ಹೊಂದಿಕೆಯಾಗಿಲ್ಲ",
-	"music.linkDone": "ಮುಗಿದಿದೆ"
+	"music.linkDone": "ಮುಗಿದಿದೆ",
+	"music.genreShown": "ತೋರಿಸಲಾಗಿದೆ",
+	"music.genreHidden": "ಮರೆಮಾಡಲಾಗಿದೆ"
 }

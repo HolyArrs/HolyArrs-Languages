@@ -462,5 +462,7 @@
 	"music.linkNFiles": "{n}টি ফাইল যুক্ত করুন",
 	"music.linkedCount": "যুক্ত",
 	"music.notMatchedCount": "মেলেনি",
-	"music.linkDone": "হয়ে গেছে"
+	"music.linkDone": "হয়ে গেছে",
+	"music.genreShown": "দেখানো",
+	"music.genreHidden": "লুকানো"
 }

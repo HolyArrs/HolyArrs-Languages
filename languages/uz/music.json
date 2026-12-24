@@ -462,5 +462,7 @@
 	"music.linkNFiles": "{n} ta faylni bog'lash",
 	"music.linkedCount": "bog'langan",
 	"music.notMatchedCount": "mos kelmagan",
-	"music.linkDone": "Tayyor"
+	"music.linkDone": "Tayyor",
+	"music.genreShown": "ko‘rsatilgan",
+	"music.genreHidden": "yashirilgan"
 }

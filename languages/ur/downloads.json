@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "سائن اِن ناکام",
 	"downloads.hp.signedIn": "سائن اِن ہوا",
 	"downloads.hp.signedOut": "سائن آؤٹ ہوا",
-	"downloads.hp.siloPaths": "چیک کریں کہ Silo یہ فولڈر دیکھ سکتا ہے۔ اگر پاتھ مختلف ہوں تو ترتیبات > میڈیا سرور میں پاتھ میپنگ چیک کریں۔",
+	"downloads.hp.siloPaths": "چیک کریں کہ Silo یہ فولڈر دیکھ سکتا ہے۔ اگر وہاں اس کا پاتھ مختلف ہے تو ترتیبات > میڈیا سرورز میں راستوں کا جوڑا شامل کریں۔",
 	"downloads.hp.todayAt": "آج، {time}",
 	"downloads.hp.when": "کب",
 	"downloads.hp.why": "کیوں",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs اس منتقلی کو روک یا دوبارہ شروع نہیں کر سکا۔ ڈاؤن لوڈر دیکھیں۔",
 	"downloads.space.behind": "{name} کا انتظار۔",
 	"downloads.space.short": "مزید {size} درکار ہے۔",
-	"downloads.filePoints.language": "انتخاب کے اصولوں میں مانگی گئی زبان موجود نہیں"
+	"downloads.filePoints.language": "انتخاب کے اصولوں میں مانگی گئی زبان موجود نہیں",
+	"downloads.cm.showMore": "مزید دکھائیں ({total} میں سے {shown})",
+	"downloads.hl.matchChanged": "اب {to} سے میچ ہے، پہلے {from} تھا",
+	"downloads.hl.addedYou": "آپ نے لائبریری میں شامل کیا",
+	"downloads.hl.addedAskYou": "آپ کی درخواست کے بعد شامل ہوا",
+	"downloads.hpage.view": "تاریخچہ کا منظر",
+	"downloads.hpage.groups": "آپ کے فالو کیے گروپس سے"
 }

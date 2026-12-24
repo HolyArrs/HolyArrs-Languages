@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Geschatte uitgepakte grootte als percentage van het archief",
 	"settings.downloaders.spaceFrom": "Downloadmap",
 	"settings.downloaders.spaceTo": "Uitpakmap",
-	"settings.downloaders.copy": "Ruimte vrijhouden voor een extra kopie op het uitpakstation tijdens het importeren."
+	"settings.downloaders.copy": "Ruimte vrijhouden voor een extra kopie op de uitpakschijf als geen kopie naar de bibliotheekschijf bekend is.",
+	"settings.downloaders.builtInHead": "HolyArrs Ingebouwd"
 }

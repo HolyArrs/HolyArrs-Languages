@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby болон Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Хоёулаа",
-	"settings.naming.deletedTracks": "Устгагдсан дууны мөр"
+	"settings.naming.deletedTracks": "Устгагдсан дууны мөр",
+	"settings.naming.deletedEarlier": "Өмнө нь дутуу гэж тэмдэглэсэн файлууд хэвээр үлдэнэ. Тэдгээрийг мөн хайхын тулд хавтас дээр Файлуудыг дисктэй тулгах-ыг ашиглана уу. Шинэчилж байх асаалттай нь жагсаагдана.",
+	"settings.naming.deletedEarlierLink": "Сангийн хавтаснуудыг нээх"
 }

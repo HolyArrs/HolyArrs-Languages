@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "Включить",
 	"settings.alerts.turnedOn": "{name} включено",
 	"settings.alerts.emailLead": "Почтовые серверы, через которые HolyArrs отправляет оповещения по почте.",
-	"settings.alerts.everyPlace": "Для каждого места"
+	"settings.alerts.everyPlace": "Для каждого места",
+	"settings.alerts.secPort": "{name} (порт {port})"
 }

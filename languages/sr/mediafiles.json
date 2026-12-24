@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Датотека трејлера већ постоји",
 	"mediafiles.trailer.none": "За овај наслов није пронађен трејлер",
 	"mediafiles.trailer.failed": "Преузимање није успело. Пробај касније.",
-	"mediafiles.trailer.couldNot": "Није могуће покренути преузимање"
+	"mediafiles.trailer.couldNot": "Није могуће покренути преузимање",
+	"mediafiles.match.title": "Промени подударање",
+	"mediafiles.match.search": "Назив или ID правог",
+	"mediafiles.match.note.movie": "Изабери прави филм. Твоје датотеке, копије и избори остају, и ниједна датотека се не помера.",
+	"mediafiles.match.note.show": "Изабери праву серију. Твоји избори остају, ниједна датотека се не помера, а свака иде на исти број сезоне и епизоде.",
+	"mediafiles.match.note.artist": "Изабери правог извођача. Твоји избори остају, ниједна датотека се не помера, а датотеке се распоређују по албумима новог извођача.",
+	"mediafiles.match.now": "Тренутно упарено",
+	"mediafiles.match.useName": "Изабери {name}",
+	"mediafiles.match.failed": "Подударање није промењено",
+	"mediafiles.match.done": "Сада је упарено са {name}",
+	"mediafiles.match.doneBody.movie": "„Преименуј датотеке“ даје његовим датотекама нови назив",
+	"mediafiles.match.doneBody.show": "Датотеке без одговарајуће епизоде наведене су на картици Библиотека",
+	"mediafiles.match.doneBody.artist": "Његове датотеке се распоређују на нове албуме"
 }

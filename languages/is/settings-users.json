@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Fá alltaf bæði eintökin",
 	"settings.users.bothCopiesHint": "Hver beiðni bætir við venjulegu og 4K eintaki án þess að viðkomandi velji.",
 	"settings.users.libraryAccess": "Aðgangur að safni",
-	"settings.users.libraryAccessHint": "Þegar slökkt er á þessu sér þessi manneskja það aldrei.",
+	"settings.users.libraryAccessHint": "Þegar slökkt er á þessu sér þessi manneskja það aldrei, ekki einu sinni í Kanna, og getur ekki beðið um það.",
 	"settings.users.accessMovies": "Kvikmyndir",
 	"settings.users.accessShows": "Þættir",
 	"settings.users.accessMusic": "Tónlist",

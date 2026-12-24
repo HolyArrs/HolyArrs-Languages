@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Terakhir diperiksa {when}",
 	"health.sx.updating": "Memperbarui",
 	"health.sx.copy": "Salin",
-	"health.sx.noticeSub": "Menampilkan pemberitahuan saat ada yang baru"
+	"health.sx.noticeSub": "Menampilkan pemberitahuan saat ada yang baru",
+	"health.ip.notReported": "belum dilaporkan",
+	"health.ip.sameWord": "sama",
+	"health.ip.differentWord": "berbeda",
+	"health.ip.vpnOn": "Unduhan lewat alamat yang berbeda dari HolyArrs. VPN Anda tampaknya aktif.",
+	"health.ip.showsOnce": "Muncul setelah Pengunduh menjangkau tracker atau peer."
 }

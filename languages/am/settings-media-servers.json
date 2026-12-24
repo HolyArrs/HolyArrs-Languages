@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "ፋይሎች ሲወገዱ ብቻ",
 	"settings.mediaServers.pathFrom": "የHolyArrs መንገድ",
 	"settings.mediaServers.pathTo": "በአገልጋዩ ላይ ያው አቃፊ",
-	"settings.mediaServers.pathHint": "አገልጋዩ ፋይሎችህን በሌላ መንገድ ካየ ብቻ",
+	"settings.mediaServers.pathHint": "አገልጋዩ ፋይሎችህን በሌላ መንገድ ካየ ብቻ። ብዙ አቃፊዎች ከተዛመዱ በጣም ዝርዝር የሆነው ያሸንፋል።",
 	"settings.mediaServers.webUrl": "ለአሳሾች አድራሻ",
 	"settings.mediaServers.webUrlHint": "ሰዎች አገልጋዩን በስልካቸው ወይም በኮምፒውተራቸው የሚከፍቱበት። ባሉት የርዕስ ገጾች ላይ የ«ክፈት በ» አዝራር ይጨምራል። ከላይ ያለውን አድራሻ ለመጠቀም ባዶ ተው፣ HolyArrs ብቻ ሊደርስበት ካልቻለ በስተቀር (እንደ http://jellyfin:8096)።",
 	"settings.mediaServers.local": "የአካባቢውን አውታረ መረብ ድረስ",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "ከ{total} ጨዋታዎች {done} ተነብበዋል",
 	"settings.mediaServers.playback.tautulli.done": "ማስገባቱ ተጠናቋል። የታከሉ ጨዋታዎች፦ {added}",
 	"settings.mediaServers.playback.tautulli.stop": "አቁም",
-	"settings.mediaServers.playback.tautulli.stopped": "ማስገባቱ ቆሟል። የታከሉ ጨዋታዎች፦ {added}። ለመቀጠል እንደገና ያስኪዱት።"
+	"settings.mediaServers.playback.tautulli.stopped": "ማስገባቱ ቆሟል። የታከሉ ጨዋታዎች፦ {added}። ለመቀጠል እንደገና ያስኪዱት።",
+	"settings.mediaServers.pathPair": "የመንገድ ጥንድ {n}",
+	"settings.mediaServers.removePath": "የመንገድ ጥንድ {n}ን አስወግድ"
 }

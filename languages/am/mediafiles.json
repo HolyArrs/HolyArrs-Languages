@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "የማስታወቂያ ቪዲዮ ፋይል አስቀድሞ አለ",
 	"mediafiles.trailer.none": "ለዚህ ርዕስ ምንም የማስታወቂያ ቪዲዮ አልተገኘም",
 	"mediafiles.trailer.failed": "ማውረድ አልተቻለም። ቆይተው እንደገና ይሞክሩ።",
-	"mediafiles.trailer.couldNot": "ማውረዱን መጀመር አልተቻለም"
+	"mediafiles.trailer.couldNot": "ማውረዱን መጀመር አልተቻለም",
+	"mediafiles.match.title": "ማዛመጃውን ቀይር",
+	"mediafiles.match.search": "የትክክለኛው ስም ወይም id",
+	"mediafiles.match.note.movie": "ትክክለኛውን ፊልም ይምረጡ። ፋይሎችዎ፣ ቅጂዎችዎ እና ምርጫዎችዎ ይቆያሉ፣ ምንም ፋይልም አይንቀሳቀስም።",
+	"mediafiles.match.note.show": "ትክክለኛውን ትዕይንት ይምረጡ። ምርጫዎችዎ ይቆያሉ፣ ምንም ፋይል አይንቀሳቀስም፣ እያንዳንዱ ፋይልም ወደ ተመሳሳዩ የምዕራፍ እና የክፍል ቁጥር ይሄዳል።",
+	"mediafiles.match.note.artist": "ትክክለኛውን አርቲስት ይምረጡ። ምርጫዎችዎ ይቆያሉ፣ ምንም ፋይል አይንቀሳቀስም፣ ፋይሎቹም በአዲሱ አርቲስት አልበሞች ላይ ይቀመጣሉ።",
+	"mediafiles.match.now": "አሁን የተዛመደው",
+	"mediafiles.match.useName": "{name}ን ተጠቀም",
+	"mediafiles.match.failed": "ማዛመጃውን መቀየር አልተቻለም",
+	"mediafiles.match.done": "አሁን ከ{name} ጋር ተዛምዷል",
+	"mediafiles.match.doneBody.movie": "«ፋይሎችን እንደገና ሰይም» ለፋይሎቹ አዲሱን ስም ይሰጣል",
+	"mediafiles.match.doneBody.show": "የሚዛመድ ክፍል የሌላቸው ፋይሎች በቤተ-መጻሕፍት ትር ውስጥ ተዘርዝረዋል",
+	"mediafiles.match.doneBody.artist": "ፋይሎቹ በአዲሶቹ አልበሞች ላይ እየተቀመጡ ነው"
 }

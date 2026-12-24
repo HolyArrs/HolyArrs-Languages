@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Веќе постои датотека со трејлер",
 	"mediafiles.trailer.none": "Не е пронајден трејлер за овој наслов",
 	"mediafiles.trailer.failed": "Не можеше да се преземе. Обидете се подоцна.",
-	"mediafiles.trailer.couldNot": "Преземањето не можеше да започне"
+	"mediafiles.trailer.couldNot": "Преземањето не можеше да започне",
+	"mediafiles.match.title": "Промени совпаѓање",
+	"mediafiles.match.search": "Име или ID на вистинскиот",
+	"mediafiles.match.note.movie": "Изберете го вистинскиот филм. Вашите датотеки, копии и избори остануваат и ниедна датотека не се преместува.",
+	"mediafiles.match.note.show": "Изберете ја вистинската серија. Вашите избори остануваат, ниедна датотека не се преместува и секоја оди на истиот број на сезона и епизода.",
+	"mediafiles.match.note.artist": "Изберете го вистинскиот изведувач. Вашите избори остануваат, ниедна датотека не се преместува, а датотеките се распоредуваат по албумите на новиот изведувач.",
+	"mediafiles.match.now": "Споено сега",
+	"mediafiles.match.useName": "Користи {name}",
+	"mediafiles.match.failed": "Совпаѓањето не можеше да се промени",
+	"mediafiles.match.done": "Сега е споено со {name}",
+	"mediafiles.match.doneBody.movie": "„Преименувај датотеки“ им го дава новото име на неговите датотеки",
+	"mediafiles.match.doneBody.show": "Датотеките без соодветна епизода се наведени во јазичето Библиотека",
+	"mediafiles.match.doneBody.artist": "Неговите датотеки се распоредуваат по новите албуми"
 }

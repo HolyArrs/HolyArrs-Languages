@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "İzleme listemdeki dizileri iste",
 	"accounts.wetrakr.onSite": "WeTrakr'ı aç",
 	"accounts.wetrakr.reading": "WeTrakr izleme listesi okunuyor",
-	"accounts.sso.callbackHttp": "Oturum açma http:// geri çağrısıyla çalışmaz. HolyArrs'ı https:// adresinden açın (örneğin bir ters proxy arkasında), sonra geri çağrı adresini yeniden kopyalayın."
+	"accounts.sso.callbackHttp": "Oturum açma http:// geri çağrısıyla çalışmaz. HolyArrs'ı https:// adresinden açın (örneğin bir ters proxy arkasında), sonra geri çağrı adresini yeniden kopyalayın.",
+	"accounts.theme.hub.resetDone": "{name} özgün hâline döndü",
+	"accounts.theme.hub.listFailed": "Tema listesi okunamadı"
 }

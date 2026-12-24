@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "ಕೊನೆಯ ಪರಿಶೀಲನೆ {when}",
 	"health.sx.updating": "ಅಪ್‌ಡೇಟ್ ಆಗುತ್ತಿದೆ",
 	"health.sx.copy": "ನಕಲಿಸಿ",
-	"health.sx.noticeSub": "ಒಂದು ಲಭ್ಯವಾದಾಗ ಸೂಚನೆ ತೋರಿಸುತ್ತದೆ"
+	"health.sx.noticeSub": "ಒಂದು ಲಭ್ಯವಾದಾಗ ಸೂಚನೆ ತೋರಿಸುತ್ತದೆ",
+	"health.ip.notReported": "ಇನ್ನೂ ತಿಳಿದಿಲ್ಲ",
+	"health.ip.sameWord": "ಒಂದೇ",
+	"health.ip.differentWord": "ಬೇರೆ",
+	"health.ip.vpnOn": "ಡೌನ್‌ಲೋಡ್‌ಗಳು HolyArrs ಗಿಂತ ಬೇರೆ ವಿಳಾಸದ ಮೂಲಕ ಹೋಗುತ್ತವೆ. ನಿಮ್ಮ VPN ಆನ್ ಇರುವಂತೆ ಕಾಣುತ್ತದೆ.",
+	"health.ip.showsOnce": "ಡೌನ್‌ಲೋಡರ್ ಟ್ರ್ಯಾಕರ್‌ಗಳು ಅಥವಾ ಪೀರ್‌ಗಳನ್ನು ತಲುಪಿದ ನಂತರ ಕಾಣುತ್ತದೆ."
 }

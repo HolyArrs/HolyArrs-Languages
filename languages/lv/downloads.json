@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Pieteikšanās neizdevās",
 	"downloads.hp.signedIn": "Pieteicies",
 	"downloads.hp.signedOut": "Izrakstījies",
-	"downloads.hp.siloPaths": "Pārbaudiet, vai Silo redz šo mapi. Ja ceļi atšķiras, pārbaudiet ceļu kartēšanu sadaļā Iestatījumi > Multivides serveri.",
+	"downloads.hp.siloPaths": "Pārbaudiet, vai Silo redz šo mapi. Ja ceļš tur atšķiras, pievienojiet ceļu pāri sadaļā Iestatījumi > Multivides serveri.",
 	"downloads.hp.todayAt": "Šodien, {time}",
 	"downloads.hp.when": "Kad",
 	"downloads.hp.why": "Kāpēc",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs nevarēja apturēt vai atsākt šo pārsūtīšanu. Pārbaudiet lejupielādētāju.",
 	"downloads.space.behind": "Gaida: {name}.",
 	"downloads.space.short": "Vajag vēl {size}.",
-	"downloads.filePoints.language": "Neatbilst Izvēles noteikumos vēlamajai valodai"
+	"downloads.filePoints.language": "Neatbilst Izvēles noteikumos vēlamajai valodai",
+	"downloads.cm.showMore": "Rādīt vairāk ({shown} no {total})",
+	"downloads.hl.matchChanged": "Tagad sasaistīts ar {to}, iepriekš {from}",
+	"downloads.hl.addedYou": "Tu pievienoji Bibliotēkai",
+	"downloads.hl.addedAskYou": "Pievienots pēc tava pieprasījuma",
+	"downloads.hpage.view": "Vēstures skats",
+	"downloads.hpage.groups": "No grupām, kurām seko"
 }

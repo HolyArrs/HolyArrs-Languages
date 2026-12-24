@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "A HolyArrs által ebben a mappában ismert fájlok többsége egyszerre eltűnt. Ha egy meghajtó vagy megosztás nincs csatolva, előbb csatold.",
 	"library.disk.checked": "Összevetett fájlok: {n}",
 	"library.disk.unread": "Meg nem nézhető fájlok: {n}",
-	"library.disk.ok": "Minden, amit a HolyArrs tud, megvan a lemezen.",
+	"library.disk.ok": "Itt nincs mit javítani.",
 	"library.disk.gone": "Nincs a lemezen: {n}",
 	"library.disk.back": "Újra a lemezen: {n}",
 	"library.disk.titles": "Címek fájl nélkül a lemezen: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Évadmappák módosítva {n} címen",
 	"library.report.seasonFolders.partOne": "Évadmappák módosítva {ok}/{total} címen",
 	"library.report.seasonFolders.partMany": "Évadmappák módosítva {ok}/{total} címen",
-	"library.missingSubs.typeMore": "Az első {n} látható. A többi gépeléssel kereshető meg."
+	"library.missingSubs.typeMore": "Az első {n} látható. A többi gépeléssel kereshető meg.",
+	"library.disk.still": "Korábban hiányzónak jelölve: {n}",
+	"library.disk.stillLeft": "Még hiányzik, és nincs keresve: {n}. A Naprakészen tartás ki van kapcsolva náluk, vagy a példány védett vagy foglalt.",
+	"library.disk.lookAgain": "Keresse meg újra",
+	"library.disk.confirmLookAgain": "Újra keresse a felsorolt fájlokat ({n})? A HolyArrs új példányokat tölt le, amikor megtalálja őket. Ha egy meghajtó vagy megosztás nincs csatolva, előbb csatolja.",
+	"library.disk.lookingAgain": "Újra keresve: {n}"
 }

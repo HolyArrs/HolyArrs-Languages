@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Үргэлж хоёр хуулбарыг авах",
 	"settings.users.bothCopiesHint": "Хүсэлт бүр энгийн болон 4K хуулбарыг сонголтгүйгээр нэмнэ.",
 	"settings.users.libraryAccess": "Сангийн хандалт",
-	"settings.users.libraryAccessHint": "Унтраавал энэ хүн үүнийг хэзээ ч харахгүй.",
+	"settings.users.libraryAccessHint": "Унтраавал энэ хүн үүнийг хэзээ ч, Судлах хэсэгт ч харахгүй бөгөөд хүсэлт гаргаж чадахгүй.",
 	"settings.users.accessMovies": "Кино",
 	"settings.users.accessShows": "ТВ цуврал",
 	"settings.users.accessMusic": "Хөгжим",

@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Lielākā daļa failu, ko HolyArrs zina šajā mapē, pazuduši uzreiz. Ja disks vai koplietojums nav pievienots, vispirms pievienojiet to.",
 	"library.disk.checked": "Salīdzināti faili: {n}",
 	"library.disk.unread": "Faili, kurus nevarēja apskatīt: {n}",
-	"library.disk.ok": "Viss, ko HolyArrs zina, ir diskā.",
+	"library.disk.ok": "Šeit nekas nav jālabo.",
 	"library.disk.gone": "Nav diskā: {n}",
 	"library.disk.back": "Atkal diskā: {n}",
 	"library.disk.titles": "Nosaukumi bez faila diskā: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Sezonu mapes mainītas {n} nosaukumiem",
 	"library.report.seasonFolders.partOne": "Sezonu mapes mainītas {ok} no {total} nosaukuma",
 	"library.report.seasonFolders.partMany": "Sezonu mapes mainītas {ok} no {total} nosaukumiem",
-	"library.missingSubs.typeMore": "Rāda pirmos {n}. Raksti, lai atrastu pārējos."
+	"library.missingSubs.typeMore": "Rāda pirmos {n}. Raksti, lai atrastu pārējos.",
+	"library.disk.still": "Agrāk atzīmēti kā trūkstoši: {n}",
+	"library.disk.stillLeft": "Joprojām trūkst un netiek meklēti: {n}. Tiem ir izslēgts Uzturēt aktuālu, vai arī kopija ir aizsargāta vai aizņemta.",
+	"library.disk.lookAgain": "Meklēt tos vēlreiz",
+	"library.disk.confirmLookAgain": "Vai vēlreiz meklēt uzskaitītos failus ({n})? HolyArrs lejupielādēs jaunas kopijas, kad tās atradīs. Ja disks vai koplietojuma mape nav pievienota, vispirms pievieno to.",
+	"library.disk.lookingAgain": "Vēlreiz meklē: {n}"
 }

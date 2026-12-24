@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Hyrja dështoi",
 	"downloads.hp.signedIn": "Hyri",
 	"downloads.hp.signedOut": "Doli",
-	"downloads.hp.siloPaths": "Kontrollo që Silo ta shohë këtë dosje. Nëse shtigjet ndryshojnë, kontrollo përputhjen e shtigjeve te Cilësimet > Serverët e medias.",
+	"downloads.hp.siloPaths": "Kontrollo që Silo ta shohë këtë dosje. Nëse shtegu është ndryshe atje, shto një çift shtegësh te Cilësimet > Serverët e medias.",
 	"downloads.hp.todayAt": "Sot, {time}",
 	"downloads.hp.when": "Kur",
 	"downloads.hp.why": "Pse",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs nuk mundi ta pezullojë ose ta rifillojë këtë transferim. Kontrolloni shkarkuesin.",
 	"downloads.space.behind": "Po pritet {name}.",
 	"downloads.space.short": "Duhen edhe {size}.",
-	"downloads.filePoints.language": "Nuk ka gjuhën që duan rregullat e zgjedhjes"
+	"downloads.filePoints.language": "Nuk ka gjuhën që duan rregullat e zgjedhjes",
+	"downloads.cm.showMore": "Shfaq më shumë ({shown} nga {total})",
+	"downloads.hl.matchChanged": "Tani i përputhur me {to}, më parë {from}",
+	"downloads.hl.addedYou": "Shtuar në Bibliotekë nga ti",
+	"downloads.hl.addedAskYou": "Shtuar pas një kërkese nga ti",
+	"downloads.hpage.view": "Pamja e historikut",
+	"downloads.hpage.groups": "Nga grupet që ndjek"
 }

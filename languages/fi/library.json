@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Suurin osa tiedostoista, jotka HolyArrs tietää tässä kansiossa, on kadonnut kerralla. Jos asemaa tai jakoa ei ole liitetty, liitä se ensin.",
 	"library.disk.checked": "Verrattuja tiedostoja: {n}",
 	"library.disk.unread": "Tiedostoja, joita ei voitu tarkastella: {n}",
-	"library.disk.ok": "Kaikki, mitä HolyArrs tietää, on levyllä.",
+	"library.disk.ok": "Täällä ei ole mitään korjattavaa.",
 	"library.disk.gone": "Ei levyllä: {n}",
 	"library.disk.back": "Taas levyllä: {n}",
 	"library.disk.titles": "Nimikkeitä ilman tiedostoa levyllä: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Kausikansioita muutettu {n} nimikkeelle",
 	"library.report.seasonFolders.partOne": "Kausikansioita muutettu {ok}/{total} nimikkeelle",
 	"library.report.seasonFolders.partMany": "Kausikansioita muutettu {ok}/{total} nimikkeelle",
-	"library.missingSubs.typeMore": "Näytetään ensimmäiset {n}. Kirjoita löytääksesi loput."
+	"library.missingSubs.typeMore": "Näytetään ensimmäiset {n}. Kirjoita löytääksesi loput.",
+	"library.disk.still": "Aiemmin puuttuviksi merkityt: {n}",
+	"library.disk.stillLeft": "Puuttuu yhä eikä etsitä: {n}. Pidä ajan tasalla on niillä pois päältä, tai kopio on suojattu tai varattu.",
+	"library.disk.lookAgain": "Etsi ne uudelleen",
+	"library.disk.confirmLookAgain": "Etsitäänkö luetellut tiedostot uudelleen ({n})? HolyArrs lataa uudet kopiot, kun se löytää ne. Jos asemaa tai jakoa ei ole liitetty, liitä se ensin.",
+	"library.disk.lookingAgain": "Etsitään uudelleen: {n}"
 }

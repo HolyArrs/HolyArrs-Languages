@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby ja Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Mõlemad",
-	"settings.naming.deletedTracks": "Kustutatud rajad"
+	"settings.naming.deletedTracks": "Kustutatud rajad",
+	"settings.naming.deletedEarlier": "Juba puuduvaks märgitud failid jäävad nii nagu on. Ka nende otsimiseks kasuta kaustal valikut Võrdle faile kettaga. See loetleb need, millel Hoia ajakohasena on sees.",
+	"settings.naming.deletedEarlierLink": "Ava meediakogu kaustad"
 }

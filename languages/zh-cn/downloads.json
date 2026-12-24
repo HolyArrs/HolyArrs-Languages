@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "登录失败",
 	"downloads.hp.signedIn": "已登录",
 	"downloads.hp.signedOut": "已退出登录",
-	"downloads.hp.siloPaths": "请检查 Silo 能否看到此文件夹。如果路径不同，请在“设置 > 媒体服务器”中检查路径映射。",
+	"downloads.hp.siloPaths": "请检查 Silo 能否看到此文件夹。如果那里的路径不同，请在“设置 > 媒体服务器”中添加一组路径。",
 	"downloads.hp.todayAt": "今天 {time}",
 	"downloads.hp.when": "时间",
 	"downloads.hp.why": "原因",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs 无法暂停或恢复此传输。请检查下载器。",
 	"downloads.space.behind": "正在等待 {name}。",
 	"downloads.space.short": "还需要 {size}。",
-	"downloads.filePoints.language": "不是挑选规则想要的语言"
+	"downloads.filePoints.language": "不是挑选规则想要的语言",
+	"downloads.cm.showMore": "显示更多（{shown}/{total}）",
+	"downloads.hl.matchChanged": "现在匹配到 {to}，原来是 {from}",
+	"downloads.hl.addedYou": "由你添加到媒体库",
+	"downloads.hl.addedAskYou": "应你的请求添加",
+	"downloads.hpage.view": "历史视图",
+	"downloads.hpage.groups": "来自你关注的发布组"
 }

@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "A maioria dos ficheiros que o HolyArrs conhece nesta pasta desapareceu de uma vez. Se um disco ou partilha não estiver montado, monte-o primeiro.",
 	"library.disk.checked": "Ficheiros comparados: {n}",
 	"library.disk.unread": "Ficheiros que não foi possível ver: {n}",
-	"library.disk.ok": "Tudo o que o HolyArrs conhece está no disco.",
+	"library.disk.ok": "Não há nada a corrigir aqui.",
 	"library.disk.gone": "Fora do disco: {n}",
 	"library.disk.back": "De novo no disco: {n}",
 	"library.disk.titles": "Títulos sem ficheiro no disco: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Pastas de temporada alteradas em {n} títulos",
 	"library.report.seasonFolders.partOne": "Pastas de temporada alteradas em {ok} de {total} título",
 	"library.report.seasonFolders.partMany": "Pastas de temporada alteradas em {ok} de {total} títulos",
-	"library.missingSubs.typeMore": "A mostrar os primeiros {n}. Escreva para encontrar os restantes."
+	"library.missingSubs.typeMore": "A mostrar os primeiros {n}. Escreva para encontrar os restantes.",
+	"library.disk.still": "Marcados antes como em falta: {n}",
+	"library.disk.stillLeft": "Continuam em falta e não são procurados: {n}. Têm Manter em dia desligado, ou a cópia está protegida ou ocupada.",
+	"library.disk.lookAgain": "Procurá-los novamente",
+	"library.disk.confirmLookAgain": "Procurar novamente os ficheiros da lista ({n})? O HolyArrs transfere novas cópias quando os encontrar. Se um disco ou partilha não estiver montado, monte-o primeiro.",
+	"library.disk.lookingAgain": "A procurar novamente: {n}"
 }

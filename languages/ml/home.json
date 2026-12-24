@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "ലൈബ്രറിയിൽ ഉണ്ട്",
 	"home.requestAdding": "ഇപ്പോൾ ചേർക്കുന്നു",
 	"home.requestLooking": "റിലീസിനായി തിരയുന്നു",
-	"home.requestMore": "+{n} കൂടി"
+	"home.requestMore": "+{n} കൂടി",
+	"home.newTitlesTwoWeeks": "രണ്ടാഴ്ചയിലെ പുതിയ ടൈറ്റിലുകൾ",
+	"home.newTitles": "പുതിയ ടൈറ്റിലുകൾ",
+	"home.workingLow": "പ്രവർത്തിക്കുന്നു",
+	"home.ofTotal": "ആകെ {n}",
+	"home.nFailing": "{n} പരാജയം",
+	"home.failing": "പരാജയപ്പെടുന്നവ",
+	"home.failingLow": "പരാജയപ്പെടുന്നു",
+	"home.warnings": "മുന്നറിയിപ്പുകൾ",
+	"home.warnShort": "മുന്നറി.",
+	"home.notices": "അറിയിപ്പുകൾ",
+	"home.moreWaiting": "{n} എണ്ണം കൂടി കാത്തിരിക്കുന്നു",
+	"home.sizeOnDisk": "ഡിസ്കിൽ {size}",
+	"home.carousel": "കറൗസൽ",
+	"home.grabbedToday": "ഇന്ന് {n} എടുത്തു",
+	"home.importedLow": "ഇംപോർട്ട് ചെയ്തു",
+	"home.failedLow": "പരാജയപ്പെട്ടു",
+	"home.nIndexer": "{n} ഇൻഡെക്സർ"
 }

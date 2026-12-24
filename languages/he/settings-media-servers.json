@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "רק כשקבצים הוסרו",
 	"settings.mediaServers.pathFrom": "נתיב ב־HolyArrs",
 	"settings.mediaServers.pathTo": "אותה תיקייה בשרת",
-	"settings.mediaServers.pathHint": "רק אם השרת רואה את הקבצים שלך בנתיב אחר",
+	"settings.mediaServers.pathHint": "רק אם השרת רואה את הקבצים שלך בנתיב אחר. אם כמה תיקיות מתאימות, המדויקת ביותר מנצחת.",
 	"settings.mediaServers.webUrl": "כתובת לדפדפנים",
 	"settings.mediaServers.webUrlHint": "הכתובת שבה כולם פותחים את השרת בטלפון או במחשב. מוסיף כפתור פתיחה לדפי הכותרים שיש בו. השאירו ריק כדי להשתמש בכתובת שלמעלה, אלא אם רק HolyArrs מגיע אליה (כמו http://jellyfin:8096).",
 	"settings.mediaServers.local": "גישה לרשת המקומית",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "נקראו {done} מתוך {total} הפעלות",
 	"settings.mediaServers.playback.tautulli.done": "הייבוא הסתיים. הפעלות שנוספו: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "עצירה",
-	"settings.mediaServers.playback.tautulli.stopped": "הייבוא נעצר. הפעלות שנוספו: {added}. הריצו שוב כדי להמשיך."
+	"settings.mediaServers.playback.tautulli.stopped": "הייבוא נעצר. הפעלות שנוספו: {added}. הריצו שוב כדי להמשיך.",
+	"settings.mediaServers.pathPair": "זוג נתיבים {n}",
+	"settings.mediaServers.removePath": "הסרת זוג נתיבים {n}"
 }

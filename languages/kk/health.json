@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Соңғы тексеру: {when}",
 	"health.sx.updating": "Жаңартылуда",
 	"health.sx.copy": "Көшіру",
-	"health.sx.noticeSub": "Шыққанда хабарландыру көрсетеді"
+	"health.sx.noticeSub": "Шыққанда хабарландыру көрсетеді",
+	"health.ip.notReported": "әлі хабарланбаған",
+	"health.ip.sameWord": "бірдей",
+	"health.ip.differentWord": "басқа",
+	"health.ip.vpnOn": "Жүктеулер HolyArrs мекенжайынан бөлек мекенжай арқылы өтеді. VPN қосулы сияқты.",
+	"health.ip.showsOnce": "Жүктеуші трекерлерге не пирлерге жеткенде көрсетіледі."
 }

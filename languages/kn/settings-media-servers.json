@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "ಫೈಲ್‌ಗಳನ್ನು ತೆಗೆದಾಗ ಮಾತ್ರ",
 	"settings.mediaServers.pathFrom": "HolyArrs ಪಾತ್",
 	"settings.mediaServers.pathTo": "ಸರ್ವರ್‌ನಲ್ಲಿ ಅದೇ ಫೋಲ್ಡರ್",
-	"settings.mediaServers.pathHint": "ಸರ್ವರ್ ನಿಮ್ಮ ಫೈಲ್‌ಗಳನ್ನು ಬೇರೆ ಪಾತ್‌ನಲ್ಲಿ ನೋಡಿದರೆ ಮಾತ್ರ",
+	"settings.mediaServers.pathHint": "ಸರ್ವರ್ ನಿಮ್ಮ ಫೈಲ್‌ಗಳನ್ನು ಬೇರೆ ಪಾತ್‌ನಲ್ಲಿ ನೋಡಿದರೆ ಮಾತ್ರ. ಹಲವು ಫೋಲ್ಡರ್‌ಗಳು ಹೊಂದಿದರೆ, ಅತ್ಯಂತ ನಿರ್ದಿಷ್ಟವಾದುದನ್ನು ಆರಿಸಲಾಗುತ್ತದೆ.",
 	"settings.mediaServers.webUrl": "ಬ್ರೌಸರ್‌ಗಳಿಗೆ ವಿಳಾಸ",
 	"settings.mediaServers.webUrlHint": "ಜನರು ತಮ್ಮ ಫೋನ್ ಅಥವಾ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಸರ್ವರ್ ತೆರೆಯುವ ವಿಳಾಸ. ಅದರಲ್ಲಿರುವ ಶೀರ್ಷಿಕೆ ಪುಟಗಳಿಗೆ ಇದರಲ್ಲಿ ತೆರೆಯಿರಿ ಬಟನ್ ಸೇರಿಸುತ್ತದೆ. ಮೇಲಿನ ವಿಳಾಸ ಬಳಸಲು ಖಾಲಿ ಬಿಡಿ, HolyArrs ಮಾತ್ರ ಅದನ್ನು ತಲುಪಬಹುದಾದರೆ ಹೊರತು (ಉದಾ. http://jellyfin:8096).",
 	"settings.mediaServers.local": "ಸ್ಥಳೀಯ ನೆಟ್‌ವರ್ಕ್ ತಲುಪಿ",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "{total} ರಲ್ಲಿ {done} ಪ್ಲೇಗಳನ್ನು ಓದಲಾಗಿದೆ",
 	"settings.mediaServers.playback.tautulli.done": "ಆಮದು ಮುಗಿದಿದೆ. ಸೇರಿಸಿದ ಪ್ಲೇಗಳು: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "ನಿಲ್ಲಿಸಿ",
-	"settings.mediaServers.playback.tautulli.stopped": "ಆಮದು ನಿಲ್ಲಿಸಲಾಗಿದೆ. ಸೇರಿಸಿದ ಪ್ಲೇಗಳು: {added}. ಮುಂದುವರಿಸಲು ಮತ್ತೆ ಚಲಾಯಿಸಿ."
+	"settings.mediaServers.playback.tautulli.stopped": "ಆಮದು ನಿಲ್ಲಿಸಲಾಗಿದೆ. ಸೇರಿಸಿದ ಪ್ಲೇಗಳು: {added}. ಮುಂದುವರಿಸಲು ಮತ್ತೆ ಚಲಾಯಿಸಿ.",
+	"settings.mediaServers.pathPair": "ಪಾತ್ ಜೋಡಿ {n}",
+	"settings.mediaServers.removePath": "ಪಾತ್ ಜೋಡಿ {n} ತೆಗೆಯಿರಿ"
 }

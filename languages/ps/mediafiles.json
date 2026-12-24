@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "د ټریلر فایل دمخه شته",
 	"mediafiles.trailer.none": "د دې سرلیک لپاره ټریلر ونه موندل شو",
 	"mediafiles.trailer.failed": "ډاونلوډ نه شو. وروسته بیا هڅه وکړئ.",
-	"mediafiles.trailer.couldNot": "ډاونلوډ پیل نه شو"
+	"mediafiles.trailer.couldNot": "ډاونلوډ پیل نه شو",
+	"mediafiles.match.title": "سمون بدل کړئ",
+	"mediafiles.match.search": "د سم مورد نوم یا id",
+	"mediafiles.match.note.movie": "سم فلم وټاکئ. ستاسو فایلونه، کاپۍ او انتخابونه پاتې کېږي، او هېڅ فایل نه خوځي.",
+	"mediafiles.match.note.show": "سمه خپرونه لړۍ وټاکئ. ستاسو انتخابونه پاتې کېږي، هېڅ فایل نه خوځي، او هر فایل د هماغه فصل او قسط شمېرې ته ځي.",
+	"mediafiles.match.note.artist": "سم هنرمند وټاکئ. ستاسو انتخابونه پاتې کېږي، هېڅ فایل نه خوځي، او فایلونه د نوي هنرمند په البومونو کې ځای پر ځای کېږي.",
+	"mediafiles.match.now": "اوسنی سمون",
+	"mediafiles.match.useName": "{name} وکاروئ",
+	"mediafiles.match.failed": "سمون بدل نه شو",
+	"mediafiles.match.done": "اوس له {name} سره سمون لري",
+	"mediafiles.match.doneBody.movie": "«د فایلونو نوم بدل کړئ» یې فایلونو ته نوی نوم ورکوي",
+	"mediafiles.match.doneBody.show": "هغه فایلونه چې سمه برخه نه لري د کتابتون په ټب کې لیست شوي",
+	"mediafiles.match.doneBody.artist": "فایلونه یې په نويو البومونو کې ځای پر ځای کېږي"
 }

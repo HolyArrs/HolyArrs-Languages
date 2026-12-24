@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "I Biblioteket",
 	"home.requestAdding": "Läggs till nu",
 	"home.requestLooking": "Letar efter en utgåva",
-	"home.requestMore": "+{n} till"
+	"home.requestMore": "+{n} till",
+	"home.newTitlesTwoWeeks": "nya titlar på två veckor",
+	"home.newTitles": "nya titlar",
+	"home.workingLow": "fungerar",
+	"home.ofTotal": "av {n}",
+	"home.nFailing": "{n} misslyckas",
+	"home.failing": "Misslyckas",
+	"home.failingLow": "misslyckas",
+	"home.warnings": "Varningar",
+	"home.warnShort": "Varning",
+	"home.notices": "Meddelanden",
+	"home.moreWaiting": "{n} till väntar",
+	"home.sizeOnDisk": "{size} på disken",
+	"home.carousel": "karusell",
+	"home.grabbedToday": "{n} hämtade i dag",
+	"home.importedLow": "importerade",
+	"home.failedLow": "misslyckade",
+	"home.nIndexer": "{n} indexerare"
 }

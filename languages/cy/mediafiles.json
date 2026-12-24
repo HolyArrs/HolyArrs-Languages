@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Mae ffeil rhaghysbyseb yno eisoes",
 	"mediafiles.trailer.none": "Ni chanfuwyd rhaghysbyseb ar gyfer y teitl hwn",
 	"mediafiles.trailer.failed": "Methu ei lawrlwytho. Rhowch gynnig arall yn nes ymlaen.",
-	"mediafiles.trailer.couldNot": "Methu dechrau'r lawrlwytho"
+	"mediafiles.trailer.couldNot": "Methu dechrau'r lawrlwytho",
+	"mediafiles.match.title": "Newid y paru",
+	"mediafiles.match.search": "Enw neu id yr un cywir",
+	"mediafiles.match.note.movie": "Dewiswch y ffilm gywir. Mae eich ffeiliau, copïau a dewisiadau'n aros, ac nid oes ffeil yn symud.",
+	"mediafiles.match.note.show": "Dewiswch y gyfres gywir. Mae eich dewisiadau'n aros, nid oes ffeil yn symud, ac mae pob ffeil yn mynd i'r un rhif cyfres a phennod.",
+	"mediafiles.match.note.artist": "Dewiswch yr artist cywir. Mae eich dewisiadau'n aros, nid oes ffeil yn symud, ac mae'r ffeiliau'n cael eu rhoi ar albymau'r artist newydd.",
+	"mediafiles.match.now": "Wedi'i baru nawr",
+	"mediafiles.match.useName": "Defnyddio {name}",
+	"mediafiles.match.failed": "Methu newid y paru",
+	"mediafiles.match.done": "Bellach wedi'i baru â {name}",
+	"mediafiles.match.doneBody.movie": "Mae Ailenwi ffeiliau yn rhoi'r enw newydd i'w ffeiliau",
+	"mediafiles.match.doneBody.show": "Mae ffeiliau heb bennod yn cyfateb wedi'u rhestru yn nhab y Llyfrgell",
+	"mediafiles.match.doneBody.artist": "Mae ei ffeiliau'n cael eu rhoi ar yr albymau newydd"
 }

@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Versoek TV-reekse uit my kyklys",
 	"accounts.wetrakr.onSite": "Maak WeTrakr oop",
 	"accounts.wetrakr.reading": "Lees WeTrakr-kyklys",
-	"accounts.sso.callbackHttp": "Aanmelding sal nie werk met 'n http://-terugroepadres nie. Maak HolyArrs oop by sy https://-adres (byvoorbeeld agter 'n reverse proxy) en kopieer dan die terugroepadres weer."
+	"accounts.sso.callbackHttp": "Aanmelding sal nie werk met 'n http://-terugroepadres nie. Maak HolyArrs oop by sy https://-adres (byvoorbeeld agter 'n reverse proxy) en kopieer dan die terugroepadres weer.",
+	"accounts.theme.hub.resetDone": "{name} is terug na die oorspronklike",
+	"accounts.theme.hub.listFailed": "Kon nie die temalys lees nie"
 }

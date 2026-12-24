@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Vždy získať obe kópie",
 	"settings.users.bothCopiesHint": "Každá žiadosť pridá štandardnú aj 4K kópiu bez toho, aby si vyberali.",
 	"settings.users.libraryAccess": "Prístup ku knižnici",
-	"settings.users.libraryAccessHint": "Keď je vypnuté, tento človek to nikdy neuvidí.",
+	"settings.users.libraryAccessHint": "Po vypnutí ju táto osoba nikdy neuvidí, ani v časti Preskúmať, a nemôže o ňu požiadať.",
 	"settings.users.accessMovies": "Filmy",
 	"settings.users.accessShows": "Seriály",
 	"settings.users.accessMusic": "Hudba",

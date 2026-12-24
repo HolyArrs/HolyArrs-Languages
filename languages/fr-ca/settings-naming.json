@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby et Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Les deux",
-	"settings.naming.deletedTracks": "Pistes supprimées"
+	"settings.naming.deletedTracks": "Pistes supprimées",
+	"settings.naming.deletedEarlier": "Les fichiers déjà marqués manquants restent ainsi. Pour les rechercher aussi, utilisez Comparer les fichiers au disque sur le dossier. La liste montre ceux dont Garder à jour est activé.",
+	"settings.naming.deletedEarlierLink": "Ouvrir les dossiers de bibliothèque"
 }

@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "ამოარქივებული ზომის შეფასება არქივის პროცენტად",
 	"settings.downloaders.spaceFrom": "ჩამოტვირთვის საქაღალდე",
 	"settings.downloaders.spaceTo": "ამოარქივების საქაღალდე",
-	"settings.downloaders.copy": "იმპორტისას დატოვე ადგილი დამატებითი ასლისთვის ამოარქივების დისკზე."
+	"settings.downloaders.copy": "დატოვეთ ადგილი დამატებითი ასლისთვის ამოარქივების დისკზე, როცა უცნობია, დაკოპირდება თუ არა ბიბლიოთეკის დისკზე.",
+	"settings.downloaders.builtInHead": "HolyArrs-ის ჩაშენებული"
 }

@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "မိတ္တူနှစ်ခုလုံး အမြဲရယူရန်",
 	"settings.users.bothCopiesHint": "တောင်းဆိုမှုတိုင်းသည် ၎င်းတို့ရွေးစရာမလိုဘဲ ပုံမှန်နှင့် 4K မိတ္တူနှစ်ခုလုံးကို ထည့်သည်။",
 	"settings.users.libraryAccess": "Library ဝင်ခွင့်",
-	"settings.users.libraryAccessHint": "ပိတ်ထားလျှင် ဤလူ ဘယ်တော့မှ မမြင်ရပါ။",
+	"settings.users.libraryAccessHint": "ပိတ်ထားလျှင် ဤလူ ဘယ်တော့မှ မမြင်ရပါ၊ စူးစမ်းရန် တွင်ပင် မမြင်ရ၊ တောင်းဆို၍လည်း မရပါ။",
 	"settings.users.accessMovies": "ရုပ်ရှင်များ",
 	"settings.users.accessShows": "TV ရှိုးများ",
 	"settings.users.accessMusic": "ဂီတ",

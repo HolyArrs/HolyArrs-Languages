@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Pieprasīt seriālus no mana skatīšanās saraksta",
 	"accounts.wetrakr.onSite": "Atvērt WeTrakr",
 	"accounts.wetrakr.reading": "Nolasa WeTrakr skatīšanās sarakstu",
-	"accounts.sso.callbackHttp": "Pierakstīšanās nedarbosies ar http:// atzvanu. Atveriet HolyArrs tā https:// adresē (piemēram, aiz reversā starpniekservera) un nokopējiet atzvanu vēlreiz."
+	"accounts.sso.callbackHttp": "Pierakstīšanās nedarbosies ar http:// atzvanu. Atveriet HolyArrs tā https:// adresē (piemēram, aiz reversā starpniekservera) un nokopējiet atzvanu vēlreiz.",
+	"accounts.theme.hub.resetDone": "{name} ir atjaunots uz oriģinālu",
+	"accounts.theme.hub.listFailed": "Neizdevās nolasīt dizainu sarakstu"
 }

@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Saa alati mõlemad koopiad",
 	"settings.users.bothCopiesHint": "Iga soov lisab tavalise ja 4K koopia, ilma et inimene peaks valima.",
 	"settings.users.libraryAccess": "Juurdepääs kogule",
-	"settings.users.libraryAccessHint": "Väljalülitatuna ei näe see inimene seda kunagi.",
+	"settings.users.libraryAccessHint": "Väljalülitatuna ei näe see inimene seda kunagi, isegi mitte Avastas, ega saa seda taotleda.",
 	"settings.users.accessMovies": "Filmid",
 	"settings.users.accessShows": "Sarjad",
 	"settings.users.accessMusic": "Muusika",

@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "എപ്പോഴും രണ്ട് കോപ്പികളും നേടുക",
 	"settings.users.bothCopiesHint": "ഓരോ അഭ്യർത്ഥനയും, അവർ തിരഞ്ഞെടുക്കാതെ തന്നെ, സാധാരണ കോപ്പിയും 4K കോപ്പിയും ചേർക്കുന്നു.",
 	"settings.users.libraryAccess": "ലൈബ്രറി ആക്സസ്",
-	"settings.users.libraryAccessHint": "ഓഫ് ആണെങ്കിൽ ഈ വ്യക്തി ഇത് ഒരിക്കലും കാണില്ല.",
+	"settings.users.libraryAccessHint": "ഓഫ് ആണെങ്കിൽ ഈ വ്യക്തി ഇത് ഒരിക്കലും കാണില്ല, എക്സ്പ്ലോറിൽ പോലും, അഭ്യർത്ഥിക്കാനും കഴിയില്ല.",
 	"settings.users.accessMovies": "സിനിമകൾ",
 	"settings.users.accessShows": "ടിവി ഷോകൾ",
 	"settings.users.accessMusic": "സംഗീതം",

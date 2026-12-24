@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Zatraži serije s mog popisa za gledanje",
 	"accounts.wetrakr.onSite": "Otvori WeTrakr",
 	"accounts.wetrakr.reading": "Čitanje WeTrakr popisa za gledanje",
-	"accounts.sso.callbackHttp": "Prijava neće raditi s povratnim pozivom na http://. Otvorite HolyArrs na njegovoj https:// adresi (na primjer iza reverse proxyja), a zatim ponovno kopirajte povratni poziv."
+	"accounts.sso.callbackHttp": "Prijava neće raditi s povratnim pozivom na http://. Otvorite HolyArrs na njegovoj https:// adresi (na primjer iza reverse proxyja), a zatim ponovno kopirajte povratni poziv.",
+	"accounts.theme.hub.resetDone": "{name} je opet u izvornom obliku",
+	"accounts.theme.hub.listFailed": "Popis tema nije se mogao pročitati"
 }

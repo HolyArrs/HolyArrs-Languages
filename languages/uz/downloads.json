@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Kirish muvaffaqiyatsiz",
 	"downloads.hp.signedIn": "Kirildi",
 	"downloads.hp.signedOut": "Chiqildi",
-	"downloads.hp.siloPaths": "Silo bu jildni ko‘ra olishini tekshiring. Yo‘llar farq qilsa, Sozlamalar > Media serverlar bo‘limida yo‘llarni moslashni tekshiring.",
+	"downloads.hp.siloPaths": "Silo bu papkani ko‘rishini tekshiring. U yerda yo‘li boshqacha bo‘lsa, Sozlamalar > Media serverlar bo‘limida yo‘l juftligini qo‘shing.",
 	"downloads.hp.todayAt": "Bugun, {time}",
 	"downloads.hp.when": "Qachon",
 	"downloads.hp.why": "Sabab",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs bu o'tkazishni to'xtata yoki davom ettira olmadi. Yuklagichni tekshiring.",
 	"downloads.space.behind": "{name} kutilmoqda.",
 	"downloads.space.short": "Yana {size} kerak.",
-	"downloads.filePoints.language": "Tanlash qoidalari istagan tilda emas"
+	"downloads.filePoints.language": "Tanlash qoidalari istagan tilda emas",
+	"downloads.cm.showMore": "Yana ko‘rsatish ({total} tadan {shown})",
+	"downloads.hl.matchChanged": "Endi {to} bilan moslangan, oldin {from} edi",
+	"downloads.hl.addedYou": "Kutubxonaga siz qo‘shgansiz",
+	"downloads.hl.addedAskYou": "Sizning so‘rovingizdan keyin qo‘shilgan",
+	"downloads.hpage.view": "Tarix ko‘rinishi",
+	"downloads.hpage.groups": "Siz kuzatadigan guruhlardan"
 }

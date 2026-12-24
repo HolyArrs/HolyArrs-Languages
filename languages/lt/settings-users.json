@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Visada gauti abi kopijas",
 	"settings.users.bothCopiesHint": "Kiekvienas užsakymas prideda standartinę ir 4K kopiją, jiems nereikia rinktis.",
 	"settings.users.libraryAccess": "Prieiga prie bibliotekos",
-	"settings.users.libraryAccessHint": "Išjungus šis žmogus to niekada nemato.",
+	"settings.users.libraryAccessHint": "Išjungus šis žmogus to niekada nemato, net Naršyme, ir negali to užsakyti.",
 	"settings.users.accessMovies": "Filmai",
 	"settings.users.accessShows": "Serialai",
 	"settings.users.accessMusic": "Muzika",

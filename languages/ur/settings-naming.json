@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin، Emby اور Kodi (NFO)",
 	"settings.naming.idFilesBoth": "دونوں",
-	"settings.naming.deletedTracks": "حذف شدہ ٹریکس"
+	"settings.naming.deletedTracks": "حذف شدہ ٹریکس",
+	"settings.naming.deletedEarlier": "پہلے سے غائب نشان زد فائلیں ویسی ہی رہتی ہیں۔ انہیں بھی تلاش کرنے کے لیے فولڈر پر \"فائلوں کو ڈسک سے ملائیں\" استعمال کریں۔ یہ وہ فائلیں دکھاتا ہے جن پر \"اپ ٹو ڈیٹ رکھیں\" آن ہے۔",
+	"settings.naming.deletedEarlierLink": "لائبریری فولڈرز کھولیں"
 }

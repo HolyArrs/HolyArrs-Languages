@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Większość plików, które HolyArrs zna w tym folderze, zniknęła naraz. Jeśli dysk lub udział nie jest zamontowany, najpierw go zamontuj.",
 	"library.disk.checked": "Porównane pliki: {n}",
 	"library.disk.unread": "Pliki, których nie dało się sprawdzić: {n}",
-	"library.disk.ok": "Wszystko, co zna HolyArrs, jest na dysku.",
+	"library.disk.ok": "Nic tu nie wymaga naprawy.",
 	"library.disk.gone": "Brak na dysku: {n}",
 	"library.disk.back": "Znów na dysku: {n}",
 	"library.disk.titles": "Tytuły bez pliku na dysku: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Zmieniono foldery sezonów dla {n} tytułów",
 	"library.report.seasonFolders.partOne": "Zmieniono foldery sezonów dla {ok} z {total} tytułu",
 	"library.report.seasonFolders.partMany": "Zmieniono foldery sezonów dla {ok} z {total} tytułów",
-	"library.missingSubs.typeMore": "Pokazano pierwsze: {n}. Zacznij pisać, aby znaleźć resztę."
+	"library.missingSubs.typeMore": "Pokazano pierwsze: {n}. Zacznij pisać, aby znaleźć resztę.",
+	"library.disk.still": "Wcześniej oznaczone jako brakujące: {n}",
+	"library.disk.stillLeft": "Nadal brakuje i nie są szukane: {n}. Opcja Śledź nowości jest dla nich wyłączona albo kopia jest chroniona lub zajęta.",
+	"library.disk.lookAgain": "Szukaj ich ponownie",
+	"library.disk.confirmLookAgain": "Szukać ponownie wymienionych plików ({n})? HolyArrs pobierze nowe kopie, gdy je znajdzie. Jeśli dysk lub udział nie jest zamontowany, najpierw go zamontuj.",
+	"library.disk.lookingAgain": "Ponownie szukane: {n}"
 }

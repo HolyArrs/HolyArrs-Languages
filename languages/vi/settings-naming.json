@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby và Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Cả hai",
-	"settings.naming.deletedTracks": "Bài đã xóa"
+	"settings.naming.deletedTracks": "Bài đã xóa",
+	"settings.naming.deletedEarlier": "Các tệp đã đánh dấu thiếu vẫn giữ nguyên. Để tìm cả những tệp đó, hãy dùng Đối chiếu tệp với ổ đĩa trên thư mục. Nó liệt kê những mục đang bật Luôn cập nhật.",
+	"settings.naming.deletedEarlierLink": "Mở thư mục thư viện"
 }

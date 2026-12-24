@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "In der Bibliothek",
 	"home.requestAdding": "Wird gerade hinzugefügt",
 	"home.requestLooking": "Suche nach einem Release",
-	"home.requestMore": "+{n} weitere"
+	"home.requestMore": "+{n} weitere",
+	"home.newTitlesTwoWeeks": "neue Titel in zwei Wochen",
+	"home.newTitles": "neue Titel",
+	"home.workingLow": "funktionieren",
+	"home.ofTotal": "von {n}",
+	"home.nFailing": "{n} fehlerhaft",
+	"home.failing": "Fehlerhaft",
+	"home.failingLow": "fehlerhaft",
+	"home.warnings": "Warnungen",
+	"home.warnShort": "Warnung",
+	"home.notices": "Hinweise",
+	"home.moreWaiting": "{n} weitere warten",
+	"home.sizeOnDisk": "{size} auf der Festplatte",
+	"home.carousel": "Karussell",
+	"home.grabbedToday": "{n} heute geholt",
+	"home.importedLow": "importiert",
+	"home.failedLow": "fehlgeschlagen",
+	"home.nIndexer": "{n} Indexer"
 }

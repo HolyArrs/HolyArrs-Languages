@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "ആർക്കൈവിന്റെ ശതമാനമായി അൺപായ്ക്ക് ചെയ്ത ഏകദേശ വലുപ്പം",
 	"settings.downloaders.spaceFrom": "ഡൗൺലോഡ് ഫോൾഡർ",
 	"settings.downloaders.spaceTo": "അൺപായ്ക്ക് ഫോൾഡർ",
-	"settings.downloaders.copy": "ഇമ്പോർട്ട് സമയത്ത് അൺപായ്ക്ക് ഡ്രൈവിൽ ഒരു അധിക പകർപ്പിന് സ്ഥലം ഒഴിച്ചിടുക."
+	"settings.downloaders.copy": "ലൈബ്രറി ഡ്രൈവിലേക്ക് പകർത്തുന്നതായി അറിയില്ലെങ്കിൽ അൺപായ്ക്ക് ഡ്രൈവിൽ ഒരു അധിക പകർപ്പിന് സ്ഥലം ഒഴിച്ചിടുക.",
+	"settings.downloaders.builtInHead": "HolyArrs ഇൻബിൽറ്റ്"
 }

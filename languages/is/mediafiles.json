@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Stikluskrá er þegar til staðar",
 	"mediafiles.trailer.none": "Engin stikla fannst fyrir þennan titil",
 	"mediafiles.trailer.failed": "Ekki tókst að sækja hana. Reyndu aftur síðar.",
-	"mediafiles.trailer.couldNot": "Ekki tókst að hefja niðurhalið"
+	"mediafiles.trailer.couldNot": "Ekki tókst að hefja niðurhalið",
+	"mediafiles.match.title": "Breyta pörun",
+	"mediafiles.match.search": "Nafn eða auðkenni þess rétta",
+	"mediafiles.match.note.movie": "Veldu réttu kvikmyndina. Skrárnar, eintökin og valið þitt haldast og engin skrá færist.",
+	"mediafiles.match.note.show": "Veldu rétta þáttinn. Valið þitt helst, engin skrá færist og hver skrá fer á sama þáttaraðar- og þáttanúmer.",
+	"mediafiles.match.note.artist": "Veldu réttan listamann. Valið þitt helst, engin skrá færist og skrárnar eru settar á plötur nýja listamannsins.",
+	"mediafiles.match.now": "Parað núna",
+	"mediafiles.match.useName": "Nota {name}",
+	"mediafiles.match.failed": "Ekki tókst að breyta pöruninni",
+	"mediafiles.match.done": "Nú parað við {name}",
+	"mediafiles.match.doneBody.movie": "Endurnefna skrár gefur skránum nýja nafnið",
+	"mediafiles.match.doneBody.show": "Skrár án samsvarandi þáttar eru taldar upp í Safn-flipanum",
+	"mediafiles.match.doneBody.artist": "Verið er að setja skrárnar á nýju plöturnar"
 }

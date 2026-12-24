@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Բացված մոտավոր չափը՝ արխիվի տոկոսով",
 	"settings.downloaders.spaceFrom": "Ներբեռնման թղթապանակ",
 	"settings.downloaders.spaceTo": "Բացման թղթապանակ",
-	"settings.downloaders.copy": "Ներմուծման ընթացքում թողնել տեղ լրացուցիչ պատճենի համար բացման սկավառակում։"
+	"settings.downloaders.copy": "Երբ Գրադարանի սկավառակ պատճենելը հայտնի չէ, բացման սկավառակում թողնել տեղ լրացուցիչ պատճենի համար։",
+	"settings.downloaders.builtInHead": "HolyArrs-ի ներկառուցված"
 }

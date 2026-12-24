@@ -462,5 +462,7 @@
 	"music.linkNFiles": "{n} ფაილის დაკავშირება",
 	"music.linkedCount": "დაკავშირებული",
 	"music.notMatchedCount": "შეუსაბამო",
-	"music.linkDone": "მზადაა"
+	"music.linkDone": "მზადაა",
+	"music.genreShown": "ნაჩვენები",
+	"music.genreHidden": "დამალული"
 }

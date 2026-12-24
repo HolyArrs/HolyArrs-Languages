@@ -462,5 +462,7 @@
 	"music.linkNFiles": "ගොනු {n}ක් සම්බන්ධ කරන්න",
 	"music.linkedCount": "සම්බන්ධ කළ",
 	"music.notMatchedCount": "නොගැළපුණු",
-	"music.linkDone": "හරි"
+	"music.linkDone": "හරි",
+	"music.genreShown": "පෙන්වයි",
+	"music.genreHidden": "සඟවා ඇත"
 }

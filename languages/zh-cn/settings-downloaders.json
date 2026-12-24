@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "解压后的预计大小（占压缩包的百分比）",
 	"settings.downloaders.spaceFrom": "下载文件夹",
 	"settings.downloaders.spaceTo": "解压文件夹",
-	"settings.downloaders.copy": "导入期间在解压驱动器上为额外的一份副本留出空间。"
+	"settings.downloaders.copy": "当不清楚是否要复制到媒体库驱动器时，在解压驱动器上为额外的一份副本留出空间。",
+	"settings.downloaders.builtInHead": "HolyArrs 内置"
 }

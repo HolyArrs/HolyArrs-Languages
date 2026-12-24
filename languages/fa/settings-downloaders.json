@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "حجم تخمینی پس از بازکردن آرشیو، به درصدی از آرشیو",
 	"settings.downloaders.spaceFrom": "پوشه دانلود",
 	"settings.downloaders.spaceTo": "پوشه بازکردن آرشیو",
-	"settings.downloaders.copy": "هنگام درون‌ریزی برای یک نسخه اضافی در درایو بازکردن آرشیو جا بگذار."
+	"settings.downloaders.copy": "وقتی کپی شدن به درایو کتابخانه معلوم نیست، برای یک کپی اضافی روی درایو بازکردن آرشیو جا بگذار.",
+	"settings.downloaders.builtInHead": "داخلی HolyArrs"
 }

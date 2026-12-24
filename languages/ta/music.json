@@ -462,5 +462,7 @@
 	"music.linkNFiles": "{n} கோப்புகளை இணை",
 	"music.linkedCount": "இணைக்கப்பட்டன",
 	"music.notMatchedCount": "பொருந்தவில்லை",
-	"music.linkDone": "முடிந்தது"
+	"music.linkDone": "முடிந்தது",
+	"music.genreShown": "தெரிகிறது",
+	"music.genreHidden": "மறைந்தது"
 }

@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "HolyArrs бұл қалтада білетін файлдардың көбі бірден жоғалды. Диск немесе ортақ қалта қосылмаса, алдымен оны қосыңыз.",
 	"library.disk.checked": "Салыстырылған файлдар: {n}",
 	"library.disk.unread": "Қарау мүмкін болмаған файлдар: {n}",
-	"library.disk.ok": "HolyArrs білетіннің бәрі дискіде бар.",
+	"library.disk.ok": "Мұнда түзететін ештеңе жоқ.",
 	"library.disk.gone": "Дискіде жоқ: {n}",
 	"library.disk.back": "Қайта дискіде: {n}",
 	"library.disk.titles": "Дискіде файлы жоқ атаулар: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "{n} атауға маусым қалталары орнатылды",
 	"library.report.seasonFolders.partOne": "{total} атаудың {ok} үшін маусым қалталары орнатылды",
 	"library.report.seasonFolders.partMany": "{total} атаудың {ok} үшін маусым қалталары орнатылды",
-	"library.missingSubs.typeMore": "Алғашқы {n} көрсетілген. Қалғанын табу үшін теріңіз."
+	"library.missingSubs.typeMore": "Алғашқы {n} көрсетілген. Қалғанын табу үшін теріңіз.",
+	"library.disk.still": "Бұрын жоқ деп белгіленген: {n}",
+	"library.disk.stillLeft": "Әлі жоқ және ізделіп жатқан жоқ: {n}. Оларда «Жаңартып тұру» өшірулі, не көшірме қорғалған немесе бос емес.",
+	"library.disk.lookAgain": "Оларды қайта іздеу",
+	"library.disk.confirmLookAgain": "Тізімдегі файлдарды ({n}) қайта іздеу керек пе? HolyArrs тапқанда жаңа көшірмелерді жүктейді. Диск не ортақ қалта тіркелмеген болса, алдымен оны тіркеңіз.",
+	"library.disk.lookingAgain": "Қайта ізделуде: {n}"
 }

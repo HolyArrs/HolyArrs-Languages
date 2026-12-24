@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "नेहमी दोन्ही प्रती मिळवा",
 	"settings.users.bothCopiesHint": "प्रत्येक विनंती त्यांनी न निवडता, सामान्य आणि 4K दोन्ही प्रती जोडते.",
 	"settings.users.libraryAccess": "लायब्ररी प्रवेश",
-	"settings.users.libraryAccessHint": "बंद केल्यास ही व्यक्ती ते कधीच पाहत नाही.",
+	"settings.users.libraryAccessHint": "बंद केल्यास ही व्यक्ती ते कधीच पाहत नाही, एक्सप्लोरमध्येही नाही, आणि त्याची विनंती करू शकत नाही.",
 	"settings.users.accessMovies": "चित्रपट",
 	"settings.users.accessShows": "टीव्ही शो",
 	"settings.users.accessMusic": "संगीत",

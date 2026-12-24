@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby және Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Екеуі де",
-	"settings.naming.deletedTracks": "Жойылған тректер"
+	"settings.naming.deletedTracks": "Жойылған тректер",
+	"settings.naming.deletedEarlier": "Бұрыннан жоқ деп белгіленген файлдар сол күйінде қалады. Оларды да іздеу үшін қалтада «Файлдарды дискімен салыстыру» әрекетін қолданыңыз. Ол «Жаңартып тұру» қосулы файлдарды көрсетеді.",
+	"settings.naming.deletedEarlierLink": "Кітапхана қалталарын ашу"
 }

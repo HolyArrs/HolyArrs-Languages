@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "ഫയലുകൾ നീക്കം ചെയ്തപ്പോൾ മാത്രം",
 	"settings.mediaServers.pathFrom": "HolyArrs പാത്ത്",
 	"settings.mediaServers.pathTo": "സെർവറിലെ അതേ ഫോൾഡർ",
-	"settings.mediaServers.pathHint": "സെർവർ നിങ്ങളുടെ ഫയലുകൾ മറ്റൊരു പാത്തിൽ കാണുന്നുണ്ടെങ്കിൽ മാത്രം",
+	"settings.mediaServers.pathHint": "സെർവർ നിങ്ങളുടെ ഫയലുകൾ മറ്റൊരു പാത്തിൽ കാണുന്നുണ്ടെങ്കിൽ മാത്രം. പല ഫോൾഡറുകൾ ചേരുന്നുവെങ്കിൽ, ഏറ്റവും കൃത്യമായത് ജയിക്കും.",
 	"settings.mediaServers.webUrl": "ബ്രൗസറുകൾക്കുള്ള വിലാസം",
 	"settings.mediaServers.webUrlHint": "ആളുകൾ ഫോണിലോ കമ്പ്യൂട്ടറിലോ സെർവർ തുറക്കുന്ന വിലാസം. അതിലുള്ള ടൈറ്റിൽ പേജുകളിൽ 'ഇതിൽ തുറക്കുക' ബട്ടൺ ചേർക്കും. HolyArrs-ന് മാത്രം എത്താവുന്ന വിലാസമല്ലെങ്കിൽ (ഉദാ. http://jellyfin:8096), മുകളിലെ വിലാസം ഉപയോഗിക്കാൻ ശൂന്യമാക്കി വിടുക.",
 	"settings.mediaServers.local": "ലോക്കൽ നെറ്റ്‌വർക്കിൽ എത്തുക",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "{total} പ്ലേകളിൽ {done} വായിച്ചു",
 	"settings.mediaServers.playback.tautulli.done": "ഇമ്പോർട്ട് പൂർത്തിയായി. ചേർത്ത പ്ലേകൾ: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "നിർത്തുക",
-	"settings.mediaServers.playback.tautulli.stopped": "ഇമ്പോർട്ട് നിർത്തി. ചേർത്ത പ്ലേകൾ: {added}. തുടരാൻ വീണ്ടും പ്രവർത്തിപ്പിക്കുക."
+	"settings.mediaServers.playback.tautulli.stopped": "ഇമ്പോർട്ട് നിർത്തി. ചേർത്ത പ്ലേകൾ: {added}. തുടരാൻ വീണ്ടും പ്രവർത്തിപ്പിക്കുക.",
+	"settings.mediaServers.pathPair": "പാത്ത് ജോഡി {n}",
+	"settings.mediaServers.removePath": "പാത്ത് ജോഡി {n} നീക്കുക"
 }

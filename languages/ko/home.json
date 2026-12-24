@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "라이브러리에 있음",
 	"home.requestAdding": "지금 추가하는 중",
 	"home.requestLooking": "릴리스 찾는 중",
-	"home.requestMore": "+{n}개 더"
+	"home.requestMore": "+{n}개 더",
+	"home.newTitlesTwoWeeks": "2주간의 새 작품",
+	"home.newTitles": "새 작품",
+	"home.workingLow": "정상",
+	"home.ofTotal": "전체 {n}개 중",
+	"home.nFailing": "{n}개 실패",
+	"home.failing": "실패 중",
+	"home.failingLow": "실패 중",
+	"home.warnings": "경고",
+	"home.warnShort": "경고",
+	"home.notices": "알림",
+	"home.moreWaiting": "{n}개 더 대기 중",
+	"home.sizeOnDisk": "디스크 사용 {size}",
+	"home.carousel": "캐러셀",
+	"home.grabbedToday": "오늘 {n}개 선택",
+	"home.importedLow": "가져옴",
+	"home.failedLow": "실패",
+	"home.nIndexer": "인덱서 {n}개"
 }

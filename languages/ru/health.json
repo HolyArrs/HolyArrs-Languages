@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Последняя проверка {when}",
 	"health.sx.updating": "Обновление",
 	"health.sx.copy": "Копировать",
-	"health.sx.noticeSub": "Показывает уведомление, когда выходит новая версия"
+	"health.sx.noticeSub": "Показывает уведомление, когда выходит новая версия",
+	"health.ip.notReported": "пока не сообщалось",
+	"health.ip.sameWord": "тот же",
+	"health.ip.differentWord": "другой",
+	"health.ip.vpnOn": "Загрузки идут с другого адреса, чем HolyArrs. Похоже, ваш VPN включён.",
+	"health.ip.showsOnce": "Появится, когда Загрузчик свяжется с трекерами или пирами."
 }

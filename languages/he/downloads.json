@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "ההתחברות נכשלה",
 	"downloads.hp.signedIn": "התחבר",
 	"downloads.hp.signedOut": "התנתק",
-	"downloads.hp.siloPaths": "יש לבדוק ש-Silo יכול לראות את התיקייה הזו. אם הנתיבים שונים, יש לבדוק את מיפוי הנתיבים בהגדרות > שרתי מדיה.",
+	"downloads.hp.siloPaths": "יש לבדוק ש-Silo יכול לראות את התיקייה הזו. אם הנתיב שלה שונה שם, הוסיפו זוג נתיבים בהגדרות > שרתי מדיה.",
 	"downloads.hp.todayAt": "היום, {time}",
 	"downloads.hp.when": "מתי",
 	"downloads.hp.why": "למה",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs לא הצליח להשהות או להמשיך את ההעברה הזו. בדקו את המוריד.",
 	"downloads.space.behind": "ממתין ל-{name}.",
 	"downloads.space.short": "דרושים עוד {size}.",
-	"downloads.filePoints.language": "לא בשפה הרצויה לפי כללי הבחירה"
+	"downloads.filePoints.language": "לא בשפה הרצויה לפי כללי הבחירה",
+	"downloads.cm.showMore": "הצגת עוד ({shown} מתוך {total})",
+	"downloads.hl.matchChanged": "הותאם כעת ל-{to}, קודם היה {from}",
+	"downloads.hl.addedYou": "נוסף לספרייה על ידך",
+	"downloads.hl.addedAskYou": "נוסף אחרי בקשה שלך",
+	"downloads.hpage.view": "תצוגת היסטוריה",
+	"downloads.hpage.groups": "מקבוצות במעקב שלך"
 }

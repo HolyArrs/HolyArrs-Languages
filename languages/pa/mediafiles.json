@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "ਟ੍ਰੇਲਰ ਫ਼ਾਈਲ ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦ ਹੈ",
 	"mediafiles.trailer.none": "ਇਸ ਟਾਈਟਲ ਲਈ ਕੋਈ ਟ੍ਰੇਲਰ ਨਹੀਂ ਮਿਲਿਆ",
 	"mediafiles.trailer.failed": "ਡਾਊਨਲੋਡ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਬਾਅਦ ਵਿੱਚ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
-	"mediafiles.trailer.couldNot": "ਡਾਊਨਲੋਡ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋ ਸਕਿਆ"
+	"mediafiles.trailer.couldNot": "ਡਾਊਨਲੋਡ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋ ਸਕਿਆ",
+	"mediafiles.match.title": "ਮੇਲ ਬਦਲੋ",
+	"mediafiles.match.search": "ਸਹੀ ਟਾਈਟਲ ਦਾ ਨਾਂ ਜਾਂ id",
+	"mediafiles.match.note.movie": "ਸਹੀ ਫ਼ਿਲਮ ਚੁਣੋ। ਤੁਹਾਡੀਆਂ ਫ਼ਾਈਲਾਂ, ਕਾਪੀਆਂ ਅਤੇ ਪਸੰਦਾਂ ਕਾਇਮ ਰਹਿੰਦੀਆਂ ਹਨ, ਅਤੇ ਕੋਈ ਫ਼ਾਈਲ ਨਹੀਂ ਹਿੱਲਦੀ।",
+	"mediafiles.match.note.show": "ਸਹੀ ਸ਼ੋਅ ਚੁਣੋ। ਤੁਹਾਡੀਆਂ ਪਸੰਦਾਂ ਕਾਇਮ ਰਹਿੰਦੀਆਂ ਹਨ, ਕੋਈ ਫ਼ਾਈਲ ਨਹੀਂ ਹਿੱਲਦੀ, ਅਤੇ ਹਰ ਫ਼ਾਈਲ ਉਸੇ ਸੀਜ਼ਨ ਅਤੇ ਐਪੀਸੋਡ ਨੰਬਰ 'ਤੇ ਜਾਂਦੀ ਹੈ।",
+	"mediafiles.match.note.artist": "ਸਹੀ ਕਲਾਕਾਰ ਚੁਣੋ। ਤੁਹਾਡੀਆਂ ਪਸੰਦਾਂ ਕਾਇਮ ਰਹਿੰਦੀਆਂ ਹਨ, ਕੋਈ ਫ਼ਾਈਲ ਨਹੀਂ ਹਿੱਲਦੀ, ਅਤੇ ਫ਼ਾਈਲਾਂ ਨਵੇਂ ਕਲਾਕਾਰ ਦੀਆਂ ਐਲਬਮਾਂ ਵਿੱਚ ਰੱਖੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।",
+	"mediafiles.match.now": "ਹੁਣ ਦਾ ਮੇਲ",
+	"mediafiles.match.useName": "{name} ਵਰਤੋ",
+	"mediafiles.match.failed": "ਮੇਲ ਬਦਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ",
+	"mediafiles.match.done": "ਹੁਣ {name} ਨਾਲ ਮਿਲਾਇਆ ਗਿਆ ਹੈ",
+	"mediafiles.match.doneBody.movie": "ਫਾਈਲਾਂ ਦੇ ਨਾਮ ਬਦਲੋ ਨਾਲ ਇਸ ਦੀਆਂ ਫ਼ਾਈਲਾਂ ਨੂੰ ਨਵਾਂ ਨਾਂ ਮਿਲਦਾ ਹੈ",
+	"mediafiles.match.doneBody.show": "ਜਿਨ੍ਹਾਂ ਫ਼ਾਈਲਾਂ ਦਾ ਕੋਈ ਮੇਲ ਖਾਂਦਾ ਐਪੀਸੋਡ ਨਹੀਂ, ਉਹ ਲਾਇਬ੍ਰੇਰੀ ਟੈਬ ਵਿੱਚ ਦਿਸਦੀਆਂ ਹਨ",
+	"mediafiles.match.doneBody.artist": "ਇਸ ਦੀਆਂ ਫ਼ਾਈਲਾਂ ਨਵੀਆਂ ਐਲਬਮਾਂ ਵਿੱਚ ਰੱਖੀਆਂ ਜਾ ਰਹੀਆਂ ਹਨ"
 }

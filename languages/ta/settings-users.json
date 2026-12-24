@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "எப்போதும் இரண்டு நகல்களையும் பெறு",
 	"settings.users.bothCopiesHint": "ஒவ்வொரு கோரிக்கையும் அவர்கள் தேர்வு செய்யாமலே நிலையான நகலையும் 4K நகலையும் சேர்க்கும்.",
 	"settings.users.libraryAccess": "நூலக அணுகல்",
-	"settings.users.libraryAccessHint": "அணைத்தால் இவர் இதை ஒருபோதும் பார்க்க மாட்டார்.",
+	"settings.users.libraryAccessHint": "அணைத்தால் இவர் இதை ஒருபோதும் பார்க்க மாட்டார், ஆராய் பக்கத்திலும் கூட, இதைக் கோரவும் முடியாது.",
 	"settings.users.accessMovies": "திரைப்படங்கள்",
 	"settings.users.accessShows": "டிவி நிகழ்ச்சிகள்",
 	"settings.users.accessMusic": "இசை",

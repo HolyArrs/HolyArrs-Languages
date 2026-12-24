@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "A maioría dos ficheiros que HolyArrs coñece neste cartafol desapareceron de golpe. Se unha unidade ou un recurso compartido non está montado, móntao primeiro.",
 	"library.disk.checked": "Ficheiros comparados: {n}",
 	"library.disk.unread": "Ficheiros que non se puideron revisar: {n}",
-	"library.disk.ok": "Todo o que HolyArrs coñece está no disco.",
+	"library.disk.ok": "Aquí non hai nada que arranxar.",
 	"library.disk.gone": "Non están no disco: {n}",
 	"library.disk.back": "De novo no disco: {n}",
 	"library.disk.titles": "Títulos sen ficheiro no disco: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Cartafoles de tempada definidos en {n} títulos",
 	"library.report.seasonFolders.partOne": "Cartafoles de tempada definidos en {ok} de {total} título",
 	"library.report.seasonFolders.partMany": "Cartafoles de tempada definidos en {ok} de {total} títulos",
-	"library.missingSubs.typeMore": "Móstranse os primeiros {n}. Escribe para atopar o resto."
+	"library.missingSubs.typeMore": "Móstranse os primeiros {n}. Escribe para atopar o resto.",
+	"library.disk.still": "Marcados antes como ausentes: {n}",
+	"library.disk.stillLeft": "Seguen faltando e non se buscan: {n}. Teñen Manter ao día desactivado, ou a copia está protexida ou ocupada.",
+	"library.disk.lookAgain": "Buscalos de novo",
+	"library.disk.confirmLookAgain": "Buscar de novo os ficheiros da lista ({n})? HolyArrs descarga copias novas cando as atopa. Se unha unidade ou un recurso compartido non está montado, móntao primeiro.",
+	"library.disk.lookingAgain": "Buscando de novo: {n}"
 }

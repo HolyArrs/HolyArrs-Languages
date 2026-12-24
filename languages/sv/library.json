@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "De flesta filer som HolyArrs känner till i mappen är borta på en gång. Om en enhet eller resurs inte är monterad, montera den först.",
 	"library.disk.checked": "Jämförda filer: {n}",
 	"library.disk.unread": "Filer som inte gick att titta på: {n}",
-	"library.disk.ok": "Allt som HolyArrs känner till finns på disken.",
+	"library.disk.ok": "Inget här behöver åtgärdas.",
 	"library.disk.gone": "Inte på disken: {n}",
 	"library.disk.back": "På disken igen: {n}",
 	"library.disk.titles": "Titlar utan fil på disken: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Säsongsmappar ändrade för {n} titlar",
 	"library.report.seasonFolders.partOne": "Säsongsmappar ändrade för {ok} av {total} titel",
 	"library.report.seasonFolders.partMany": "Säsongsmappar ändrade för {ok} av {total} titlar",
-	"library.missingSubs.typeMore": "Visar de första {n}. Skriv för att hitta resten."
+	"library.missingSubs.typeMore": "Visar de första {n}. Skriv för att hitta resten.",
+	"library.disk.still": "Tidigare markerade som saknade: {n}",
+	"library.disk.stillLeft": "Saknas fortfarande och söks inte efter: {n}. Håll uppdaterad är av för dem, eller så är kopian skyddad eller upptagen.",
+	"library.disk.lookAgain": "Sök efter dem igen",
+	"library.disk.confirmLookAgain": "Söka efter de listade filerna igen ({n})? HolyArrs laddar ned nya kopior när de hittas. Om en enhet eller resurs inte är monterad, montera den först.",
+	"library.disk.lookingAgain": "Söker igen efter: {n}"
 }

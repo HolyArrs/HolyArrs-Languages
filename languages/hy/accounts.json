@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Հարցնել սերիալներ իմ դիտելու ցանկից",
 	"accounts.wetrakr.onSite": "Բացել WeTrakr-ը",
 	"accounts.wetrakr.reading": "WeTrakr-ի դիտելու ցանկը կարդացվում է",
-	"accounts.sso.callbackHttp": "Մուտքը չի աշխատի http:// callback-ով։ Բացեք HolyArrs-ը իր https:// հասցեով (օրինակ՝ reverse proxy-ի հետևում) և նորից պատճենեք callback-ը։"
+	"accounts.sso.callbackHttp": "Մուտքը չի աշխատի http:// callback-ով։ Բացեք HolyArrs-ը իր https:// հասցեով (օրինակ՝ reverse proxy-ի հետևում) և նորից պատճենեք callback-ը։",
+	"accounts.theme.hub.resetDone": "{name} թեման վերադարձավ սկզբնական տեսքին",
+	"accounts.theme.hub.listFailed": "Չհաջողվեց կարդալ թեմաների ցանկը"
 }

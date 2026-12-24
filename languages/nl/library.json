@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "De meeste bestanden die HolyArrs in deze map kent, zijn ineens weg. Is een schijf of share niet gekoppeld, koppel die dan eerst.",
 	"library.disk.checked": "Vergeleken bestanden: {n}",
 	"library.disk.unread": "Bestanden die niet bekeken konden worden: {n}",
-	"library.disk.ok": "Alles wat HolyArrs kent, staat op de schijf.",
+	"library.disk.ok": "Hier valt niets te herstellen.",
 	"library.disk.gone": "Niet op de schijf: {n}",
 	"library.disk.back": "Weer op de schijf: {n}",
 	"library.disk.titles": "Titels zonder bestand op de schijf: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Seizoensmappen gewijzigd voor {n} titels",
 	"library.report.seasonFolders.partOne": "Seizoensmappen gewijzigd voor {ok} van {total} titel",
 	"library.report.seasonFolders.partMany": "Seizoensmappen gewijzigd voor {ok} van {total} titels",
-	"library.missingSubs.typeMore": "De eerste {n} worden getoond. Typ om de rest te vinden."
+	"library.missingSubs.typeMore": "De eerste {n} worden getoond. Typ om de rest te vinden.",
+	"library.disk.still": "Eerder als ontbrekend gemarkeerd: {n}",
+	"library.disk.stillLeft": "Nog steeds ontbrekend en niet gezocht: {n}. Actueel houden staat ervoor uit, of de kopie is beschermd of bezet.",
+	"library.disk.lookAgain": "Opnieuw ernaar zoeken",
+	"library.disk.confirmLookAgain": "De genoemde bestanden opnieuw zoeken ({n})? HolyArrs downloadt nieuwe kopieën als het ze vindt. Is een schijf of share niet gekoppeld, koppel die dan eerst.",
+	"library.disk.lookingAgain": "Wordt opnieuw gezocht: {n}"
 }

@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "ចូលគណនីបរាជ័យ",
 	"downloads.hp.signedIn": "បានចូលគណនី",
 	"downloads.hp.signedOut": "បានចាកចេញ",
-	"downloads.hp.siloPaths": "ពិនិត្យថា Silo អាចមើលឃើញថតនេះ។ បើផ្លូវខុសគ្នា សូមពិនិត្យការផ្គូផ្គងផ្លូវក្នុង ការកំណត់ > ម៉ាស៊ីនមេមេឌៀ។",
+	"downloads.hp.siloPaths": "ពិនិត្យថា Silo អាចមើលឃើញថតនេះ។ បើផ្លូវនៅទីនោះខុសគ្នា សូមបន្ថែមគូផ្លូវក្នុង ការកំណត់ > ម៉ាស៊ីនមេមេឌៀ។",
 	"downloads.hp.todayAt": "ថ្ងៃនេះ, {time}",
 	"downloads.hp.when": "ពេលណា",
 	"downloads.hp.why": "ហេតុអ្វី",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs មិនអាចផ្អាក ឬបន្តការផ្ទេរនេះបានទេ។ សូមពិនិត្យកម្មវិធីទាញយក។",
 	"downloads.space.behind": "កំពុងរង់ចាំ {name}។",
 	"downloads.space.short": "ត្រូវការបន្ថែម {size}។",
-	"downloads.filePoints.language": "ខ្វះភាសាដែលច្បាប់ជ្រើសរើសចង់បាន"
+	"downloads.filePoints.language": "ខ្វះភាសាដែលច្បាប់ជ្រើសរើសចង់បាន",
+	"downloads.cm.showMore": "បង្ហាញបន្ថែម ({shown} នៃ {total})",
+	"downloads.hl.matchChanged": "ឥឡូវផ្គូផ្គងនឹង {to} ពីមុនគឺ {from}",
+	"downloads.hl.addedYou": "អ្នកបានបន្ថែមទៅបណ្ណាល័យ",
+	"downloads.hl.addedAskYou": "បានបន្ថែមតាមសំណើរបស់អ្នក",
+	"downloads.hpage.view": "ទិដ្ឋភាពប្រវត្តិ",
+	"downloads.hpage.groups": "ពីក្រុមដែលអ្នកតាមដាន"
 }

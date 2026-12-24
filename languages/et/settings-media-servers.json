@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "Ainult siis, kui faile eemaldati",
 	"settings.mediaServers.pathFrom": "HolyArrsi tee",
 	"settings.mediaServers.pathTo": "Sama kaust serveris",
-	"settings.mediaServers.pathHint": "Ainult siis, kui server näeb sinu faile mõne teise tee all",
+	"settings.mediaServers.pathHint": "Ainult siis, kui server näeb sinu faile mõne teise tee all. Kui sobib mitu kausta, kehtib kõige täpsem.",
 	"settings.mediaServers.webUrl": "Aadress brauseritele",
 	"settings.mediaServers.webUrlHint": "Aadress, kust inimesed serveri telefonis või arvutis avavad. Lisab Ava-nupu nende pealkirjade lehtedele, mis serveris on. Jäta tühjaks, et kasutada ülalolevat aadressi, kui seda ei ulatu ainult HolyArrs (nt http://jellyfin:8096).",
 	"settings.mediaServers.local": "Luba ligipääs kohtvõrku",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "Loetud {done}/{total} esitust",
 	"settings.mediaServers.playback.tautulli.done": "Import valmis. Lisatud esitusi: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "Peata",
-	"settings.mediaServers.playback.tautulli.stopped": "Import peatatud. Lisatud esitusi: {added}. Jätkamiseks käivita uuesti."
+	"settings.mediaServers.playback.tautulli.stopped": "Import peatatud. Lisatud esitusi: {added}. Jätkamiseks käivita uuesti.",
+	"settings.mediaServers.pathPair": "Teepaar {n}",
+	"settings.mediaServers.removePath": "Eemalda teepaar {n}"
 }

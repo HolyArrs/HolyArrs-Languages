@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Dimensiune estimată după despachetare, ca procent din arhivă",
 	"settings.downloaders.spaceFrom": "Folder de descărcare",
 	"settings.downloaders.spaceTo": "Folder de despachetare",
-	"settings.downloaders.copy": "Lasă loc pentru o copie în plus pe unitatea de despachetare în timpul importului."
+	"settings.downloaders.copy": "Lasă loc pentru o copie în plus pe unitatea de despachetare când nu se cunoaște nicio copiere pe unitatea Bibliotecii.",
+	"settings.downloaders.builtInHead": "HolyArrs Integrat"
 }

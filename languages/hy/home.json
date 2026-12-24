@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Գրադարանում",
 	"home.requestAdding": "Հիմա ավելացվում է",
 	"home.requestLooking": "Թողարկում է փնտրվում",
-	"home.requestMore": "+{n} ևս"
+	"home.requestMore": "+{n} ևս",
+	"home.newTitlesTwoWeeks": "նոր վերնագիր երկու շաբաթում",
+	"home.newTitles": "նոր վերնագիր",
+	"home.workingLow": "աշխատում է",
+	"home.ofTotal": "{n}-ից",
+	"home.nFailing": "{n} ձախողվող",
+	"home.failing": "Ձախողվող",
+	"home.failingLow": "ձախողվող",
+	"home.warnings": "Զգուշացումներ",
+	"home.warnShort": "Զգուշ.",
+	"home.notices": "Ծանուցումներ",
+	"home.moreWaiting": "ևս {n} սպասում է",
+	"home.sizeOnDisk": "{size} սկավառակում",
+	"home.carousel": "պտտվող ցանկ",
+	"home.grabbedToday": "այսօր {n} ուղարկվել է ներբեռնման",
+	"home.importedLow": "ներմուծված",
+	"home.failedLow": "ձախողված",
+	"home.nIndexer": "{n} ինդեքսեր"
 }

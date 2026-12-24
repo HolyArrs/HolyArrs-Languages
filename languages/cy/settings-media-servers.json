@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "Dim ond pan dynnwyd ffeiliau",
 	"settings.mediaServers.pathFrom": "Llwybr HolyArrs",
 	"settings.mediaServers.pathTo": "Yr un ffolder ar y gweinydd",
-	"settings.mediaServers.pathHint": "Dim ond os yw'r gweinydd yn gweld eich ffeiliau o dan lwybr arall",
+	"settings.mediaServers.pathHint": "Dim ond os yw'r gweinydd yn gweld eich ffeiliau o dan lwybr arall. Os yw sawl ffolder yn cyfateb, yr un mwyaf penodol sy'n ennill.",
 	"settings.mediaServers.webUrl": "Cyfeiriad ar gyfer porwyr",
 	"settings.mediaServers.webUrlHint": "Lle mae pobl yn agor y gweinydd ar eu ffôn neu gyfrifiadur. Mae'n ychwanegu botwm Agor yn i'r tudalennau teitl sydd ganddo. Gadewch yn wag i ddefnyddio'r cyfeiriad uchod, oni bai mai dim ond HolyArrs all ei gyrraedd (fel http://jellyfin:8096).",
 	"settings.mediaServers.local": "Cyrraedd y rhwydwaith lleol",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "Darllenwyd {done} o {total} chwaraead",
 	"settings.mediaServers.playback.tautulli.done": "Mewnforio wedi gorffen. Chwaraeadau a ychwanegwyd: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "Stopio",
-	"settings.mediaServers.playback.tautulli.stopped": "Mewnforio wedi'i stopio. Chwaraeadau a ychwanegwyd: {added}. Rhedwch eto i barhau."
+	"settings.mediaServers.playback.tautulli.stopped": "Mewnforio wedi'i stopio. Chwaraeadau a ychwanegwyd: {added}. Rhedwch eto i barhau.",
+	"settings.mediaServers.pathPair": "Pâr llwybrau {n}",
+	"settings.mediaServers.removePath": "Tynnu pâr llwybrau {n}"
 }

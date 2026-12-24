@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby และ Kodi (NFO)",
 	"settings.naming.idFilesBoth": "ทั้งสองแบบ",
-	"settings.naming.deletedTracks": "แทร็กที่ลบแล้ว"
+	"settings.naming.deletedTracks": "แทร็กที่ลบแล้ว",
+	"settings.naming.deletedEarlier": "ไฟล์ที่ทำเครื่องหมายว่าขาดไว้แล้วจะคงอยู่อย่างเดิม หากต้องการค้นหาไฟล์เหล่านั้นด้วย ให้ใช้ ตรวจไฟล์เทียบกับดิสก์ ที่โฟลเดอร์ ระบบจะแสดงรายการที่เปิด อัปเดตให้ทันสมัย ไว้",
+	"settings.naming.deletedEarlierLink": "เปิดโฟลเดอร์ไลบรารี"
 }

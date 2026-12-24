@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Treilera fails jau ir tur",
 	"mediafiles.trailer.none": "Šim nosaukumam treileris netika atrasts",
 	"mediafiles.trailer.failed": "Neizdevās to lejupielādēt. Mēģini vēlāk vēlreiz.",
-	"mediafiles.trailer.couldNot": "Neizdevās sākt lejupielādi"
+	"mediafiles.trailer.couldNot": "Neizdevās sākt lejupielādi",
+	"mediafiles.match.title": "Mainīt atbilstību",
+	"mediafiles.match.search": "Pareizā nosaukums vai id",
+	"mediafiles.match.note.movie": "Izvēlies pareizo filmu. Tavi faili, kopijas un izvēles paliek, un neviens fails netiek pārvietots.",
+	"mediafiles.match.note.show": "Izvēlies pareizo seriālu. Tavas izvēles paliek, neviens fails netiek pārvietots, un katrs fails nonāk pie tā paša sezonas un epizodes numura.",
+	"mediafiles.match.note.artist": "Izvēlies pareizo izpildītāju. Tavas izvēles paliek, neviens fails netiek pārvietots, un faili tiek novietoti jaunā izpildītāja albumos.",
+	"mediafiles.match.now": "Pašreizējā atbilstība",
+	"mediafiles.match.useName": "Izmantot {name}",
+	"mediafiles.match.failed": "Neizdevās mainīt atbilstību",
+	"mediafiles.match.done": "Tagad sasaistīts ar {name}",
+	"mediafiles.match.doneBody.movie": "Pārdēvēt failus piešķirs failiem jauno nosaukumu",
+	"mediafiles.match.doneBody.show": "Faili bez atbilstošas epizodes ir uzskaitīti cilnē Bibliotēka",
+	"mediafiles.match.doneBody.artist": "Tā faili tiek novietoti jaunajos albumos"
 }

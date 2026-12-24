@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Нэвтрэлт амжилтгүй",
 	"downloads.hp.signedIn": "Нэвтэрсэн",
 	"downloads.hp.signedOut": "Гарсан",
-	"downloads.hp.siloPaths": "Silo энэ хавтсыг харж чадаж байгаа эсэхийг шалгана уу. Замууд өөр бол Тохиргоо > Медиа серверүүд хэсгийн замын харгалзааг шалгана уу.",
+	"downloads.hp.siloPaths": "Silo энэ хавтсыг харж чадаж байгаа эсэхийг шалгана уу. Тэнд зам нь өөр бол Тохиргоо > Медиа серверүүд хэсэгт замын хос нэмнэ үү.",
 	"downloads.hp.todayAt": "Өнөөдөр, {time}",
 	"downloads.hp.when": "Хэзээ",
 	"downloads.hp.why": "Яагаад",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs энэ шилжүүлгийг түр зогсоох эсвэл үргэлжлүүлж чадсангүй. Татагчийг шалгана уу.",
 	"downloads.space.behind": "{name}-г хүлээж байна.",
 	"downloads.space.short": "Дахиад {size} хэрэгтэй.",
-	"downloads.filePoints.language": "Сонголтын дүрмийн хүссэн хэл биш"
+	"downloads.filePoints.language": "Сонголтын дүрмийн хүссэн хэл биш",
+	"downloads.cm.showMore": "Илүүг харуулах ({total}-с {shown})",
+	"downloads.hl.matchChanged": "Одоо {to}-тэй тааруулсан, өмнө нь {from} байсан",
+	"downloads.hl.addedYou": "Та Санд нэмсэн",
+	"downloads.hl.addedAskYou": "Таны хүсэлтийн дараа нэмэгдсэн",
+	"downloads.hpage.view": "Түүхийн харагдац",
+	"downloads.hpage.groups": "Таны дагадаг бүлгүүдээс"
 }

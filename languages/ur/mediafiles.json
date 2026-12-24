@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "ٹریلر فائل پہلے سے موجود ہے",
 	"mediafiles.trailer.none": "اس ٹائٹل کا کوئی ٹریلر نہیں ملا",
 	"mediafiles.trailer.failed": "ڈاؤن لوڈ نہیں ہو سکا۔ بعد میں دوبارہ کوشش کریں۔",
-	"mediafiles.trailer.couldNot": "ڈاؤن لوڈ شروع نہیں ہو سکا"
+	"mediafiles.trailer.couldNot": "ڈاؤن لوڈ شروع نہیں ہو سکا",
+	"mediafiles.match.title": "میچ بدلیں",
+	"mediafiles.match.search": "درست والے کا نام یا id",
+	"mediafiles.match.note.movie": "درست فلم چنیں۔ آپ کی فائلیں، کاپیاں اور انتخاب برقرار رہتے ہیں، اور کوئی فائل منتقل نہیں ہوتی۔",
+	"mediafiles.match.note.show": "درست شو چنیں۔ آپ کے انتخاب برقرار رہتے ہیں، کوئی فائل منتقل نہیں ہوتی، اور ہر فائل اسی سیزن اور قسط نمبر پر جاتی ہے۔",
+	"mediafiles.match.note.artist": "درست فنکار چنیں۔ آپ کے انتخاب برقرار رہتے ہیں، کوئی فائل منتقل نہیں ہوتی، اور فائلیں نئے فنکار کے البمز پر رکھی جاتی ہیں۔",
+	"mediafiles.match.now": "موجودہ میچ",
+	"mediafiles.match.useName": "{name} استعمال کریں",
+	"mediafiles.match.failed": "میچ بدلا نہیں جا سکا",
+	"mediafiles.match.done": "اب {name} سے میچ ہے",
+	"mediafiles.match.doneBody.movie": "\"فائلوں کا نام بدلیں\" اس کی فائلوں کو نیا نام دیتا ہے",
+	"mediafiles.match.doneBody.show": "جن فائلوں کی کوئی میل کھاتی قسط نہیں وہ لائبریری ٹیب میں درج ہیں",
+	"mediafiles.match.doneBody.artist": "اس کی فائلیں نئے البمز پر رکھی جا رہی ہیں"
 }

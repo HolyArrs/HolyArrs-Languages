@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Повечето файлове, които HolyArrs знае в тази папка, изчезнаха наведнъж. Ако диск или споделена папка не е монтирана, първо я монтирайте.",
 	"library.disk.checked": "Сравнени файлове: {n}",
 	"library.disk.unread": "Файлове, които не можаха да се прегледат: {n}",
-	"library.disk.ok": "Всичко, което HolyArrs знае, е на диска.",
+	"library.disk.ok": "Тук няма нищо за поправяне.",
 	"library.disk.gone": "Не са на диска: {n}",
 	"library.disk.back": "Отново на диска: {n}",
 	"library.disk.titles": "Заглавия без файл на диска: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Папките за сезони са променени за {n} заглавия",
 	"library.report.seasonFolders.partOne": "Папките за сезони са променени за {ok} от {total} заглавие",
 	"library.report.seasonFolders.partMany": "Папките за сезони са променени за {ok} от {total} заглавия",
-	"library.missingSubs.typeMore": "Показват се първите {n}. Пишете, за да намерите останалите."
+	"library.missingSubs.typeMore": "Показват се първите {n}. Пишете, за да намерите останалите.",
+	"library.disk.still": "Отбелязани като липсващи по-рано: {n}",
+	"library.disk.stillLeft": "Все още липсват и не се търсят: {n}. За тях „Поддържане актуално“ е изключено или копието е защитено или заето.",
+	"library.disk.lookAgain": "Търсене отново",
+	"library.disk.confirmLookAgain": "Да се търсят ли отново изброените файлове ({n})? HolyArrs изтегля нови копия, когато ги намери. Ако диск или споделена папка не са монтирани, първо ги монтирайте.",
+	"library.disk.lookingAgain": "Търсят се отново: {n}"
 }

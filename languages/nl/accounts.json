@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Series aanvragen uit mijn kijklijst",
 	"accounts.wetrakr.onSite": "WeTrakr openen",
 	"accounts.wetrakr.reading": "WeTrakr-kijklijst lezen",
-	"accounts.sso.callbackHttp": "Inloggen werkt niet met een http://-callback. Open HolyArrs op het https://-adres (bijvoorbeeld achter een reverse proxy) en kopieer de callback opnieuw."
+	"accounts.sso.callbackHttp": "Inloggen werkt niet met een http://-callback. Open HolyArrs op het https://-adres (bijvoorbeeld achter een reverse proxy) en kopieer de callback opnieuw.",
+	"accounts.theme.hub.resetDone": "{name} is weer het origineel",
+	"accounts.theme.hub.listFailed": "Kon de themalijst niet lezen"
 }

@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Yn y Llyfrgell",
 	"home.requestAdding": "Yn ei ychwanegu nawr",
 	"home.requestLooking": "Yn chwilio am ryddhad",
-	"home.requestMore": "+{n} arall"
+	"home.requestMore": "+{n} arall",
+	"home.newTitlesTwoWeeks": "teitlau newydd mewn pythefnos",
+	"home.newTitles": "teitlau newydd",
+	"home.workingLow": "yn gweithio",
+	"home.ofTotal": "o {n}",
+	"home.nFailing": "{n} yn methu",
+	"home.failing": "Yn methu",
+	"home.failingLow": "yn methu",
+	"home.warnings": "Rhybuddion",
+	"home.warnShort": "Rhybudd",
+	"home.notices": "Hysbysiadau",
+	"home.moreWaiting": "{n} arall yn aros",
+	"home.sizeOnDisk": "{size} ar y ddisg",
+	"home.carousel": "carwsél",
+	"home.grabbedToday": "{n} wedi'u cipio heddiw",
+	"home.importedLow": "mewnforiwyd",
+	"home.failedLow": "methwyd",
+	"home.nIndexer": "{n} mynegeiwr"
 }

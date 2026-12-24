@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Kutubxonada",
 	"home.requestAdding": "Hozir qo'shilmoqda",
 	"home.requestLooking": "Reliz qidirilmoqda",
-	"home.requestMore": "yana +{n} ta"
+	"home.requestMore": "yana +{n} ta",
+	"home.newTitlesTwoWeeks": "ikki haftada yangi nom",
+	"home.newTitles": "yangi nom",
+	"home.workingLow": "ishlayapti",
+	"home.ofTotal": "/ {n}",
+	"home.nFailing": "{n} ta nosoz",
+	"home.failing": "Nosoz",
+	"home.failingLow": "nosoz",
+	"home.warnings": "Ogohlantirishlar",
+	"home.warnShort": "Ogoh.",
+	"home.notices": "Eslatmalar",
+	"home.moreWaiting": "Yana {n} tasi kutmoqda",
+	"home.sizeOnDisk": "diskda {size}",
+	"home.carousel": "karusel",
+	"home.grabbedToday": "bugun {n} ta olindi",
+	"home.importedLow": "import qilindi",
+	"home.failedLow": "muvaffaqiyatsiz",
+	"home.nIndexer": "{n} ta indekser"
 }

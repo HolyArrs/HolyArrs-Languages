@@ -462,5 +462,7 @@
 	"music.linkNFiles": "{n} फ़ाइलें जोड़ें",
 	"music.linkedCount": "जुड़ी",
 	"music.notMatchedCount": "मेल नहीं",
-	"music.linkDone": "हो गया"
+	"music.linkDone": "हो गया",
+	"music.genreShown": "दिख रहा",
+	"music.genreHidden": "छिपा"
 }

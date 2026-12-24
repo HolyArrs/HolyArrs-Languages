@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "Len keď sa súbory odstránili",
 	"settings.mediaServers.pathFrom": "Cesta v HolyArrs",
 	"settings.mediaServers.pathTo": "Rovnaký priečinok na serveri",
-	"settings.mediaServers.pathHint": "Len ak server vidí vaše súbory pod inou cestou",
+	"settings.mediaServers.pathHint": "Len ak server vidí vaše súbory pod inou cestou. Ak zodpovedá viac priečinkov, vyhráva ten najkonkrétnejší.",
 	"settings.mediaServers.webUrl": "Adresa pre prehliadače",
 	"settings.mediaServers.webUrlHint": "Adresa, na ktorej ľudia otvárajú server v telefóne alebo počítači. Pridá tlačidlo Otvoriť na stránky titulov, ktoré server má. Nechajte prázdne pre adresu vyššie, ak ju nedosiahne iba HolyArrs (napr. http://jellyfin:8096).",
 	"settings.mediaServers.local": "Dosiahnuť lokálnu sieť",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "Prečítaných {done} z {total} prehratí",
 	"settings.mediaServers.playback.tautulli.done": "Import sa dokončil. Pridané prehratia: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "Zastaviť",
-	"settings.mediaServers.playback.tautulli.stopped": "Import bol zastavený. Pridané prehratia: {added}. Ak chcete pokračovať, spustite ho znova."
+	"settings.mediaServers.playback.tautulli.stopped": "Import bol zastavený. Pridané prehratia: {added}. Ak chcete pokračovať, spustite ho znova.",
+	"settings.mediaServers.pathPair": "Dvojica ciest {n}",
+	"settings.mediaServers.removePath": "Odstrániť dvojicu ciest {n}"
 }

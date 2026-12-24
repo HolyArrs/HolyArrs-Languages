@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "ورود ناموفق بود",
 	"downloads.hp.signedIn": "وارد شد",
 	"downloads.hp.signedOut": "خارج شد",
-	"downloads.hp.siloPaths": "بررسی کنید Silo این پوشه را ببیند. اگر مسیرها فرق دارند، نگاشت مسیر را در تنظیمات > سرورهای رسانه بررسی کنید.",
+	"downloads.hp.siloPaths": "بررسی کن Silo این پوشه را ببیند. اگر مسیرش آنجا فرق دارد، در تنظیمات > سرورهای رسانه یک جفت مسیر اضافه کن.",
 	"downloads.hp.todayAt": "امروز، {time}",
 	"downloads.hp.when": "چه زمانی",
 	"downloads.hp.why": "چرا",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs نتوانست این انتقال را متوقف یا از سر بگیرد. دانلودر را بررسی کنید.",
 	"downloads.space.behind": "در انتظار {name}.",
 	"downloads.space.short": "{size} دیگر لازم است.",
-	"downloads.filePoints.language": "زبان دلخواه قوانین انتخاب را ندارد"
+	"downloads.filePoints.language": "زبان دلخواه قوانین انتخاب را ندارد",
+	"downloads.cm.showMore": "نمایش بیشتر ({shown} از {total})",
+	"downloads.hl.matchChanged": "اکنون با {to} مطابق شده، قبلاً {from} بود",
+	"downloads.hl.addedYou": "خودت به کتابخانه اضافه کردی",
+	"downloads.hl.addedAskYou": "پس از درخواست تو اضافه شد",
+	"downloads.hpage.view": "نمای تاریخچه",
+	"downloads.hpage.groups": "از گروه‌هایی که دنبال می‌کنی"
 }

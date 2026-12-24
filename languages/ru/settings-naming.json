@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby и Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Оба",
-	"settings.naming.deletedTracks": "Удалённые треки"
+	"settings.naming.deletedTracks": "Удалённые треки",
+	"settings.naming.deletedEarlier": "Файлы, уже помеченные пропавшими, остаются как есть. Чтобы искать и их, используйте «Сверить файлы с диском» для папки. Там перечислены те, у которых включено «Держать актуальным».",
+	"settings.naming.deletedEarlierLink": "Открыть папки Медиатеки"
 }

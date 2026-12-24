@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Există deja un fișier trailer",
 	"mediafiles.trailer.none": "Nu s-a găsit niciun trailer pentru acest titlu",
 	"mediafiles.trailer.failed": "Nu s-a putut descărca. Încearcă mai târziu.",
-	"mediafiles.trailer.couldNot": "Nu s-a putut porni descărcarea"
+	"mediafiles.trailer.couldNot": "Nu s-a putut porni descărcarea",
+	"mediafiles.match.title": "Schimbă potrivirea",
+	"mediafiles.match.search": "Numele sau ID-ul celui corect",
+	"mediafiles.match.note.movie": "Alege filmul corect. Fișierele, copiile și alegerile tale rămân, și niciun fișier nu se mută.",
+	"mediafiles.match.note.show": "Alege serialul corect. Alegerile tale rămân, niciun fișier nu se mută, iar fiecare fișier ajunge la același număr de sezon și episod.",
+	"mediafiles.match.note.artist": "Alege artistul corect. Alegerile tale rămân, niciun fișier nu se mută, iar fișierele sunt puse pe albumele noului artist.",
+	"mediafiles.match.now": "Potrivit acum cu",
+	"mediafiles.match.useName": "Folosește {name}",
+	"mediafiles.match.failed": "Potrivirea nu a putut fi schimbată",
+	"mediafiles.match.done": "Acum potrivit cu {name}",
+	"mediafiles.match.doneBody.movie": "Redenumește fișierele le dă fișierelor noul nume",
+	"mediafiles.match.doneBody.show": "Fișierele fără un episod potrivit apar în fila Bibliotecă",
+	"mediafiles.match.doneBody.artist": "Fișierele lui sunt puse pe albumele noi"
 }

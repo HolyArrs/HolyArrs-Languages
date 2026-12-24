@@ -462,5 +462,7 @@
 	"music.linkNFiles": "ลิงก์ {n} ไฟล์",
 	"music.linkedCount": "ลิงก์แล้ว",
 	"music.notMatchedCount": "ไม่ตรงกัน",
-	"music.linkDone": "เสร็จ"
+	"music.linkDone": "เสร็จ",
+	"music.genreShown": "แสดงอยู่",
+	"music.genreHidden": "ซ่อนอยู่"
 }

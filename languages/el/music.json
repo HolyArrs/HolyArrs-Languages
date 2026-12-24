@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Σύνδεση {n} αρχείων",
 	"music.linkedCount": "συνδέθηκαν",
 	"music.notMatchedCount": "χωρίς αντιστοίχιση",
-	"music.linkDone": "Τέλος"
+	"music.linkDone": "Τέλος",
+	"music.genreShown": "εμφανίζεται",
+	"music.genreHidden": "κρυμμένο"
 }

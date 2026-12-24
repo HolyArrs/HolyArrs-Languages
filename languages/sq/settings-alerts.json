@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "Ndize",
 	"settings.alerts.turnedOn": "{name} është ndezur",
 	"settings.alerts.emailLead": "Serverat e postës që HolyArrs përdor për të dërguar Njoftime me email.",
-	"settings.alerts.everyPlace": "Për çdo vend"
+	"settings.alerts.everyPlace": "Për çdo vend",
+	"settings.alerts.secPort": "{name} (porta {port})"
 }

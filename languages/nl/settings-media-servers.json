@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "Alleen als bestanden zijn verwijderd",
 	"settings.mediaServers.pathFrom": "Pad in HolyArrs",
 	"settings.mediaServers.pathTo": "Dezelfde map op de server",
-	"settings.mediaServers.pathHint": "Alleen als de server je bestanden onder een ander pad ziet",
+	"settings.mediaServers.pathHint": "Alleen als de server je bestanden onder een ander pad ziet. Passen er meerdere mappen, dan wint de meest specifieke.",
 	"settings.mediaServers.webUrl": "Adres voor browsers",
 	"settings.mediaServers.webUrlHint": "Waar mensen de server openen op hun telefoon of computer. Voegt een Openen-knop toe aan de titelpagina’s die hij heeft. Laat leeg om het adres hierboven te gebruiken, tenzij alleen HolyArrs het bereikt (zoals http://jellyfin:8096).",
 	"settings.mediaServers.local": "Het lokale netwerk bereiken",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "{done} van {total} afspeelmomenten gelezen",
 	"settings.mediaServers.playback.tautulli.done": "Importeren klaar. Toegevoegde afspeelmomenten: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "Stoppen",
-	"settings.mediaServers.playback.tautulli.stopped": "Importeren gestopt. Toegevoegde afspeelmomenten: {added}. Start het opnieuw om verder te gaan."
+	"settings.mediaServers.playback.tautulli.stopped": "Importeren gestopt. Toegevoegde afspeelmomenten: {added}. Start het opnieuw om verder te gaan.",
+	"settings.mediaServers.pathPair": "Padenpaar {n}",
+	"settings.mediaServers.removePath": "Padenpaar {n} verwijderen"
 }

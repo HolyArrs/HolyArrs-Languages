@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "예고편 파일이 이미 있습니다",
 	"mediafiles.trailer.none": "이 타이틀의 예고편을 찾지 못했습니다",
 	"mediafiles.trailer.failed": "다운로드하지 못했습니다. 나중에 다시 시도하세요.",
-	"mediafiles.trailer.couldNot": "다운로드를 시작하지 못했습니다"
+	"mediafiles.trailer.couldNot": "다운로드를 시작하지 못했습니다",
+	"mediafiles.match.title": "연결 변경",
+	"mediafiles.match.search": "올바른 작품의 이름이나 ID",
+	"mediafiles.match.note.movie": "올바른 영화를 고르세요. 파일, 사본, 선택 사항은 그대로 남고 파일은 이동하지 않습니다.",
+	"mediafiles.match.note.show": "올바른 시리즈를 고르세요. 선택 사항은 그대로 남고, 파일은 이동하지 않으며, 각 파일은 같은 시즌과 에피소드 번호에 연결됩니다.",
+	"mediafiles.match.note.artist": "올바른 아티스트를 고르세요. 선택 사항은 그대로 남고, 파일은 이동하지 않으며, 새 아티스트의 앨범에 배치됩니다.",
+	"mediafiles.match.now": "현재 연결",
+	"mediafiles.match.useName": "{name} 사용",
+	"mediafiles.match.failed": "연결을 변경하지 못했습니다",
+	"mediafiles.match.done": "이제 {name}에 연결됨",
+	"mediafiles.match.doneBody.movie": "파일 이름 바꾸기를 하면 파일에 새 이름이 적용됩니다",
+	"mediafiles.match.doneBody.show": "맞는 에피소드가 없는 파일은 라이브러리 탭에 표시됩니다",
+	"mediafiles.match.doneBody.artist": "파일을 새 앨범에 배치하는 중입니다"
 }

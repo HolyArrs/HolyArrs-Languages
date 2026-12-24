@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin، Emby او Kodi (NFO)",
 	"settings.naming.idFilesBoth": "دواړه",
-	"settings.naming.deletedTracks": "ړنګ شوي ټریکونه"
+	"settings.naming.deletedTracks": "ړنګ شوي ټریکونه",
+	"settings.naming.deletedEarlier": "هغه فایلونه چې مخکې ورک نښه شوي همداسې پاتې کېږي. د هغو د لټولو لپاره هم، په فولډر «فایلونه له ډیسک سره پرتله کړئ» وکاروئ. هغه لیستوي چې «تازه یې وساتئ» ورته روښانه دی.",
+	"settings.naming.deletedEarlierLink": "د کتابتون فولډرونه پرانیزئ"
 }

@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "A la Biblioteca",
 	"home.requestAdding": "S'està afegint ara",
 	"home.requestLooking": "Cercant un Llançament",
-	"home.requestMore": "+{n} més"
+	"home.requestMore": "+{n} més",
+	"home.newTitlesTwoWeeks": "títols nous en dues setmanes",
+	"home.newTitles": "títols nous",
+	"home.workingLow": "funcionant",
+	"home.ofTotal": "de {n}",
+	"home.nFailing": "{n} amb error",
+	"home.failing": "Amb error",
+	"home.failingLow": "amb error",
+	"home.warnings": "Advertiments",
+	"home.warnShort": "Avisos",
+	"home.notices": "Notes",
+	"home.moreWaiting": "{n} més en espera",
+	"home.sizeOnDisk": "{size} al disc",
+	"home.carousel": "carrusel",
+	"home.grabbedToday": "{n} triats avui",
+	"home.importedLow": "importats",
+	"home.failedLow": "fallits",
+	"home.nIndexer": "{n} indexador"
 }

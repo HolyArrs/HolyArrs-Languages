@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Arvioitu purettu koko prosenttina arkistosta",
 	"settings.downloaders.spaceFrom": "Latauskansio",
 	"settings.downloaders.spaceTo": "Purkukansio",
-	"settings.downloaders.copy": "Varaa tilaa ylimääräiselle kopiolle purka-asemalla tuonnin aikana."
+	"settings.downloaders.copy": "Jätä purkuasemalle tilaa ylimääräiselle kopiolle, kun kopiointia kirjastoasemalle ei tiedetä.",
+	"settings.downloaders.builtInHead": "HolyArrsin sisäinen"
 }

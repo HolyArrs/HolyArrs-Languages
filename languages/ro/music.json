@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Leagă {n} fișiere",
 	"music.linkedCount": "legate",
 	"music.notMatchedCount": "nepotrivite",
-	"music.linkDone": "Gata"
+	"music.linkDone": "Gata",
+	"music.genreShown": "afișat",
+	"music.genreHidden": "ascuns"
 }

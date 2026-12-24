@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Primește mereu ambele copii",
 	"settings.users.bothCopiesHint": "Fiecare cerere adaugă copia standard și copia 4K, fără să aleagă.",
 	"settings.users.libraryAccess": "Acces la bibliotecă",
-	"settings.users.libraryAccessHint": "Dezactivat, această persoană nu îl vede niciodată.",
+	"settings.users.libraryAccessHint": "Dezactivat, această persoană nu îl vede niciodată, nici în Explorează, și nu îl poate cere.",
 	"settings.users.accessMovies": "Filme",
 	"settings.users.accessShows": "Seriale",
 	"settings.users.accessMusic": "Muzică",

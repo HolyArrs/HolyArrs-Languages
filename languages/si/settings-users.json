@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "සැමවිටම පිටපත් දෙකම ලබා ගන්න",
 	"settings.users.bothCopiesHint": "සෑම ඉල්ලීමක්ම, තෝරා ගැනීමකින් තොරව, සම්මත සහ 4K පිටපත් එක් කරයි.",
 	"settings.users.libraryAccess": "පුස්තකාල ප්‍රවේශය",
-	"settings.users.libraryAccessHint": "අක්‍රිය නම් මෙම පුද්ගලයාට එය කිසිවිට නොපෙනේ.",
+	"settings.users.libraryAccessHint": "අක්‍රිය නම් මෙම පුද්ගලයාට එය කිසිවිට නොපෙනේ, ගවේෂණයේ පවා නොවේ, ඉල්ලීමටද නොහැක.",
 	"settings.users.accessMovies": "චිත්‍රපට",
 	"settings.users.accessShows": "TV වැඩසටහන්",
 	"settings.users.accessMusic": "සංගීතය",

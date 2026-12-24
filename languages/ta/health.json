@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "கடைசியாகச் சோதித்தது {when}",
 	"health.sx.updating": "புதுப்பிக்கிறது",
 	"health.sx.copy": "நகலெடு",
-	"health.sx.noticeSub": "ஒன்று வெளியானதும் அறிவிப்பைக் காட்டும்"
+	"health.sx.noticeSub": "ஒன்று வெளியானதும் அறிவிப்பைக் காட்டும்",
+	"health.ip.notReported": "இன்னும் தெரியவில்லை",
+	"health.ip.sameWord": "அதே",
+	"health.ip.differentWord": "வேறு",
+	"health.ip.vpnOn": "பதிவிறக்கங்கள் HolyArrs-ஐ விட வேறு முகவரி வழியாகச் செல்கின்றன. உங்கள் VPN இயங்குவதாகத் தெரிகிறது.",
+	"health.ip.showsOnce": "பதிவிறக்கி டிராக்கர்களையோ பியர்களையோ அடைந்ததும் தெரியும்."
 }

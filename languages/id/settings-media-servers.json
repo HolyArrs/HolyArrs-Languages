@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "Hanya saat file dihapus",
 	"settings.mediaServers.pathFrom": "Path HolyArrs",
 	"settings.mediaServers.pathTo": "Folder yang sama di server",
-	"settings.mediaServers.pathHint": "Hanya jika server melihat file kamu di path lain",
+	"settings.mediaServers.pathHint": "Hanya jika server melihat file Anda di path lain. Jika beberapa folder cocok, yang paling spesifik menang.",
 	"settings.mediaServers.webUrl": "Alamat untuk browser",
 	"settings.mediaServers.webUrlHint": "Alamat tempat semua orang membuka server di ponsel atau komputer. Menambahkan tombol Buka ke halaman judul yang dimilikinya. Biarkan kosong untuk memakai alamat di atas, kecuali hanya HolyArrs yang bisa menjangkaunya (seperti http://jellyfin:8096).",
 	"settings.mediaServers.local": "Jangkau jaringan lokal",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "{done} dari {total} pemutaran dibaca",
 	"settings.mediaServers.playback.tautulli.done": "Impor selesai. Pemutaran ditambahkan: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "Berhenti",
-	"settings.mediaServers.playback.tautulli.stopped": "Impor dihentikan. Pemutaran ditambahkan: {added}. Jalankan lagi untuk melanjutkan."
+	"settings.mediaServers.playback.tautulli.stopped": "Impor dihentikan. Pemutaran ditambahkan: {added}. Jalankan lagi untuk melanjutkan.",
+	"settings.mediaServers.pathPair": "Pasangan path {n}",
+	"settings.mediaServers.removePath": "Hapus pasangan path {n}"
 }

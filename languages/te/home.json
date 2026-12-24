@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "లైబ్రరీలో ఉంది",
 	"home.requestAdding": "ఇప్పుడు జోడిస్తోంది",
 	"home.requestLooking": "రిలీజ్ కోసం వెతుకుతోంది",
-	"home.requestMore": "+{n} మరిన్ని"
+	"home.requestMore": "+{n} మరిన్ని",
+	"home.newTitlesTwoWeeks": "రెండు వారాల్లో కొత్త టైటిల్‌లు",
+	"home.newTitles": "కొత్త టైటిల్‌లు",
+	"home.workingLow": "పని చేస్తున్నాయి",
+	"home.ofTotal": "{n}లో",
+	"home.nFailing": "{n} విఫలం",
+	"home.failing": "విఫలం",
+	"home.failingLow": "విఫలం",
+	"home.warnings": "హెచ్చరికలు",
+	"home.warnShort": "హెచ్చ.",
+	"home.notices": "సూచనలు",
+	"home.moreWaiting": "మరో {n} వేచి ఉన్నాయి",
+	"home.sizeOnDisk": "డిస్క్‌లో {size}",
+	"home.carousel": "క్యారౌసెల్",
+	"home.grabbedToday": "ఈరోజు {n} తీసుకున్నాం",
+	"home.importedLow": "దిగుమతి అయ్యాయి",
+	"home.failedLow": "విఫలం",
+	"home.nIndexer": "{n} ఇండెక్సర్"
 }

@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Usayizi olinganiselwe ovuliwe njengephesenti lefayela eliqinile",
 	"settings.downloaders.spaceFrom": "Ifolda yokulanda",
 	"settings.downloaders.spaceTo": "Ifolda yokuvula",
-	"settings.downloaders.copy": "Shiya isikhala sekhophi eyengeziwe kudrayivu yokuvula ngesikhathi sokungenisa."
+	"settings.downloaders.copy": "Shiya isikhala sekhophi eyengeziwe kudrayivu yokuvula uma kungaziwa ukukopishelwa kudrayivu yoMtapo.",
+	"settings.downloaders.builtInHead": "Okwakhelwe ngaphakathi kwe-HolyArrs"
 }

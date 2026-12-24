@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "HolyArrs लाई यो फोल्डरमा थाहा भएका धेरैजसो फाइलहरू एकैपटक हराएका छन्। ड्राइभ वा सेयर माउन्ट छैन भने पहिले माउन्ट गर्नुहोस्।",
 	"library.disk.checked": "तुलना गरिएका फाइलहरू: {n}",
 	"library.disk.unread": "हेर्न नसकिएका फाइलहरू: {n}",
-	"library.disk.ok": "HolyArrs लाई थाहा भएका सबै डिस्कमा छन्।",
+	"library.disk.ok": "यहाँ सच्याउनुपर्ने केही छैन।",
 	"library.disk.gone": "डिस्कमा छैन: {n}",
 	"library.disk.back": "फेरि डिस्कमा: {n}",
 	"library.disk.titles": "डिस्कमा फाइल नभएका शीर्षकहरू: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "{n} शीर्षकमा सिजन फोल्डर राखियो",
 	"library.report.seasonFolders.partOne": "{total} मध्ये {ok} शीर्षकमा सिजन फोल्डर राखियो",
 	"library.report.seasonFolders.partMany": "{total} मध्ये {ok} शीर्षकमा सिजन फोल्डर राखियो",
-	"library.missingSubs.typeMore": "पहिलो {n} देखाउँदै। बाँकी खोज्न टाइप गर्नुहोस्।"
+	"library.missingSubs.typeMore": "पहिलो {n} देखाउँदै। बाँकी खोज्न टाइप गर्नुहोस्।",
+	"library.disk.still": "पहिले हराएको चिन्ह लगाइएका: {n}",
+	"library.disk.stillLeft": "अझै हराइरहेका र नखोजिएका: {n}। तिनका लागि \"अद्यावधिक राख्नुहोस्\" बन्द छ, वा प्रति सुरक्षित वा व्यस्त छ।",
+	"library.disk.lookAgain": "तिनलाई फेरि खोज्नुहोस्",
+	"library.disk.confirmLookAgain": "सूचीका फाइलहरू फेरि खोज्ने ({n})? भेटिएपछि HolyArrs ले नयाँ प्रति डाउनलोड गर्छ। कुनै ड्राइभ वा सेयर mount छैन भने पहिले mount गर्नुहोस्।",
+	"library.disk.lookingAgain": "फेरि खोजिँदै: {n}"
 }

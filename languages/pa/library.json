@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "HolyArrs ਇਸ ਫ਼ੋਲਡਰ ਵਿੱਚ ਜੋ ਫ਼ਾਈਲਾਂ ਜਾਣਦਾ ਹੈ, ਉਹਨਾਂ ਵਿੱਚੋਂ ਜ਼ਿਆਦਾਤਰ ਇੱਕੋ ਵਾਰ ਗਾਇਬ ਹੋ ਗਈਆਂ ਹਨ। ਜੇ ਕੋਈ ਡਰਾਈਵ ਜਾਂ ਸ਼ੇਅਰ ਮਾਊਂਟ ਨਹੀਂ ਹੈ, ਤਾਂ ਪਹਿਲਾਂ ਉਸਨੂੰ ਮਾਊਂਟ ਕਰੋ।",
 	"library.disk.checked": "ਮਿਲਾਈਆਂ ਫ਼ਾਈਲਾਂ: {n}",
 	"library.disk.unread": "ਫ਼ਾਈਲਾਂ ਜੋ ਦੇਖੀਆਂ ਨਹੀਂ ਜਾ ਸਕੀਆਂ: {n}",
-	"library.disk.ok": "HolyArrs ਜੋ ਕੁਝ ਜਾਣਦਾ ਹੈ ਉਹ ਸਭ ਡਿਸਕ 'ਤੇ ਹੈ।",
+	"library.disk.ok": "ਇੱਥੇ ਕੁਝ ਠੀਕ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ।",
 	"library.disk.gone": "ਡਿਸਕ 'ਤੇ ਨਹੀਂ: {n}",
 	"library.disk.back": "ਮੁੜ ਡਿਸਕ 'ਤੇ: {n}",
 	"library.disk.titles": "ਟਾਈਟਲ ਜਿਨ੍ਹਾਂ ਦੀ ਡਿਸਕ 'ਤੇ ਕੋਈ ਫ਼ਾਈਲ ਨਹੀਂ: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "{n} ਸਿਰਲੇਖਾਂ 'ਤੇ ਸੀਜ਼ਨ ਫ਼ੋਲਡਰ ਸੈੱਟ",
 	"library.report.seasonFolders.partOne": "{total} ਵਿੱਚੋਂ {ok} ਸਿਰਲੇਖ 'ਤੇ ਸੀਜ਼ਨ ਫ਼ੋਲਡਰ ਸੈੱਟ",
 	"library.report.seasonFolders.partMany": "{total} ਵਿੱਚੋਂ {ok} ਸਿਰਲੇਖਾਂ 'ਤੇ ਸੀਜ਼ਨ ਫ਼ੋਲਡਰ ਸੈੱਟ",
-	"library.missingSubs.typeMore": "ਪਹਿਲੇ {n} ਦਿਖਾ ਰਹੇ ਹਾਂ। ਬਾਕੀ ਲੱਭਣ ਲਈ ਟਾਈਪ ਕਰੋ।"
+	"library.missingSubs.typeMore": "ਪਹਿਲੇ {n} ਦਿਖਾ ਰਹੇ ਹਾਂ। ਬਾਕੀ ਲੱਭਣ ਲਈ ਟਾਈਪ ਕਰੋ।",
+	"library.disk.still": "ਪਹਿਲਾਂ ਗੁੰਮ ਦੱਸੀਆਂ: {n}",
+	"library.disk.stillLeft": "ਅਜੇ ਵੀ ਗੁੰਮ ਅਤੇ ਲੱਭੀਆਂ ਨਹੀਂ ਜਾ ਰਹੀਆਂ: {n}। ਇਨ੍ਹਾਂ ਲਈ ਅੱਪ ਟੂ ਡੇਟ ਰੱਖੋ ਬੰਦ ਹੈ, ਜਾਂ ਕਾਪੀ ਸੁਰੱਖਿਅਤ ਜਾਂ ਰੁੱਝੀ ਹੋਈ ਹੈ।",
+	"library.disk.lookAgain": "ਇਨ੍ਹਾਂ ਨੂੰ ਦੁਬਾਰਾ ਲੱਭੋ",
+	"library.disk.confirmLookAgain": "ਸੂਚੀ ਵਾਲੀਆਂ ਫ਼ਾਈਲਾਂ ਦੁਬਾਰਾ ਲੱਭਣੀਆਂ ਹਨ ({n})? ਮਿਲਣ 'ਤੇ HolyArrs ਨਵੀਆਂ ਕਾਪੀਆਂ ਡਾਊਨਲੋਡ ਕਰਦਾ ਹੈ। ਜੇ ਕੋਈ ਡਰਾਈਵ ਜਾਂ ਸ਼ੇਅਰ ਮਾਊਂਟ ਨਹੀਂ ਹੈ, ਤਾਂ ਪਹਿਲਾਂ ਉਸਨੂੰ ਮਾਊਂਟ ਕਰੋ।",
+	"library.disk.lookingAgain": "ਦੁਬਾਰਾ ਲੱਭੀਆਂ ਜਾ ਰਹੀਆਂ ਹਨ: {n}"
 }

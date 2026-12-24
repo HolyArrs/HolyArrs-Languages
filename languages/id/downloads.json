@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Masuk gagal",
 	"downloads.hp.signedIn": "Masuk",
 	"downloads.hp.signedOut": "Keluar",
-	"downloads.hp.siloPaths": "Periksa apakah Silo bisa melihat folder ini. Jika path-nya berbeda, periksa pemetaan path di Pengaturan > Server media.",
+	"downloads.hp.siloPaths": "Periksa apakah Silo bisa melihat folder ini. Jika path-nya berbeda di sana, tambahkan pasangan path di Pengaturan > Server media.",
 	"downloads.hp.todayAt": "Hari ini, {time}",
 	"downloads.hp.when": "Kapan",
 	"downloads.hp.why": "Alasan",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs tidak bisa menjeda atau melanjutkan transfer ini. Periksa Pengunduh.",
 	"downloads.space.behind": "Menunggu {name}.",
 	"downloads.space.short": "Butuh {size} lagi.",
-	"downloads.filePoints.language": "Bukan bahasa yang diinginkan Aturan pilihan"
+	"downloads.filePoints.language": "Bukan bahasa yang diinginkan Aturan pilihan",
+	"downloads.cm.showMore": "Tampilkan lagi ({shown} dari {total})",
+	"downloads.hl.matchChanged": "Sekarang dicocokkan ke {to}, sebelumnya {from}",
+	"downloads.hl.addedYou": "Ditambahkan ke Pustaka oleh Anda",
+	"downloads.hl.addedAskYou": "Ditambahkan setelah permintaan dari Anda",
+	"downloads.hpage.view": "Tampilan riwayat",
+	"downloads.hpage.groups": "Dari grup yang Anda ikuti"
 }

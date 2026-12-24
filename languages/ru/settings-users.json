@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Всегда получать обе копии",
 	"settings.users.bothCopiesHint": "Каждый запрос добавляет обычную и 4K-копию, без выбора.",
 	"settings.users.libraryAccess": "Доступ к библиотеке",
-	"settings.users.libraryAccessHint": "Если выключено, этот человек никогда этого не увидит.",
+	"settings.users.libraryAccessHint": "Если выключено, этот человек никогда этого не увидит, даже в «Обзоре», и не сможет запросить.",
 	"settings.users.accessMovies": "Фильмы",
 	"settings.users.accessShows": "Сериалы",
 	"settings.users.accessMusic": "Музыка",

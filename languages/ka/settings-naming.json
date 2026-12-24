@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby და Kodi (NFO)",
 	"settings.naming.idFilesBoth": "ორივე",
-	"settings.naming.deletedTracks": "წაშლილი ტრეკები"
+	"settings.naming.deletedTracks": "წაშლილი ტრეკები",
+	"settings.naming.deletedEarlier": "უკვე აკლებულად მონიშნული ფაილები უცვლელი რჩება. მათ მოსაძებნადაც გამოიყენეთ საქაღალდეზე „ფაილების შედარება დისკთან“. ის ჩამოთვლის მათ, ვისაც „განახლებადად შენახვა“ ჩართული აქვს.",
+	"settings.naming.deletedEarlierLink": "ბიბლიოთეკის საქაღალდეების გახსნა"
 }

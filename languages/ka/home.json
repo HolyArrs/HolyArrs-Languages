@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "ბიბლიოთეკაშია",
 	"home.requestAdding": "ემატება ახლა",
 	"home.requestLooking": "რელიზს ეძებს",
-	"home.requestMore": "+{n} სხვა"
+	"home.requestMore": "+{n} სხვა",
+	"home.newTitlesTwoWeeks": "ახალი სათაური ორ კვირაში",
+	"home.newTitles": "ახალი სათაური",
+	"home.workingLow": "მუშაობს",
+	"home.ofTotal": "{n}-დან",
+	"home.nFailing": "{n} ვერ მუშაობს",
+	"home.failing": "ვერ მუშაობს",
+	"home.failingLow": "ვერ მუშაობს",
+	"home.warnings": "გაფრთხილებები",
+	"home.warnShort": "გაფრთხ.",
+	"home.notices": "შეტყობინებები",
+	"home.moreWaiting": "კიდევ {n} ელოდება",
+	"home.sizeOnDisk": "{size} დისკზე",
+	"home.carousel": "კარუსელი",
+	"home.grabbedToday": "დღეს აღებულია {n}",
+	"home.importedLow": "იმპორტირებული",
+	"home.failedLow": "ჩავარდა",
+	"home.nIndexer": "{n} ინდექსერი"
 }

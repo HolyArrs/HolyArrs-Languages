@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Tamaño estimado desempaquetado como porcentaxe do arquivo",
 	"settings.downloaders.spaceFrom": "Cartafol de descargas",
 	"settings.downloaders.spaceTo": "Cartafol de desempaquetado",
-	"settings.downloaders.copy": "Deixar sitio para unha copia extra na unidade de desempaquetado durante a importación."
+	"settings.downloaders.copy": "Deixar sitio para unha copia extra na unidade de desempaquetado cando non se coñece ningunha copia á unidade da Biblioteca.",
+	"settings.downloaders.builtInHead": "Integrados en HolyArrs"
 }

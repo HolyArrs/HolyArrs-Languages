@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "ఫైల్‌లు తీసివేసినప్పుడు మాత్రమే",
 	"settings.mediaServers.pathFrom": "HolyArrs పాత్",
 	"settings.mediaServers.pathTo": "సర్వర్‌లో అదే ఫోల్డర్",
-	"settings.mediaServers.pathHint": "సర్వర్ మీ ఫైల్‌లను వేరే పాత్‌లో చూస్తే మాత్రమే",
+	"settings.mediaServers.pathHint": "సర్వర్ మీ ఫైల్‌లను వేరే పాత్‌లో చూస్తే మాత్రమే. అనేక ఫోల్డర్‌లు సరిపోలితే, అత్యంత నిర్దిష్టమైనది ఎంచుకోబడుతుంది.",
 	"settings.mediaServers.webUrl": "బ్రౌజర్‌ల కోసం చిరునామా",
 	"settings.mediaServers.webUrlHint": "ప్రజలు తమ ఫోన్ లేదా కంప్యూటర్‌లో సర్వర్‌ను తెరిచే చోటు. దానిలో ఉన్న టైటిల్ పేజీలకు 'దీనిలో తెరువు' బటన్ జోడిస్తుంది. పై చిరునామా వాడటానికి ఖాళీగా వదలండి, అది HolyArrsకు మాత్రమే అందుబాటులో ఉంటే తప్ప (ఉదా. http://jellyfin:8096).",
 	"settings.mediaServers.local": "లోకల్ నెట్‌వర్క్‌ను చేరండి",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "{total}లో {done} ప్లేలు చదివింది",
 	"settings.mediaServers.playback.tautulli.done": "ఇంపోర్ట్ పూర్తయింది. జోడించిన ప్లేలు: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "ఆపు",
-	"settings.mediaServers.playback.tautulli.stopped": "ఇంపోర్ట్ ఆగింది. జోడించిన ప్లేలు: {added}. కొనసాగించడానికి మళ్లీ నడపండి."
+	"settings.mediaServers.playback.tautulli.stopped": "ఇంపోర్ట్ ఆగింది. జోడించిన ప్లేలు: {added}. కొనసాగించడానికి మళ్లీ నడపండి.",
+	"settings.mediaServers.pathPair": "పాత్ జత {n}",
+	"settings.mediaServers.removePath": "పాత్ జత {n}ను తీసివేయి"
 }

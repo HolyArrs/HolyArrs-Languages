@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "อยู่ในไลบรารี",
 	"home.requestAdding": "กำลังเพิ่มตอนนี้",
 	"home.requestLooking": "กำลังหารีลีส",
-	"home.requestMore": "อีก +{n}"
+	"home.requestMore": "อีก +{n}",
+	"home.newTitlesTwoWeeks": "เรื่องใหม่ในสองสัปดาห์",
+	"home.newTitles": "เรื่องใหม่",
+	"home.workingLow": "ทำงานอยู่",
+	"home.ofTotal": "จาก {n}",
+	"home.nFailing": "ล้มเหลว {n} รายการ",
+	"home.failing": "กำลังล้มเหลว",
+	"home.failingLow": "ล้มเหลว",
+	"home.warnings": "คำเตือน",
+	"home.warnShort": "เตือน",
+	"home.notices": "ประกาศ",
+	"home.moreWaiting": "รออยู่อีก {n} รายการ",
+	"home.sizeOnDisk": "{size} บนดิสก์",
+	"home.carousel": "แถบเลื่อน",
+	"home.grabbedToday": "เลือกมาวันนี้ {n} รายการ",
+	"home.importedLow": "นำเข้าแล้ว",
+	"home.failedLow": "ล้มเหลว",
+	"home.nIndexer": "{n} อินเด็กเซอร์"
 }

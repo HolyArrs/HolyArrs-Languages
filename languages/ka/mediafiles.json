@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "თრეილერის ფაილი უკვე არსებობს",
 	"mediafiles.trailer.none": "ამ სათაურისთვის თრეილერი ვერ მოიძებნა",
 	"mediafiles.trailer.failed": "ჩამოტვირთვა ვერ მოხერხდა. სცადეთ მოგვიანებით.",
-	"mediafiles.trailer.couldNot": "ჩამოტვირთვის დაწყება ვერ მოხერხდა"
+	"mediafiles.trailer.couldNot": "ჩამოტვირთვის დაწყება ვერ მოხერხდა",
+	"mediafiles.match.title": "შესაბამისობის შეცვლა",
+	"mediafiles.match.search": "სწორის სახელი ან id",
+	"mediafiles.match.note.movie": "აირჩიეთ სწორი ფილმი. თქვენი ფაილები, ასლები და არჩევანი რჩება, და არცერთი ფაილი არ გადაადგილდება.",
+	"mediafiles.match.note.show": "აირჩიეთ სწორი სერიალი. თქვენი არჩევანი რჩება, არცერთი ფაილი არ გადაადგილდება და თითოეული ფაილი იმავე სეზონისა და ეპიზოდის ნომერზე გადადის.",
+	"mediafiles.match.note.artist": "აირჩიეთ სწორი შემსრულებელი. თქვენი არჩევანი რჩება, არცერთი ფაილი არ გადაადგილდება და ფაილები ახალი შემსრულებლის ალბომებზე განთავსდება.",
+	"mediafiles.match.now": "ახლანდელი შესაბამისობა",
+	"mediafiles.match.useName": "გამოიყენეთ {name}",
+	"mediafiles.match.failed": "შესაბამისობა ვერ შეიცვალა",
+	"mediafiles.match.done": "ახლა შეესაბამება: {name}",
+	"mediafiles.match.doneBody.movie": "„ფაილების გადარქმევა“ მის ფაილებს ახალ სახელს მისცემს",
+	"mediafiles.match.doneBody.show": "ფაილები, რომლებსაც შესაბამისი ეპიზოდი არ აქვს, ჩამოთვლილია ბიბლიოთეკის ჩანართში",
+	"mediafiles.match.doneBody.artist": "მისი ფაილები ახალ ალბომებზე თავსდება"
 }

@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Pedir séries da minha lista para assistir",
 	"accounts.wetrakr.onSite": "Abrir o WeTrakr",
 	"accounts.wetrakr.reading": "Lendo a lista para assistir do WeTrakr",
-	"accounts.sso.callbackHttp": "O login não funciona com um callback http://. Abra o HolyArrs no endereço https:// (por exemplo, atrás de um proxy reverso) e copie o callback de novo."
+	"accounts.sso.callbackHttp": "O login não funciona com um callback http://. Abra o HolyArrs no endereço https:// (por exemplo, atrás de um proxy reverso) e copie o callback de novo.",
+	"accounts.theme.hub.resetDone": "{name} voltou ao original",
+	"accounts.theme.hub.listFailed": "Não foi possível ler a lista de temas"
 }

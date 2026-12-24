@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "ಯಾವಾಗಲೂ ಎರಡೂ ಪ್ರತಿಗಳನ್ನು ಪಡೆಯಿರಿ",
 	"settings.users.bothCopiesHint": "ಪ್ರತಿ ವಿನಂತಿ ಅವರು ಆರಿಸದೆಯೇ ಸಾಮಾನ್ಯ ಮತ್ತು 4K ಪ್ರತಿಗಳನ್ನು ಸೇರಿಸುತ್ತದೆ.",
 	"settings.users.libraryAccess": "ಲೈಬ್ರರಿ ಪ್ರವೇಶ",
-	"settings.users.libraryAccessHint": "ಆಫ್ ಮಾಡಿದರೆ, ಈ ವ್ಯಕ್ತಿ ಇದನ್ನು ಎಂದಿಗೂ ನೋಡುವುದಿಲ್ಲ.",
+	"settings.users.libraryAccessHint": "ಆಫ್ ಮಾಡಿದರೆ, ಈ ವ್ಯಕ್ತಿ ಇದನ್ನು ಎಂದಿಗೂ ನೋಡುವುದಿಲ್ಲ, ಅನ್ವೇಷಿಸಿ ಪುಟದಲ್ಲೂ ಇಲ್ಲ, ಮತ್ತು ಇದನ್ನು ವಿನಂತಿಸಲಾಗದು.",
 	"settings.users.accessMovies": "ಸಿನಿಮಾಗಳು",
 	"settings.users.accessShows": "ಟಿವಿ ಶೋಗಳು",
 	"settings.users.accessMusic": "ಸಂಗೀತ",

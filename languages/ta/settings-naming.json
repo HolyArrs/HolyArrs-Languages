@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby மற்றும் Kodi (NFO)",
 	"settings.naming.idFilesBoth": "இரண்டும்",
-	"settings.naming.deletedTracks": "நீக்கிய பாடல்கள்"
+	"settings.naming.deletedTracks": "நீக்கிய பாடல்கள்",
+	"settings.naming.deletedEarlier": "முன்பே விடுபட்டதாகக் குறிக்கப்பட்ட கோப்புகள் அப்படியே இருக்கும். அவற்றையும் தேட, கோப்புறையில் கோப்புகளை வட்டுடன் ஒப்பிடு என்பதைப் பயன்படுத்துங்கள். புதுப்பித்தபடி வை இயக்கத்தில் உள்ளவற்றை அது பட்டியலிடும்.",
+	"settings.naming.deletedEarlierLink": "நூலகக் கோப்புறைகளைத் திற"
 }

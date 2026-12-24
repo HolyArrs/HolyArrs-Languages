@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Linkitä {n} tiedostoa",
 	"music.linkedCount": "linkitetty",
 	"music.notMatchedCount": "ei vastinetta",
-	"music.linkDone": "Valmis"
+	"music.linkDone": "Valmis",
+	"music.genreShown": "näkyvissä",
+	"music.genreHidden": "piilotettu"
 }

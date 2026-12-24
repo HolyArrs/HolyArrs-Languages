@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Takelių, kurių gali trūkti albumo Leidime",
 	"settings.search.toleranceHint": "0 reikalauja visų takelių; -1 praleidžia patikrą",
 	"settings.search.nameShowsAudio": "Praleisti Leidimus, kurie nenurodo garso kalbos",
-	"settings.search.nameShowsAudioHint": "Kai Versijai ar jos Kokybės taisyklėms reikia garso kalbos, Leidimai, pavadinti tik MULTI ar DUAL arba be kalbos, praleidžiami prieš atsisiuntimą. Taisyklės, kurioms tinka originalo kalba, juos vis tiek priima. Išjungus: pavadinimai su nurodyta kalba vis tiek eina pirmi, o importuojant nusprendžia pats failas."
+	"settings.search.nameShowsAudioHint": "Kai Versijai ar jos Kokybės taisyklėms reikia garso kalbos, Leidimai, pavadinti tik MULTI ar DUAL arba be kalbos, praleidžiami prieš atsisiuntimą. Taisyklės, kurioms tinka originalo kalba, juos vis tiek priima. Išjungus: pavadinimai su nurodyta kalba vis tiek eina pirmi, o importuojant nusprendžia pats failas.",
+	"settings.search.groups": "Sekamos leidėjų grupės",
+	"settings.search.groupsHint": "Sekite leidėjų grupę pagal pavadinimą. Nauji jos leidimai rodomi Istorijoje, skiltyje {tab}."
 }

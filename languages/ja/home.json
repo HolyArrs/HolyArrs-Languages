@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "ライブラリにあります",
 	"home.requestAdding": "いま追加中です",
 	"home.requestLooking": "リリースを探しています",
-	"home.requestMore": "ほか {n} 件"
+	"home.requestMore": "ほか {n} 件",
+	"home.newTitlesTwoWeeks": "件の新着作品 (2 週間)",
+	"home.newTitles": "件の新着作品",
+	"home.workingLow": "正常",
+	"home.ofTotal": "全 {n} 件中",
+	"home.nFailing": "失敗 {n} 件",
+	"home.failing": "失敗中",
+	"home.failingLow": "失敗中",
+	"home.warnings": "警告",
+	"home.warnShort": "警告",
+	"home.notices": "お知らせ",
+	"home.moreWaiting": "ほか {n} 件が待機中",
+	"home.sizeOnDisk": "ディスク使用量 {size}",
+	"home.carousel": "カルーセル",
+	"home.grabbedToday": "今日 {n} 件を取得",
+	"home.importedLow": "インポート済み",
+	"home.failedLow": "失敗",
+	"home.nIndexer": "インデクサー {n} 件"
 }

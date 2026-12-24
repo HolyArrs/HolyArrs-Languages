@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "HolyArrs ला या फोल्डरमध्ये माहीत असलेल्या बहुतेक फाइली एकाच वेळी गायब झाल्या आहेत. ड्राइव्ह किंवा शेअर माउंट नसल्यास आधी तो माउंट करा.",
 	"library.disk.checked": "तुलना केलेल्या फाइली: {n}",
 	"library.disk.unread": "पाहता न आलेल्या फाइली: {n}",
-	"library.disk.ok": "HolyArrs ला माहीत असलेले सर्व काही डिस्कवर आहे.",
+	"library.disk.ok": "येथे काहीही दुरुस्त करण्याची गरज नाही.",
 	"library.disk.gone": "डिस्कवर नाही: {n}",
 	"library.disk.back": "पुन्हा डिस्कवर: {n}",
 	"library.disk.titles": "डिस्कवर फाइल नसलेली शीर्षके: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "{n} शीर्षकांवर सीझन फोल्डर्स सेट केले",
 	"library.report.seasonFolders.partOne": "{total} पैकी {ok} शीर्षकावर सीझन फोल्डर्स सेट केले",
 	"library.report.seasonFolders.partMany": "{total} पैकी {ok} शीर्षकांवर सीझन फोल्डर्स सेट केले",
-	"library.missingSubs.typeMore": "पहिले {n} दाखवत आहे. बाकीचे शोधण्यासाठी टाइप करा."
+	"library.missingSubs.typeMore": "पहिले {n} दाखवत आहे. बाकीचे शोधण्यासाठी टाइप करा.",
+	"library.disk.still": "आधी गहाळ म्हणून नोंदवलेल्या: {n}",
+	"library.disk.stillLeft": "अजूनही गहाळ आणि न शोधल्या जाणाऱ्या: {n}. त्यांच्यासाठी अद्ययावत ठेवा बंद आहे, किंवा प्रत संरक्षित किंवा व्यस्त आहे.",
+	"library.disk.lookAgain": "त्या पुन्हा शोधा",
+	"library.disk.confirmLookAgain": "यादीतील फाइल्स पुन्हा शोधायच्या ({n})? सापडल्यावर HolyArrs नवीन प्रती डाउनलोड करते. एखादा ड्राइव्ह किंवा शेअर माउंट नसेल तर आधी तो माउंट करा.",
+	"library.disk.lookingAgain": "पुन्हा शोधत आहे: {n}"
 }

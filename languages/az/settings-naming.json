@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby və Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Hər ikisi",
-	"settings.naming.deletedTracks": "Silinmiş treklər"
+	"settings.naming.deletedTracks": "Silinmiş treklər",
+	"settings.naming.deletedEarlier": "Artıq çatışmayan kimi işarələnmiş fayllar olduğu kimi qalır. Onları da axtarmaq üçün qovluqda Faylları disklə müqayisə et seçimindən istifadə edin. Aktual saxla aktiv olanları göstərir.",
+	"settings.naming.deletedEarlierLink": "Kitabxana qovluqlarını aç"
 }

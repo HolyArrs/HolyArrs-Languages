@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "चालू करा",
 	"settings.alerts.turnedOn": "{name} चालू आहे",
 	"settings.alerts.emailLead": "HolyArrs ईमेलने Alerts पाठवण्यासाठी वापरत असलेले मेल सर्व्हर.",
-	"settings.alerts.everyPlace": "प्रत्येक ठिकाणासाठी"
+	"settings.alerts.everyPlace": "प्रत्येक ठिकाणासाठी",
+	"settings.alerts.secPort": "{name} (पोर्ट {port})"
 }

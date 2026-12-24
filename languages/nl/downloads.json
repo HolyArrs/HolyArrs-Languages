@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Aanmelden mislukt",
 	"downloads.hp.signedIn": "Aangemeld",
 	"downloads.hp.signedOut": "Afgemeld",
-	"downloads.hp.siloPaths": "Controleer of Silo deze map kan zien. Als de paden verschillen, controleer dan de padtoewijzing in Instellingen > Mediaservers.",
+	"downloads.hp.siloPaths": "Controleer of Silo deze map kan zien. Is het pad daar anders, voeg dan een padenpaar toe in Instellingen > Mediaservers.",
 	"downloads.hp.todayAt": "Vandaag, {time}",
 	"downloads.hp.when": "Wanneer",
 	"downloads.hp.why": "Waarom",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs kon deze overdracht niet pauzeren of hervatten. Controleer de Downloader.",
 	"downloads.space.behind": "Wachten op {name}.",
 	"downloads.space.short": "Heeft nog {size} nodig.",
-	"downloads.filePoints.language": "Mist de taal die de Keuzeregels willen"
+	"downloads.filePoints.language": "Mist de taal die de Keuzeregels willen",
+	"downloads.cm.showMore": "Meer tonen ({shown} van {total})",
+	"downloads.hl.matchChanged": "Nu gekoppeld aan {to}, was {from}",
+	"downloads.hl.addedYou": "Door jou aan de Bibliotheek toegevoegd",
+	"downloads.hl.addedAskYou": "Toegevoegd na een aanvraag van jou",
+	"downloads.hpage.view": "Weergave van de geschiedenis",
+	"downloads.hpage.groups": "Van groepen die je volgt"
 }

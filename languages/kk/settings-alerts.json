@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "Қосу",
 	"settings.alerts.turnedOn": "{name} қосулы",
 	"settings.alerts.emailLead": "HolyArrs хабарламаларды email арқылы жіберу үшін қолданатын пошта серверлері.",
-	"settings.alerts.everyPlace": "Әр орын үшін"
+	"settings.alerts.everyPlace": "Әр орын үшін",
+	"settings.alerts.secPort": "{name} ({port} порты)"
 }

@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Kontrolluar së fundmi {when}",
 	"health.sx.updating": "Po përditësohet",
 	"health.sx.copy": "Kopjo",
-	"health.sx.noticeSub": "Shfaq një njoftim kur del një i ri"
+	"health.sx.noticeSub": "Shfaq një njoftim kur del një i ri",
+	"health.ip.notReported": "ende pa raportuar",
+	"health.ip.sameWord": "e njëjtë",
+	"health.ip.differentWord": "e ndryshme",
+	"health.ip.vpnOn": "Shkarkimet kalojnë përmes një adrese tjetër nga HolyArrs. VPN-ja jote duket aktive.",
+	"health.ip.showsOnce": "Shfaqet kur Shkarkuesi arrin te tracker-at ose peer-at."
 }

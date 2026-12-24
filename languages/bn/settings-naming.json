@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby ও Kodi (NFO)",
 	"settings.naming.idFilesBoth": "দুটোই",
-	"settings.naming.deletedTracks": "মুছে ফেলা ট্র্যাক"
+	"settings.naming.deletedTracks": "মুছে ফেলা ট্র্যাক",
+	"settings.naming.deletedEarlier": "আগেই নেই বলে চিহ্নিত ফাইলগুলো যেমন আছে তেমনই থাকে। সেগুলোও খুঁজতে ফোল্ডারে ডিস্কের সাথে ফাইল মেলান ব্যবহার করুন। যেগুলোতে আপ-টু-ডেট রাখুন চালু আছে সেগুলো সেখানে তালিকাভুক্ত হয়।",
+	"settings.naming.deletedEarlierLink": "লাইব্রেরি ফোল্ডার খুলুন"
 }

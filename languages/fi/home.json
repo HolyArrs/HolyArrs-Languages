@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Kirjastossa",
 	"home.requestAdding": "Lisätään nyt",
 	"home.requestLooking": "Etsitään julkaisua",
-	"home.requestMore": "+{n} muuta"
+	"home.requestMore": "+{n} muuta",
+	"home.newTitlesTwoWeeks": "uutta nimikettä kahdessa viikossa",
+	"home.newTitles": "uutta nimikettä",
+	"home.workingLow": "toimii",
+	"home.ofTotal": "/ {n}",
+	"home.nFailing": "{n} viallista",
+	"home.failing": "Vialliset",
+	"home.failingLow": "viallista",
+	"home.warnings": "Varoitukset",
+	"home.warnShort": "Varoitus",
+	"home.notices": "Ilmoitukset",
+	"home.moreWaiting": "{n} muuta odottaa",
+	"home.sizeOnDisk": "{size} levyllä",
+	"home.carousel": "karuselli",
+	"home.grabbedToday": "{n} noudettu tänään",
+	"home.importedLow": "tuotu",
+	"home.failedLow": "epäonnistui",
+	"home.nIndexer": "{n} indeksoija"
 }

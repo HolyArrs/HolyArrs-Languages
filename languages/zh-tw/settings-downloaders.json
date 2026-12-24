@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "解壓縮後的預計大小（佔壓縮檔的百分比）",
 	"settings.downloaders.spaceFrom": "下載資料夾",
 	"settings.downloaders.spaceTo": "解壓縮資料夾",
-	"settings.downloaders.copy": "匯入期間在解壓縮磁碟機上為額外的一份複本留出空間。"
+	"settings.downloaders.copy": "當不清楚是否要複製到媒體庫磁碟機時，在解壓縮磁碟機上為額外的一份複本留出空間。",
+	"settings.downloaders.builtInHead": "HolyArrs 內建"
 }

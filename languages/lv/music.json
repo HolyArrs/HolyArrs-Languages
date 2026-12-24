@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Saistīt failus: {n}",
 	"music.linkedCount": "saistīti",
 	"music.notMatchedCount": "nav atbilstības",
-	"music.linkDone": "Gatavs"
+	"music.linkDone": "Gatavs",
+	"music.genreShown": "redzams",
+	"music.genreHidden": "paslēpts"
 }

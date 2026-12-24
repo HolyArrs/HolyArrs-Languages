@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "آخرین بررسی {when}",
 	"health.sx.updating": "در حال به‌روزرسانی",
 	"health.sx.copy": "کپی",
-	"health.sx.noticeSub": "وقتی نسخه جدید بیاید اطلاعیه نشان می‌دهد"
+	"health.sx.noticeSub": "وقتی نسخه جدید بیاید اطلاعیه نشان می‌دهد",
+	"health.ip.notReported": "هنوز گزارش نشده",
+	"health.ip.sameWord": "یکسان",
+	"health.ip.differentWord": "متفاوت",
+	"health.ip.vpnOn": "دانلودها از نشانی‌ای غیر از نشانی HolyArrs رد می‌شوند. به نظر می‌رسد VPN روشن است.",
+	"health.ip.showsOnce": "وقتی دانلودر به ردیاب‌ها یا peerها برسد نمایش داده می‌شود."
 }

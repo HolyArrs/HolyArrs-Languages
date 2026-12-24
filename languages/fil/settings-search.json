@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Mga track na puwedeng kulang sa Release ng album",
 	"settings.search.toleranceHint": "Ang 0 ay kailangan ang bawat track; ang -1 ay lalaktawan ang pagsusuri",
 	"settings.search.nameShowsAudio": "Laktawan ang mga Release na hindi nagsasabi ng audio language",
-	"settings.search.nameShowsAudioHint": "Kapag kailangan ng Bersyon o ng Mga Rule sa Kalidad nito ng audio language, nilalaktawan bago i-download ang mga Release na MULTI o DUAL lang ang nakasaad, o walang language. Kinukuha pa rin ang mga ito ng mga rule kung saan okay na ang orihinal na wika. Naka-off: nauuna pa rin ang mga pangalang may language, at ang file ang magpapasya sa import."
+	"settings.search.nameShowsAudioHint": "Kapag kailangan ng Bersyon o ng Mga Rule sa Kalidad nito ng audio language, nilalaktawan bago i-download ang mga Release na MULTI o DUAL lang ang nakasaad, o walang language. Kinukuha pa rin ang mga ito ng mga rule kung saan okay na ang orihinal na wika. Naka-off: nauuna pa rin ang mga pangalang may language, at ang file ang magpapasya sa import.",
+	"settings.search.groups": "Mga sinusubaybayang release group",
+	"settings.search.groupsHint": "Sumubaybay ng release group ayon sa pangalan. Lalabas ang mga bago nitong release sa History, sa ilalim ng {tab}."
 }

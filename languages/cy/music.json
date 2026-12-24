@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Cysylltu {n} ffeil",
 	"music.linkedCount": "wedi'u cysylltu",
 	"music.notMatchedCount": "heb eu paru",
-	"music.linkDone": "Wedi gorffen"
+	"music.linkDone": "Wedi gorffen",
+	"music.genreShown": "yn dangos",
+	"music.genreHidden": "wedi'i guddio"
 }

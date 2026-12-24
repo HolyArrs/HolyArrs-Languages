@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Laas nagegaan {when}",
 	"health.sx.updating": "Werk by",
 	"health.sx.copy": "Kopieer",
-	"health.sx.noticeSub": "Wys 'n kennisgewing wanneer daar een is"
+	"health.sx.noticeSub": "Wys 'n kennisgewing wanneer daar een is",
+	"health.ip.notReported": "nog nie gerapporteer nie",
+	"health.ip.sameWord": "dieselfde",
+	"health.ip.differentWord": "anders",
+	"health.ip.vpnOn": "Aflaaie gaan deur 'n ander adres as HolyArrs. Jou VPN lyk aan.",
+	"health.ip.showsOnce": "Wys sodra die Aflaaier trackers of porture bereik."
 }

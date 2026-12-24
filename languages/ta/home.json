@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "நூலகத்தில் உள்ளது",
 	"home.requestAdding": "இப்போது சேர்க்கிறது",
 	"home.requestLooking": "வெளியீட்டைத் தேடுகிறது",
-	"home.requestMore": "+{n} மேலும்"
+	"home.requestMore": "+{n} மேலும்",
+	"home.newTitlesTwoWeeks": "இரண்டு வாரங்களில் புதிய தலைப்புகள்",
+	"home.newTitles": "புதிய தலைப்புகள்",
+	"home.workingLow": "இயங்குகின்றன",
+	"home.ofTotal": "{n} இல்",
+	"home.nFailing": "{n} தோல்வி",
+	"home.failing": "தோல்வி",
+	"home.failingLow": "தோல்வி",
+	"home.warnings": "எச்சரிக்கைகள்",
+	"home.warnShort": "எச்ச.",
+	"home.notices": "அறிவிப்புகள்",
+	"home.moreWaiting": "மேலும் {n} காத்திருப்பில்",
+	"home.sizeOnDisk": "வட்டில் {size}",
+	"home.carousel": "சுழல்வரிசை",
+	"home.grabbedToday": "இன்று {n} எடுக்கப்பட்டன",
+	"home.importedLow": "இறக்குமதியானவை",
+	"home.failedLow": "தோல்வி",
+	"home.nIndexer": "{n} இண்டெக்சர்"
 }

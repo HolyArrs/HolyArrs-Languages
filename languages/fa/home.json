@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "در کتابخانه",
 	"home.requestAdding": "همین حالا اضافه می‌شود",
 	"home.requestLooking": "در جستجوی یک ریلیز",
-	"home.requestMore": "+{n} مورد دیگر"
+	"home.requestMore": "+{n} مورد دیگر",
+	"home.newTitlesTwoWeeks": "عنوان جدید در دو هفته",
+	"home.newTitles": "عنوان جدید",
+	"home.workingLow": "در حال کار",
+	"home.ofTotal": "از {n}",
+	"home.nFailing": "{n} خطادار",
+	"home.failing": "خطادار",
+	"home.failingLow": "خطادار",
+	"home.warnings": "هشدارها",
+	"home.warnShort": "هشدار",
+	"home.notices": "اعلان‌ها",
+	"home.moreWaiting": "{n} مورد دیگر منتظر",
+	"home.sizeOnDisk": "{size} روی دیسک",
+	"home.carousel": "چرخ‌فلک",
+	"home.grabbedToday": "امروز {n} برای دانلود فرستاده شد",
+	"home.importedLow": "واردشده",
+	"home.failedLow": "ناموفق",
+	"home.nIndexer": "{n} ایندکسر"
 }

@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby ve Kodi (NFO)",
 	"settings.naming.idFilesBoth": "İkisi de",
-	"settings.naming.deletedTracks": "Silinen parçalar"
+	"settings.naming.deletedTracks": "Silinen parçalar",
+	"settings.naming.deletedEarlier": "Zaten eksik işaretlenmiş dosyalar olduğu gibi kalır. Onları da aramak için klasörde Dosyaları diskle karşılaştır seçeneğini kullan. Güncel tut açık olanları listeler.",
+	"settings.naming.deletedEarlierLink": "Kütüphane klasörlerini aç"
 }

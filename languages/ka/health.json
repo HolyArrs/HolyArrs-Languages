@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "ბოლო შემოწმება: {when}",
 	"health.sx.updating": "მიმდინარეობს განახლება",
 	"health.sx.copy": "კოპირება",
-	"health.sx.noticeSub": "გამოსვლისას შეტყობინებას აჩვენებს"
+	"health.sx.noticeSub": "გამოსვლისას შეტყობინებას აჩვენებს",
+	"health.ip.notReported": "ჯერ არ არის მოწოდებული",
+	"health.ip.sameWord": "იგივე",
+	"health.ip.differentWord": "განსხვავებული",
+	"health.ip.vpnOn": "ჩამოტვირთვები HolyArrs-ისგან განსხვავებული მისამართით მიდის. თქვენი VPN, როგორც ჩანს, ჩართულია.",
+	"health.ip.showsOnce": "გამოჩნდება, როცა ჩამტვირთავი ტრეკერებს ან პირებს დაუკავშირდება."
 }

@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "HolyArrs bu jildda biladigan fayllarning aksariyati birdaniga yo‘qoldi. Agar disk yoki umumiy papka ulanmagan bo‘lsa, avval uni ulang.",
 	"library.disk.checked": "Solishtirilgan fayllar: {n}",
 	"library.disk.unread": "Ko‘rib bo‘lmagan fayllar: {n}",
-	"library.disk.ok": "HolyArrs biladigan hamma narsa diskda bor.",
+	"library.disk.ok": "Bu yerda tuzatadigan narsa yo‘q.",
 	"library.disk.gone": "Diskda yo‘q: {n}",
 	"library.disk.back": "Yana diskda: {n}",
 	"library.disk.titles": "Diskda fayli yo‘q nomlar: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "{n} ta nomga mavsum jildlari o‘rnatildi",
 	"library.report.seasonFolders.partOne": "{total} ta nomdan {ok} tasiga mavsum jildlari o‘rnatildi",
 	"library.report.seasonFolders.partMany": "{total} ta nomdan {ok} tasiga mavsum jildlari o‘rnatildi",
-	"library.missingSubs.typeMore": "Birinchi {n} tasi ko‘rsatilgan. Qolganini topish uchun yozing."
+	"library.missingSubs.typeMore": "Birinchi {n} tasi ko‘rsatilgan. Qolganini topish uchun yozing.",
+	"library.disk.still": "Oldin yetishmayapti deb belgilangan: {n}",
+	"library.disk.stillLeft": "Hali ham yetishmaydi va qidirilmayapti: {n}. Ular uchun Yangilab borish o‘chiq yoki nusxa himoyalangan yoxud band.",
+	"library.disk.lookAgain": "Ularni yana qidirish",
+	"library.disk.confirmLookAgain": "Ro‘yxatdagi fayllar ({n}) yana qidirilsinmi? HolyArrs topganda yangi nusxalarni yuklaydi. Disk yoki ulashilgan papka ulanmagan bo‘lsa, avval uni ulang.",
+	"library.disk.lookingAgain": "Yana qidirilmoqda: {n}"
 }

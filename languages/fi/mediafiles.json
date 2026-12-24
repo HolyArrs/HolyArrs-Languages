@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Traileritiedosto on jo olemassa",
 	"mediafiles.trailer.none": "Tälle nimikkeelle ei löytynyt traileria",
 	"mediafiles.trailer.failed": "Lataus epäonnistui. Yritä myöhemmin uudelleen.",
-	"mediafiles.trailer.couldNot": "Latausta ei voitu aloittaa"
+	"mediafiles.trailer.couldNot": "Latausta ei voitu aloittaa",
+	"mediafiles.match.title": "Vaihda tunnistus",
+	"mediafiles.match.search": "Oikean nimi tai tunniste",
+	"mediafiles.match.note.movie": "Valitse oikea elokuva. Tiedostosi, kopiosi ja valintasi säilyvät, eikä yksikään tiedosto siirry.",
+	"mediafiles.match.note.show": "Valitse oikea sarja. Valintasi säilyvät, yksikään tiedosto ei siirry, ja kukin tiedosto saa saman kauden ja jakson numeron.",
+	"mediafiles.match.note.artist": "Valitse oikea artisti. Valintasi säilyvät, yksikään tiedosto ei siirry, ja tiedostot sijoitetaan uuden artistin albumeille.",
+	"mediafiles.match.now": "Nyt tunnistettu",
+	"mediafiles.match.useName": "Käytä: {name}",
+	"mediafiles.match.failed": "Tunnistusta ei voitu vaihtaa",
+	"mediafiles.match.done": "Nyt tunnistettu: {name}",
+	"mediafiles.match.doneBody.movie": "Nimeä tiedostot uudelleen antaa tiedostoille uuden nimen",
+	"mediafiles.match.doneBody.show": "Tiedostot, joille ei löydy jaksoa, on lueteltu Kirjasto-välilehdellä",
+	"mediafiles.match.doneBody.artist": "Sen tiedostoja sijoitetaan uusille albumeille"
 }

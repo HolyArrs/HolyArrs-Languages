@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby a Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Obojí",
-	"settings.naming.deletedTracks": "Smazané skladby"
+	"settings.naming.deletedTracks": "Smazané skladby",
+	"settings.naming.deletedEarlier": "Soubory už označené jako chybějící zůstanou, jak jsou. Chcete-li hledat i ty, použijte u složky Zkontrolovat soubory na disku. Vypíše ty, které mají zapnuté Udržovat aktuální.",
+	"settings.naming.deletedEarlierLink": "Otevřít složky knihovny"
 }

@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "Yalnız fayllar silinəndə",
 	"settings.mediaServers.pathFrom": "HolyArrs yolu",
 	"settings.mediaServers.pathTo": "Serverdə eyni qovluq",
-	"settings.mediaServers.pathHint": "Yalnız server fayllarınızı başqa yol altında görürsə",
+	"settings.mediaServers.pathHint": "Yalnız server fayllarınızı başqa yolda görürsə. Bir neçə qovluq uyğun gəlirsə, ən dəqiq olanı seçilir.",
 	"settings.mediaServers.webUrl": "Brauzerlər üçün ünvan",
 	"settings.mediaServers.webUrlHint": "İnsanların serveri telefonda və ya kompüterdə açdığı yer. Onda olan başlıq səhifələrinə Aç düyməsi əlavə edir. Yuxarıdakı ünvandan istifadə üçün boş buraxın, əgər ona yalnız HolyArrs çata bilmirsə (məs. http://jellyfin:8096).",
 	"settings.mediaServers.local": "Yerli şəbəkəyə çat",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "{total} oynatmadan {done} oxundu",
 	"settings.mediaServers.playback.tautulli.done": "İdxal bitdi. Əlavə edilən oynatmalar: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "Dayandır",
-	"settings.mediaServers.playback.tautulli.stopped": "İdxal dayandırıldı. Əlavə edilən oynatmalar: {added}. Davam etmək üçün yenidən işə salın."
+	"settings.mediaServers.playback.tautulli.stopped": "İdxal dayandırıldı. Əlavə edilən oynatmalar: {added}. Davam etmək üçün yenidən işə salın.",
+	"settings.mediaServers.pathPair": "Yol cütü {n}",
+	"settings.mediaServers.removePath": "{n} nömrəli yol cütünü sil"
 }

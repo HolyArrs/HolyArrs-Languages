@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "Accendi",
 	"settings.alerts.turnedOn": "{name} è acceso",
 	"settings.alerts.emailLead": "I server di posta che HolyArrs usa per inviare gli Avvisi via email.",
-	"settings.alerts.everyPlace": "Per ogni posto"
+	"settings.alerts.everyPlace": "Per ogni posto",
+	"settings.alerts.secPort": "{name} (porta {port})"
 }

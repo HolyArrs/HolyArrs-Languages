@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Ожидаемый размер после распаковки в процентах от архива",
 	"settings.downloaders.spaceFrom": "Папка загрузки",
 	"settings.downloaders.spaceTo": "Папка распаковки",
-	"settings.downloaders.copy": "Оставлять место для лишней копии на диске распаковки при импорте."
+	"settings.downloaders.copy": "Оставлять место для лишней копии на диске распаковки, если копия на диске Медиатеки неизвестна.",
+	"settings.downloaders.builtInHead": "Встроенный в HolyArrs"
 }

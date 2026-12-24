@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "આર્કાઇવના ટકા તરીકે અંદાજિત અનપૅક કરેલું કદ",
 	"settings.downloaders.spaceFrom": "ડાઉનલોડ ફોલ્ડર",
 	"settings.downloaders.spaceTo": "અનપૅક ફોલ્ડર",
-	"settings.downloaders.copy": "ઇમ્પોર્ટ દરમિયાન અનપૅક ડ્રાઇવ પર વધારાની નકલ માટે જગ્યા રાખો."
+	"settings.downloaders.copy": "લાઇબ્રેરી ડ્રાઇવ પર કોઈ નકલની જાણ ન હોય ત્યારે અનપૅક ડ્રાઇવ પર વધારાની નકલ માટે જગ્યા રાખો.",
+	"settings.downloaders.builtInHead": "HolyArrs બિલ્ટ-ઇન"
 }

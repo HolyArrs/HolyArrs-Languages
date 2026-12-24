@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Tilknyt {n} filer",
 	"music.linkedCount": "tilknyttet",
 	"music.notMatchedCount": "ikke matchet",
-	"music.linkDone": "Færdig"
+	"music.linkDone": "Færdig",
+	"music.genreShown": "vist",
+	"music.genreHidden": "skjult"
 }

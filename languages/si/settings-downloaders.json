@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "ලේඛනාගාරයේ ප්‍රතිශතයක් ලෙස දිග හැරූ ඇස්තමේන්තු ප්‍රමාණය",
 	"settings.downloaders.spaceFrom": "බාගැනීම් ෆෝල්ඩරය",
 	"settings.downloaders.spaceTo": "දිග හැරීමේ ෆෝල්ඩරය",
-	"settings.downloaders.copy": "ආනයනය අතරතුර දිග හැරීමේ ඩ්‍රයිවයේ අමතර පිටපතකට ඉඩ තබන්න."
+	"settings.downloaders.copy": "පුස්තකාල ඩ්‍රයිවයට පිටපත් වීමක් නොදන්නා විට දිග හැරීමේ ඩ්‍රයිවයේ අමතර පිටපතකට ඉඩ තබන්න.",
+	"settings.downloaders.builtInHead": "HolyArrs තුළම ඇති"
 }

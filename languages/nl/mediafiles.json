@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Er staat al een trailerbestand",
 	"mediafiles.trailer.none": "Geen trailer gevonden voor deze titel",
 	"mediafiles.trailer.failed": "Downloaden mislukt. Probeer het later opnieuw.",
-	"mediafiles.trailer.couldNot": "Kon de download niet starten"
+	"mediafiles.trailer.couldNot": "Kon de download niet starten",
+	"mediafiles.match.title": "Koppeling wijzigen",
+	"mediafiles.match.search": "Naam of ID van de juiste titel",
+	"mediafiles.match.note.movie": "Kies de juiste film. Je bestanden, kopieën en keuzes blijven, en er wordt geen bestand verplaatst.",
+	"mediafiles.match.note.show": "Kies de juiste serie. Je keuzes blijven, er wordt geen bestand verplaatst, en elk bestand gaat naar hetzelfde seizoen- en afleveringsnummer.",
+	"mediafiles.match.note.artist": "Kies de juiste artiest. Je keuzes blijven, er wordt geen bestand verplaatst, en de bestanden komen op de albums van de nieuwe artiest.",
+	"mediafiles.match.now": "Nu gekoppeld",
+	"mediafiles.match.useName": "{name} gebruiken",
+	"mediafiles.match.failed": "Kon de koppeling niet wijzigen",
+	"mediafiles.match.done": "Nu gekoppeld aan {name}",
+	"mediafiles.match.doneBody.movie": "Bestanden hernoemen geeft de bestanden de nieuwe naam",
+	"mediafiles.match.doneBody.show": "Bestanden zonder passende aflevering staan in het tabblad Bibliotheek",
+	"mediafiles.match.doneBody.artist": "De bestanden worden op de nieuwe albums geplaatst"
 }

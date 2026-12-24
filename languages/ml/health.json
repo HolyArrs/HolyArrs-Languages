@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "അവസാനം പരിശോധിച്ചത് {when}",
 	"health.sx.updating": "അപ്‌ഡേറ്റ് ചെയ്യുന്നു",
 	"health.sx.copy": "പകർത്തുക",
-	"health.sx.noticeSub": "ഒന്ന് ഇറങ്ങുമ്പോൾ അറിയിപ്പ് കാണിക്കുന്നു"
+	"health.sx.noticeSub": "ഒന്ന് ഇറങ്ങുമ്പോൾ അറിയിപ്പ് കാണിക്കുന്നു",
+	"health.ip.notReported": "ഇതുവരെ റിപ്പോർട്ട് ചെയ്തിട്ടില്ല",
+	"health.ip.sameWord": "ഒന്നുതന്നെ",
+	"health.ip.differentWord": "വ്യത്യസ്തം",
+	"health.ip.vpnOn": "ഡൗൺലോഡുകൾ HolyArrs-ന്റേതിൽ നിന്ന് വ്യത്യസ്തമായ വിലാസത്തിലൂടെയാണ് പോകുന്നത്. നിങ്ങളുടെ VPN ഓണാണെന്ന് തോന്നുന്നു.",
+	"health.ip.showsOnce": "ഡൗൺലോഡർ ട്രാക്കറുകളിലോ പിയറുകളിലോ എത്തിയാൽ കാണിക്കും."
 }

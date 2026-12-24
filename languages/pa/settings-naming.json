@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby ਅਤੇ Kodi (NFO)",
 	"settings.naming.idFilesBoth": "ਦੋਵੇਂ",
-	"settings.naming.deletedTracks": "ਮਿਟਾਏ ਟ੍ਰੈਕ"
+	"settings.naming.deletedTracks": "ਮਿਟਾਏ ਟ੍ਰੈਕ",
+	"settings.naming.deletedEarlier": "ਪਹਿਲਾਂ ਹੀ ਗੁੰਮ ਦੱਸੀਆਂ ਫ਼ਾਈਲਾਂ ਉਵੇਂ ਹੀ ਰਹਿੰਦੀਆਂ ਹਨ। ਉਨ੍ਹਾਂ ਨੂੰ ਵੀ ਲੱਭਣ ਲਈ ਫ਼ੋਲਡਰ 'ਤੇ ਫ਼ਾਈਲਾਂ ਨੂੰ ਡਿਸਕ ਨਾਲ ਮਿਲਾਓ ਵਰਤੋ। ਇਹ ਉਹ ਦਿਖਾਉਂਦਾ ਹੈ ਜਿਨ੍ਹਾਂ ਲਈ ਅੱਪ ਟੂ ਡੇਟ ਰੱਖੋ ਚਾਲੂ ਹੈ।",
+	"settings.naming.deletedEarlierLink": "ਲਾਇਬ੍ਰੇਰੀ ਫੋਲਡਰ ਖੋਲ੍ਹੋ"
 }

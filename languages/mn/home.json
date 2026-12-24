@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Санд бий",
 	"home.requestAdding": "Одоо нэмж байна",
 	"home.requestLooking": "Хувилбар хайж байна",
-	"home.requestMore": "+{n} өөр"
+	"home.requestMore": "+{n} өөр",
+	"home.newTitlesTwoWeeks": "хоёр долоо хоногт шинэ гарчиг",
+	"home.newTitles": "шинэ гарчиг",
+	"home.workingLow": "ажиллаж буй",
+	"home.ofTotal": "{n}-с",
+	"home.nFailing": "{n} алдаатай",
+	"home.failing": "Алдаатай",
+	"home.failingLow": "алдаатай",
+	"home.warnings": "Анхааруулгууд",
+	"home.warnShort": "Анхаар",
+	"home.notices": "Мэдэгдлүүд",
+	"home.moreWaiting": "өөр {n} хүлээж байна",
+	"home.sizeOnDisk": "дискэн дээр {size}",
+	"home.carousel": "эргэлдэх жагсаалт",
+	"home.grabbedToday": "өнөөдөр {n}-г татахаар илгээсэн",
+	"home.importedLow": "импортолсон",
+	"home.failedLow": "амжилтгүй",
+	"home.nIndexer": "{n} индексер"
 }

@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "A Médiatárban",
 	"home.requestAdding": "Hozzáadás folyamatban",
 	"home.requestLooking": "Kiadást keres",
-	"home.requestMore": "+{n} további"
+	"home.requestMore": "+{n} további",
+	"home.newTitlesTwoWeeks": "új cím két hét alatt",
+	"home.newTitles": "új cím",
+	"home.workingLow": "működik",
+	"home.ofTotal": "ennyiből: {n}",
+	"home.nFailing": "{n} hibázik",
+	"home.failing": "Hibázik",
+	"home.failingLow": "hibázik",
+	"home.warnings": "Figyelmeztetések",
+	"home.warnShort": "Figy.",
+	"home.notices": "Értesítések",
+	"home.moreWaiting": "Még {n} várakozik",
+	"home.sizeOnDisk": "{size} a lemezen",
+	"home.carousel": "körhinta",
+	"home.grabbedToday": "Ma letöltött: {n}",
+	"home.importedLow": "importálva",
+	"home.failedLow": "sikertelen",
+	"home.nIndexer": "{n} Indexelő"
 }

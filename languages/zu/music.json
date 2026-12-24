@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Xhumanisa amafayela angu-{n}",
 	"music.linkedCount": "kuxhunyanisiwe",
 	"music.notMatchedCount": "akuhambisananga",
-	"music.linkDone": "Kwenziwe"
+	"music.linkDone": "Kwenziwe",
+	"music.genreShown": "kuyaboniswa",
+	"music.genreHidden": "kufihliwe"
 }

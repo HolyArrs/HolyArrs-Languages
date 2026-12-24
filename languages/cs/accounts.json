@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Požadovat seriály z mého seznamu ke zhlédnutí",
 	"accounts.wetrakr.onSite": "Otevřít WeTrakr",
 	"accounts.wetrakr.reading": "Čtení seznamu ke zhlédnutí na WeTrakru",
-	"accounts.sso.callbackHttp": "Přihlášení nebude fungovat s adresou zpětného volání http://. Otevřete HolyArrs na jeho adrese https:// (například za reverzní proxy) a adresu zpětného volání zkopírujte znovu."
+	"accounts.sso.callbackHttp": "Přihlášení nebude fungovat s adresou zpětného volání http://. Otevřete HolyArrs na jeho adrese https:// (například za reverzní proxy) a adresu zpětného volání zkopírujte znovu.",
+	"accounts.theme.hub.resetDone": "Obnoven originál: {name}",
+	"accounts.theme.hub.listFailed": "Seznam motivů se nepodařilo načíst"
 }

@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "បើក",
 	"settings.alerts.turnedOn": "{name} បានបើក",
 	"settings.alerts.emailLead": "ម៉ាស៊ីនមេសំបុត្រដែល HolyArrs ប្រើដើម្បីផ្ញើការជូនដំណឹងតាមអ៊ីមែល។",
-	"settings.alerts.everyPlace": "សម្រាប់គ្រប់កន្លែង"
+	"settings.alerts.everyPlace": "សម្រាប់គ្រប់កន្លែង",
+	"settings.alerts.secPort": "{name} (ច្រក {port})"
 }

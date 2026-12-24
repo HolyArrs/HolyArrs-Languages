@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Trailer-fitxategi bat badago jada",
 	"mediafiles.trailer.none": "Ez da trailerrik aurkitu izenburu honentzat",
 	"mediafiles.trailer.failed": "Ezin izan da deskargatu. Saiatu berriro geroago.",
-	"mediafiles.trailer.couldNot": "Ezin izan da deskarga hasi"
+	"mediafiles.trailer.couldNot": "Ezin izan da deskarga hasi",
+	"mediafiles.match.title": "Aldatu lotura",
+	"mediafiles.match.search": "Zuzenaren izena edo IDa",
+	"mediafiles.match.note.movie": "Aukeratu film zuzena. Zure fitxategiak, kopiak eta aukerak mantendu egiten dira, eta ez da fitxategirik mugitzen.",
+	"mediafiles.match.note.show": "Aukeratu telesail zuzena. Zure aukerak mantendu egiten dira, ez da fitxategirik mugitzen, eta fitxategi bakoitza denboraldi eta atal zenbaki berera doa.",
+	"mediafiles.match.note.artist": "Aukeratu artista zuzena. Zure aukerak mantendu egiten dira, ez da fitxategirik mugitzen, eta fitxategiak artista berriaren albumetan kokatzen dira.",
+	"mediafiles.match.now": "Uneko lotura",
+	"mediafiles.match.useName": "Erabili {name}",
+	"mediafiles.match.failed": "Ezin izan da lotura aldatu",
+	"mediafiles.match.done": "Orain honekin lotuta: {name}",
+	"mediafiles.match.doneBody.movie": "Berrizendatu fitxategiak aukerak izen berria ematen die bere fitxategiei",
+	"mediafiles.match.doneBody.show": "Bat datorren atalik gabeko fitxategiak Liburutegia fitxan zerrendatzen dira",
+	"mediafiles.match.doneBody.artist": "Bere fitxategiak album berrietan kokatzen ari dira"
 }

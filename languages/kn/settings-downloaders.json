@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "ಆರ್ಕೈವ್‌ನ ಶೇಕಡಾವಾರು ಆಗಿ ಅಂದಾಜು ಅನ್‌ಪ್ಯಾಕ್ ಗಾತ್ರ",
 	"settings.downloaders.spaceFrom": "ಡೌನ್‌ಲೋಡ್ ಫೋಲ್ಡರ್",
 	"settings.downloaders.spaceTo": "ಅನ್‌ಪ್ಯಾಕ್ ಫೋಲ್ಡರ್",
-	"settings.downloaders.copy": "ಇಂಪೋರ್ಟ್ ಸಮಯದಲ್ಲಿ ಅನ್‌ಪ್ಯಾಕ್ ಡ್ರೈವ್‌ನಲ್ಲಿ ಹೆಚ್ಚುವರಿ ನಕಲಿಗೆ ಜಾಗ ಬಿಡಿ."
+	"settings.downloaders.copy": "ಲೈಬ್ರರಿ ಡ್ರೈವ್‌ನಲ್ಲಿ ಯಾವುದೇ ನಕಲು ತಿಳಿದಿಲ್ಲದಿದ್ದಾಗ, ಅನ್‌ಪ್ಯಾಕ್ ಡ್ರೈವ್‌ನಲ್ಲಿ ಹೆಚ್ಚುವರಿ ನಕಲಿಗೆ ಜಾಗ ಬಿಡಿ.",
+	"settings.downloaders.builtInHead": "HolyArrs ಅಂತರ್ನಿರ್ಮಿತ"
 }

@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "U biblioteci",
 	"home.requestAdding": "Dodaje se sada",
 	"home.requestLooking": "Traži se izdanje",
-	"home.requestMore": "+{n} više"
+	"home.requestMore": "+{n} više",
+	"home.newTitlesTwoWeeks": "novih naslova u dvije sedmice",
+	"home.newTitles": "novih naslova",
+	"home.workingLow": "radi",
+	"home.ofTotal": "od {n}",
+	"home.nFailing": "S greškama: {n}",
+	"home.failing": "S greškama",
+	"home.failingLow": "s greškama",
+	"home.warnings": "Upozorenja",
+	"home.warnShort": "Upoz.",
+	"home.notices": "Obavijesti",
+	"home.moreWaiting": "Čeka još: {n}",
+	"home.sizeOnDisk": "{size} na disku",
+	"home.carousel": "vrtuljak",
+	"home.grabbedToday": "Danas preuzeto: {n}",
+	"home.importedLow": "uvezeno",
+	"home.failedLow": "neuspjelo",
+	"home.nIndexer": "{n} indekser"
 }

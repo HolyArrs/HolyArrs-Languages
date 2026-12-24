@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "'n Voorskoulêer is reeds daar",
 	"mediafiles.trailer.none": "Geen voorskou vir hierdie titel gevind nie",
 	"mediafiles.trailer.failed": "Kon dit nie aflaai nie. Probeer later weer.",
-	"mediafiles.trailer.couldNot": "Kon nie die aflaai begin nie"
+	"mediafiles.trailer.couldNot": "Kon nie die aflaai begin nie",
+	"mediafiles.match.title": "Verander passing",
+	"mediafiles.match.search": "Naam of ID van die regte een",
+	"mediafiles.match.note.movie": "Kies die regte fliek. Jou lêers, kopieë en keuses bly, en geen lêer skuif nie.",
+	"mediafiles.match.note.show": "Kies die regte reeks. Jou keuses bly, geen lêer skuif nie, en elke lêer gaan na dieselfde seisoen- en episodenommer.",
+	"mediafiles.match.note.artist": "Kies die regte kunstenaar. Jou keuses bly, geen lêer skuif nie, en die lêers word op die nuwe kunstenaar se albums geplaas.",
+	"mediafiles.match.now": "Nou gepas",
+	"mediafiles.match.useName": "Gebruik {name}",
+	"mediafiles.match.failed": "Kon nie die passing verander nie",
+	"mediafiles.match.done": "Nou gepas by {name}",
+	"mediafiles.match.doneBody.movie": "Hernoem lêers gee die lêers die nuwe naam",
+	"mediafiles.match.doneBody.show": "Lêers sonder 'n passende episode word in die Biblioteek-oortjie gelys",
+	"mediafiles.match.doneBody.artist": "Die lêers word op die nuwe albums geplaas"
 }

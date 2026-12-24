@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Poveži datoteke: {n}",
 	"music.linkedCount": "povezano",
 	"music.notMatchedCount": "nije upareno",
-	"music.linkDone": "Gotovo"
+	"music.linkDone": "Gotovo",
+	"music.genreShown": "prikazan",
+	"music.genreHidden": "skriven"
 }

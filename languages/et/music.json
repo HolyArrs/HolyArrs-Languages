@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Seo {n} faili",
 	"music.linkedCount": "seotud",
 	"music.notMatchedCount": "sobitamata",
-	"music.linkDone": "Valmis"
+	"music.linkDone": "Valmis",
+	"music.genreShown": "nähtav",
+	"music.genreHidden": "peidetud"
 }

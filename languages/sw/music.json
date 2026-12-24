@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Unganisha faili {n}",
 	"music.linkedCount": "zimeunganishwa",
 	"music.notMatchedCount": "hazijalinganishwa",
-	"music.linkDone": "Imekamilika"
+	"music.linkDone": "Imekamilika",
+	"music.genreShown": "inaonyeshwa",
+	"music.genreHidden": "imefichwa"
 }

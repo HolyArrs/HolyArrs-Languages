@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Minta acara TV dari daftar tontonan saya",
 	"accounts.wetrakr.onSite": "Buka WeTrakr",
 	"accounts.wetrakr.reading": "Membaca daftar tontonan WeTrakr",
-	"accounts.sso.callbackHttp": "Masuk tidak akan berfungsi dengan callback http://. Buka HolyArrs di alamat https://-nya (misalnya di balik reverse proxy), lalu salin callback lagi."
+	"accounts.sso.callbackHttp": "Masuk tidak akan berfungsi dengan callback http://. Buka HolyArrs di alamat https://-nya (misalnya di balik reverse proxy), lalu salin callback lagi.",
+	"accounts.theme.hub.resetDone": "{name} kembali ke aslinya",
+	"accounts.theme.hub.listFailed": "Tidak bisa membaca daftar tema"
 }

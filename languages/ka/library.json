@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "ფაილების უმეტესობა, რომლებიც HolyArrs-მა ამ საქაღალდეში იცის, ერთბაშად გაქრა. თუ დისკი ან გაზიარებული საქაღალდე არ არის მიერთებული, ჯერ მიაერთეთ.",
 	"library.disk.checked": "შედარებული ფაილები: {n}",
 	"library.disk.unread": "ფაილები, რომელთა დათვალიერებაც ვერ მოხერხდა: {n}",
-	"library.disk.ok": "ყველაფერი, რაც HolyArrs-მა იცის, დისკზეა.",
+	"library.disk.ok": "აქ გასასწორებელი არაფერია.",
 	"library.disk.gone": "დისკზე არ არის: {n}",
 	"library.disk.back": "ისევ დისკზეა: {n}",
 	"library.disk.titles": "სათაურები დისკზე ფაილის გარეშე: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "სეზონის საქაღალდეები დაყენდა {n} სათაურზე",
 	"library.report.seasonFolders.partOne": "სეზონის საქაღალდეები დაყენდა {ok} / {total} სათაურზე",
 	"library.report.seasonFolders.partMany": "სეზონის საქაღალდეები დაყენდა {ok} / {total} სათაურზე",
-	"library.missingSubs.typeMore": "ნაჩვენებია პირველი {n}. დანარჩენის საპოვნელად აკრიფეთ."
+	"library.missingSubs.typeMore": "ნაჩვენებია პირველი {n}. დანარჩენის საპოვნელად აკრიფეთ.",
+	"library.disk.still": "ადრე აკლებულად მონიშნული: {n}",
+	"library.disk.stillLeft": "ისევ აკლია და არ იძებნება: {n}. მათთვის „განახლებადად შენახვა“ გამორთულია, ან ასლი დაცული ან დაკავებულია.",
+	"library.disk.lookAgain": "ხელახლა მოძებნა",
+	"library.disk.confirmLookAgain": "ხელახლა მოიძებნოს ჩამოთვლილი ფაილები ({n})? HolyArrs ახალ ასლებს ჩამოტვირთავს, როცა იპოვის. თუ დისკი ან გაზიარებული საქაღალდე არ არის მიერთებული, ჯერ მიაერთეთ.",
+	"library.disk.lookingAgain": "ხელახლა იძებნება: {n}"
 }

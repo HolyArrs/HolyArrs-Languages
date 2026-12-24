@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby i Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Tots dos",
-	"settings.naming.deletedTracks": "Pistes esborrades"
+	"settings.naming.deletedTracks": "Pistes esborrades",
+	"settings.naming.deletedEarlier": "Els fitxers ja marcats com a absents es queden com estan. Per buscar-los també, fes servir Comprova els fitxers amb el disc a la carpeta. Llista els que tenen Mantén al dia activat.",
+	"settings.naming.deletedEarlierLink": "Obre Carpetes de la Biblioteca"
 }

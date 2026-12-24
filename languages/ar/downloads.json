@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "فشل تسجيل الدخول",
 	"downloads.hp.signedIn": "سجّل الدخول",
 	"downloads.hp.signedOut": "سجّل الخروج",
-	"downloads.hp.siloPaths": "تأكد من أن Silo يرى هذا المجلد. إذا اختلفت المسارات، فتحقق من مطابقة المسارات في الإعدادات > خوادم الوسائط.",
+	"downloads.hp.siloPaths": "تأكد من أن Silo يرى هذا المجلد. إذا كان مساره مختلفًا هناك، فأضف زوج مسارات في الإعدادات > خوادم الوسائط.",
 	"downloads.hp.todayAt": "اليوم، {time}",
 	"downloads.hp.when": "متى",
 	"downloads.hp.why": "السبب",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "تعذر على HolyArrs إيقاف هذا النقل مؤقتًا أو استئنافه. تحقق من برنامج التنزيل.",
 	"downloads.space.behind": "في انتظار {name}.",
 	"downloads.space.short": "يحتاج إلى {size} إضافية.",
-	"downloads.filePoints.language": "لا يطابق اللغة المطلوبة في قواعد الاختيار"
+	"downloads.filePoints.language": "لا يطابق اللغة المطلوبة في قواعد الاختيار",
+	"downloads.cm.showMore": "اعرض المزيد ({shown} من {total})",
+	"downloads.hl.matchChanged": "صار مطابقًا لـ {to} بعد أن كان {from}",
+	"downloads.hl.addedYou": "أضفته أنت إلى المكتبة",
+	"downloads.hl.addedAskYou": "أُضيف بعد طلب منك",
+	"downloads.hpage.view": "عرض السجل",
+	"downloads.hpage.groups": "من مجموعات تتابعها"
 }

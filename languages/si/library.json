@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "මෙම ෆෝල්ඩරයේ HolyArrs දන්නා ගොනු බොහොමයක් එකවර නැති වී ඇත. ධාවකයක් හෝ බෙදාගැනීමක් සවි කර නැත්නම්, පළමුව එය සවි කරන්න.",
 	"library.disk.checked": "සසඳූ ගොනු: {n}",
 	"library.disk.unread": "බැලිය නොහැකි වූ ගොනු: {n}",
-	"library.disk.ok": "HolyArrs දන්නා සියල්ල තැටියේ ඇත.",
+	"library.disk.ok": "මෙහි නිවැරදි කළ යුතු කිසිවක් නැත.",
 	"library.disk.gone": "තැටියේ නැත: {n}",
 	"library.disk.back": "නැවත තැටියේ: {n}",
 	"library.disk.titles": "තැටියේ ගොනුවක් නැති මාතෘකා: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "මාතෘකා {n}ක වාර ෆෝල්ඩර සැකසුවා",
 	"library.report.seasonFolders.partOne": "මාතෘකා {total} න් {ok} ක වාර ෆෝල්ඩර සැකසුවා",
 	"library.report.seasonFolders.partMany": "මාතෘකා {total} න් {ok} ක වාර ෆෝල්ඩර සැකසුවා",
-	"library.missingSubs.typeMore": "පළමු {n} පෙන්වයි. ඉතිරිය සොයා ගැනීමට ටයිප් කරන්න."
+	"library.missingSubs.typeMore": "පළමු {n} පෙන්වයි. ඉතිරිය සොයා ගැනීමට ටයිප් කරන්න.",
+	"library.disk.still": "කලින් නැති ලෙස සලකුණු කළ: {n}",
+	"library.disk.stillLeft": "තවමත් නැති සහ නොසොයන: {n}. ඒවාට යාවත්කාලීනව තබන්න අක්‍රියයි, නැතහොත් පිටපත ආරක්ෂිත හෝ කාර්යබහුලයි.",
+	"library.disk.lookAgain": "ඒවා නැවත සොයන්න",
+	"library.disk.confirmLookAgain": "ලැයිස්තුගත ගොනු නැවත සොයන්නද ({n})? HolyArrs ඒවා හමු වූ විට නව පිටපත් බාගනී. ඩ්‍රයිවයක් හෝ share එකක් mount කර නැත්නම්, පළමුව එය mount කරන්න.",
+	"library.disk.lookingAgain": "නැවත සොයමින්: {n}"
 }

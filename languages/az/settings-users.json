@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Həmişə hər iki nüsxəni al",
 	"settings.users.bothCopiesHint": "Hər sorğu seçim etmədən standart və 4K nüsxəni əlavə edir.",
 	"settings.users.libraryAccess": "Kitabxana girişi",
-	"settings.users.libraryAccessHint": "Söndürülsə, bu şəxs onu heç vaxt görmür.",
+	"settings.users.libraryAccessHint": "Söndürüləndə bu şəxs onu heç vaxt, hətta Kəşf et bölməsində də görmür və istəyə bilmir.",
 	"settings.users.accessMovies": "Filmlər",
 	"settings.users.accessShows": "Seriallar",
 	"settings.users.accessMusic": "Musiqi",

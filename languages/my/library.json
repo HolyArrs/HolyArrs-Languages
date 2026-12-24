@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "ဤဖိုင်တွဲတွင် HolyArrs သိထားသော ဖိုင်အများစု တစ်ပြိုင်နက် ပျောက်သွားသည်။ ဒရိုက် သို့မဟုတ် share ကို mount မလုပ်ရသေးပါက အရင် mount လုပ်ပါ။",
 	"library.disk.checked": "နှိုင်းယှဉ်ပြီး ဖိုင်: {n}",
 	"library.disk.unread": "ကြည့်၍မရသော ဖိုင်: {n}",
-	"library.disk.ok": "HolyArrs သိထားသမျှ အားလုံး ဒစ်ပေါ်တွင် ရှိသည်။",
+	"library.disk.ok": "ဤနေရာတွင် ပြင်ရန် ဘာမျှ မရှိပါ။",
 	"library.disk.gone": "ဒစ်ပေါ်တွင် မရှိ: {n}",
 	"library.disk.back": "ဒစ်ပေါ်တွင် ပြန်ရှိ: {n}",
 	"library.disk.titles": "ဒစ်ပေါ်တွင် ဖိုင်မရှိသော ခေါင်းစဉ်: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "ခေါင်းစဉ် {n} ခုတွင် ရာသီဖိုင်တွဲများ သတ်မှတ်ပြီး",
 	"library.report.seasonFolders.partOne": "ခေါင်းစဉ် {total} ခုထဲမှ {ok} ခုတွင် ရာသီဖိုင်တွဲများ သတ်မှတ်ပြီး",
 	"library.report.seasonFolders.partMany": "ခေါင်းစဉ် {total} ခုထဲမှ {ok} ခုတွင် ရာသီဖိုင်တွဲများ သတ်မှတ်ပြီး",
-	"library.missingSubs.typeMore": "ပထမ {n} ခုကို ပြနေသည်။ ကျန်တာကို ရှာရန် ရိုက်ထည့်ပါ။"
+	"library.missingSubs.typeMore": "ပထမ {n} ခုကို ပြနေသည်။ ကျန်တာကို ရှာရန် ရိုက်ထည့်ပါ။",
+	"library.disk.still": "ယခင်က ပျောက်နေသည်ဟု မှတ်ထားသည်: {n}",
+	"library.disk.stillLeft": "ပျောက်နေဆဲဖြစ်ပြီး မရှာသည်များ: {n}။ ၎င်းတို့အတွက် နောက်ဆုံးအခြေအနေ ထိန်းထားရန် ပိတ်ထားသည်၊ သို့မဟုတ် မိတ္တူကို ကာကွယ်ထားသည် သို့မဟုတ် အလုပ်ရှုပ်နေသည်။",
+	"library.disk.lookAgain": "ထပ်ရှာရန်",
+	"library.disk.confirmLookAgain": "စာရင်းရှိ ဖိုင်များကို ထပ်ရှာမလား ({n})? HolyArrs သည် တွေ့သောအခါ မိတ္တူအသစ်များ ဒေါင်းလုဒ်လုပ်မည်။ drive သို့မဟုတ် share ကို mount မလုပ်ထားပါက အရင် mount လုပ်ပါ။",
+	"library.disk.lookingAgain": "ထပ်ရှာနေသည်: {n}"
 }

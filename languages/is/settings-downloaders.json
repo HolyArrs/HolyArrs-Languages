@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Áætluð afpökkuð stærð sem hlutfall af safninu",
 	"settings.downloaders.spaceFrom": "Niðurhalsmappa",
 	"settings.downloaders.spaceTo": "Afpökkunarmappa",
-	"settings.downloaders.copy": "Gera ráð fyrir plássi fyrir aukaafrit á afpökkunardrifinu við innflutning."
+	"settings.downloaders.copy": "Gera ráð fyrir plássi fyrir aukaafrit á afpökkunardrifinu þegar ekkert afrit á safndrifið er þekkt.",
+	"settings.downloaders.builtInHead": "HolyArrs innbyggður"
 }

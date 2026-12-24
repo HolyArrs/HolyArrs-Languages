@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "В медиатеке",
 	"home.requestAdding": "Добавляем",
 	"home.requestLooking": "Ищем релиз",
-	"home.requestMore": "ещё +{n}"
+	"home.requestMore": "ещё +{n}",
+	"home.newTitlesTwoWeeks": "новых тайтлов за две недели",
+	"home.newTitles": "новых тайтлов",
+	"home.workingLow": "работает",
+	"home.ofTotal": "из {n}",
+	"home.nFailing": "Сбоев: {n}",
+	"home.failing": "Сбои",
+	"home.failingLow": "сбои",
+	"home.warnings": "Предупреждения",
+	"home.warnShort": "Пред.",
+	"home.notices": "Уведомления",
+	"home.moreWaiting": "Ещё ждут: {n}",
+	"home.sizeOnDisk": "{size} на диске",
+	"home.carousel": "карусель",
+	"home.grabbedToday": "Захвачено сегодня: {n}",
+	"home.importedLow": "импортировано",
+	"home.failedLow": "с ошибкой",
+	"home.nIndexer": "{n} индексатор"
 }

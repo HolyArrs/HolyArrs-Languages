@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby र Kodi (NFO)",
 	"settings.naming.idFilesBoth": "दुवै",
-	"settings.naming.deletedTracks": "मेटिएका ट्र्याकहरू"
+	"settings.naming.deletedTracks": "मेटिएका ट्र्याकहरू",
+	"settings.naming.deletedEarlier": "पहिल्यै हराएको चिन्ह लगाइएका फाइल जस्ताको तस्तै रहन्छन्। तिनलाई पनि खोज्न, फोल्डरमा \"फाइलहरू डिस्कसँग मिलाउनुहोस्\" प्रयोग गर्नुहोस्। यसले \"अद्यावधिक राख्नुहोस्\" खुला भएकाहरू देखाउँछ।",
+	"settings.naming.deletedEarlierLink": "लाइब्रेरी फोल्डरहरू खोल्नुहोस्"
 }

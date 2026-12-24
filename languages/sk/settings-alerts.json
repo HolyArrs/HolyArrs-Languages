@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "Zapnúť",
 	"settings.alerts.turnedOn": "{name} je zapnuté",
 	"settings.alerts.emailLead": "Poštové servery, ktoré HolyArrs používa na posielanie Upozornení e-mailom.",
-	"settings.alerts.everyPlace": "Pre každé miesto"
+	"settings.alerts.everyPlace": "Pre každé miesto",
+	"settings.alerts.secPort": "{name} (port {port})"
 }

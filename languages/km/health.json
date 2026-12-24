@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "ពិនិត្យចុងក្រោយ {when}",
 	"health.sx.updating": "កំពុងធ្វើបច្ចុប្បន្នភាព",
 	"health.sx.copy": "ចម្លង",
-	"health.sx.noticeSub": "បង្ហាញសេចក្ដីជូនដំណឹងពេលមាន"
+	"health.sx.noticeSub": "បង្ហាញសេចក្ដីជូនដំណឹងពេលមាន",
+	"health.ip.notReported": "មិនទាន់រាយការណ៍",
+	"health.ip.sameWord": "ដូចគ្នា",
+	"health.ip.differentWord": "ខុសគ្នា",
+	"health.ip.vpnOn": "ការទាញយកឆ្លងកាត់អាសយដ្ឋានខុសពី HolyArrs។ VPN របស់អ្នកហាក់ដូចជាបើក។",
+	"health.ip.showsOnce": "បង្ហាញនៅពេលកម្មវិធីទាញយកភ្ជាប់ដល់ tracker ឬ peer។"
 }

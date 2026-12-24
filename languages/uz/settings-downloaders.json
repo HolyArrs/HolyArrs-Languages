@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Arxivga nisbatan foizda taxminiy ochilgan hajm",
 	"settings.downloaders.spaceFrom": "Yuklash jildi",
 	"settings.downloaders.spaceTo": "Ochish jildi",
-	"settings.downloaders.copy": "Import vaqtida ochish diskida qo'shimcha nusxa uchun joy qoldirish."
+	"settings.downloaders.copy": "Kutubxona diskiga boradigan nusxa ma’lum bo‘lmasa, ochish diskida qo‘shimcha nusxa uchun joy qoldirilsin.",
+	"settings.downloaders.builtInHead": "HolyArrs ichki"
 }

@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "နောက်ဆုံး စစ်ဆေးချိန် {when}",
 	"health.sx.updating": "မွမ်းမံနေသည်",
 	"health.sx.copy": "ကူးရန်",
-	"health.sx.noticeSub": "ထွက်လာလျှင် အသိပေးချက် ပြသည်"
+	"health.sx.noticeSub": "ထွက်လာလျှင် အသိပေးချက် ပြသည်",
+	"health.ip.notReported": "မဖော်ပြရသေးပါ",
+	"health.ip.sameWord": "တူညီ",
+	"health.ip.differentWord": "မတူ",
+	"health.ip.vpnOn": "ဒေါင်းလုဒ်များသည် HolyArrs နှင့် မတူသော လိပ်စာမှ သွားနေသည်။ သင့် VPN ဖွင့်ထားပုံရသည်။",
+	"health.ip.showsOnce": "Downloader က tracker သို့မဟုတ် peer များထံ ရောက်ပြီးမှ ပြမည်။"
 }

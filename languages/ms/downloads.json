@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Log masuk gagal",
 	"downloads.hp.signedIn": "Log masuk",
 	"downloads.hp.signedOut": "Log keluar",
-	"downloads.hp.siloPaths": "Semak bahawa Silo boleh melihat folder ini. Jika laluannya berbeza, semak pemetaan laluan di Tetapan > Pelayan media.",
+	"downloads.hp.siloPaths": "Semak bahawa Silo boleh melihat folder ini. Jika laluannya berbeza di sana, tambah pasangan laluan di Tetapan > Pelayan media.",
 	"downloads.hp.todayAt": "Hari ini, {time}",
 	"downloads.hp.when": "Bila",
 	"downloads.hp.why": "Sebab",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs tidak dapat menjeda atau menyambung semula pemindahan ini. Semak Pemuat turun.",
 	"downloads.space.behind": "Menunggu {name}.",
 	"downloads.space.short": "Memerlukan {size} lagi.",
-	"downloads.filePoints.language": "Bukan bahasa yang dikehendaki Peraturan pilihan"
+	"downloads.filePoints.language": "Bukan bahasa yang dikehendaki Peraturan pilihan",
+	"downloads.cm.showMore": "Tunjuk lagi ({shown} daripada {total})",
+	"downloads.hl.matchChanged": "Kini dipadankan dengan {to}, sebelum ini {from}",
+	"downloads.hl.addedYou": "Ditambah ke Pustaka oleh anda",
+	"downloads.hl.addedAskYou": "Ditambah selepas permintaan daripada anda",
+	"downloads.hpage.view": "Paparan sejarah",
+	"downloads.hpage.groups": "Daripada kumpulan yang anda ikuti"
 }

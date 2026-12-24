@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "በቤተ-መጻሕፍት ውስጥ",
 	"home.requestAdding": "አሁን በመጨመር ላይ",
 	"home.requestLooking": "Release በመፈለግ ላይ",
-	"home.requestMore": "+{n} ተጨማሪ"
+	"home.requestMore": "+{n} ተጨማሪ",
+	"home.newTitlesTwoWeeks": "በሁለት ሳምንት ውስጥ አዲስ ርዕሶች",
+	"home.newTitles": "አዲስ ርዕሶች",
+	"home.workingLow": "እየሠሩ",
+	"home.ofTotal": "ከ{n}",
+	"home.nFailing": "{n} እየወደቁ",
+	"home.failing": "እየወደቁ",
+	"home.failingLow": "እየወደቁ",
+	"home.warnings": "ማስጠንቀቂያዎች",
+	"home.warnShort": "ማስጠንቀቂያ",
+	"home.notices": "ማሳወቂያዎች",
+	"home.moreWaiting": "ሌሎች {n} እየጠበቁ",
+	"home.sizeOnDisk": "{size} በዲስክ ላይ",
+	"home.carousel": "ተዘዋዋሪ ዝርዝር",
+	"home.grabbedToday": "ዛሬ {n} ለማውረድ ተልከዋል",
+	"home.importedLow": "የገቡ",
+	"home.failedLow": "ያልተሳኩ",
+	"home.nIndexer": "{n} ኢንዴክሰር"
 }

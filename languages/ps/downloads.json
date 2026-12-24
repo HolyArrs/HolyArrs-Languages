@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "ننوتل ناکام شول",
 	"downloads.hp.signedIn": "ننوت",
 	"downloads.hp.signedOut": "ووت",
-	"downloads.hp.siloPaths": "وګورئ چې Silo دا فولډر لیدلی شي. که لارې توپیر لري، په ترتیبات > د رسنیو سرورونه کې د لارو نقشه وګورئ.",
+	"downloads.hp.siloPaths": "وګورئ چې Silo دا فولډر لیدلی شي. که هلته یې لار بېله وي، په تنظیمات > د رسنیو سرورونه کې د لارو جوړه زیاته کړئ.",
 	"downloads.hp.todayAt": "نن، {time}",
 	"downloads.hp.when": "کله",
 	"downloads.hp.why": "ولې",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs نشو کولای دا لېږد ودروي یا بیا پیل کړي. ډاونلوډر وګورئ.",
 	"downloads.space.behind": "د {name} انتظار.",
 	"downloads.space.short": "نور {size} په کار دي.",
-	"downloads.filePoints.language": "د ټاکلو د قواعدو غوښتل شوې ژبه نه لري"
+	"downloads.filePoints.language": "د ټاکلو د قواعدو غوښتل شوې ژبه نه لري",
+	"downloads.cm.showMore": "نور وښیاست ({shown} له {total})",
+	"downloads.hl.matchChanged": "اوس له {to} سره سمون لري، مخکې {from} و",
+	"downloads.hl.addedYou": "تاسو کتابتون ته زیات کړ",
+	"downloads.hl.addedAskYou": "ستاسو له غوښتنې وروسته زیات شو",
+	"downloads.hpage.view": "د تاریخچې لید",
+	"downloads.hpage.groups": "له هغو ډلو چې تعقیبوئ یې"
 }

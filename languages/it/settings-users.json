@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Ricevi sempre entrambe le copie",
 	"settings.users.bothCopiesHint": "Ogni richiesta aggiunge la copia standard e quella 4K, senza che debba sceglierle.",
 	"settings.users.libraryAccess": "Accesso alla libreria",
-	"settings.users.libraryAccessHint": "Se disattivato, questa persona non lo vede mai.",
+	"settings.users.libraryAccessHint": "Se disattivato, questa persona non lo vede mai, nemmeno in Esplora, e non può richiederlo.",
 	"settings.users.accessMovies": "Film",
 	"settings.users.accessShows": "Serie TV",
 	"settings.users.accessMusic": "Musica",

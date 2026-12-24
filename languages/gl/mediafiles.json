@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Xa hai un ficheiro de tráiler",
 	"mediafiles.trailer.none": "Non se atopou ningún tráiler para este título",
 	"mediafiles.trailer.failed": "Non se puido descargar. Téntao máis tarde.",
-	"mediafiles.trailer.couldNot": "Non se puido iniciar a descarga"
+	"mediafiles.trailer.couldNot": "Non se puido iniciar a descarga",
+	"mediafiles.match.title": "Cambiar a coincidencia",
+	"mediafiles.match.search": "Nome ou ID do correcto",
+	"mediafiles.match.note.movie": "Escolle a película correcta. Os teus ficheiros, copias e escollas mantéñense, e ningún ficheiro se move.",
+	"mediafiles.match.note.show": "Escolle a serie correcta. As túas escollas mantéñense, ningún ficheiro se move e cada ficheiro vai ao mesmo número de tempada e episodio.",
+	"mediafiles.match.note.artist": "Escolle o artista correcto. As túas escollas mantéñense, ningún ficheiro se move e os ficheiros colócanse nos álbums do novo artista.",
+	"mediafiles.match.now": "Coincidencia actual",
+	"mediafiles.match.useName": "Usar {name}",
+	"mediafiles.match.failed": "Non se puido cambiar a coincidencia",
+	"mediafiles.match.done": "Agora coincide con {name}",
+	"mediafiles.match.doneBody.movie": "Renomear ficheiros ponlles o nome novo aos seus ficheiros",
+	"mediafiles.match.doneBody.show": "Os ficheiros sen un episodio que coincida aparecen na lapela Biblioteca",
+	"mediafiles.match.doneBody.artist": "Os seus ficheiros estanse a colocar nos álbums novos"
 }

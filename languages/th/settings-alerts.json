@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "เปิด",
 	"settings.alerts.turnedOn": "{name} เปิดอยู่",
 	"settings.alerts.emailLead": "เซิร์ฟเวอร์อีเมลที่ HolyArrs ใช้ส่งการแจ้งเตือนทางอีเมล",
-	"settings.alerts.everyPlace": "สำหรับทุกช่องทาง"
+	"settings.alerts.everyPlace": "สำหรับทุกช่องทาง",
+	"settings.alerts.secPort": "{name} (พอร์ต {port})"
 }

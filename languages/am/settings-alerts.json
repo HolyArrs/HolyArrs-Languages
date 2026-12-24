@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "አብራ",
 	"settings.alerts.turnedOn": "{name} በርቷል",
 	"settings.alerts.emailLead": "HolyArrs ማንቂያዎችን በኢሜይል ለመላክ የሚጠቀምባቸው የመልዕክት አገልጋዮች።",
-	"settings.alerts.everyPlace": "ለእያንዳንዱ ቦታ"
+	"settings.alerts.everyPlace": "ለእያንዳንዱ ቦታ",
+	"settings.alerts.secPort": "{name} (ፖርት {port})"
 }
