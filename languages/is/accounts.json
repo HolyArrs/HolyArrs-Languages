@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Biðja um þætti af áhorfslistanum mínum",
 	"accounts.wetrakr.onSite": "Opna WeTrakr",
 	"accounts.wetrakr.reading": "Les WeTrakr áhorfslista",
-	"accounts.sso.callbackHttp": "Innskráning virkar ekki með http:// callback. Opnaðu HolyArrs á https:// vistfanginu (til dæmis á bak við reverse proxy) og afritaðu callback aftur."
+	"accounts.sso.callbackHttp": "Innskráning virkar ekki með http:// callback. Opnaðu HolyArrs á https:// vistfanginu (til dæmis á bak við reverse proxy) og afritaðu callback aftur.",
+	"accounts.theme.hub.resetDone": "{name} er aftur eins og upprunalega",
+	"accounts.theme.hub.listFailed": "Ekki tókst að lesa þemalistann"
 }

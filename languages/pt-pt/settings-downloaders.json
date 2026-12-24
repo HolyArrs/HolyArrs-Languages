@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Tamanho estimado descomprimido como percentagem do arquivo",
 	"settings.downloaders.spaceFrom": "Pasta de downloads",
 	"settings.downloaders.spaceTo": "Pasta de descompressão",
-	"settings.downloaders.copy": "Reservar espaço para uma cópia extra na unidade de descompressão durante a importação."
+	"settings.downloaders.copy": "Reservar espaço para uma cópia extra na unidade de descompressão quando não se conhece nenhuma cópia para a unidade da Biblioteca.",
+	"settings.downloaders.builtInHead": "Integrados no HolyArrs"
 }

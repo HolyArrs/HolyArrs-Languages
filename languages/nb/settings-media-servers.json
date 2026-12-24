@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "Bare når filer er fjernet",
 	"settings.mediaServers.pathFrom": "HolyArrs-sti",
 	"settings.mediaServers.pathTo": "Samme mappe på serveren",
-	"settings.mediaServers.pathHint": "Bare hvis serveren ser filene dine under en annen sti",
+	"settings.mediaServers.pathHint": "Bare hvis serveren ser filene dine under en annen sti. Hvis flere mapper passer, vinner den mest spesifikke.",
 	"settings.mediaServers.webUrl": "Adresse for nettlesere",
 	"settings.mediaServers.webUrlHint": "Der folk åpner serveren på mobilen eller datamaskinen. Legger til en Åpne-knapp på sidene for titler den har. La stå tom for å bruke adressen over, med mindre bare HolyArrs når den (som http://jellyfin:8096).",
 	"settings.mediaServers.local": "Få tilgang til det lokale nettverket",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "{done} av {total} avspillinger lest",
 	"settings.mediaServers.playback.tautulli.done": "Importen er ferdig. Avspillinger lagt til: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "Stopp",
-	"settings.mediaServers.playback.tautulli.stopped": "Importen er stoppet. Avspillinger lagt til: {added}. Kjør den igjen for å fortsette."
+	"settings.mediaServers.playback.tautulli.stopped": "Importen er stoppet. Avspillinger lagt til: {added}. Kjør den igjen for å fortsette.",
+	"settings.mediaServers.pathPair": "Stipar {n}",
+	"settings.mediaServers.removePath": "Fjern stipar {n}"
 }

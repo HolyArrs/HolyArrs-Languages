@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Sebagian besar file yang dikenal HolyArrs di folder ini hilang sekaligus. Jika drive atau share belum di-mount, mount dulu.",
 	"library.disk.checked": "File dibandingkan: {n}",
 	"library.disk.unread": "File yang tidak bisa diperiksa: {n}",
-	"library.disk.ok": "Semua yang diketahui HolyArrs ada di disk.",
+	"library.disk.ok": "Tidak ada yang perlu diperbaiki di sini.",
 	"library.disk.gone": "Tidak ada di disk: {n}",
 	"library.disk.back": "Kembali ada di disk: {n}",
 	"library.disk.titles": "Judul tanpa file di disk: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Folder musim diubah pada {n} judul",
 	"library.report.seasonFolders.partOne": "Folder musim diubah pada {ok} dari {total} judul",
 	"library.report.seasonFolders.partMany": "Folder musim diubah pada {ok} dari {total} judul",
-	"library.missingSubs.typeMore": "Menampilkan {n} pertama. Ketik untuk mencari sisanya."
+	"library.missingSubs.typeMore": "Menampilkan {n} pertama. Ketik untuk mencari sisanya.",
+	"library.disk.still": "Sebelumnya ditandai hilang: {n}",
+	"library.disk.stillLeft": "Masih hilang dan tidak dicari: {n}. Jaga tetap mutakhir mati untuk file itu, atau salinannya dilindungi atau sedang sibuk.",
+	"library.disk.lookAgain": "Cari lagi",
+	"library.disk.confirmLookAgain": "Cari lagi file yang tercantum ({n})? HolyArrs mengunduh salinan baru saat menemukannya. Jika ada drive atau share yang belum di-mount, mount dulu.",
+	"library.disk.lookingAgain": "Mencari lagi: {n}"
 }

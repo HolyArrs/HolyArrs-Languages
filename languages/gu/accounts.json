@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "મારી વૉચલિસ્ટમાંથી ટીવી શો રિક્વેસ્ટ કરો",
 	"accounts.wetrakr.onSite": "WeTrakr ખોલો",
 	"accounts.wetrakr.reading": "WeTrakr વૉચલિસ્ટ વાંચી રહ્યું છે",
-	"accounts.sso.callbackHttp": "http:// કૉલબેક સાથે સાઇન ઇન કામ નહીં કરે. HolyArrs ને તેના https:// સરનામે ખોલો (દા.ત. reverse proxy પાછળ), પછી કૉલબેક ફરી કૉપી કરો."
+	"accounts.sso.callbackHttp": "http:// કૉલબેક સાથે સાઇન ઇન કામ નહીં કરે. HolyArrs ને તેના https:// સરનામે ખોલો (દા.ત. reverse proxy પાછળ), પછી કૉલબેક ફરી કૉપી કરો.",
+	"accounts.theme.hub.resetDone": "{name} ફરી મૂળ રૂપમાં છે",
+	"accounts.theme.hub.listFailed": "થીમની યાદી વાંચી શકાઈ નહીં"
 }

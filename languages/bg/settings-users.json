@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Винаги получава и двете копия",
 	"settings.users.bothCopiesHint": "Всяка заявка добавя стандартното и 4K копието, без да се налага избор.",
 	"settings.users.libraryAccess": "Достъп до библиотеката",
-	"settings.users.libraryAccessHint": "Изключено – този човек никога не го вижда.",
+	"settings.users.libraryAccessHint": "Изключено: този човек никога не го вижда, дори в „Разгледай“, и не може да го заяви.",
 	"settings.users.accessMovies": "Филми",
 	"settings.users.accessShows": "Сериали",
 	"settings.users.accessMusic": "Музика",

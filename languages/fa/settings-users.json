@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "همیشه هر دو نسخه را بگیر",
 	"settings.users.bothCopiesHint": "هر درخواست نسخه استاندارد و نسخه 4K را اضافه می‌کند، بدون اینکه انتخاب کنند.",
 	"settings.users.libraryAccess": "دسترسی به کتابخانه",
-	"settings.users.libraryAccessHint": "وقتی خاموش باشد، این شخص هرگز آن را نمی‌بیند.",
+	"settings.users.libraryAccessHint": "وقتی خاموش باشد، این شخص هرگز آن را نمی‌بیند، حتی در کاوش، و نمی‌تواند درخواستش کند.",
 	"settings.users.accessMovies": "فیلم‌ها",
 	"settings.users.accessShows": "سریال‌ها",
 	"settings.users.accessMusic": "موسیقی",

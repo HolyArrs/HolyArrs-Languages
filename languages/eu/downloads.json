@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Saio-hasierak huts egin du",
 	"downloads.hp.signedIn": "Saioa hasita",
 	"downloads.hp.signedOut": "Saioa amaituta",
-	"downloads.hp.siloPaths": "Egiaztatu Silo-k karpeta hau ikus dezakeela. Bideak desberdinak badira, begiratu bide-mapaketa Ezarpenak > Multimedia-zerbitzariak atalean.",
+	"downloads.hp.siloPaths": "Egiaztatu Silo-k karpeta hau ikus dezakeela. Bidea han desberdina bada, gehitu bide-pare bat Ezarpenak > Multimedia-zerbitzariak atalean.",
 	"downloads.hp.todayAt": "Gaur, {time}",
 	"downloads.hp.when": "Noiz",
 	"downloads.hp.why": "Zergatik",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrsek ezin izan du transferentzia hau pausatu edo berrekin. Begiratu deskarga-kudeatzailea.",
 	"downloads.space.behind": "{name}(r)en zain.",
 	"downloads.space.short": "{size} gehiago behar ditu.",
-	"downloads.filePoints.language": "Ez du Aukeraketa-arauek nahi duten hizkuntza"
+	"downloads.filePoints.language": "Ez du Aukeraketa-arauek nahi duten hizkuntza",
+	"downloads.cm.showMore": "Erakutsi gehiago ({shown}/{total})",
+	"downloads.hl.matchChanged": "Orain honekin lotuta: {to}. Lehen: {from}",
+	"downloads.hl.addedYou": "Zuk gehitu duzu Liburutegira",
+	"downloads.hl.addedAskYou": "Zure eskaera baten ondoren gehitua",
+	"downloads.hpage.view": "Historiaren ikuspegia",
+	"downloads.hpage.groups": "Jarraitzen dituzun taldeetatik"
 }

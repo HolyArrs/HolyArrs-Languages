@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Prepojiť súbory: {n}",
 	"music.linkedCount": "prepojené",
 	"music.notMatchedCount": "nepriradené",
-	"music.linkDone": "Hotovo"
+	"music.linkDone": "Hotovo",
+	"music.genreShown": "zobrazené",
+	"music.genreHidden": "skryté"
 }

@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Soubor upoutávky už existuje",
 	"mediafiles.trailer.none": "Pro tento titul nebyla nalezena žádná upoutávka",
 	"mediafiles.trailer.failed": "Stažení se nepodařilo. Zkuste to později.",
-	"mediafiles.trailer.couldNot": "Stahování nešlo spustit"
+	"mediafiles.trailer.couldNot": "Stahování nešlo spustit",
+	"mediafiles.match.title": "Změnit párování",
+	"mediafiles.match.search": "Název nebo id toho správného",
+	"mediafiles.match.note.movie": "Vyberte správný film. Vaše soubory, kopie a volby zůstanou a žádný soubor se nepřesune.",
+	"mediafiles.match.note.show": "Vyberte správný seriál. Vaše volby zůstanou, žádný soubor se nepřesune a každý soubor přejde na stejné číslo řady a epizody.",
+	"mediafiles.match.note.artist": "Vyberte správného interpreta. Vaše volby zůstanou, žádný soubor se nepřesune a soubory se zařadí do alb nového interpreta.",
+	"mediafiles.match.now": "Nynější párování",
+	"mediafiles.match.useName": "Použít: {name}",
+	"mediafiles.match.failed": "Párování se nepodařilo změnit",
+	"mediafiles.match.done": "Nyní spárováno s {name}",
+	"mediafiles.match.doneBody.movie": "Přejmenování souborů dá jeho souborům nový název",
+	"mediafiles.match.doneBody.show": "Soubory bez odpovídající epizody jsou uvedené na kartě Knihovna",
+	"mediafiles.match.doneBody.artist": "Jeho soubory se zařazují do nových alb"
 }

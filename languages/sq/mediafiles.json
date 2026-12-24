@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Një skedar traileri është tashmë aty",
 	"mediafiles.trailer.none": "Nuk u gjet trailer për këtë titull",
 	"mediafiles.trailer.failed": "Nuk u shkarkua dot. Provo përsëri më vonë.",
-	"mediafiles.trailer.couldNot": "Shkarkimi nuk filloi dot"
+	"mediafiles.trailer.couldNot": "Shkarkimi nuk filloi dot",
+	"mediafiles.match.title": "Ndrysho përputhjen",
+	"mediafiles.match.search": "Emri ose id e titullit të saktë",
+	"mediafiles.match.note.movie": "Zgjidh filmin e saktë. Skedarët, kopjet dhe zgjedhjet e tua mbeten dhe asnjë skedar nuk zhvendoset.",
+	"mediafiles.match.note.show": "Zgjidh serialin e saktë. Zgjedhjet e tua mbeten, asnjë skedar nuk zhvendoset dhe secili skedar shkon te i njëjti numër sezoni dhe episodi.",
+	"mediafiles.match.note.artist": "Zgjidh artistin e saktë. Zgjedhjet e tua mbeten, asnjë skedar nuk zhvendoset dhe skedarët vendosen te albumet e artistit të ri.",
+	"mediafiles.match.now": "I përputhur tani",
+	"mediafiles.match.useName": "Përdor {name}",
+	"mediafiles.match.failed": "Përputhja nuk u ndryshua dot",
+	"mediafiles.match.done": "Tani i përputhur me {name}",
+	"mediafiles.match.doneBody.movie": "Riemërto skedarët u jep skedarëve emrin e ri",
+	"mediafiles.match.doneBody.show": "Skedarët pa episod përkatës renditen te skeda Biblioteka",
+	"mediafiles.match.doneBody.artist": "Skedarët e tij po vendosen te albumet e reja"
 }

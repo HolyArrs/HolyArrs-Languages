@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Většina souborů, které HolyArrs v této složce zná, najednou zmizela. Pokud disk nebo sdílená složka není připojená, nejdřív ji připoj.",
 	"library.disk.checked": "Porovnané soubory: {n}",
 	"library.disk.unread": "Soubory, které nešlo prohlédnout: {n}",
-	"library.disk.ok": "Vše, co HolyArrs zná, je na disku.",
+	"library.disk.ok": "Není tu nic k opravě.",
 	"library.disk.gone": "Nejsou na disku: {n}",
 	"library.disk.back": "Znovu na disku: {n}",
 	"library.disk.titles": "Tituly bez souboru na disku: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Složky sérií změněny pro {n} titulů",
 	"library.report.seasonFolders.partOne": "Složky sérií změněny pro {ok} z {total} titulu",
 	"library.report.seasonFolders.partMany": "Složky sérií změněny pro {ok} z {total} titulů",
-	"library.missingSubs.typeMore": "Zobrazuje se prvních {n}. Ostatní najdete psaním."
+	"library.missingSubs.typeMore": "Zobrazuje se prvních {n}. Ostatní najdete psaním.",
+	"library.disk.still": "Dříve označeno jako chybějící: {n}",
+	"library.disk.stillLeft": "Stále chybí a nehledá se: {n}. Udržovat aktuální je u nich vypnuto, nebo je kopie chráněná či zaneprázdněná.",
+	"library.disk.lookAgain": "Hledat je znovu",
+	"library.disk.confirmLookAgain": "Znovu hledat uvedené soubory ({n})? HolyArrs stáhne nové kopie, jakmile je najde. Pokud disk nebo sdílená složka není připojená, nejdřív ji připojte.",
+	"library.disk.lookingAgain": "Znovu se hledá: {n}"
 }

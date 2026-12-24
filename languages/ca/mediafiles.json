@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Ja hi ha un fitxer de tràiler",
 	"mediafiles.trailer.none": "No s'ha trobat cap tràiler per a aquest títol",
 	"mediafiles.trailer.failed": "No s'ha pogut baixar. Torna-ho a provar més tard.",
-	"mediafiles.trailer.couldNot": "No s'ha pogut iniciar la baixada"
+	"mediafiles.trailer.couldNot": "No s'ha pogut iniciar la baixada",
+	"mediafiles.match.title": "Canvia la coincidència",
+	"mediafiles.match.search": "Nom o ID del correcte",
+	"mediafiles.match.note.movie": "Tria la pel·lícula correcta. Els teus fitxers, còpies i eleccions es mantenen, i no es mou cap fitxer.",
+	"mediafiles.match.note.show": "Tria la sèrie correcta. Les teves eleccions es mantenen, no es mou cap fitxer i cada fitxer va al mateix número de temporada i episodi.",
+	"mediafiles.match.note.artist": "Tria l'artista correcte. Les teves eleccions es mantenen, no es mou cap fitxer i els fitxers se situen als àlbums de l'artista nou.",
+	"mediafiles.match.now": "Coincidència actual",
+	"mediafiles.match.useName": "Fes servir {name}",
+	"mediafiles.match.failed": "No s'ha pogut canviar la coincidència",
+	"mediafiles.match.done": "Ara coincideix amb {name}",
+	"mediafiles.match.doneBody.movie": "Amb Canvia el nom dels fitxers, els seus fitxers reben el nom nou",
+	"mediafiles.match.doneBody.show": "Els fitxers sense cap episodi que coincideixi surten a la pestanya Biblioteca",
+	"mediafiles.match.doneBody.artist": "Els seus fitxers s'estan situant als àlbums nous"
 }

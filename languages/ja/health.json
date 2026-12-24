@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "最終確認: {when}",
 	"health.sx.updating": "アップデート中",
 	"health.sx.copy": "コピー",
-	"health.sx.noticeSub": "公開されたときにお知らせを表示します"
+	"health.sx.noticeSub": "公開されたときにお知らせを表示します",
+	"health.ip.notReported": "まだ報告がありません",
+	"health.ip.sameWord": "同じ",
+	"health.ip.differentWord": "異なる",
+	"health.ip.vpnOn": "ダウンロードは HolyArrs と別のアドレスを通っています。VPN はオンのようです。",
+	"health.ip.showsOnce": "ダウンローダーがトラッカーかピアに接続すると表示されます。"
 }

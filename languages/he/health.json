@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "נבדק לאחרונה {when}",
 	"health.sx.updating": "מעדכן",
 	"health.sx.copy": "העתקה",
-	"health.sx.noticeSub": "מציג הודעה כשיוצא עדכון"
+	"health.sx.noticeSub": "מציג הודעה כשיוצא עדכון",
+	"health.ip.notReported": "עוד לא דווח",
+	"health.ip.sameWord": "זהה",
+	"health.ip.differentWord": "שונה",
+	"health.ip.vpnOn": "ההורדות עוברות דרך כתובת שונה מזו של HolyArrs. נראה שה-VPN שלך פועל.",
+	"health.ip.showsOnce": "יוצג אחרי שהמוריד יגיע לטראקרים או לעמיתים."
 }

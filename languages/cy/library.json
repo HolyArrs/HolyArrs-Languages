@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Mae'r rhan fwyaf o'r ffeiliau y mae HolyArrs yn eu gwybod yn y ffolder hon wedi mynd ar unwaith. Os nad yw gyriant neu rannu wedi'i osod, gosodwch ef yn gyntaf.",
 	"library.disk.checked": "Ffeiliau wedi'u cymharu: {n}",
 	"library.disk.unread": "Ffeiliau nad oedd modd edrych arnynt: {n}",
-	"library.disk.ok": "Mae popeth y mae HolyArrs yn ei wybod ar y ddisg.",
+	"library.disk.ok": "Nid oes dim i'w drwsio yma.",
 	"library.disk.gone": "Ddim ar y ddisg: {n}",
 	"library.disk.back": "Ar y ddisg eto: {n}",
 	"library.disk.titles": "Teitlau heb ffeil ar y ddisg: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Ffolderi tymor wedi'u gosod ar {n} teitl",
 	"library.report.seasonFolders.partOne": "Ffolderi tymor wedi'u gosod ar {ok} o {total} teitl",
 	"library.report.seasonFolders.partMany": "Ffolderi tymor wedi'u gosod ar {ok} o {total} teitl",
-	"library.missingSubs.typeMore": "Yn dangos y {n} cyntaf. Teipiwch i ddod o hyd i'r gweddill."
+	"library.missingSubs.typeMore": "Yn dangos y {n} cyntaf. Teipiwch i ddod o hyd i'r gweddill.",
+	"library.disk.still": "Nodwyd ar goll yn gynharach: {n}",
+	"library.disk.stillLeft": "Yn dal ar goll a heb eu chwilio: {n}. Mae Cadw'n gyfredol i ffwrdd ar eu cyfer, neu mae'r copi wedi'i ddiogelu neu'n brysur.",
+	"library.disk.lookAgain": "Chwilio amdanynt eto",
+	"library.disk.confirmLookAgain": "Chwilio eto am y ffeiliau a restrwyd ({n})? Mae HolyArrs yn lawrlwytho copïau newydd pan fydd yn eu canfod. Os nad yw gyriant neu gyfran wedi'i mowntio, mowntiwch ef yn gyntaf.",
+	"library.disk.lookingAgain": "Yn chwilio eto am: {n}"
 }

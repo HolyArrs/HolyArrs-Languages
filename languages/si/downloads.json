@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "පුරනය අසාර්ථකයි",
 	"downloads.hp.signedIn": "පුරනය වුණා",
 	"downloads.hp.signedOut": "ඉවත් වුණා",
-	"downloads.hp.siloPaths": "Silo හට මෙම ෆෝල්ඩරය දැකිය හැකිදැයි පරීක්ෂා කරන්න. මාර්ග වෙනස් නම්, සැකසුම් > මාධ්‍ය සේවාදායක තුළ මාර්ග සිතියම්කරණය පරීක්ෂා කරන්න.",
+	"downloads.hp.siloPaths": "Silo හට මෙම ෆෝල්ඩරය දැකිය හැකිදැයි පරීක්ෂා කරන්න. එහි මාර්ගය වෙනස් නම්, සැකසුම් > මාධ්‍ය සේවාදායක තුළ මාර්ග යුගලයක් එක් කරන්න.",
 	"downloads.hp.todayAt": "අද, {time}",
 	"downloads.hp.when": "කවදාද",
 	"downloads.hp.why": "ඇයි",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs ට මෙම මාරුව විරාම කිරීමට හෝ නැවත ආරම්භ කිරීමට නොහැකි විය. Downloader පරීක්ෂා කරන්න.",
 	"downloads.space.behind": "{name} සඳහා රැඳී සිටී.",
 	"downloads.space.short": "තවත් {size} අවශ්‍යයි.",
-	"downloads.filePoints.language": "තේරීමේ නීති ඉල්ලන භාෂාව නැත"
+	"downloads.filePoints.language": "තේරීමේ නීති ඉල්ලන භාෂාව නැත",
+	"downloads.cm.showMore": "තව පෙන්වන්න ({total} න් {shown})",
+	"downloads.hl.matchChanged": "දැන් {to} සමඟ ගළපා ඇත, කලින් තිබුණේ {from}",
+	"downloads.hl.addedYou": "ඔබ පුස්තකාලයට එක් කළා",
+	"downloads.hl.addedAskYou": "ඔබගේ ඉල්ලීමකින් පසු එක් කළා",
+	"downloads.hpage.view": "ඉතිහාස දසුන",
+	"downloads.hpage.groups": "ඔබ අනුගමනය කරන කණ්ඩායම් වලින්"
 }

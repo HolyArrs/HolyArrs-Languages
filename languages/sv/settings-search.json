@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Spår en albumrelease får sakna",
 	"settings.search.toleranceHint": "0 kräver varje spår; -1 hoppar över kontrollen",
 	"settings.search.nameShowsAudio": "Hoppa över releaser som inte anger ljudspråket",
-	"settings.search.nameShowsAudioHint": "När en version eller dess kvalitetsregler kräver ett ljudspråk hoppas releaser som bara heter MULTI eller DUAL, eller saknar språk, över före nedladdning. Regler där originalspråket är okej tar dem ändå. Av: namn som visar språket kommer ändå först, och filen avgör vid importen."
+	"settings.search.nameShowsAudioHint": "När en version eller dess kvalitetsregler kräver ett ljudspråk hoppas releaser som bara heter MULTI eller DUAL, eller saknar språk, över före nedladdning. Regler där originalspråket är okej tar dem ändå. Av: namn som visar språket kommer ändå först, och filen avgör vid importen.",
+	"settings.search.groups": "Följda releasegrupper",
+	"settings.search.groupsHint": "Följ en releasegrupp med dess namn. Gruppens nya releaser visas i Historik, under {tab}."
 }

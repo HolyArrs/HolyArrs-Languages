@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Merr gjithmonë të dyja kopjet",
 	"settings.users.bothCopiesHint": "Çdo kërkesë shton kopjen standarde dhe atë 4K, pa zgjedhur ata.",
 	"settings.users.libraryAccess": "Qasja në Bibliotekë",
-	"settings.users.libraryAccessHint": "Kur është joaktive, ky person nuk e sheh kurrë.",
+	"settings.users.libraryAccessHint": "Kur është joaktive, ky person nuk e sheh kurrë, as te Eksploro, dhe nuk mund ta kërkojë.",
 	"settings.users.accessMovies": "Filma",
 	"settings.users.accessShows": "Seriale",
 	"settings.users.accessMusic": "Muzikë",

@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "HolyArrsek karpeta honetan ezagutzen dituen fitxategi gehienak batera desagertu dira. Unitate edo partekatze bat muntatuta ez badago, munta ezazu lehenik.",
 	"library.disk.checked": "Alderatutako fitxategiak: {n}",
 	"library.disk.unread": "Begiratu ezin izan diren fitxategiak: {n}",
-	"library.disk.ok": "HolyArrsek dakien guztia diskoan dago.",
+	"library.disk.ok": "Hemen ez dago ezer konpondu beharrik.",
 	"library.disk.gone": "Ez daude diskoan: {n}",
 	"library.disk.back": "Berriro diskoan: {n}",
 	"library.disk.titles": "Diskoan fitxategirik ez duten tituluak: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Denboraldien karpetak aldatuta: {n} izenburu",
 	"library.report.seasonFolders.partOne": "Denboraldien karpetak aldatuta: {ok}/{total} izenburu",
 	"library.report.seasonFolders.partMany": "Denboraldien karpetak aldatuta: {ok}/{total} izenburu",
-	"library.missingSubs.typeMore": "Lehenengo {n} erakusten. Idatzi gainerakoak aurkitzeko."
+	"library.missingSubs.typeMore": "Lehenengo {n} erakusten. Idatzi gainerakoak aurkitzeko.",
+	"library.disk.still": "Lehenago falta direla markatuak: {n}",
+	"library.disk.stillLeft": "Oraindik falta dira eta ez dira bilatzen: {n}. Eguneratuta mantendu desaktibatuta dute, edo kopia babestuta edo lanpetuta dago.",
+	"library.disk.lookAgain": "Bilatu berriro",
+	"library.disk.confirmLookAgain": "Zerrendako fitxategiak ({n}) berriro bilatu? HolyArrsek kopia berriak deskargatzen ditu aurkitzen dituenean. Unitate edo partekatze bat muntatuta ez badago, munta ezazu lehenik.",
+	"library.disk.lookingAgain": "Berriro bilatzen: {n}"
 }

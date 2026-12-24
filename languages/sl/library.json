@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Večina datotek, ki jih HolyArrs pozna v tej mapi, je naenkrat izginila. Če pogon ali skupna raba ni priklopljena, jo najprej priklopi.",
 	"library.disk.checked": "Primerjane datoteke: {n}",
 	"library.disk.unread": "Datoteke, ki jih ni bilo mogoče pregledati: {n}",
-	"library.disk.ok": "Vse, kar HolyArrs pozna, je na disku.",
+	"library.disk.ok": "Tukaj ni treba ničesar popravljati.",
 	"library.disk.gone": "Ni na disku: {n}",
 	"library.disk.back": "Spet na disku: {n}",
 	"library.disk.titles": "Naslovi brez datoteke na disku: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Mape sezon spremenjene za naslove: {n}",
 	"library.report.seasonFolders.partOne": "Mape sezon spremenjene za {ok} od {total} naslova",
 	"library.report.seasonFolders.partMany": "Mape sezon spremenjene za {ok} od {total} naslovov",
-	"library.missingSubs.typeMore": "Prikazanih je prvih {n}. Za ostale začni tipkati."
+	"library.missingSubs.typeMore": "Prikazanih je prvih {n}. Za ostale začni tipkati.",
+	"library.disk.still": "Prej označene kot manjkajoče: {n}",
+	"library.disk.stillLeft": "Še vedno manjkajo in se ne iščejo: {n}. Zanje je možnost Posodabljaj izklopljena ali pa je kopija zaščitena oziroma zasedena.",
+	"library.disk.lookAgain": "Poišči jih znova",
+	"library.disk.confirmLookAgain": "Znova poiščem navedene datoteke ({n})? HolyArrs prenese nove kopije, ko jih najde. Če disk ali mapa v skupni rabi ni priklopljena, ju najprej priklopi.",
+	"library.disk.lookingAgain": "Znova se iščejo: {n}"
 }

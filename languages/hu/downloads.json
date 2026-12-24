@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "A bejelentkezés sikertelen",
 	"downloads.hp.signedIn": "Bejelentkezett",
 	"downloads.hp.signedOut": "Kijelentkezett",
-	"downloads.hp.siloPaths": "Ellenőrizze, hogy a Silo látja-e ezt a mappát. Ha az útvonalak eltérnek, ellenőrizze az útvonal-megfeleltetést itt: Beállítások > Médiaszerverek.",
+	"downloads.hp.siloPaths": "Ellenőrizze, hogy a Silo látja-e ezt a mappát. Ha ott más az útvonala, vegyen fel egy útvonalpárt a Beállítások > Médiaszerverek oldalon.",
 	"downloads.hp.todayAt": "Ma, {time}",
 	"downloads.hp.when": "Mikor",
 	"downloads.hp.why": "Miért",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "A HolyArrs nem tudta szüneteltetni vagy folytatni ezt az átvitelt. Ellenőrizze a letöltőt.",
 	"downloads.space.behind": "Várakozás erre: {name}.",
 	"downloads.space.short": "Még {size} kell.",
-	"downloads.filePoints.language": "Nem felel meg a Kiválasztási szabályokban kívánt nyelvnek"
+	"downloads.filePoints.language": "Nem felel meg a Kiválasztási szabályokban kívánt nyelvnek",
+	"downloads.cm.showMore": "Több megjelenítése ({shown} / {total})",
+	"downloads.hl.matchChanged": "Most ezzel egyezik: {to}, korábban ez volt: {from}",
+	"downloads.hl.addedYou": "Te adtad hozzá a Médiatárhoz",
+	"downloads.hl.addedAskYou": "A kérésed után került be",
+	"downloads.hpage.view": "Előzmények nézete",
+	"downloads.hpage.groups": "A követett csoportoktól"
 }

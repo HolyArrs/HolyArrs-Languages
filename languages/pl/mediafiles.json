@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Plik zwiastuna już tam jest",
 	"mediafiles.trailer.none": "Nie znaleziono zwiastuna dla tego tytułu",
 	"mediafiles.trailer.failed": "Nie udało się pobrać. Spróbuj później.",
-	"mediafiles.trailer.couldNot": "Nie udało się rozpocząć pobierania"
+	"mediafiles.trailer.couldNot": "Nie udało się rozpocząć pobierania",
+	"mediafiles.match.title": "Zmień dopasowanie",
+	"mediafiles.match.search": "Nazwa lub id właściwego",
+	"mediafiles.match.note.movie": "Wybierz właściwy film. Twoje pliki, kopie i wybory zostają, a żaden plik się nie przenosi.",
+	"mediafiles.match.note.show": "Wybierz właściwy serial. Twoje wybory zostają, żaden plik się nie przenosi, a każdy plik trafia do tego samego numeru sezonu i odcinka.",
+	"mediafiles.match.note.artist": "Wybierz właściwego wykonawcę. Twoje wybory zostają, żaden plik się nie przenosi, a pliki są przypisywane do albumów nowego wykonawcy.",
+	"mediafiles.match.now": "Obecne dopasowanie",
+	"mediafiles.match.useName": "Użyj: {name}",
+	"mediafiles.match.failed": "Nie udało się zmienić dopasowania",
+	"mediafiles.match.done": "Teraz dopasowano do {name}",
+	"mediafiles.match.doneBody.movie": "Zmiana nazw plików nada jego plikom nową nazwę",
+	"mediafiles.match.doneBody.show": "Pliki bez pasującego odcinka są wymienione w karcie Biblioteka",
+	"mediafiles.match.doneBody.artist": "Jego pliki są przypisywane do nowych albumów"
 }

@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Đã có sẵn một tệp trailer",
 	"mediafiles.trailer.none": "Không tìm thấy trailer cho tựa này",
 	"mediafiles.trailer.failed": "Không tải xuống được. Hãy thử lại sau.",
-	"mediafiles.trailer.couldNot": "Không thể bắt đầu tải xuống"
+	"mediafiles.trailer.couldNot": "Không thể bắt đầu tải xuống",
+	"mediafiles.match.title": "Đổi mục khớp",
+	"mediafiles.match.search": "Tên hoặc id của mục đúng",
+	"mediafiles.match.note.movie": "Chọn đúng phim. Tệp, bản sao và lựa chọn của bạn được giữ nguyên, và không tệp nào bị di chuyển.",
+	"mediafiles.match.note.show": "Chọn đúng phim bộ. Lựa chọn của bạn được giữ nguyên, không tệp nào bị di chuyển, và mỗi tệp vẫn vào đúng số mùa và số tập cũ.",
+	"mediafiles.match.note.artist": "Chọn đúng nghệ sĩ. Lựa chọn của bạn được giữ nguyên, không tệp nào bị di chuyển, và các tệp được xếp vào album của nghệ sĩ mới.",
+	"mediafiles.match.now": "Đang khớp với",
+	"mediafiles.match.useName": "Dùng {name}",
+	"mediafiles.match.failed": "Không thể đổi mục khớp",
+	"mediafiles.match.done": "Nay khớp với {name}",
+	"mediafiles.match.doneBody.movie": "Đổi tên tệp sẽ đặt tên mới cho các tệp của phim",
+	"mediafiles.match.doneBody.show": "Các tệp không khớp tập nào được liệt kê trong thẻ Thư viện",
+	"mediafiles.match.doneBody.artist": "Các tệp đang được xếp vào album mới"
 }

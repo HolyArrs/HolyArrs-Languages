@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "专辑资源可缺少的曲目数",
 	"settings.search.toleranceHint": "0 表示必须包含每首曲目；-1 表示跳过检查",
 	"settings.search.nameShowsAudio": "跳过名称中没有音频语言的资源",
-	"settings.search.nameShowsAudioHint": "当某个版本或其质量规则需要音频语言时，名称里只有 MULTI 或 DUAL、或没有语言的资源会在下载前被跳过。原语言也可以的规则仍会选用它们。关闭：标有语言的名称仍然排在前面，导入时由文件决定。"
+	"settings.search.nameShowsAudioHint": "当某个版本或其质量规则需要音频语言时，名称里只有 MULTI 或 DUAL、或没有语言的资源会在下载前被跳过。原语言也可以的规则仍会选用它们。关闭：标有语言的名称仍然排在前面，导入时由文件决定。",
+	"settings.search.groups": "关注的发布组",
+	"settings.search.groupsHint": "按名称关注发布组。它的新资源会显示在“历史”的“{tab}”下。"
 }

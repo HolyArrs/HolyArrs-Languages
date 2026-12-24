@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin,‏ Emby ו-Kodi (NFO)",
 	"settings.naming.idFilesBoth": "שניהם",
-	"settings.naming.deletedTracks": "רצועות שנמחקו"
+	"settings.naming.deletedTracks": "רצועות שנמחקו",
+	"settings.naming.deletedEarlier": "קבצים שכבר סומנו כחסרים נשארים כמו שהם. כדי לחפש גם אותם, השתמשו ב\"השוואת קבצים מול הדיסק\" על התיקייה. היא מציגה את אלה ש\"לשמור מעודכן\" פעיל עבורם.",
+	"settings.naming.deletedEarlierLink": "פתיחת תיקיות הספרייה"
 }

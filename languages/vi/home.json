@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Đã có trong thư viện",
 	"home.requestAdding": "Đang thêm ngay",
 	"home.requestLooking": "Đang tìm bản phát hành",
-	"home.requestMore": "+{n} nữa"
+	"home.requestMore": "+{n} nữa",
+	"home.newTitlesTwoWeeks": "tựa mới trong hai tuần",
+	"home.newTitles": "tựa mới",
+	"home.workingLow": "đang hoạt động",
+	"home.ofTotal": "trên {n}",
+	"home.nFailing": "{n} đang lỗi",
+	"home.failing": "Đang lỗi",
+	"home.failingLow": "đang lỗi",
+	"home.warnings": "Cảnh báo",
+	"home.warnShort": "Cảnh báo",
+	"home.notices": "Thông báo",
+	"home.moreWaiting": "{n} mục nữa đang đợi",
+	"home.sizeOnDisk": "{size} trên ổ đĩa",
+	"home.carousel": "băng chuyền",
+	"home.grabbedToday": "{n} đã lấy hôm nay",
+	"home.importedLow": "đã nhập",
+	"home.failedLow": "thất bại",
+	"home.nIndexer": "{n} trình chỉ mục"
 }

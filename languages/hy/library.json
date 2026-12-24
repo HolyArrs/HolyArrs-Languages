@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "HolyArrs-ի այս թղթապանակում իմացած ֆայլերի մեծ մասը միանգամից անհետացել է։ Եթե սկավառակը կամ ընդհանուր թղթապանակը միացված չէ, նախ միացրեք այն։",
 	"library.disk.checked": "Համեմատված ֆայլեր՝ {n}",
 	"library.disk.unread": "Ֆայլեր, որոնք հնարավոր չեղավ դիտել՝ {n}",
-	"library.disk.ok": "Այն ամենը, ինչ HolyArrs-ը գիտի, սկավառակի վրա է։",
+	"library.disk.ok": "Այստեղ ուղղելու բան չկա։",
 	"library.disk.gone": "Սկավառակի վրա չկա՝ {n}",
 	"library.disk.back": "Կրկին սկավառակի վրա՝ {n}",
 	"library.disk.titles": "Անվանումներ առանց ֆայլի սկավառակի վրա՝ {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Սեզոնի թղթապանակները սահմանվեցին {n} անվանման համար",
 	"library.report.seasonFolders.partOne": "Սեզոնի թղթապանակները սահմանվեցին {ok}՝ {total} անվանումից",
 	"library.report.seasonFolders.partMany": "Սեզոնի թղթապանակները սահմանվեցին {ok}՝ {total} անվանումից",
-	"library.missingSubs.typeMore": "Ցուցադրվում են առաջին {n}-ը։ Մուտքագրեք՝ մնացածը գտնելու համար։"
+	"library.missingSubs.typeMore": "Ցուցադրվում են առաջին {n}-ը։ Մուտքագրեք՝ մնացածը գտնելու համար։",
+	"library.disk.still": "Ավելի վաղ նշված բացակայող՝ {n}",
+	"library.disk.stillLeft": "Դեռ բացակայում են և չեն փնտրվում՝ {n}։ Դրանց համար «Թարմացնել»-ն անջատված է, կամ պատճենը պաշտպանված է կամ զբաղված։",
+	"library.disk.lookAgain": "Նորից փնտրել դրանք",
+	"library.disk.confirmLookAgain": "Նորից փնտրե՞լ թվարկված ֆայլերը ({n})։ Գտնելիս HolyArrs-ը ներբեռնում է նոր պատճեններ։ Եթե սկավառակը կամ ընդհանուր թղթապանակը միացված (mount) չէ, նախ միացրեք այն։",
+	"library.disk.lookingAgain": "Կրկին փնտրվում է՝ {n}"
 }

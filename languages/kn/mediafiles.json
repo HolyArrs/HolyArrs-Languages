@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "ಟ್ರೇಲರ್ ಫೈಲ್ ಈಗಾಗಲೇ ಇದೆ",
 	"mediafiles.trailer.none": "ಈ ಶೀರ್ಷಿಕೆಗೆ ಟ್ರೇಲರ್ ಸಿಗಲಿಲ್ಲ",
 	"mediafiles.trailer.failed": "ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ. ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
-	"mediafiles.trailer.couldNot": "ಡೌನ್‌ಲೋಡ್ ಪ್ರಾರಂಭಿಸಲಾಗಲಿಲ್ಲ"
+	"mediafiles.trailer.couldNot": "ಡೌನ್‌ಲೋಡ್ ಪ್ರಾರಂಭಿಸಲಾಗಲಿಲ್ಲ",
+	"mediafiles.match.title": "ಹೊಂದಾಣಿಕೆ ಬದಲಿಸಿ",
+	"mediafiles.match.search": "ಸರಿಯಾದದರ ಹೆಸರು ಅಥವಾ id",
+	"mediafiles.match.note.movie": "ಸರಿಯಾದ ಸಿನಿಮಾ ಆರಿಸಿ. ನಿಮ್ಮ ಫೈಲ್‌ಗಳು, ಪ್ರತಿಗಳು ಮತ್ತು ಆಯ್ಕೆಗಳು ಹಾಗೆಯೇ ಉಳಿಯುತ್ತವೆ, ಯಾವ ಫೈಲ್ ಕೂಡ ಸರಿಯುವುದಿಲ್ಲ.",
+	"mediafiles.match.note.show": "ಸರಿಯಾದ ಶೋ ಆರಿಸಿ. ನಿಮ್ಮ ಆಯ್ಕೆಗಳು ಹಾಗೆಯೇ ಉಳಿಯುತ್ತವೆ, ಯಾವ ಫೈಲ್ ಕೂಡ ಸರಿಯುವುದಿಲ್ಲ, ಮತ್ತು ಪ್ರತಿ ಫೈಲ್ ಅದೇ ಸೀಸನ್ ಹಾಗೂ ಎಪಿಸೋಡ್ ಸಂಖ್ಯೆಗೆ ಹೋಗುತ್ತದೆ.",
+	"mediafiles.match.note.artist": "ಸರಿಯಾದ ಕಲಾವಿದರನ್ನು ಆರಿಸಿ. ನಿಮ್ಮ ಆಯ್ಕೆಗಳು ಹಾಗೆಯೇ ಉಳಿಯುತ್ತವೆ, ಯಾವ ಫೈಲ್ ಕೂಡ ಸರಿಯುವುದಿಲ್ಲ, ಮತ್ತು ಫೈಲ್‌ಗಳನ್ನು ಹೊಸ ಕಲಾವಿದರ ಆಲ್ಬಮ್‌ಗಳಲ್ಲಿ ಇಡಲಾಗುತ್ತದೆ.",
+	"mediafiles.match.now": "ಈಗಿನ ಹೊಂದಾಣಿಕೆ",
+	"mediafiles.match.useName": "{name} ಬಳಸಿ",
+	"mediafiles.match.failed": "ಹೊಂದಾಣಿಕೆ ಬದಲಿಸಲು ಆಗಲಿಲ್ಲ",
+	"mediafiles.match.done": "ಈಗ {name} ಗೆ ಹೊಂದಿಸಲಾಗಿದೆ",
+	"mediafiles.match.doneBody.movie": "ಫೈಲ್‌ಗಳನ್ನು ಮರುಹೆಸರಿಸಿ ಬಳಸಿದರೆ ಅದರ ಫೈಲ್‌ಗಳಿಗೆ ಹೊಸ ಹೆಸರು ಸಿಗುತ್ತದೆ",
+	"mediafiles.match.doneBody.show": "ಹೊಂದುವ ಎಪಿಸೋಡ್ ಇಲ್ಲದ ಫೈಲ್‌ಗಳು ಲೈಬ್ರರಿ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಕಾಣುತ್ತವೆ",
+	"mediafiles.match.doneBody.artist": "ಅದರ ಫೈಲ್‌ಗಳನ್ನು ಹೊಸ ಆಲ್ಬಮ್‌ಗಳಲ್ಲಿ ಇಡಲಾಗುತ್ತಿದೆ"
 }

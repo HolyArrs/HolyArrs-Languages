@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Immer beide Kopien bekommen",
 	"settings.users.bothCopiesHint": "Jede Anfrage fügt die normale und die 4K-Kopie hinzu, ohne dass gewählt werden muss.",
 	"settings.users.libraryAccess": "Zugriff auf die Bibliothek",
-	"settings.users.libraryAccessHint": "Ausgeschaltet sieht diese Person es nie.",
+	"settings.users.libraryAccessHint": "Ausgeschaltet sieht diese Person es nie, auch nicht in Entdecken, und kann es nicht anfragen.",
 	"settings.users.accessMovies": "Filme",
 	"settings.users.accessShows": "Serien",
 	"settings.users.accessMusic": "Musik",

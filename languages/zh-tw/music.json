@@ -462,5 +462,7 @@
 	"music.linkNFiles": "連結 {n} 個檔案",
 	"music.linkedCount": "已連結",
 	"music.notMatchedCount": "未配對",
-	"music.linkDone": "完成"
+	"music.linkDone": "完成",
+	"music.genreShown": "已顯示",
+	"music.genreHidden": "已隱藏"
 }

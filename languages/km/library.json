@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "ឯកសារភាគច្រើនដែល HolyArrs ដឹងនៅក្នុងថតនេះបាត់ក្នុងពេលតែមួយ។ បើដ្រាយ ឬការចែករំលែកមិនទាន់ភ្ជាប់ សូមភ្ជាប់វាជាមុនសិន។",
 	"library.disk.checked": "ឯកសារបានប្រៀបធៀប៖ {n}",
 	"library.disk.unread": "ឯកសារដែលមើលមិនបាន៖ {n}",
-	"library.disk.ok": "អ្វីៗដែល HolyArrs ដឹង មាននៅលើថាសទាំងអស់។",
+	"library.disk.ok": "គ្មានអ្វីត្រូវជួសជុលនៅទីនេះទេ។",
 	"library.disk.gone": "មិននៅលើថាស៖ {n}",
 	"library.disk.back": "នៅលើថាសវិញ៖ {n}",
 	"library.disk.titles": "ចំណងជើងដែលគ្មានឯកសារនៅលើថាស៖ {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "បានកំណត់ថតរដូវកាលលើចំណងជើង {n}",
 	"library.report.seasonFolders.partOne": "បានកំណត់ថតរដូវកាលលើចំណងជើង {ok} នៃ {total}",
 	"library.report.seasonFolders.partMany": "បានកំណត់ថតរដូវកាលលើចំណងជើង {ok} នៃ {total}",
-	"library.missingSubs.typeMore": "កំពុងបង្ហាញ {n} ដំបូង។ វាយដើម្បីរកអ្វីដែលនៅសល់។"
+	"library.missingSubs.typeMore": "កំពុងបង្ហាញ {n} ដំបូង។ វាយដើម្បីរកអ្វីដែលនៅសល់។",
+	"library.disk.still": "បានសម្គាល់ថាបាត់ពីមុន៖ {n}",
+	"library.disk.stillLeft": "នៅតែបាត់ ហើយមិនត្រូវបានស្វែងរក៖ {n}។ រក្សាឱ្យទាន់សម័យ ត្រូវបានបិទសម្រាប់ពួកវា ឬច្បាប់ចម្លងត្រូវបានការពារ ឬកំពុងរវល់។",
+	"library.disk.lookAgain": "ស្វែងរកពួកវាម្ដងទៀត",
+	"library.disk.confirmLookAgain": "ស្វែងរកឯកសារក្នុងបញ្ជីម្ដងទៀត ({n})? HolyArrs ទាញយកច្បាប់ចម្លងថ្មីនៅពេលវារកឃើញ។ បើដ្រាយ ឬការចែករំលែកមិនទាន់ភ្ជាប់ សូមភ្ជាប់វាជាមុនសិន។",
+	"library.disk.lookingAgain": "កំពុងស្វែងរកម្ដងទៀត៖ {n}"
 }

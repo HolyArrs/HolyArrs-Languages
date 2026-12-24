@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Nabigo ang sign-in",
 	"downloads.hp.signedIn": "Nag-sign in",
 	"downloads.hp.signedOut": "Nag-sign out",
-	"downloads.hp.siloPaths": "Tingnan kung nakikita ng Silo ang folder na ito. Kung magkaiba ang mga path, tingnan ang pagmamapa ng path sa Mga Setting > Mga Media server.",
+	"downloads.hp.siloPaths": "Tingnan kung nakikita ng Silo ang folder na ito. Kung iba ang path nito doon, magdagdag ng pares ng path sa Mga Setting > Mga Media server.",
 	"downloads.hp.todayAt": "Ngayon, {time}",
 	"downloads.hp.when": "Kailan",
 	"downloads.hp.why": "Bakit",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "Hindi napahinto o naipagpatuloy ng HolyArrs ang paglilipat na ito. Tingnan ang Downloader.",
 	"downloads.space.behind": "Naghihintay sa {name}.",
 	"downloads.space.short": "Kailangan pa ng {size}.",
-	"downloads.filePoints.language": "Wala ang wikang gusto ng Mga panuntunan sa pagpili"
+	"downloads.filePoints.language": "Wala ang wikang gusto ng Mga panuntunan sa pagpili",
+	"downloads.cm.showMore": "Magpakita pa ({shown} sa {total})",
+	"downloads.hl.matchChanged": "Naka-match na ngayon sa {to}, dati ay {from}",
+	"downloads.hl.addedYou": "Idinagdag mo sa Library",
+	"downloads.hl.addedAskYou": "Idinagdag matapos ang hiling mo",
+	"downloads.hpage.view": "Tingin ng history",
+	"downloads.hpage.groups": "Mula sa mga grupong sinusubaybayan mo"
 }

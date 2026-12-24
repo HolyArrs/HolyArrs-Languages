@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "අවසන් වරට පරීක්ෂා කළේ {when}",
 	"health.sx.updating": "යාවත්කාලීන වෙමින්",
 	"health.sx.copy": "පිටපත් කරන්න",
-	"health.sx.noticeSub": "එකක් ඇති විට දැනුම්දීමක් පෙන්වයි"
+	"health.sx.noticeSub": "එකක් ඇති විට දැනුම්දීමක් පෙන්වයි",
+	"health.ip.notReported": "තවම වාර්තා කර නැත",
+	"health.ip.sameWord": "එකමයි",
+	"health.ip.differentWord": "වෙනස්",
+	"health.ip.vpnOn": "බාගැනීම් යන්නේ HolyArrs හි ලිපිනයට වඩා වෙනස් ලිපිනයක් හරහායි. ඔබේ VPN සක්‍රිය බව පෙනේ.",
+	"health.ip.showsOnce": "Downloader ට්‍රැකර් හෝ peers වෙත ළඟා වූ පසු පෙන්වයි."
 }

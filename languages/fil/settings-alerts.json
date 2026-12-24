@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "I-on",
 	"settings.alerts.turnedOn": "Naka-on ang {name}",
 	"settings.alerts.emailLead": "Ang mga mail server na ginagamit ng HolyArrs para magpadala ng mga Alerto sa email.",
-	"settings.alerts.everyPlace": "Para sa bawat lugar"
+	"settings.alerts.everyPlace": "Para sa bawat lugar",
+	"settings.alerts.secPort": "{name} (port {port})"
 }

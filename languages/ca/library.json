@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "La majoria dels fitxers que HolyArrs coneix en aquesta carpeta han desaparegut de cop. Si una unitat o un recurs compartit no està muntat, munta'l primer.",
 	"library.disk.checked": "Fitxers comparats: {n}",
 	"library.disk.unread": "Fitxers que no s'han pogut mirar: {n}",
-	"library.disk.ok": "Tot el que HolyArrs coneix és al disc.",
+	"library.disk.ok": "Aquí no cal arreglar res.",
 	"library.disk.gone": "No són al disc: {n}",
 	"library.disk.back": "Tornen a ser al disc: {n}",
 	"library.disk.titles": "Títols sense fitxer al disc: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Carpetes de temporada canviades a {n} títols",
 	"library.report.seasonFolders.partOne": "Carpetes de temporada canviades a {ok} de {total} títol",
 	"library.report.seasonFolders.partMany": "Carpetes de temporada canviades a {ok} de {total} títols",
-	"library.missingSubs.typeMore": "Es mostren els primers {n}. Escriu per trobar la resta."
+	"library.missingSubs.typeMore": "Es mostren els primers {n}. Escriu per trobar la resta.",
+	"library.disk.still": "Marcats abans com a absents: {n}",
+	"library.disk.stillLeft": "Encara falten i no es busquen: {n}. Tenen Mantén al dia desactivat, o la còpia està protegida o ocupada.",
+	"library.disk.lookAgain": "Torna'ls a buscar",
+	"library.disk.confirmLookAgain": "Vols tornar a buscar els fitxers de la llista ({n})? HolyArrs baixa còpies noves quan les troba. Si una unitat o un recurs compartit no està muntat, munta'l primer.",
+	"library.disk.lookingAgain": "S'estan tornant a buscar: {n}"
 }

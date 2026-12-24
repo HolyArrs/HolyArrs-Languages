@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Demander les séries de ma liste de suivi",
 	"accounts.wetrakr.onSite": "Ouvrir WeTrakr",
 	"accounts.wetrakr.reading": "Lecture de la liste de suivi WeTrakr",
-	"accounts.sso.callbackHttp": "La connexion ne marchera pas avec un rappel en http://. Ouvrez HolyArrs à son adresse https:// (par exemple derrière un reverse proxy), puis copiez de nouveau le rappel."
+	"accounts.sso.callbackHttp": "La connexion ne marchera pas avec un rappel en http://. Ouvrez HolyArrs à son adresse https:// (par exemple derrière un reverse proxy), puis copiez de nouveau le rappel.",
+	"accounts.theme.hub.resetDone": "{name} est revenu à l'original",
+	"accounts.theme.hub.listFailed": "Impossible de lire la liste des thèmes"
 }

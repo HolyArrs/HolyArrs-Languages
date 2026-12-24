@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Gwneud cais am gyfresi teledu o fy rhestr wylio",
 	"accounts.wetrakr.onSite": "Agor WeTrakr",
 	"accounts.wetrakr.reading": "Yn darllen rhestr wylio WeTrakr",
-	"accounts.sso.callbackHttp": "Fydd Mewngofnodi ddim yn gweithio gyda chyfeiriad galw'n ôl http://. Agorwch HolyArrs ar ei gyfeiriad https:// (er enghraifft y tu ôl i reverse proxy), yna copïwch y cyfeiriad galw'n ôl eto."
+	"accounts.sso.callbackHttp": "Fydd Mewngofnodi ddim yn gweithio gyda chyfeiriad galw'n ôl http://. Agorwch HolyArrs ar ei gyfeiriad https:// (er enghraifft y tu ôl i reverse proxy), yna copïwch y cyfeiriad galw'n ôl eto.",
+	"accounts.theme.hub.resetDone": "Mae {name} yn ôl i'r gwreiddiol",
+	"accounts.theme.hub.listFailed": "Methu darllen rhestr y themâu"
 }

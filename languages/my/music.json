@@ -462,5 +462,7 @@
 	"music.linkNFiles": "ဖိုင် {n} ခု ချိတ်ရန်",
 	"music.linkedCount": "ချိတ်ပြီး",
 	"music.notMatchedCount": "မကိုက်ညီ",
-	"music.linkDone": "ပြီးပြီ"
+	"music.linkDone": "ပြီးပြီ",
+	"music.genreShown": "ပြထားသည်",
+	"music.genreHidden": "ဝှက်ထားသည်"
 }

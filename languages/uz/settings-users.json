@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Doim ikkala nusxani olish",
 	"settings.users.bothCopiesHint": "Har bir so‘rov ular tanlamasdan standart va 4K nusxani qo‘shadi.",
 	"settings.users.libraryAccess": "Kutubxonaga kirish",
-	"settings.users.libraryAccessHint": "O'chirilgan bo'lsa, bu odam uni hech qachon ko'rmaydi.",
+	"settings.users.libraryAccessHint": "O‘chirilsa, bu odam uni hech qachon, hatto Kashf etish bo‘limida ham ko‘rmaydi va so‘ray olmaydi.",
 	"settings.users.accessMovies": "Filmlar",
 	"settings.users.accessShows": "Seriallar",
 	"settings.users.accessMusic": "Musiqa",

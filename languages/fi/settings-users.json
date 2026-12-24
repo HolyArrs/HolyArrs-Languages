@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Hae aina molemmat kopiot",
 	"settings.users.bothCopiesHint": "Jokainen pyyntö lisää tavallisen ja 4K-kopion ilman, että niitä tarvitsee valita.",
 	"settings.users.libraryAccess": "Pääsy kirjastoon",
-	"settings.users.libraryAccessHint": "Pois päältä tämä henkilö ei näe sitä koskaan.",
+	"settings.users.libraryAccessHint": "Pois päältä tämä henkilö ei näe sitä koskaan, ei edes Tutki-sivulla, eikä voi pyytää sitä.",
 	"settings.users.accessMovies": "Elokuvat",
 	"settings.users.accessShows": "Sarjat",
 	"settings.users.accessMusic": "Musiikki",

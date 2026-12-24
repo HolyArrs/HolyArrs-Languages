@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Połącz pliki: {n}",
 	"music.linkedCount": "połączone",
 	"music.notMatchedCount": "niedopasowane",
-	"music.linkDone": "Gotowe"
+	"music.linkDone": "Gotowe",
+	"music.genreShown": "widoczny",
+	"music.genreHidden": "ukryty"
 }

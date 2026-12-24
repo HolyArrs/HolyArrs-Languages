@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "登入失敗",
 	"downloads.hp.signedIn": "已登入",
 	"downloads.hp.signedOut": "已登出",
-	"downloads.hp.siloPaths": "請確認 Silo 看得到這個資料夾。如果路徑不同，請檢查「設定 > 媒體伺服器」中的路徑對應。",
+	"downloads.hp.siloPaths": "請確認 Silo 看得到這個資料夾。如果那裡的路徑不同，請在「設定 > 媒體伺服器」中新增一組路徑。",
 	"downloads.hp.todayAt": "今天 {time}",
 	"downloads.hp.when": "時間",
 	"downloads.hp.why": "原因",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs 無法暫停或繼續此傳輸。請檢查下載器。",
 	"downloads.space.behind": "正在等待 {name}。",
 	"downloads.space.short": "還需要 {size}。",
-	"downloads.filePoints.language": "不是挑選規則想要的語言"
+	"downloads.filePoints.language": "不是挑選規則想要的語言",
+	"downloads.cm.showMore": "顯示更多（{shown}/{total}）",
+	"downloads.hl.matchChanged": "現在比對到 {to}，原本是 {from}",
+	"downloads.hl.addedYou": "由你新增到媒體庫",
+	"downloads.hl.addedAskYou": "應你的請求新增",
+	"downloads.hpage.view": "歷史檢視",
+	"downloads.hpage.groups": "來自你追蹤的發佈組"
 }

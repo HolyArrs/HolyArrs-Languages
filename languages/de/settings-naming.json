@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby und Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Beides",
-	"settings.naming.deletedTracks": "Gelöschte Titel"
+	"settings.naming.deletedTracks": "Gelöschte Titel",
+	"settings.naming.deletedEarlier": "Bereits als fehlend markierte Dateien bleiben so. Um auch diese zu suchen, nutze Dateien mit der Festplatte abgleichen am Ordner. Die Liste zeigt die, bei denen Aktuell halten an ist.",
+	"settings.naming.deletedEarlierLink": "Bibliotheksordner öffnen"
 }

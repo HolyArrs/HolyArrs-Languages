@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Koble {n} filer",
 	"music.linkedCount": "koblet",
 	"music.notMatchedCount": "ikke funnet",
-	"music.linkDone": "Ferdig"
+	"music.linkDone": "Ferdig",
+	"music.genreShown": "vist",
+	"music.genreHidden": "skjult"
 }

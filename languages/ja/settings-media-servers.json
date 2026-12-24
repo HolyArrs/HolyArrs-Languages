@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "ファイルが削除されたときだけ",
 	"settings.mediaServers.pathFrom": "HolyArrs 側のパス",
 	"settings.mediaServers.pathTo": "サーバー側の同じフォルダー",
-	"settings.mediaServers.pathHint": "サーバーがファイルを別のパスで見ている場合のみ",
+	"settings.mediaServers.pathHint": "サーバーがファイルを別のパスで見ている場合のみ。複数のフォルダーが一致する場合は、最も具体的なものが使われます。",
 	"settings.mediaServers.webUrl": "ブラウザー用のアドレス",
 	"settings.mediaServers.webUrlHint": "みんながスマホやパソコンでサーバーを開くアドレスです。サーバーにある作品のページに「開く」ボタンが付きます。空欄なら上のアドレスを使います。ただし HolyArrs だけが届くアドレス(http://jellyfin:8096 など)は使いません。",
 	"settings.mediaServers.local": "ローカルネットワークに接続",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "{total} 件中 {done} 件の再生を読み込みました",
 	"settings.mediaServers.playback.tautulli.done": "インポートが完了しました。追加した再生: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "停止",
-	"settings.mediaServers.playback.tautulli.stopped": "インポートを停止しました。追加した再生: {added}。続けるにはもう一度実行してください。"
+	"settings.mediaServers.playback.tautulli.stopped": "インポートを停止しました。追加した再生: {added}。続けるにはもう一度実行してください。",
+	"settings.mediaServers.pathPair": "パスの組 {n}",
+	"settings.mediaServers.removePath": "パスの組 {n} を削除"
 }

@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "V Knižnici",
 	"home.requestAdding": "Pridáva sa",
 	"home.requestLooking": "Hľadá sa vydanie",
-	"home.requestMore": "+{n} ďalších"
+	"home.requestMore": "+{n} ďalších",
+	"home.newTitlesTwoWeeks": "nové tituly za dva týždne",
+	"home.newTitles": "nové tituly",
+	"home.workingLow": "funguje",
+	"home.ofTotal": "z {n}",
+	"home.nFailing": "Zlyháva: {n}",
+	"home.failing": "Zlyháva",
+	"home.failingLow": "zlyháva",
+	"home.warnings": "Varovania",
+	"home.warnShort": "Var.",
+	"home.notices": "Upozornenia",
+	"home.moreWaiting": "Ďalšie čakajúce: {n}",
+	"home.sizeOnDisk": "{size} na disku",
+	"home.carousel": "karusel",
+	"home.grabbedToday": "Dnes stiahnuté: {n}",
+	"home.importedLow": "importované",
+	"home.failedLow": "zlyhalo",
+	"home.nIndexer": "Indexery: {n}"
 }

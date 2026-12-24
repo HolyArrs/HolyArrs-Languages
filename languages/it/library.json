@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "La maggior parte dei file che HolyArrs conosce in questa cartella è sparita tutta insieme. Se un disco o una condivisione non è montato, montalo prima.",
 	"library.disk.checked": "File confrontati: {n}",
 	"library.disk.unread": "File che non è stato possibile esaminare: {n}",
-	"library.disk.ok": "Tutto ciò che HolyArrs conosce è sul disco.",
+	"library.disk.ok": "Qui non c'è niente da sistemare.",
 	"library.disk.gone": "Non sul disco: {n}",
 	"library.disk.back": "Di nuovo sul disco: {n}",
 	"library.disk.titles": "Titoli senza file sul disco: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Cartelle delle stagioni cambiate su {n} titoli",
 	"library.report.seasonFolders.partOne": "Cartelle delle stagioni cambiate su {ok} di {total} titolo",
 	"library.report.seasonFolders.partMany": "Cartelle delle stagioni cambiate su {ok} di {total} titoli",
-	"library.missingSubs.typeMore": "Mostro i primi {n}. Scrivi per trovare gli altri."
+	"library.missingSubs.typeMore": "Mostro i primi {n}. Scrivi per trovare gli altri.",
+	"library.disk.still": "Già segnati come mancanti: {n}",
+	"library.disk.stillLeft": "Ancora mancanti e non cercati: {n}. Per loro Tieni aggiornato è disattivato, oppure la copia è protetta o occupata.",
+	"library.disk.lookAgain": "Cercali di nuovo",
+	"library.disk.confirmLookAgain": "Cercare di nuovo i file in elenco ({n})? HolyArrs scarica nuove copie quando le trova. Se un disco o una condivisione non è montato, montalo prima.",
+	"library.disk.lookingAgain": "Nuova ricerca in corso per: {n}"
 }

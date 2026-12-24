@@ -462,5 +462,7 @@
 	"music.linkNFiles": "{n} bestanden koppelen",
 	"music.linkedCount": "gekoppeld",
 	"music.notMatchedCount": "niet herkend",
-	"music.linkDone": "Klaar"
+	"music.linkDone": "Klaar",
+	"music.genreShown": "getoond",
+	"music.genreHidden": "verborgen"
 }

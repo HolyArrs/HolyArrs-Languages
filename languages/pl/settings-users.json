@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Zawsze pobieraj obie kopie",
 	"settings.users.bothCopiesHint": "Każda prośba dodaje kopię standardową i 4K, bez wybierania.",
 	"settings.users.libraryAccess": "Dostęp do biblioteki",
-	"settings.users.libraryAccessHint": "Po wyłączeniu ta osoba nigdy tego nie zobaczy.",
+	"settings.users.libraryAccessHint": "Po wyłączeniu ta osoba nigdy tego nie zobaczy, nawet w Odkrywaj, i nie może o to poprosić.",
 	"settings.users.accessMovies": "Filmy",
 	"settings.users.accessShows": "Seriale",
 	"settings.users.accessMusic": "Muzyka",

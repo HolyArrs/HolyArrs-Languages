@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Sempre receber as duas cópias",
 	"settings.users.bothCopiesHint": "Cada pedido adiciona a cópia padrão e a 4K, sem precisar escolher.",
 	"settings.users.libraryAccess": "Acesso à biblioteca",
-	"settings.users.libraryAccessHint": "Desligado, esta pessoa nunca vê isso.",
+	"settings.users.libraryAccessHint": "Desligado, esta pessoa nunca vê isso, nem em Explorar, e não pode pedir.",
 	"settings.users.accessMovies": "Filmes",
 	"settings.users.accessShows": "Séries",
 	"settings.users.accessMusic": "Música",

@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "ఎల్లప్పుడూ రెండు కాపీలూ పొందు",
 	"settings.users.bothCopiesHint": "ప్రతి రిక్వెస్ట్ వారు ఎంచుకోకుండానే స్టాండర్డ్, 4K కాపీలను జోడిస్తుంది.",
 	"settings.users.libraryAccess": "లైబ్రరీ యాక్సెస్",
-	"settings.users.libraryAccessHint": "ఆఫ్ చేస్తే ఈ వ్యక్తి దీన్ని ఎప్పుడూ చూడరు.",
+	"settings.users.libraryAccessHint": "ఆఫ్ చేస్తే ఈ వ్యక్తి దీన్ని ఎప్పుడూ చూడరు, ఎక్స్‌ప్లోర్‌లో కూడా కాదు, దీన్ని అభ్యర్థించలేరు.",
 	"settings.users.accessMovies": "సినిమాలు",
 	"settings.users.accessShows": "టీవీ షోలు",
 	"settings.users.accessMusic": "సంగీతం",

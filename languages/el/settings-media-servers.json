@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "Μόνο όταν αφαιρέθηκαν αρχεία",
 	"settings.mediaServers.pathFrom": "Διαδρομή στο HolyArrs",
 	"settings.mediaServers.pathTo": "Ο ίδιος φάκελος στον διακομιστή",
-	"settings.mediaServers.pathHint": "Μόνο αν ο διακομιστής βλέπει τα αρχεία σας σε άλλη διαδρομή",
+	"settings.mediaServers.pathHint": "Μόνο αν ο διακομιστής βλέπει τα αρχεία σας σε άλλη διαδρομή. Αν ταιριάζουν πολλοί φάκελοι, υπερισχύει ο πιο συγκεκριμένος.",
 	"settings.mediaServers.webUrl": "Διεύθυνση για προγράμματα περιήγησης",
 	"settings.mediaServers.webUrlHint": "Η διεύθυνση όπου όλοι ανοίγουν τον διακομιστή στο κινητό ή στον υπολογιστή. Προσθέτει κουμπί Άνοιγμα στις σελίδες των τίτλων που έχει. Αφήστε το κενό για να χρησιμοποιηθεί η παραπάνω διεύθυνση, εκτός αν τη φτάνει μόνο το HolyArrs (όπως http://jellyfin:8096).",
 	"settings.mediaServers.local": "Πρόσβαση στο τοπικό δίκτυο",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "Διαβάστηκαν {done} από {total} αναπαραγωγές",
 	"settings.mediaServers.playback.tautulli.done": "Η εισαγωγή ολοκληρώθηκε. Αναπαραγωγές που προστέθηκαν: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "Διακοπή",
-	"settings.mediaServers.playback.tautulli.stopped": "Η εισαγωγή διακόπηκε. Αναπαραγωγές που προστέθηκαν: {added}. Εκτελέστε την ξανά για να συνεχίσει."
+	"settings.mediaServers.playback.tautulli.stopped": "Η εισαγωγή διακόπηκε. Αναπαραγωγές που προστέθηκαν: {added}. Εκτελέστε την ξανά για να συνεχίσει.",
+	"settings.mediaServers.pathPair": "Ζεύγος διαδρομών {n}",
+	"settings.mediaServers.removePath": "Αφαίρεση ζεύγους διαδρομών {n}"
 }

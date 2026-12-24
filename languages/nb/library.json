@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "De fleste filene HolyArrs kjenner til i denne mappen er borte på én gang. Hvis en disk eller deling ikke er montert, monter den først.",
 	"library.disk.checked": "Filer sammenlignet: {n}",
 	"library.disk.unread": "Filer som ikke kunne sjekkes: {n}",
-	"library.disk.ok": "Alt HolyArrs kjenner til ligger på disken.",
+	"library.disk.ok": "Ingenting her trenger å fikses.",
 	"library.disk.gone": "Ikke på disken: {n}",
 	"library.disk.back": "På disken igjen: {n}",
 	"library.disk.titles": "Titler uten fil på disken: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Sesongmapper endret for {n} titler",
 	"library.report.seasonFolders.partOne": "Sesongmapper endret for {ok} av {total} tittel",
 	"library.report.seasonFolders.partMany": "Sesongmapper endret for {ok} av {total} titler",
-	"library.missingSubs.typeMore": "Viser de første {n}. Skriv for å finne resten."
+	"library.missingSubs.typeMore": "Viser de første {n}. Skriv for å finne resten.",
+	"library.disk.still": "Merket som manglende tidligere: {n}",
+	"library.disk.stillLeft": "Mangler fortsatt og letes ikke etter: {n}. Hold oppdatert er av for dem, eller kopien er beskyttet eller opptatt.",
+	"library.disk.lookAgain": "Let etter dem igjen",
+	"library.disk.confirmLookAgain": "Lete etter de listede filene igjen ({n})? HolyArrs laster ned nye kopier når den finner dem. Hvis en stasjon eller deling ikke er montert, monter den først.",
+	"library.disk.lookingAgain": "Leter igjen etter: {n}"
 }

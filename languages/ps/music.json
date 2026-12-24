@@ -462,5 +462,7 @@
 	"music.linkNFiles": "{n} فایلونه وتړئ",
 	"music.linkedCount": "تړل شوي",
 	"music.notMatchedCount": "نه برابر",
-	"music.linkDone": "بشپړ"
+	"music.linkDone": "بشپړ",
+	"music.genreShown": "ښکاره",
+	"music.genreHidden": "پټ"
 }

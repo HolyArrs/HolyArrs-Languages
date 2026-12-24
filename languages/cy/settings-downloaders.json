@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Maint amcangyfrifedig wedi'i ddadbacio fel canran o'r archif",
 	"settings.downloaders.spaceFrom": "Ffolder lawrlwytho",
 	"settings.downloaders.spaceTo": "Ffolder dadbacio",
-	"settings.downloaders.copy": "Caniatáu lle i gopi ychwanegol ar y gyriant dadbacio wrth fewnforio."
+	"settings.downloaders.copy": "Caniatáu lle i gopi ychwanegol ar y gyriant dadbacio pan nad oes copi i yriant y Llyfrgell yn hysbys.",
+	"settings.downloaders.builtInHead": "Yn rhan o HolyArrs"
 }

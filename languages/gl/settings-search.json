@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Pistas que lle poden faltar a un Release de álbum",
 	"settings.search.toleranceHint": "0 require todas as pistas; -1 salta a comprobación",
 	"settings.search.nameShowsAudio": "Saltar os Lanzamentos que non indican o idioma do audio",
-	"settings.search.nameShowsAudioHint": "Cando unha Versión ou as súas Regras de calidade esixen un idioma de audio, os Lanzamentos nomeados só MULTI ou DUAL, ou sen idioma, sáltanse antes de descargar. As regras que aceptan o idioma orixinal séguenos collendo. Desactivado: os nomes que mostran o idioma seguen indo primeiro, e o ficheiro decide ao importar."
+	"settings.search.nameShowsAudioHint": "Cando unha Versión ou as súas Regras de calidade esixen un idioma de audio, os Lanzamentos nomeados só MULTI ou DUAL, ou sen idioma, sáltanse antes de descargar. As regras que aceptan o idioma orixinal séguenos collendo. Desactivado: os nomes que mostran o idioma seguen indo primeiro, e o ficheiro decide ao importar.",
+	"settings.search.groups": "Grupos de lanzamento seguidos",
+	"settings.search.groupsHint": "Segue un grupo de lanzamento polo nome. Os seus lanzamentos novos aparecen en Historial, en {tab}."
 }

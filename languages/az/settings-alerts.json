@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "Yandır",
 	"settings.alerts.turnedOn": "{name} yandırıldı",
 	"settings.alerts.emailLead": "HolyArrs-ın bildirişləri e-poçtla göndərmək üçün istifadə etdiyi poçt serverləri.",
-	"settings.alerts.everyPlace": "Hər yer üçün"
+	"settings.alerts.everyPlace": "Hər yer üçün",
+	"settings.alerts.secPort": "{name} (port {port})"
 }

@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby i Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Oboje",
-	"settings.naming.deletedTracks": "Obrisane pjesme"
+	"settings.naming.deletedTracks": "Obrisane pjesme",
+	"settings.naming.deletedEarlier": "Datoteke već označene kao nestale ostaju kakve jesu. Da potražiš i njih, upotrijebi „Provjeri datoteke na disku“ na mapi. Navodi one za koje je uključeno „Drži ažurnim“.",
+	"settings.naming.deletedEarlierLink": "Otvori mape biblioteke"
 }

@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Di Pustaka",
 	"home.requestAdding": "Sedang ditambahkan",
 	"home.requestLooking": "Mencari rilis",
-	"home.requestMore": "+{n} lagi"
+	"home.requestMore": "+{n} lagi",
+	"home.newTitlesTwoWeeks": "judul baru dalam dua minggu",
+	"home.newTitles": "judul baru",
+	"home.workingLow": "berfungsi",
+	"home.ofTotal": "dari {n}",
+	"home.nFailing": "{n} gagal",
+	"home.failing": "Bermasalah",
+	"home.failingLow": "bermasalah",
+	"home.warnings": "Peringatan",
+	"home.warnShort": "Ingat",
+	"home.notices": "Pemberitahuan",
+	"home.moreWaiting": "{n} lagi menunggu",
+	"home.sizeOnDisk": "{size} di disk",
+	"home.carousel": "karusel",
+	"home.grabbedToday": "{n} diambil hari ini",
+	"home.importedLow": "diimpor",
+	"home.failedLow": "gagal",
+	"home.nIndexer": "{n} indexer"
 }

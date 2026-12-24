@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "اطلب المسلسلات من قائمة مشاهدتي",
 	"accounts.wetrakr.onSite": "فتح WeTrakr",
 	"accounts.wetrakr.reading": "جارٍ قراءة قائمة مشاهدة WeTrakr",
-	"accounts.sso.callbackHttp": "لن يعمل تسجيل الدخول مع عنوان رد اتصال يبدأ بـ http://. افتح HolyArrs على عنوانه https:// (مثلًا خلف وكيل عكسي)، ثم انسخ عنوان رد الاتصال من جديد."
+	"accounts.sso.callbackHttp": "لن يعمل تسجيل الدخول مع عنوان رد اتصال يبدأ بـ http://. افتح HolyArrs على عنوانه https:// (مثلًا خلف وكيل عكسي)، ثم انسخ عنوان رد الاتصال من جديد.",
+	"accounts.theme.hub.resetDone": "عاد {name} إلى الأصل",
+	"accounts.theme.hub.listFailed": "تعذّرت قراءة قائمة السمات"
 }

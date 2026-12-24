@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Процењена распакована величина као проценат архиве",
 	"settings.downloaders.spaceFrom": "Фасцикла за преузимање",
 	"settings.downloaders.spaceTo": "Фасцикла за распакивање",
-	"settings.downloaders.copy": "Остави места за додатну копију на диску за распакивање током увоза."
+	"settings.downloaders.copy": "Остави места за додатну копију на диску за распакивање када није позната копија на диску Библиотеке.",
+	"settings.downloaders.builtInHead": "Уграђено у HolyArrs"
 }

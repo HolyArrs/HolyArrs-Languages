@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "የአልበም Release ሊጎድሉት የሚችሉ ትራኮች",
 	"settings.search.toleranceHint": "0 ሁሉንም ትራኮች ይፈልጋል፤ -1 ፍተሻውን ይዘላል",
 	"settings.search.nameShowsAudio": "የድምፅ ቋንቋውን የማይሰይሙ ልቀቶችን ዝለል",
-	"settings.search.nameShowsAudioHint": "Version ወይም የጥራት ደንቦቹ የድምፅ ቋንቋ ሲፈልጉ፣ MULTI ወይም DUAL ብቻ የተባሉ ወይም ቋንቋ የሌላቸው ልቀቶች ከማውረድ በፊት ይዘለላሉ። የመጀመሪያው ቋንቋ ችግር የሌለባቸው ደንቦች ግን አሁንም ይወስዷቸዋል። ጠፍቶ ሲሆን፦ ቋንቋውን የሚያሳዩ ስሞች አሁንም መጀመሪያ ይመጣሉ፣ ፋይሉም በማስገባት ጊዜ ይወስናል።"
+	"settings.search.nameShowsAudioHint": "Version ወይም የጥራት ደንቦቹ የድምፅ ቋንቋ ሲፈልጉ፣ MULTI ወይም DUAL ብቻ የተባሉ ወይም ቋንቋ የሌላቸው ልቀቶች ከማውረድ በፊት ይዘለላሉ። የመጀመሪያው ቋንቋ ችግር የሌለባቸው ደንቦች ግን አሁንም ይወስዷቸዋል። ጠፍቶ ሲሆን፦ ቋንቋውን የሚያሳዩ ስሞች አሁንም መጀመሪያ ይመጣሉ፣ ፋይሉም በማስገባት ጊዜ ይወስናል።",
+	"settings.search.groups": "የሚከታተሏቸው የልቀት ቡድኖች",
+	"settings.search.groupsHint": "የልቀት ቡድንን በስም ይከታተሉ። አዲስ ልቀቶቹ በታሪክ ውስጥ፣ በ{tab} ስር ይታያሉ።"
 }

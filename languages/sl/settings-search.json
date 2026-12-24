@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Koliko skladb lahko izdaji albuma manjka",
 	"settings.search.toleranceHint": "0 zahteva vse skladbe; -1 preskoči preverjanje",
 	"settings.search.nameShowsAudio": "Preskoči izdaje, ki ne navajajo jezika zvoka",
-	"settings.search.nameShowsAudioHint": "Če različica ali njena Pravila kakovosti zahtevajo jezik zvoka, se izdaje, poimenovane samo MULTI ali DUAL ali brez jezika, pred prenosom preskočijo. Pravila, ki jim zadošča izvirni jezik, jih še vedno sprejmejo. Izklopljeno: imena z jezikom so še vedno prva, jezik pa ob uvozu določi datoteka."
+	"settings.search.nameShowsAudioHint": "Če različica ali njena Pravila kakovosti zahtevajo jezik zvoka, se izdaje, poimenovane samo MULTI ali DUAL ali brez jezika, pred prenosom preskočijo. Pravila, ki jim zadošča izvirni jezik, jih še vedno sprejmejo. Izklopljeno: imena z jezikom so še vedno prva, jezik pa ob uvozu določi datoteka.",
+	"settings.search.groups": "Spremljane skupine izdajateljev",
+	"settings.search.groupsHint": "Spremljaj skupino izdajatelja po imenu. Njene nove izdaje se pokažejo v Zgodovini, pod {tab}."
 }

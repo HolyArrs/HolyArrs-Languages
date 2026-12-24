@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Файл трейлера вже є",
 	"mediafiles.trailer.none": "Для цього тайтлу трейлер не знайдено",
 	"mediafiles.trailer.failed": "Не вдалося завантажити. Спробуйте пізніше.",
-	"mediafiles.trailer.couldNot": "Не вдалося почати завантаження"
+	"mediafiles.trailer.couldNot": "Не вдалося почати завантаження",
+	"mediafiles.match.title": "Змінити зіставлення",
+	"mediafiles.match.search": "Назва або ID потрібного",
+	"mediafiles.match.note.movie": "Вибери правильний фільм. Твої файли, копії та вибір залишаться, жоден файл не переміститься.",
+	"mediafiles.match.note.show": "Вибери правильний серіал. Твій вибір залишиться, жоден файл не переміститься, і кожен файл перейде до того самого номера сезону та серії.",
+	"mediafiles.match.note.artist": "Вибери правильного виконавця. Твій вибір залишиться, жоден файл не переміститься, а файли буде розподілено по альбомах нового виконавця.",
+	"mediafiles.match.now": "Зараз зіставлено",
+	"mediafiles.match.useName": "Вибрати {name}",
+	"mediafiles.match.failed": "Не вдалося змінити зіставлення",
+	"mediafiles.match.done": "Тепер зіставлено з {name}",
+	"mediafiles.match.doneBody.movie": "«Перейменувати файли» дасть його файлам нову назву",
+	"mediafiles.match.doneBody.show": "Файли без відповідної серії перелічені на вкладці «Бібліотека»",
+	"mediafiles.match.doneBody.artist": "Його файли розподіляються по нових альбомах"
 }

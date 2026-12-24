@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Кіру сәтсіз",
 	"downloads.hp.signedIn": "Кірді",
 	"downloads.hp.signedOut": "Шықты",
-	"downloads.hp.siloPaths": "Silo осы қалтаны көретінін тексеріңіз. Жолдар өзгеше болса, Баптаулар > Медиа серверлер ішіндегі жолдарды сәйкестендіруді тексеріңіз.",
+	"downloads.hp.siloPaths": "Silo бұл қалтаны көре алатынын тексеріңіз. Ол жақта оның жолы басқаша болса, Баптаулар > Медиасерверлер бөлімінде жол жұбын қосыңыз.",
 	"downloads.hp.todayAt": "Бүгін, {time}",
 	"downloads.hp.when": "Қашан",
 	"downloads.hp.why": "Неге",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs бұл тасымалды кідірте немесе жалғастыра алмады. Жүктеушіні тексеріңіз.",
 	"downloads.space.behind": "{name} күтілуде.",
 	"downloads.space.short": "Тағы {size} қажет.",
-	"downloads.filePoints.language": "Таңдау ережелері қалаған тілде емес"
+	"downloads.filePoints.language": "Таңдау ережелері қалаған тілде емес",
+	"downloads.cm.showMore": "Тағы көрсету ({total} ішінен {shown})",
+	"downloads.hl.matchChanged": "Енді {to} атауымен сәйкестендірілді, бұрын {from} болған",
+	"downloads.hl.addedYou": "Кітапханаға сіз қосқансыз",
+	"downloads.hl.addedAskYou": "Сіздің сұрауыңыздан кейін қосылған",
+	"downloads.hpage.view": "Тарих көрінісі",
+	"downloads.hpage.groups": "Сіз бақылайтын топтардан"
 }

@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Innskráning mistókst",
 	"downloads.hp.signedIn": "Skráð inn",
 	"downloads.hp.signedOut": "Skráð út",
-	"downloads.hp.siloPaths": "Athugaðu að Silo sjái þessa möppu. Ef slóðirnar eru ólíkar skaltu athuga slóðavörpunina í Stillingar > Margmiðlunarþjónar.",
+	"downloads.hp.siloPaths": "Athugaðu að Silo sjái þessa möppu. Ef slóðin er önnur þar skaltu bæta við slóðapari í Stillingar > Margmiðlunarþjónar.",
 	"downloads.hp.todayAt": "Í dag, {time}",
 	"downloads.hp.when": "Hvenær",
 	"downloads.hp.why": "Hvers vegna",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs gat ekki sett þessa tilfærslu í bið eða haldið henni áfram. Athugaðu niðurhalarann.",
 	"downloads.space.behind": "Bíður eftir {name}.",
 	"downloads.space.short": "Þarf {size} í viðbót.",
-	"downloads.filePoints.language": "Vantar tungumálið sem valreglurnar vilja"
+	"downloads.filePoints.language": "Vantar tungumálið sem valreglurnar vilja",
+	"downloads.cm.showMore": "Sýna meira ({shown} af {total})",
+	"downloads.hl.matchChanged": "Nú parað við {to}, var {from}",
+	"downloads.hl.addedYou": "Bætt í safnið af þér",
+	"downloads.hl.addedAskYou": "Bætt við eftir beiðni frá þér",
+	"downloads.hpage.view": "Ferilsýn",
+	"downloads.hpage.groups": "Frá hópum sem þú fylgir"
 }

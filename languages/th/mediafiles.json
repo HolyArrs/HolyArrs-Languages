@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "มีไฟล์ตัวอย่างอยู่แล้ว",
 	"mediafiles.trailer.none": "ไม่พบตัวอย่างสำหรับเรื่องนี้",
 	"mediafiles.trailer.failed": "ดาวน์โหลดไม่ได้ ลองอีกครั้งภายหลัง",
-	"mediafiles.trailer.couldNot": "เริ่มการดาวน์โหลดไม่ได้"
+	"mediafiles.trailer.couldNot": "เริ่มการดาวน์โหลดไม่ได้",
+	"mediafiles.match.title": "เปลี่ยนการจับคู่",
+	"mediafiles.match.search": "ชื่อหรือ id ของรายการที่ถูกต้อง",
+	"mediafiles.match.note.movie": "เลือกภาพยนตร์ที่ถูกต้อง ไฟล์ สำเนา และตัวเลือกของคุณยังอยู่ และไม่มีไฟล์ใดถูกย้าย",
+	"mediafiles.match.note.show": "เลือกซีรีส์ที่ถูกต้อง ตัวเลือกของคุณยังอยู่ ไม่มีไฟล์ใดถูกย้าย และแต่ละไฟล์จะไปอยู่ที่หมายเลขซีซันและตอนเดิม",
+	"mediafiles.match.note.artist": "เลือกศิลปินที่ถูกต้อง ตัวเลือกของคุณยังอยู่ ไม่มีไฟล์ใดถูกย้าย และไฟล์จะถูกจัดเข้าอัลบั้มของศิลปินใหม่",
+	"mediafiles.match.now": "จับคู่อยู่ตอนนี้",
+	"mediafiles.match.useName": "ใช้ {name}",
+	"mediafiles.match.failed": "เปลี่ยนการจับคู่ไม่สำเร็จ",
+	"mediafiles.match.done": "ตอนนี้จับคู่กับ {name}",
+	"mediafiles.match.doneBody.movie": "ใช้ เปลี่ยนชื่อไฟล์ เพื่อให้ไฟล์ได้ชื่อใหม่",
+	"mediafiles.match.doneBody.show": "ไฟล์ที่ไม่มีตอนตรงกันจะแสดงในแท็บไลบรารี",
+	"mediafiles.match.doneBody.artist": "กำลังจัดไฟล์เข้าอัลบั้มใหม่"
 }

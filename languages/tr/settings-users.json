@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Her zaman iki kopyayı da al",
 	"settings.users.bothCopiesHint": "Her istek, seçim yapmalarına gerek kalmadan standart ve 4K kopyayı ekler.",
 	"settings.users.libraryAccess": "Kütüphane erişimi",
-	"settings.users.libraryAccessHint": "Kapalıyken bu kişi onu hiç görmez.",
+	"settings.users.libraryAccessHint": "Kapatılırsa bu kişi onu Keşfet'te bile hiç görmez ve isteyemez.",
 	"settings.users.accessMovies": "Filmler",
 	"settings.users.accessShows": "Diziler",
 	"settings.users.accessMusic": "Müzik",

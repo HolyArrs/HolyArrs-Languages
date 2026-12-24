@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby en Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Albei",
-	"settings.naming.deletedTracks": "Geskrapte snitte"
+	"settings.naming.deletedTracks": "Geskrapte snitte",
+	"settings.naming.deletedEarlier": "Lêers wat reeds as vermis gemerk is, bly so. Om ook daarvoor te soek, gebruik Vergelyk lêers met die skyf op die vouer. Dit lys dié waarvoor Hou op datum aan is.",
+	"settings.naming.deletedEarlierLink": "Maak biblioteekvouers oop"
 }

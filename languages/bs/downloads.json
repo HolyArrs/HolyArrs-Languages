@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Prijava nije uspjela",
 	"downloads.hp.signedIn": "Prijavljen",
 	"downloads.hp.signedOut": "Odjavljen",
-	"downloads.hp.siloPaths": "Provjeri da Silo vidi ovaj folder. Ako se putanje razlikuju, provjeri mapiranje putanja u Postavke > Medijski serveri.",
+	"downloads.hp.siloPaths": "Provjeri da li Silo vidi ovaj folder. Ako je putanja tamo drugačija, dodaj par putanja u Postavke > Medijski serveri.",
 	"downloads.hp.todayAt": "Danas, {time}",
 	"downloads.hp.when": "Kada",
 	"downloads.hp.why": "Zašto",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs nije mogao pauzirati ili nastaviti ovaj prenos. Provjerite program za preuzimanje.",
 	"downloads.space.behind": "Čeka se {name}.",
 	"downloads.space.short": "Treba još {size}.",
-	"downloads.filePoints.language": "Nije na jeziku koji traže pravila odabira"
+	"downloads.filePoints.language": "Nije na jeziku koji traže pravila odabira",
+	"downloads.cm.showMore": "Prikaži još ({shown} od {total})",
+	"downloads.hl.matchChanged": "Sada je upareno s {to}, a bilo je {from}",
+	"downloads.hl.addedYou": "Tvoje dodavanje u biblioteku",
+	"downloads.hl.addedAskYou": "Dodano nakon tvog zahtjeva",
+	"downloads.hpage.view": "Prikaz historije",
+	"downloads.hpage.groups": "Od grupa koje pratiš"
 }

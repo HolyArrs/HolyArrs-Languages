@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "میری واچ لسٹ سے ٹی وی شوز کی درخواست کریں",
 	"accounts.wetrakr.onSite": "WeTrakr کھولیں",
 	"accounts.wetrakr.reading": "WeTrakr واچ لسٹ پڑھی جا رہی ہے",
-	"accounts.sso.callbackHttp": "http:// کال بیک کے ساتھ سائن اِن کام نہیں کرے گا۔ HolyArrs کو اس کے https:// ایڈریس پر کھولیں (مثلاً ریورس پراکسی کے پیچھے)، پھر کال بیک دوبارہ کاپی کریں۔"
+	"accounts.sso.callbackHttp": "http:// کال بیک کے ساتھ سائن اِن کام نہیں کرے گا۔ HolyArrs کو اس کے https:// ایڈریس پر کھولیں (مثلاً ریورس پراکسی کے پیچھے)، پھر کال بیک دوبارہ کاپی کریں۔",
+	"accounts.theme.hub.resetDone": "{name} اصل حالت میں واپس آ گئی",
+	"accounts.theme.hub.listFailed": "تھیم فہرست پڑھی نہیں جا سکی"
 }

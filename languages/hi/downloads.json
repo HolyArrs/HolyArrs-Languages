@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "साइन-इन फ़ेल हुआ",
 	"downloads.hp.signedIn": "साइन इन हुआ",
 	"downloads.hp.signedOut": "साइन आउट हुआ",
-	"downloads.hp.siloPaths": "जांचें कि Silo यह फ़ोल्डर देख सकता है। अगर पाथ अलग हैं, तो सेटिंग > मीडिया सर्वर में पाथ मैपिंग जांचें।",
+	"downloads.hp.siloPaths": "जांचें कि Silo यह फ़ोल्डर देख सकता है। अगर वहाँ इसका पाथ अलग है, तो सेटिंग > मीडिया सर्वर में पाथ जोड़ी जोड़ें।",
 	"downloads.hp.todayAt": "आज, {time}",
 	"downloads.hp.when": "कब",
 	"downloads.hp.why": "वजह",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs इस ट्रांसफ़र को रोक या दोबारा शुरू नहीं कर सका। डाउनलोडर देखें।",
 	"downloads.space.behind": "{name} का इंतज़ार।",
 	"downloads.space.short": "{size} और चाहिए।",
-	"downloads.filePoints.language": "चुनाव के नियमों में माँगी गई भाषा नहीं है"
+	"downloads.filePoints.language": "चुनाव के नियमों में माँगी गई भाषा नहीं है",
+	"downloads.cm.showMore": "और दिखाएँ ({total} में से {shown})",
+	"downloads.hl.matchChanged": "अब {to} से मिलाया गया है, पहले {from} था",
+	"downloads.hl.addedYou": "आपने लाइब्रेरी में जोड़ा",
+	"downloads.hl.addedAskYou": "आपके अनुरोध के बाद जोड़ा गया",
+	"downloads.hpage.view": "हिस्ट्री का दृश्य",
+	"downloads.hpage.groups": "आपके फ़ॉलो किए ग्रुप से"
 }

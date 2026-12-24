@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "予告編ファイルはすでにあります",
 	"mediafiles.trailer.none": "この作品の予告編は見つかりませんでした",
 	"mediafiles.trailer.failed": "ダウンロードできませんでした。あとでもう一度お試しください。",
-	"mediafiles.trailer.couldNot": "ダウンロードを開始できませんでした"
+	"mediafiles.trailer.couldNot": "ダウンロードを開始できませんでした",
+	"mediafiles.match.title": "対応付けを変更",
+	"mediafiles.match.search": "正しい作品の名前または ID",
+	"mediafiles.match.note.movie": "正しい映画を選んでください。ファイル、コピー、選んだ設定はそのまま残り、ファイルは移動しません。",
+	"mediafiles.match.note.show": "正しい番組を選んでください。選んだ設定はそのまま残り、ファイルは移動せず、各ファイルは同じシーズン番号とエピソード番号に割り当てられます。",
+	"mediafiles.match.note.artist": "正しいアーティストを選んでください。選んだ設定はそのまま残り、ファイルは移動せず、新しいアーティストのアルバムに割り当てられます。",
+	"mediafiles.match.now": "現在の対応付け",
+	"mediafiles.match.useName": "{name} を使う",
+	"mediafiles.match.failed": "対応付けを変更できませんでした",
+	"mediafiles.match.done": "{name} に対応付けました",
+	"mediafiles.match.doneBody.movie": "「ファイル名を変更」でファイルに新しい名前が付きます",
+	"mediafiles.match.doneBody.show": "対応するエピソードがないファイルは「ライブラリ」タブに一覧表示されます",
+	"mediafiles.match.doneBody.artist": "ファイルを新しいアルバムに割り当てています"
 }

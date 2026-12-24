@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "შესვლა ვერ მოხერხდა",
 	"downloads.hp.signedIn": "შევიდა",
 	"downloads.hp.signedOut": "გავიდა",
-	"downloads.hp.siloPaths": "შეამოწმეთ, რომ Silo ხედავს ამ საქაღალდეს. თუ გზები განსხვავდება, შეამოწმეთ გზების შესაბამისობა: პარამეტრები > მედიასერვერები.",
+	"downloads.hp.siloPaths": "შეამოწმეთ, რომ Silo ხედავს ამ საქაღალდეს. თუ იქ გზა განსხვავებულია, დაამატეთ ბილიკების წყვილი აქ: პარამეტრები > მედიასერვერები.",
 	"downloads.hp.todayAt": "დღეს, {time}",
 	"downloads.hp.when": "როდის",
 	"downloads.hp.why": "რატომ",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs-მა ვერ შეაჩერა ან განაახლა ეს გადაცემა. შეამოწმეთ ჩამტვირთავი.",
 	"downloads.space.behind": "ელოდება: {name}.",
 	"downloads.space.short": "კიდევ {size} სჭირდება.",
-	"downloads.filePoints.language": "არ აქვს არჩევის წესებით სასურველი ენა"
+	"downloads.filePoints.language": "არ აქვს არჩევის წესებით სასურველი ენა",
+	"downloads.cm.showMore": "მეტის ჩვენება ({shown} / {total})",
+	"downloads.hl.matchChanged": "ახლა შეესაბამება: {to}, იყო: {from}",
+	"downloads.hl.addedYou": "თქვენ დაამატეთ ბიბლიოთეკაში",
+	"downloads.hl.addedAskYou": "დაემატა თქვენი მოთხოვნით",
+	"downloads.hpage.view": "ისტორიის ხედი",
+	"downloads.hpage.groups": "თქვენ მიერ გამოწერილი ჯგუფებიდან"
 }

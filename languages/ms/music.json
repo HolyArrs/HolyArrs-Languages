@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Pautkan {n} fail",
 	"music.linkedCount": "dipautkan",
 	"music.notMatchedCount": "tidak sepadan",
-	"music.linkDone": "Selesai"
+	"music.linkDone": "Selesai",
+	"music.genreShown": "dipaparkan",
+	"music.genreHidden": "disembunyikan"
 }

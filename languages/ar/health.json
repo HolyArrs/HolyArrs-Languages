@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "آخر فحص {when}",
 	"health.sx.updating": "جارٍ التحديث",
 	"health.sx.copy": "نسخ",
-	"health.sx.noticeSub": "يعرض إشعارًا عند صدور تحديث"
+	"health.sx.noticeSub": "يعرض إشعارًا عند صدور تحديث",
+	"health.ip.notReported": "لم يُبلَّغ بعد",
+	"health.ip.sameWord": "نفسه",
+	"health.ip.differentWord": "مختلف",
+	"health.ip.vpnOn": "تمر التنزيلات عبر عنوان مختلف عن عنوان HolyArrs. يبدو أن VPN يعمل.",
+	"health.ip.showsOnce": "يظهر بعد أن يصل برنامج التنزيل إلى المتتبعات أو الأقران."
 }

@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "ဖိုင်ထုပ်၏ ရာခိုင်နှုန်းအဖြစ် ခန့်မှန်း ဖြည်ပြီးအရွယ်အစား",
 	"settings.downloaders.spaceFrom": "ဒေါင်းလုဒ် ဖိုလ်ဒါ",
 	"settings.downloaders.spaceTo": "ဖြည်ရန် ဖိုလ်ဒါ",
-	"settings.downloaders.copy": "ထည့်သွင်းနေစဉ် ဖြည်ရန်ဒရိုက်တွင် အပိုမိတ္တူတစ်ခုအတွက် နေရာချန်ပါ။"
+	"settings.downloaders.copy": "Library drive သို့ ကူးယူမှု မသိရသောအခါ ဖြည်ရန်ဒရိုက်တွင် အပိုမိတ္တူတစ်ခုအတွက် နေရာချန်ပါ။",
+	"settings.downloaders.builtInHead": "HolyArrs အတွင်းပါ"
 }

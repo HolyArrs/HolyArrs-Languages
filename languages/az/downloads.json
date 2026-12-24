@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Giriş uğursuz oldu",
 	"downloads.hp.signedIn": "Daxil oldu",
 	"downloads.hp.signedOut": "Çıxış etdi",
-	"downloads.hp.siloPaths": "Silo-nun bu qovluğu gördüyünü yoxlayın. Yollar fərqlidirsə, Ayarlar > Media serverlər bölməsində yol uyğunlaşdırmasını yoxlayın.",
+	"downloads.hp.siloPaths": "Silo-nun bu qovluğu gördüyünü yoxlayın. Yolu orada fərqlidirsə, Ayarlar > Media serverlər bölməsində yol cütü əlavə edin.",
 	"downloads.hp.todayAt": "Bu gün, {time}",
 	"downloads.hp.when": "Nə vaxt",
 	"downloads.hp.why": "Niyə",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs bu ötürməni dayandıra və ya davam etdirə bilmədi. Yükləyiciyə baxın.",
 	"downloads.space.behind": "{name} gözlənilir.",
 	"downloads.space.short": "Daha {size} lazımdır.",
-	"downloads.filePoints.language": "Seçim qaydalarının istədiyi dildə deyil"
+	"downloads.filePoints.language": "Seçim qaydalarının istədiyi dildə deyil",
+	"downloads.cm.showMore": "Daha çox göstər ({total} içindən {shown})",
+	"downloads.hl.matchChanged": "İndi {to} ilə uyğunlaşdırılıb, əvvəl {from} idi",
+	"downloads.hl.addedYou": "Kitabxanaya siz əlavə etmisiniz",
+	"downloads.hl.addedAskYou": "Sizin istəyinizdən sonra əlavə edilib",
+	"downloads.hpage.view": "Tarixçə görünüşü",
+	"downloads.hpage.groups": "İzlədiyiniz qruplardan"
 }

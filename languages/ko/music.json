@@ -462,5 +462,7 @@
 	"music.linkNFiles": "파일 {n}개 연결",
 	"music.linkedCount": "연결됨",
 	"music.notMatchedCount": "일치 없음",
-	"music.linkDone": "완료"
+	"music.linkDone": "완료",
+	"music.genreShown": "표시",
+	"music.genreHidden": "숨김"
 }

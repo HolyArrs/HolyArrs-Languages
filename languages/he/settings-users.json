@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "תמיד לקבל את שני העותקים",
 	"settings.users.bothCopiesHint": "כל בקשה מוסיפה את העותק הרגיל ואת עותק ה־4K, בלי צורך לבחור.",
 	"settings.users.libraryAccess": "גישה לספרייה",
-	"settings.users.libraryAccessHint": "כשזה כבוי, האדם הזה לעולם לא רואה את זה.",
+	"settings.users.libraryAccessHint": "כשזה כבוי, האדם הזה לעולם לא רואה את זה, גם לא בגילוי, ולא יכול לבקש אותו.",
 	"settings.users.accessMovies": "סרטים",
 	"settings.users.accessShows": "סדרות",
 	"settings.users.accessMusic": "מוזיקה",

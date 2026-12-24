@@ -462,5 +462,7 @@
 	"music.linkNFiles": "{n} ફાઇલો જોડો",
 	"music.linkedCount": "જોડાયેલ",
 	"music.notMatchedCount": "મેળ નથી",
-	"music.linkDone": "થઈ ગયું"
+	"music.linkDone": "થઈ ગયું",
+	"music.genreShown": "દેખાય છે",
+	"music.genreHidden": "છુપાવેલું"
 }

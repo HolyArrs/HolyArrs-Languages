@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby и Kodi (NFO)",
 	"settings.naming.idFilesBoth": "И двата",
-	"settings.naming.deletedTracks": "Изтрити пътечки"
+	"settings.naming.deletedTracks": "Изтрити пътечки",
+	"settings.naming.deletedEarlier": "Файловете, вече отбелязани като липсващи, остават както са. За да потърсите и тях, използвайте „Сверяване на файловете с диска“ за папката. Там са изброени тези с включено „Поддържане актуално“.",
+	"settings.naming.deletedEarlierLink": "Отваряне на Папки на библиотеката"
 }

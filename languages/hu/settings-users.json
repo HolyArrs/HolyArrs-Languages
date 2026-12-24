@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Mindig mindkét példány",
 	"settings.users.bothCopiesHint": "Minden kérés hozzáadja a normál és a 4K példányt is, választás nélkül.",
 	"settings.users.libraryAccess": "Hozzáférés a könyvtárhoz",
-	"settings.users.libraryAccessHint": "Kikapcsolva ez a személy soha nem látja.",
+	"settings.users.libraryAccessHint": "Kikapcsolva ez a személy soha nem látja, még a Felfedezésben sem, és nem is kérheti.",
 	"settings.users.accessMovies": "Filmek",
 	"settings.users.accessShows": "Sorozatok",
 	"settings.users.accessMusic": "Zene",

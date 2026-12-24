@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Login mislykkedes",
 	"downloads.hp.signedIn": "Loggede ind",
 	"downloads.hp.signedOut": "Loggede ud",
-	"downloads.hp.siloPaths": "Tjek, at Silo kan se denne mappe. Hvis stierne er forskellige, så tjek stioversættelsen i Indstillinger > Medieservere.",
+	"downloads.hp.siloPaths": "Tjek, at Silo kan se denne mappe. Hvis stien er anderledes der, så tilføj et stipar i Indstillinger > Medieservere.",
 	"downloads.hp.todayAt": "I dag, {time}",
 	"downloads.hp.when": "Hvornår",
 	"downloads.hp.why": "Hvorfor",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs kunne ikke sætte denne overførsel på pause eller genoptage den. Tjek downloaderen.",
 	"downloads.space.behind": "Venter på {name}.",
 	"downloads.space.short": "Mangler {size} mere.",
-	"downloads.filePoints.language": "Har ikke det sprog, Valgreglerne ønsker"
+	"downloads.filePoints.language": "Har ikke det sprog, Valgreglerne ønsker",
+	"downloads.cm.showMore": "Vis mere ({shown} af {total})",
+	"downloads.hl.matchChanged": "Nu matchet til {to}, før var det {from}",
+	"downloads.hl.addedYou": "Tilføjet til Biblioteket af dig",
+	"downloads.hl.addedAskYou": "Tilføjet efter en anmodning fra dig",
+	"downloads.hpage.view": "Visning af historikken",
+	"downloads.hpage.groups": "Fra grupper, du følger"
 }

@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "چالو کریں",
 	"settings.alerts.turnedOn": "{name} چالو ہے",
 	"settings.alerts.emailLead": "وہ میل سرورز جنہیں HolyArrs ای میل کے ذریعے الرٹس بھیجنے کے لیے استعمال کرتا ہے۔",
-	"settings.alerts.everyPlace": "ہر جگہ کے لیے"
+	"settings.alerts.everyPlace": "ہر جگہ کے لیے",
+	"settings.alerts.secPort": "{name} (پورٹ {port})"
 }

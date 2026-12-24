@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "სერიალების მოთხოვნა ჩემი სანახავი სიიდან",
 	"accounts.wetrakr.onSite": "WeTrakr-ის გახსნა",
 	"accounts.wetrakr.reading": "WeTrakr-ის სანახავი სიის კითხვა",
-	"accounts.sso.callbackHttp": "შესვლა არ იმუშავებს http:// callback-ით. გახსენით HolyArrs მისი https:// მისამართით (მაგალითად, reverse proxy-ს უკან) და callback ხელახლა დააკოპირეთ."
+	"accounts.sso.callbackHttp": "შესვლა არ იმუშავებს http:// callback-ით. გახსენით HolyArrs მისი https:// მისამართით (მაგალითად, reverse proxy-ს უკან) და callback ხელახლა დააკოპირეთ.",
+	"accounts.theme.hub.resetDone": "{name} საწყის სახეს დაუბრუნდა",
+	"accounts.theme.hub.listFailed": "თემების სია ვერ წაიკითხა"
 }

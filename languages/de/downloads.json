@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Anmeldung fehlgeschlagen",
 	"downloads.hp.signedIn": "Angemeldet",
 	"downloads.hp.signedOut": "Abgemeldet",
-	"downloads.hp.siloPaths": "Prüfe, ob Silo diesen Ordner sehen kann. Wenn die Pfade abweichen, prüfe die Pfadzuordnung unter Einstellungen > Medienserver.",
+	"downloads.hp.siloPaths": "Prüfe, ob Silo diesen Ordner sehen kann. Ist der Pfad dort anders, füge ein Pfadpaar unter Einstellungen > Medienserver hinzu.",
 	"downloads.hp.todayAt": "Heute, {time}",
 	"downloads.hp.when": "Wann",
 	"downloads.hp.why": "Warum",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs konnte diese Übertragung nicht pausieren oder fortsetzen. Prüfe den Downloader.",
 	"downloads.space.behind": "Warte auf {name}.",
 	"downloads.space.short": "Benötigt noch {size}.",
-	"downloads.filePoints.language": "Die gewünschte Sprache der Auswahlregeln fehlt"
+	"downloads.filePoints.language": "Die gewünschte Sprache der Auswahlregeln fehlt",
+	"downloads.cm.showMore": "Mehr anzeigen ({shown} von {total})",
+	"downloads.hl.matchChanged": "Jetzt {to} zugeordnet, vorher {from}",
+	"downloads.hl.addedYou": "Von dir zur Bibliothek hinzugefügt",
+	"downloads.hl.addedAskYou": "Nach einer Anfrage von dir hinzugefügt",
+	"downloads.hpage.view": "Verlaufsansicht",
+	"downloads.hpage.groups": "Von Gruppen, denen du folgst"
 }

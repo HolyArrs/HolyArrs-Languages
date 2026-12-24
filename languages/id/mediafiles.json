@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "File trailer sudah ada",
 	"mediafiles.trailer.none": "Tidak ada trailer untuk judul ini",
 	"mediafiles.trailer.failed": "Tidak bisa mengunduhnya. Coba lagi nanti.",
-	"mediafiles.trailer.couldNot": "Tidak bisa memulai unduhan"
+	"mediafiles.trailer.couldNot": "Tidak bisa memulai unduhan",
+	"mediafiles.match.title": "Ubah kecocokan",
+	"mediafiles.match.search": "Nama atau id yang benar",
+	"mediafiles.match.note.movie": "Pilih film yang benar. File, salinan, dan pilihan Anda tetap ada, dan tidak ada file yang dipindahkan.",
+	"mediafiles.match.note.show": "Pilih serial yang benar. Pilihan Anda tetap ada, tidak ada file yang dipindahkan, dan setiap file masuk ke nomor musim dan episode yang sama.",
+	"mediafiles.match.note.artist": "Pilih artis yang benar. Pilihan Anda tetap ada, tidak ada file yang dipindahkan, dan file ditempatkan di album artis yang baru.",
+	"mediafiles.match.now": "Cocok saat ini",
+	"mediafiles.match.useName": "Pakai {name}",
+	"mediafiles.match.failed": "Tidak bisa mengubah kecocokan",
+	"mediafiles.match.done": "Sekarang dicocokkan ke {name}",
+	"mediafiles.match.doneBody.movie": "Ganti nama file memberi file-nya nama baru",
+	"mediafiles.match.doneBody.show": "File tanpa episode yang cocok tercantum di tab Pustaka",
+	"mediafiles.match.doneBody.artist": "File-nya sedang ditempatkan di album yang baru"
 }

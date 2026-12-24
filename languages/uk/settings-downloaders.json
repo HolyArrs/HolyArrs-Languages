@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Очікуваний розмір після розпакування у відсотках від архіву",
 	"settings.downloaders.spaceFrom": "Папка завантаження",
 	"settings.downloaders.spaceTo": "Папка розпакування",
-	"settings.downloaders.copy": "Під час імпорту залишати місце для додаткової копії на диску розпакування."
+	"settings.downloaders.copy": "Залишати місце для додаткової копії на диску розпакування, коли копія на диску Бібліотеки невідома.",
+	"settings.downloaders.builtInHead": "Вбудований у HolyArrs"
 }

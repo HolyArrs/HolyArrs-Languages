@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "មានឯកសារឈុតខ្លីណែនាំរួចហើយ",
 	"mediafiles.trailer.none": "រកមិនឃើញឈុតខ្លីណែនាំសម្រាប់ចំណងជើងនេះទេ",
 	"mediafiles.trailer.failed": "មិនអាចទាញយកវាបានទេ។ សូមព្យាយាមម្ដងទៀតពេលក្រោយ។",
-	"mediafiles.trailer.couldNot": "មិនអាចចាប់ផ្ដើមការទាញយកបានទេ"
+	"mediafiles.trailer.couldNot": "មិនអាចចាប់ផ្ដើមការទាញយកបានទេ",
+	"mediafiles.match.title": "ប្ដូរការផ្គូផ្គង",
+	"mediafiles.match.search": "ឈ្មោះ ឬ id របស់មួយដែលត្រឹមត្រូវ",
+	"mediafiles.match.note.movie": "ជ្រើសភាពយន្តដែលត្រឹមត្រូវ។ ឯកសារ ច្បាប់ចម្លង និងជម្រើសរបស់អ្នកនៅដដែល ហើយគ្មានឯកសារណាត្រូវផ្លាស់ទីទេ។",
+	"mediafiles.match.note.show": "ជ្រើសរឿងភាគដែលត្រឹមត្រូវ។ ជម្រើសរបស់អ្នកនៅដដែល គ្មានឯកសារណាត្រូវផ្លាស់ទីទេ ហើយឯកសារនីមួយៗទៅលេខរដូវកាល និងភាគដដែល។",
+	"mediafiles.match.note.artist": "ជ្រើសសិល្បករដែលត្រឹមត្រូវ។ ជម្រើសរបស់អ្នកនៅដដែល គ្មានឯកសារណាត្រូវផ្លាស់ទីទេ ហើយឯកសារត្រូវបានដាក់លើអាល់ប៊ុមរបស់សិល្បករថ្មី។",
+	"mediafiles.match.now": "ផ្គូផ្គងបច្ចុប្បន្ន",
+	"mediafiles.match.useName": "ប្រើ {name}",
+	"mediafiles.match.failed": "មិនអាចប្ដូរការផ្គូផ្គងបានទេ",
+	"mediafiles.match.done": "ឥឡូវផ្គូផ្គងនឹង {name}",
+	"mediafiles.match.doneBody.movie": "ប្ដូរឈ្មោះឯកសារ ផ្ដល់ឈ្មោះថ្មីឱ្យឯកសាររបស់វា",
+	"mediafiles.match.doneBody.show": "ឯកសារដែលគ្មានភាគត្រូវគ្នា ត្រូវបានរាយក្នុងផ្ទាំងបណ្ណាល័យ",
+	"mediafiles.match.doneBody.artist": "ឯកសាររបស់វាកំពុងត្រូវបានដាក់លើអាល់ប៊ុមថ្មី"
 }

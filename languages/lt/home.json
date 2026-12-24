@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Bibliotekoje",
 	"home.requestAdding": "Dabar pridedama",
 	"home.requestLooking": "Ieškoma leidimo",
-	"home.requestMore": "+{n} daugiau"
+	"home.requestMore": "+{n} daugiau",
+	"home.newTitlesTwoWeeks": "nauji pavadinimai per dvi savaites",
+	"home.newTitles": "nauji pavadinimai",
+	"home.workingLow": "veikia",
+	"home.ofTotal": "iš {n}",
+	"home.nFailing": "Neveikia: {n}",
+	"home.failing": "Neveikia",
+	"home.failingLow": "neveikia",
+	"home.warnings": "Įspėjimai",
+	"home.warnShort": "Įsp.",
+	"home.notices": "Pranešimai",
+	"home.moreWaiting": "Dar laukia: {n}",
+	"home.sizeOnDisk": "{size} diske",
+	"home.carousel": "karuselė",
+	"home.grabbedToday": "Šiandien paimta: {n}",
+	"home.importedLow": "importuota",
+	"home.failedLow": "nepavyko",
+	"home.nIndexer": "{n} indeksuotojas"
 }

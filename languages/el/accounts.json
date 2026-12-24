@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Αίτημα για σειρές από τη λίστα παρακολούθησής μου",
 	"accounts.wetrakr.onSite": "Άνοιγμα WeTrakr",
 	"accounts.wetrakr.reading": "Ανάγνωση λίστας παρακολούθησης WeTrakr",
-	"accounts.sso.callbackHttp": "Η σύνδεση δεν θα λειτουργήσει με διεύθυνση callback http://. Ανοίξτε το HolyArrs στη διεύθυνσή του https:// (για παράδειγμα πίσω από reverse proxy) και αντιγράψτε ξανά τη διεύθυνση callback."
+	"accounts.sso.callbackHttp": "Η σύνδεση δεν θα λειτουργήσει με διεύθυνση callback http://. Ανοίξτε το HolyArrs στη διεύθυνσή του https:// (για παράδειγμα πίσω από reverse proxy) και αντιγράψτε ξανά τη διεύθυνση callback.",
+	"accounts.theme.hub.resetDone": "Το {name} επανήλθε στην αρχική του μορφή",
+	"accounts.theme.hub.listFailed": "Δεν ήταν δυνατή η ανάγνωση της λίστας θεμάτων"
 }

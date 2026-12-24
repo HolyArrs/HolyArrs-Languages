@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby og Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Bæði",
-	"settings.naming.deletedTracks": "Eydd lög"
+	"settings.naming.deletedTracks": "Eydd lög",
+	"settings.naming.deletedEarlier": "Skrár sem þegar eru merktar sem vantandi haldast óbreyttar. Til að leita líka að þeim skaltu nota Bera skrár saman við diskinn á möppunni. Það sýnir þær sem hafa Halda uppfærðu virkt.",
+	"settings.naming.deletedEarlierLink": "Opna safnmöppur"
 }

@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "רוב הקבצים ש-HolyArrs מכיר בתיקייה הזו נעלמו בבת אחת. אם כונן או שיתוף לא מחוברים, חברו אותם קודם.",
 	"library.disk.checked": "קבצים שהושוו: {n}",
 	"library.disk.unread": "קבצים שלא ניתן היה לבדוק: {n}",
-	"library.disk.ok": "כל מה ש-HolyArrs מכיר נמצא בדיסק.",
+	"library.disk.ok": "אין כאן שום דבר לתקן.",
 	"library.disk.gone": "לא בדיסק: {n}",
 	"library.disk.back": "שוב בדיסק: {n}",
 	"library.disk.titles": "כותרים ללא קובץ בדיסק: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "תיקיות העונה שונו ל־{n} כותרים",
 	"library.report.seasonFolders.partOne": "תיקיות העונה שונו ל־{ok} מתוך {total} כותר",
 	"library.report.seasonFolders.partMany": "תיקיות העונה שונו ל־{ok} מתוך {total} כותרים",
-	"library.missingSubs.typeMore": "מוצגים {n} הראשונים. הקלד כדי למצוא את השאר."
+	"library.missingSubs.typeMore": "מוצגים {n} הראשונים. הקלד כדי למצוא את השאר.",
+	"library.disk.still": "סומנו כחסרים קודם: {n}",
+	"library.disk.stillLeft": "עדיין חסרים ולא מחפשים אותם: {n}. \"לשמור מעודכן\" כבוי עבורם, או שהעותק מוגן או תפוס.",
+	"library.disk.lookAgain": "לחפש אותם שוב",
+	"library.disk.confirmLookAgain": "לחפש שוב את הקבצים ברשימה ({n})? HolyArrs מוריד עותקים חדשים כשהוא מוצא אותם. אם כונן או שיתוף לא מחוברים, חברו אותם קודם.",
+	"library.disk.lookingAgain": "מחפשים שוב: {n}"
 }

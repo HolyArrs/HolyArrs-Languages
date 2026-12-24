@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "Slå til",
 	"settings.alerts.turnedOn": "{name} er slået til",
 	"settings.alerts.emailLead": "De mailservere, HolyArrs bruger til at sende Underretninger via e-mail.",
-	"settings.alerts.everyPlace": "For hvert sted"
+	"settings.alerts.everyPlace": "For hvert sted",
+	"settings.alerts.secPort": "{name} (port {port})"
 }

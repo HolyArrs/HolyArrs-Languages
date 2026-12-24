@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby és Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Mindkettő",
-	"settings.naming.deletedTracks": "Törölt számok"
+	"settings.naming.deletedTracks": "Törölt számok",
+	"settings.naming.deletedEarlier": "A már hiányzónak jelölt fájlok változatlanok maradnak. Ha azokat is keresni szeretné, használja a mappánál a Fájlok ellenőrzése a lemezen lehetőséget. Azokat sorolja fel, amelyeknél a Naprakészen tartás be van kapcsolva.",
+	"settings.naming.deletedEarlierLink": "Médiatár-mappák megnyitása"
 }

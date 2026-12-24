@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Methodd mewngofnodi",
 	"downloads.hp.signedIn": "Wedi mewngofnodi",
 	"downloads.hp.signedOut": "Wedi allgofnodi",
-	"downloads.hp.siloPaths": "Gwiriwch fod Silo yn gallu gweld y ffolder hwn. Os yw'r llwybrau'n wahanol, gwiriwch y mapio llwybrau yn Gosodiadau > Gweinyddion cyfryngau.",
+	"downloads.hp.siloPaths": "Gwiriwch fod Silo yn gallu gweld y ffolder hwn. Os yw ei lwybr yn wahanol yno, ychwanegwch bâr llwybrau yn Gosodiadau > Gweinyddion cyfryngau.",
 	"downloads.hp.todayAt": "Heddiw, {time}",
 	"downloads.hp.when": "Pryd",
 	"downloads.hp.why": "Pam",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "Methodd HolyArrs ag oedi nac ailddechrau'r trosglwyddiad hwn. Gwiriwch y lawrlwythwr.",
 	"downloads.space.behind": "Yn aros am {name}.",
 	"downloads.space.short": "Mae angen {size} yn rhagor.",
-	"downloads.filePoints.language": "Heb yr iaith mae'r rheolau Dewis yn gofyn amdani"
+	"downloads.filePoints.language": "Heb yr iaith mae'r rheolau Dewis yn gofyn amdani",
+	"downloads.cm.showMore": "Dangos mwy ({shown} o {total})",
+	"downloads.hl.matchChanged": "Bellach wedi'i baru â {to}, {from} oedd o'r blaen",
+	"downloads.hl.addedYou": "Ychwanegwyd i'r Llyfrgell gennych chi",
+	"downloads.hl.addedAskYou": "Ychwanegwyd ar ôl cais gennych chi",
+	"downloads.hpage.view": "Gwedd hanes",
+	"downloads.hpage.groups": "Gan grwpiau rydych yn eu dilyn"
 }

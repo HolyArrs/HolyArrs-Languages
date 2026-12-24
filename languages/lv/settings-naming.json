@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby un Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Abi",
-	"settings.naming.deletedTracks": "Dzēstie celiņi"
+	"settings.naming.deletedTracks": "Dzēstie celiņi",
+	"settings.naming.deletedEarlier": "Faili, kas jau atzīmēti kā trūkstoši, paliek, kā ir. Lai meklētu arī tos, mapē izmanto Pārbaudīt failus diskā. Tas uzskaita tos, kuriem ir ieslēgts Uzturēt aktuālu.",
+	"settings.naming.deletedEarlierLink": "Atvērt Bibliotēkas mapes"
 }

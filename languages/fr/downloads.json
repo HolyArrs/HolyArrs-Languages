@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Connexion échouée",
 	"downloads.hp.signedIn": "Connecté",
 	"downloads.hp.signedOut": "Déconnecté",
-	"downloads.hp.siloPaths": "Vérifiez que Silo peut voir ce dossier. Si les chemins diffèrent, vérifiez la correspondance des chemins dans Paramètres > Serveurs multimédias.",
+	"downloads.hp.siloPaths": "Vérifiez que Silo peut voir ce dossier. Si son chemin y est différent, ajoutez une paire de chemins dans Paramètres > Serveurs multimédias.",
 	"downloads.hp.todayAt": "Aujourd'hui, {time}",
 	"downloads.hp.when": "Quand",
 	"downloads.hp.why": "Pourquoi",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs n'a pas pu mettre ce transfert en pause ni le reprendre. Vérifiez le client de téléchargement.",
 	"downloads.space.behind": "En attente de {name}.",
 	"downloads.space.short": "Il manque encore {size}.",
-	"downloads.filePoints.language": "N'a pas la langue voulue par les règles de sélection"
+	"downloads.filePoints.language": "N'a pas la langue voulue par les règles de sélection",
+	"downloads.cm.showMore": "Afficher plus ({shown} sur {total})",
+	"downloads.hl.matchChanged": "Désormais associé à {to}, c'était {from}",
+	"downloads.hl.addedYou": "Ajouté à la Bibliothèque par vous",
+	"downloads.hl.addedAskYou": "Ajouté après une demande de votre part",
+	"downloads.hpage.view": "Affichage de l'historique",
+	"downloads.hpage.groups": "Des groupes que vous suivez"
 }

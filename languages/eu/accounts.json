@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Eskatu telesailak nire ikusteko zerrendatik",
 	"accounts.wetrakr.onSite": "Ireki WeTrakr",
 	"accounts.wetrakr.reading": "WeTrakr ikusteko zerrenda irakurtzen",
-	"accounts.sso.callbackHttp": "Saio-hasierak ez du funtzionatuko http:// itzulera-helbide batekin. Ireki HolyArrs bere https:// helbidean (adibidez, alderantzizko proxy baten atzean), eta kopiatu berriro itzulera-helbidea."
+	"accounts.sso.callbackHttp": "Saio-hasierak ez du funtzionatuko http:// itzulera-helbide batekin. Ireki HolyArrs bere https:// helbidean (adibidez, alderantzizko proxy baten atzean), eta kopiatu berriro itzulera-helbidea.",
+	"accounts.theme.hub.resetDone": "{name} jatorrizkora itzuli da",
+	"accounts.theme.hub.listFailed": "Ezin izan da gaien zerrenda irakurri"
 }

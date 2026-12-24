@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Efterfråga tv-serier från min bevakningslista",
 	"accounts.wetrakr.onSite": "Öppna WeTrakr",
 	"accounts.wetrakr.reading": "Läser WeTrakr-bevakningslistan",
-	"accounts.sso.callbackHttp": "Inloggningen fungerar inte med en http://-callback. Öppna HolyArrs på dess https://-adress (till exempel bakom en reverse proxy) och kopiera sedan callbacken igen."
+	"accounts.sso.callbackHttp": "Inloggningen fungerar inte med en http://-callback. Öppna HolyArrs på dess https://-adress (till exempel bakom en reverse proxy) och kopiera sedan callbacken igen.",
+	"accounts.theme.hub.resetDone": "{name} är tillbaka till originalet",
+	"accounts.theme.hub.listFailed": "Kunde inte läsa temalistan"
 }

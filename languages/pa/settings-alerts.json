@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "ਚਾਲੂ ਕਰੋ",
 	"settings.alerts.turnedOn": "{name} ਚਾਲੂ ਹੈ",
 	"settings.alerts.emailLead": "ਮੇਲ ਸਰਵਰ ਜੋ HolyArrs ਈਮੇਲ ਰਾਹੀਂ Alerts ਭੇਜਣ ਲਈ ਵਰਤਦਾ ਹੈ।",
-	"settings.alerts.everyPlace": "ਹਰ ਥਾਂ ਲਈ"
+	"settings.alerts.everyPlace": "ਹਰ ਥਾਂ ਲਈ",
+	"settings.alerts.secPort": "{name} (ਪੋਰਟ {port})"
 }

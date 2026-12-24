@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "সাইন ইন ব্যর্থ হয়েছে",
 	"downloads.hp.signedIn": "সাইন ইন করেছেন",
 	"downloads.hp.signedOut": "সাইন আউট করেছেন",
-	"downloads.hp.siloPaths": "Silo এই ফোল্ডারটি দেখতে পায় কি না যাচাই করুন। পাথ আলাদা হলে সেটিংস > মিডিয়া সার্ভারে পাথ ম্যাপিং যাচাই করুন।",
+	"downloads.hp.siloPaths": "Silo এই ফোল্ডারটি দেখতে পায় কি না যাচাই করুন। সেখানে এর পাথ আলাদা হলে সেটিংস > মিডিয়া সার্ভারে একটি পাথ জোড়া যোগ করুন।",
 	"downloads.hp.todayAt": "আজ, {time}",
 	"downloads.hp.when": "কখন",
 	"downloads.hp.why": "কেন",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs এই ট্রান্সফার থামাতে বা আবার চালু করতে পারেনি। ডাউনলোডার দেখুন।",
 	"downloads.space.behind": "{name}-এর জন্য অপেক্ষা করছে।",
 	"downloads.space.short": "আরও {size} দরকার।",
-	"downloads.filePoints.language": "বাছাইয়ের নিয়মে চাওয়া ভাষা নেই"
+	"downloads.filePoints.language": "বাছাইয়ের নিয়মে চাওয়া ভাষা নেই",
+	"downloads.cm.showMore": "আরও দেখান ({total}টির মধ্যে {shown}টি)",
+	"downloads.hl.matchChanged": "এখন {to}-এর সাথে মেলানো, আগে ছিল {from}",
+	"downloads.hl.addedYou": "আপনি লাইব্রেরিতে যোগ করেছেন",
+	"downloads.hl.addedAskYou": "আপনার অনুরোধের পর যোগ হয়েছে",
+	"downloads.hpage.view": "হিস্ট্রির ভিউ",
+	"downloads.hpage.groups": "আপনার ফলো করা গ্রুপ থেকে"
 }

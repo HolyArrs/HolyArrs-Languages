@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "چالانول",
 	"settings.alerts.turnedOn": "{name} چالان دی",
 	"settings.alerts.emailLead": "هغه برېښناليک سرورونه چې HolyArrs یې د برېښناليک له لارې د خبرتیاوو لېږلو لپاره کاروي.",
-	"settings.alerts.everyPlace": "د هر ځای لپاره"
+	"settings.alerts.everyPlace": "د هر ځای لپاره",
+	"settings.alerts.secPort": "{name} (پورټ {port})"
 }

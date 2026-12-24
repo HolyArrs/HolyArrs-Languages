@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Faili nyingi ambazo HolyArrs inazijua kwenye folda hii zimetoweka kwa mara moja. Ikiwa diski au folda ya pamoja haijaunganishwa, iunganishe kwanza.",
 	"library.disk.checked": "Faili zilizolinganishwa: {n}",
 	"library.disk.unread": "Faili zisizoweza kuangaliwa: {n}",
-	"library.disk.ok": "Kila kitu HolyArrs inachojua kiko kwenye diski.",
+	"library.disk.ok": "Hakuna kinachohitaji kurekebishwa hapa.",
 	"library.disk.gone": "Hazipo kwenye diski: {n}",
 	"library.disk.back": "Zimerudi kwenye diski: {n}",
 	"library.disk.titles": "Mada bila faili kwenye diski: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Folda za misimu zimewekwa kwenye majina {n}",
 	"library.report.seasonFolders.partOne": "Folda za misimu zimewekwa kwenye jina {ok} kati ya {total}",
 	"library.report.seasonFolders.partMany": "Folda za misimu zimewekwa kwenye majina {ok} kati ya {total}",
-	"library.missingSubs.typeMore": "Inaonyesha majina {n} ya kwanza. Andika ili kupata mengine."
+	"library.missingSubs.typeMore": "Inaonyesha majina {n} ya kwanza. Andika ili kupata mengine.",
+	"library.disk.still": "Zilizowekwa alama ya kukosekana mapema: {n}",
+	"library.disk.stillLeft": "Bado zinakosekana na hazitafutwi: {n}. Weka cha kisasa imezimwa kwazo, au nakala imelindwa au ina shughuli.",
+	"library.disk.lookAgain": "Zitafute tena",
+	"library.disk.confirmLookAgain": "Tafuta tena faili zilizoorodheshwa ({n})? HolyArrs hupakua nakala mpya inapozipata. Ikiwa diski au share haijaunganishwa (mount), iunganishe kwanza.",
+	"library.disk.lookingAgain": "Inatafuta tena: {n}"
 }

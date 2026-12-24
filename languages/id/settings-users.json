@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Selalu dapatkan kedua salinan",
 	"settings.users.bothCopiesHint": "Setiap permintaan menambahkan salinan standar dan 4K, tanpa mereka memilih.",
 	"settings.users.libraryAccess": "Akses perpustakaan",
-	"settings.users.libraryAccessHint": "Jika dimatikan, orang ini tidak pernah melihatnya.",
+	"settings.users.libraryAccessHint": "Jika dimatikan, orang ini tidak pernah melihatnya, bahkan di Jelajahi, dan tidak bisa memintanya.",
 	"settings.users.accessMovies": "Film",
 	"settings.users.accessShows": "Acara TV",
 	"settings.users.accessMusic": "Musik",

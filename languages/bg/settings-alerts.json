@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "Включване",
 	"settings.alerts.turnedOn": "{name} е включено",
 	"settings.alerts.emailLead": "Пощенските сървъри, които HolyArrs използва, за да изпраща известия по имейл.",
-	"settings.alerts.everyPlace": "За всяко място"
+	"settings.alerts.everyPlace": "За всяко място",
+	"settings.alerts.secPort": "{name} (порт {port})"
 }

@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Becsült kicsomagolt méret az archívum százalékában",
 	"settings.downloaders.spaceFrom": "Letöltési mappa",
 	"settings.downloaders.spaceTo": "Kicsomagolási mappa",
-	"settings.downloaders.copy": "Import közben hagyjon helyet egy további másolatnak a kicsomagolási meghajtón."
+	"settings.downloaders.copy": "Hagyjon helyet egy további példánynak a kicsomagoló meghajtón, ha nem ismert a Médiatár meghajtójára kerülő példány.",
+	"settings.downloaders.builtInHead": "Beépített HolyArrs"
 }

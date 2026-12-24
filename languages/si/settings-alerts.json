@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "ක්‍රියාත්මක කරන්න",
 	"settings.alerts.turnedOn": "{name} ක්‍රියාත්මකයි",
 	"settings.alerts.emailLead": "HolyArrs විද්‍යුත් තැපෑලෙන් දැනුම්දීම් යැවීමට භාවිත කරන තැපැල් සේවාදායක.",
-	"settings.alerts.everyPlace": "සෑම ස්ථානයක් සඳහාම"
+	"settings.alerts.everyPlace": "සෑම ස්ථානයක් සඳහාම",
+	"settings.alerts.secPort": "{name} (port {port})"
 }

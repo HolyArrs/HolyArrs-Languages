@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Tinatayang laki pagkatapos i-unpack bilang porsyento ng archive",
 	"settings.downloaders.spaceFrom": "Download folder",
 	"settings.downloaders.spaceTo": "Unpack folder",
-	"settings.downloaders.copy": "Magbigay ng espasyo para sa dagdag na kopya sa unpack drive habang nag-i-import."
+	"settings.downloaders.copy": "Magbigay ng espasyo para sa dagdag na kopya sa unpack drive kapag walang alam na pagkopya sa Library drive.",
+	"settings.downloaders.builtInHead": "Built-in ng HolyArrs"
 }

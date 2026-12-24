@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby և Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Երկուսն էլ",
-	"settings.naming.deletedTracks": "Ջնջված թրեքեր"
+	"settings.naming.deletedTracks": "Ջնջված թրեքեր",
+	"settings.naming.deletedEarlier": "Արդեն բացակայող նշված ֆայլերը մնում են այնպես, ինչպես կան։ Դրանք էլ փնտրելու համար թղթապանակի վրա օգտագործեք «Ֆայլերը համեմատել սկավառակի հետ»-ը։ Այն թվարկում է նրանք, որոնց համար «Թարմացնել»-ը միացված է։",
+	"settings.naming.deletedEarlierLink": "Բացել Գրադարանի թղթապանակները"
 }

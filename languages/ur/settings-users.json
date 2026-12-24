@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "ہمیشہ دونوں کاپیاں لیں",
 	"settings.users.bothCopiesHint": "ہر درخواست چنے بغیر اسٹینڈرڈ اور 4K کاپی دونوں شامل کرتی ہے۔",
 	"settings.users.libraryAccess": "لائبریری تک رسائی",
-	"settings.users.libraryAccessHint": "بند ہو تو یہ شخص اسے کبھی نہیں دیکھتا۔",
+	"settings.users.libraryAccessHint": "بند ہو تو یہ شخص اسے کبھی نہیں دیکھتا، دریافت میں بھی نہیں، اور اس کی درخواست نہیں کر سکتا۔",
 	"settings.users.accessMovies": "فلمیں",
 	"settings.users.accessShows": "ٹی وی شوز",
 	"settings.users.accessMusic": "موسیقی",

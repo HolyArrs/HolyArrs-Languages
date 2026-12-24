@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Në Bibliotekë",
 	"home.requestAdding": "Po shtohet tani",
 	"home.requestLooking": "Po kërkohet një publikim",
-	"home.requestMore": "+{n} të tjera"
+	"home.requestMore": "+{n} të tjera",
+	"home.newTitlesTwoWeeks": "tituj të rinj në dy javë",
+	"home.newTitles": "tituj të rinj",
+	"home.workingLow": "në punë",
+	"home.ofTotal": "nga {n}",
+	"home.nFailing": "{n} me dështim",
+	"home.failing": "Me dështim",
+	"home.failingLow": "me dështim",
+	"home.warnings": "Paralajmërime",
+	"home.warnShort": "Kujdes",
+	"home.notices": "Njoftime",
+	"home.moreWaiting": "{n} të tjera në pritje",
+	"home.sizeOnDisk": "{size} në disk",
+	"home.carousel": "karusel",
+	"home.grabbedToday": "{n} të marra sot",
+	"home.importedLow": "të importuara",
+	"home.failedLow": "të dështuara",
+	"home.nIndexer": "{n} indeksues"
 }

@@ -462,5 +462,7 @@
 	"music.linkNFiles": "{n} файл холбох",
 	"music.linkedCount": "холбогдсон",
 	"music.notMatchedCount": "тохироогүй",
-	"music.linkDone": "Болсон"
+	"music.linkDone": "Болсон",
+	"music.genreShown": "харагдаж байна",
+	"music.genreHidden": "нуусан"
 }

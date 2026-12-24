@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "আর্কাইভের শতাংশ হিসেবে আনপ্যাক করা আনুমানিক আকার",
 	"settings.downloaders.spaceFrom": "ডাউনলোড ফোল্ডার",
 	"settings.downloaders.spaceTo": "আনপ্যাক ফোল্ডার",
-	"settings.downloaders.copy": "ইমপোর্টের সময় আনপ্যাক ড্রাইভে একটি অতিরিক্ত কপির জন্য জায়গা রাখুন।"
+	"settings.downloaders.copy": "লাইব্রেরি ড্রাইভে কোনো কপি জানা না থাকলে আনপ্যাক ড্রাইভে একটি অতিরিক্ত কপির জায়গা রাখুন।",
+	"settings.downloaders.builtInHead": "HolyArrs বিল্ট-ইন"
 }

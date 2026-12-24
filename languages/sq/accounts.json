@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Kërko seriale nga lista ime",
 	"accounts.wetrakr.onSite": "Hap WeTrakr",
 	"accounts.wetrakr.reading": "Po lexohet lista WeTrakr",
-	"accounts.sso.callbackHttp": "Hyrja nuk do të funksionojë me një callback http://. Hape HolyArrs në adresën e tij https:// (për shembull pas një reverse proxy), pastaj kopjo përsëri callback-un."
+	"accounts.sso.callbackHttp": "Hyrja nuk do të funksionojë me një callback http://. Hape HolyArrs në adresën e tij https:// (për shembull pas një reverse proxy), pastaj kopjo përsëri callback-un.",
+	"accounts.theme.hub.resetDone": "{name} u kthye te origjinali",
+	"accounts.theme.hub.listFailed": "Lista e temave nuk u lexua dot"
 }

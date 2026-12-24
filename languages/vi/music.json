@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Liên kết {n} tệp",
 	"music.linkedCount": "đã liên kết",
 	"music.notMatchedCount": "không khớp",
-	"music.linkDone": "Xong"
+	"music.linkDone": "Xong",
+	"music.genreShown": "đang hiện",
+	"music.genreHidden": "đang ẩn"
 }

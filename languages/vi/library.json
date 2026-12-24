@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Phần lớn tệp HolyArrs biết trong thư mục này biến mất cùng lúc. Nếu ổ đĩa hoặc thư mục chia sẻ chưa được gắn, hãy gắn trước.",
 	"library.disk.checked": "Tệp đã so sánh: {n}",
 	"library.disk.unread": "Tệp không xem được: {n}",
-	"library.disk.ok": "Mọi thứ HolyArrs biết đều có trên ổ đĩa.",
+	"library.disk.ok": "Không có gì cần sửa ở đây.",
 	"library.disk.gone": "Không có trên ổ đĩa: {n}",
 	"library.disk.back": "Có lại trên ổ đĩa: {n}",
 	"library.disk.titles": "Tựa không có tệp trên ổ đĩa: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Đã đổi thư mục mùa cho {n} tựa",
 	"library.report.seasonFolders.partOne": "Đã đổi thư mục mùa cho {ok}/{total} tựa",
 	"library.report.seasonFolders.partMany": "Đã đổi thư mục mùa cho {ok}/{total} tựa",
-	"library.missingSubs.typeMore": "Đang hiện {n} mục đầu tiên. Nhập để tìm phần còn lại."
+	"library.missingSubs.typeMore": "Đang hiện {n} mục đầu tiên. Nhập để tìm phần còn lại.",
+	"library.disk.still": "Đã đánh dấu thiếu trước đó: {n}",
+	"library.disk.stillLeft": "Vẫn thiếu và không được tìm: {n}. Luôn cập nhật đang tắt cho chúng, hoặc bản sao đang được bảo vệ hay đang bận.",
+	"library.disk.lookAgain": "Tìm lại chúng",
+	"library.disk.confirmLookAgain": "Tìm lại các tệp trong danh sách ({n})? HolyArrs sẽ tải bản sao mới khi tìm thấy. Nếu ổ đĩa hoặc thư mục chia sẻ chưa được gắn, hãy gắn trước.",
+	"library.disk.lookingAgain": "Đang tìm lại: {n}"
 }

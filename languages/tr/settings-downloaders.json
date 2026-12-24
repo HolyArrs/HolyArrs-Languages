@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Arşivin yüzdesi olarak tahmini açılmış boyut",
 	"settings.downloaders.spaceFrom": "İndirme klasörü",
 	"settings.downloaders.spaceTo": "Açma klasörü",
-	"settings.downloaders.copy": "İçe aktarma sırasında açma sürücüsünde fazladan bir kopya için yer bırak."
+	"settings.downloaders.copy": "Kütüphane sürücüsüne gidecek bir kopya bilinmiyorsa açma sürücüsünde fazladan bir kopya için yer bırak.",
+	"settings.downloaders.builtInHead": "HolyArrs Yerleşik"
 }

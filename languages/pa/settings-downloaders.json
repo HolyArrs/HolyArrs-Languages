@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "ਆਰਕਾਈਵ ਦੇ ਪ੍ਰਤੀਸ਼ਤ ਵਜੋਂ ਖੋਲ੍ਹਣ ਤੋਂ ਬਾਅਦ ਦਾ ਅੰਦਾਜ਼ਨ ਆਕਾਰ",
 	"settings.downloaders.spaceFrom": "ਡਾਊਨਲੋਡ ਫੋਲਡਰ",
 	"settings.downloaders.spaceTo": "ਖੋਲ੍ਹਣ ਵਾਲਾ ਫੋਲਡਰ",
-	"settings.downloaders.copy": "ਇੰਪੋਰਟ ਦੌਰਾਨ ਖੋਲ੍ਹਣ ਵਾਲੀ ਡਰਾਈਵ ਉੱਤੇ ਇੱਕ ਵਾਧੂ ਕਾਪੀ ਲਈ ਜਗ੍ਹਾ ਛੱਡੋ।"
+	"settings.downloaders.copy": "ਜਦੋਂ ਲਾਇਬ੍ਰੇਰੀ ਡਰਾਈਵ 'ਤੇ ਕਿਸੇ ਕਾਪੀ ਦਾ ਪਤਾ ਨਾ ਹੋਵੇ, ਤਾਂ ਖੋਲ੍ਹਣ ਵਾਲੀ ਡਰਾਈਵ 'ਤੇ ਇੱਕ ਵਾਧੂ ਕਾਪੀ ਲਈ ਜਗ੍ਹਾ ਛੱਡੋ।",
+	"settings.downloaders.builtInHead": "HolyArrs ਬਿਲਟ-ਇਨ"
 }

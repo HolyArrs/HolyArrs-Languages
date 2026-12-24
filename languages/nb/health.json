@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Sist sjekket {when}",
 	"health.sx.updating": "Oppdaterer",
 	"health.sx.copy": "Kopier",
-	"health.sx.noticeSub": "Viser et varsel når en ny er ute"
+	"health.sx.noticeSub": "Viser et varsel når en ny er ute",
+	"health.ip.notReported": "ikke meldt ennå",
+	"health.ip.sameWord": "den samme",
+	"health.ip.differentWord": "en annen",
+	"health.ip.vpnOn": "Nedlastinger går gjennom en annen adresse enn HolyArrs. VPN-en din ser ut til å være på.",
+	"health.ip.showsOnce": "Vises når nedlasteren når trackere eller peers."
 }

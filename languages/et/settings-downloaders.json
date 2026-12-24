@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Hinnanguline lahtipakitud suurus arhiivi protsendina",
 	"settings.downloaders.spaceFrom": "Allalaadimiste kaust",
 	"settings.downloaders.spaceTo": "Lahtipakkimise kaust",
-	"settings.downloaders.copy": "Jäta importimisel lahtipakkimisketta ruumi lisakoopia jaoks."
+	"settings.downloaders.copy": "Jäta lahtipakkimiskettale ruumi lisakoopia jaoks, kui meediakogu kettale kopeerimist pole teada.",
+	"settings.downloaders.builtInHead": "HolyArrsi sisseehitatud"
 }

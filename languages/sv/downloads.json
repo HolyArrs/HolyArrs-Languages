@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Inloggningen misslyckades",
 	"downloads.hp.signedIn": "Inloggad",
 	"downloads.hp.signedOut": "Utloggad",
-	"downloads.hp.siloPaths": "Kontrollera att Silo kan se den här mappen. Om sökvägarna skiljer sig, kontrollera sökvägsmappningen i Inställningar > Mediaservrar.",
+	"downloads.hp.siloPaths": "Kontrollera att Silo kan se den här mappen. Om sökvägen är en annan där, lägg till ett sökvägspar i Inställningar > Mediaservrar.",
 	"downloads.hp.todayAt": "Idag, {time}",
 	"downloads.hp.when": "När",
 	"downloads.hp.why": "Varför",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs kunde inte pausa eller återuppta den här överföringen. Kontrollera nedladdaren.",
 	"downloads.space.behind": "Väntar på {name}.",
 	"downloads.space.short": "Behöver {size} till.",
-	"downloads.filePoints.language": "Saknar språket som valreglerna vill ha"
+	"downloads.filePoints.language": "Saknar språket som valreglerna vill ha",
+	"downloads.cm.showMore": "Visa fler ({shown} av {total})",
+	"downloads.hl.matchChanged": "Nu matchad mot {to}, tidigare {from}",
+	"downloads.hl.addedYou": "Tillagd i Biblioteket av dig",
+	"downloads.hl.addedAskYou": "Tillagd efter en förfrågan av dig",
+	"downloads.hpage.view": "Historikvy",
+	"downloads.hpage.groups": "Från grupper du följer"
 }

@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "Lülita sisse",
 	"settings.alerts.turnedOn": "{name} on sees",
 	"settings.alerts.emailLead": "Meiliserverid, mille kaudu HolyArrs teavitusi e-postiga saadab.",
-	"settings.alerts.everyPlace": "Iga koha jaoks"
+	"settings.alerts.everyPlace": "Iga koha jaoks",
+	"settings.alerts.secPort": "{name} (port {port})"
 }

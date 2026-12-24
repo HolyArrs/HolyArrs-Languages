@@ -462,5 +462,7 @@
 	"music.linkNFiles": "پیوند {n} فایل",
 	"music.linkedCount": "پیوند خورد",
 	"music.notMatchedCount": "بدون تطبیق",
-	"music.linkDone": "تمام"
+	"music.linkDone": "تمام",
+	"music.genreShown": "نمایان",
+	"music.genreHidden": "پنهان"
 }

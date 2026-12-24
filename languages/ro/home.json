@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "În Bibliotecă",
 	"home.requestAdding": "Se adaugă acum",
 	"home.requestLooking": "Se caută o lansare",
-	"home.requestMore": "+{n} în plus"
+	"home.requestMore": "+{n} în plus",
+	"home.newTitlesTwoWeeks": "titluri noi în două săptămâni",
+	"home.newTitles": "titluri noi",
+	"home.workingLow": "funcționale",
+	"home.ofTotal": "din {n}",
+	"home.nFailing": "{n} cu erori",
+	"home.failing": "Cu erori",
+	"home.failingLow": "cu erori",
+	"home.warnings": "Avertismente",
+	"home.warnShort": "Atenție",
+	"home.notices": "Notificări",
+	"home.moreWaiting": "încă {n} în așteptare",
+	"home.sizeOnDisk": "{size} pe disc",
+	"home.carousel": "carusel",
+	"home.grabbedToday": "{n} preluate azi",
+	"home.importedLow": "importate",
+	"home.failedLow": "eșuate",
+	"home.nIndexer": "{n} indexator"
 }

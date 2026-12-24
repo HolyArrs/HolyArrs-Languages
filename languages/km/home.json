@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "នៅក្នុងបណ្ណាល័យ",
 	"home.requestAdding": "កំពុងបន្ថែមឥឡូវនេះ",
 	"home.requestLooking": "កំពុងរក Release",
-	"home.requestMore": "+{n} ទៀត"
+	"home.requestMore": "+{n} ទៀត",
+	"home.newTitlesTwoWeeks": "ចំណងជើងថ្មីក្នុងពីរសប្ដាហ៍",
+	"home.newTitles": "ចំណងជើងថ្មី",
+	"home.workingLow": "ដំណើរការ",
+	"home.ofTotal": "នៃ {n}",
+	"home.nFailing": "បរាជ័យ {n}",
+	"home.failing": "កំពុងបរាជ័យ",
+	"home.failingLow": "កំពុងបរាជ័យ",
+	"home.warnings": "ការព្រមាន",
+	"home.warnShort": "ព្រមាន",
+	"home.notices": "សេចក្ដីជូនដំណឹង",
+	"home.moreWaiting": "{n} ទៀតកំពុងរង់ចាំ",
+	"home.sizeOnDisk": "{size} លើថាស",
+	"home.carousel": "ជួររំកិល",
+	"home.grabbedToday": "បានជ្រើស {n} ថ្ងៃនេះ",
+	"home.importedLow": "បាននាំចូល",
+	"home.failedLow": "បរាជ័យ",
+	"home.nIndexer": "អ៊ីនដិចស័រ {n}"
 }

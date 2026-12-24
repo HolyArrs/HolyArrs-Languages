@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Pēdējo reizi pārbaudīts {when}",
 	"health.sx.updating": "Atjaunina",
 	"health.sx.copy": "Kopēt",
-	"health.sx.noticeSub": "Parāda paziņojumu, kad ir pieejams"
+	"health.sx.noticeSub": "Parāda paziņojumu, kad ir pieejams",
+	"health.ip.notReported": "vēl nav paziņots",
+	"health.ip.sameWord": "tā pati",
+	"health.ip.differentWord": "cita",
+	"health.ip.vpnOn": "Lejupielādes iet caur citu adresi nekā HolyArrs. Izskatās, ka VPN ir ieslēgts.",
+	"health.ip.showsOnce": "Parādās, kad lejupielādētājs sasniedz trakerus vai vienaudžus."
 }

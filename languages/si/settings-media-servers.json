@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "ගොනු ඉවත් කළ විට පමණි",
 	"settings.mediaServers.pathFrom": "HolyArrs මාර්ගය",
 	"settings.mediaServers.pathTo": "සේවාදායකයේ එම ෆෝල්ඩරයම",
-	"settings.mediaServers.pathHint": "සේවාදායකයට ඔබේ ගොනු වෙනත් මාර්ගයක් යටතේ පෙනේ නම් පමණි",
+	"settings.mediaServers.pathHint": "සේවාදායකයට ඔබේ ගොනු වෙනත් මාර්ගයක් යටතේ පෙනේ නම් පමණි. ෆෝල්ඩර කිහිපයක් ගැළපේ නම්, වඩාත්ම නිශ්චිත එක ජයගනී.",
 	"settings.mediaServers.webUrl": "බ්‍රව්සර් සඳහා ලිපිනය",
 	"settings.mediaServers.webUrlHint": "අය තම දුරකථනයේ හෝ පරිගණකයේ සේවාදායකය විවෘත කරන තැන. එහි ඇති මාතෘකා පිටුවලට විවෘත කිරීමේ බොත්තමක් එක් කරයි. HolyArrs ට පමණක් ළඟා විය හැකි නම් මිස (http://jellyfin:8096 වැනි), ඉහත ලිපිනය භාවිත කිරීමට හිස්ව තබන්න.",
 	"settings.mediaServers.local": "දේශීය ජාලයට ළඟා වන්න",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "ධාවන {total} න් {done} ක් කියවා ඇත",
 	"settings.mediaServers.playback.tautulli.done": "ආයාතය අවසන්. එක් කළ ධාවන: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "නවත්වන්න",
-	"settings.mediaServers.playback.tautulli.stopped": "ආයාතය නැවැත්විණි. එක් කළ ධාවන: {added}. දිගටම කරගෙන යාමට නැවත ධාවනය කරන්න."
+	"settings.mediaServers.playback.tautulli.stopped": "ආයාතය නැවැත්විණි. එක් කළ ධාවන: {added}. දිගටම කරගෙන යාමට නැවත ධාවනය කරන්න.",
+	"settings.mediaServers.pathPair": "මාර්ග යුගලය {n}",
+	"settings.mediaServers.removePath": "මාර්ග යුගලය {n} ඉවත් කරන්න"
 }

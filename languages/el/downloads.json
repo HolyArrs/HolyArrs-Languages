@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Η σύνδεση απέτυχε",
 	"downloads.hp.signedIn": "Συνδέθηκε",
 	"downloads.hp.signedOut": "Αποσυνδέθηκε",
-	"downloads.hp.siloPaths": "Ελέγξτε ότι το Silo βλέπει αυτόν τον φάκελο. Αν οι διαδρομές διαφέρουν, ελέγξτε την αντιστοίχιση διαδρομών στις Ρυθμίσεις > Διακομιστές πολυμέσων.",
+	"downloads.hp.siloPaths": "Ελέγξτε ότι το Silo βλέπει αυτόν τον φάκελο. Αν η διαδρομή εκεί διαφέρει, προσθέστε ένα ζεύγος διαδρομών στις Ρυθμίσεις > Διακομιστές πολυμέσων.",
 	"downloads.hp.todayAt": "Σήμερα, {time}",
 	"downloads.hp.when": "Πότε",
 	"downloads.hp.why": "Γιατί",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "Το HolyArrs δεν μπόρεσε να θέσει σε παύση ή να συνεχίσει αυτή τη μεταφορά. Ελέγξτε το πρόγραμμα λήψης.",
 	"downloads.space.behind": "Αναμονή για {name}.",
 	"downloads.space.short": "Χρειάζονται ακόμη {size}.",
-	"downloads.filePoints.language": "Δεν έχει τη γλώσσα που ζητούν οι κανόνες επιλογής"
+	"downloads.filePoints.language": "Δεν έχει τη γλώσσα που ζητούν οι κανόνες επιλογής",
+	"downloads.cm.showMore": "Περισσότερα ({shown} από {total})",
+	"downloads.hl.matchChanged": "Τώρα αντιστοιχισμένο με {to}, πριν ήταν {from}",
+	"downloads.hl.addedYou": "Προστέθηκε στη Βιβλιοθήκη από εσάς",
+	"downloads.hl.addedAskYou": "Προστέθηκε μετά από αίτημά σας",
+	"downloads.hpage.view": "Προβολή ιστορικού",
+	"downloads.hpage.groups": "Από ομάδες που ακολουθείτε"
 }

@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Selayibhrari",
 	"home.requestAdding": "Kuyengezwa manje",
 	"home.requestLooking": "Kufunwa okukhishiwe",
-	"home.requestMore": "+{n} ngaphezulu"
+	"home.requestMore": "+{n} ngaphezulu",
+	"home.newTitlesTwoWeeks": "izihloko ezintsha emavikini amabili",
+	"home.newTitles": "izihloko ezintsha",
+	"home.workingLow": "iyasebenza",
+	"home.ofTotal": "ku-{n}",
+	"home.nFailing": "{n} ziyehluleka",
+	"home.failing": "Okwehlulekayo",
+	"home.failingLow": "iyehluleka",
+	"home.warnings": "Izexwayiso",
+	"home.warnShort": "Xwayisa",
+	"home.notices": "Izaziso",
+	"home.moreWaiting": "okunye okungu-{n} kulindile",
+	"home.sizeOnDisk": "{size} kudiski",
+	"home.carousel": "i-carousel",
+	"home.grabbedToday": "{n} kuthathiwe namuhla",
+	"home.importedLow": "kungenisiwe",
+	"home.failedLow": "kuhlulekile",
+	"home.nIndexer": "ama-indexer angu-{n}"
 }

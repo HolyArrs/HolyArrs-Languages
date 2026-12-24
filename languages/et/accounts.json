@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Soovi sarju minu vaatamisnimekirjast",
 	"accounts.wetrakr.onSite": "Ava WeTrakr",
 	"accounts.wetrakr.reading": "WeTrakri vaatamisnimekirja lugemine",
-	"accounts.sso.callbackHttp": "Sisselogimine ei tööta http:// tagasikutsumise aadressiga. Ava HolyArrs selle https:// aadressil (näiteks reverse proxy taga) ja kopeeri tagasikutsumise aadress uuesti."
+	"accounts.sso.callbackHttp": "Sisselogimine ei tööta http:// tagasikutsumise aadressiga. Ava HolyArrs selle https:// aadressil (näiteks reverse proxy taga) ja kopeeri tagasikutsumise aadress uuesti.",
+	"accounts.theme.hub.resetDone": "{name} on taas algkujul",
+	"accounts.theme.hub.listFailed": "Teemade loendit ei saanud lugeda"
 }

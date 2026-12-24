@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "HolyArrs 記錄的此資料夾中大部分檔案同時不見了。如果有磁碟機或共用未掛載，請先掛載。",
 	"library.disk.checked": "已比對檔案：{n}",
 	"library.disk.unread": "無法查看的檔案：{n}",
-	"library.disk.ok": "HolyArrs 記錄的所有內容都在磁碟上。",
+	"library.disk.ok": "這裡沒有需要處理的問題。",
 	"library.disk.gone": "不在磁碟上：{n}",
 	"library.disk.back": "重新出現在磁碟上：{n}",
 	"library.disk.titles": "磁碟上沒有檔案的作品：{n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "已為 {n} 部作品變更季資料夾",
 	"library.report.seasonFolders.partOne": "已為 {total} 部中的 {ok} 部作品變更季資料夾",
 	"library.report.seasonFolders.partMany": "已為 {total} 部中的 {ok} 部作品變更季資料夾",
-	"library.missingSubs.typeMore": "僅顯示前 {n} 個。輸入文字可尋找其餘項目。"
+	"library.missingSubs.typeMore": "僅顯示前 {n} 個。輸入文字可尋找其餘項目。",
+	"library.disk.still": "先前標記為缺少：{n}",
+	"library.disk.stillLeft": "仍缺少且沒有在尋找：{n}。它們已關閉持續追蹤，或複本受保護、忙碌中。",
+	"library.disk.lookAgain": "重新尋找",
+	"library.disk.confirmLookAgain": "要重新尋找列出的檔案嗎（{n}）？HolyArrs 找到後會下載新的複本。如果有磁碟機或共用未掛載，請先掛載。",
+	"library.disk.lookingAgain": "正在重新尋找：{n}"
 }

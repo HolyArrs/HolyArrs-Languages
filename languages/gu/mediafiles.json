@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "ટ્રેલર ફાઇલ પહેલેથી ત્યાં છે",
 	"mediafiles.trailer.none": "આ ટાઇટલ માટે કોઈ ટ્રેલર મળ્યું નહીં",
 	"mediafiles.trailer.failed": "ડાઉનલોડ થઈ શક્યું નહીં. પછીથી ફરી પ્રયાસ કરો.",
-	"mediafiles.trailer.couldNot": "ડાઉનલોડ શરૂ થઈ શક્યું નહીં"
+	"mediafiles.trailer.couldNot": "ડાઉનલોડ શરૂ થઈ શક્યું નહીં",
+	"mediafiles.match.title": "મેળ બદલો",
+	"mediafiles.match.search": "સાચા શીર્ષકનું નામ કે id",
+	"mediafiles.match.note.movie": "સાચી ફિલ્મ પસંદ કરો. તમારી ફાઇલો, નકલો અને પસંદગીઓ રહે છે, અને કોઈ ફાઇલ ખસતી નથી.",
+	"mediafiles.match.note.show": "સાચો શો પસંદ કરો. તમારી પસંદગીઓ રહે છે, કોઈ ફાઇલ ખસતી નથી, અને દરેક ફાઇલ એ જ સીઝન અને એપિસોડ નંબર પર જાય છે.",
+	"mediafiles.match.note.artist": "સાચો કલાકાર પસંદ કરો. તમારી પસંદગીઓ રહે છે, કોઈ ફાઇલ ખસતી નથી, અને ફાઇલો નવા કલાકારનાં આલ્બમમાં મુકાય છે.",
+	"mediafiles.match.now": "હાલનો મેળ",
+	"mediafiles.match.useName": "{name} વાપરો",
+	"mediafiles.match.failed": "મેળ બદલી શકાયો નહીં",
+	"mediafiles.match.done": "હવે {name} સાથે મેળવ્યું છે",
+	"mediafiles.match.doneBody.movie": "ફાઇલોનું નામ બદલો વાપરવાથી તેની ફાઇલોને નવું નામ મળે છે",
+	"mediafiles.match.doneBody.show": "જે ફાઇલોનો મેળ ખાતો એપિસોડ નથી તે લાઇબ્રેરી ટૅબમાં દેખાય છે",
+	"mediafiles.match.doneBody.artist": "તેની ફાઇલો નવાં આલ્બમમાં મુકાઈ રહી છે"
 }

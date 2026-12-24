@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "ఆర్కైవ్ శాతంగా అంచనా వేసిన అన్‌ప్యాక్ పరిమాణం",
 	"settings.downloaders.spaceFrom": "డౌన్‌లోడ్ ఫోల్డర్",
 	"settings.downloaders.spaceTo": "అన్‌ప్యాక్ ఫోల్డర్",
-	"settings.downloaders.copy": "ఇంపోర్ట్ సమయంలో అన్‌ప్యాక్ డ్రైవ్‌లో అదనపు కాపీకి స్థలం వదులు."
+	"settings.downloaders.copy": "లైబ్రరీ డ్రైవ్‌లో ఏ కాపీ ఉన్నట్టు తెలియనప్పుడు, అన్‌ప్యాక్ డ్రైవ్‌లో అదనపు కాపీకి స్థలం వదులు.",
+	"settings.downloaders.builtInHead": "HolyArrs అంతర్నిర్మితం"
 }

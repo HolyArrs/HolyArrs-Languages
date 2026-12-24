@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Disemak terakhir {when}",
 	"health.sx.updating": "Mengemas kini",
 	"health.sx.copy": "Salin",
-	"health.sx.noticeSub": "Tunjukkan notis apabila ada yang keluar"
+	"health.sx.noticeSub": "Tunjukkan notis apabila ada yang keluar",
+	"health.ip.notReported": "belum dilaporkan",
+	"health.ip.sameWord": "sama",
+	"health.ip.differentWord": "berbeza",
+	"health.ip.vpnOn": "Muat turun melalui alamat yang berbeza daripada HolyArrs. VPN anda nampaknya hidup.",
+	"health.ip.showsOnce": "Muncul setelah Pemuat turun mencapai penjejak atau rakan."
 }

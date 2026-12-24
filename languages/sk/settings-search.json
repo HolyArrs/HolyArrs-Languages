@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Skladby, ktoré môže Vydaniu albumu chýbať",
 	"settings.search.toleranceHint": "0 vyžaduje každú skladbu; -1 kontrolu preskočí",
 	"settings.search.nameShowsAudio": "Preskakovať vydania, ktoré neuvádzajú jazyk zvuku",
-	"settings.search.nameShowsAudioHint": "Ak verzia alebo jej Pravidlá kvality vyžadujú jazyk zvuku, vydania označené iba MULTI alebo DUAL alebo bez jazyka sa pred sťahovaním preskočia. Pravidlá, ktorým stačí pôvodný jazyk, ich berú ďalej. Vypnuté: názvy s jazykom idú stále prvé a jazyk určí súbor pri importe."
+	"settings.search.nameShowsAudioHint": "Ak verzia alebo jej Pravidlá kvality vyžadujú jazyk zvuku, vydania označené iba MULTI alebo DUAL alebo bez jazyka sa pred sťahovaním preskočia. Pravidlá, ktorým stačí pôvodný jazyk, ich berú ďalej. Vypnuté: názvy s jazykom idú stále prvé a jazyk určí súbor pri importe.",
+	"settings.search.groups": "Sledované skupiny vydaní",
+	"settings.search.groupsHint": "Sledujte skupinu vydaní podľa názvu. Jej nové vydania sa zobrazia v Histórii pod {tab}."
 }

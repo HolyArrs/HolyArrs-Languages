@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Nasa Library",
 	"home.requestAdding": "Idinadagdag na ngayon",
 	"home.requestLooking": "Naghahanap ng release",
-	"home.requestMore": "+{n} pa"
+	"home.requestMore": "+{n} pa",
+	"home.newTitlesTwoWeeks": "bagong pamagat sa loob ng dalawang linggo",
+	"home.newTitles": "bagong pamagat",
+	"home.workingLow": "gumagana",
+	"home.ofTotal": "sa {n}",
+	"home.nFailing": "{n} pumapalya",
+	"home.failing": "Pumapalya",
+	"home.failingLow": "pumapalya",
+	"home.warnings": "Mga babala",
+	"home.warnShort": "Babala",
+	"home.notices": "Mga abiso",
+	"home.moreWaiting": "{n} pa ang naghihintay",
+	"home.sizeOnDisk": "{size} sa disk",
+	"home.carousel": "carousel",
+	"home.grabbedToday": "{n} kinuha ngayong araw",
+	"home.importedLow": "na-import",
+	"home.failedLow": "pumalya",
+	"home.nIndexer": "{n} indexer"
 }

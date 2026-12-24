@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Заявявай сериали от списъка ми за гледане",
 	"accounts.wetrakr.onSite": "Отвори WeTrakr",
 	"accounts.wetrakr.reading": "Четене на списъка за гледане в WeTrakr",
-	"accounts.sso.callbackHttp": "Входът няма да работи с http:// callback адрес. Отворете HolyArrs на неговия https:// адрес (например зад обратен прокси), после копирайте callback адреса отново."
+	"accounts.sso.callbackHttp": "Входът няма да работи с http:// callback адрес. Отворете HolyArrs на неговия https:// адрес (например зад обратен прокси), после копирайте callback адреса отново.",
+	"accounts.theme.hub.resetDone": "{name} отново е в оригиналния си вид",
+	"accounts.theme.hub.listFailed": "Списъкът с теми не можа да се прочете"
 }

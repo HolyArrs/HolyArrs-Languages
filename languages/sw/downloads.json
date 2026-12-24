@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Kuingia kumeshindwa",
 	"downloads.hp.signedIn": "Ameingia",
 	"downloads.hp.signedOut": "Ametoka",
-	"downloads.hp.siloPaths": "Hakikisha Silo inaweza kuona folda hii. Ikiwa njia zinatofautiana, kagua ulinganishaji wa njia katika Mipangilio > Seva za midia.",
+	"downloads.hp.siloPaths": "Hakikisha Silo inaweza kuona folda hii. Ikiwa njia yake ni tofauti huko, ongeza jozi ya njia katika Mipangilio > Seva za media.",
 	"downloads.hp.todayAt": "Leo, {time}",
 	"downloads.hp.when": "Lini",
 	"downloads.hp.why": "Kwa nini",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs haikuweza kusitisha au kuendeleza uhamishaji huu. Kagua kipakuzi.",
 	"downloads.space.behind": "Inasubiri {name}.",
 	"downloads.space.short": "Inahitaji {size} zaidi.",
-	"downloads.filePoints.language": "Haina lugha inayotakiwa na sheria za Kuchagua"
+	"downloads.filePoints.language": "Haina lugha inayotakiwa na sheria za Kuchagua",
+	"downloads.cm.showMore": "Onyesha zaidi ({shown} kati ya {total})",
+	"downloads.hl.matchChanged": "Sasa imelinganishwa na {to}, ilikuwa {from}",
+	"downloads.hl.addedYou": "Umeiongeza kwenye Maktaba",
+	"downloads.hl.addedAskYou": "Imeongezwa baada ya ombi lako",
+	"downloads.hpage.view": "Mwonekano wa historia",
+	"downloads.hpage.groups": "Kutoka kwa vikundi unavyofuatilia"
 }

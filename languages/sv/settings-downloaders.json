@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Uppskattad uppackad storlek som procent av arkivet",
 	"settings.downloaders.spaceFrom": "Nedladdningsmapp",
 	"settings.downloaders.spaceTo": "Uppackningsmapp",
-	"settings.downloaders.copy": "Lämna plats för en extra kopia på uppackningsenheten under import."
+	"settings.downloaders.copy": "Lämna plats för en extra kopia på uppackningsenheten när ingen kopiering till biblioteksenheten är känd.",
+	"settings.downloaders.builtInHead": "HolyArrs inbyggd"
 }

@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "サインインに失敗",
 	"downloads.hp.signedIn": "サインイン",
 	"downloads.hp.signedOut": "サインアウト",
-	"downloads.hp.siloPaths": "Silo からこのフォルダーが見えることを確認してください。パスが異なる場合は、設定 > メディアサーバーのパスの対応を確認してください。",
+	"downloads.hp.siloPaths": "Silo からこのフォルダーが見えることを確認してください。サーバー側でパスが異なる場合は、設定 > メディアサーバーでパスの組を追加してください。",
 	"downloads.hp.todayAt": "今日 {time}",
 	"downloads.hp.when": "日時",
 	"downloads.hp.why": "理由",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrsはこの転送を一時停止または再開できませんでした。ダウンローダーを確認してください。",
 	"downloads.space.behind": "{name}を待機中。",
 	"downloads.space.short": "あと{size}必要です。",
-	"downloads.filePoints.language": "選定ルールの希望言語ではありません"
+	"downloads.filePoints.language": "選定ルールの希望言語ではありません",
+	"downloads.cm.showMore": "さらに表示 ({shown}/{total})",
+	"downloads.hl.matchChanged": "{to} に対応付けました(以前は {from})",
+	"downloads.hl.addedYou": "あなたがライブラリに追加しました",
+	"downloads.hl.addedAskYou": "あなたのリクエストで追加されました",
+	"downloads.hpage.view": "履歴の表示",
+	"downloads.hpage.groups": "フォロー中のグループから"
 }

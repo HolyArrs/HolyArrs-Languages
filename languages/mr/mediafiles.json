@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "ट्रेलर फाइल आधीच तिथे आहे",
 	"mediafiles.trailer.none": "या शीर्षकासाठी ट्रेलर सापडला नाही",
 	"mediafiles.trailer.failed": "डाउनलोड करता आले नाही. नंतर पुन्हा प्रयत्न करा.",
-	"mediafiles.trailer.couldNot": "डाउनलोड सुरू करता आले नाही"
+	"mediafiles.trailer.couldNot": "डाउनलोड सुरू करता आले नाही",
+	"mediafiles.match.title": "जुळणी बदला",
+	"mediafiles.match.search": "योग्य शीर्षकाचे नाव किंवा id",
+	"mediafiles.match.note.movie": "योग्य चित्रपट निवडा. तुमच्या फाइल्स, प्रती आणि निवडी तशाच राहतात, आणि कोणतीही फाइल हलत नाही.",
+	"mediafiles.match.note.show": "योग्य मालिका निवडा. तुमच्या निवडी तशाच राहतात, कोणतीही फाइल हलत नाही, आणि प्रत्येक फाइल त्याच सीझन आणि भाग क्रमांकावर जाते.",
+	"mediafiles.match.note.artist": "योग्य कलाकार निवडा. तुमच्या निवडी तशाच राहतात, कोणतीही फाइल हलत नाही, आणि फाइल्स नवीन कलाकाराच्या अल्बममध्ये ठेवल्या जातात.",
+	"mediafiles.match.now": "सध्याची जुळणी",
+	"mediafiles.match.useName": "{name} वापरा",
+	"mediafiles.match.failed": "जुळणी बदलता आली नाही",
+	"mediafiles.match.done": "आता {name} शी जुळवले आहे",
+	"mediafiles.match.doneBody.movie": "फाइलची नावे बदला वापरल्यास त्याच्या फाइल्सना नवीन नाव मिळते",
+	"mediafiles.match.doneBody.show": "जुळणारा भाग नसलेल्या फाइल्स लायब्ररी टॅबमध्ये दिसतात",
+	"mediafiles.match.doneBody.artist": "त्याच्या फाइल्स नवीन अल्बममध्ये ठेवल्या जात आहेत"
 }

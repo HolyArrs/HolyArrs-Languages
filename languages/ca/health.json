@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Darrera comprovació {when}",
 	"health.sx.updating": "Actualitzant",
 	"health.sx.copy": "Copia",
-	"health.sx.noticeSub": "Mostra un avís quan n'hi ha una de disponible"
+	"health.sx.noticeSub": "Mostra un avís quan n'hi ha una de disponible",
+	"health.ip.notReported": "encara sense dades",
+	"health.ip.sameWord": "la mateixa",
+	"health.ip.differentWord": "diferent",
+	"health.ip.vpnOn": "Les baixades surten per una adreça diferent de la d'HolyArrs. La teva VPN sembla activa.",
+	"health.ip.showsOnce": "Es mostra quan el gestor de baixades arriba a trackers o peers."
 }

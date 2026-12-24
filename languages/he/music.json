@@ -462,5 +462,7 @@
 	"music.linkNFiles": "קשר {n} קבצים",
 	"music.linkedCount": "קושרו",
 	"music.notMatchedCount": "לא הותאמו",
-	"music.linkDone": "סיום"
+	"music.linkDone": "סיום",
+	"music.genreShown": "מוצג",
+	"music.genreHidden": "מוסתר"
 }

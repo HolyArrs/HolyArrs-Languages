@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "الحصول دائمًا على النسختين",
 	"settings.users.bothCopiesHint": "كل طلب يضيف النسخة العادية ونسخة 4K، دون أن يختار صاحبه.",
 	"settings.users.libraryAccess": "الوصول إلى المكتبة",
-	"settings.users.libraryAccessHint": "عند إيقافه لا يراه هذا الشخص أبدًا.",
+	"settings.users.libraryAccessHint": "عند إيقافه لا يراه هذا الشخص أبدًا، ولا حتى في الاستكشاف، ولا يمكنه طلبه.",
 	"settings.users.accessMovies": "الأفلام",
 	"settings.users.accessShows": "المسلسلات",
 	"settings.users.accessMusic": "الموسيقى",

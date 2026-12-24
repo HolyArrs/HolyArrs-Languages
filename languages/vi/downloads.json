@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Đăng nhập thất bại",
 	"downloads.hp.signedIn": "Đã đăng nhập",
 	"downloads.hp.signedOut": "Đã đăng xuất",
-	"downloads.hp.siloPaths": "Kiểm tra xem Silo có thấy thư mục này không. Nếu đường dẫn khác nhau, hãy kiểm tra ánh xạ đường dẫn trong Cài đặt > Máy chủ media.",
+	"downloads.hp.siloPaths": "Kiểm tra xem Silo có thấy thư mục này không. Nếu đường dẫn ở đó khác, hãy thêm một cặp đường dẫn trong Cài đặt > Máy chủ media.",
 	"downloads.hp.todayAt": "Hôm nay, {time}",
 	"downloads.hp.when": "Khi nào",
 	"downloads.hp.why": "Vì sao",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs không thể tạm dừng hoặc tiếp tục lượt truyền này. Hãy kiểm tra Trình tải.",
 	"downloads.space.behind": "Đang chờ {name}.",
 	"downloads.space.short": "Cần thêm {size}.",
-	"downloads.filePoints.language": "Thiếu ngôn ngữ mà Quy tắc chọn muốn"
+	"downloads.filePoints.language": "Thiếu ngôn ngữ mà Quy tắc chọn muốn",
+	"downloads.cm.showMore": "Hiện thêm ({shown} trên {total})",
+	"downloads.hl.matchChanged": "Nay khớp với {to}, trước đó là {from}",
+	"downloads.hl.addedYou": "Bạn đã thêm vào Thư viện",
+	"downloads.hl.addedAskYou": "Được thêm theo yêu cầu của bạn",
+	"downloads.hpage.view": "Kiểu xem lịch sử",
+	"downloads.hpage.groups": "Từ các nhóm bạn theo dõi"
 }

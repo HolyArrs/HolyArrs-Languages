@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Já existe um ficheiro de trailer",
 	"mediafiles.trailer.none": "Nenhum trailer encontrado para este título",
 	"mediafiles.trailer.failed": "Não foi possível transferi-lo. Tente mais tarde.",
-	"mediafiles.trailer.couldNot": "Não foi possível iniciar a transferência"
+	"mediafiles.trailer.couldNot": "Não foi possível iniciar a transferência",
+	"mediafiles.match.title": "Mudar correspondência",
+	"mediafiles.match.search": "Nome ou ID do título certo",
+	"mediafiles.match.note.movie": "Escolha o filme certo. Os seus ficheiros, cópias e escolhas mantêm-se, e nenhum ficheiro é movido.",
+	"mediafiles.match.note.show": "Escolha a série certa. As suas escolhas mantêm-se, nenhum ficheiro é movido e cada ficheiro vai para o mesmo número de temporada e episódio.",
+	"mediafiles.match.note.artist": "Escolha o artista certo. As suas escolhas mantêm-se, nenhum ficheiro é movido e os ficheiros são colocados nos álbuns do novo artista.",
+	"mediafiles.match.now": "Correspondência atual",
+	"mediafiles.match.useName": "Usar {name}",
+	"mediafiles.match.failed": "Não foi possível mudar a correspondência",
+	"mediafiles.match.done": "Agora corresponde a {name}",
+	"mediafiles.match.doneBody.movie": "Renomear ficheiros dá o novo nome aos ficheiros",
+	"mediafiles.match.doneBody.show": "Os ficheiros sem episódio correspondente aparecem no separador Biblioteca",
+	"mediafiles.match.doneBody.artist": "Os ficheiros estão a ser colocados nos novos álbuns"
 }

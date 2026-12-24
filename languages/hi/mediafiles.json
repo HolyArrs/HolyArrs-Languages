@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "एक ट्रेलर फ़ाइल पहले से मौजूद है",
 	"mediafiles.trailer.none": "इस टाइटल का कोई ट्रेलर नहीं मिला",
 	"mediafiles.trailer.failed": "डाउनलोड नहीं हो सका। बाद में फिर कोशिश करें।",
-	"mediafiles.trailer.couldNot": "डाउनलोड शुरू नहीं हो सका"
+	"mediafiles.trailer.couldNot": "डाउनलोड शुरू नहीं हो सका",
+	"mediafiles.match.title": "मैच बदलें",
+	"mediafiles.match.search": "सही वाले का नाम या id",
+	"mediafiles.match.note.movie": "सही फ़िल्म चुनें। आपकी फ़ाइलें, कॉपी और पसंद वैसी ही रहती हैं, और कोई फ़ाइल नहीं हिलती।",
+	"mediafiles.match.note.show": "सही शो चुनें। आपकी पसंद वैसी ही रहती है, कोई फ़ाइल नहीं हिलती, और हर फ़ाइल उसी सीज़न और एपिसोड नंबर पर जाती है।",
+	"mediafiles.match.note.artist": "सही कलाकार चुनें। आपकी पसंद वैसी ही रहती है, कोई फ़ाइल नहीं हिलती, और फ़ाइलें नए कलाकार के एल्बम में रखी जाती हैं।",
+	"mediafiles.match.now": "अभी का मैच",
+	"mediafiles.match.useName": "{name} चुनें",
+	"mediafiles.match.failed": "मैच बदला नहीं जा सका",
+	"mediafiles.match.done": "अब {name} से मिलाया गया है",
+	"mediafiles.match.doneBody.movie": "फ़ाइलों के नाम बदलें से इसकी फ़ाइलों को नया नाम मिलता है",
+	"mediafiles.match.doneBody.show": "जिन फ़ाइलों का कोई एपिसोड नहीं मिला, वे लाइब्रेरी टैब में दिखती हैं",
+	"mediafiles.match.doneBody.artist": "इसकी फ़ाइलें नए एल्बम में रखी जा रही हैं"
 }

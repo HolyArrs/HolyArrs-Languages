@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "Només quan s'han eliminat fitxers",
 	"settings.mediaServers.pathFrom": "Ruta a HolyArrs",
 	"settings.mediaServers.pathTo": "La mateixa carpeta al servidor",
-	"settings.mediaServers.pathHint": "Només si el servidor veu els teus fitxers sota una altra ruta",
+	"settings.mediaServers.pathHint": "Només si el servidor veu els teus fitxers sota una altra ruta. Si coincideixen diverses carpetes, guanya la més específica.",
 	"settings.mediaServers.webUrl": "Adreça per als navegadors",
 	"settings.mediaServers.webUrlHint": "On la gent obre el servidor al mòbil o a l’ordinador. Afegeix un botó Obre a les pàgines dels títols que té. Deixa-ho buit per fer servir l’adreça de dalt, tret que només HolyArrs hi arribi (com http://jellyfin:8096).",
 	"settings.mediaServers.local": "Accedeix a la xarxa local",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "{done} de {total} reproduccions llegides",
 	"settings.mediaServers.playback.tautulli.done": "Importació acabada. Reproduccions afegides: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "Atura",
-	"settings.mediaServers.playback.tautulli.stopped": "Importació aturada. Reproduccions afegides: {added}. Torna-la a executar per continuar."
+	"settings.mediaServers.playback.tautulli.stopped": "Importació aturada. Reproduccions afegides: {added}. Torna-la a executar per continuar.",
+	"settings.mediaServers.pathPair": "Parell de rutes {n}",
+	"settings.mediaServers.removePath": "Treu el parell de rutes {n}"
 }

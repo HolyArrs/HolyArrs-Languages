@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Gwiriwyd ddiwethaf {when}",
 	"health.sx.updating": "Yn diweddaru",
 	"health.sx.copy": "Copïo",
-	"health.sx.noticeSub": "Yn dangos hysbysiad pan fydd un ar gael"
+	"health.sx.noticeSub": "Yn dangos hysbysiad pan fydd un ar gael",
+	"health.ip.notReported": "heb ei adrodd eto",
+	"health.ip.sameWord": "yr un un",
+	"health.ip.differentWord": "gwahanol",
+	"health.ip.vpnOn": "Mae lawrlwythiadau'n mynd trwy gyfeiriad gwahanol i HolyArrs. Mae'ch VPN i weld ymlaen.",
+	"health.ip.showsOnce": "Yn ymddangos unwaith y bydd y Lawrlwythwr yn cyrraedd tracwyr neu peers."
 }

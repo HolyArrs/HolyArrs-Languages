@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "ตรวจล่าสุดเมื่อ {when}",
 	"health.sx.updating": "กำลังอัปเดต",
 	"health.sx.copy": "คัดลอก",
-	"health.sx.noticeSub": "แสดงประกาศเมื่อมีเวอร์ชันใหม่"
+	"health.sx.noticeSub": "แสดงประกาศเมื่อมีเวอร์ชันใหม่",
+	"health.ip.notReported": "ยังไม่ได้รายงาน",
+	"health.ip.sameWord": "เหมือนกัน",
+	"health.ip.differentWord": "ต่างกัน",
+	"health.ip.vpnOn": "การดาวน์โหลดออกผ่านที่อยู่คนละที่กับ HolyArrs ดูเหมือน VPN ของคุณเปิดอยู่",
+	"health.ip.showsOnce": "จะแสดงเมื่อตัวดาวน์โหลดติดต่อแทร็กเกอร์หรือเพียร์ได้"
 }

@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "මගේ නැරඹුම් ලැයිස්තුවෙන් TV වැඩසටහන් ඉල්ලන්න",
 	"accounts.wetrakr.onSite": "WeTrakr විවෘත කරන්න",
 	"accounts.wetrakr.reading": "WeTrakr නැරඹුම් ලැයිස්තුව කියවමින්",
-	"accounts.sso.callbackHttp": "http:// callback සමඟ පිවිසීම ක්‍රියා නොකරයි. HolyArrs එහි https:// ලිපිනයෙන් (උදාහරණයක් ලෙස reverse proxy පිටුපස) විවෘත කර, callback නැවත පිටපත් කරන්න."
+	"accounts.sso.callbackHttp": "http:// callback සමඟ පිවිසීම ක්‍රියා නොකරයි. HolyArrs එහි https:// ලිපිනයෙන් (උදාහරණයක් ලෙස reverse proxy පිටුපස) විවෘත කර, callback නැවත පිටපත් කරන්න.",
+	"accounts.theme.hub.resetDone": "{name} නැවත මුල් ස්වරූපයට පැමිණියා",
+	"accounts.theme.hub.listFailed": "තේමා ලැයිස්තුව කියවිය නොහැකි විය"
 }

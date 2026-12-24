@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Zuletzt geprüft {when}",
 	"health.sx.updating": "Wird aktualisiert",
 	"health.sx.copy": "Kopieren",
-	"health.sx.noticeSub": "Zeigt einen Hinweis, wenn eines da ist"
+	"health.sx.noticeSub": "Zeigt einen Hinweis, wenn eines da ist",
+	"health.ip.notReported": "noch nicht gemeldet",
+	"health.ip.sameWord": "gleich",
+	"health.ip.differentWord": "verschieden",
+	"health.ip.vpnOn": "Downloads laufen über eine andere Adresse als HolyArrs. Dein VPN scheint an zu sein.",
+	"health.ip.showsOnce": "Erscheint, sobald der Downloader Tracker oder Peers erreicht."
 }

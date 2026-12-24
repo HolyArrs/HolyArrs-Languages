@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Әрқашан екі көшірмені де алу",
 	"settings.users.bothCopiesHint": "Әр сұраныс таңдаусыз стандартты және 4K көшірмені қосады.",
 	"settings.users.libraryAccess": "Кітапханаға қолжетімділік",
-	"settings.users.libraryAccessHint": "Өшірулі болса, бұл адам оны ешқашан көрмейді.",
+	"settings.users.libraryAccessHint": "Өшірілсе, бұл адам оны ешқашан, тіпті Шолу бөлімінде де көрмейді және сұрай алмайды.",
 	"settings.users.accessMovies": "Фильмдер",
 	"settings.users.accessShows": "Сериалдар",
 	"settings.users.accessMusic": "Музыка",

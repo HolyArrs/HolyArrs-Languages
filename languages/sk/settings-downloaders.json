@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Odhadovaná veľkosť po rozbalení v percentách archívu",
 	"settings.downloaders.spaceFrom": "Priečinok na sťahovanie",
 	"settings.downloaders.spaceTo": "Priečinok na rozbalenie",
-	"settings.downloaders.copy": "Pri importe nechať miesto na ďalšiu kópiu na disku na rozbalenie."
+	"settings.downloaders.copy": "Ponechať miesto na ďalšiu kópiu na disku na rozbaľovanie, keď nie je známa žiadna kópia na disk Knižnice.",
+	"settings.downloaders.builtInHead": "Vstavaný HolyArrs"
 }

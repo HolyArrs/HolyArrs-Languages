@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "V Knjižnici",
 	"home.requestAdding": "Dodajanje",
 	"home.requestLooking": "Iskanje izdaje",
-	"home.requestMore": "+{n} več"
+	"home.requestMore": "+{n} več",
+	"home.newTitlesTwoWeeks": "novih naslovov v dveh tednih",
+	"home.newTitles": "novih naslovov",
+	"home.workingLow": "deluje",
+	"home.ofTotal": "od {n}",
+	"home.nFailing": "Z napakami: {n}",
+	"home.failing": "Z napakami",
+	"home.failingLow": "z napakami",
+	"home.warnings": "Opozorila",
+	"home.warnShort": "Opoz.",
+	"home.notices": "Obvestila",
+	"home.moreWaiting": "Čaka še: {n}",
+	"home.sizeOnDisk": "{size} na disku",
+	"home.carousel": "vrtiljak",
+	"home.grabbedToday": "Danes zajeto: {n}",
+	"home.importedLow": "uvoženo",
+	"home.failedLow": "neuspelo",
+	"home.nIndexer": "{n} indekser"
 }

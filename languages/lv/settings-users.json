@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Vienmēr saņemt abas kopijas",
 	"settings.users.bothCopiesHint": "Katrs pieprasījums pievieno standarta un 4K kopiju, viņiem neizvēloties.",
 	"settings.users.libraryAccess": "Piekļuve bibliotēkai",
-	"settings.users.libraryAccessHint": "Izslēgtu šī persona to nekad neredz.",
+	"settings.users.libraryAccessHint": "Izslēgtu šī persona to nekad neredz, pat ne Izpētīt, un nevar to pieprasīt.",
 	"settings.users.accessMovies": "Filmas",
 	"settings.users.accessShows": "Seriāli",
 	"settings.users.accessMusic": "Mūzika",

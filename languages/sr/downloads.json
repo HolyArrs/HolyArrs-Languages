@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Пријава није успела",
 	"downloads.hp.signedIn": "Пријављен",
 	"downloads.hp.signedOut": "Одјављен",
-	"downloads.hp.siloPaths": "Провери да ли Silo види ову фасциклу. Ако се путање разликују, провери мапирање путања у Подешавања > Медија сервери.",
+	"downloads.hp.siloPaths": "Провери да ли Silo види ову фасциклу. Ако је путања тамо другачија, додај пар путања у Подешавања > Медија сервери.",
 	"downloads.hp.todayAt": "Данас, {time}",
 	"downloads.hp.when": "Када",
 	"downloads.hp.why": "Зашто",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs није могао да паузира или настави овај пренос. Проверите преузимач.",
 	"downloads.space.behind": "Чека се {name}.",
 	"downloads.space.short": "Треба још {size}.",
-	"downloads.filePoints.language": "Није на језику који траже Правила избора"
+	"downloads.filePoints.language": "Није на језику који траже Правила избора",
+	"downloads.cm.showMore": "Прикажи још ({shown} од {total})",
+	"downloads.hl.matchChanged": "Сада је упарено са {to}, а било је {from}",
+	"downloads.hl.addedYou": "Твоје додавање у Библиотеку",
+	"downloads.hl.addedAskYou": "Додато после твог захтева",
+	"downloads.hpage.view": "Приказ историје",
+	"downloads.hpage.groups": "Од група које пратиш"
 }

@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Последна проверка {when}",
 	"health.sx.updating": "Се ажурира",
 	"health.sx.copy": "Копирај",
-	"health.sx.noticeSub": "Прикажува известување кога има излезена"
+	"health.sx.noticeSub": "Прикажува известување кога има излезена",
+	"health.ip.notReported": "сè уште не е јавено",
+	"health.ip.sameWord": "иста",
+	"health.ip.differentWord": "различна",
+	"health.ip.vpnOn": "Преземањата одат преку различна адреса од HolyArrs. Изгледа дека вашиот VPN е вклучен.",
+	"health.ip.showsOnce": "Се прикажува кога Преземачот ќе дојде до тракери или пири."
 }

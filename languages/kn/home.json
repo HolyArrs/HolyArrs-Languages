@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "ಲೈಬ್ರರಿಯಲ್ಲಿದೆ",
 	"home.requestAdding": "ಈಗ ಸೇರಿಸಲಾಗುತ್ತಿದೆ",
 	"home.requestLooking": "ರಿಲೀಸ್‌ಗಾಗಿ ಹುಡುಕುತ್ತಿದೆ",
-	"home.requestMore": "+{n} ಇನ್ನಷ್ಟು"
+	"home.requestMore": "+{n} ಇನ್ನಷ್ಟು",
+	"home.newTitlesTwoWeeks": "ಎರಡು ವಾರಗಳಲ್ಲಿ ಹೊಸ ಶೀರ್ಷಿಕೆಗಳು",
+	"home.newTitles": "ಹೊಸ ಶೀರ್ಷಿಕೆಗಳು",
+	"home.workingLow": "ಕೆಲಸ ಮಾಡುತ್ತಿವೆ",
+	"home.ofTotal": "{n} ರಲ್ಲಿ",
+	"home.nFailing": "{n} ವಿಫಲ",
+	"home.failing": "ವಿಫಲ",
+	"home.failingLow": "ವಿಫಲ",
+	"home.warnings": "ಎಚ್ಚರಿಕೆಗಳು",
+	"home.warnShort": "ಎಚ್ಚ.",
+	"home.notices": "ಸೂಚನೆಗಳು",
+	"home.moreWaiting": "ಇನ್ನೂ {n} ಕಾಯುತ್ತಿವೆ",
+	"home.sizeOnDisk": "ಡಿಸ್ಕ್‌ನಲ್ಲಿ {size}",
+	"home.carousel": "ಕರೋಸೆಲ್",
+	"home.grabbedToday": "ಇಂದು {n} ತೆಗೆದುಕೊಳ್ಳಲಾಗಿದೆ",
+	"home.importedLow": "ಆಮದಾದವು",
+	"home.failedLow": "ವಿಫಲ",
+	"home.nIndexer": "{n} ಇಂಡೆಕ್ಸರ್"
 }

@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "Kun når filer blev fjernet",
 	"settings.mediaServers.pathFrom": "HolyArrs-sti",
 	"settings.mediaServers.pathTo": "Samme mappe på serveren",
-	"settings.mediaServers.pathHint": "Kun hvis serveren ser dine filer under en anden sti",
+	"settings.mediaServers.pathHint": "Kun hvis serveren ser dine filer under en anden sti. Hvis flere mapper passer, vinder den mest specifikke.",
 	"settings.mediaServers.webUrl": "Adresse til browsere",
 	"settings.mediaServers.webUrlHint": "Hvor folk åbner serveren på telefonen eller computeren. Tilføjer en Åbn-knap til siderne for titler, den har. Lad stå tom for at bruge adressen ovenfor, medmindre kun HolyArrs kan nå den (som http://jellyfin:8096).",
 	"settings.mediaServers.local": "Nå det lokale netværk",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "{done} af {total} afspilninger læst",
 	"settings.mediaServers.playback.tautulli.done": "Import færdig. Tilføjede afspilninger: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "Stop",
-	"settings.mediaServers.playback.tautulli.stopped": "Import stoppet. Tilføjede afspilninger: {added}. Kør den igen for at fortsætte."
+	"settings.mediaServers.playback.tautulli.stopped": "Import stoppet. Tilføjede afspilninger: {added}. Kør den igen for at fortsætte.",
+	"settings.mediaServers.pathPair": "Stipar {n}",
+	"settings.mediaServers.removePath": "Fjern stipar {n}"
 }

@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Geskatte uitgepakte grootte as 'n persentasie van die argief",
 	"settings.downloaders.spaceFrom": "Aflaaivouer",
 	"settings.downloaders.spaceTo": "Uitpakvouer",
-	"settings.downloaders.copy": "Laat ruimte toe vir 'n ekstra kopie op die uitpakstasie tydens invoer."
+	"settings.downloaders.copy": "Laat ruimte vir 'n ekstra kopie op die uitpakskyf wanneer geen kopie na die Biblioteekskyf bekend is nie.",
+	"settings.downloaders.builtInHead": "HolyArrs Ingebou"
 }

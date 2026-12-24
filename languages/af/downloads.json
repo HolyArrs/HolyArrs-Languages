@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Aanmelding misluk",
 	"downloads.hp.signedIn": "Aangemeld",
 	"downloads.hp.signedOut": "Afgemeld",
-	"downloads.hp.siloPaths": "Maak seker Silo kan hierdie vouer sien. As die paaie verskil, gaan die padkartering in Instellings > Mediabedieners na.",
+	"downloads.hp.siloPaths": "Maak seker Silo kan hierdie vouer sien. As die pad daar anders is, voeg 'n padpaar by in Instellings > Mediabedieners.",
 	"downloads.hp.todayAt": "Vandag, {time}",
 	"downloads.hp.when": "Wanneer",
 	"downloads.hp.why": "Hoekom",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs kon nie hierdie oordrag laat pouseer of hervat nie. Kyk na die Aflaaier.",
 	"downloads.space.behind": "Wag vir {name}.",
 	"downloads.space.short": "Het nog {size} nodig.",
-	"downloads.filePoints.language": "Mis die taal wat die Kies-reëls wil hê"
+	"downloads.filePoints.language": "Mis die taal wat die Kies-reëls wil hê",
+	"downloads.cm.showMore": "Wys meer ({shown} van {total})",
+	"downloads.hl.matchChanged": "Nou gepas by {to}, dit was {from}",
+	"downloads.hl.addedYou": "Deur jou by die Biblioteek gevoeg",
+	"downloads.hl.addedAskYou": "Bygevoeg na 'n versoek van jou",
+	"downloads.hpage.view": "Geskiedenisaansig",
+	"downloads.hpage.groups": "Van groepe wat jy volg"
 }

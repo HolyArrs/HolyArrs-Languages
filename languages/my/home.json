@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Library ထဲတွင်",
 	"home.requestAdding": "ယခု ထည့်နေသည်",
 	"home.requestLooking": "release တစ်ခု ရှာနေသည်",
-	"home.requestMore": "နောက်ထပ် +{n}"
+	"home.requestMore": "နောက်ထပ် +{n}",
+	"home.newTitlesTwoWeeks": "နှစ်ပတ်အတွင်း ခေါင်းစဉ်အသစ်များ",
+	"home.newTitles": "ခေါင်းစဉ်အသစ်များ",
+	"home.workingLow": "အလုပ်လုပ်နေသည်",
+	"home.ofTotal": "{n} အနက်",
+	"home.nFailing": "{n} ခု ပျက်နေသည်",
+	"home.failing": "ပျက်နေသည်များ",
+	"home.failingLow": "ပျက်နေသည်",
+	"home.warnings": "သတိပေးချက်များ",
+	"home.warnShort": "သတိ",
+	"home.notices": "အသိပေးချက်များ",
+	"home.moreWaiting": "နောက်ထပ် {n} ခု စောင့်နေသည်",
+	"home.sizeOnDisk": "ဒစ်ပေါ်တွင် {size}",
+	"home.carousel": "carousel",
+	"home.grabbedToday": "ယနေ့ {n} ခု ယူထားသည်",
+	"home.importedLow": "တင်သွင်းပြီ",
+	"home.failedLow": "မအောင်မြင်",
+	"home.nIndexer": "အင်ဒက်ဆာ {n} ခု"
 }

@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby at Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Pareho",
-	"settings.naming.deletedTracks": "Mga binurang track"
+	"settings.naming.deletedTracks": "Mga binurang track",
+	"settings.naming.deletedEarlier": "Mananatili ang mga file na namarkahan nang nawawala. Para hanapin din ang mga iyon, gamitin ang Ihambing ang mga file sa disk sa folder. Inililista nito ang mga naka-on ang Panatilihing napapanahon.",
+	"settings.naming.deletedEarlierLink": "Buksan ang mga Library folder"
 }

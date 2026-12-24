@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "په کتابتون کې",
 	"home.requestAdding": "اوس زیاتېږي",
 	"home.requestLooking": "یو Release لټوي",
-	"home.requestMore": "+{n} نور"
+	"home.requestMore": "+{n} نور",
+	"home.newTitlesTwoWeeks": "په دوو اونیو کې نوي سرلیکونه",
+	"home.newTitles": "نوي سرلیکونه",
+	"home.workingLow": "کار کوي",
+	"home.ofTotal": "له {n}",
+	"home.nFailing": "{n} ناکامېږي",
+	"home.failing": "ناکامېدونکي",
+	"home.failingLow": "ناکامېږي",
+	"home.warnings": "خبرداري",
+	"home.warnShort": "خبرداری",
+	"home.notices": "خبرتیاوې",
+	"home.moreWaiting": "{n} نور منتظر دي",
+	"home.sizeOnDisk": "{size} په ډیسک کې",
+	"home.carousel": "څرخېدونکی لیست",
+	"home.grabbedToday": "نن {n} ډاونلوډ ته ولېږل شول",
+	"home.importedLow": "وارد شوي",
+	"home.failedLow": "ناکام",
+	"home.nIndexer": "{n} انډېکسر"
 }

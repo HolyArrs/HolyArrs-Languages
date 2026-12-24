@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "ਮੇਰੀ ਵਾਚਲਿਸਟ ਤੋਂ ਟੀਵੀ ਸ਼ੋਅ ਦੀ ਬੇਨਤੀ ਕਰੋ",
 	"accounts.wetrakr.onSite": "WeTrakr ਖੋਲ੍ਹੋ",
 	"accounts.wetrakr.reading": "WeTrakr ਵਾਚਲਿਸਟ ਪੜ੍ਹੀ ਜਾ ਰਹੀ ਹੈ",
-	"accounts.sso.callbackHttp": "http:// callback ਨਾਲ ਸਾਈਨ-ਇਨ ਕੰਮ ਨਹੀਂ ਕਰੇਗਾ। HolyArrs ਨੂੰ ਇਸਦੇ https:// ਪਤੇ 'ਤੇ (ਜਿਵੇਂ reverse proxy ਪਿੱਛੇ) ਖੋਲ੍ਹੋ, ਫਿਰ callback ਦੁਬਾਰਾ ਕਾਪੀ ਕਰੋ।"
+	"accounts.sso.callbackHttp": "http:// callback ਨਾਲ ਸਾਈਨ-ਇਨ ਕੰਮ ਨਹੀਂ ਕਰੇਗਾ। HolyArrs ਨੂੰ ਇਸਦੇ https:// ਪਤੇ 'ਤੇ (ਜਿਵੇਂ reverse proxy ਪਿੱਛੇ) ਖੋਲ੍ਹੋ, ਫਿਰ callback ਦੁਬਾਰਾ ਕਾਪੀ ਕਰੋ।",
+	"accounts.theme.hub.resetDone": "{name} ਮੁੜ ਅਸਲੀ ਰੂਪ ਵਿੱਚ ਹੈ",
+	"accounts.theme.hub.listFailed": "ਥੀਮਾਂ ਦੀ ਸੂਚੀ ਪੜ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕੀ"
 }

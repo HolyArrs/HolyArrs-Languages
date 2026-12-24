@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Albumaren argitalpen bati falta dakizkiokeen pistak",
 	"settings.search.toleranceHint": "0k pista guztiak eskatzen ditu; -1ek egiaztapena saltatzen du",
 	"settings.search.nameShowsAudio": "Saltatu audioaren hizkuntza izendatzen ez duten Argitalpenak",
-	"settings.search.nameShowsAudioHint": "Bertsio batek edo bere Kalitate-arauek audio-hizkuntza behar dutenean, MULTI edo DUAL baino ez duten izena, edo hizkuntzarik gabeko Argitalpenak, deskargatu aurretik saltatzen dira. Jatorrizko hizkuntza onartzen duten arauek hartu egiten dituzte hala ere. Desaktibatuta: hizkuntza erakusten duten izenak lehenengo datoz oraindik, eta fitxategiak erabakitzen du inportatzean."
+	"settings.search.nameShowsAudioHint": "Bertsio batek edo bere Kalitate-arauek audio-hizkuntza behar dutenean, MULTI edo DUAL baino ez duten izena, edo hizkuntzarik gabeko Argitalpenak, deskargatu aurretik saltatzen dira. Jatorrizko hizkuntza onartzen duten arauek hartu egiten dituzte hala ere. Desaktibatuta: hizkuntza erakusten duten izenak lehenengo datoz oraindik, eta fitxategiak erabakitzen du inportatzean.",
+	"settings.search.groups": "Jarraitutako argitalpen-taldeak",
+	"settings.search.groupsHint": "Jarraitu argitalpen-talde bati izenaren bidez. Bere argitalpen berriak Historia atalean agertzen dira, {tab} fitxan."
 }

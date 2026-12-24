@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Većina fajlova koje HolyArrs zna u ovom folderu odjednom je nestala. Ako disk ili dijeljeni folder nije spojen, prvo ga spoji.",
 	"library.disk.checked": "Upoređeni fajlovi: {n}",
 	"library.disk.unread": "Fajlovi koji se nisu mogli pregledati: {n}",
-	"library.disk.ok": "Sve što HolyArrs zna nalazi se na disku.",
+	"library.disk.ok": "Ovdje nema šta popravljati.",
 	"library.disk.gone": "Nije na disku: {n}",
 	"library.disk.back": "Ponovo na disku: {n}",
 	"library.disk.titles": "Naslovi bez fajla na disku: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Folderi sezona promijenjeni za {n} naslova",
 	"library.report.seasonFolders.partOne": "Folderi sezona promijenjeni za {ok} od {total} naslova",
 	"library.report.seasonFolders.partMany": "Folderi sezona promijenjeni za {ok} od {total} naslova",
-	"library.missingSubs.typeMore": "Prikazuje se prvih {n}. Upiši naziv da pronađeš ostale."
+	"library.missingSubs.typeMore": "Prikazuje se prvih {n}. Upiši naziv da pronađeš ostale.",
+	"library.disk.still": "Ranije označene kao nestale: {n}",
+	"library.disk.stillLeft": "I dalje nestale i ne traže se: {n}. Za njih je isključeno „Drži ažurnim“ ili je kopija zaštićena ili zauzeta.",
+	"library.disk.lookAgain": "Potraži ih ponovo",
+	"library.disk.confirmLookAgain": "Ponovo potražiti navedene datoteke ({n})? HolyArrs preuzima nove kopije kad ih pronađe. Ako disk ili dijeljeni folder nisu montirani, prvo ih montiraj.",
+	"library.disk.lookingAgain": "Ponovo se traže: {n}"
 }

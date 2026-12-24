@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "Tikai tad, kad faili tika noņemti",
 	"settings.mediaServers.pathFrom": "HolyArrs ceļš",
 	"settings.mediaServers.pathTo": "Tā pati mape serverī",
-	"settings.mediaServers.pathHint": "Tikai ja serveris redz tavus failus zem cita ceļa",
+	"settings.mediaServers.pathHint": "Tikai ja serveris redz tavus failus zem cita ceļa. Ja atbilst vairākas mapes, uzvar precīzākā.",
 	"settings.mediaServers.webUrl": "Adrese pārlūkiem",
 	"settings.mediaServers.webUrlHint": "Adrese, kurā visi atver serveri tālrunī vai datorā. Pievieno pogu Atvērt to nosaukumu lapām, kas ir serverī. Atstājiet tukšu, lai izmantotu adresi augstāk, ja vien to nesasniedz tikai HolyArrs (piemēram, http://jellyfin:8096).",
 	"settings.mediaServers.local": "Piekļūt vietējam tīklam",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "Nolasīti atskaņojumi: {done} no {total}",
 	"settings.mediaServers.playback.tautulli.done": "Imports pabeigts. Pievienotie atskaņojumi: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "Apturēt",
-	"settings.mediaServers.playback.tautulli.stopped": "Imports apturēts. Pievienotie atskaņojumi: {added}. Palaidiet vēlreiz, lai turpinātu."
+	"settings.mediaServers.playback.tautulli.stopped": "Imports apturēts. Pievienotie atskaņojumi: {added}. Palaidiet vēlreiz, lai turpinātu.",
+	"settings.mediaServers.pathPair": "Ceļu pāris {n}",
+	"settings.mediaServers.removePath": "Noņemt ceļu pāri {n}"
 }

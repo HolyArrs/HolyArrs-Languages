@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Jaso beti bi kopiak",
 	"settings.users.bothCopiesHint": "Eskaera bakoitzak kopia arrunta eta 4K kopia gehitzen ditu, aukeratu beharrik gabe.",
 	"settings.users.libraryAccess": "Liburutegirako sarbidea",
-	"settings.users.libraryAccessHint": "Desaktibatuta, pertsona honek ez du inoiz ikusten.",
+	"settings.users.libraryAccessHint": "Desaktibatuta, pertsona honek ez du inoiz ikusten, ezta Arakatu atalean ere, eta ezin du eskatu.",
 	"settings.users.accessMovies": "Filmak",
 	"settings.users.accessShows": "Telesailak",
 	"settings.users.accessMusic": "Musika",

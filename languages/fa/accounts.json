@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "درخواست سریال‌ها از فهرست تماشایم",
 	"accounts.wetrakr.onSite": "باز کردن WeTrakr",
 	"accounts.wetrakr.reading": "در حال خواندن فهرست تماشای WeTrakr",
-	"accounts.sso.callbackHttp": "ورود با آدرس callback از نوع http:// کار نمی‌کند. HolyArrs را با آدرس https:// آن باز کنید (مثلاً پشت یک reverse proxy)، بعد آدرس callback را دوباره کپی کنید."
+	"accounts.sso.callbackHttp": "ورود با آدرس callback از نوع http:// کار نمی‌کند. HolyArrs را با آدرس https:// آن باز کنید (مثلاً پشت یک reverse proxy)، بعد آدرس callback را دوباره کپی کنید.",
+	"accounts.theme.hub.resetDone": "{name} به حالت اصلی برگشت",
+	"accounts.theme.hub.listFailed": "خواندن فهرست پوسته‌ها ممکن نشد"
 }

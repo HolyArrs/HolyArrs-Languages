@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "এই ফোল্ডারে HolyArrs যে ফাইলগুলো জানে তার বেশিরভাগ একসাথে উধাও। কোনো ড্রাইভ বা শেয়ার মাউন্ট না থাকলে আগে সেটি মাউন্ট করুন।",
 	"library.disk.checked": "তুলনা করা ফাইল: {n}",
 	"library.disk.unread": "যে ফাইলগুলো দেখা যায়নি: {n}",
-	"library.disk.ok": "HolyArrs যা জানে সবই ডিস্কে আছে।",
+	"library.disk.ok": "এখানে কিছু ঠিক করার দরকার নেই।",
 	"library.disk.gone": "ডিস্কে নেই: {n}",
 	"library.disk.back": "আবার ডিস্কে: {n}",
 	"library.disk.titles": "ডিস্কে ফাইল নেই এমন টাইটেল: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "{n}টি টাইটেলে সিজন ফোল্ডার বদলানো হয়েছে",
 	"library.report.seasonFolders.partOne": "{total}টির মধ্যে {ok}টি টাইটেলে সিজন ফোল্ডার বদলানো হয়েছে",
 	"library.report.seasonFolders.partMany": "{total}টির মধ্যে {ok}টি টাইটেলে সিজন ফোল্ডার বদলানো হয়েছে",
-	"library.missingSubs.typeMore": "প্রথম {n}টি দেখানো হচ্ছে। বাকিগুলো খুঁজতে টাইপ করুন।"
+	"library.missingSubs.typeMore": "প্রথম {n}টি দেখানো হচ্ছে। বাকিগুলো খুঁজতে টাইপ করুন।",
+	"library.disk.still": "আগে নেই বলে চিহ্নিত: {n}",
+	"library.disk.stillLeft": "এখনো নেই এবং খোঁজা হচ্ছে না: {n}। এগুলোর জন্য আপ-টু-ডেট রাখুন বন্ধ, অথবা কপিটি সুরক্ষিত বা ব্যস্ত।",
+	"library.disk.lookAgain": "এগুলো আবার খুঁজুন",
+	"library.disk.confirmLookAgain": "তালিকার ফাইলগুলো আবার খুঁজবেন ({n})? পেলে HolyArrs নতুন কপি ডাউনলোড করে। কোনো ড্রাইভ বা শেয়ার মাউন্ট করা না থাকলে আগে মাউন্ট করুন।",
+	"library.disk.lookingAgain": "আবার খোঁজা হচ্ছে: {n}"
 }

@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Միշտ ստանալ երկու օրինակն էլ",
 	"settings.users.bothCopiesHint": "Յուրաքանչյուր հարցում ավելացնում է ստանդարտ և 4K օրինակները՝ առանց ընտրելու։",
 	"settings.users.libraryAccess": "Գրադարանի հասանելիություն",
-	"settings.users.libraryAccessHint": "Անջատված լինելու դեպքում այս մարդը երբեք չի տեսնում այն։",
+	"settings.users.libraryAccessHint": "Անջատված լինելու դեպքում այս մարդը երբեք չի տեսնում այն, նույնիսկ Բացահայտել-ում, և չի կարող հարցում անել։",
 	"settings.users.accessMovies": "Ֆիլմեր",
 	"settings.users.accessShows": "Սերիալներ",
 	"settings.users.accessMusic": "Երաժշտություն",

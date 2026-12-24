@@ -462,5 +462,7 @@
 	"music.linkNFiles": "{n} ഫയലുകൾ ലിങ്ക് ചെയ്യുക",
 	"music.linkedCount": "ലിങ്ക് ചെയ്തു",
 	"music.notMatchedCount": "പൊരുത്തപ്പെട്ടില്ല",
-	"music.linkDone": "കഴിഞ്ഞു"
+	"music.linkDone": "കഴിഞ്ഞു",
+	"music.genreShown": "കാണിക്കുന്നു",
+	"music.genreHidden": "മറച്ചു"
 }

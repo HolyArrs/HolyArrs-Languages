@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Թրեյլերի ֆայլն արդեն կա",
 	"mediafiles.trailer.none": "Այս վերնագրի համար թրեյլեր չգտնվեց",
 	"mediafiles.trailer.failed": "Չհաջողվեց ներբեռնել։ Փորձեք ավելի ուշ։",
-	"mediafiles.trailer.couldNot": "Չհաջողվեց սկսել ներբեռնումը"
+	"mediafiles.trailer.couldNot": "Չհաջողվեց սկսել ներբեռնումը",
+	"mediafiles.match.title": "Փոխել համապատասխանեցումը",
+	"mediafiles.match.search": "Ճիշտ տարբերակի անունը կամ id-ն",
+	"mediafiles.match.note.movie": "Ընտրեք ճիշտ ֆիլմը։ Ձեր ֆայլերը, պատճենները և ընտրությունները մնում են, և ոչ մի ֆայլ չի տեղափոխվում։",
+	"mediafiles.match.note.show": "Ընտրեք ճիշտ սերիալը։ Ձեր ընտրությունները մնում են, ոչ մի ֆայլ չի տեղափոխվում, և ամեն ֆայլ անցնում է նույն եթերաշրջանի և դրվագի համարին։",
+	"mediafiles.match.note.artist": "Ընտրեք ճիշտ կատարողին։ Ձեր ընտրությունները մնում են, ոչ մի ֆայլ չի տեղափոխվում, և ֆայլերը տեղադրվում են նոր կատարողի ալբոմներում։",
+	"mediafiles.match.now": "Ներկայիս համապատասխանեցումը",
+	"mediafiles.match.useName": "Օգտագործել {name}-ը",
+	"mediafiles.match.failed": "Չհաջողվեց փոխել համապատասխանեցումը",
+	"mediafiles.match.done": "Այժմ համապատասխանեցված է {name}-ին",
+	"mediafiles.match.doneBody.movie": "«Վերանվանել ֆայլերը»-ն դրա ֆայլերին տալիս է նոր անունը",
+	"mediafiles.match.doneBody.show": "Համապատասխան դրվագ չունեցող ֆայլերը թվարկված են Գրադարան ներդիրում",
+	"mediafiles.match.doneBody.artist": "Դրա ֆայլերը տեղադրվում են նոր ալբոմներում"
 }

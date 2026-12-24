@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Ukungena kuhlulekile",
 	"downloads.hp.signedIn": "Ungenile",
 	"downloads.hp.signedOut": "Uphumile",
-	"downloads.hp.siloPaths": "Hlola ukuthi i-Silo iyayibona le folda. Uma imizila ihluka, hlola ukuhlanganiswa kwemizila ku-Izilungiselelo > Amaseva emidiya.",
+	"downloads.hp.siloPaths": "Hlola ukuthi i-Silo iyayibona le folda. Uma indlela yayo ihlukile lapho, engeza ipheya lezindlela ku-Izilungiselelo > Amaseva emidiya.",
 	"downloads.hp.todayAt": "Namuhla, {time}",
 	"downloads.hp.when": "Nini",
 	"downloads.hp.why": "Kungani",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "I-HolyArrs ayikwazanga ukumisa noma ukuqhubeka nalokhu kudluliselwa. Hlola i-Downloader.",
 	"downloads.space.behind": "Ilindele u-{name}.",
 	"downloads.space.short": "Idinga i-{size} engeziwe.",
-	"downloads.filePoints.language": "Alinalo ulimi olufunwa yimithetho yokuKhetha"
+	"downloads.filePoints.language": "Alinalo ulimi olufunwa yimithetho yokuKhetha",
+	"downloads.cm.showMore": "Bonisa okwengeziwe ({shown} ku-{total})",
+	"downloads.hl.matchChanged": "Manje kuqhathaniswe ne-{to}, bekuyi-{from}",
+	"downloads.hl.addedYou": "Kwengezwe eMtapweni nguwe",
+	"downloads.hl.addedAskYou": "Kwengezwe ngemva kwesicelo sakho",
+	"downloads.hpage.view": "Ukubuka komlando",
+	"downloads.hpage.groups": "Kusuka emaqenjini owalandelayo"
 }

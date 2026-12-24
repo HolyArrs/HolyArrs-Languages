@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Очакван размер след разархивиране като процент от архива",
 	"settings.downloaders.spaceFrom": "Папка за изтегляне",
 	"settings.downloaders.spaceTo": "Папка за разархивиране",
-	"settings.downloaders.copy": "Оставяне на място за допълнително копие на диска за разархивиране при импортиране."
+	"settings.downloaders.copy": "Оставяне на място за допълнително копие на диска за разархивиране, когато не е известно копие на диска на библиотеката.",
+	"settings.downloaders.builtInHead": "Вградена в HolyArrs"
 }

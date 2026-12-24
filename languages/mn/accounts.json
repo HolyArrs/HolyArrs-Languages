@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Үзэх жагсаалтаас ТВ шоу хүсэх",
 	"accounts.wetrakr.onSite": "WeTrakr нээх",
 	"accounts.wetrakr.reading": "WeTrakr үзэх жагсаалтыг уншиж байна",
-	"accounts.sso.callbackHttp": "http:// callback-тай бол нэвтрэх ажиллахгүй. HolyArrs-ыг https:// хаягаар нь (жишээ нь reverse proxy-ийн ард) нээгээд callback-ийг дахин хуулна уу."
+	"accounts.sso.callbackHttp": "http:// callback-тай бол нэвтрэх ажиллахгүй. HolyArrs-ыг https:// хаягаар нь (жишээ нь reverse proxy-ийн ард) нээгээд callback-ийг дахин хуулна уу.",
+	"accounts.theme.hub.resetDone": "{name} эх хэлбэртээ орлоо",
+	"accounts.theme.hub.listFailed": "Загварын жагсаалтыг уншиж чадсангүй"
 }

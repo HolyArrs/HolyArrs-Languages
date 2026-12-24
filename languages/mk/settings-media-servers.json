@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "Само кога се отстранети датотеки",
 	"settings.mediaServers.pathFrom": "HolyArrs патека",
 	"settings.mediaServers.pathTo": "Истата папка на серверот",
-	"settings.mediaServers.pathHint": "Само ако серверот ги гледа датотеките под друга патека",
+	"settings.mediaServers.pathHint": "Само ако серверот ги гледа вашите датотеки под друга патека. Ако одговараат повеќе папки, победува најконкретната.",
 	"settings.mediaServers.webUrl": "Адреса за прелистувачи",
 	"settings.mediaServers.webUrlHint": "Каде луѓето го отвораат серверот на телефон или компјутер. Додава копче Отвори во на страниците на насловите што ги има. Оставете празно за да се користи адресата погоре, освен ако само HolyArrs може да ја достигне (на пр. http://jellyfin:8096).",
 	"settings.mediaServers.local": "Пристапи до локалната мрежа",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "Прочитани {done} од {total} пуштања",
 	"settings.mediaServers.playback.tautulli.done": "Увозот заврши. Додадени пуштања: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "Запри",
-	"settings.mediaServers.playback.tautulli.stopped": "Увозот е запрен. Додадени пуштања: {added}. Пуштете го повторно за да продолжи."
+	"settings.mediaServers.playback.tautulli.stopped": "Увозот е запрен. Додадени пуштања: {added}. Пуштете го повторно за да продолжи.",
+	"settings.mediaServers.pathPair": "Пар патеки {n}",
+	"settings.mediaServers.removePath": "Отстрани пар патеки {n}"
 }

@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "このフォルダーで HolyArrs が把握しているファイルの大半が一度に消えています。ドライブや共有がマウントされていない場合は、先にマウントしてください。",
 	"library.disk.checked": "比べたファイル：{n}",
 	"library.disk.unread": "確認できなかったファイル：{n}",
-	"library.disk.ok": "HolyArrs が把握しているものはすべてディスク上にあります。",
+	"library.disk.ok": "修正が必要なものはありません。",
 	"library.disk.gone": "ディスクにない：{n}",
 	"library.disk.back": "ディスクに戻った：{n}",
 	"library.disk.titles": "ディスクにファイルがないタイトル：{n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "{n}件のタイトルのシーズンフォルダーを変更しました",
 	"library.report.seasonFolders.partOne": "{total}件中{ok}件のタイトルのシーズンフォルダーを変更しました",
 	"library.report.seasonFolders.partMany": "{total}件中{ok}件のタイトルのシーズンフォルダーを変更しました",
-	"library.missingSubs.typeMore": "最初の {n} 件を表示しています。残りは入力して探せます。"
+	"library.missingSubs.typeMore": "最初の {n} 件を表示しています。残りは入力して探せます。",
+	"library.disk.still": "以前に不足とされたもの: {n}",
+	"library.disk.stillLeft": "不足のままで検索していないもの: {n}。「最新に保つ」がオフか、コピーが保護中または使用中です。",
+	"library.disk.lookAgain": "もう一度探す",
+	"library.disk.confirmLookAgain": "一覧のファイル ({n}) をもう一度探しますか？見つかると HolyArrs が新しいコピーをダウンロードします。ドライブや共有がマウントされていない場合は、先にマウントしてください。",
+	"library.disk.lookingAgain": "もう一度探しています: {n}"
 }

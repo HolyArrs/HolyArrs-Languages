@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "HolyArrs በዚህ አቃፊ ውስጥ የሚያውቃቸው አብዛኞቹ ፋይሎች በአንድ ጊዜ ጠፍተዋል። ድራይቭ ወይም ማጋሪያ ካልተሰካ መጀመሪያ ይሰኩት።",
 	"library.disk.checked": "የተወዳደሩ ፋይሎች፦ {n}",
 	"library.disk.unread": "ሊታዩ ያልቻሉ ፋይሎች፦ {n}",
-	"library.disk.ok": "HolyArrs የሚያውቀው ሁሉ በዲስኩ ላይ አለ።",
+	"library.disk.ok": "እዚህ መስተካከል የሚያስፈልገው ምንም ነገር የለም።",
 	"library.disk.gone": "በዲስኩ ላይ የሉም፦ {n}",
 	"library.disk.back": "እንደገና በዲስኩ ላይ፦ {n}",
 	"library.disk.titles": "በዲስኩ ላይ ፋይል የሌላቸው ርዕሶች፦ {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "በ{n} ርዕሶች ላይ የምዕራፍ አቃፊዎች ተዘጋጅተዋል",
 	"library.report.seasonFolders.partOne": "ከ{total} ርዕስ በ{ok} ላይ የምዕራፍ አቃፊዎች ተዘጋጅተዋል",
 	"library.report.seasonFolders.partMany": "ከ{total} ርዕሶች በ{ok} ላይ የምዕራፍ አቃፊዎች ተዘጋጅተዋል",
-	"library.missingSubs.typeMore": "የመጀመሪያዎቹ {n} ብቻ ይታያሉ። ቀሪዎቹን ለማግኘት ይተይቡ።"
+	"library.missingSubs.typeMore": "የመጀመሪያዎቹ {n} ብቻ ይታያሉ። ቀሪዎቹን ለማግኘት ይተይቡ።",
+	"library.disk.still": "ቀደም ብለው የጎደሉ ተብለው ምልክት የተደረገባቸው፦ {n}",
+	"library.disk.stillLeft": "አሁንም የጎደሉ እና ያልተፈለጉ፦ {n}። ለእነሱ «ወቅታዊ አድርግ» ጠፍቷል፣ ወይም ቅጂው የተጠበቀ ወይም በሥራ ላይ ነው።",
+	"library.disk.lookAgain": "እንደገና ፈልጋቸው",
+	"library.disk.confirmLookAgain": "የተዘረዘሩት ፋይሎች እንደገና ይፈለጉ ({n})? HolyArrs ሲያገኛቸው አዲስ ቅጂዎች ያወርዳል። ድራይቭ ወይም የተጋራ አቃፊ ካልተጫነ (mount) መጀመሪያ ይጫኑት።",
+	"library.disk.lookingAgain": "እንደገና እየተፈለጉ፦ {n}"
 }

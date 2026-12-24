@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby i Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Oba",
-	"settings.naming.deletedTracks": "Usunięte utwory"
+	"settings.naming.deletedTracks": "Usunięte utwory",
+	"settings.naming.deletedEarlier": "Pliki już oznaczone jako brakujące zostają bez zmian. Aby poszukać także ich, użyj opcji Sprawdź pliki na dysku na folderze. Pokaże te, które mają włączone Śledź nowości.",
+	"settings.naming.deletedEarlierLink": "Otwórz foldery biblioteki"
 }

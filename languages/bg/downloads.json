@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Входът не успя",
 	"downloads.hp.signedIn": "Влязъл",
 	"downloads.hp.signedOut": "Излязъл",
-	"downloads.hp.siloPaths": "Проверете дали Silo вижда тази папка. Ако пътищата се различават, проверете съпоставянето на пътища в Настройки > Медийни сървъри.",
+	"downloads.hp.siloPaths": "Проверете дали Silo вижда тази папка. Ако пътят там е различен, добавете двойка пътища в Настройки > Медийни сървъри.",
 	"downloads.hp.todayAt": "Днес, {time}",
 	"downloads.hp.when": "Кога",
 	"downloads.hp.why": "Защо",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs не успя да постави на пауза или да поднови този трансфер. Проверете програмата за изтегляне.",
 	"downloads.space.behind": "Изчакване на {name}.",
 	"downloads.space.short": "Нужни са още {size}.",
-	"downloads.filePoints.language": "Не е на езика, който искат правилата за избор"
+	"downloads.filePoints.language": "Не е на езика, който искат правилата за избор",
+	"downloads.cm.showMore": "Още ({shown} от {total})",
+	"downloads.hl.matchChanged": "Вече е съпоставено с {to}, беше {from}",
+	"downloads.hl.addedYou": "Добавено в библиотеката от вас",
+	"downloads.hl.addedAskYou": "Добавено след ваша заявка",
+	"downloads.hpage.view": "Изглед на историята",
+	"downloads.hpage.groups": "От групи, които следите"
 }

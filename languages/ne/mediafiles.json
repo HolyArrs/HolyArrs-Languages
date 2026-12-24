@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "ट्रेलर फाइल पहिले नै त्यहाँ छ",
 	"mediafiles.trailer.none": "यो शीर्षकको ट्रेलर भेटिएन",
 	"mediafiles.trailer.failed": "डाउनलोड गर्न सकिएन। पछि फेरि प्रयास गर्नुहोस्।",
-	"mediafiles.trailer.couldNot": "डाउनलोड सुरु गर्न सकिएन"
+	"mediafiles.trailer.couldNot": "डाउनलोड सुरु गर्न सकिएन",
+	"mediafiles.match.title": "मिलान बदल्नुहोस्",
+	"mediafiles.match.search": "सही वालाको नाम वा id",
+	"mediafiles.match.note.movie": "सही चलचित्र छान्नुहोस्। तपाईंका फाइल, प्रति र छनोट रहन्छन्, र कुनै फाइल सर्दैन।",
+	"mediafiles.match.note.show": "सही शो छान्नुहोस्। तपाईंका छनोट रहन्छन्, कुनै फाइल सर्दैन, र हरेक फाइल उही सिजन र एपिसोड नम्बरमा जान्छ।",
+	"mediafiles.match.note.artist": "सही कलाकार छान्नुहोस्। तपाईंका छनोट रहन्छन्, कुनै फाइल सर्दैन, र फाइलहरू नयाँ कलाकारका एल्बममा राखिन्छन्।",
+	"mediafiles.match.now": "अहिलेको मिलान",
+	"mediafiles.match.useName": "{name} प्रयोग गर्नुहोस्",
+	"mediafiles.match.failed": "मिलान बदल्न सकिएन",
+	"mediafiles.match.done": "अब {name} सँग मिलाइएको छ",
+	"mediafiles.match.doneBody.movie": "\"फाइलहरूको नाम बदल्नुहोस्\" ले यसका फाइललाई नयाँ नाम दिन्छ",
+	"mediafiles.match.doneBody.show": "मिल्ने एपिसोड नभएका फाइलहरू लाइब्रेरी ट्याबमा सूचीबद्ध छन्",
+	"mediafiles.match.doneBody.artist": "यसका फाइलहरू नयाँ एल्बममा राखिँदै छन्"
 }

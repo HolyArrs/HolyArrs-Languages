@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Ilikaguliwa mwisho {when}",
 	"health.sx.updating": "Inasasisha",
 	"health.sx.copy": "Nakili",
-	"health.sx.noticeSub": "Huonyesha arifa inapotoka"
+	"health.sx.noticeSub": "Huonyesha arifa inapotoka",
+	"health.ip.notReported": "bado haijaripotiwa",
+	"health.ip.sameWord": "sawa",
+	"health.ip.differentWord": "tofauti",
+	"health.ip.vpnOn": "Vipakuliwa hupitia anwani tofauti na ya HolyArrs. VPN yako inaonekana imewashwa.",
+	"health.ip.showsOnce": "Inaonekana Kipakuaji kikifikia tracker au peers."
 }

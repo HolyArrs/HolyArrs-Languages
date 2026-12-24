@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "ขนาดโดยประมาณหลังแตกไฟล์เป็นเปอร์เซ็นต์ของไฟล์เก็บถาวร",
 	"settings.downloaders.spaceFrom": "โฟลเดอร์ดาวน์โหลด",
 	"settings.downloaders.spaceTo": "โฟลเดอร์แตกไฟล์",
-	"settings.downloaders.copy": "เว้นพื้นที่สำหรับสำเนาเพิ่มอีกหนึ่งชุดบนไดรฟ์แตกไฟล์ระหว่างการนำเข้า"
+	"settings.downloaders.copy": "เว้นพื้นที่สำหรับสำเนาเพิ่มอีกหนึ่งชุดบนไดรฟ์แตกไฟล์ เมื่อไม่ทราบว่าจะมีการคัดลอกไปไดรฟ์ไลบรารีหรือไม่",
+	"settings.downloaders.builtInHead": "HolyArrs ในตัว"
 }

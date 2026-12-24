@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Son yoxlama: {when}",
 	"health.sx.updating": "Yenilənir",
 	"health.sx.copy": "Kopyala",
-	"health.sx.noticeSub": "Yeniləmə çıxanda bildiriş göstərir"
+	"health.sx.noticeSub": "Yeniləmə çıxanda bildiriş göstərir",
+	"health.ip.notReported": "hələ bildirilməyib",
+	"health.ip.sameWord": "eyni",
+	"health.ip.differentWord": "fərqli",
+	"health.ip.vpnOn": "Yükləmələr HolyArrs-dan fərqli ünvanla gedir. VPN-iniz işləyir görünür.",
+	"health.ip.showsOnce": "Yükləyici trekerlərə və ya iştirakçılara çatanda görünür."
 }

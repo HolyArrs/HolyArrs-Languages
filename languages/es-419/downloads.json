@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Inicio de sesión fallido",
 	"downloads.hp.signedIn": "Sesión iniciada",
 	"downloads.hp.signedOut": "Sesión cerrada",
-	"downloads.hp.siloPaths": "Comprueba que Silo pueda ver esta carpeta. Si las rutas difieren, revisa la asignación de rutas en Configuración > Servidores multimedia.",
+	"downloads.hp.siloPaths": "Comprueba que Silo pueda ver esta carpeta. Si su ruta es diferente allí, agrega un par de rutas en Configuración > Servidores multimedia.",
 	"downloads.hp.todayAt": "Hoy, {time}",
 	"downloads.hp.when": "Cuándo",
 	"downloads.hp.why": "Por qué",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs no pudo pausar ni reanudar esta transferencia. Revisa el gestor de descargas.",
 	"downloads.space.behind": "Esperando a {name}.",
 	"downloads.space.short": "Necesita {size} más.",
-	"downloads.filePoints.language": "No tiene el idioma que piden las reglas de elección"
+	"downloads.filePoints.language": "No tiene el idioma que piden las reglas de elección",
+	"downloads.cm.showMore": "Ver más ({shown} de {total})",
+	"downloads.hl.matchChanged": "Ahora coincide con {to}, antes era {from}",
+	"downloads.hl.addedYou": "Agregado a la Biblioteca por ti",
+	"downloads.hl.addedAskYou": "Agregado después de que lo pidieras",
+	"downloads.hpage.view": "Vista del historial",
+	"downloads.hpage.groups": "De los grupos que sigues"
 }

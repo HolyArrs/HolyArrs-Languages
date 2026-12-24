@@ -462,5 +462,7 @@
 	"music.linkNFiles": "{n} fájl összekapcsolása",
 	"music.linkedCount": "összekapcsolva",
 	"music.notMatchedCount": "nem párosítva",
-	"music.linkDone": "Kész"
+	"music.linkDone": "Kész",
+	"music.genreShown": "látható",
+	"music.genreHidden": "rejtett"
 }

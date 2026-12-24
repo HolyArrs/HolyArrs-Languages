@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Liburutegian",
 	"home.requestAdding": "Orain gehitzen",
 	"home.requestLooking": "Argitalpen bila",
-	"home.requestMore": "+{n} gehiago"
+	"home.requestMore": "+{n} gehiago",
+	"home.newTitlesTwoWeeks": "izenburu berri bi astetan",
+	"home.newTitles": "izenburu berri",
+	"home.workingLow": "martxan",
+	"home.ofTotal": "guztira {n}",
+	"home.nFailing": "{n} huts egiten",
+	"home.failing": "Huts egiten",
+	"home.failingLow": "huts egiten",
+	"home.warnings": "Abisuak",
+	"home.warnShort": "Abisua",
+	"home.notices": "Oharrak",
+	"home.moreWaiting": "beste {n} zain",
+	"home.sizeOnDisk": "{size} diskoan",
+	"home.carousel": "karrusela",
+	"home.grabbedToday": "{n} hartuta gaur",
+	"home.importedLow": "inportatuta",
+	"home.failedLow": "huts eginda",
+	"home.nIndexer": "{n} indexatzaile"
 }

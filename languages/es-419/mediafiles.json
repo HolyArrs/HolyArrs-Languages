@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Ya hay un archivo de tráiler",
 	"mediafiles.trailer.none": "No se encontró un tráiler para este título",
 	"mediafiles.trailer.failed": "No se pudo descargar. Inténtalo más tarde.",
-	"mediafiles.trailer.couldNot": "No se pudo iniciar la descarga"
+	"mediafiles.trailer.couldNot": "No se pudo iniciar la descarga",
+	"mediafiles.match.title": "Cambiar coincidencia",
+	"mediafiles.match.search": "Nombre o ID del correcto",
+	"mediafiles.match.note.movie": "Elige la película correcta. Tus archivos, copias y elecciones se conservan, y no se mueve ningún archivo.",
+	"mediafiles.match.note.show": "Elige la serie correcta. Tus elecciones se conservan, no se mueve ningún archivo y cada archivo va al mismo número de temporada y episodio.",
+	"mediafiles.match.note.artist": "Elige el artista correcto. Tus elecciones se conservan, no se mueve ningún archivo y los archivos se ubican en los álbumes del nuevo artista.",
+	"mediafiles.match.now": "Coincidencia actual",
+	"mediafiles.match.useName": "Usar {name}",
+	"mediafiles.match.failed": "No se pudo cambiar la coincidencia",
+	"mediafiles.match.done": "Ahora coincide con {name}",
+	"mediafiles.match.doneBody.movie": "Renombrar archivos les pone el nombre nuevo a sus archivos",
+	"mediafiles.match.doneBody.show": "Los archivos sin un episodio que coincida aparecen en la pestaña Biblioteca",
+	"mediafiles.match.doneBody.artist": "Sus archivos se están ubicando en los álbumes nuevos"
 }

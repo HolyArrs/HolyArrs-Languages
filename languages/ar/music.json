@@ -462,5 +462,7 @@
 	"music.linkNFiles": "ربط {n} ملفات",
 	"music.linkedCount": "مربوطة",
 	"music.notMatchedCount": "غير مطابقة",
-	"music.linkDone": "تم"
+	"music.linkDone": "تم",
+	"music.genreShown": "ظاهر",
+	"music.genreHidden": "مخفي"
 }

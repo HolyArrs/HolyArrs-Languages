@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "로그인 실패",
 	"downloads.hp.signedIn": "로그인함",
 	"downloads.hp.signedOut": "로그아웃함",
-	"downloads.hp.siloPaths": "Silo에서 이 폴더가 보이는지 확인하세요. 경로가 다르면 설정 > 미디어 서버의 경로 매핑을 확인하세요.",
+	"downloads.hp.siloPaths": "Silo에서 이 폴더가 보이는지 확인하세요. 서버의 경로가 다르면 설정 > 미디어 서버에서 경로 쌍을 추가하세요.",
 	"downloads.hp.todayAt": "오늘 {time}",
 	"downloads.hp.when": "시점",
 	"downloads.hp.why": "이유",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs가 이 전송을 일시 중지하거나 다시 시작하지 못했습니다. 다운로더를 확인하세요.",
 	"downloads.space.behind": "{name} 대기 중.",
 	"downloads.space.short": "{size}가 더 필요합니다.",
-	"downloads.filePoints.language": "선택 규칙에서 원하는 언어가 아님"
+	"downloads.filePoints.language": "선택 규칙에서 원하는 언어가 아님",
+	"downloads.cm.showMore": "더 보기 ({shown}/{total})",
+	"downloads.hl.matchChanged": "이제 {to}에 연결됨, 이전에는 {from}",
+	"downloads.hl.addedYou": "내가 라이브러리에 추가함",
+	"downloads.hl.addedAskYou": "내 요청으로 추가됨",
+	"downloads.hpage.view": "기록 보기",
+	"downloads.hpage.groups": "팔로우 중인 그룹"
 }

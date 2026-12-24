@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Oxirgi tekshiruv: {when}",
 	"health.sx.updating": "Yangilanmoqda",
 	"health.sx.copy": "Nusxalash",
-	"health.sx.noticeSub": "Yangilanish chiqqanda xabar ko'rsatadi"
+	"health.sx.noticeSub": "Yangilanish chiqqanda xabar ko'rsatadi",
+	"health.ip.notReported": "hali xabar berilmagan",
+	"health.ip.sameWord": "bir xil",
+	"health.ip.differentWord": "boshqa",
+	"health.ip.vpnOn": "Yuklamalar HolyArrs’dan boshqa manzil orqali o‘tadi. VPN’ingiz yoqilganga o‘xshaydi.",
+	"health.ip.showsOnce": "Yuklovchi trekerlar yoki peerlarga ulangach ko‘rinadi."
 }

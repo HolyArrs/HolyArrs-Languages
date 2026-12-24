@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "सधैँ दुवै प्रति पाउनुहोस्",
 	"settings.users.bothCopiesHint": "हरेक अनुरोधले, उनीहरूले नछानी, सामान्य र 4K दुवै प्रति थप्छ।",
 	"settings.users.libraryAccess": "लाइब्रेरी पहुँच",
-	"settings.users.libraryAccessHint": "बन्द भए, यो व्यक्तिले यसलाई कहिल्यै देख्नुहुन्न।",
+	"settings.users.libraryAccessHint": "बन्द भए, यो व्यक्तिले यसलाई कहिल्यै देख्दैन, अन्वेषणमा पनि देख्दैन, र यसको माग गर्न सक्दैन।",
 	"settings.users.accessMovies": "चलचित्रहरू",
 	"settings.users.accessShows": "टिभी शोहरू",
 	"settings.users.accessMusic": "संगीत",

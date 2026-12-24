@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "仅在文件被移除时",
 	"settings.mediaServers.pathFrom": "HolyArrs 中的路径",
 	"settings.mediaServers.pathTo": "服务器上的同一文件夹",
-	"settings.mediaServers.pathHint": "仅当服务器看到的文件路径不同时才需要",
+	"settings.mediaServers.pathHint": "仅当服务器看到的文件路径不同时才需要。如果有多个文件夹匹配，以最具体的为准。",
 	"settings.mediaServers.webUrl": "浏览器访问地址",
 	"settings.mediaServers.webUrlHint": "大家在手机或电脑上打开服务器的地址。会在服务器已有作品的页面上添加“打开”按钮。留空则使用上面的地址，除非只有 HolyArrs 能访问它（如 http://jellyfin:8096）。",
 	"settings.mediaServers.local": "访问本地网络",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "已读取 {done}/{total} 条播放记录",
 	"settings.mediaServers.playback.tautulli.done": "导入完成。已添加播放记录：{added}",
 	"settings.mediaServers.playback.tautulli.stop": "停止",
-	"settings.mediaServers.playback.tautulli.stopped": "导入已停止。已添加播放记录：{added}。再次运行即可继续。"
+	"settings.mediaServers.playback.tautulli.stopped": "导入已停止。已添加播放记录：{added}。再次运行即可继续。",
+	"settings.mediaServers.pathPair": "路径组 {n}",
+	"settings.mediaServers.removePath": "移除路径组 {n}"
 }

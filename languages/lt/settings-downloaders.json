@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Numatomas išpakuotas dydis kaip archyvo procentas",
 	"settings.downloaders.spaceFrom": "Atsisiuntimų aplankas",
 	"settings.downloaders.spaceTo": "Išpakavimo aplankas",
-	"settings.downloaders.copy": "Importuojant palikti vietos papildomai kopijai išpakavimo diske."
+	"settings.downloaders.copy": "Palikti vietos papildomai kopijai išpakavimo diske, kai nežinoma apie kopiją į bibliotekos diską.",
+	"settings.downloaders.builtInHead": "HolyArrs integruotas"
 }

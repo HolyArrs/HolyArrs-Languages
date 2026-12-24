@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Kuhlolwe kokugcina {when}",
 	"health.sx.updating": "Iyabuyekeza",
 	"health.sx.copy": "Kopisha",
-	"health.sx.noticeSub": "Ibonisa isaziso uma kukhona"
+	"health.sx.noticeSub": "Ibonisa isaziso uma kukhona",
+	"health.ip.notReported": "akukabikwa",
+	"health.ip.sameWord": "kuyafana",
+	"health.ip.differentWord": "kwehlukile",
+	"health.ip.vpnOn": "Okulandwayo kudlula ekhelini elihlukile kunele-HolyArrs. I-VPN yakho ibukeka ivuliwe.",
+	"health.ip.showsOnce": "Kuvela lapho i-Downloader isifinyelele ama-tracker noma ama-peer."
 }

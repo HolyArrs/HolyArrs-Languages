@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Кітапханада",
 	"home.requestAdding": "Қазір қосылуда",
 	"home.requestLooking": "Релиз ізделуде",
-	"home.requestMore": "тағы {n}"
+	"home.requestMore": "тағы {n}",
+	"home.newTitlesTwoWeeks": "екі аптадағы жаңа атау",
+	"home.newTitles": "жаңа атау",
+	"home.workingLow": "жұмыс істеуде",
+	"home.ofTotal": "/ {n}",
+	"home.nFailing": "{n} ақаулы",
+	"home.failing": "Ақаулы",
+	"home.failingLow": "ақаулы",
+	"home.warnings": "Ескертулер",
+	"home.warnShort": "Ескерту",
+	"home.notices": "Хабарламалар",
+	"home.moreWaiting": "Тағы {n} күтуде",
+	"home.sizeOnDisk": "дискіде {size}",
+	"home.carousel": "карусель",
+	"home.grabbedToday": "бүгін {n} алынды",
+	"home.importedLow": "импортталды",
+	"home.failedLow": "сәтсіз",
+	"home.nIndexer": "{n} индексатор"
 }

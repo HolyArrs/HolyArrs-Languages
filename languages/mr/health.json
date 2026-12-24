@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "शेवटचे तपासले {when}",
 	"health.sx.updating": "अपडेट होत आहे",
 	"health.sx.copy": "कॉपी करा",
-	"health.sx.noticeSub": "उपलब्ध असल्यास सूचना दाखवते"
+	"health.sx.noticeSub": "उपलब्ध असल्यास सूचना दाखवते",
+	"health.ip.notReported": "अजून कळलेले नाही",
+	"health.ip.sameWord": "तोच",
+	"health.ip.differentWord": "वेगळा",
+	"health.ip.vpnOn": "डाउनलोड HolyArrs पेक्षा वेगळ्या पत्त्यावरून होतात. तुमचा VPN चालू दिसतो.",
+	"health.ip.showsOnce": "डाउनलोडर ट्रॅकर किंवा पीअरपर्यंत पोहोचला की दिसते."
 }

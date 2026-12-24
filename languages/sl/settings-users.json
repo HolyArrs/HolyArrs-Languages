@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Vedno dobi obe kopiji",
 	"settings.users.bothCopiesHint": "Vsaka zahteva doda standardno in 4K kopijo, brez izbiranja.",
 	"settings.users.libraryAccess": "Dostop do knjižnice",
-	"settings.users.libraryAccessHint": "Ko je izklopljeno, ta oseba tega nikoli ne vidi.",
+	"settings.users.libraryAccessHint": "Ko je izklopljeno, ta oseba tega nikoli ne vidi, niti v Raziskuj, in tega ne more zahtevati.",
 	"settings.users.accessMovies": "Filmi",
 	"settings.users.accessShows": "Serije",
 	"settings.users.accessMusic": "Glasba",

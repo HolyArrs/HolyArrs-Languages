@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Трейлер файлы бар",
 	"mediafiles.trailer.none": "Бұл тайтлға трейлер табылмады",
 	"mediafiles.trailer.failed": "Жүктеп алу мүмкін болмады. Кейінірек қайталаңыз.",
-	"mediafiles.trailer.couldNot": "Жүктеуді бастау мүмкін болмады"
+	"mediafiles.trailer.couldNot": "Жүктеуді бастау мүмкін болмады",
+	"mediafiles.match.title": "Сәйкестікті өзгерту",
+	"mediafiles.match.search": "Дұрысының атауы не id нөмірі",
+	"mediafiles.match.note.movie": "Дұрыс фильмді таңдаңыз. Файлдарыңыз, көшірмелеріңіз бен таңдауларыңыз қалады, бірде-бір файл жылжымайды.",
+	"mediafiles.match.note.show": "Дұрыс сериалды таңдаңыз. Таңдауларыңыз қалады, бірде-бір файл жылжымайды және әр файл сол маусым мен бөлім нөміріне өтеді.",
+	"mediafiles.match.note.artist": "Дұрыс орындаушыны таңдаңыз. Таңдауларыңыз қалады, бірде-бір файл жылжымайды және файлдар жаңа орындаушының альбомдарына орналастырылады.",
+	"mediafiles.match.now": "Қазіргі сәйкестік",
+	"mediafiles.match.useName": "{name} қолдану",
+	"mediafiles.match.failed": "Сәйкестікті өзгерту мүмкін болмады",
+	"mediafiles.match.done": "Енді {name} атауымен сәйкестендірілді",
+	"mediafiles.match.doneBody.movie": "«Файлдардың атын өзгерту» оның файлдарына жаңа атау береді",
+	"mediafiles.match.doneBody.show": "Сәйкес бөлімі жоқ файлдар Кітапхана қойындысында көрсетіледі",
+	"mediafiles.match.doneBody.artist": "Оның файлдары жаңа альбомдарға орналастырылуда"
 }

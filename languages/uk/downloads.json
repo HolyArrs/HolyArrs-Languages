@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Вхід не вдався",
 	"downloads.hp.signedIn": "Вхід виконано",
 	"downloads.hp.signedOut": "Вихід виконано",
-	"downloads.hp.siloPaths": "Перевір, чи Silo бачить цю теку. Якщо шляхи різні, перевір зіставлення шляхів у Налаштування > Медіасервери.",
+	"downloads.hp.siloPaths": "Перевір, чи Silo бачить цю теку. Якщо шлях там інший, додай пару шляхів у Налаштування > Медіасервери.",
 	"downloads.hp.todayAt": "Сьогодні, {time}",
 	"downloads.hp.when": "Коли",
 	"downloads.hp.why": "Чому",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs не зміг призупинити або відновити цю передачу. Перевірте завантажувач.",
 	"downloads.space.behind": "Очікування: {name}.",
 	"downloads.space.short": "Потрібно ще {size}.",
-	"downloads.filePoints.language": "Не тією мовою, якої вимагають правила вибору"
+	"downloads.filePoints.language": "Не тією мовою, якої вимагають правила вибору",
+	"downloads.cm.showMore": "Показати більше ({shown} із {total})",
+	"downloads.hl.matchChanged": "Тепер зіставлено з {to}, було {from}",
+	"downloads.hl.addedYou": "Додано в Бібліотеку тобою",
+	"downloads.hl.addedAskYou": "Додано за твоїм запитом",
+	"downloads.hpage.view": "Вигляд історії",
+	"downloads.hpage.groups": "Від груп, за якими ти стежиш"
 }

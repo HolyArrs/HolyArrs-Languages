@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "La plupart des fichiers que HolyArrs connaît dans ce dossier ont disparu d'un coup. Si un disque ou un partage n'est pas monté, montez-le d'abord.",
 	"library.disk.checked": "Fichiers comparés : {n}",
 	"library.disk.unread": "Fichiers impossibles à consulter : {n}",
-	"library.disk.ok": "Tout ce que HolyArrs connaît est sur le disque.",
+	"library.disk.ok": "Rien à corriger ici.",
 	"library.disk.gone": "Absents du disque : {n}",
 	"library.disk.back": "De nouveau sur le disque : {n}",
 	"library.disk.titles": "Titres sans fichier sur le disque : {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Dossiers de saison réglés sur {n} titres",
 	"library.report.seasonFolders.partOne": "Dossiers de saison réglés sur {ok} titre sur {total}",
 	"library.report.seasonFolders.partMany": "Dossiers de saison réglés sur {ok} titres sur {total}",
-	"library.missingSubs.typeMore": "Affichage des {n} premiers. Tapez pour trouver les autres."
+	"library.missingSubs.typeMore": "Affichage des {n} premiers. Tapez pour trouver les autres.",
+	"library.disk.still": "Marqués manquants auparavant : {n}",
+	"library.disk.stillLeft": "Toujours manquants et non recherchés : {n}. Garder à jour est désactivé pour eux, ou la copie est protégée ou occupée.",
+	"library.disk.lookAgain": "Les rechercher de nouveau",
+	"library.disk.confirmLookAgain": "Rechercher de nouveau les fichiers listés ({n}) ? HolyArrs télécharge de nouvelles copies quand il les trouve. Si un disque ou un partage n'est pas monté, montez-le d'abord.",
+	"library.disk.lookingAgain": "Nouvelle recherche pour : {n}"
 }

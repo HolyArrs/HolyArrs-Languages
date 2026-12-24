@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Số bài bản phát hành album được phép thiếu",
 	"settings.search.toleranceHint": "0 cần đủ mọi bài; -1 bỏ qua kiểm tra",
 	"settings.search.nameShowsAudio": "Bỏ qua các bản phát hành không ghi rõ ngôn ngữ âm thanh",
-	"settings.search.nameShowsAudioHint": "Khi một phiên bản hoặc Quy tắc chất lượng của nó cần ngôn ngữ âm thanh, các bản phát hành chỉ ghi MULTI hoặc DUAL, hoặc không có ngôn ngữ, sẽ bị bỏ qua trước khi tải. Quy tắc chấp nhận ngôn ngữ gốc vẫn lấy các bản này. Tắt: tên có ghi ngôn ngữ vẫn được xếp trước, và tệp quyết định khi nhập."
+	"settings.search.nameShowsAudioHint": "Khi một phiên bản hoặc Quy tắc chất lượng của nó cần ngôn ngữ âm thanh, các bản phát hành chỉ ghi MULTI hoặc DUAL, hoặc không có ngôn ngữ, sẽ bị bỏ qua trước khi tải. Quy tắc chấp nhận ngôn ngữ gốc vẫn lấy các bản này. Tắt: tên có ghi ngôn ngữ vẫn được xếp trước, và tệp quyết định khi nhập.",
+	"settings.search.groups": "Nhóm phát hành đang theo dõi",
+	"settings.search.groupsHint": "Theo dõi một nhóm phát hành theo tên. Bản phát hành mới của nhóm hiện trong Lịch sử, dưới {tab}."
 }

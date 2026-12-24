@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Kütüphanede",
 	"home.requestAdding": "Şimdi ekleniyor",
 	"home.requestLooking": "Sürüm adayı aranıyor",
-	"home.requestMore": "+{n} tane daha"
+	"home.requestMore": "+{n} tane daha",
+	"home.newTitlesTwoWeeks": "iki haftada yeni yapım",
+	"home.newTitles": "yeni yapım",
+	"home.workingLow": "çalışıyor",
+	"home.ofTotal": "/ {n}",
+	"home.nFailing": "{n} hatalı",
+	"home.failing": "Hatalı",
+	"home.failingLow": "hatalı",
+	"home.warnings": "Uyarılar",
+	"home.warnShort": "Uyarı",
+	"home.notices": "Bildirimler",
+	"home.moreWaiting": "{n} tane daha bekliyor",
+	"home.sizeOnDisk": "diskte {size}",
+	"home.carousel": "döngü",
+	"home.grabbedToday": "bugün {n} alındı",
+	"home.importedLow": "içe aktarıldı",
+	"home.failedLow": "başarısız",
+	"home.nIndexer": "{n} indeksleyici"
 }

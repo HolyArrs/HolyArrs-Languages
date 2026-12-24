@@ -462,5 +462,7 @@
 	"music.linkNFiles": "{n} फायली जोडा",
 	"music.linkedCount": "जोडल्या",
 	"music.notMatchedCount": "जुळल्या नाहीत",
-	"music.linkDone": "झाले"
+	"music.linkDone": "झाले",
+	"music.genreShown": "दिसत आहे",
+	"music.genreHidden": "लपवले"
 }

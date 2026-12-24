@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Prisijungti nepavyko",
 	"downloads.hp.signedIn": "Prisijungta",
 	"downloads.hp.signedOut": "Atsijungta",
-	"downloads.hp.siloPaths": "Patikrinkite, ar Silo mato šį aplanką. Jei keliai skiriasi, patikrinkite kelių susiejimą: Nustatymai > Medijos serveriai.",
+	"downloads.hp.siloPaths": "Patikrinkite, ar Silo mato šį aplanką. Jei ten kelias kitoks, pridėkite kelių porą: Nustatymai > Medijos serveriai.",
 	"downloads.hp.todayAt": "Šiandien, {time}",
 	"downloads.hp.when": "Kada",
 	"downloads.hp.why": "Kodėl",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs negalėjo pristabdyti ar tęsti šio perdavimo. Patikrinkite atsisiuntėją.",
 	"downloads.space.behind": "Laukiama: {name}.",
 	"downloads.space.short": "Reikia dar {size}.",
-	"downloads.filePoints.language": "Neatitinka Pasirinkimo taisyklėse norimos kalbos"
+	"downloads.filePoints.language": "Neatitinka Pasirinkimo taisyklėse norimos kalbos",
+	"downloads.cm.showMore": "Rodyti daugiau ({shown} iš {total})",
+	"downloads.hl.matchChanged": "Dabar susieta su {to}, anksčiau {from}",
+	"downloads.hl.addedYou": "Jūs pridėjote į Biblioteką",
+	"downloads.hl.addedAskYou": "Pridėta po jūsų užsakymo",
+	"downloads.hpage.view": "Istorijos rodinys",
+	"downloads.hpage.groups": "Iš jūsų sekamų grupių"
 }

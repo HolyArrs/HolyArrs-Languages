@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Увек добија обе копије",
 	"settings.users.bothCopiesHint": "Сваки захтев додаје стандардну и 4K копију, без бирања.",
 	"settings.users.libraryAccess": "Приступ библиотеци",
-	"settings.users.libraryAccessHint": "Када је искључено, ова особа то никад не види.",
+	"settings.users.libraryAccessHint": "Када је искључено, ова особа то никад не види, чак ни у Истражи, и не може да га затражи.",
 	"settings.users.accessMovies": "Филмови",
 	"settings.users.accessShows": "Серије",
 	"settings.users.accessMusic": "Музика",

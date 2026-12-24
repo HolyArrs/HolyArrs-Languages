@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "ទំហំប៉ាន់ស្មានបន្ទាប់ពីពន្លាជាភាគរយនៃឯកសារបណ្ដុំ",
 	"settings.downloaders.spaceFrom": "ថតទាញយក",
 	"settings.downloaders.spaceTo": "ថតពន្លា",
-	"settings.downloaders.copy": "ទុកទំហំសម្រាប់ច្បាប់ចម្លងបន្ថែមលើដ្រាយពន្លាអំឡុងពេលនាំចូល។"
+	"settings.downloaders.copy": "ទុកទំហំសម្រាប់ច្បាប់ចម្លងបន្ថែមលើដ្រាយពន្លា នៅពេលមិនដឹងថាមានការចម្លងទៅដ្រាយបណ្ណាល័យឬអត់។",
+	"settings.downloaders.builtInHead": "HolyArrs ភ្ជាប់មកជាមួយ"
 }

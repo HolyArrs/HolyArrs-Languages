@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "ไฟล์ส่วนใหญ่ที่ HolyArrs รู้ในโฟลเดอร์นี้หายไปพร้อมกัน หากไดรฟ์หรือแชร์ยังไม่ได้เมานต์ ให้เมานต์ก่อน",
 	"library.disk.checked": "ไฟล์ที่เปรียบเทียบ: {n}",
 	"library.disk.unread": "ไฟล์ที่ดูไม่ได้: {n}",
-	"library.disk.ok": "ทุกอย่างที่ HolyArrs รู้อยู่บนดิสก์",
+	"library.disk.ok": "ไม่มีอะไรต้องแก้ไข",
 	"library.disk.gone": "ไม่อยู่บนดิสก์: {n}",
 	"library.disk.back": "กลับมาอยู่บนดิสก์: {n}",
 	"library.disk.titles": "เรื่องที่ไม่มีไฟล์บนดิสก์: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "เปลี่ยนโฟลเดอร์ซีซันให้ {n} เรื่องแล้ว",
 	"library.report.seasonFolders.partOne": "เปลี่ยนโฟลเดอร์ซีซันให้ {ok} จาก {total} เรื่องแล้ว",
 	"library.report.seasonFolders.partMany": "เปลี่ยนโฟลเดอร์ซีซันให้ {ok} จาก {total} เรื่องแล้ว",
-	"library.missingSubs.typeMore": "แสดง {n} รายการแรก พิมพ์เพื่อค้นหารายการที่เหลือ"
+	"library.missingSubs.typeMore": "แสดง {n} รายการแรก พิมพ์เพื่อค้นหารายการที่เหลือ",
+	"library.disk.still": "ที่ทำเครื่องหมายว่าขาดไว้ก่อนหน้านี้: {n}",
+	"library.disk.stillLeft": "ยังขาดอยู่และไม่ได้ค้นหา: {n} เพราะปิด อัปเดตให้ทันสมัย ไว้ หรือสำเนาถูกป้องกันหรือกำลังใช้งานอยู่",
+	"library.disk.lookAgain": "ค้นหาอีกครั้ง",
+	"library.disk.confirmLookAgain": "ค้นหาไฟล์ในรายการอีกครั้งไหม ({n}) HolyArrs จะดาวน์โหลดสำเนาใหม่เมื่อพบ หากไดรฟ์หรือแชร์ยังไม่ได้เมานต์ ให้เมานต์ก่อน",
+	"library.disk.lookingAgain": "กำลังค้นหาอีกครั้ง: {n}"
 }

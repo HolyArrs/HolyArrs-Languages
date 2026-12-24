@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "ಆನ್ ಮಾಡಿ",
 	"settings.alerts.turnedOn": "{name} ಆನ್ ಆಗಿದೆ",
 	"settings.alerts.emailLead": "ಇಮೇಲ್ ಮೂಲಕ ಎಚ್ಚರಿಕೆಗಳನ್ನು ಕಳುಹಿಸಲು HolyArrs ಬಳಸುವ ಮೇಲ್ ಸರ್ವರ್‌ಗಳು.",
-	"settings.alerts.everyPlace": "ಪ್ರತಿ ಸ್ಥಳಕ್ಕೂ"
+	"settings.alerts.everyPlace": "ಪ್ರತಿ ಸ್ಥಳಕ್ಕೂ",
+	"settings.alerts.secPort": "{name} (ಪೋರ್ಟ್ {port})"
 }

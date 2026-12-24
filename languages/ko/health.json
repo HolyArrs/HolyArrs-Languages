@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "마지막 확인 {when}",
 	"health.sx.updating": "업데이트 중",
 	"health.sx.copy": "복사",
-	"health.sx.noticeSub": "새 버전이 나오면 알림을 표시합니다"
+	"health.sx.noticeSub": "새 버전이 나오면 알림을 표시합니다",
+	"health.ip.notReported": "아직 보고되지 않음",
+	"health.ip.sameWord": "같음",
+	"health.ip.differentWord": "다름",
+	"health.ip.vpnOn": "다운로드가 HolyArrs와 다른 주소를 거칩니다. VPN이 켜져 있는 것으로 보입니다.",
+	"health.ip.showsOnce": "다운로더가 트래커나 피어에 연결되면 표시됩니다."
 }

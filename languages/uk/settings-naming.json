@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby і Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Обидва",
-	"settings.naming.deletedTracks": "Видалені треки"
+	"settings.naming.deletedTracks": "Видалені треки",
+	"settings.naming.deletedEarlier": "Файли, вже позначені відсутніми, лишаються як є. Щоб шукати й їх, скористайся «Звірити файли з диском» для теки. Там перелічені ті, у яких увімкнено «Стежити за оновленнями».",
+	"settings.naming.deletedEarlierLink": "Відкрити теки бібліотеки"
 }

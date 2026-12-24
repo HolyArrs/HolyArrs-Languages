@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "معظم الملفات التي يعرفها HolyArrs في هذا المجلد اختفت دفعة واحدة. إن لم يكن قرص أو مجلد مشترك مُركَّبًا، فركّبه أولًا.",
 	"library.disk.checked": "ملفات تمت مقارنتها: {n}",
 	"library.disk.unread": "ملفات تعذّر فحصها: {n}",
-	"library.disk.ok": "كل ما يعرفه HolyArrs موجود على القرص.",
+	"library.disk.ok": "لا شيء هنا يحتاج إلى إصلاح.",
 	"library.disk.gone": "غير موجودة على القرص: {n}",
 	"library.disk.back": "عادت إلى القرص: {n}",
 	"library.disk.titles": "عناوين بلا ملف على القرص: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "غُيّرت مجلدات المواسم على {n} عناوين",
 	"library.report.seasonFolders.partOne": "غُيّرت مجلدات المواسم على {ok} من {total} عنوان",
 	"library.report.seasonFolders.partMany": "غُيّرت مجلدات المواسم على {ok} من {total} عناوين",
-	"library.missingSubs.typeMore": "تُعرض أول {n} فقط. اكتب للعثور على الباقي."
+	"library.missingSubs.typeMore": "تُعرض أول {n} فقط. اكتب للعثور على الباقي.",
+	"library.disk.still": "عُلِّمت ناقصة سابقًا: {n}",
+	"library.disk.stillLeft": "ما زالت ناقصة ولا يُبحث عنها: {n}. مواكبة الجديد متوقفة لها، أو النسخة محمية أو مشغولة.",
+	"library.disk.lookAgain": "ابحث عنها مجددًا",
+	"library.disk.confirmLookAgain": "البحث عن الملفات المذكورة مجددًا ({n})؟ ينزّل HolyArrs نسخًا جديدة عند العثور عليها. إن كان هناك قرص أو مجلد مشترك غير موصول، فصِله أولًا.",
+	"library.disk.lookingAgain": "يجري البحث مجددًا عن: {n}"
 }

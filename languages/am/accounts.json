@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "ከየመመልከቻ ዝርዝሬ የቲቪ ተከታታዮችን ጠይቅ",
 	"accounts.wetrakr.onSite": "WeTrakr ክፈት",
 	"accounts.wetrakr.reading": "የWeTrakr የመመልከቻ ዝርዝር በመነበብ ላይ",
-	"accounts.sso.callbackHttp": "ከhttp:// መመለሻ አድራሻ ጋር መግባት አይሰራም። HolyArrsን በhttps:// አድራሻው ይክፈቱ (ለምሳሌ ከreverse proxy ጀርባ)፣ ከዚያ የመመለሻ አድራሻውን እንደገና ይቅዱ።"
+	"accounts.sso.callbackHttp": "ከhttp:// መመለሻ አድራሻ ጋር መግባት አይሰራም። HolyArrsን በhttps:// አድራሻው ይክፈቱ (ለምሳሌ ከreverse proxy ጀርባ)፣ ከዚያ የመመለሻ አድራሻውን እንደገና ይቅዱ።",
+	"accounts.theme.hub.resetDone": "{name} ወደ መጀመሪያው ተመልሷል",
+	"accounts.theme.hub.listFailed": "የገጽታ ዝርዝሩን ማንበብ አልተቻለም"
 }

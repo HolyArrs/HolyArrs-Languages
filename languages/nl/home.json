@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "In de Bibliotheek",
 	"home.requestAdding": "Wordt nu toegevoegd",
 	"home.requestLooking": "Zoekt een release",
-	"home.requestMore": "+{n} meer"
+	"home.requestMore": "+{n} meer",
+	"home.newTitlesTwoWeeks": "nieuwe titels in twee weken",
+	"home.newTitles": "nieuwe titels",
+	"home.workingLow": "werken",
+	"home.ofTotal": "van {n}",
+	"home.nFailing": "{n} met fouten",
+	"home.failing": "Met fouten",
+	"home.failingLow": "met fouten",
+	"home.warnings": "Waarschuwingen",
+	"home.warnShort": "Let op",
+	"home.notices": "Meldingen",
+	"home.moreWaiting": "nog {n} wachten",
+	"home.sizeOnDisk": "{size} op schijf",
+	"home.carousel": "carrousel",
+	"home.grabbedToday": "{n} vandaag opgehaald",
+	"home.importedLow": "geïmporteerd",
+	"home.failedLow": "mislukt",
+	"home.nIndexer": "{n} indexer"
 }

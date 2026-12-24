@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Файл трейлера уже есть",
 	"mediafiles.trailer.none": "Для этого тайтла трейлер не найден",
 	"mediafiles.trailer.failed": "Не удалось скачать. Попробуйте позже.",
-	"mediafiles.trailer.couldNot": "Не удалось начать скачивание"
+	"mediafiles.trailer.couldNot": "Не удалось начать скачивание",
+	"mediafiles.match.title": "Изменить соответствие",
+	"mediafiles.match.search": "Название или ID нужного",
+	"mediafiles.match.note.movie": "Выберите правильный фильм. Ваши файлы, копии и настройки выбора сохранятся, ни один файл не переместится.",
+	"mediafiles.match.note.show": "Выберите правильный сериал. Ваши настройки выбора сохранятся, ни один файл не переместится, и каждый файл попадёт в тот же номер сезона и серии.",
+	"mediafiles.match.note.artist": "Выберите правильного исполнителя. Ваши настройки выбора сохранятся, ни один файл не переместится, а файлы распределятся по альбомам нового исполнителя.",
+	"mediafiles.match.now": "Сейчас сопоставлено",
+	"mediafiles.match.useName": "Выбрать {name}",
+	"mediafiles.match.failed": "Не удалось изменить соответствие",
+	"mediafiles.match.done": "Теперь сопоставлено с {name}",
+	"mediafiles.match.doneBody.movie": "«Переименовать файлы» даст его файлам новое имя",
+	"mediafiles.match.doneBody.show": "Файлы без подходящей серии перечислены на вкладке «Медиатека»",
+	"mediafiles.match.doneBody.artist": "Его файлы распределяются по новым альбомам"
 }

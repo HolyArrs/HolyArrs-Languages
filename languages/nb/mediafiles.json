@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Det finnes allerede en trailerfil",
 	"mediafiles.trailer.none": "Fant ingen trailer for denne tittelen",
 	"mediafiles.trailer.failed": "Kunne ikke laste den ned. Prøv igjen senere.",
-	"mediafiles.trailer.couldNot": "Kunne ikke starte nedlastingen"
+	"mediafiles.trailer.couldNot": "Kunne ikke starte nedlastingen",
+	"mediafiles.match.title": "Endre match",
+	"mediafiles.match.search": "Navn eller ID på den riktige",
+	"mediafiles.match.note.movie": "Velg riktig film. Filene, kopiene og valgene dine blir, og ingen fil flyttes.",
+	"mediafiles.match.note.show": "Velg riktig serie. Valgene dine blir, ingen fil flyttes, og hver fil går til samme sesong- og episodenummer.",
+	"mediafiles.match.note.artist": "Velg riktig artist. Valgene dine blir, ingen fil flyttes, og filene legges på albumene til den nye artisten.",
+	"mediafiles.match.now": "Matchet nå",
+	"mediafiles.match.useName": "Bruk {name}",
+	"mediafiles.match.failed": "Kunne ikke endre matchen",
+	"mediafiles.match.done": "Nå matchet til {name}",
+	"mediafiles.match.doneBody.movie": "Gi filene nytt navn gir filene det nye navnet",
+	"mediafiles.match.doneBody.show": "Filer uten en passende episode står i fanen Bibliotek",
+	"mediafiles.match.doneBody.artist": "Filene blir lagt på de nye albumene"
 }

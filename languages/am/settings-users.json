@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "ሁልጊዜ ሁለቱንም ቅጂዎች አግኝ",
 	"settings.users.bothCopiesHint": "እያንዳንዱ ጥያቄ መደበኛውን እና 4K ቅጂውን ይጨምራል፣ እነሱ መምረጥ ሳያስፈልጋቸው።",
 	"settings.users.libraryAccess": "የቤተ-መጻሕፍት መዳረሻ",
-	"settings.users.libraryAccessHint": "ሲጠፋ ይህ ሰው በጭራሽ አያየውም።",
+	"settings.users.libraryAccessHint": "ሲጠፋ ይህ ሰው በአስስ ውስጥም ቢሆን በጭራሽ አያየውም፣ ሊጠይቀውም አይችልም።",
 	"settings.users.accessMovies": "ፊልሞች",
 	"settings.users.accessShows": "የቲቪ ትዕይንቶች",
 	"settings.users.accessMusic": "ሙዚቃ",

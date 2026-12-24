@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Enamik faile, mida HolyArrs selles kaustas teab, on korraga kadunud. Kui ketas või võrguketas pole ühendatud, ühenda see esmalt.",
 	"library.disk.checked": "Võrreldud faile: {n}",
 	"library.disk.unread": "Faile, mida ei saanud vaadata: {n}",
-	"library.disk.ok": "Kõik, mida HolyArrs teab, on kettal olemas.",
+	"library.disk.ok": "Siin pole midagi parandada vaja.",
 	"library.disk.gone": "Kettal pole: {n}",
 	"library.disk.back": "Jälle kettal: {n}",
 	"library.disk.titles": "Pealkirjad, millel pole kettal faili: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Hooaja kaustu muudeti {n} pealkirjale",
 	"library.report.seasonFolders.partOne": "Hooaja kaustu muudeti {ok}/{total} pealkirjale",
 	"library.report.seasonFolders.partMany": "Hooaja kaustu muudeti {ok}/{total} pealkirjale",
-	"library.missingSubs.typeMore": "Näitan esimest {n}. Ülejäänute leidmiseks kirjuta."
+	"library.missingSubs.typeMore": "Näitan esimest {n}. Ülejäänute leidmiseks kirjuta.",
+	"library.disk.still": "Varem puuduvaks märgitud: {n}",
+	"library.disk.stillLeft": "Endiselt puudu ja ei otsita: {n}. Hoia ajakohasena on neil väljas või koopia on kaitstud või hõivatud.",
+	"library.disk.lookAgain": "Otsi neid uuesti",
+	"library.disk.confirmLookAgain": "Kas otsida loetletud faile uuesti ({n})? HolyArrs laadib leidmisel alla uued koopiad. Kui ketas või võrgujagamine pole ühendatud, ühenda see enne.",
+	"library.disk.lookingAgain": "Uuesti otsimisel: {n}"
 }

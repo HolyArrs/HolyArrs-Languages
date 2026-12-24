@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Det finns redan en trailerfil",
 	"mediafiles.trailer.none": "Ingen trailer hittades för den här titeln",
 	"mediafiles.trailer.failed": "Kunde inte ladda ned den. Försök igen senare.",
-	"mediafiles.trailer.couldNot": "Kunde inte starta nedladdningen"
+	"mediafiles.trailer.couldNot": "Kunde inte starta nedladdningen",
+	"mediafiles.match.title": "Ändra matchning",
+	"mediafiles.match.search": "Namn eller id för den rätta",
+	"mediafiles.match.note.movie": "Välj rätt film. Dina filer, kopior och val finns kvar, och ingen fil flyttas.",
+	"mediafiles.match.note.show": "Välj rätt serie. Dina val finns kvar, ingen fil flyttas och varje fil hamnar på samma säsongs- och avsnittsnummer.",
+	"mediafiles.match.note.artist": "Välj rätt artist. Dina val finns kvar, ingen fil flyttas och filerna placeras på den nya artistens album.",
+	"mediafiles.match.now": "Matchad nu",
+	"mediafiles.match.useName": "Använd {name}",
+	"mediafiles.match.failed": "Kunde inte ändra matchningen",
+	"mediafiles.match.done": "Nu matchad mot {name}",
+	"mediafiles.match.doneBody.movie": "Byt namn på filer ger filerna det nya namnet",
+	"mediafiles.match.doneBody.show": "Filer utan matchande avsnitt listas på fliken Bibliotek",
+	"mediafiles.match.doneBody.artist": "Filerna placeras på de nya albumen"
 }

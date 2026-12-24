@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "मेरी वॉचलिस्ट से टीवी शो रिक्वेस्ट करें",
 	"accounts.wetrakr.onSite": "WeTrakr खोलें",
 	"accounts.wetrakr.reading": "WeTrakr वॉचलिस्ट पढ़ी जा रही है",
-	"accounts.sso.callbackHttp": "http:// कॉलबैक के साथ साइन-इन काम नहीं करेगा। HolyArrs को उसके https:// पते पर खोलें (जैसे reverse proxy के पीछे), फिर कॉलबैक दोबारा कॉपी करें।"
+	"accounts.sso.callbackHttp": "http:// कॉलबैक के साथ साइन-इन काम नहीं करेगा। HolyArrs को उसके https:// पते पर खोलें (जैसे reverse proxy के पीछे), फिर कॉलबैक दोबारा कॉपी करें।",
+	"accounts.theme.hub.resetDone": "{name} फिर से मूल रूप में है",
+	"accounts.theme.hub.listFailed": "थीम सूची पढ़ी नहीं जा सकी"
 }

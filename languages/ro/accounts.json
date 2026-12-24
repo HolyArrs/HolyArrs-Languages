@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Cere serialele din lista mea de vizionare",
 	"accounts.wetrakr.onSite": "Deschide WeTrakr",
 	"accounts.wetrakr.reading": "Se citește lista de vizionare WeTrakr",
-	"accounts.sso.callbackHttp": "Autentificarea nu merge cu un callback http://. Deschide HolyArrs la adresa lui https:// (de exemplu în spatele unui reverse proxy), apoi copiază din nou callback-ul."
+	"accounts.sso.callbackHttp": "Autentificarea nu merge cu un callback http://. Deschide HolyArrs la adresa lui https:// (de exemplu în spatele unui reverse proxy), apoi copiază din nou callback-ul.",
+	"accounts.theme.hub.resetDone": "{name} a revenit la original",
+	"accounts.theme.hub.listFailed": "Lista temelor nu a putut fi citită"
 }

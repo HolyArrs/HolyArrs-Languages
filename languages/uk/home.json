@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "У бібліотеці",
 	"home.requestAdding": "Додаємо зараз",
 	"home.requestLooking": "Шукаємо реліз",
-	"home.requestMore": "ще +{n}"
+	"home.requestMore": "ще +{n}",
+	"home.newTitlesTwoWeeks": "нових тайтлів за два тижні",
+	"home.newTitles": "нових тайтлів",
+	"home.workingLow": "працює",
+	"home.ofTotal": "з {n}",
+	"home.nFailing": "Збоїв: {n}",
+	"home.failing": "Збої",
+	"home.failingLow": "збої",
+	"home.warnings": "Попередження",
+	"home.warnShort": "Увага",
+	"home.notices": "Сповіщення",
+	"home.moreWaiting": "Ще чекають: {n}",
+	"home.sizeOnDisk": "{size} на диску",
+	"home.carousel": "карусель",
+	"home.grabbedToday": "Захоплено сьогодні: {n}",
+	"home.importedLow": "імпортовано",
+	"home.failedLow": "з помилкою",
+	"home.nIndexer": "{n} індексатор"
 }

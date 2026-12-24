@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "הפעלה",
 	"settings.alerts.turnedOn": "{name} פועלת",
 	"settings.alerts.emailLead": "שרתי הדואר ש־HolyArrs משתמש בהם כדי לשלוח התראות בדוא״ל.",
-	"settings.alerts.everyPlace": "לכל מקום"
+	"settings.alerts.everyPlace": "לכל מקום",
+	"settings.alerts.secPort": "{name} (פורט {port})"
 }

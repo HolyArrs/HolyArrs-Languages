@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Ашылған көлемнің архивке шаққандағы болжамды пайызы",
 	"settings.downloaders.spaceFrom": "Жүктеу қалтасы",
 	"settings.downloaders.spaceTo": "Ашу қалтасы",
-	"settings.downloaders.copy": "Импорт кезінде ашу дискісінде қосымша көшірмеге орын қалдыру."
+	"settings.downloaders.copy": "Кітапхана дискісіне баратын көшірме белгісіз болса, ашу дискісінде қосымша көшірмеге орын қалдыру.",
+	"settings.downloaders.builtInHead": "HolyArrs кіріктірілген"
 }

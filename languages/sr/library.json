@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Већина датотека које HolyArrs зна у овој фасцикли нестала је одједном. Ако диск или дељена фасцикла није повезана, прво је повежи.",
 	"library.disk.checked": "Упоређене датотеке: {n}",
 	"library.disk.unread": "Датотеке које нису могле да се прегледају: {n}",
-	"library.disk.ok": "Све што HolyArrs зна налази се на диску.",
+	"library.disk.ok": "Овде нема шта да се поправља.",
 	"library.disk.gone": "Није на диску: {n}",
 	"library.disk.back": "Поново на диску: {n}",
 	"library.disk.titles": "Наслови без датотеке на диску: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Fascikle sezona promenjene za {n} naslova",
 	"library.report.seasonFolders.partOne": "Fascikle sezona promenjene za {ok} od {total} naslova",
 	"library.report.seasonFolders.partMany": "Fascikle sezona promenjene za {ok} od {total} naslova",
-	"library.missingSubs.typeMore": "Приказује се првих {n}. Куцај да пронађеш остале."
+	"library.missingSubs.typeMore": "Приказује се првих {n}. Куцај да пронађеш остале.",
+	"library.disk.still": "Раније означене као недостајуће: {n}",
+	"library.disk.stillLeft": "И даље недостају и не траже се: {n}. За њих је искључено „Одржавај ажурним“, или је копија заштићена или заузета.",
+	"library.disk.lookAgain": "Потражи их поново",
+	"library.disk.confirmLookAgain": "Поново потражити наведене датотеке ({n})? HolyArrs преузима нове копије када их пронађе. Ако диск или дељена фасцикла нису монтирани, прво их монтирај.",
+	"library.disk.lookingAgain": "Поново се траже: {n}"
 }

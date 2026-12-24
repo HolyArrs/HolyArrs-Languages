@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby, Kodi (NFO)",
 	"settings.naming.idFilesBoth": "둘 다",
-	"settings.naming.deletedTracks": "삭제한 트랙"
+	"settings.naming.deletedTracks": "삭제한 트랙",
+	"settings.naming.deletedEarlier": "이미 누락으로 표시된 파일은 그대로 남습니다. 그 파일도 찾으려면 폴더에서 디스크와 파일 대조를 사용하세요. 최신 상태 유지가 켜진 항목이 표시됩니다.",
+	"settings.naming.deletedEarlierLink": "라이브러리 폴더 열기"
 }

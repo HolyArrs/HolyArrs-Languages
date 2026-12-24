@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Naposledy skontrolované {when}",
 	"health.sx.updating": "Aktualizuje sa",
 	"health.sx.copy": "Kopírovať",
-	"health.sx.noticeSub": "Zobrazí oznámenie, keď vyjde"
+	"health.sx.noticeSub": "Zobrazí oznámenie, keď vyjde",
+	"health.ip.notReported": "zatiaľ nenahlásené",
+	"health.ip.sameWord": "rovnaká",
+	"health.ip.differentWord": "iná",
+	"health.ip.vpnOn": "Sťahovanie ide cez inú adresu ako HolyArrs. Zdá sa, že VPN je zapnutá.",
+	"health.ip.showsOnce": "Zobrazí sa, keď sa Sťahovač spojí s trackermi alebo peermi."
 }

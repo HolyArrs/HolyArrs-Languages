@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Трейлер файл аль хэдийн байна",
 	"mediafiles.trailer.none": "Энэ гарчигт трейлер олдсонгүй",
 	"mediafiles.trailer.failed": "Татаж чадсангүй. Дараа дахин оролдоно уу.",
-	"mediafiles.trailer.couldNot": "Татаж эхлүүлж чадсангүй"
+	"mediafiles.trailer.couldNot": "Татаж эхлүүлж чадсангүй",
+	"mediafiles.match.title": "Тааруулалт өөрчлөх",
+	"mediafiles.match.search": "Зөв бүтээлийн нэр эсвэл id",
+	"mediafiles.match.note.movie": "Зөв киног сонгоно уу. Таны файл, хуулбар, сонголтууд үлдэх бөгөөд нэг ч файл зөөгдөхгүй.",
+	"mediafiles.match.note.show": "Зөв шоуг сонгоно уу. Таны сонголтууд үлдэж, файл зөөгдөхгүй, файл бүр ижил улирал, ангийн дугаарт очно.",
+	"mediafiles.match.note.artist": "Зөв уран бүтээлчийг сонгоно уу. Таны сонголтууд үлдэж, файл зөөгдөхгүй, файлуудыг шинэ уран бүтээлчийн цомгуудад байрлуулна.",
+	"mediafiles.match.now": "Одоогийн тааруулалт",
+	"mediafiles.match.useName": "{name}-г ашиглах",
+	"mediafiles.match.failed": "Тааруулалтыг өөрчилж чадсангүй",
+	"mediafiles.match.done": "Одоо {name}-тэй тааруулсан",
+	"mediafiles.match.doneBody.movie": "Файлын нэр солих нь түүний файлуудад шинэ нэр өгнө",
+	"mediafiles.match.doneBody.show": "Тохирох ангигүй файлуудыг Сангийн табд жагсаасан",
+	"mediafiles.match.doneBody.artist": "Файлуудыг нь шинэ цомгуудад байрлуулж байна"
 }

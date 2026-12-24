@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Proś o seriale z mojej listy do obejrzenia",
 	"accounts.wetrakr.onSite": "Otwórz WeTrakr",
 	"accounts.wetrakr.reading": "Odczytywanie listy do obejrzenia WeTrakr",
-	"accounts.sso.callbackHttp": "Logowanie nie zadziała z callbackiem http://. Otwórz HolyArrs pod jego adresem https:// (na przykład za reverse proxy), a potem skopiuj callback jeszcze raz."
+	"accounts.sso.callbackHttp": "Logowanie nie zadziała z callbackiem http://. Otwórz HolyArrs pod jego adresem https:// (na przykład za reverse proxy), a potem skopiuj callback jeszcze raz.",
+	"accounts.theme.hub.resetDone": "Przywrócono oryginał: {name}",
+	"accounts.theme.hub.listFailed": "Nie udało się odczytać listy motywów"
 }

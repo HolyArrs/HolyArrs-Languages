@@ -462,5 +462,7 @@
 	"music.linkNFiles": "{n} ਫਾਈਲਾਂ ਜੋੜੋ",
 	"music.linkedCount": "ਜੁੜੀਆਂ",
 	"music.notMatchedCount": "ਨਹੀਂ ਮਿਲੀਆਂ",
-	"music.linkDone": "ਹੋ ਗਿਆ"
+	"music.linkDone": "ਹੋ ਗਿਆ",
+	"music.genreShown": "ਦਿਖਾਇਆ",
+	"music.genreHidden": "ਲੁਕਾਇਆ"
 }

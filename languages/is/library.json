@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Flestar skrár sem HolyArrs veit um í þessari möppu eru horfnar í einu. Ef drif eða deiling er ekki tengd, tengdu hana fyrst.",
 	"library.disk.checked": "Skrár bornar saman: {n}",
 	"library.disk.unread": "Skrár sem ekki var hægt að skoða: {n}",
-	"library.disk.ok": "Allt sem HolyArrs veit um er á disknum.",
+	"library.disk.ok": "Ekkert hér þarf að laga.",
 	"library.disk.gone": "Ekki á disknum: {n}",
 	"library.disk.back": "Aftur á disknum: {n}",
 	"library.disk.titles": "Titlar án skrár á disknum: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Þáttaraðamöppum breytt á {n} titla",
 	"library.report.seasonFolders.partOne": "Þáttaraðamöppum breytt á {ok} af {total} titli",
 	"library.report.seasonFolders.partMany": "Þáttaraðamöppum breytt á {ok} af {total} titlum",
-	"library.missingSubs.typeMore": "Sýni fyrstu {n}. Skrifaðu til að finna afganginn."
+	"library.missingSubs.typeMore": "Sýni fyrstu {n}. Skrifaðu til að finna afganginn.",
+	"library.disk.still": "Merkt sem vantandi áður: {n}",
+	"library.disk.stillLeft": "Vantar enn og ekki leitað: {n}. Slökkt er á Halda uppfærðu fyrir þær, eða eintakið er varið eða upptekið.",
+	"library.disk.lookAgain": "Leita að þeim aftur",
+	"library.disk.confirmLookAgain": "Leita aftur að skránum á listanum ({n})? HolyArrs sækir ný eintök þegar þau finnast. Ef drif eða samnýtt mappa er ekki tengd skaltu tengja hana fyrst.",
+	"library.disk.lookingAgain": "Leita aftur að: {n}"
 }

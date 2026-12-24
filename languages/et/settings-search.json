@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Lood, mida albumi väljalasel võib puududa",
 	"settings.search.toleranceHint": "0 nõuab iga lugu; -1 jätab kontrolli vahele",
 	"settings.search.nameShowsAudio": "Jäta vahele väljalasked, mis ei nimeta heli keelt",
-	"settings.search.nameShowsAudioHint": "Kui Versioon või selle Kvaliteedireeglid nõuavad heli keelt, jäetakse väljalasked, mille nimes on ainult MULTI või DUAL või millel pole keelt, enne allalaadimist vahele. Reeglid, millele originaalkeel sobib, võtavad need ikka. Väljas: keelt näitavad nimed tulevad ikka esimesena ja fail otsustab impordil."
+	"settings.search.nameShowsAudioHint": "Kui Versioon või selle Kvaliteedireeglid nõuavad heli keelt, jäetakse väljalasked, mille nimes on ainult MULTI või DUAL või millel pole keelt, enne allalaadimist vahele. Reeglid, millele originaalkeel sobib, võtavad need ikka. Väljas: keelt näitavad nimed tulevad ikka esimesena ja fail otsustab impordil.",
+	"settings.search.groups": "Jälgitavad väljalaskegrupid",
+	"settings.search.groupsHint": "Jälgi väljalaskegruppi nime järgi. Selle uued väljalasked ilmuvad Ajalukku, jaotisse {tab}."
 }

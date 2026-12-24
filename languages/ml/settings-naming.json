@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby, Kodi (NFO)",
 	"settings.naming.idFilesBoth": "രണ്ടും",
-	"settings.naming.deletedTracks": "ഇല്ലാതാക്കിയ ട്രാക്കുകൾ"
+	"settings.naming.deletedTracks": "ഇല്ലാതാക്കിയ ട്രാക്കുകൾ",
+	"settings.naming.deletedEarlier": "ഇതിനകം ലഭ്യമല്ലെന്ന് അടയാളപ്പെടുത്തിയ ഫയലുകൾ അതേപടി തുടരും. അവയും തിരയാൻ, ഫോൾഡറിൽ ഫയലുകൾ ഡിസ്കുമായി ഒത്തുനോക്കുക ഉപയോഗിക്കുക. പുതുക്കി നിലനിർത്തുക ഓണായവ അത് പട്ടികപ്പെടുത്തും.",
+	"settings.naming.deletedEarlierLink": "ലൈബ്രറി ഫോൾഡറുകൾ തുറക്കുക"
 }

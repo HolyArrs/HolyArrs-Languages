@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Perkiraan ukuran setelah diekstrak sebagai persentase dari arsip",
 	"settings.downloaders.spaceFrom": "Folder unduhan",
 	"settings.downloaders.spaceTo": "Folder ekstrak",
-	"settings.downloaders.copy": "Sisakan ruang untuk satu salinan tambahan di drive ekstrak saat mengimpor."
+	"settings.downloaders.copy": "Sisakan ruang untuk satu salinan tambahan di drive ekstrak jika tidak diketahui ada penyalinan ke drive Pustaka.",
+	"settings.downloaders.builtInHead": "Bawaan HolyArrs"
 }

@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby a Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Y ddau",
-	"settings.naming.deletedTracks": "Traciau wedi'u dileu"
+	"settings.naming.deletedTracks": "Traciau wedi'u dileu",
+	"settings.naming.deletedEarlier": "Mae ffeiliau a nodwyd eisoes ar goll yn aros fel y maent. I chwilio am y rheini hefyd, defnyddiwch Gwirio ffeiliau yn erbyn y ddisg ar y ffolder. Mae'n rhestru'r rhai sydd â Cadw'n gyfredol ymlaen.",
+	"settings.naming.deletedEarlierLink": "Agor ffolderi Llyfrgell"
 }

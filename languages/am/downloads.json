@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "መግባት አልተሳካም",
 	"downloads.hp.signedIn": "ገብቷል",
 	"downloads.hp.signedOut": "ወጥቷል",
-	"downloads.hp.siloPaths": "Silo ይህን አቃፊ ማየት እንደሚችል ያረጋግጡ። ዱካዎቹ የተለያዩ ከሆኑ በቅንብሮች > የሚዲያ አገልጋዮች ውስጥ የዱካ ካርታውን ያረጋግጡ።",
+	"downloads.hp.siloPaths": "Silo ይህን አቃፊ ማየት እንደሚችል ያረጋግጡ። መንገዱ እዚያ የተለየ ከሆነ በቅንብሮች > የሚዲያ አገልጋዮች ውስጥ የመንገድ ጥንድ ይጨምሩ።",
 	"downloads.hp.todayAt": "ዛሬ፣ {time}",
 	"downloads.hp.when": "መቼ",
 	"downloads.hp.why": "ለምን",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs ይህን ማስተላለፍ ማቆም ወይም መቀጠል አልቻለም። አውራጁን ይመልከቱ።",
 	"downloads.space.behind": "{name}ን በመጠበቅ ላይ።",
 	"downloads.space.short": "ተጨማሪ {size} ያስፈልጋል።",
-	"downloads.filePoints.language": "የምርጫ ደንቦቹ የሚፈልጉት ቋንቋ የለውም"
+	"downloads.filePoints.language": "የምርጫ ደንቦቹ የሚፈልጉት ቋንቋ የለውም",
+	"downloads.cm.showMore": "ተጨማሪ አሳይ ({shown} ከ{total})",
+	"downloads.hl.matchChanged": "አሁን ከ{to} ጋር ተዛምዷል፣ ቀድሞ {from} ነበር",
+	"downloads.hl.addedYou": "እርስዎ ወደ ቤተ-መጻሕፍቱ አከሉት",
+	"downloads.hl.addedAskYou": "ከጥያቄዎ በኋላ ታክሏል",
+	"downloads.hpage.view": "የታሪክ እይታ",
+	"downloads.hpage.groups": "ከሚከታተሏቸው ቡድኖች"
 }

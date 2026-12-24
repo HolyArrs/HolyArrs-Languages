@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Anmod om serier fra min watchlist",
 	"accounts.wetrakr.onSite": "Åbn WeTrakr",
 	"accounts.wetrakr.reading": "Læser WeTrakr-watchlist",
-	"accounts.sso.callbackHttp": "Login virker ikke med en http://-callback-adresse. Åbn HolyArrs på dens https://-adresse (for eksempel bag en reverse proxy), og kopiér derefter callback-adressen igen."
+	"accounts.sso.callbackHttp": "Login virker ikke med en http://-callback-adresse. Åbn HolyArrs på dens https://-adresse (for eksempel bag en reverse proxy), og kopiér derefter callback-adressen igen.",
+	"accounts.theme.hub.resetDone": "{name} er tilbage til originalen",
+	"accounts.theme.hub.listFailed": "Kunne ikke læse temalisten"
 }

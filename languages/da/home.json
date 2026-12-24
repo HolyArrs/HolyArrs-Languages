@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "I Biblioteket",
 	"home.requestAdding": "Tilføjer den nu",
 	"home.requestLooking": "Leder efter en udgivelse",
-	"home.requestMore": "+{n} mere"
+	"home.requestMore": "+{n} mere",
+	"home.newTitlesTwoWeeks": "nye titler på to uger",
+	"home.newTitles": "nye titler",
+	"home.workingLow": "virker",
+	"home.ofTotal": "af {n}",
+	"home.nFailing": "{n} fejler",
+	"home.failing": "Fejler",
+	"home.failingLow": "fejler",
+	"home.warnings": "Advarsler",
+	"home.warnShort": "Advarsel",
+	"home.notices": "Beskeder",
+	"home.moreWaiting": "{n} flere venter",
+	"home.sizeOnDisk": "{size} på disken",
+	"home.carousel": "karrusel",
+	"home.grabbedToday": "{n} hentet i dag",
+	"home.importedLow": "importeret",
+	"home.failedLow": "mislykket",
+	"home.nIndexer": "{n} indekserer"
 }

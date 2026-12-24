@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "הגודל המשוער לאחר החילוץ באחוזים מהארכיון",
 	"settings.downloaders.spaceFrom": "תיקיית הורדות",
 	"settings.downloaders.spaceTo": "תיקיית חילוץ",
-	"settings.downloaders.copy": "להשאיר מקום לעותק נוסף בכונן החילוץ בזמן הייבוא."
+	"settings.downloaders.copy": "להשאיר מקום לעותק נוסף בכונן החילוץ כשלא ידוע על העתקה לכונן הספרייה.",
+	"settings.downloaders.builtInHead": "המובנה של HolyArrs"
 }

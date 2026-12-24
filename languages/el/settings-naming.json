@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby και Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Και τα δύο",
-	"settings.naming.deletedTracks": "Διαγραμμένα κομμάτια"
+	"settings.naming.deletedTracks": "Διαγραμμένα κομμάτια",
+	"settings.naming.deletedEarlier": "Τα αρχεία που έχουν ήδη σημειωθεί ως χαμένα μένουν όπως είναι. Για να αναζητήσετε και αυτά, χρησιμοποιήστε τον Έλεγχο αρχείων στον δίσκο στον φάκελο. Εμφανίζει όσα έχουν ενεργή τη Διατήρηση ενημερωμένου.",
+	"settings.naming.deletedEarlierLink": "Άνοιγμα Φακέλων βιβλιοθήκης"
 }

@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Utwory, których może brakować w release'u albumu",
 	"settings.search.toleranceHint": "0 wymaga każdego utworu; -1 pomija sprawdzenie",
 	"settings.search.nameShowsAudio": "Pomijaj release'y, które nie podają języka audio",
-	"settings.search.nameShowsAudioHint": "Gdy wersja lub jej Reguły jakości wymagają języka audio, release'y nazwane tylko MULTI lub DUAL albo bez języka są pomijane przed pobraniem. Reguły, którym wystarcza język oryginalny, nadal je przyjmują. Wyłączone: nazwy pokazujące język nadal idą pierwsze, a przy imporcie decyduje plik."
+	"settings.search.nameShowsAudioHint": "Gdy wersja lub jej Reguły jakości wymagają języka audio, release'y nazwane tylko MULTI lub DUAL albo bez języka są pomijane przed pobraniem. Reguły, którym wystarcza język oryginalny, nadal je przyjmują. Wyłączone: nazwy pokazujące język nadal idą pierwsze, a przy imporcie decyduje plik.",
+	"settings.search.groups": "Obserwowane grupy release'ów",
+	"settings.search.groupsHint": "Obserwuj grupę release'ów po nazwie. Jej nowe release'y pojawiają się w Historii, w sekcji {tab}."
 }

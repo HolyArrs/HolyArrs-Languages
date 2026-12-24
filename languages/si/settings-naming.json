@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby සහ Kodi (NFO)",
 	"settings.naming.idFilesBoth": "දෙකම",
-	"settings.naming.deletedTracks": "මකා දැමූ ගීත"
+	"settings.naming.deletedTracks": "මකා දැමූ ගීත",
+	"settings.naming.deletedEarlier": "දැනටමත් නැති ලෙස සලකුණු කළ ගොනු එලෙසම පවතී. ඒවාද සොයා බැලීමට, ෆෝල්ඩරයේ ගොනු තැටිය සමඟ සසඳන්න භාවිත කරන්න. එය යාවත්කාලීනව තබන්න සක්‍රිය ඒවා ලැයිස්තුගත කරයි.",
+	"settings.naming.deletedEarlierLink": "පුස්තකාල ෆෝල්ඩර විවෘත කරන්න"
 }

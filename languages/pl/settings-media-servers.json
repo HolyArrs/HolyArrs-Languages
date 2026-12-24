@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "Tylko gdy pliki zostały usunięte",
 	"settings.mediaServers.pathFrom": "Ścieżka w HolyArrs",
 	"settings.mediaServers.pathTo": "Ten sam folder na serwerze",
-	"settings.mediaServers.pathHint": "Tylko jeśli serwer widzi twoje pliki pod inną ścieżką",
+	"settings.mediaServers.pathHint": "Tylko jeśli serwer widzi twoje pliki pod inną ścieżką. Gdy pasuje kilka folderów, wygrywa najbardziej szczegółowy.",
 	"settings.mediaServers.webUrl": "Adres dla przeglądarek",
 	"settings.mediaServers.webUrlHint": "Adres, pod którym wszyscy otwierają serwer na telefonie lub komputerze. Dodaje przycisk Otwórz na stronach tytułów, które ma serwer. Zostaw puste, aby użyć adresu powyżej, chyba że dociera do niego tylko HolyArrs (np. http://jellyfin:8096).",
 	"settings.mediaServers.local": "Dostęp do sieci lokalnej",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "Odczytano {done} z {total} odtworzeń",
 	"settings.mediaServers.playback.tautulli.done": "Import zakończony. Dodane odtworzenia: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "Zatrzymaj",
-	"settings.mediaServers.playback.tautulli.stopped": "Import zatrzymany. Dodane odtworzenia: {added}. Uruchom go ponownie, aby kontynuować."
+	"settings.mediaServers.playback.tautulli.stopped": "Import zatrzymany. Dodane odtworzenia: {added}. Uruchom go ponownie, aby kontynuować.",
+	"settings.mediaServers.pathPair": "Para ścieżek {n}",
+	"settings.mediaServers.removePath": "Usuń parę ścieżek {n}"
 }

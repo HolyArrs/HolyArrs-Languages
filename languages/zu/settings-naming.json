@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby ne-Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Kokubili",
-	"settings.naming.deletedTracks": "Izingoma ezisusiwe"
+	"settings.naming.deletedTracks": "Izingoma ezisusiwe",
+	"settings.naming.deletedEarlier": "Amafayela asevele emakwe njengangekho ahlala enjalo. Ukuze ufune nalawo, sebenzisa Hlola amafayela uqhathanise nediski kufolda. Ibhala lawo ane-Gcina kusesikhathini evuliwe.",
+	"settings.naming.deletedEarlierLink": "Vula amafolda oMtapo"
 }

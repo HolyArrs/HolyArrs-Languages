@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "একটি ট্রেলার ফাইল আগে থেকেই আছে",
 	"mediafiles.trailer.none": "এই টাইটেলের কোনো ট্রেলার পাওয়া যায়নি",
 	"mediafiles.trailer.failed": "ডাউনলোড করা গেল না। পরে আবার চেষ্টা করুন।",
-	"mediafiles.trailer.couldNot": "ডাউনলোড শুরু করা গেল না"
+	"mediafiles.trailer.couldNot": "ডাউনলোড শুরু করা গেল না",
+	"mediafiles.match.title": "ম্যাচ বদলান",
+	"mediafiles.match.search": "সঠিকটির নাম বা id",
+	"mediafiles.match.note.movie": "সঠিক সিনেমাটি বাছুন। আপনার ফাইল, কপি ও পছন্দ থেকে যায়, আর কোনো ফাইল সরে না।",
+	"mediafiles.match.note.show": "সঠিক শোটি বাছুন। আপনার পছন্দ থেকে যায়, কোনো ফাইল সরে না, আর প্রতিটি ফাইল একই সিজন ও এপিসোড নম্বরে যায়।",
+	"mediafiles.match.note.artist": "সঠিক আর্টিস্ট বাছুন। আপনার পছন্দ থেকে যায়, কোনো ফাইল সরে না, আর ফাইলগুলো নতুন আর্টিস্টের অ্যালবামে রাখা হয়।",
+	"mediafiles.match.now": "এখনকার ম্যাচ",
+	"mediafiles.match.useName": "{name} নিন",
+	"mediafiles.match.failed": "ম্যাচ বদলানো গেল না",
+	"mediafiles.match.done": "এখন {name}-এর সাথে মেলানো",
+	"mediafiles.match.doneBody.movie": "ফাইলের নাম বদলান দিলে এর ফাইলগুলো নতুন নাম পায়",
+	"mediafiles.match.doneBody.show": "যে ফাইলের সাথে কোনো এপিসোড মেলে না সেগুলো লাইব্রেরি ট্যাবে থাকে",
+	"mediafiles.match.doneBody.artist": "এর ফাইলগুলো নতুন অ্যালবামে রাখা হচ্ছে"
 }

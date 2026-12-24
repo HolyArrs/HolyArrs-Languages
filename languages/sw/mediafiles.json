@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Faili ya trela tayari ipo",
 	"mediafiles.trailer.none": "Hakuna trela iliyopatikana kwa kichwa hiki",
 	"mediafiles.trailer.failed": "Imeshindwa kupakua. Jaribu tena baadaye.",
-	"mediafiles.trailer.couldNot": "Imeshindwa kuanza kupakua"
+	"mediafiles.trailer.couldNot": "Imeshindwa kuanza kupakua",
+	"mediafiles.match.title": "Badilisha ulinganisho",
+	"mediafiles.match.search": "Jina au id ya iliyo sahihi",
+	"mediafiles.match.note.movie": "Chagua filamu sahihi. Faili, nakala na chaguo zako zinabaki, na hakuna faili inayohamishwa.",
+	"mediafiles.match.note.show": "Chagua kipindi sahihi. Chaguo zako zinabaki, hakuna faili inayohamishwa, na kila faili inaenda kwenye namba ileile ya msimu na kipindi.",
+	"mediafiles.match.note.artist": "Chagua msanii sahihi. Chaguo zako zinabaki, hakuna faili inayohamishwa, na faili zinawekwa kwenye albamu za msanii mpya.",
+	"mediafiles.match.now": "Ulinganisho wa sasa",
+	"mediafiles.match.useName": "Tumia {name}",
+	"mediafiles.match.failed": "Imeshindwa kubadilisha ulinganisho",
+	"mediafiles.match.done": "Sasa imelinganishwa na {name}",
+	"mediafiles.match.doneBody.movie": "Badilisha majina ya faili huzipa faili zake jina jipya",
+	"mediafiles.match.doneBody.show": "Faili zisizo na kipindi kinacholingana zimeorodheshwa kwenye kichupo cha Maktaba",
+	"mediafiles.match.doneBody.artist": "Faili zake zinawekwa kwenye albamu mpya"
 }

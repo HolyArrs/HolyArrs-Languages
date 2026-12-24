@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Ukubwa unaokadiriwa baada ya kufungua kama asilimia ya kumbukumbu",
 	"settings.downloaders.spaceFrom": "Folda ya upakuaji",
 	"settings.downloaders.spaceTo": "Folda ya kufungua",
-	"settings.downloaders.copy": "Acha nafasi kwa nakala ya ziada kwenye diski ya kufungua wakati wa kuingiza."
+	"settings.downloaders.copy": "Acha nafasi kwa nakala ya ziada kwenye diski ya kufungua wakati hakuna kunakili kunakojulikana kwenda diski ya Maktaba.",
+	"settings.downloaders.builtInHead": "Kilichojengwa ndani ya HolyArrs"
 }

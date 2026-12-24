@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "워치리스트의 TV 프로그램 요청",
 	"accounts.wetrakr.onSite": "WeTrakr 열기",
 	"accounts.wetrakr.reading": "WeTrakr 워치리스트 읽는 중",
-	"accounts.sso.callbackHttp": "http:// 콜백으로는 로그인이 되지 않습니다. HolyArrs를 https:// 주소로 열고(예: 리버스 프록시 뒤) 콜백을 다시 복사하세요."
+	"accounts.sso.callbackHttp": "http:// 콜백으로는 로그인이 되지 않습니다. HolyArrs를 https:// 주소로 열고(예: 리버스 프록시 뒤) 콜백을 다시 복사하세요.",
+	"accounts.theme.hub.resetDone": "{name}을(를) 원래대로 되돌렸습니다",
+	"accounts.theme.hub.listFailed": "테마 목록을 읽지 못했습니다"
 }

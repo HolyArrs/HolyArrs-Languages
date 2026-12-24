@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Taille estimée après décompression, en pourcentage de l'archive",
 	"settings.downloaders.spaceFrom": "Dossier de téléchargement",
 	"settings.downloaders.spaceTo": "Dossier de décompression",
-	"settings.downloaders.copy": "Prévoir la place d'une copie supplémentaire sur le disque de décompression pendant l'import."
+	"settings.downloaders.copy": "Prévoir la place d'une copie supplémentaire sur le disque de décompression quand aucune copie vers le disque de la Bibliothèque n'est connue.",
+	"settings.downloaders.builtInHead": "HolyArrs Intégré"
 }

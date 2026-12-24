@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "从我的观看清单请求剧集",
 	"accounts.wetrakr.onSite": "打开 WeTrakr",
 	"accounts.wetrakr.reading": "正在读取 WeTrakr 观看清单",
-	"accounts.sso.callbackHttp": "使用 http:// 回调地址无法登录。请通过 https:// 地址打开 HolyArrs（例如放在反向代理后面），然后重新复制回调地址。"
+	"accounts.sso.callbackHttp": "使用 http:// 回调地址无法登录。请通过 https:// 地址打开 HolyArrs（例如放在反向代理后面），然后重新复制回调地址。",
+	"accounts.theme.hub.resetDone": "{name} 已恢复原样",
+	"accounts.theme.hub.listFailed": "无法读取主题列表"
 }

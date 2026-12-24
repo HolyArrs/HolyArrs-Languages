@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Mida estimada descomprimida com a percentatge de l'arxiu",
 	"settings.downloaders.spaceFrom": "Carpeta de baixades",
 	"settings.downloaders.spaceTo": "Carpeta de descompressió",
-	"settings.downloaders.copy": "Deixa espai per a una còpia extra a la unitat de descompressió durant la importació."
+	"settings.downloaders.copy": "Deixa espai per a una còpia extra a la unitat de descompressió quan no es coneix cap còpia a la unitat de la Biblioteca.",
+	"settings.downloaders.builtInHead": "Integrats a HolyArrs"
 }

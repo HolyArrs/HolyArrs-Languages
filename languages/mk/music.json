@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Поврзи {n} датотеки",
 	"music.linkedCount": "поврзани",
 	"music.notMatchedCount": "неповрзани",
-	"music.linkDone": "Готово"
+	"music.linkDone": "Готово",
+	"music.genreShown": "прикажан",
+	"music.genreHidden": "скриен"
 }

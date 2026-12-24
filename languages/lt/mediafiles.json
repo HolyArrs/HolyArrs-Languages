@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Anonso failas jau yra",
 	"mediafiles.trailer.none": "Šiam pavadinimui anonso nerasta",
 	"mediafiles.trailer.failed": "Nepavyko atsisiųsti. Bandykite vėliau.",
-	"mediafiles.trailer.couldNot": "Nepavyko pradėti atsisiuntimo"
+	"mediafiles.trailer.couldNot": "Nepavyko pradėti atsisiuntimo",
+	"mediafiles.match.title": "Keisti atitikmenį",
+	"mediafiles.match.search": "Teisingo pavadinimas arba id",
+	"mediafiles.match.note.movie": "Pasirinkite teisingą filmą. Jūsų failai, kopijos ir pasirinkimai išlieka, joks failas neperkeliamas.",
+	"mediafiles.match.note.show": "Pasirinkite teisingą serialą. Jūsų pasirinkimai išlieka, joks failas neperkeliamas, o kiekvienas failas priskiriamas tam pačiam sezono ir epizodo numeriui.",
+	"mediafiles.match.note.artist": "Pasirinkite teisingą atlikėją. Jūsų pasirinkimai išlieka, joks failas neperkeliamas, o failai priskiriami naujo atlikėjo albumams.",
+	"mediafiles.match.now": "Dabartinis atitikmuo",
+	"mediafiles.match.useName": "Naudoti {name}",
+	"mediafiles.match.failed": "Nepavyko pakeisti atitikmens",
+	"mediafiles.match.done": "Dabar susieta su {name}",
+	"mediafiles.match.doneBody.movie": "Pervardyti failus suteiks failams naują pavadinimą",
+	"mediafiles.match.doneBody.show": "Failai be atitinkančio epizodo išvardyti skirtuke Biblioteka",
+	"mediafiles.match.doneBody.artist": "Jo failai priskiriami naujiems albumams"
 }

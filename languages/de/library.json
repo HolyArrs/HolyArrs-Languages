@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Die meisten Dateien, die HolyArrs in diesem Ordner kennt, sind auf einmal weg. Wenn ein Laufwerk oder eine Freigabe nicht eingebunden ist, binde es zuerst ein.",
 	"library.disk.checked": "Verglichene Dateien: {n}",
 	"library.disk.unread": "Dateien, die nicht angesehen werden konnten: {n}",
-	"library.disk.ok": "Alles, was HolyArrs kennt, liegt auf der Festplatte.",
+	"library.disk.ok": "Hier muss nichts repariert werden.",
 	"library.disk.gone": "Nicht auf der Festplatte: {n}",
 	"library.disk.back": "Wieder auf der Festplatte: {n}",
 	"library.disk.titles": "Titel ohne Datei auf der Festplatte: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Staffelordner für {n} Titel geändert",
 	"library.report.seasonFolders.partOne": "Staffelordner für {ok} von {total} Titel geändert",
 	"library.report.seasonFolders.partMany": "Staffelordner für {ok} von {total} Titeln geändert",
-	"library.missingSubs.typeMore": "Die ersten {n} werden angezeigt. Tippe, um den Rest zu finden."
+	"library.missingSubs.typeMore": "Die ersten {n} werden angezeigt. Tippe, um den Rest zu finden.",
+	"library.disk.still": "Früher als fehlend markiert: {n}",
+	"library.disk.stillLeft": "Fehlen noch und werden nicht gesucht: {n}. Aktuell halten ist für sie aus, oder die Kopie ist geschützt oder beschäftigt.",
+	"library.disk.lookAgain": "Erneut danach suchen",
+	"library.disk.confirmLookAgain": "Die aufgelisteten Dateien erneut suchen ({n})? HolyArrs lädt neue Kopien herunter, wenn es sie findet. Ist ein Laufwerk oder eine Freigabe nicht eingehängt, hänge es zuerst ein.",
+	"library.disk.lookingAgain": "Wird erneut gesucht: {n}"
 }

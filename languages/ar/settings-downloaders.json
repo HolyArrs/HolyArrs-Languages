@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "الحجم التقديري بعد فك الضغط كنسبة مئوية من الأرشيف",
 	"settings.downloaders.spaceFrom": "مجلد التنزيل",
 	"settings.downloaders.spaceTo": "مجلد فك الضغط",
-	"settings.downloaders.copy": "إتاحة مساحة لنسخة إضافية على محرك فك الضغط أثناء الاستيراد."
+	"settings.downloaders.copy": "اترك مساحة لنسخة إضافية على محرك فك الضغط عندما لا تكون هناك نسخة معروفة إلى محرك المكتبة.",
+	"settings.downloaders.builtInHead": "المدمج في HolyArrs"
 }

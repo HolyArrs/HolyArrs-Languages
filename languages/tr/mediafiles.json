@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Zaten bir fragman dosyası var",
 	"mediafiles.trailer.none": "Bu başlık için fragman bulunamadı",
 	"mediafiles.trailer.failed": "İndirilemedi. Daha sonra tekrar deneyin.",
-	"mediafiles.trailer.couldNot": "İndirme başlatılamadı"
+	"mediafiles.trailer.couldNot": "İndirme başlatılamadı",
+	"mediafiles.match.title": "Eşleşmeyi değiştir",
+	"mediafiles.match.search": "Doğru olanın adı veya kimliği",
+	"mediafiles.match.note.movie": "Doğru filmi seç. Dosyaların, kopyaların ve seçimlerin kalır, hiçbir dosya taşınmaz.",
+	"mediafiles.match.note.show": "Doğru diziyi seç. Seçimlerin kalır, hiçbir dosya taşınmaz ve her dosya aynı sezon ve bölüm numarasına gider.",
+	"mediafiles.match.note.artist": "Doğru sanatçıyı seç. Seçimlerin kalır, hiçbir dosya taşınmaz ve dosyalar yeni sanatçının albümlerine yerleştirilir.",
+	"mediafiles.match.now": "Şu anki eşleşme",
+	"mediafiles.match.useName": "{name} kullan",
+	"mediafiles.match.failed": "Eşleşme değiştirilemedi",
+	"mediafiles.match.done": "Artık {name} ile eşleşiyor",
+	"mediafiles.match.doneBody.movie": "Dosyaları yeniden adlandır, dosyalarına yeni adı verir",
+	"mediafiles.match.doneBody.show": "Eşleşen bölümü olmayan dosyalar Kütüphane sekmesinde listelenir",
+	"mediafiles.match.doneBody.artist": "Dosyaları yeni albümlere yerleştiriliyor"
 }

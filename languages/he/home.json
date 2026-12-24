@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "בספרייה",
 	"home.requestAdding": "מוסיף עכשיו",
 	"home.requestLooking": "מחפש ריליז",
-	"home.requestMore": "+{n} נוספים"
+	"home.requestMore": "+{n} נוספים",
+	"home.newTitlesTwoWeeks": "כותרים חדשים בשבועיים",
+	"home.newTitles": "כותרים חדשים",
+	"home.workingLow": "פועלים",
+	"home.ofTotal": "מתוך {n}",
+	"home.nFailing": "{n} נכשלים",
+	"home.failing": "נכשלים",
+	"home.failingLow": "נכשלים",
+	"home.warnings": "אזהרות",
+	"home.warnShort": "אזהרה",
+	"home.notices": "הודעות",
+	"home.moreWaiting": "עוד {n} ממתינים",
+	"home.sizeOnDisk": "{size} בדיסק",
+	"home.carousel": "קרוסלה",
+	"home.grabbedToday": "{n} נשלחו להורדה היום",
+	"home.importedLow": "יובאו",
+	"home.failedLow": "נכשלו",
+	"home.nIndexer": "אינדקסרים: {n}"
 }

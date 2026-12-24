@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Στη Βιβλιοθήκη",
 	"home.requestAdding": "Προστίθεται τώρα",
 	"home.requestLooking": "Αναζήτηση κυκλοφορίας",
-	"home.requestMore": "+{n} ακόμη"
+	"home.requestMore": "+{n} ακόμη",
+	"home.newTitlesTwoWeeks": "νέοι τίτλοι σε δύο εβδομάδες",
+	"home.newTitles": "νέοι τίτλοι",
+	"home.workingLow": "λειτουργούν",
+	"home.ofTotal": "από {n}",
+	"home.nFailing": "{n} με αποτυχία",
+	"home.failing": "Με αποτυχία",
+	"home.failingLow": "με αποτυχία",
+	"home.warnings": "Προειδοποιήσεις",
+	"home.warnShort": "Προσοχή",
+	"home.notices": "Ειδοποιήσεις",
+	"home.moreWaiting": "{n} ακόμη σε αναμονή",
+	"home.sizeOnDisk": "{size} στον δίσκο",
+	"home.carousel": "καρουζέλ",
+	"home.grabbedToday": "{n} πάρθηκαν σήμερα",
+	"home.importedLow": "εισήχθησαν",
+	"home.failedLow": "απέτυχαν",
+	"home.nIndexer": "{n} indexer"
 }

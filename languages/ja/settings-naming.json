@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin、Emby、Kodi (NFO)",
 	"settings.naming.idFilesBoth": "両方",
-	"settings.naming.deletedTracks": "削除した曲"
+	"settings.naming.deletedTracks": "削除した曲",
+	"settings.naming.deletedEarlier": "すでに不足とされたファイルはそのままです。それらも探すには、フォルダーで「ディスク上のファイルと照合」を使ってください。「最新に保つ」がオンのものが一覧になります。",
+	"settings.naming.deletedEarlierLink": "ライブラリフォルダーを開く"
 }

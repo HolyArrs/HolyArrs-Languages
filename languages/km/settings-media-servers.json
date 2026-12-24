@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "តែពេលឯកសារត្រូវបានដកចេញប៉ុណ្ណោះ",
 	"settings.mediaServers.pathFrom": "ផ្លូវ HolyArrs",
 	"settings.mediaServers.pathTo": "ថតដដែលនៅលើម៉ាស៊ីនមេ",
-	"settings.mediaServers.pathHint": "តែបើម៉ាស៊ីនមេឃើញឯកសាររបស់អ្នកនៅក្រោមផ្លូវផ្សេង",
+	"settings.mediaServers.pathHint": "តែបើម៉ាស៊ីនមេឃើញឯកសាររបស់អ្នកនៅក្រោមផ្លូវផ្សេង។ បើថតច្រើនត្រូវគ្នា មួយដែលជាក់លាក់បំផុតឈ្នះ។",
 	"settings.mediaServers.webUrl": "អាសយដ្ឋានសម្រាប់កម្មវិធីរុករក",
 	"settings.mediaServers.webUrlHint": "កន្លែងដែលមនុស្សបើកម៉ាស៊ីនមេនៅលើទូរស័ព្ទ ឬកុំព្យូទ័ររបស់ពួកគេ។ បន្ថែមប៊ូតុង បើកក្នុង ទៅទំព័រចំណងជើងដែលវាមាន។ ទុកទទេដើម្បីប្រើអាសយដ្ឋានខាងលើ លុះត្រាតែមានតែ HolyArrs អាចទៅដល់វា (ដូចជា http://jellyfin:8096)។",
 	"settings.mediaServers.local": "ទៅដល់បណ្តាញក្នុងស្រុក",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "បានអានការចាក់ {done} ក្នុងចំណោម {total}",
 	"settings.mediaServers.playback.tautulli.done": "ការនាំចូលចប់ហើយ។ ការចាក់ដែលបានបន្ថែម៖ {added}",
 	"settings.mediaServers.playback.tautulli.stop": "បញ្ឈប់",
-	"settings.mediaServers.playback.tautulli.stopped": "បានបញ្ឈប់ការនាំចូល។ ការចាក់ដែលបានបន្ថែម៖ {added}។ ដំណើរការម្ដងទៀតដើម្បីបន្ត។"
+	"settings.mediaServers.playback.tautulli.stopped": "បានបញ្ឈប់ការនាំចូល។ ការចាក់ដែលបានបន្ថែម៖ {added}។ ដំណើរការម្ដងទៀតដើម្បីបន្ត។",
+	"settings.mediaServers.pathPair": "គូផ្លូវ {n}",
+	"settings.mediaServers.removePath": "លុបគូផ្លូវ {n}"
 }

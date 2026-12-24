@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "የተፈታው መጠን ግምት ከማህደሩ መቶኛ አንጻር",
 	"settings.downloaders.spaceFrom": "የውርድ አቃፊ",
 	"settings.downloaders.spaceTo": "የመፍቻ አቃፊ",
-	"settings.downloaders.copy": "በማስመጣት ጊዜ በመፍቻ ድራይቭ ላይ ለተጨማሪ ቅጂ ቦታ ፍቀድ።"
+	"settings.downloaders.copy": "ወደ ቤተ-መጻሕፍት ድራይቭ መቅዳት ባልታወቀ ጊዜ በመፍቻ ድራይቭ ላይ ለተጨማሪ ቅጂ ቦታ ፍቀድ።",
+	"settings.downloaders.builtInHead": "የHolyArrs አብሮ የተሰራ"
 }

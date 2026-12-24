@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "Bật",
 	"settings.alerts.turnedOn": "{name} đang bật",
 	"settings.alerts.emailLead": "Các máy chủ thư mà HolyArrs dùng để gửi Cảnh báo qua email.",
-	"settings.alerts.everyPlace": "Cho mọi nơi"
+	"settings.alerts.everyPlace": "Cho mọi nơi",
+	"settings.alerts.secPort": "{name} (cổng {port})"
 }

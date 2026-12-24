@@ -462,5 +462,7 @@
 	"music.linkNFiles": "{n} faylı bağla",
 	"music.linkedCount": "bağlandı",
 	"music.notMatchedCount": "uyğunlaşmadı",
-	"music.linkDone": "Hazır"
+	"music.linkDone": "Hazır",
+	"music.genreShown": "göstərilir",
+	"music.genreHidden": "gizlədilib"
 }

@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "HolyArrs આ ફોલ્ડરમાં જે ફાઇલો જાણે છે તેમાંની મોટાભાગની એકસાથે ગાયબ થઈ ગઈ છે. જો કોઈ ડ્રાઇવ કે શેર માઉન્ટ ન હોય, તો પહેલાં તેને માઉન્ટ કરો.",
 	"library.disk.checked": "સરખાવેલી ફાઇલો: {n}",
 	"library.disk.unread": "જોઈ ન શકાયેલી ફાઇલો: {n}",
-	"library.disk.ok": "HolyArrs જે જાણે છે તે બધું ડિસ્ક પર છે.",
+	"library.disk.ok": "અહીં કંઈ સુધારવાની જરૂર નથી.",
 	"library.disk.gone": "ડિસ્ક પર નથી: {n}",
 	"library.disk.back": "ફરી ડિસ્ક પર: {n}",
 	"library.disk.titles": "ડિસ્ક પર ફાઇલ વગરના ટાઇટલ: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "{n} ટાઇટલ પર સીઝન ફોલ્ડર સેટ",
 	"library.report.seasonFolders.partOne": "{total} માંથી {ok} ટાઇટલ પર સીઝન ફોલ્ડર સેટ",
 	"library.report.seasonFolders.partMany": "{total} માંથી {ok} ટાઇટલ પર સીઝન ફોલ્ડર સેટ",
-	"library.missingSubs.typeMore": "પહેલા {n} બતાવે છે. બાકીના શોધવા માટે ટાઇપ કરો."
+	"library.missingSubs.typeMore": "પહેલા {n} બતાવે છે. બાકીના શોધવા માટે ટાઇપ કરો.",
+	"library.disk.still": "પહેલાં ગુમ તરીકે નોંધાયેલી: {n}",
+	"library.disk.stillLeft": "હજી ગુમ અને શોધાતી નથી: {n}. તેમના માટે અપ ટુ ડેટ રાખો બંધ છે, અથવા નકલ સુરક્ષિત કે વ્યસ્ત છે.",
+	"library.disk.lookAgain": "તેને ફરી શોધો",
+	"library.disk.confirmLookAgain": "યાદીમાંની ફાઇલો ફરી શોધવી છે ({n})? મળે ત્યારે HolyArrs નવી નકલો ડાઉનલોડ કરે છે. કોઈ ડ્રાઇવ કે શેર માઉન્ટ ન હોય તો પહેલાં તેને માઉન્ટ કરો.",
+	"library.disk.lookingAgain": "ફરી શોધાય છે: {n}"
 }

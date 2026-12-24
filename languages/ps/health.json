@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "وروستی ځل {when} وکتل شو",
 	"health.sx.updating": "تازه کېږي",
 	"health.sx.copy": "کاپي",
-	"health.sx.noticeSub": "کله چې یوه خپره شي، خبرتیا ښیي"
+	"health.sx.noticeSub": "کله چې یوه خپره شي، خبرتیا ښیي",
+	"health.ip.notReported": "لا نه دی راپور شوی",
+	"health.ip.sameWord": "یو شان",
+	"health.ip.differentWord": "بېل",
+	"health.ip.vpnOn": "ډاونلوډونه د HolyArrs له پتې پرته له بلې پتې تېرېږي. ښکاري چې ستاسو VPN روښانه دی.",
+	"health.ip.showsOnce": "کله چې ډاونلوډر ټریکرونو یا پیرونو ته ورسېږي ښکاري."
 }

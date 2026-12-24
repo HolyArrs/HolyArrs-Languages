@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Kebanyakan fail yang HolyArrs tahu dalam folder ini hilang serentak. Jika pemacu atau perkongsian tidak dilekapkan, lekapkannya dahulu.",
 	"library.disk.checked": "Fail dibandingkan: {n}",
 	"library.disk.unread": "Fail yang tidak dapat diperiksa: {n}",
-	"library.disk.ok": "Semua yang HolyArrs tahu ada pada cakera.",
+	"library.disk.ok": "Tiada apa yang perlu dibaiki di sini.",
 	"library.disk.gone": "Tiada pada cakera: {n}",
 	"library.disk.back": "Kembali pada cakera: {n}",
 	"library.disk.titles": "Tajuk tanpa fail pada cakera: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Folder musim diubah pada {n} tajuk",
 	"library.report.seasonFolders.partOne": "Folder musim diubah pada {ok} daripada {total} tajuk",
 	"library.report.seasonFolders.partMany": "Folder musim diubah pada {ok} daripada {total} tajuk",
-	"library.missingSubs.typeMore": "Memaparkan {n} yang pertama. Taip untuk mencari yang selebihnya."
+	"library.missingSubs.typeMore": "Memaparkan {n} yang pertama. Taip untuk mencari yang selebihnya.",
+	"library.disk.still": "Ditandakan hilang sebelum ini: {n}",
+	"library.disk.stillLeft": "Masih hilang dan tidak dicari: {n}. Kekalkan terkini dimatikan untuknya, atau salinannya dilindungi atau sedang sibuk.",
+	"library.disk.lookAgain": "Cari semula",
+	"library.disk.confirmLookAgain": "Cari semula fail yang disenaraikan ({n})? HolyArrs memuat turun salinan baharu apabila menemuinya. Jika pemacu atau perkongsian belum dilekapkan, lekapkan dahulu.",
+	"library.disk.lookingAgain": "Mencari semula: {n}"
 }

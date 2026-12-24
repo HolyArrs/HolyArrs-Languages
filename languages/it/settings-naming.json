@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby e Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Entrambi",
-	"settings.naming.deletedTracks": "Tracce eliminate"
+	"settings.naming.deletedTracks": "Tracce eliminate",
+	"settings.naming.deletedEarlier": "I file già segnati come mancanti restano come sono. Per cercare anche quelli, usa Confronta i file con il disco sulla cartella. Elenca quelli con Tieni aggiornato attivo.",
+	"settings.naming.deletedEarlierLink": "Apri Cartelle della Libreria"
 }

@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "Faqat fayllar olib tashlanganda",
 	"settings.mediaServers.pathFrom": "HolyArrs yo‘li",
 	"settings.mediaServers.pathTo": "Serverdagi o‘sha papka",
-	"settings.mediaServers.pathHint": "Faqat server fayllaringizni boshqa yo‘lda ko‘rsa",
+	"settings.mediaServers.pathHint": "Faqat server fayllaringizni boshqa yo‘lda ko‘rsa. Bir nechta papka mos kelsa, eng aniqrog‘i tanlanadi.",
 	"settings.mediaServers.webUrl": "Brauzerlar uchun manzil",
 	"settings.mediaServers.webUrlHint": "Odamlar serverni telefon yoki kompyuterda qayerda ochadi. Unda bor nom sahifalariga Ochish tugmasini qo‘shadi. Yuqoridagi manzildan foydalanish uchun bo‘sh qoldiring, agar unga faqat HolyArrs yeta olmasa (masalan, http://jellyfin:8096).",
 	"settings.mediaServers.local": "Mahalliy tarmoqqa ulanish",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "{total} ta ijrodan {done} tasi o‘qildi",
 	"settings.mediaServers.playback.tautulli.done": "Import tugadi. Qo‘shilgan ijrolar: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "To‘xtatish",
-	"settings.mediaServers.playback.tautulli.stopped": "Import to‘xtatildi. Qo‘shilgan ijrolar: {added}. Davom ettirish uchun qayta ishga tushiring."
+	"settings.mediaServers.playback.tautulli.stopped": "Import to‘xtatildi. Qo‘shilgan ijrolar: {added}. Davom ettirish uchun qayta ishga tushiring.",
+	"settings.mediaServers.pathPair": "Yo‘l juftligi {n}",
+	"settings.mediaServers.removePath": "{n}-yo‘l juftligini olib tashlash"
 }

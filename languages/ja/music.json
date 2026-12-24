@@ -462,5 +462,7 @@
 	"music.linkNFiles": "{n} ファイルをリンク",
 	"music.linkedCount": "リンク済み",
 	"music.notMatchedCount": "一致なし",
-	"music.linkDone": "完了"
+	"music.linkDone": "完了",
+	"music.genreShown": "表示中",
+	"music.genreHidden": "非表示"
 }

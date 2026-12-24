@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "上次檢查 {when}",
 	"health.sx.updating": "更新中",
 	"health.sx.copy": "複製",
-	"health.sx.noticeSub": "有新版本時顯示通知"
+	"health.sx.noticeSub": "有新版本時顯示通知",
+	"health.ip.notReported": "尚未回報",
+	"health.ip.sameWord": "相同",
+	"health.ip.differentWord": "不同",
+	"health.ip.vpnOn": "下載走的位址與 HolyArrs 不同。你的 VPN 看起來已開啟。",
+	"health.ip.showsOnce": "下載器連上 Tracker 或節點後才會顯示。"
 }

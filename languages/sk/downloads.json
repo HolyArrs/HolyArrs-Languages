@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Prihlásenie zlyhalo",
 	"downloads.hp.signedIn": "Prihlásený",
 	"downloads.hp.signedOut": "Odhlásený",
-	"downloads.hp.siloPaths": "Skontrolujte, či Silo vidí tento priečinok. Ak sa cesty líšia, skontrolujte mapovanie ciest v Nastavenia > Mediálne servery.",
+	"downloads.hp.siloPaths": "Skontrolujte, že Silo tento priečinok vidí. Ak je tam cesta iná, pridajte dvojicu ciest v Nastavenia > Mediálne servery.",
 	"downloads.hp.todayAt": "Dnes, {time}",
 	"downloads.hp.when": "Kedy",
 	"downloads.hp.why": "Prečo",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs nemohol tento prenos pozastaviť ani obnoviť. Skontrolujte sťahovač.",
 	"downloads.space.behind": "Čaká sa na {name}.",
 	"downloads.space.short": "Chýba ešte {size}.",
-	"downloads.filePoints.language": "Nie je v jazyku, ktorý chcú Pravidlá výberu"
+	"downloads.filePoints.language": "Nie je v jazyku, ktorý chcú Pravidlá výberu",
+	"downloads.cm.showMore": "Zobraziť viac ({shown} z {total})",
+	"downloads.hl.matchChanged": "Teraz priradené k {to}, predtým to bolo {from}",
+	"downloads.hl.addedYou": "Pridané do Knižnice vami",
+	"downloads.hl.addedAskYou": "Pridané na vašu žiadosť",
+	"downloads.hpage.view": "Zobrazenie histórie",
+	"downloads.hpage.groups": "Od skupín, ktoré sledujete"
 }

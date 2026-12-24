@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Länka {n} filer",
 	"music.linkedCount": "länkade",
 	"music.notMatchedCount": "ej matchade",
-	"music.linkDone": "Klar"
+	"music.linkDone": "Klar",
+	"music.genreShown": "visas",
+	"music.genreHidden": "dold"
 }

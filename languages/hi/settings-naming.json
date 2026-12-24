@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby और Kodi (NFO)",
 	"settings.naming.idFilesBoth": "दोनों",
-	"settings.naming.deletedTracks": "हटाए गए ट्रैक"
+	"settings.naming.deletedTracks": "हटाए गए ट्रैक",
+	"settings.naming.deletedEarlier": "पहले से गायब बताई गई फ़ाइलें वैसी ही रहती हैं। उन्हें भी खोजने के लिए फ़ोल्डर पर फ़ाइलों को डिस्क से मिलाएं चलाएँ। यह उन्हें दिखाता है जिनके लिए अप-टू-डेट रखें चालू है।",
+	"settings.naming.deletedEarlierLink": "लाइब्रेरी फ़ोल्डर खोलें"
 }

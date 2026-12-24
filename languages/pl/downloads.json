@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Logowanie nie powiodło się",
 	"downloads.hp.signedIn": "Zalogowano",
 	"downloads.hp.signedOut": "Wylogowano",
-	"downloads.hp.siloPaths": "Sprawdź, czy Silo widzi ten folder. Jeśli ścieżki się różnią, sprawdź mapowanie ścieżek w Ustawienia > Serwery multimediów.",
+	"downloads.hp.siloPaths": "Sprawdź, czy Silo widzi ten folder. Jeśli ścieżka jest tam inna, dodaj parę ścieżek w Ustawienia > Serwery multimediów.",
 	"downloads.hp.todayAt": "Dziś, {time}",
 	"downloads.hp.when": "Kiedy",
 	"downloads.hp.why": "Dlaczego",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs nie mógł wstrzymać ani wznowić tego transferu. Sprawdź downloader.",
 	"downloads.space.behind": "Oczekiwanie na: {name}.",
 	"downloads.space.short": "Brakuje jeszcze {size}.",
-	"downloads.filePoints.language": "Nie jest w języku, którego chcą Reguły wyboru"
+	"downloads.filePoints.language": "Nie jest w języku, którego chcą Reguły wyboru",
+	"downloads.cm.showMore": "Pokaż więcej ({shown} z {total})",
+	"downloads.hl.matchChanged": "Teraz dopasowano do {to}, wcześniej: {from}",
+	"downloads.hl.addedYou": "Dodane do Biblioteki przez ciebie",
+	"downloads.hl.addedAskYou": "Dodane po twojej prośbie",
+	"downloads.hpage.view": "Widok historii",
+	"downloads.hpage.groups": "Od grup, które obserwujesz"
 }

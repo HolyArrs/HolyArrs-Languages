@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Solicitar series de mi lista de seguimiento",
 	"accounts.wetrakr.onSite": "Abrir WeTrakr",
 	"accounts.wetrakr.reading": "Leyendo la lista de seguimiento de WeTrakr",
-	"accounts.sso.callbackHttp": "El inicio de sesión no funcionará con una dirección de retorno http://. Abre HolyArrs en su dirección https:// (por ejemplo, detrás de un proxy inverso) y vuelve a copiar la dirección de retorno."
+	"accounts.sso.callbackHttp": "El inicio de sesión no funcionará con una dirección de retorno http://. Abre HolyArrs en su dirección https:// (por ejemplo, detrás de un proxy inverso) y vuelve a copiar la dirección de retorno.",
+	"accounts.theme.hub.resetDone": "{name} vuelve a ser el original",
+	"accounts.theme.hub.listFailed": "No se pudo leer la lista de temas"
 }

@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "Troi ymlaen",
 	"settings.alerts.turnedOn": "Mae {name} ymlaen",
 	"settings.alerts.emailLead": "Y gweinyddion post y mae HolyArrs yn eu defnyddio i anfon Rhybuddion drwy e-bost.",
-	"settings.alerts.everyPlace": "Ar gyfer pob lle"
+	"settings.alerts.everyPlace": "Ar gyfer pob lle",
+	"settings.alerts.secPort": "{name} (porth {port})"
 }

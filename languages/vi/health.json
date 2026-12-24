@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Kiểm tra lần cuối {when}",
 	"health.sx.updating": "Đang cập nhật",
 	"health.sx.copy": "Sao chép",
-	"health.sx.noticeSub": "Hiện thông báo khi có bản mới"
+	"health.sx.noticeSub": "Hiện thông báo khi có bản mới",
+	"health.ip.notReported": "chưa được báo",
+	"health.ip.sameWord": "giống nhau",
+	"health.ip.differentWord": "khác nhau",
+	"health.ip.vpnOn": "Lượt tải đi qua địa chỉ khác với HolyArrs. VPN của bạn có vẻ đang bật.",
+	"health.ip.showsOnce": "Sẽ hiện khi Trình tải kết nối được với tracker hoặc peer."
 }

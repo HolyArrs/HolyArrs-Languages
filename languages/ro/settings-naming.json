@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby și Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Ambele",
-	"settings.naming.deletedTracks": "Piese șterse"
+	"settings.naming.deletedTracks": "Piese șterse",
+	"settings.naming.deletedEarlier": "Fișierele deja marcate ca lipsă rămân așa. Ca să le cauți și pe acelea, folosește Verifică fișierele pe disc pe dosar. Sunt listate cele cu Ține la zi pornit.",
+	"settings.naming.deletedEarlierLink": "Deschide dosarele Bibliotecii"
 }

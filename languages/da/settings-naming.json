@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby og Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Begge",
-	"settings.naming.deletedTracks": "Slettede spor"
+	"settings.naming.deletedTracks": "Slettede spor",
+	"settings.naming.deletedEarlier": "Filer, der allerede er markeret som manglende, bliver ved med at være det. Brug Tjek filer mod disken på mappen for også at søge efter dem. Listen viser dem med Hold opdateret slået til.",
+	"settings.naming.deletedEarlierLink": "Åbn biblioteksmapper"
 }

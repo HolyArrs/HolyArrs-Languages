@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Paskutinį kartą patikrinta {when}",
 	"health.sx.updating": "Atnaujinama",
 	"health.sx.copy": "Kopijuoti",
-	"health.sx.noticeSub": "Parodo pranešimą, kai yra naujinys"
+	"health.sx.noticeSub": "Parodo pranešimą, kai yra naujinys",
+	"health.ip.notReported": "dar nepranešta",
+	"health.ip.sameWord": "toks pat",
+	"health.ip.differentWord": "kitoks",
+	"health.ip.vpnOn": "Atsisiuntimai eina kitu adresu nei HolyArrs. Panašu, kad VPN įjungtas.",
+	"health.ip.showsOnce": "Rodoma, kai atsisiuntėjas pasiekia sekiklius ar siuntėjus."
 }

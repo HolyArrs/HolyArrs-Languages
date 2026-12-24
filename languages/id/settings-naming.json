@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby, dan Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Keduanya",
-	"settings.naming.deletedTracks": "Trek yang dihapus"
+	"settings.naming.deletedTracks": "Trek yang dihapus",
+	"settings.naming.deletedEarlier": "File yang sudah ditandai hilang tetap seperti itu. Untuk mencarinya juga, gunakan Cocokkan file dengan disk pada folder. Yang mengaktifkan Jaga tetap mutakhir akan tercantum.",
+	"settings.naming.deletedEarlierLink": "Buka folder Pustaka"
 }

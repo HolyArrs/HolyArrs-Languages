@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "Slegs wanneer lêers verwyder is",
 	"settings.mediaServers.pathFrom": "HolyArrs-pad",
 	"settings.mediaServers.pathTo": "Selfde vouer op die bediener",
-	"settings.mediaServers.pathHint": "Slegs as die bediener jou lêers onder 'n ander pad sien",
+	"settings.mediaServers.pathHint": "Net as die bediener jou lêers onder 'n ander pad sien. As verskeie vouers pas, wen die mees spesifieke een.",
 	"settings.mediaServers.webUrl": "Adres vir blaaiers",
 	"settings.mediaServers.webUrlHint": "Waar mense die bediener op hul foon of rekenaar oopmaak. Voeg 'n Maak oop in-knoppie by die titelblaaie wat dit het. Laat leeg om die adres hierbo te gebruik, tensy slegs HolyArrs dit kan bereik (soos http://jellyfin:8096).",
 	"settings.mediaServers.local": "Bereik die plaaslike netwerk",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "{done} van {total} speelbeurte gelees",
 	"settings.mediaServers.playback.tautulli.done": "Invoer klaar. Speelbeurte bygevoeg: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "Stop",
-	"settings.mediaServers.playback.tautulli.stopped": "Invoer gestop. Speelbeurte bygevoeg: {added}. Laat dit weer loop om voort te gaan."
+	"settings.mediaServers.playback.tautulli.stopped": "Invoer gestop. Speelbeurte bygevoeg: {added}. Laat dit weer loop om voort te gaan.",
+	"settings.mediaServers.pathPair": "Padpaar {n}",
+	"settings.mediaServers.removePath": "Verwyder padpaar {n}"
 }

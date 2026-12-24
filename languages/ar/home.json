@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "في المكتبة",
 	"home.requestAdding": "تجري إضافته الآن",
 	"home.requestLooking": "جارٍ البحث عن إصدار",
-	"home.requestMore": "+{n} أخرى"
+	"home.requestMore": "+{n} أخرى",
+	"home.newTitlesTwoWeeks": "أعمال جديدة خلال أسبوعين",
+	"home.newTitles": "أعمال جديدة",
+	"home.workingLow": "يعمل",
+	"home.ofTotal": "من {n}",
+	"home.nFailing": "{n} متعطلة",
+	"home.failing": "متعطلة",
+	"home.failingLow": "متعطلة",
+	"home.warnings": "التحذيرات",
+	"home.warnShort": "تحذير",
+	"home.notices": "التنبيهات",
+	"home.moreWaiting": "{n} أخرى بالانتظار",
+	"home.sizeOnDisk": "{size} على القرص",
+	"home.carousel": "شريط دوّار",
+	"home.grabbedToday": "{n} أُرسلت للتنزيل اليوم",
+	"home.importedLow": "مستوردة",
+	"home.failedLow": "فشلت",
+	"home.nIndexer": "{n} مفهرس"
 }

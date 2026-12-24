@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "فقط وقتی فایل‌ها حذف شده باشند",
 	"settings.mediaServers.pathFrom": "مسیر HolyArrs",
 	"settings.mediaServers.pathTo": "همان پوشه در سرور",
-	"settings.mediaServers.pathHint": "فقط اگر سرور فایل‌هایت را زیر مسیر دیگری می‌بیند",
+	"settings.mediaServers.pathHint": "فقط اگر سرور فایل‌هایت را زیر مسیر دیگری می‌بیند. اگر چند پوشه مطابقت داشته باشند، دقیق‌ترین برنده است.",
 	"settings.mediaServers.webUrl": "نشانی برای مرورگرها",
 	"settings.mediaServers.webUrlHint": "نشانی‌ای که همه سرور را با آن روی گوشی یا رایانه باز می‌کنند. دکمهٔ باز کردن را به صفحهٔ عنوان‌هایی که دارد اضافه می‌کند. خالی بگذارید تا نشانی بالا استفاده شود، مگر اینکه فقط HolyArrs به آن برسد (مثل http://jellyfin:8096).",
 	"settings.mediaServers.local": "دسترسی به شبکه محلی",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "{done} از {total} پخش خوانده شد",
 	"settings.mediaServers.playback.tautulli.done": "وارد کردن تمام شد. پخش‌های اضافه‌شده: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "توقف",
-	"settings.mediaServers.playback.tautulli.stopped": "وارد کردن متوقف شد. پخش‌های اضافه‌شده: {added}. برای ادامه دوباره اجرایش کنید."
+	"settings.mediaServers.playback.tautulli.stopped": "وارد کردن متوقف شد. پخش‌های اضافه‌شده: {added}. برای ادامه دوباره اجرایش کنید.",
+	"settings.mediaServers.pathPair": "جفت مسیر {n}",
+	"settings.mediaServers.removePath": "حذف جفت مسیر {n}"
 }

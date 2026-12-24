@@ -462,5 +462,7 @@
 	"music.linkNFiles": "{n} फाइलहरू जोड्नुहोस्",
 	"music.linkedCount": "जोडिएका",
 	"music.notMatchedCount": "नमिलेका",
-	"music.linkDone": "सकियो"
+	"music.linkDone": "सकियो",
+	"music.genreShown": "देखाइएको",
+	"music.genreHidden": "लुकाइएको"
 }

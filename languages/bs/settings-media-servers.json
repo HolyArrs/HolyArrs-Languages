@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "Samo kad su datoteke uklonjene",
 	"settings.mediaServers.pathFrom": "HolyArrs putanja",
 	"settings.mediaServers.pathTo": "Isti folder na serveru",
-	"settings.mediaServers.pathHint": "Samo ako server vidi tvoje datoteke pod drugom putanjom",
+	"settings.mediaServers.pathHint": "Samo ako server vidi tvoje datoteke pod drugom putanjom. Ako odgovara više foldera, vrijedi najprecizniji.",
 	"settings.mediaServers.webUrl": "Adresa za preglednike",
 	"settings.mediaServers.webUrlHint": "Adresa na kojoj svi otvaraju server na mobitelu ili računaru. Dodaje dugme Otvori na stranice naslova koje server ima. Ostavi prazno za adresu iznad, osim ako do nje dolazi samo HolyArrs (kao http://jellyfin:8096).",
 	"settings.mediaServers.local": "Pristupi lokalnoj mreži",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "Pročitano {done} od {total} reprodukcija",
 	"settings.mediaServers.playback.tautulli.done": "Uvoz je završen. Dodano reprodukcija: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "Zaustavi",
-	"settings.mediaServers.playback.tautulli.stopped": "Uvoz je zaustavljen. Dodano reprodukcija: {added}. Pokreni ga ponovo da nastaviš."
+	"settings.mediaServers.playback.tautulli.stopped": "Uvoz je zaustavljen. Dodano reprodukcija: {added}. Pokreni ga ponovo da nastaviš.",
+	"settings.mediaServers.pathPair": "Par putanja {n}",
+	"settings.mediaServers.removePath": "Ukloni par putanja {n}"
 }

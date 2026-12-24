@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "開啟",
 	"settings.alerts.turnedOn": "{name} 已開啟",
 	"settings.alerts.emailLead": "HolyArrs 透過電子郵件傳送通知時使用的郵件伺服器。",
-	"settings.alerts.everyPlace": "適用於每個位置"
+	"settings.alerts.everyPlace": "適用於每個位置",
+	"settings.alerts.secPort": "{name}（連接埠 {port}）"
 }

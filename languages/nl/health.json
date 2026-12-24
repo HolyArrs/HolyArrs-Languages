@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Laatst gecontroleerd {when}",
 	"health.sx.updating": "Bezig met updaten",
 	"health.sx.copy": "Kopiëren",
-	"health.sx.noticeSub": "Toont een melding als er een is"
+	"health.sx.noticeSub": "Toont een melding als er een is",
+	"health.ip.notReported": "nog niet gemeld",
+	"health.ip.sameWord": "hetzelfde",
+	"health.ip.differentWord": "anders",
+	"health.ip.vpnOn": "Downloads gaan via een ander adres dan HolyArrs. Je VPN lijkt aan te staan.",
+	"health.ip.showsOnce": "Verschijnt zodra de Downloader trackers of peers bereikt."
 }

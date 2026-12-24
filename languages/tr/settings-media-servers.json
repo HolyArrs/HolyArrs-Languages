@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "Yalnızca dosyalar kaldırıldığında",
 	"settings.mediaServers.pathFrom": "HolyArrs yolu",
 	"settings.mediaServers.pathTo": "Sunucudaki aynı klasör",
-	"settings.mediaServers.pathHint": "Yalnızca sunucu dosyalarını başka bir yolda görüyorsa",
+	"settings.mediaServers.pathHint": "Yalnızca sunucu dosyalarını başka bir yolda görüyorsa. Birden fazla klasör eşleşirse en özel olanı kazanır.",
 	"settings.mediaServers.webUrl": "Tarayıcılar için adres",
 	"settings.mediaServers.webUrlHint": "Herkesin sunucuyu telefonda veya bilgisayarda açtığı adres. Sunucuda olan başlıkların sayfalarına Aç düğmesi ekler. Yukarıdaki adresi kullanmak için boş bırakın; yalnızca HolyArrs ulaşabiliyorsa kullanılmaz (http://jellyfin:8096 gibi).",
 	"settings.mediaServers.local": "Yerel ağa eriş",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "{total} oynatmanın {done} tanesi okundu",
 	"settings.mediaServers.playback.tautulli.done": "İçe aktarma bitti. Eklenen oynatma: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "Durdur",
-	"settings.mediaServers.playback.tautulli.stopped": "İçe aktarma durduruldu. Eklenen oynatma: {added}. Devam etmek için yeniden çalıştır."
+	"settings.mediaServers.playback.tautulli.stopped": "İçe aktarma durduruldu. Eklenen oynatma: {added}. Devam etmek için yeniden çalıştır.",
+	"settings.mediaServers.pathPair": "Yol çifti {n}",
+	"settings.mediaServers.removePath": "{n} numaralı yol çiftini kaldır"
 }

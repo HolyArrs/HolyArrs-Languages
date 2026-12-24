@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Albom Buraxılışında çatışa bilməyən treklər",
 	"settings.search.toleranceHint": "0 hər treki tələb edir; -1 yoxlamanı ötürür",
 	"settings.search.nameShowsAudio": "Səs dilini göstərməyən Buraxılışları keç",
-	"settings.search.nameShowsAudioHint": "Versiya və ya onun Keyfiyyət qaydaları səs dili tələb edəndə, adında yalnız MULTI və ya DUAL olan, yaxud dili olmayan Buraxılışlar yükləmədən əvvəl keçilir. Orijinal dilin uyğun olduğu qaydalar onları yenə götürür. Söndürülüb: dili göstərən adlar yenə əvvəldə gəlir, fayl isə idxalda qərar verir."
+	"settings.search.nameShowsAudioHint": "Versiya və ya onun Keyfiyyət qaydaları səs dili tələb edəndə, adında yalnız MULTI və ya DUAL olan, yaxud dili olmayan Buraxılışlar yükləmədən əvvəl keçilir. Orijinal dilin uyğun olduğu qaydalar onları yenə götürür. Söndürülüb: dili göstərən adlar yenə əvvəldə gəlir, fayl isə idxalda qərar verir.",
+	"settings.search.groups": "İzlənən buraxılış qrupları",
+	"settings.search.groupsHint": "Buraxılış qrupunu adı ilə izləyin. Onun yeni buraxılışları Tarixçədə, {tab} altında görünür."
 }

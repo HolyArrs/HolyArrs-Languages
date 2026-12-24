@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby va Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Ikkalasi",
-	"settings.naming.deletedTracks": "O‘chirilgan treklar"
+	"settings.naming.deletedTracks": "O‘chirilgan treklar",
+	"settings.naming.deletedEarlier": "Allaqachon yetishmayapti deb belgilangan fayllar o‘zgarishsiz qoladi. Ularni ham qidirish uchun papkada Fayllarni disk bilan solishtirish amalidan foydalaning. U Yangilab borish yoqilganlarini ko‘rsatadi.",
+	"settings.naming.deletedEarlierLink": "Kutubxona papkalarini ochish"
 }

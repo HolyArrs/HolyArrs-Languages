@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby અને Kodi (NFO)",
 	"settings.naming.idFilesBoth": "બંને",
-	"settings.naming.deletedTracks": "કાઢેલા ટ્રેક"
+	"settings.naming.deletedTracks": "કાઢેલા ટ્રેક",
+	"settings.naming.deletedEarlier": "પહેલેથી ગુમ તરીકે નોંધાયેલી ફાઇલો એમ જ રહે છે. તેમને પણ શોધવા માટે ફોલ્ડર પર ફાઇલોને ડિસ્ક સાથે સરખાવો વાપરો. જેમના માટે અપ ટુ ડેટ રાખો ચાલુ છે તે તેમાં દેખાય છે.",
+	"settings.naming.deletedEarlierLink": "લાઇબ્રેરી ફોલ્ડર ખોલો"
 }

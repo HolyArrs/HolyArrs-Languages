@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Dauguma failų, kuriuos HolyArrs žino šiame aplanke, dingo vienu metu. Jei diskas ar bendras aplankas neprijungtas, pirmiausia jį prijunkite.",
 	"library.disk.checked": "Palyginta failų: {n}",
 	"library.disk.unread": "Failų, kurių nepavyko peržiūrėti: {n}",
-	"library.disk.ok": "Viskas, ką žino HolyArrs, yra diske.",
+	"library.disk.ok": "Čia nieko taisyti nereikia.",
 	"library.disk.gone": "Nėra diske: {n}",
 	"library.disk.back": "Vėl diske: {n}",
 	"library.disk.titles": "Pavadinimai be failo diske: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Sezonų aplankai pakeisti {n} kūriniams",
 	"library.report.seasonFolders.partOne": "Sezonų aplankai pakeisti {ok} iš {total} kūrinio",
 	"library.report.seasonFolders.partMany": "Sezonų aplankai pakeisti {ok} iš {total} kūrinių",
-	"library.missingSubs.typeMore": "Rodomi pirmieji {n}. Rašykite, kad rastumėte kitus."
+	"library.missingSubs.typeMore": "Rodomi pirmieji {n}. Rašykite, kad rastumėte kitus.",
+	"library.disk.still": "Anksčiau pažymėta kaip trūkstami: {n}",
+	"library.disk.stillLeft": "Vis dar trūksta ir neieškoma: {n}. Jiems išjungta Laikyti naujausią arba kopija apsaugota ar užimta.",
+	"library.disk.lookAgain": "Ieškoti jų dar kartą",
+	"library.disk.confirmLookAgain": "Dar kartą ieškoti išvardytų failų ({n})? Radęs HolyArrs atsisiųs naujas kopijas. Jei diskas ar bendrinamas aplankas neprijungtas, pirma jį prijunkite.",
+	"library.disk.lookingAgain": "Ieškoma dar kartą: {n}"
 }

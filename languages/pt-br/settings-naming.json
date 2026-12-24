@@ -116,5 +116,7 @@
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby e Kodi (NFO)",
 	"settings.naming.idFilesBoth": "Ambos",
-	"settings.naming.deletedTracks": "Faixas apagadas"
+	"settings.naming.deletedTracks": "Faixas apagadas",
+	"settings.naming.deletedEarlier": "Os arquivos já marcados como faltando ficam como estão. Para procurar também por eles, use Verificar arquivos no disco na pasta. Ele lista os que têm Manter em dia ligado.",
+	"settings.naming.deletedEarlierLink": "Abrir Pastas da Biblioteca"
 }

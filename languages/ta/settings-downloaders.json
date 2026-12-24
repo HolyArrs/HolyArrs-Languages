@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "காப்பகத்தின் சதவீதமாக மதிப்பிடப்பட்ட பிரிக்கப்பட்ட அளவு",
 	"settings.downloaders.spaceFrom": "பதிவிறக்கக் கோப்புறை",
 	"settings.downloaders.spaceTo": "பிரிப்புக் கோப்புறை",
-	"settings.downloaders.copy": "இறக்குமதியின் போது பிரிப்பு இயக்ககத்தில் கூடுதல் நகலுக்கு இடம் விடு."
+	"settings.downloaders.copy": "நூலக இயக்ககத்தில் நகல் எதுவும் தெரியாதபோது, பிரிப்பு இயக்ககத்தில் கூடுதல் நகலுக்கு இடம் விடு.",
+	"settings.downloaders.builtInHead": "HolyArrs உள்ளமைந்தது"
 }

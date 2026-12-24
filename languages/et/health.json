@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Viimati kontrollitud {when}",
 	"health.sx.updating": "Uuendan",
 	"health.sx.copy": "Kopeeri",
-	"health.sx.noticeSub": "Näitab teadet, kui uus versioon ilmub"
+	"health.sx.noticeSub": "Näitab teadet, kui uus versioon ilmub",
+	"health.ip.notReported": "pole veel teatatud",
+	"health.ip.sameWord": "sama",
+	"health.ip.differentWord": "erinev",
+	"health.ip.vpnOn": "Allalaadimised käivad teise aadressi kaudu kui HolyArrs. VPN paistab olevat sees.",
+	"health.ip.showsOnce": "Kuvatakse, kui allalaadija jõuab jälgijate või partneriteni."
 }

@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "Washa",
 	"settings.alerts.turnedOn": "{name} imewashwa",
 	"settings.alerts.emailLead": "Seva za barua ambazo HolyArrs hutumia kutuma Arifa kwa barua pepe.",
-	"settings.alerts.everyPlace": "Kwa kila mahali"
+	"settings.alerts.everyPlace": "Kwa kila mahali",
+	"settings.alerts.secPort": "{name} (port {port})"
 }

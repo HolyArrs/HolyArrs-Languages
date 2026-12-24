@@ -59,5 +59,7 @@
 	"settings.search.tolerance": "Raidat, jotka albumijulkaisusta saa puuttua",
 	"settings.search.toleranceHint": "0 vaatii jokaisen raidan; -1 ohittaa tarkistuksen",
 	"settings.search.nameShowsAudio": "Ohita julkaisut, jotka eivät nimeä äänen kieltä",
-	"settings.search.nameShowsAudioHint": "Kun Versio tai sen Laatusäännöt vaativat äänen kielen, julkaisut, joiden nimessä on vain MULTI tai DUAL tai ei kieltä lainkaan, ohitetaan ennen latausta. Säännöt, joille alkuperäinen kieli kelpaa, hyväksyvät ne silti. Pois: nimet, jotka näyttävät kielen, tulevat silti ensin, ja tiedosto ratkaisee tuonnissa."
+	"settings.search.nameShowsAudioHint": "Kun Versio tai sen Laatusäännöt vaativat äänen kielen, julkaisut, joiden nimessä on vain MULTI tai DUAL tai ei kieltä lainkaan, ohitetaan ennen latausta. Säännöt, joille alkuperäinen kieli kelpaa, hyväksyvät ne silti. Pois: nimet, jotka näyttävät kielen, tulevat silti ensin, ja tiedosto ratkaisee tuonnissa.",
+	"settings.search.groups": "Seuratut julkaisuryhmät",
+	"settings.search.groupsHint": "Seuraa julkaisuryhmää nimellä. Sen uudet julkaisut näkyvät Historiassa kohdassa {tab}."
 }

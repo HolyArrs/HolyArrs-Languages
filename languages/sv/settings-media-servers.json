@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "Bara när filer har tagits bort",
 	"settings.mediaServers.pathFrom": "HolyArrs sökväg",
 	"settings.mediaServers.pathTo": "Samma mapp på servern",
-	"settings.mediaServers.pathHint": "Bara om servern ser dina filer under en annan sökväg",
+	"settings.mediaServers.pathHint": "Bara om servern ser dina filer under en annan sökväg. Om flera mappar matchar gäller den mest specifika.",
 	"settings.mediaServers.webUrl": "Adress för webbläsare",
 	"settings.mediaServers.webUrlHint": "Där folk öppnar servern på mobilen eller datorn. Lägger till en Öppna-knapp på sidorna för titlar den har. Lämna tomt för att använda adressen ovan, om inte bara HolyArrs når den (som http://jellyfin:8096).",
 	"settings.mediaServers.local": "Nå det lokala nätverket",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "{done} av {total} uppspelningar lästa",
 	"settings.mediaServers.playback.tautulli.done": "Importen är klar. Tillagda uppspelningar: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "Stoppa",
-	"settings.mediaServers.playback.tautulli.stopped": "Importen stoppades. Tillagda uppspelningar: {added}. Kör den igen för att fortsätta."
+	"settings.mediaServers.playback.tautulli.stopped": "Importen stoppades. Tillagda uppspelningar: {added}. Kör den igen för att fortsätta.",
+	"settings.mediaServers.pathPair": "Sökvägspar {n}",
+	"settings.mediaServers.removePath": "Ta bort sökvägspar {n}"
 }

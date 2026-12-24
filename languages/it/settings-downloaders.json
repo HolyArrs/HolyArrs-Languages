@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Dimensione stimata dopo l'estrazione, in percentuale dell'archivio",
 	"settings.downloaders.spaceFrom": "Cartella di download",
 	"settings.downloaders.spaceTo": "Cartella di estrazione",
-	"settings.downloaders.copy": "Lascia spazio per una copia extra sull'unità di estrazione durante l'importazione."
+	"settings.downloaders.copy": "Lascia spazio per una copia extra sull'unità di estrazione quando non risulta nessuna copia verso l'unità della Libreria.",
+	"settings.downloaders.builtInHead": "Integrati in HolyArrs"
 }

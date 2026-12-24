@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Проценета распакувана големина како процент од архивата",
 	"settings.downloaders.spaceFrom": "Папка за преземање",
 	"settings.downloaders.spaceTo": "Папка за распакување",
-	"settings.downloaders.copy": "Остави простор за дополнителна копија на дискот за распакување при увоз."
+	"settings.downloaders.copy": "Остави простор за дополнителна копија на дискот за распакување кога не е позната копија на дискот на Библиотеката.",
+	"settings.downloaders.builtInHead": "Вграден во HolyArrs"
 }

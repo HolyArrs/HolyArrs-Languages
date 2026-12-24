@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Lidh {n} skedarë",
 	"music.linkedCount": "të lidhur",
 	"music.notMatchedCount": "pa përputhje",
-	"music.linkDone": "U krye"
+	"music.linkDone": "U krye",
+	"music.genreShown": "e shfaqur",
+	"music.genreHidden": "e fshehur"
 }

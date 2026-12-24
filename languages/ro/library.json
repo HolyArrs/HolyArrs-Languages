@@ -463,7 +463,7 @@
 	"library.disk.mostlyGoneWarning": "Majoritatea fișierelor pe care HolyArrs le știe în acest dosar au dispărut deodată. Dacă o unitate sau o partajare nu este montată, montează-o mai întâi.",
 	"library.disk.checked": "Fișiere comparate: {n}",
 	"library.disk.unread": "Fișiere care nu au putut fi verificate: {n}",
-	"library.disk.ok": "Tot ce știe HolyArrs se află pe disc.",
+	"library.disk.ok": "Nu e nimic de reparat aici.",
 	"library.disk.gone": "Nu sunt pe disc: {n}",
 	"library.disk.back": "Din nou pe disc: {n}",
 	"library.disk.titles": "Titluri fără fișier pe disc: {n}",
@@ -553,5 +553,10 @@
 	"library.report.seasonFolders.many": "Dosare de sezon schimbate pe {n} titluri",
 	"library.report.seasonFolders.partOne": "Dosare de sezon schimbate pe {ok} din {total} titlu",
 	"library.report.seasonFolders.partMany": "Dosare de sezon schimbate pe {ok} din {total} titluri",
-	"library.missingSubs.typeMore": "Se afișează primele {n}. Scrie ca să le găsești pe celelalte."
+	"library.missingSubs.typeMore": "Se afișează primele {n}. Scrie ca să le găsești pe celelalte.",
+	"library.disk.still": "Marcate ca lipsă mai devreme: {n}",
+	"library.disk.stillLeft": "Încă lipsă și necăutate: {n}. Ține la zi este oprit pentru ele, sau copia este protejată ori ocupată.",
+	"library.disk.lookAgain": "Caută-le din nou",
+	"library.disk.confirmLookAgain": "Cauți din nou fișierele din listă ({n})? HolyArrs descarcă copii noi când le găsește. Dacă o unitate sau o partajare nu este montată, monteaz-o mai întâi.",
+	"library.disk.lookingAgain": "Se caută din nou: {n}"
 }

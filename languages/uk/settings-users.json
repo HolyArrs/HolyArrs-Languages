@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Завжди отримувати обидві копії",
 	"settings.users.bothCopiesHint": "Кожен запит додає стандартну й 4K-копію, без їхнього вибору.",
 	"settings.users.libraryAccess": "Доступ до бібліотеки",
-	"settings.users.libraryAccessHint": "Якщо вимкнено, ця людина ніколи цього не побачить.",
+	"settings.users.libraryAccessHint": "Якщо вимкнено, ця людина ніколи цього не побачить, навіть в Огляді, і не зможе запросити.",
 	"settings.users.accessMovies": "Фільми",
 	"settings.users.accessShows": "Серіали",
 	"settings.users.accessMusic": "Музика",

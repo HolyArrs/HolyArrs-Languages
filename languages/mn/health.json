@@ -363,5 +363,10 @@
 	"health.sx.lastChecked": "Сүүлд {when} шалгасан",
 	"health.sx.updating": "Шинэчилж байна",
 	"health.sx.copy": "Хуулах",
-	"health.sx.noticeSub": "Шинэ хувилбар гарахад мэдэгдэл харуулна"
+	"health.sx.noticeSub": "Шинэ хувилбар гарахад мэдэгдэл харуулна",
+	"health.ip.notReported": "хараахан мэдээлээгүй",
+	"health.ip.sameWord": "ижил",
+	"health.ip.differentWord": "өөр",
+	"health.ip.vpnOn": "Татан авалт HolyArrs-аас өөр хаягаар дамжиж байна. Таны VPN асаалттай бололтой.",
+	"health.ip.showsOnce": "Татагч трекер эсвэл пийрүүдэд хүрмэгц харагдана."
 }

@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "लायब्ररीत आहे",
 	"home.requestAdding": "आता जोडत आहे",
 	"home.requestLooking": "रिलीज शोधत आहे",
-	"home.requestMore": "+{n} आणखी"
+	"home.requestMore": "+{n} आणखी",
+	"home.newTitlesTwoWeeks": "नवीन शीर्षके, दोन आठवड्यांत",
+	"home.newTitles": "नवीन शीर्षके",
+	"home.workingLow": "चालू",
+	"home.ofTotal": "{n} पैकी",
+	"home.nFailing": "{n} अयशस्वी",
+	"home.failing": "अयशस्वी",
+	"home.failingLow": "अयशस्वी",
+	"home.warnings": "इशारे",
+	"home.warnShort": "इशारा",
+	"home.notices": "सूचना",
+	"home.moreWaiting": "आणखी {n} प्रतीक्षेत",
+	"home.sizeOnDisk": "डिस्कवर {size}",
+	"home.carousel": "कॅरोसेल",
+	"home.grabbedToday": "आज {n} घेतले",
+	"home.importedLow": "इम्पोर्ट केले",
+	"home.failedLow": "अयशस्वी",
+	"home.nIndexer": "{n} इंडेक्सर"
 }

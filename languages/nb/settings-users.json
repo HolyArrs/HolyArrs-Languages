@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "Få alltid begge kopiene",
 	"settings.users.bothCopiesHint": "Hver forespørsel legger til både standardkopien og 4K-kopien, uten at de må velge.",
 	"settings.users.libraryAccess": "Tilgang til biblioteket",
-	"settings.users.libraryAccessHint": "Slått av ser denne personen det aldri.",
+	"settings.users.libraryAccessHint": "Slått av ser denne personen det aldri, heller ikke i Utforsk, og kan ikke be om det.",
 	"settings.users.accessMovies": "Filmer",
 	"settings.users.accessShows": "Serier",
 	"settings.users.accessMusic": "Musikk",

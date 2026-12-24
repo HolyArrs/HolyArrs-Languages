@@ -462,5 +462,7 @@
 	"music.linkNFiles": "Susieti failus: {n}",
 	"music.linkedCount": "susieta",
 	"music.notMatchedCount": "nesutapo",
-	"music.linkDone": "Atlikta"
+	"music.linkDone": "Atlikta",
+	"music.genreShown": "rodoma",
+	"music.genreHidden": "paslėpta"
 }

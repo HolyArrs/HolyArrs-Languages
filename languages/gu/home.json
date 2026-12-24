@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "લાઇબ્રેરીમાં",
 	"home.requestAdding": "હવે ઉમેરાય છે",
 	"home.requestLooking": "રિલીઝ શોધાય છે",
-	"home.requestMore": "+{n} વધુ"
+	"home.requestMore": "+{n} વધુ",
+	"home.newTitlesTwoWeeks": "નવાં શીર્ષકો, બે અઠવાડિયાંમાં",
+	"home.newTitles": "નવાં શીર્ષકો",
+	"home.workingLow": "ચાલુ",
+	"home.ofTotal": "{n} માંથી",
+	"home.nFailing": "{n} નિષ્ફળ",
+	"home.failing": "નિષ્ફળ",
+	"home.failingLow": "નિષ્ફળ",
+	"home.warnings": "ચેતવણીઓ",
+	"home.warnShort": "ચેત.",
+	"home.notices": "સૂચનાઓ",
+	"home.moreWaiting": "{n} વધુ રાહમાં",
+	"home.sizeOnDisk": "ડિસ્ક પર {size}",
+	"home.carousel": "કૅરોસેલ",
+	"home.grabbedToday": "આજે {n} લીધાં",
+	"home.importedLow": "ઇમ્પોર્ટ થયાં",
+	"home.failedLow": "નિષ્ફળ",
+	"home.nIndexer": "{n} ઇન્ડેક્સર"
 }

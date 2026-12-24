@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Procijenjena raspakirana veličina kao postotak arhive",
 	"settings.downloaders.spaceFrom": "Mapa za preuzimanje",
 	"settings.downloaders.spaceTo": "Mapa za raspakiravanje",
-	"settings.downloaders.copy": "Ostavi mjesta za dodatnu kopiju na disku za raspakiravanje tijekom uvoza."
+	"settings.downloaders.copy": "Ostavi mjesta za dodatnu kopiju na disku za raspakiravanje kad nije poznata kopija na disku biblioteke.",
+	"settings.downloaders.builtInHead": "Ugrađeno u HolyArrs"
 }

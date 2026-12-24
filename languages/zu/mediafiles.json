@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "Ifayela le-trailer selivele likhona",
 	"mediafiles.trailer.none": "Ayitholakalanga i-trailer yalesi sihloko",
 	"mediafiles.trailer.failed": "Akukwazanga ukuyilanda. Zama futhi kamuva.",
-	"mediafiles.trailer.couldNot": "Akukwazanga ukuqala ukulanda"
+	"mediafiles.trailer.couldNot": "Akukwazanga ukuqala ukulanda",
+	"mediafiles.match.title": "Shintsha ukufanisa",
+	"mediafiles.match.search": "Igama noma i-id yalokho okulungile",
+	"mediafiles.match.note.movie": "Khetha ifilimu elungile. Amafayela, amakhophi nokukhetha kwakho kuyahlala, futhi alikho ifayela elihambayo.",
+	"mediafiles.match.note.show": "Khetha uhlelo olulungile. Ukukhetha kwakho kuyahlala, alikho ifayela elihambayo, futhi ifayela ngalinye liya enombolweni efanayo yesizini neyesiqephu.",
+	"mediafiles.match.note.artist": "Khetha umculi olungile. Ukukhetha kwakho kuyahlala, alikho ifayela elihambayo, futhi amafayela abekwa kuma-albhamu omculi omusha.",
+	"mediafiles.match.now": "Kufaniswe manje",
+	"mediafiles.match.useName": "Sebenzisa {name}",
+	"mediafiles.match.failed": "Ayikwazanga ukushintsha ukufanisa",
+	"mediafiles.match.done": "Manje kufaniswe ne-{name}",
+	"mediafiles.match.doneBody.movie": "Qamba kabusha amafayela kunikeza amafayela ayo igama elisha",
+	"mediafiles.match.doneBody.show": "Amafayela angenaso isiqephu esihambisanayo abhalwe kuthebhu yoMtapo",
+	"mediafiles.match.doneBody.artist": "Amafayela ayo abekwa kuma-albhamu amasha"
 }

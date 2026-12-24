@@ -105,5 +105,6 @@
 	"settings.alerts.turnOn": "켜기",
 	"settings.alerts.turnedOn": "{name} 켜짐",
 	"settings.alerts.emailLead": "HolyArrs가 이메일로 알림을 보낼 때 쓰는 메일 서버입니다.",
-	"settings.alerts.everyPlace": "모든 채널에"
+	"settings.alerts.everyPlace": "모든 채널에",
+	"settings.alerts.secPort": "{name} (포트 {port})"
 }

@@ -31,7 +31,7 @@
 	"settings.mediaServers.aDeleteHint": "เฉพาะเมื่อมีการลบไฟล์",
 	"settings.mediaServers.pathFrom": "พาธของ HolyArrs",
 	"settings.mediaServers.pathTo": "โฟลเดอร์เดียวกันบนเซิร์ฟเวอร์",
-	"settings.mediaServers.pathHint": "ใช้เฉพาะเมื่อเซิร์ฟเวอร์เห็นไฟล์ของคุณในพาธอื่น",
+	"settings.mediaServers.pathHint": "ใช้เฉพาะเมื่อเซิร์ฟเวอร์เห็นไฟล์ของคุณในพาธอื่น หากมีหลายโฟลเดอร์ตรงกัน รายการที่เจาะจงที่สุดจะถูกใช้",
 	"settings.mediaServers.webUrl": "ที่อยู่สำหรับเบราว์เซอร์",
 	"settings.mediaServers.webUrlHint": "ที่อยู่ที่ทุกคนใช้เปิดเซิร์ฟเวอร์บนมือถือหรือคอมพิวเตอร์ เพิ่มปุ่มเปิดในหน้าของชื่อเรื่องที่เซิร์ฟเวอร์มี เว้นว่างไว้เพื่อใช้ที่อยู่ด้านบน เว้นแต่มีเพียง HolyArrs ที่เข้าถึงได้ (เช่น http://jellyfin:8096)",
 	"settings.mediaServers.local": "เข้าถึงเครือข่ายภายใน",
@@ -132,5 +132,7 @@
 	"settings.mediaServers.playback.tautulli.progress": "อ่านการเล่นแล้ว {done} จาก {total}",
 	"settings.mediaServers.playback.tautulli.done": "นำเข้าเสร็จแล้ว เพิ่มการเล่น: {added}",
 	"settings.mediaServers.playback.tautulli.stop": "หยุด",
-	"settings.mediaServers.playback.tautulli.stopped": "หยุดการนำเข้าแล้ว เพิ่มการเล่น: {added} เรียกใช้อีกครั้งเพื่อทำต่อ"
+	"settings.mediaServers.playback.tautulli.stopped": "หยุดการนำเข้าแล้ว เพิ่มการเล่น: {added} เรียกใช้อีกครั้งเพื่อทำต่อ",
+	"settings.mediaServers.pathPair": "คู่พาธ {n}",
+	"settings.mediaServers.removePath": "ลบคู่พาธ {n}"
 }

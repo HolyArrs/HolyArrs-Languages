@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Açılmış ölçünün arxivə görə təxmini faizi",
 	"settings.downloaders.spaceFrom": "Yükləmə qovluğu",
 	"settings.downloaders.spaceTo": "Açma qovluğu",
-	"settings.downloaders.copy": "İdxal zamanı açma diskində əlavə surət üçün yer ayır."
+	"settings.downloaders.copy": "Kitabxana diskinə gedəcək nüsxə məlum deyilsə, açma diskində əlavə bir nüsxə üçün yer saxla.",
+	"settings.downloaders.builtInHead": "Daxili HolyArrs"
 }

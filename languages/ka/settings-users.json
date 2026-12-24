@@ -155,7 +155,7 @@
 	"settings.users.bothCopies": "ყოველთვის ორივე ასლის მიღება",
 	"settings.users.bothCopiesHint": "ყოველი მოთხოვნა ამატებს სტანდარტულ და 4K ასლს, არჩევის გარეშე.",
 	"settings.users.libraryAccess": "ბიბლიოთეკაზე წვდომა",
-	"settings.users.libraryAccessHint": "გამორთულს ეს ადამიანი ვერასდროს ნახავს.",
+	"settings.users.libraryAccessHint": "გამორთულს ეს ადამიანი ვერასდროს ნახავს, „აღმოჩენაშიც“ კი, და ვერც მოითხოვს.",
 	"settings.users.accessMovies": "ფილმები",
 	"settings.users.accessShows": "სერიალები",
 	"settings.users.accessMusic": "მუსიკა",

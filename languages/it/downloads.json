@@ -594,7 +594,7 @@
 	"downloads.hp.signInFailed": "Accesso non riuscito",
 	"downloads.hp.signedIn": "Accesso effettuato",
 	"downloads.hp.signedOut": "Disconnessione effettuata",
-	"downloads.hp.siloPaths": "Controlla che Silo veda questa cartella. Se i percorsi sono diversi, controlla la mappatura dei percorsi in Impostazioni > Server multimediali.",
+	"downloads.hp.siloPaths": "Controlla che Silo veda questa cartella. Se lì il percorso è diverso, aggiungi una coppia di percorsi in Impostazioni > Server multimediali.",
 	"downloads.hp.todayAt": "Oggi, {time}",
 	"downloads.hp.when": "Quando",
 	"downloads.hp.why": "Perché",
@@ -1572,5 +1572,11 @@
 	"downloads.space.control": "HolyArrs non è riuscito a mettere in pausa o riprendere questo trasferimento. Controlla il Downloader.",
 	"downloads.space.behind": "In attesa di {name}.",
 	"downloads.space.short": "Servono altri {size}.",
-	"downloads.filePoints.language": "Non ha la lingua richiesta dalle regole di scelta"
+	"downloads.filePoints.language": "Non ha la lingua richiesta dalle regole di scelta",
+	"downloads.cm.showMore": "Mostra altro ({shown} di {total})",
+	"downloads.hl.matchChanged": "Ora abbinato a {to}, prima era {from}",
+	"downloads.hl.addedYou": "Aggiunto alla Libreria da te",
+	"downloads.hl.addedAskYou": "Aggiunto dopo una tua richiesta",
+	"downloads.hpage.view": "Vista della cronologia",
+	"downloads.hpage.groups": "Dai gruppi che segui"
 }

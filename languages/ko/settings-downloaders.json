@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "압축 해제 후 예상 크기(아카이브 대비 백분율)",
 	"settings.downloaders.spaceFrom": "다운로드 폴더",
 	"settings.downloaders.spaceTo": "압축 해제 폴더",
-	"settings.downloaders.copy": "가져오는 동안 압축 해제 드라이브에 추가 사본을 둘 공간을 남깁니다."
+	"settings.downloaders.copy": "라이브러리 드라이브로의 복사 여부를 알 수 없을 때 압축 해제 드라이브에 추가 사본을 둘 공간을 남깁니다.",
+	"settings.downloaders.builtInHead": "HolyArrs 내장"
 }

@@ -206,5 +206,6 @@
 	"settings.downloaders.estimate": "Kích thước ước tính sau khi giải nén theo phần trăm của tệp nén",
 	"settings.downloaders.spaceFrom": "Thư mục tải xuống",
 	"settings.downloaders.spaceTo": "Thư mục giải nén",
-	"settings.downloaders.copy": "Chừa chỗ cho một bản sao thêm trên ổ đĩa giải nén khi nhập."
+	"settings.downloaders.copy": "Chừa chỗ cho một bản sao thêm trên ổ đĩa giải nén khi chưa biết có bản sao nào sang ổ Thư viện.",
+	"settings.downloaders.builtInHead": "HolyArrs tích hợp sẵn"
 }

@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Žiadať o seriály z môjho zoznamu na pozretie",
 	"accounts.wetrakr.onSite": "Otvoriť WeTrakr",
 	"accounts.wetrakr.reading": "Načítava sa zoznam na pozretie WeTrakr",
-	"accounts.sso.callbackHttp": "Prihlásenie nebude fungovať s adresou spätného volania http://. Otvorte HolyArrs na adrese https:// (napríklad za reverzným proxy) a adresu spätného volania skopírujte znova."
+	"accounts.sso.callbackHttp": "Prihlásenie nebude fungovať s adresou spätného volania http://. Otvorte HolyArrs na adrese https:// (napríklad za reverzným proxy) a adresu spätného volania skopírujte znova.",
+	"accounts.theme.hub.resetDone": "Obnovený originál: {name}",
+	"accounts.theme.hub.listFailed": "Zoznam motívov sa nepodarilo načítať"
 }

@@ -870,5 +870,17 @@
 	"mediafiles.trailer.present": "ට්‍රේලර් ගොනුවක් දැනටමත් ඇත",
 	"mediafiles.trailer.none": "මෙම මාතෘකාවට ට්‍රේලරයක් හමු නොවීය",
 	"mediafiles.trailer.failed": "බාගත නොහැකි විය. පසුව නැවත උත්සාහ කරන්න.",
-	"mediafiles.trailer.couldNot": "බාගැනීම ආරම්භ කළ නොහැකි විය"
+	"mediafiles.trailer.couldNot": "බාගැනීම ආරම්භ කළ නොහැකි විය",
+	"mediafiles.match.title": "ගැළපීම වෙනස් කරන්න",
+	"mediafiles.match.search": "නිවැරදි එකේ නම හෝ id",
+	"mediafiles.match.note.movie": "නිවැරදි චිත්‍රපටය තෝරන්න. ඔබේ ගොනු, පිටපත් සහ තේරීම් රැඳේ, කිසිදු ගොනුවක් ගෙන නොයයි.",
+	"mediafiles.match.note.show": "නිවැරදි වැඩසටහන තෝරන්න. ඔබේ තේරීම් රැඳේ, කිසිදු ගොනුවක් ගෙන නොයයි, සෑම ගොනුවක්ම එකම වාර සහ කථාංග අංකයට යයි.",
+	"mediafiles.match.note.artist": "නිවැරදි කලාකරු තෝරන්න. ඔබේ තේරීම් රැඳේ, කිසිදු ගොනුවක් ගෙන නොයයි, ගොනු නව කලාකරුගේ ඇල්බම වල තබයි.",
+	"mediafiles.match.now": "දැන් ගැළපී ඇති",
+	"mediafiles.match.useName": "{name} භාවිත කරන්න",
+	"mediafiles.match.failed": "ගැළපීම වෙනස් කළ නොහැකි විය",
+	"mediafiles.match.done": "දැන් {name} සමඟ ගළපා ඇත",
+	"mediafiles.match.doneBody.movie": "ගොනු නැවත නම් කරන්න එහි ගොනු වලට නව නම දෙයි",
+	"mediafiles.match.doneBody.show": "ගැළපෙන කථාංගයක් නැති ගොනු පුස්තකාල ටැබයේ ලැයිස්තුගත වේ",
+	"mediafiles.match.doneBody.artist": "එහි ගොනු නව ඇල්බම වල තබමින් පවතී"
 }

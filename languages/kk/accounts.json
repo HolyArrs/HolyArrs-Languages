@@ -981,5 +981,7 @@
 	"accounts.wetrakr.shows": "Көру тізімімдегі сериалдарды сұрау",
 	"accounts.wetrakr.onSite": "WeTrakr ашу",
 	"accounts.wetrakr.reading": "WeTrakr көру тізімі оқылуда",
-	"accounts.sso.callbackHttp": "http:// кері шақыруымен кіру жұмыс істемейді. HolyArrs-ты https:// мекенжайында ашыңыз (мысалы, reverse proxy артында), содан кейін кері шақыруды қайта көшіріңіз."
+	"accounts.sso.callbackHttp": "http:// кері шақыруымен кіру жұмыс істемейді. HolyArrs-ты https:// мекенжайында ашыңыз (мысалы, reverse proxy артында), содан кейін кері шақыруды қайта көшіріңіз.",
+	"accounts.theme.hub.resetDone": "{name} бастапқы күйіне қайтарылды",
+	"accounts.theme.hub.listFailed": "Тақырыптар тізімін оқу мүмкін болмады"
 }

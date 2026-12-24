@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Bibliotēkā",
 	"home.requestAdding": "Tagad to pievieno",
 	"home.requestLooking": "Meklē izlaidumu",
-	"home.requestMore": "+{n} vēl"
+	"home.requestMore": "+{n} vēl",
+	"home.newTitlesTwoWeeks": "jauni nosaukumi divās nedēļās",
+	"home.newTitles": "jauni nosaukumi",
+	"home.workingLow": "darbojas",
+	"home.ofTotal": "no {n}",
+	"home.nFailing": "Nedarbojas: {n}",
+	"home.failing": "Nedarbojas",
+	"home.failingLow": "nedarbojas",
+	"home.warnings": "Brīdinājumi",
+	"home.warnShort": "Brīd.",
+	"home.notices": "Paziņojumi",
+	"home.moreWaiting": "Vēl gaida: {n}",
+	"home.sizeOnDisk": "{size} diskā",
+	"home.carousel": "karuselis",
+	"home.grabbedToday": "Šodien paņemti: {n}",
+	"home.importedLow": "importēti",
+	"home.failedLow": "neizdevās",
+	"home.nIndexer": "{n} indeksētājs"
 }

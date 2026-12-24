@@ -301,5 +301,22 @@
 	"home.requestInLibrary": "Meediakogus",
 	"home.requestAdding": "Lisan seda praegu",
 	"home.requestLooking": "Otsin väljalaset",
-	"home.requestMore": "+{n} veel"
+	"home.requestMore": "+{n} veel",
+	"home.newTitlesTwoWeeks": "uut pealkirja kahe nädalaga",
+	"home.newTitles": "uut pealkirja",
+	"home.workingLow": "töötab",
+	"home.ofTotal": "/ {n}",
+	"home.nFailing": "{n} tõrkes",
+	"home.failing": "Tõrkes",
+	"home.failingLow": "tõrkes",
+	"home.warnings": "Hoiatused",
+	"home.warnShort": "Hoiatus",
+	"home.notices": "Teated",
+	"home.moreWaiting": "veel {n} ootel",
+	"home.sizeOnDisk": "{size} kettal",
+	"home.carousel": "karussell",
+	"home.grabbedToday": "{n} täna võetud",
+	"home.importedLow": "imporditud",
+	"home.failedLow": "ebaõnnestunud",
+	"home.nIndexer": "{n} indekseerija"
 }

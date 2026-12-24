@@ -462,5 +462,7 @@
 	"music.linkNFiles": "ភ្ជាប់ឯកសារ {n}",
 	"music.linkedCount": "បានភ្ជាប់",
 	"music.notMatchedCount": "មិនត្រូវគ្នា",
-	"music.linkDone": "រួចរាល់"
+	"music.linkDone": "រួចរាល់",
+	"music.genreShown": "បង្ហាញ",
+	"music.genreHidden": "លាក់"
 }
