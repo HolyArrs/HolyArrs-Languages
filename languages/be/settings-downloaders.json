@@ -139,7 +139,7 @@
 	"settings.downloaders.tryNextDlHint": "Калі адзін не спраўляецца, выкарыстоўваць наступны таго ж тыпу",
 	"settings.downloaders.auto": "Аўтаматычныя спампоўкі",
 	"settings.downloaders.autoGrab": "Спампоўваць аўтаматычна",
-	"settings.downloaders.autoGrabHint": "Выключана: пошук па-ранейшаму паказвае знойдзенае. Нічога не спампоўваецца, пакуль вы не выберыце.",
+	"settings.downloaders.autoGrabHint": "Выключана: пошук па-ранейшаму паказвае знойдзенае. Нічога не спампоўваецца, пакуль вы не выбераце.",
 	"settings.downloaders.spacing": "Чаканне паміж адпраўкамі (секунды)",
 	"settings.downloaders.afterSeeding": "Пасля раздачы",
 	"settings.downloaders.seedRemove": "Прыбіраць пасля раздачы",

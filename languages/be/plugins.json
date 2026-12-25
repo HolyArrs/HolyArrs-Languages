@@ -149,7 +149,7 @@
 	"plugins.cpuArmV7": "ARM, 32-бітныя",
 	"plugins.canAnyHost": "Падключацца да любога адраса ў інтэрнэце",
 	"plugins.canAction": "Выкарыстоўваць HolyArrs для дзеяння: {action}",
-	"plugins.canFolders": "Выкарыстоўваць папкі, якія вы выберыце: {folders}",
+	"plugins.canFolders": "Выкарыстоўваць папкі, якія вы выбераце: {folders}",
 	"plugins.act.library_read": "Бачыць вашу бібліятэку",
 	"plugins.act.watched_write": "Пазначаць творы як прагледжаныя",
 	"plugins.act.activity_read": "Бачыць спампоўкі і актыўнасць",
