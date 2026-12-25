@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Opne i {name}",
+	"mediaservers.owned.title": "Rekn bibliotek som eigde",
+	"mediaservers.owned.hint": "Alle filmar og seriar i eit bibliotek som er slått på her, tel som eigde i «Utforsk», på tittelsider, i søk og i «Førespurnader», og det blir ikkje bedt om dei igjen. HolyArrs treng ikkje filene, så dette passar for debrid, .strm og bibliotek som ligg ein annan stad.",
+	"mediaservers.owned.none": "Denne tenaren har ingen film- eller seriebibliotek.",
+	"mediaservers.owned.notRead": "Ikkje lese enno",
+	"mediaservers.owned.saved": "Lagra",
+	"mediaservers.owned.savedReading": "Lagra. Les biblioteka no",
+	"mediaservers.owned.saveFailed": "Kunne ikkje lagre dei eigde biblioteka",
+	"mediaservers.read.title": "Bibliotek HolyArrs les",
+	"mediaservers.read.hint": "Visingshistorikk, standardspor og etikettar les berre biblioteka som er slått på her, så Plex ikkje får for mykje å gjere.",
+	"mediaservers.read.saveFailed": "Kunne ikkje lagre kva bibliotek som skal lesast"
+}

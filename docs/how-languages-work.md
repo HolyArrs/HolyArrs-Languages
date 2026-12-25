@@ -12,7 +12,7 @@ For developers and maintainers. To fix a line, you only need [fixing a translati
 
 A published pack never changes. A fix reaches people with the next HolyArrs version.
 
-A line that isn't translated shows in English. In Latin American Spanish (`es-419`) it shows the Spanish line first.
+A line that isn't translated shows in English. In Latin American Spanish (`es-419`) it shows the Spanish line first, and in Norwegian Nynorsk (`nn`) the Bokmål line.
 
 ## What the check looks for
 
@@ -59,7 +59,7 @@ python .github/scripts/languages_test.py
 
 ## Add a language
 
-HolyArrs has its own list of languages, so a new one starts there: `LanguageCodes` in `app/backend/internal/plugins/languages.go`, and the list in `app/frontend/src/lib/core/i18n/i18n.svelte.ts`. [Ask first](https://github.com/HolyArrs/HolyArrs-Languages/issues/new?template=language.yml). Once HolyArrs knows the language:
+HolyArrs has its own list of languages, so a new one starts there: `LanguageCodes` in `app/backend/internal/plugins/languages.go`, and the list in `app/frontend/src/lib/core/i18n/i18n.svelte.ts`. The server also keeps the code in `internal/accounts/routes_profile.go`, `internal/metadata/title_text.go` and `cmd/holyarrs/keymissing_words.go`, and the start page in `app/frontend/src/app.html`. [Ask first](https://github.com/HolyArrs/HolyArrs-Languages/issues/new?template=language.yml). Once HolyArrs knows the language:
 
 1. Add `languages/<code>/` with the same files as the others. The code is lowercase: `pt-br`, not `pt-BR`.
 2. If the code has a region, add it to `tag` at the top of `.github/scripts/readme_table.mjs`.

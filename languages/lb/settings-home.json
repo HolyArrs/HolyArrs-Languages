@@ -1,0 +1,11 @@
+{
+	"settings.home.advanced": "Erweidert",
+	"settings.home.page": "{group} · Säit",
+	"settings.home.title": "Astellungen",
+	"settings.home.search": "An den Astellunge sichen",
+	"settings.home.matching": "Passend Astellungen",
+	"settings.home.noMatch": "Keng passend Astellungen",
+	"settings.home.noMatchText": "Probéier en anert Wuert, zum Beispill Dossier, Schlëssel oder Passwuert.",
+	"settings.home.clear": "Sich eidel maachen",
+	"settings.home.statusLogs": "Status › Logs (ausserhalb vun den Astellungen)"
+}

@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "Tá HolyArrs á stopadh.",
+	"settings.danger.couldnt": "Theip air: {action}",
+	"settings.danger.title": "Atosú agus múchadh",
+	"settings.danger.ownerOnly": "An t-úinéir agus riarthóirí amháin",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "Sea, {action}",
+	"settings.danger.cancel": "Cealaigh",
+	"settings.danger.expires": "Imeoidh sé in éag i gceann 60 soic",
+	"settings.danger.wholeApp": "An aip ar fad",
+	"settings.danger.intro": "Stopann siad seo HolyArrs. Tosaíonn polasaí atosaithe Docker arís é i gceann cúpla soicind, ach amháin más <code>no</code> an polasaí; sa chás sin, tosaigh an coimeádán tú féin. Iarrtar deimhniú ort roimh gach ceann.",
+	"settings.danger.restart": "Atosaigh HolyArrs",
+	"settings.danger.safe": "Atosaigh sa mhód slán",
+	"settings.danger.shutdown": "Múch HolyArrs",
+	"settings.danger.safeNote": "Tosaíonn sé uair amháin gan ach an logáil isteach, Socruithe agus an Leabharlann. Úsáid é nuair a chuireann gné cosc ar HolyArrs tosú."
+}

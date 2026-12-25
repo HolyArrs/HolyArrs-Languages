@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Op {name} opmaachen",
+	"mediaservers.owned.title": "Bibliothéiken als virhanden zielen",
+	"mediaservers.owned.hint": "All Film an all Serie an enger Bibliothéik, déi hei aktivéiert ass, zielt ënner „Entdecken“, op de Säite vun den Titelen, an der Sich an ënner „Ufroen“ als virhanden a gëtt net nach eng Kéier ugefrot. HolyArrs brauch d'Fichieren net, dofir passt dat fir Debrid-, .strm- an extern Bibliothéiken.",
+	"mediaservers.owned.none": "Dëse Server huet keng Bibliothéike mat Filmer oder Serien.",
+	"mediaservers.owned.notRead": "Nach net gelies",
+	"mediaservers.owned.saved": "Gespäichert",
+	"mediaservers.owned.savedReading": "Gespäichert. D'Bibliothéike ginn elo gelies",
+	"mediaservers.owned.saveFailed": "Konnt net späicheren, wéi eng Bibliothéiken als virhanden zielen",
+	"mediaservers.read.title": "Bibliothéiken, déi HolyArrs liest",
+	"mediaservers.read.hint": "Fir de Kuckhistorique, d'Standardspueren an d'Labele ginn nëmmen déi Bibliothéike gelies, déi hei aktivéiert sinn, fir datt Plex wéineg belaascht gëtt.",
+	"mediaservers.read.saveFailed": "Konnt net späicheren, wéi eng Bibliothéike geliese ginn"
+}

@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "HolyArrs спыняецца.",
+	"settings.danger.couldnt": "Не ўдалося: {action}",
+	"settings.danger.title": "Перазапуск і выключэнне",
+	"settings.danger.ownerOnly": "Толькі ўладальнік і адміністратары",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "Так, {action}",
+	"settings.danger.cancel": "Скасаваць",
+	"settings.danger.expires": "Дзейнічае 60 с",
+	"settings.danger.wholeApp": "Уся праграма",
+	"settings.danger.intro": "Гэтыя дзеянні спыняюць HolyArrs. Палітыка перазапуску Docker зноў запусціць яго праз некалькі секунд, калі толькі яна не <code>no</code>. Тады запусціце кантэйнер самі. Кожнае дзеянне спачатку просіць пацвердзіць.",
+	"settings.danger.restart": "Перазапусціць HolyArrs",
+	"settings.danger.safe": "Перазапусціць у бяспечным рэжыме",
+	"settings.danger.shutdown": "Выключыць",
+	"settings.danger.safeNote": "Адзін раз запускаецца толькі з уваходам, наладамі і бібліятэкай. Выкарыстоўвайце, калі нейкая функцыя не дае HolyArrs запусціцца."
+}

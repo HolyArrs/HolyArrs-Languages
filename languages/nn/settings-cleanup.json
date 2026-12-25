@@ -1,0 +1,5 @@
+{
+	"settings.cleanup.noLibraries": "Ingen bibliotek enno",
+	"settings.cleanup.noLibrariesText": "Legg til eit bibliotek først, og set så reglar for kva som skal ryddast bort.",
+	"settings.cleanup.addLibrary": "Legg til bibliotek"
+}

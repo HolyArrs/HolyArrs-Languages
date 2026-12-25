@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "Серыял",
+	"metadata.details.movie": "Фільм",
+	"metadata.health.downTitle": "Метаданыя недаступныя",
+	"metadata.health.down": "Пошук і новыя выявы прыпынены, пакуль сувязь не адновіцца. Ваша бібліятэка працуе.",
+	"metadata.health.back": "Метаданыя зноў даступныя",
+	"metadata.health.fakeIp": "Ваш маршрутызатар або VPN накіроўвае HolyArrs на падроблены адрас (198.18.x.x). Звычайна гэта робіць Clash або Surge. Дадайце {host} у спіс прамых злучэнняў гэтай праграмы. Калі гэта не дапаможа, задайце HOLYARRS_ALLOW_FAKEIP=1 і перазапусціце HolyArrs."
+}

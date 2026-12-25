@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Ikkonnettja apps bħal Jellyseerr jew Ombi. Min jista' jitlob u l-approvazzjonijiet jinsabu taħt",
+	"settings.requestApps.whoLink": "Utenti u aċċess › Talbiet",
+	"settings.requestApps.howTitle": "Kif tikkonnettja waħda",
+	"settings.requestApps.how": "Fl-app tat-talbiet, żid HolyArrs bħala server ta' Sonarr jew Radarr bl-indirizz ta' dan is-server u ċavetta API. Imbagħad it-talbiet tagħha jaslu f'HolyArrs bħal kull talba oħra.",
+	"settings.requestApps.keyLink": "Ġib ċavetta API mill-paġna Ċwievet API ›",
+	"settings.downloadApps.intro": "L-apps tad-download u tal-indexers jiġu ssettjati darba, taħt Downloads.",
+	"settings.downloadApps.downloaders": "Downloaders",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd u apps tad-download oħra",
+	"settings.downloadApps.indexers": "Indexers",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett u s-siti fejn ifittex HolyArrs"
+}

@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "Kople til igjen",
+	"setup.testNow": "Test no",
+	"setup.movies": "Filmar",
+	"setup.tvShows": "TV-seriar",
+	"setup.music": "Musikk",
+	"setup.subtitles": "Undertekstar",
+	"setup.fullPath": "Bruk heile mappestien, som {path}.",
+	"setup.folderUsed": "Denne mappa er allereie i bruk, eller ho ligg inni ei som er det.",
+	"setup.folderMissing": "Mappa finst ikkje. Sjekk stien.",
+	"setup.addFolderOrOff": "Legg til ei mappe, eller trykk på «Hopp over no».",
+	"setup.notAnswering": "HolyArrs svarer ikkje. Prøv igjen om litt.",
+	"setup.addUserPasswordHint": "Skriv inn brukarnamnet og passordet.",
+	"setup.folders": "Mapper",
+	"setup.downloader": "Nedlastar",
+	"setup.source": "Indekserar",
+	"setup.alertsNeedKeyOne": "Varsel: 1 treng ein nøkkel",
+	"setup.alertsNeedKey": "Varsel: {n} treng ein nøkkel",
+	"setup.folderNoAccess": "HolyArrs kan ikkje opne denne mappa. Sjekk løyva på mappa.",
+	"setup.folderCantUse": "HolyArrs kan ikkje bruke denne mappa. Sjekk stien."
+}

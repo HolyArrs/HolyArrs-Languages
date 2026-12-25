@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "Nei verbannen",
+	"setup.testNow": "Elo testen",
+	"setup.movies": "Filmer",
+	"setup.tvShows": "Serien",
+	"setup.music": "Musek",
+	"setup.subtitles": "Ënnertitelen",
+	"setup.fullPath": "Huel de komplette Pad vum Dossier, wéi {path}.",
+	"setup.folderUsed": "Dësen Dossier gëtt scho benotzt oder läit an engem, dee benotzt gëtt.",
+	"setup.folderMissing": "Deen Dossier gëtt et net. Kuck de Pad no.",
+	"setup.addFolderOrOff": "Setz en Dossier derbäi oder dréck „Fir d'éischt iwwersprangen“.",
+	"setup.notAnswering": "HolyArrs äntwert net. Probéier et gläich nach eng Kéier.",
+	"setup.addUserPasswordHint": "Gëff de Benotzernumm an d'Passwuert an.",
+	"setup.folders": "Dossieren",
+	"setup.downloader": "Downloader",
+	"setup.source": "Indexer",
+	"setup.alertsNeedKeyOne": "Meldungen: 1 brauch e Schlëssel",
+	"setup.alertsNeedKey": "Meldungen: {n} brauchen e Schlëssel",
+	"setup.folderNoAccess": "HolyArrs kann dësen Dossier net opmaachen. Kuck seng Rechter no.",
+	"setup.folderCantUse": "HolyArrs kann dësen Dossier net benotzen. Kuck de Pad no."
+}

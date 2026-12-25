@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Iftaħ fuq {name}",
+	"mediaservers.owned.title": "Għodd il-libreriji bħala tiegħek",
+	"mediaservers.owned.hint": "Kull film u sensiela f'librerija mixgħula hawn jingħaddu bħala tiegħek fil-paġna Esplora, fil-paġni tat-titli, fit-tiftix u fit-Talbiet, u ma jerġgħux jintalbu. HolyArrs m'għandux bżonn il-fajls, għalhekk dan tajjeb għal libreriji debrid, .strm u mill-bogħod.",
+	"mediaservers.owned.none": "Dan is-server m'għandux libreriji ta' films jew sensiliet.",
+	"mediaservers.owned.notRead": "Għadha ma nqratx",
+	"mediaservers.owned.saved": "Issejvjat",
+	"mediaservers.owned.savedReading": "Issejvjat. Issa qed jaqra l-libreriji",
+	"mediaservers.owned.saveFailed": "Ma setax jissejvja l-għażla tal-libreriji tiegħek",
+	"mediaservers.read.title": "Libreriji li jaqra HolyArrs",
+	"mediaservers.read.hint": "Il-kronoloġija tal-wiri, it-trekks default u t-tikketti jaqraw biss il-libreriji mixgħula hawn, biex Plex ma jitgħabbiex żżejjed.",
+	"mediaservers.read.saveFailed": "Ma setax jissejvja l-libreriji li għandu jaqra"
+}

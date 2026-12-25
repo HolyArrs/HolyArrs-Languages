@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "Settings",
+	"settings.layout.home": "Bidu",
+	"settings.layout.sections": "Sezzjonijiet tas-settings",
+	"settings.layout.needsAttention": "Jeħtieġ attenzjoni",
+	"settings.layout.needsAttentionLower": "jeħtieġ attenzjoni",
+	"settings.layout.blocked": "Ma tistax tibdel dan",
+	"settings.layout.backToSettings": "Lura għas-Settings",
+	"settings.layout.setPasswordFirst": "L-ewwel issettja password",
+	"settings.layout.setPasswordDesc": "Iċ-ċwievet, il-passwords, in-nies u l-backups jeħtieġu password ta' HolyArrs. Għad m'għandekx waħda.",
+	"settings.layout.setPasswordLabel": "Issettja password",
+	"settings.layout.signInAgainTitle": "L-ewwel erġa' idħol",
+	"settings.layout.confirmPasswordLabel": "Ikkonferma l-password tiegħek",
+	"settings.layout.confirmPasswordDesc": "Iċ-ċwievet, il-passwords, in-nies u l-backups jeħtieġu l-password tiegħek. Tgħodd għal 10 minuti.",
+	"settings.layout.backTo": "Lura għal {name}"
+}

@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "Налады",
+	"settings.layout.home": "Галоўная",
+	"settings.layout.sections": "Раздзелы налад",
+	"settings.layout.needsAttention": "Патрабуе ўвагі",
+	"settings.layout.needsAttentionLower": "патрабуе ўвагі",
+	"settings.layout.blocked": "Вам нельга гэта змяняць",
+	"settings.layout.backToSettings": "Назад да налад",
+	"settings.layout.setPasswordFirst": "Спачатку задайце пароль",
+	"settings.layout.setPasswordDesc": "Для ключоў, пароляў, людзей і рэзервовых копій патрэбны пароль HolyArrs. У вас яго пакуль няма.",
+	"settings.layout.setPasswordLabel": "Задаць пароль",
+	"settings.layout.signInAgainTitle": "Спачатку ўвайдзіце яшчэ раз",
+	"settings.layout.confirmPasswordLabel": "Пацвердзіце свой пароль",
+	"settings.layout.confirmPasswordDesc": "Для ключоў, пароляў, людзей і рэзервовых копій патрэбны ваш пароль. Дзейнічае 10 хвілін.",
+	"settings.layout.backTo": "Назад: {name}"
+}

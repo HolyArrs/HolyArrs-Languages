@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Ceangail aipeanna cosúil le Jellyseerr nó Ombi. Socraítear cé atá in ann iarratais a dhéanamh, agus an ceadú, faoi",
+	"settings.requestApps.whoLink": "Úsáideoirí agus rochtain › Iarratais",
+	"settings.requestApps.howTitle": "Conas ceann a cheangal",
+	"settings.requestApps.how": "San aip iarratas, cuir HolyArrs leis mar fhreastalaí Sonarr nó Radarr, le seoladh an fhreastalaí seo agus eochair API. Tagann na hiarratais uaithi isteach i HolyArrs ansin mar aon iarratas eile.",
+	"settings.requestApps.keyLink": "Faigh eochair API faoi “Eochracha API” ›",
+	"settings.downloadApps.intro": "Socraítear aipeanna íoslódála agus innéacsóra uair amháin, faoi “Íoslódálacha”.",
+	"settings.downloadApps.downloaders": "Íoslódálaithe",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd agus aipeanna íoslódála eile",
+	"settings.downloadApps.indexers": "Innéacsóirí",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett agus na suíomhanna a chuardaíonn HolyArrs"
+}

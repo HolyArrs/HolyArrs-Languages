@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "Socruithe",
+	"settings.layout.home": "Baile",
+	"settings.layout.sections": "Rannóga na socruithe",
+	"settings.layout.needsAttention": "Aird ag teastáil",
+	"settings.layout.needsAttentionLower": "aird ag teastáil",
+	"settings.layout.blocked": "Ní féidir leat é seo a athrú",
+	"settings.layout.backToSettings": "Ar ais go Socruithe",
+	"settings.layout.setPasswordFirst": "Socraigh pasfhocal ar dtús",
+	"settings.layout.setPasswordDesc": "Tá pasfhocal HolyArrs ag teastáil d'eochracha, pasfhocail, daoine agus cúltacaí. Níl ceann agat fós.",
+	"settings.layout.setPasswordLabel": "Socraigh pasfhocal",
+	"settings.layout.signInAgainTitle": "Logáil isteach arís ar dtús",
+	"settings.layout.confirmPasswordLabel": "Deimhnigh do phasfhocal",
+	"settings.layout.confirmPasswordDesc": "Tá do phasfhocal ag teastáil d'eochracha, pasfhocail, daoine agus cúltacaí. Bailí ar feadh 10 nóiméad.",
+	"settings.layout.backTo": "Ar ais chuig {name}"
+}

@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "Clár teilifíse",
+	"metadata.details.movie": "Scannán",
+	"metadata.health.downTitle": "Meiteashonraí as líne",
+	"metadata.health.down": "Tá an cuardach agus pictiúir nua ar sos go dtí go mbeidh na meiteashonraí ar ais. Oibríonn do Leabharlann fós.",
+	"metadata.health.back": "Meiteashonraí ar líne arís",
+	"metadata.health.fakeIp": "Tá do ródaire nó VPN ag seoladh HolyArrs chuig seoladh bréige (198.18.x.x). Is ó Clash nó Surge a thagann sé seo de ghnáth. Cuir {host} lena liosta díreach. Mura gcabhraíonn sé sin, socraigh HOLYARRS_ALLOW_FAKEIP=1 agus atosaigh HolyArrs."
+}

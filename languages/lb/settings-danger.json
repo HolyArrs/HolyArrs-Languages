@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "HolyArrs gëtt gestoppt.",
+	"settings.danger.couldnt": "Net geklappt: {action}",
+	"settings.danger.title": "Nei starten & ausschalten",
+	"settings.danger.ownerOnly": "Nëmme Proprietär an Adminen",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "Jo, {action}",
+	"settings.danger.cancel": "Ofbriechen",
+	"settings.danger.expires": "Leeft a 60 Sek. of",
+	"settings.danger.wholeApp": "Déi ganz App",
+	"settings.danger.intro": "Dës Aktioune stoppen HolyArrs. D'Restart-Policy vun Docker start et no e puer Sekonnen erëm, ausser wa se op <code>no</code> steet; da start de Container selwer. All Aktioun freet fir d'éischt no.",
+	"settings.danger.restart": "HolyArrs nei starten",
+	"settings.danger.safe": "Am ofgesécherte Modus nei starten",
+	"settings.danger.shutdown": "Ausschalten",
+	"settings.danger.safeNote": "Start eng Kéier nëmme mat Login, Astellungen a Bibliothéik. Benotz dat, wann eng Funktioun verhënnert, datt HolyArrs start."
+}

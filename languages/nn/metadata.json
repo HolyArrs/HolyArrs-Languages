@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "TV-serie",
+	"metadata.details.movie": "Film",
+	"metadata.health.downTitle": "Metadatatenesta er nede",
+	"metadata.health.down": "Søk og nye bilete er på pause til ho er oppe igjen. Biblioteket ditt fungerer framleis.",
+	"metadata.health.back": "Metadatatenesta er oppe igjen",
+	"metadata.health.fakeIp": "Ruteren eller VPN-en din sender HolyArrs til ei falsk adresse (198.18.x.x). Det kjem som regel av Clash eller Surge. Legg {host} til i lista over direkte adresser der. Hjelper ikkje det, set HOLYARRS_ALLOW_FAKEIP=1 og start HolyArrs på nytt."
+}

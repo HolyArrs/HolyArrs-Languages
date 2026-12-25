@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "Erġa' kkonnettja",
+	"setup.testNow": "Ittestja issa",
+	"setup.movies": "Films",
+	"setup.tvShows": "Sensiliet",
+	"setup.music": "Mużika",
+	"setup.subtitles": "Sottotitoli",
+	"setup.fullPath": "Uża l-path sħiħ tal-fowlder, bħal {path}.",
+	"setup.folderUsed": "Dan il-fowlder diġà jintuża, jew qiegħed ġewwa wieħed li jintuża.",
+	"setup.folderMissing": "Dak il-fowlder ma jeżistix. Iċċekkja l-path.",
+	"setup.addFolderOrOff": "Żid fowlder, jew agħfas “Aqbeż għalissa”.",
+	"setup.notAnswering": "HolyArrs mhux qed jirrispondi. Erġa' pprova dalwaqt.",
+	"setup.addUserPasswordHint": "Żid l-isem tal-utent u l-password.",
+	"setup.folders": "Fowlders",
+	"setup.downloader": "Downloader",
+	"setup.source": "Indexer",
+	"setup.alertsNeedKeyOne": "Avviżi: 1 jeħtieġ ċavetta",
+	"setup.alertsNeedKey": "Avviżi: {n} jeħtieġu ċavetta",
+	"setup.folderNoAccess": "HolyArrs ma jistax jiftaħ dan il-fowlder. Iċċekkja l-permessi tiegħu.",
+	"setup.folderCantUse": "HolyArrs ma jistax juża dan il-fowlder. Iċċekkja l-path."
+}

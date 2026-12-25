@@ -1,0 +1,11 @@
+{
+	"settings.home.advanced": "Avansert",
+	"settings.home.page": "{group} · side",
+	"settings.home.title": "Innstillingar",
+	"settings.home.search": "Søk i innstillingane",
+	"settings.home.matching": "Treff i innstillingane",
+	"settings.home.noMatch": "Ingen treff i innstillingane",
+	"settings.home.noMatchText": "Prøv eit anna ord, til dømes mappe, nøkkel eller passord.",
+	"settings.home.clear": "Tøm søket",
+	"settings.home.statusLogs": "Status › Loggar (utanfor Innstillingar)"
+}
