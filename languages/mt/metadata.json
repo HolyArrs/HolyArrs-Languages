@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "Sensiela",
+	"metadata.details.movie": "Film",
+	"metadata.health.downTitle": "Il-metadata mhix disponibbli",
+	"metadata.health.down": "It-tiftix u l-istampi l-ġodda jieqfu sa ma terġa' taħdem. Il-Librerija tiegħek tibqa' taħdem.",
+	"metadata.health.back": "Il-metadata reġgħet taħdem",
+	"metadata.health.fakeIp": "Ir-router jew il-VPN tiegħek qed jibgħat HolyArrs f'indirizz falz (198.18.x.x). Is-soltu dan ġej minn Clash jew Surge. Żid {host} mal-lista diretta tiegħu. Jekk dan ma jgħinx, issettja HOLYARRS_ALLOW_FAKEIP=1 u rristartja HolyArrs."
+}

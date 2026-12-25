@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "HolyArrs qed jieqaf.",
+	"settings.danger.couldnt": "Ma rnexxiex: {action}",
+	"settings.danger.title": "Irristartja u itfi",
+	"settings.danger.ownerOnly": "Is-sid u l-amministraturi biss",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "Iva, {action}",
+	"settings.danger.cancel": "Ikkanċella",
+	"settings.danger.expires": "Jiskadi fi żmien 60 s",
+	"settings.danger.wholeApp": "L-app kollha",
+	"settings.danger.intro": "Dawn iwaqqfu HolyArrs. Il-politika tar-ristartjar ta' Docker terġa' tibdih fi ftit sekondi, sakemm il-politika ma tkunx <code>no</code>; f'dak il-każ ibda l-kontejner int. Kull waħda titlob konferma l-ewwel.",
+	"settings.danger.restart": "Irristartja HolyArrs",
+	"settings.danger.safe": "Irristartja fil-modalità sigura",
+	"settings.danger.shutdown": "Itfi HolyArrs",
+	"settings.danger.safeNote": "Jibda darba bid-dħul, is-Settings u l-Librerija biss. Użaha meta funzjoni ma tħallix HolyArrs jibda."
+}

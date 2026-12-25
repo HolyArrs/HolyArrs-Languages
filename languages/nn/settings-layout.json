@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "Innstillingar",
+	"settings.layout.home": "Heim",
+	"settings.layout.sections": "Delar av innstillingane",
+	"settings.layout.needsAttention": "Treng merksemd",
+	"settings.layout.needsAttentionLower": "treng merksemd",
+	"settings.layout.blocked": "Du kan ikkje endre dette",
+	"settings.layout.backToSettings": "Tilbake til innstillingane",
+	"settings.layout.setPasswordFirst": "Vel eit passord først",
+	"settings.layout.setPasswordDesc": "Nøklar, passord, personar og sikkerheitskopiar krev eit HolyArrs-passord. Du har ikkje noko enno.",
+	"settings.layout.setPasswordLabel": "Lag eit passord",
+	"settings.layout.signInAgainTitle": "Logg inn igjen først",
+	"settings.layout.confirmPasswordLabel": "Stadfest passordet ditt",
+	"settings.layout.confirmPasswordDesc": "Nøklar, passord, personar og sikkerheitskopiar krev passordet ditt. Gjeld i 10 minutt.",
+	"settings.layout.backTo": "Tilbake til {name}"
+}

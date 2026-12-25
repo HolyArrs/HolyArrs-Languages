@@ -1,0 +1,11 @@
+{
+	"settings.home.advanced": "Дадаткова",
+	"settings.home.page": "{group} · старонка",
+	"settings.home.title": "Налады",
+	"settings.home.search": "Пошук у наладах",
+	"settings.home.matching": "Знойдзеныя налады",
+	"settings.home.noMatch": "Такіх налад няма",
+	"settings.home.noMatchText": "Паспрабуйце іншае слова, напрыклад папка, ключ або пароль.",
+	"settings.home.clear": "Ачысціць пошук",
+	"settings.home.statusLogs": "Стан › Журналы (па-за наладамі)"
+}

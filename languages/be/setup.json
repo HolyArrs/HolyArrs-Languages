@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "Падключыць зноў",
+	"setup.testNow": "Праверыць зараз",
+	"setup.movies": "Фільмы",
+	"setup.tvShows": "Серыялы",
+	"setup.music": "Музыка",
+	"setup.subtitles": "Субцітры",
+	"setup.fullPath": "Увядзіце поўны шлях да папкі, напрыклад {path}.",
+	"setup.folderUsed": "Гэтая папка ўжо выкарыстоўваецца або ляжыць унутры такой папкі.",
+	"setup.folderMissing": "Такой папкі няма. Праверце шлях.",
+	"setup.addFolderOrOff": "Дадайце папку або націсніце «Пакуль прапусціць».",
+	"setup.notAnswering": "HolyArrs не адказвае. Паспрабуйце яшчэ раз праз хвіліну.",
+	"setup.addUserPasswordHint": "Дадайце імя карыстальніка і пароль.",
+	"setup.folders": "Папкі",
+	"setup.downloader": "Спампоўвальнік",
+	"setup.source": "Індэксатар",
+	"setup.alertsNeedKeyOne": "Апавяшчэнні, якім патрэбны ключ: 1",
+	"setup.alertsNeedKey": "Апавяшчэнні, якім патрэбны ключ: {n}",
+	"setup.folderNoAccess": "HolyArrs не можа адкрыць гэтую папку. Праверце дазволы на доступ да яе.",
+	"setup.folderCantUse": "HolyArrs не можа выкарыстоўваць гэтую папку. Праверце шлях."
+}

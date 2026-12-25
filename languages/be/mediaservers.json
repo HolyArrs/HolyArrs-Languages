@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Адкрыць у {name}",
+	"mediaservers.owned.title": "Лічыць творы з бібліятэк вашымі",
+	"mediaservers.owned.hint": "Кожны фільм і серыял з бібліятэкі, уключанай тут, лічыцца вашым у раздзеле «Агляд», на старонках твораў, у пошуку і запытах, і зноў яго не запытваюць. Самі файлы HolyArrs не патрэбны, таму гэта падыходзіць для debrid, .strm і аддаленых бібліятэк.",
+	"mediaservers.owned.none": "На гэтым серверы няма бібліятэк фільмаў або серыялаў.",
+	"mediaservers.owned.notRead": "Яшчэ не прачытана",
+	"mediaservers.owned.saved": "Захавана",
+	"mediaservers.owned.savedReading": "Захавана. Бібліятэкі ўжо чытаюцца",
+	"mediaservers.owned.saveFailed": "Не ўдалося захаваць выбар вашых бібліятэк",
+	"mediaservers.read.title": "Бібліятэкі, якія чытае HolyArrs",
+	"mediaservers.read.hint": "Гісторыя прагляду, прадвызначаныя дарожкі і меткі чытаюцца толькі з бібліятэк, уключаных тут, каб менш нагружаць Plex.",
+	"mediaservers.read.saveFailed": "Не ўдалося захаваць выбар бібліятэк для чытання"
+}

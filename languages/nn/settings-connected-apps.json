@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Kople til appar som Jellyseerr eller Ombi. Kven som kan be om titlar, og kva som må godkjennast, vel du i",
+	"settings.requestApps.whoLink": "Brukarar og tilgang › Førespurnader",
+	"settings.requestApps.howTitle": "Slik koplar du til ein",
+	"settings.requestApps.how": "I førespurnadsappen legg du til HolyArrs som ein Sonarr- eller Radarr-tenar, med adressa til denne tenaren og ein API-nøkkel. Då hamnar førespurnadene i HolyArrs som alle andre.",
+	"settings.requestApps.keyLink": "Hent ein API-nøkkel i API-nøklar ›",
+	"settings.downloadApps.intro": "Nedlastarar og indekserarar set du opp éin gong, under «Nedlastingar».",
+	"settings.downloadApps.downloaders": "Nedlastarar",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd og andre nedlastarar",
+	"settings.downloadApps.indexers": "Indekserarar",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett og nettstadene HolyArrs søkjer på"
+}

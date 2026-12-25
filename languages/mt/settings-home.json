@@ -1,0 +1,11 @@
+{
+	"settings.home.advanced": "Avvanzat",
+	"settings.home.page": "{group} · paġna",
+	"settings.home.title": "Settings",
+	"settings.home.search": "Fittex fis-settings",
+	"settings.home.matching": "Settings li jaqblu",
+	"settings.home.noMatch": "L-ebda setting ma jaqbel",
+	"settings.home.noMatchText": "Ipprova kelma oħra, bħal fowlder, ċavetta jew password.",
+	"settings.home.clear": "Battal it-tiftix",
+	"settings.home.statusLogs": "Status › Logs (barra mis-Settings)"
+}

@@ -12,7 +12,7 @@ For developers and maintainers. To fix a line, you only need [fixing a translati
 
 A published pack never changes. A fix reaches people with the next HolyArrs version.
 
-A line that isn't translated shows in English. In Latin American Spanish (`es-419`) it shows the Spanish line first.
+A line that isn't translated shows in English. In Latin American Spanish (`es-419`) it shows the Spanish line first, and in Norwegian Nynorsk (`nn`) the Bokmål line.
 
 ## What the check looks for
 

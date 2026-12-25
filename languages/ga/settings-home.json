@@ -1,0 +1,11 @@
+{
+	"settings.home.advanced": "Ardsocruithe",
+	"settings.home.page": "{group} · leathanach",
+	"settings.home.title": "Socruithe",
+	"settings.home.search": "Cuardaigh na socruithe",
+	"settings.home.matching": "Socruithe a mheaitseálann",
+	"settings.home.noMatch": "Níor aimsíodh aon socrú",
+	"settings.home.noMatchText": "Triail focal eile, mar shampla fillteán, eochair nó pasfhocal.",
+	"settings.home.clear": "Glan an cuardach",
+	"settings.home.statusLogs": "Stádas › Logaí (taobh amuigh de na Socruithe)"
+}

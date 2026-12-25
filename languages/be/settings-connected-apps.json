@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Падключайце такія праграмы, як Jellyseerr або Ombi. Хто можа прасіць і як ухваляюцца запыты, наладжваецца на старонцы",
+	"settings.requestApps.whoLink": "Карыстальнікі і доступ › Запыты",
+	"settings.requestApps.howTitle": "Як падключыць",
+	"settings.requestApps.how": "У праграме для запытаў дадайце HolyArrs як сервер Sonarr або Radarr з адрасам гэтага сервера і ключом API. Тады яе запыты трапляюць у HolyArrs, як і ўсе іншыя.",
+	"settings.requestApps.keyLink": "Атрымаць ключ API ў раздзеле «Ключы API» ›",
+	"settings.downloadApps.intro": "Праграмы для спампоўвання і індэксатары наладжваюцца адзін раз, у раздзеле «Спампоўкі».",
+	"settings.downloadApps.downloaders": "Спампоўвальнікі",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd і іншыя праграмы для спампоўвання",
+	"settings.downloadApps.indexers": "Індэксатары",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett і сайты, на якіх шукае HolyArrs"
+}

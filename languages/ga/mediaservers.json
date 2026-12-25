@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Oscail ar {name}",
+	"mediaservers.owned.title": "Áirigh leabharlanna mar chinn atá agat",
+	"mediaservers.owned.hint": "Áirítear gach scannán agus clár i leabharlann atá ar siúl anseo mar cheann atá agat ar “Taiscéal”, ar leathanaigh na dteideal, sa chuardach agus ar “Iarratais”, agus ní iarrtar arís é. Níl na comhaid ag teastáil ó HolyArrs, mar sin oireann sé seo do leabharlanna debrid, .strm agus cianda.",
+	"mediaservers.owned.none": "Níl aon leabharlann scannán ná teilifíse ar an bhfreastalaí seo.",
+	"mediaservers.owned.notRead": "Gan léamh fós",
+	"mediaservers.owned.saved": "Sábháilte",
+	"mediaservers.owned.savedReading": "Sábháilte. Tá na leabharlanna á léamh anois",
+	"mediaservers.owned.saveFailed": "Níorbh fhéidir do rogha de na leabharlanna atá agat a shábháil",
+	"mediaservers.read.title": "Leabharlanna a léann HolyArrs",
+	"mediaservers.read.hint": "Ní léitear an stair féachana, na rianta réamhshocraithe ná na lipéid ach ó na leabharlanna atá ar siúl anseo, chun an t-ualach ar Plex a choinneáil íseal.",
+	"mediaservers.read.saveFailed": "Níorbh fhéidir do rogha de na leabharlanna le léamh a shábháil"
+}

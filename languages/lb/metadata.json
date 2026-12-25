@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "Serie",
+	"metadata.details.movie": "Film",
+	"metadata.health.downTitle": "Metadaten net erreechbar",
+	"metadata.health.down": "D'Sich an nei Biller si pauséiert, bis d'Metadaten erëm do sinn. Deng Bibliothéik funktionéiert weider.",
+	"metadata.health.back": "Metadaten erëm erreechbar",
+	"metadata.health.fakeIp": "Däi Router oder VPN schéckt HolyArrs op eng falsch Adress (198.18.x.x). Dat kënnt meeschtens vu Clash oder Surge. Setz {host} do op d'Lëscht vun den direkte Verbindungen. Wann dat net hëlleft, setz HOLYARRS_ALLOW_FAKEIP=1 a start HolyArrs nei."
+}

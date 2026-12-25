@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "Astellungen",
+	"settings.layout.home": "Startsäit",
+	"settings.layout.sections": "Sektioune vun den Astellungen",
+	"settings.layout.needsAttention": "Brauch Opmierksamkeet",
+	"settings.layout.needsAttentionLower": "brauch Opmierksamkeet",
+	"settings.layout.blocked": "Du kanns dat net änneren",
+	"settings.layout.backToSettings": "Zeréck op d'Astellungen",
+	"settings.layout.setPasswordFirst": "Lee fir d'éischt e Passwuert fest",
+	"settings.layout.setPasswordDesc": "Schlësselen, Passwierder, Leit a Backups brauchen en HolyArrs-Passwuert. Du hues nach keent.",
+	"settings.layout.setPasswordLabel": "Passwuert festleeën",
+	"settings.layout.signInAgainTitle": "Logg dech fir d'éischt nach eng Kéier an",
+	"settings.layout.confirmPasswordLabel": "Bestäteg däi Passwuert",
+	"settings.layout.confirmPasswordDesc": "Schlësselen, Passwierder, Leit a Backups brauchen däi Passwuert. Gëllt 10 Minutten.",
+	"settings.layout.backTo": "Zeréck op {name}"
+}

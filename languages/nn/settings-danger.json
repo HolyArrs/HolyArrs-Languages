@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "HolyArrs stoppar.",
+	"settings.danger.couldnt": "Mislukka: {action}",
+	"settings.danger.title": "Start på nytt og avslutt",
+	"settings.danger.ownerOnly": "Berre eigaren og adminar",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "Ja, {action}",
+	"settings.danger.cancel": "Avbryt",
+	"settings.danger.expires": "Går ut om 60 s",
+	"settings.danger.wholeApp": "Heile appen",
+	"settings.danger.intro": "Desse stoppar HolyArrs. Omstartsregelen i Docker startar appen igjen etter nokre sekund, med mindre regelen er <code>no</code>. Då må du starte containeren sjølv. Kvar av dei spør først.",
+	"settings.danger.restart": "Start HolyArrs på nytt",
+	"settings.danger.safe": "Start på nytt i trygg modus",
+	"settings.danger.shutdown": "Avslutt",
+	"settings.danger.safeNote": "Startar éin gong med berre innlogging, innstillingar og bibliotek. Bruk dette når ein funksjon hindrar HolyArrs i å starte."
+}

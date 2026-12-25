@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "Athcheangail",
+	"setup.testNow": "Tástáil anois",
+	"setup.movies": "Scannáin",
+	"setup.tvShows": "Cláir theilifíse",
+	"setup.music": "Ceol",
+	"setup.subtitles": "Fotheidil",
+	"setup.fullPath": "Úsáid cosán iomlán an fhillteáin, mar shampla {path}.",
+	"setup.folderUsed": "Tá an fillteán seo in úsáid cheana, nó tá sé laistigh de cheann atá in úsáid.",
+	"setup.folderMissing": "Níl an fillteán sin ann. Seiceáil an cosán.",
+	"setup.addFolderOrOff": "Cuir fillteán leis, nó brúigh “Scipeáil go fóill”.",
+	"setup.notAnswering": "Níl HolyArrs ag freagairt. Triail arís i gceann nóiméid.",
+	"setup.addUserPasswordHint": "Cuir isteach an t-ainm úsáideora agus an pasfhocal.",
+	"setup.folders": "Fillteáin",
+	"setup.downloader": "Íoslódálaí",
+	"setup.source": "Innéacsóir",
+	"setup.alertsNeedKeyOne": "Foláirimh: 1 gan eochair",
+	"setup.alertsNeedKey": "Foláirimh: {n} gan eochair",
+	"setup.folderNoAccess": "Ní féidir le HolyArrs an fillteán seo a oscailt. Seiceáil a cheadanna.",
+	"setup.folderCantUse": "Ní féidir le HolyArrs an fillteán seo a úsáid. Seiceáil an cosán."
+}
