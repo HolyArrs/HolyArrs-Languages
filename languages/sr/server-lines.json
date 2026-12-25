@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Прегледана је фасцикла",
 	"server.library.main": "Главна",
 	"server.library.moved-files-to-library-folder": "Премештено датотека: {moved} у фасциклу библиотеке {label}",
+	"server.library.moved-files-to-library-folder-still": "Премештено датотека: {moved} у фасциклу библиотеке {label}; још у старој фасцикли: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} је премештено у фасциклу за задржавање",
 	"server.library.no-movie-with-that-id": "нема филма са тим ИД-ом",
 	"server.library.no-such-job": "нема таквог посла",

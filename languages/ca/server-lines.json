@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "S'ha mirat la carpeta",
 	"server.library.main": "Principal",
 	"server.library.moved-files-to-library-folder": "S'han mogut {moved} fitxers a la carpeta de la Biblioteca {label}",
+	"server.library.moved-files-to-library-folder-still": "S'han mogut {moved} fitxers a la carpeta de la Biblioteca {label}; encara a la carpeta antiga: {left}",
 	"server.library.moved-to-the-holding-folder": "S'ha mogut {path} a la carpeta de retenció",
 	"server.library.no-movie-with-that-id": "cap pel·lícula amb aquest ID",
 	"server.library.no-such-job": "aquesta tasca no existeix",

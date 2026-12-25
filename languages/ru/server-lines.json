@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Папка просмотрена",
 	"server.library.main": "Основной",
 	"server.library.moved-files-to-library-folder": "Перемещено файлов {moved} в папку Медиатеки {label}",
+	"server.library.moved-files-to-library-folder-still": "Перемещено файлов {moved} в папку Медиатеки {label}; ещё в старой папке: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} перемещён в папку отложенных",
 	"server.library.no-movie-with-that-id": "фильма с таким ID нет",
 	"server.library.no-such-job": "такого задания нет",

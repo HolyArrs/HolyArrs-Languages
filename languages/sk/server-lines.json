@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Prezretý priečinok",
 	"server.library.main": "Hlavná",
 	"server.library.moved-files-to-library-folder": "Presunuté súbory ({moved}) do priečinka Knižnice {label}",
+	"server.library.moved-files-to-library-folder-still": "Presunuté súbory ({moved}) do priečinka Knižnice {label}; stále v starom priečinku: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} presunuté do priečinka na uchovanie",
 	"server.library.no-movie-with-that-id": "film s týmto id neexistuje",
 	"server.library.no-such-job": "taká úloha neexistuje",

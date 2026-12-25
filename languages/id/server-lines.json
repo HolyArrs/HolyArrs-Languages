@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Melihat folder",
 	"server.library.main": "Utama",
 	"server.library.moved-files-to-library-folder": "{moved} file dipindahkan ke Folder pustaka {label}",
+	"server.library.moved-files-to-library-folder-still": "{moved} file dipindahkan ke Folder pustaka {label}; masih di folder lama: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} dipindahkan ke folder penampungan",
 	"server.library.no-movie-with-that-id": "tidak ada film dengan id itu",
 	"server.library.no-such-job": "tidak ada tugas seperti itu",

@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Kaust vaadati üle",
 	"server.library.main": "Põhi",
 	"server.library.moved-files-to-library-folder": "{moved} faili liigutati meediakogu kausta {label}",
+	"server.library.moved-files-to-library-folder-still": "{moved} faili liigutati meediakogu kausta {label}; alles vanas kaustas: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} liigutati ooteruumi",
 	"server.library.no-movie-with-that-id": "sellise ID-ga filmi pole",
 	"server.library.no-such-job": "sellist tööd pole",

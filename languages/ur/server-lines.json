@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "فولڈر دیکھا",
 	"server.library.main": "مرکزی",
 	"server.library.moved-files-to-library-folder": "{moved} فائلیں لائبریری فولڈر {label} میں منتقل کیں",
+	"server.library.moved-files-to-library-folder-still": "{moved} فائلیں لائبریری فولڈر {label} میں منتقل کیں؛ اب بھی پرانے فولڈر میں: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} ہولڈنگ فولڈر میں منتقل کیا",
 	"server.library.no-movie-with-that-id": "اس id کی کوئی فلم نہیں",
 	"server.library.no-such-job": "ایسا کوئی کام نہیں",

@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Apskatīta mape",
 	"server.library.main": "Galvenā",
 	"server.library.moved-files-to-library-folder": "Pārvietoti {moved} faili uz Bibliotēkas mapi {label}",
+	"server.library.moved-files-to-library-folder-still": "Pārvietoti {moved} faili uz Bibliotēkas mapi {label}; joprojām vecajā mapē: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} pārvietots uz aizturēšanas mapi",
 	"server.library.no-movie-with-that-id": "filmas ar šādu id nav",
 	"server.library.no-such-job": "šāda darba nav",

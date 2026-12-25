@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Folda imeangaliwa",
 	"server.library.main": "Kuu",
 	"server.library.moved-files-to-library-folder": "Faili {moved} zimehamishiwa kwenye folda ya Maktaba {label}",
+	"server.library.moved-files-to-library-folder-still": "Faili {moved} zimehamishiwa kwenye folda ya Maktaba {label}; bado ziko katika folda ya zamani: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} imehamishiwa kwenye folda ya kushikilia",
 	"server.library.no-movie-with-that-id": "hakuna filamu yenye id hiyo",
 	"server.library.no-such-job": "hakuna kazi hiyo",

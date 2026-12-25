@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Tarkistettu kansio",
 	"server.library.main": "Pää",
 	"server.library.moved-files-to-library-folder": "Siirretty {moved} tiedostoa kirjastokansioon {label}",
+	"server.library.moved-files-to-library-folder-still": "Siirretty {moved} tiedostoa kirjastokansioon {label}; vielä vanhassa kansiossa: {left}",
 	"server.library.moved-to-the-holding-folder": "Siirretty {path} säilytyskansioon",
 	"server.library.no-movie-with-that-id": "elokuvaa tällä tunnuksella ei ole",
 	"server.library.no-such-job": "tehtävää ei ole",

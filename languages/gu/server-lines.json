@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "ફોલ્ડર જોયું",
 	"server.library.main": "મુખ્ય",
 	"server.library.moved-files-to-library-folder": "{moved} ફાઇલો લાઇબ્રેરી ફોલ્ડર {label} માં ખસેડી",
+	"server.library.moved-files-to-library-folder-still": "{moved} ફાઇલો લાઇબ્રેરી ફોલ્ડર {label} માં ખસેડી; હજી જૂના ફોલ્ડરમાં: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} ને હોલ્ડિંગ ફોલ્ડરમાં ખસેડ્યું",
 	"server.library.no-movie-with-that-id": "તે id વાળી કોઈ ફિલ્મ નથી",
 	"server.library.no-such-job": "આવું કોઈ કામ નથી",

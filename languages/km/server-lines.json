@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "បានមើលថត",
 	"server.library.main": "មេ",
 	"server.library.moved-files-to-library-folder": "បានផ្លាស់ឯកសារ {moved} ទៅថតបណ្ណាល័យ {label}",
+	"server.library.moved-files-to-library-folder-still": "បានផ្លាស់ឯកសារ {moved} ទៅថតបណ្ណាល័យ {label}; នៅតែក្នុងថតចាស់៖ {left}",
 	"server.library.moved-to-the-holding-folder": "បានផ្លាស់ {path} ទៅថតរក្សាទុកបណ្ដោះអាសន្ន",
 	"server.library.no-movie-with-that-id": "គ្មានភាពយន្តដែលមាន id នោះទេ",
 	"server.library.no-such-job": "គ្មានការងារនេះទេ",

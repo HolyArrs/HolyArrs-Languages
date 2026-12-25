@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "கோப்புறையைப் பார்த்தது",
 	"server.library.main": "முதன்மை",
 	"server.library.moved-files-to-library-folder": "{moved} கோப்புகள் நூலகக் கோப்புறை {label} க்கு நகர்த்தப்பட்டன",
+	"server.library.moved-files-to-library-folder-still": "{moved} கோப்புகள் நூலகக் கோப்புறை {label} க்கு நகர்த்தப்பட்டன; இன்னும் பழைய கோப்புறையில் உள்ளவை: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} ஒதுக்கீட்டுக் கோப்புறைக்கு நகர்த்தப்பட்டது",
 	"server.library.no-movie-with-that-id": "அந்த id கொண்ட திரைப்படம் இல்லை",
 	"server.library.no-such-job": "அப்படி ஒரு வேலை இல்லை",

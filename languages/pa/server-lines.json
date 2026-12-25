@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "ਫੋਲਡਰ ਦੇਖਿਆ",
 	"server.library.main": "ਮੁੱਖ",
 	"server.library.moved-files-to-library-folder": "{moved} ਫ਼ਾਈਲਾਂ ਲਾਇਬ੍ਰੇਰੀ ਫੋਲਡਰ {label} ਵਿੱਚ ਲਿਜਾਈਆਂ",
+	"server.library.moved-files-to-library-folder-still": "{moved} ਫ਼ਾਈਲਾਂ ਲਾਇਬ੍ਰੇਰੀ ਫੋਲਡਰ {label} ਵਿੱਚ ਲਿਜਾਈਆਂ; ਅਜੇ ਵੀ ਪੁਰਾਣੇ ਫੋਲਡਰ ਵਿੱਚ: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} ਨੂੰ ਹੋਲਡਿੰਗ ਫੋਲਡਰ ਵਿੱਚ ਲਿਜਾਇਆ",
 	"server.library.no-movie-with-that-id": "ਉਸ id ਵਾਲੀ ਕੋਈ ਫ਼ਿਲਮ ਨਹੀਂ",
 	"server.library.no-such-job": "ਅਜਿਹਾ ਕੋਈ ਕੰਮ ਨਹੀਂ",

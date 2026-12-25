@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Átnézte a mappát",
 	"server.library.main": "Fő",
 	"server.library.moved-files-to-library-folder": "{moved} fájl áthelyezve a(z) {label} Médiatár-mappába",
+	"server.library.moved-files-to-library-folder-still": "{moved} fájl áthelyezve a(z) {label} Médiatár-mappába; még a régi mappában: {left}",
 	"server.library.moved-to-the-holding-folder": "A(z) {path} áthelyezve a megőrzési mappába",
 	"server.library.no-movie-with-that-id": "nincs ilyen azonosítójú film",
 	"server.library.no-such-job": "nincs ilyen feladat",

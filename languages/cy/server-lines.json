@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Edrychwyd ar y ffolder",
 	"server.library.main": "Prif",
 	"server.library.moved-files-to-library-folder": "Symudwyd {moved} ffeil i ffolder Llyfrgell {label}",
+	"server.library.moved-files-to-library-folder-still": "Symudwyd {moved} ffeil i ffolder Llyfrgell {label}; yn dal yn yr hen ffolder: {left}",
 	"server.library.moved-to-the-holding-folder": "Symudwyd {path} i'r ffolder dal",
 	"server.library.no-movie-with-that-id": "dim ffilm gyda'r id hwnnw",
 	"server.library.no-such-job": "dim tasg o'r fath",

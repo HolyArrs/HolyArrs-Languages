@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Kubhekwe ifolda",
 	"server.library.main": "Okuyinhloko",
 	"server.library.moved-files-to-library-folder": "Kuhanjiswe amafayela angu-{moved} efolda yoMtapo {label}",
+	"server.library.moved-files-to-library-folder-still": "Kuhanjiswe amafayela angu-{moved} efolda yoMtapo {label}; asesefolda endala: {left}",
 	"server.library.moved-to-the-holding-folder": "I-{path} ihanjiswe efolda yokubamba",
 	"server.library.no-movie-with-that-id": "ayikho ifilimu ene-id leyo",
 	"server.library.no-such-job": "akukho msebenzi onjalo",

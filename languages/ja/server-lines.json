@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "フォルダーを確認しました",
 	"server.library.main": "メイン",
 	"server.library.moved-files-to-library-folder": "{moved} 件のファイルをライブラリフォルダー {label} に移動しました",
+	"server.library.moved-files-to-library-folder-still": "{moved} 件のファイルをライブラリフォルダー {label} に移動しました。まだ古いフォルダーにあるファイル: {left} 件",
 	"server.library.moved-to-the-holding-folder": "{path} を保留フォルダーに移動しました",
 	"server.library.no-movie-with-that-id": "その ID の映画はありません",
 	"server.library.no-such-job": "そのようなジョブはありません",

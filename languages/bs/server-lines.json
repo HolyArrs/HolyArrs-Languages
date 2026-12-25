@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Folder je pregledan",
 	"server.library.main": "Glavna",
 	"server.library.moved-files-to-library-folder": "Premješteno datoteka: {moved} u folder biblioteke {label}",
+	"server.library.moved-files-to-library-folder-still": "Premješteno datoteka: {moved} u folder biblioteke {label}; još u starom folderu: {left}",
 	"server.library.moved-to-the-holding-folder": "Premješteno u folder za zadržavanje: {path}",
 	"server.library.no-movie-with-that-id": "nema filma s tim ID-om",
 	"server.library.no-such-job": "nema takvog posla",

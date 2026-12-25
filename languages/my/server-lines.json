@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "ဖိုင်တွဲကို ကြည့်ပြီး",
 	"server.library.main": "အဓိက",
 	"server.library.moved-files-to-library-folder": "ဖိုင် {moved} ခုကို Library ဖိုင်တွဲ {label} သို့ ရွှေ့ပြီး",
+	"server.library.moved-files-to-library-folder-still": "ဖိုင် {moved} ခုကို Library ဖိုင်တွဲ {label} သို့ ရွှေ့ပြီး; ဖိုင်တွဲအဟောင်းထဲတွင် ရှိနေဆဲ: {left} ခု",
 	"server.library.moved-to-the-holding-folder": "{path} ကို ထိန်းထားဖိုင်တွဲသို့ ရွှေ့ပြီး",
 	"server.library.no-movie-with-that-id": "ထို id ဖြင့် ရုပ်ရှင် မရှိပါ",
 	"server.library.no-such-job": "ထိုကဲ့သို့ job မရှိပါ",

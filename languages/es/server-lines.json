@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Se revisó la carpeta",
 	"server.library.main": "Principal",
 	"server.library.moved-files-to-library-folder": "Se movieron {moved} archivos a la carpeta de la Biblioteca {label}",
+	"server.library.moved-files-to-library-folder-still": "Se movieron {moved} archivos a la carpeta de la Biblioteca {label}; aún en la carpeta antigua: {left}",
 	"server.library.moved-to-the-holding-folder": "Se movió {path} a la carpeta de espera",
 	"server.library.no-movie-with-that-id": "no hay ninguna película con ese ID",
 	"server.library.no-such-job": "no existe esa tarea",

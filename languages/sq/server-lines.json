@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "U pa dosja",
 	"server.library.main": "Kryesore",
 	"server.library.moved-files-to-library-folder": "U zhvendosën {moved} skedarë te dosja e Bibliotekës {label}",
+	"server.library.moved-files-to-library-folder-still": "U zhvendosën {moved} skedarë te dosja e Bibliotekës {label}; ende në dosjen e vjetër: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} u zhvendos te dosja e pritjes",
 	"server.library.no-movie-with-that-id": "nuk ka film me atë id",
 	"server.library.no-such-job": "kjo punë nuk ekziston",

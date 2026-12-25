@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Skoðaði möppuna",
 	"server.library.main": "Aðal",
 	"server.library.moved-files-to-library-folder": "Færði {moved} skrár í safnmöppuna {label}",
+	"server.library.moved-files-to-library-folder-still": "Færði {moved} skrár í safnmöppuna {label}; enn í gömlu möppunni: {left}",
 	"server.library.moved-to-the-holding-folder": "Færði {path} í biðmöppuna",
 	"server.library.no-movie-with-that-id": "engin kvikmynd með það auðkenni",
 	"server.library.no-such-job": "ekkert slíkt verk",

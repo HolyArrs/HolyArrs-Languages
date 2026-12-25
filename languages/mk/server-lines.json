@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Папката е прегледана",
 	"server.library.main": "Главна",
 	"server.library.moved-files-to-library-folder": "{moved} датотеки се преместени во папката на Библиотеката {label}",
+	"server.library.moved-files-to-library-folder-still": "{moved} датотеки се преместени во папката на Библиотеката {label}; сè уште во старата папка: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} е преместено во папката за чување",
 	"server.library.no-movie-with-that-id": "нема филм со тој id",
 	"server.library.no-such-job": "нема таква задача",

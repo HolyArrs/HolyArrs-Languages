@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "ಫೋಲ್ಡರ್ ಪರಿಶೀಲಿಸಲಾಗಿದೆ",
 	"server.library.main": "ಮುಖ್ಯ",
 	"server.library.moved-files-to-library-folder": "{moved} ಫೈಲ್‌ಗಳನ್ನು ಲೈಬ್ರರಿ ಫೋಲ್ಡರ್ {label} ಗೆ ಸರಿಸಲಾಗಿದೆ",
+	"server.library.moved-files-to-library-folder-still": "{moved} ಫೈಲ್‌ಗಳನ್ನು ಲೈಬ್ರರಿ ಫೋಲ್ಡರ್ {label} ಗೆ ಸರಿಸಲಾಗಿದೆ; ಇನ್ನೂ ಹಳೆಯ ಫೋಲ್ಡರ್‌ನಲ್ಲಿರುವವು: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} ಅನ್ನು ಹಿಡುವಳಿ ಫೋಲ್ಡರ್‌ಗೆ ಸರಿಸಲಾಗಿದೆ",
 	"server.library.no-movie-with-that-id": "ಆ id ಯ ಚಲನಚಿತ್ರ ಇಲ್ಲ",
 	"server.library.no-such-job": "ಅಂತಹ ಕೆಲಸ ಇಲ್ಲ",

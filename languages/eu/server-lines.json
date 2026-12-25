@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Karpetari begiratu zaio",
 	"server.library.main": "Nagusia",
 	"server.library.moved-files-to-library-folder": "{moved} fitxategi eraman dira {label} liburutegiko karpetara",
+	"server.library.moved-files-to-library-folder-still": "{moved} fitxategi eraman dira {label} liburutegiko karpetara; oraindik karpeta zaharrean: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} atxikipen-karpetara eraman da",
 	"server.library.no-movie-with-that-id": "ez dago ID hori duen filmik",
 	"server.library.no-such-job": "ez dago halako lanik",

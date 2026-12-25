@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Så på mappen",
 	"server.library.main": "Hoved",
 	"server.library.moved-files-to-library-folder": "Flyttet {moved} filer til bibliotekmappen {label}",
+	"server.library.moved-files-to-library-folder-still": "Flyttet {moved} filer til bibliotekmappen {label}; fortsatt i den gamle mappen: {left}",
 	"server.library.moved-to-the-holding-folder": "Flyttet {path} til oppbevaringsmappen",
 	"server.library.no-movie-with-that-id": "ingen film med den id-en",
 	"server.library.no-such-job": "ingen slik jobb",

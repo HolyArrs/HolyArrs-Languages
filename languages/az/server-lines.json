@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Qovluğa baxıldı",
 	"server.library.main": "Əsas",
 	"server.library.moved-files-to-library-folder": "{moved} fayl {label} Kitabxana qovluğuna köçürüldü",
+	"server.library.moved-files-to-library-folder-still": "{moved} fayl {label} Kitabxana qovluğuna köçürüldü; hələ köhnə qovluqda: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} saxlama qovluğuna köçürüldü",
 	"server.library.no-movie-with-that-id": "bu id ilə film yoxdur",
 	"server.library.no-such-job": "belə iş yoxdur",

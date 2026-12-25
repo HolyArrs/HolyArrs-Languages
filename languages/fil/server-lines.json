@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Tiningnan ang folder",
 	"server.library.main": "Pangunahin",
 	"server.library.moved-files-to-library-folder": "Inilipat ang {moved} file sa Library folder na {label}",
+	"server.library.moved-files-to-library-folder-still": "Inilipat ang {moved} file sa Library folder na {label}; nasa lumang folder pa rin: {left}",
 	"server.library.moved-to-the-holding-folder": "Inilipat ang {path} sa holding folder",
 	"server.library.no-movie-with-that-id": "walang pelikulang may ganoong id",
 	"server.library.no-such-job": "walang ganoong job",

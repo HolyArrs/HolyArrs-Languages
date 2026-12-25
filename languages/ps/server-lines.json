@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "فولډر وکتل شو",
 	"server.library.main": "اصلي",
 	"server.library.moved-files-to-library-folder": "{moved} فایلونه د کتابتون فولډر {label} ته یوړل شول",
+	"server.library.moved-files-to-library-folder-still": "{moved} فایلونه د کتابتون فولډر {label} ته یوړل شول؛ لا هم په زاړه فولډر کې: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} د ساتنې فولډر ته یوړل شو",
 	"server.library.no-movie-with-that-id": "د دې id سره فلم نشته",
 	"server.library.no-such-job": "داسې دنده نشته",

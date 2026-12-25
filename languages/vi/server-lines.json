@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Đã xem thư mục",
 	"server.library.main": "Chính",
 	"server.library.moved-files-to-library-folder": "Đã chuyển {moved} tệp tới Thư mục thư viện {label}",
+	"server.library.moved-files-to-library-folder-still": "Đã chuyển {moved} tệp tới Thư mục thư viện {label}; vẫn còn trong thư mục cũ: {left}",
 	"server.library.moved-to-the-holding-folder": "Đã chuyển {path} vào thư mục lưu giữ",
 	"server.library.no-movie-with-that-id": "không có phim nào với id đó",
 	"server.library.no-such-job": "không có tác vụ như vậy",

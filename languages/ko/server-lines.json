@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "폴더를 확인했습니다",
 	"server.library.main": "기본",
 	"server.library.moved-files-to-library-folder": "파일 {moved}개를 라이브러리 폴더 {label}(으)로 옮겼습니다",
+	"server.library.moved-files-to-library-folder-still": "파일 {moved}개를 라이브러리 폴더 {label}(으)로 옮겼습니다. 아직 이전 폴더에 있는 파일: {left}개",
 	"server.library.moved-to-the-holding-folder": "{path}을(를) 보관 폴더로 옮겼습니다",
 	"server.library.no-movie-with-that-id": "해당 ID의 영화가 없습니다",
 	"server.library.no-such-job": "해당 작업이 없습니다",

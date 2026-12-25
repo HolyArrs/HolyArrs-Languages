@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "फोल्डर हेरियो",
 	"server.library.main": "मुख्य",
 	"server.library.moved-files-to-library-folder": "{moved} फाइल लाइब्रेरी फोल्डर {label} मा सारियो",
+	"server.library.moved-files-to-library-folder-still": "{moved} फाइल लाइब्रेरी फोल्डर {label} मा सारियो; अझै पुरानो फोल्डरमा: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} होल्डिङ फोल्डरमा सारियो",
 	"server.library.no-movie-with-that-id": "त्यो id को फिल्म छैन",
 	"server.library.no-such-job": "यस्तो काम छैन",

@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "ফোল্ডারটি দেখা হয়েছে",
 	"server.library.main": "প্রধান",
 	"server.library.moved-files-to-library-folder": "{moved}টি ফাইল লাইব্রেরি ফোল্ডার {label}-এ সরানো হয়েছে",
+	"server.library.moved-files-to-library-folder-still": "{moved}টি ফাইল লাইব্রেরি ফোল্ডার {label}-এ সরানো হয়েছে; এখনও পুরোনো ফোল্ডারে আছে: {left}টি",
 	"server.library.moved-to-the-holding-folder": "{path} হোল্ডিং ফোল্ডারে সরানো হয়েছে",
 	"server.library.no-movie-with-that-id": "ওই আইডির কোনো সিনেমা নেই",
 	"server.library.no-such-job": "এমন কোনো জব নেই",

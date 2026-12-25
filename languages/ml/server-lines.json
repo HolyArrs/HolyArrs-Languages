@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "ഫോൾഡർ പരിശോധിച്ചു",
 	"server.library.main": "പ്രധാനം",
 	"server.library.moved-files-to-library-folder": "{moved} ഫയലുകൾ ലൈബ്രറി ഫോൾഡർ {label}-ലേക്ക് മാറ്റി",
+	"server.library.moved-files-to-library-folder-still": "{moved} ഫയലുകൾ ലൈബ്രറി ഫോൾഡർ {label}-ലേക്ക് മാറ്റി; ഇപ്പോഴും പഴയ ഫോൾഡറിൽ ഉള്ളവ: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} ഹോൾഡിംഗ് ഫോൾഡറിലേക്ക് മാറ്റി",
 	"server.library.no-movie-with-that-id": "ആ id ഉള്ള സിനിമയില്ല",
 	"server.library.no-such-job": "അങ്ങനെയൊരു ജോലി ഇല്ല",

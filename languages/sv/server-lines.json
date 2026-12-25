@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Tittade på mappen",
 	"server.library.main": "Huvud",
 	"server.library.moved-files-to-library-folder": "Flyttade {moved} filer till Biblioteksmappen {label}",
+	"server.library.moved-files-to-library-folder-still": "Flyttade {moved} filer till Biblioteksmappen {label}; finns kvar i den gamla mappen: {left}",
 	"server.library.moved-to-the-holding-folder": "Flyttade {path} till väntemappen",
 	"server.library.no-movie-with-that-id": "ingen film med det id:t",
 	"server.library.no-such-job": "inget sådant jobb",

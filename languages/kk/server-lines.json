@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Қалта қаралды",
 	"server.library.main": "Негізгі",
 	"server.library.moved-files-to-library-folder": "{moved} файл {label} Кітапхана қалтасына жылжытылды",
+	"server.library.moved-files-to-library-folder-still": "{moved} файл {label} Кітапхана қалтасына жылжытылды; әлі ескі қалтада: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} сақтау қалтасына жылжытылды",
 	"server.library.no-movie-with-that-id": "бұл id-мен фильм жоқ",
 	"server.library.no-such-job": "мұндай тапсырма жоқ",

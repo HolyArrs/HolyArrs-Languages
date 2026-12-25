@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Переглянуто теку",
 	"server.library.main": "Основний",
 	"server.library.moved-files-to-library-folder": "Переміщено файлів до теки бібліотеки {label}: {moved}",
+	"server.library.moved-files-to-library-folder-still": "Переміщено файлів до теки бібліотеки {label}: {moved}; ще в старій теці: {left}",
 	"server.library.moved-to-the-holding-folder": "Переміщено {path} до теки очікування",
 	"server.library.no-movie-with-that-id": "немає фільму з таким ідентифікатором",
 	"server.library.no-such-job": "такого завдання немає",

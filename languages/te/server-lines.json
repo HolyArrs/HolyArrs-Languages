@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "ఫోల్డర్‌ను చూశాం",
 	"server.library.main": "ప్రధానం",
 	"server.library.moved-files-to-library-folder": "{moved} ఫైల్‌లు లైబ్రరీ ఫోల్డర్ {label}కి తరలించబడ్డాయి",
+	"server.library.moved-files-to-library-folder-still": "{moved} ఫైల్‌లు లైబ్రరీ ఫోల్డర్ {label}కి తరలించబడ్డాయి; ఇంకా పాత ఫోల్డర్‌లో ఉన్నవి: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} హోల్డింగ్ ఫోల్డర్‌కు తరలించబడింది",
 	"server.library.no-movie-with-that-id": "ఆ idతో సినిమా లేదు",
 	"server.library.no-such-job": "అలాంటి జాబ్ లేదు",

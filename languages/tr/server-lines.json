@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Klasöre bakıldı",
 	"server.library.main": "Ana",
 	"server.library.moved-files-to-library-folder": "{moved} dosya {label} Kütüphane klasörüne taşındı",
+	"server.library.moved-files-to-library-folder-still": "{moved} dosya {label} Kütüphane klasörüne taşındı; hâlâ eski klasörde: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} bekletme klasörüne taşındı",
 	"server.library.no-movie-with-that-id": "bu kimlikle bir film yok",
 	"server.library.no-such-job": "böyle bir iş yok",
