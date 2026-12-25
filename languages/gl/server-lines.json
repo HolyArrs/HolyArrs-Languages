@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Revisouse o cartafol",
 	"server.library.main": "Principal",
 	"server.library.moved-files-to-library-folder": "Movéronse {moved} ficheiros ao cartafol da Biblioteca {label}",
+	"server.library.moved-files-to-library-folder-still": "Movéronse {moved} ficheiros ao cartafol da Biblioteca {label}; aínda no cartafol vello: {left}",
 	"server.library.moved-to-the-holding-folder": "Moveuse {path} ao cartafol de espera",
 	"server.library.no-movie-with-that-id": "non hai ningunha película con ese id",
 	"server.library.no-such-job": "esa tarefa non existe",

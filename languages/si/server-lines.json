@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "ෆෝල්ඩරය පරීක්ෂා කළා",
 	"server.library.main": "ප්‍රධාන",
 	"server.library.moved-files-to-library-folder": "ගොනු {moved} පුස්තකාල ෆෝල්ඩරය {label} වෙත ගෙන ගියා",
+	"server.library.moved-files-to-library-folder-still": "ගොනු {moved} පුස්තකාල ෆෝල්ඩරය {label} වෙත ගෙන ගියා; තවමත් පැරණි ෆෝල්ඩරයේ: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} රඳවා ගැනීමේ ෆෝල්ඩරයට ගෙන ගියා",
 	"server.library.no-movie-with-that-id": "එම id සහිත චිත්‍රපටයක් නැත",
 	"server.library.no-such-job": "එවැනි කාර්යයක් නැත",

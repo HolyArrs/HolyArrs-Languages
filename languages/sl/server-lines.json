@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Mapa pregledana",
 	"server.library.main": "Glavna",
 	"server.library.moved-files-to-library-folder": "Premaknjene datoteke ({moved}) v mapo knjižnice {label}",
+	"server.library.moved-files-to-library-folder-still": "Premaknjene datoteke ({moved}) v mapo knjižnice {label}; še v stari mapi: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} premaknjen v mapo za zadržanje",
 	"server.library.no-movie-with-that-id": "ni filma s tem id-jem",
 	"server.library.no-such-job": "tako opravilo ne obstaja",

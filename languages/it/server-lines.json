@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Controllata la cartella",
 	"server.library.main": "Principale",
 	"server.library.moved-files-to-library-folder": "{moved} file spostati nella cartella della Libreria {label}",
+	"server.library.moved-files-to-library-folder-still": "{moved} file spostati nella cartella della Libreria {label}; ancora nella vecchia cartella: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} spostato nella cartella di attesa",
 	"server.library.no-movie-with-that-id": "nessun film con quell'ID",
 	"server.library.no-such-job": "processo inesistente",

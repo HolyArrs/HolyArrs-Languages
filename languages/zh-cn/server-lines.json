@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "已查看文件夹",
 	"server.library.main": "主",
 	"server.library.moved-files-to-library-folder": "已把 {moved} 个文件移到媒体库文件夹 {label}",
+	"server.library.moved-files-to-library-folder-still": "已把 {moved} 个文件移到媒体库文件夹 {label}；仍在旧文件夹中：{left} 个",
 	"server.library.moved-to-the-holding-folder": "已把 {path} 移到暂存文件夹",
 	"server.library.no-movie-with-that-id": "没有这个 ID 的电影",
 	"server.library.no-such-job": "没有这个后台任务",

@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "De map bekeken",
 	"server.library.main": "Hoofd",
 	"server.library.moved-files-to-library-folder": "{moved} bestanden verplaatst naar Bibliotheekmap {label}",
+	"server.library.moved-files-to-library-folder-still": "{moved} bestanden verplaatst naar Bibliotheekmap {label}; nog in de oude map: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} verplaatst naar de map voor vastgehouden bestanden",
 	"server.library.no-movie-with-that-id": "geen film met dat ID",
 	"server.library.no-such-job": "zo'n taak bestaat niet",

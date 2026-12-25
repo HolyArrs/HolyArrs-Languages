@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Peržiūrėtas aplankas",
 	"server.library.main": "Pagrindinė",
 	"server.library.moved-files-to-library-folder": "Perkelta failų: {moved} į Bibliotekos aplanką {label}",
+	"server.library.moved-files-to-library-folder-still": "Perkelta failų: {moved} į Bibliotekos aplanką {label}; vis dar senajame aplanke: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} perkelta į laikymo aplanką",
 	"server.library.no-movie-with-that-id": "filmo su tokiu id nėra",
 	"server.library.no-such-job": "tokios užduoties nėra",

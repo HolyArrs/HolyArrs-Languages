@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Olhou a pasta",
 	"server.library.main": "Principal",
 	"server.library.moved-files-to-library-folder": "{moved} arquivos movidos para a pasta da Biblioteca {label}",
+	"server.library.moved-files-to-library-folder-still": "{moved} arquivos movidos para a pasta da Biblioteca {label}; ainda na pasta antiga: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} movido para a pasta de retenção",
 	"server.library.no-movie-with-that-id": "nenhum filme com esse ID",
 	"server.library.no-such-job": "essa tarefa não existe",

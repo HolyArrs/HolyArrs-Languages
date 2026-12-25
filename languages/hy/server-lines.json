@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Թղթապանակը դիտվեց",
 	"server.library.main": "Հիմնական",
 	"server.library.moved-files-to-library-folder": "{moved} ֆայլ տեղափոխվեց {label} Գրադարանի թղթապանակ",
+	"server.library.moved-files-to-library-folder-still": "{moved} ֆայլ տեղափոխվեց {label} Գրադարանի թղթապանակ. դեռ հին թղթապանակում՝ {left}",
 	"server.library.moved-to-the-holding-folder": "{path}-ը տեղափոխվեց պահման թղթապանակ",
 	"server.library.no-movie-with-that-id": "այդ id-ով ֆիլմ չկա",
 	"server.library.no-such-job": "նման աշխատանք չկա",

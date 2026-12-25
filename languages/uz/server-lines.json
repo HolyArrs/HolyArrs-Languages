@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Papka ko‘rib chiqildi",
 	"server.library.main": "Asosiy",
 	"server.library.moved-files-to-library-folder": "{moved} ta fayl {label} Kutubxona papkasiga ko‘chirildi",
+	"server.library.moved-files-to-library-folder-still": "{moved} ta fayl {label} Kutubxona papkasiga ko‘chirildi; hali eski papkada: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} saqlash papkasiga ko‘chirildi",
 	"server.library.no-movie-with-that-id": "bunday id li film yo‘q",
 	"server.library.no-such-job": "bunday vazifa yo‘q",

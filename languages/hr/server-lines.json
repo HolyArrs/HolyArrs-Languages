@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Pogledana je mapa",
 	"server.library.main": "Glavna",
 	"server.library.moved-files-to-library-folder": "Premješteno datoteka: {moved} u mapu biblioteke {label}",
+	"server.library.moved-files-to-library-folder-still": "Premješteno datoteka: {moved} u mapu biblioteke {label}; još u staroj mapi: {left}",
 	"server.library.moved-to-the-holding-folder": "Premješteno u mapu za zadržavanje: {path}",
 	"server.library.no-movie-with-that-id": "nema filma s tim ID-om",
 	"server.library.no-such-job": "nema takvog posla",

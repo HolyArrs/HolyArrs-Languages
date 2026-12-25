@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Ordner angesehen",
 	"server.library.main": "Haupt",
 	"server.library.moved-files-to-library-folder": "{moved} Dateien in den Bibliotheksordner {label} verschoben",
+	"server.library.moved-files-to-library-folder-still": "{moved} Dateien in den Bibliotheksordner {label} verschoben; noch im alten Ordner: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} in den Ordner für Zurückgehaltenes verschoben",
 	"server.library.no-movie-with-that-id": "kein Film mit dieser ID",
 	"server.library.no-such-job": "Aufgabe nicht gefunden",

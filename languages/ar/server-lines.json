@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "فُحص المجلد",
 	"server.library.main": "الرئيسية",
 	"server.library.moved-files-to-library-folder": "نُقلت {moved} ملفات إلى مجلد المكتبة {label}",
+	"server.library.moved-files-to-library-folder-still": "نُقلت {moved} ملفات إلى مجلد المكتبة {label}؛ لا تزال في المجلد القديم: {left}",
 	"server.library.moved-to-the-holding-folder": "نُقل {path} إلى مجلد الاحتفاظ",
 	"server.library.no-movie-with-that-id": "لا فيلم بهذا المعرّف",
 	"server.library.no-such-job": "لا توجد مهمة كهذه",

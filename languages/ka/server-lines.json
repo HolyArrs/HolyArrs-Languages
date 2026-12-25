@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "საქაღალდე შემოწმდა",
 	"server.library.main": "მთავარი",
 	"server.library.moved-files-to-library-folder": "{moved} ფაილი გადავიდა ბიბლიოთეკის საქაღალდეში {label}",
+	"server.library.moved-files-to-library-folder-still": "{moved} ფაილი გადავიდა ბიბლიოთეკის საქაღალდეში {label}; ჯერ კიდევ ძველ საქაღალდეშია: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} გადავიდა შესანახ საქაღალდეში",
 	"server.library.no-movie-with-that-id": "ამ id-ით ფილმი არ არსებობს",
 	"server.library.no-such-job": "ასეთი სამუშაო არ არსებობს",

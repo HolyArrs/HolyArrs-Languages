@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Na die vouer gekyk",
 	"server.library.main": "Hoof",
 	"server.library.moved-files-to-library-folder": "{moved} lêers na Biblioteekvouer {label} geskuif",
+	"server.library.moved-files-to-library-folder-still": "{moved} lêers na Biblioteekvouer {label} geskuif; nog in die ou vouer: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} na die hou-vouer geskuif",
 	"server.library.no-movie-with-that-id": "geen fliek met daardie id nie",
 	"server.library.no-such-job": "geen sulke taak nie",

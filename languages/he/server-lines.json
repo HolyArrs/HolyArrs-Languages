@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "בדק את התיקייה",
 	"server.library.main": "ראשי",
 	"server.library.moved-files-to-library-folder": "{moved} קבצים הועברו לתיקיית הספרייה {label}",
+	"server.library.moved-files-to-library-folder-still": "{moved} קבצים הועברו לתיקיית הספרייה {label}; עדיין בתיקייה הישנה: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} הועבר לתיקיית ההמתנה",
 	"server.library.no-movie-with-that-id": "אין סרט עם המזהה הזה",
 	"server.library.no-such-job": "אין משימה כזו",

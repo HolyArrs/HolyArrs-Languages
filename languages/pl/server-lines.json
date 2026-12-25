@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Obejrzano folder",
 	"server.library.main": "Główna",
 	"server.library.moved-files-to-library-folder": "Przeniesiono pliki ({moved}) do folderu biblioteki {label}",
+	"server.library.moved-files-to-library-folder-still": "Przeniesiono pliki ({moved}) do folderu biblioteki {label}; nadal w starym folderze: {left}",
 	"server.library.moved-to-the-holding-folder": "Przeniesiono {path} do folderu przechowywania",
 	"server.library.no-movie-with-that-id": "nie ma filmu o takim identyfikatorze",
 	"server.library.no-such-job": "nie ma takiego zadania",

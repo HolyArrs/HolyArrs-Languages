@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Ελέγχθηκε ο φάκελος",
 	"server.library.main": "Κύρια",
 	"server.library.moved-files-to-library-folder": "Μετακινήθηκαν {moved} αρχεία στον φάκελο βιβλιοθήκης {label}",
+	"server.library.moved-files-to-library-folder-still": "Μετακινήθηκαν {moved} αρχεία στον φάκελο βιβλιοθήκης {label}· ακόμα στον παλιό φάκελο: {left}",
 	"server.library.moved-to-the-holding-folder": "Το {path} μετακινήθηκε στον φάκελο αναμονής",
 	"server.library.no-movie-with-that-id": "δεν υπάρχει ταινία με αυτό το id",
 	"server.library.no-such-job": "δεν υπάρχει τέτοια εργασία",

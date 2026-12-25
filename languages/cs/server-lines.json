@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Prohlédnuta složka",
 	"server.library.main": "Hlavní",
 	"server.library.moved-files-to-library-folder": "Přesunuto souborů: {moved} do Složky knihovny {label}",
+	"server.library.moved-files-to-library-folder-still": "Přesunuto souborů: {moved} do Složky knihovny {label}; stále ve staré složce: {left}",
 	"server.library.moved-to-the-holding-folder": "Přesunuto do odkládací složky: {path}",
 	"server.library.no-movie-with-that-id": "žádný film s tímto ID",
 	"server.library.no-such-job": "taková úloha neexistuje",

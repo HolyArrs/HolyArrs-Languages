@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Dossier examiné",
 	"server.library.main": "Principale",
 	"server.library.moved-files-to-library-folder": "{moved} fichiers déplacés vers le dossier de bibliothèque {label}",
+	"server.library.moved-files-to-library-folder-still": "{moved} fichiers déplacés vers le dossier de bibliothèque {label} ; encore dans l'ancien dossier : {left}",
 	"server.library.moved-to-the-holding-folder": "{path} déplacé vers le dossier de rétention",
 	"server.library.no-movie-with-that-id": "aucun film avec cet identifiant",
 	"server.library.no-such-job": "tâche inexistante",

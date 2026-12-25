@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "به پوشه نگاه شد",
 	"server.library.main": "اصلی",
 	"server.library.moved-files-to-library-folder": "{moved} فایل به پوشه کتابخانه {label} منتقل شد",
+	"server.library.moved-files-to-library-folder-still": "{moved} فایل به پوشه کتابخانه {label} منتقل شد؛ هنوز در پوشهٔ قدیمی: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} به پوشه نگه‌داری منتقل شد",
 	"server.library.no-movie-with-that-id": "فیلمی با آن شناسه نیست",
 	"server.library.no-such-job": "چنین کاری نیست",

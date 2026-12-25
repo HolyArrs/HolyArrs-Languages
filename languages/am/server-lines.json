@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "አቃፊውን ተመልክቷል",
 	"server.library.main": "ዋና",
 	"server.library.moved-files-to-library-folder": "{moved} ፋይሎች ወደ የቤተ-መጽሐፍት አቃፊ {label} ተዛውረዋል",
+	"server.library.moved-files-to-library-folder-still": "{moved} ፋይሎች ወደ የቤተ-መጽሐፍት አቃፊ {label} ተዛውረዋል፤ አሁንም በድሮው አቃፊ ውስጥ፦ {left}",
 	"server.library.moved-to-the-holding-folder": "{path} ወደ ማቆያ አቃፊው ተዛውሯል",
 	"server.library.no-movie-with-that-id": "በዚያ id ምንም ፊልም የለም",
 	"server.library.no-such-job": "እንዲህ ያለ ሥራ የለም",

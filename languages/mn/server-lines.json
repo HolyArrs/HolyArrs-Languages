@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "Хавтсыг шалгасан",
 	"server.library.main": "Үндсэн",
 	"server.library.moved-files-to-library-folder": "{moved} файлыг {label} Сангийн хавтас руу зөөлөө",
+	"server.library.moved-files-to-library-folder-still": "{moved} файлыг {label} Сангийн хавтас руу зөөлөө; хуучин хавтсанд үлдсэн: {left}",
 	"server.library.moved-to-the-holding-folder": "{path}-ийг түр хадгалах хавтас руу зөөлөө",
 	"server.library.no-movie-with-that-id": "тэр id-тай кино алга",
 	"server.library.no-such-job": "ийм ажил алга",

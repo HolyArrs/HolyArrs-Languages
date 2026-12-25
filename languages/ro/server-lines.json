@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "S-a verificat dosarul",
 	"server.library.main": "Principal",
 	"server.library.moved-files-to-library-folder": "{moved} fișiere mutate în dosarul Bibliotecii {label}",
+	"server.library.moved-files-to-library-folder-still": "{moved} fișiere mutate în dosarul Bibliotecii {label}; încă în dosarul vechi: {left}",
 	"server.library.moved-to-the-holding-folder": "{path} mutat în dosarul de păstrare",
 	"server.library.no-movie-with-that-id": "niciun film cu acel id",
 	"server.library.no-such-job": "nu există o astfel de sarcină",

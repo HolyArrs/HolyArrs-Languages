@@ -363,6 +363,7 @@
 	"server.library.looked-at-the-folder": "ตรวจดูโฟลเดอร์แล้ว",
 	"server.library.main": "หลัก",
 	"server.library.moved-files-to-library-folder": "ย้าย {moved} ไฟล์ไปโฟลเดอร์ไลบรารี {label} แล้ว",
+	"server.library.moved-files-to-library-folder-still": "ย้าย {moved} ไฟล์ไปโฟลเดอร์ไลบรารี {label} แล้ว; ยังอยู่ในโฟลเดอร์เดิม: {left}",
 	"server.library.moved-to-the-holding-folder": "ย้าย {path} ไปโฟลเดอร์พักไว้แล้ว",
 	"server.library.no-movie-with-that-id": "ไม่มีภาพยนตร์ที่มี id นั้น",
 	"server.library.no-such-job": "ไม่มีงานนั้น",
