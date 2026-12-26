@@ -9,3 +9,4 @@ lang-out/
 .omc/
 .DS_Store
 Thumbs.db
+.wrangler/
