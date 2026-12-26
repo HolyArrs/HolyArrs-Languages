@@ -101,7 +101,7 @@
 	"health.link.subtitleSite": "Сомонаи субтитрҳо",
 	"health.live.working": "Кор мекунад",
 	"health.log.error": "Хато",
-	"health.log.info": "Маълумот",
+	"health.log.info": "Инфо",
 	"health.log.lines": "Сатрҳо аз {from} то {to}, ҳамагӣ {total}, аввал навтаринҳо.",
 	"health.log.noMatch": "Ягон сатр мувофиқ нест.",
 	"health.log.warning": "Ҳушдор",

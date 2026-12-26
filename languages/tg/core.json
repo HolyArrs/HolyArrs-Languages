@@ -87,7 +87,7 @@
 	"core.settings.parts.about": "Навъҳои медиа ва имкониятҳо: фаъол, дар таваққуф ё хомӯш",
 	"core.settings.outsideLists.label": "Рӯйхатҳо ва қайди тамошо",
 	"core.settings.outsideLists.about": "Trakt ва рӯйхатҳое, ки ба ҷойи шумо асар илова мекунанд",
-	"core.settings.move.label": "Воридкунӣ аз барномаҳои кӯҳна",
+	"core.settings.move.label": "Аз барномаҳои кӯҳна",
 	"core.settings.move.about": "Гузаштан аз Sonarr, Radarr ва дигар барномаҳо",
 	"core.settings.downloaders.label": "Боргирандаҳо",
 	"core.settings.downloaders.about": "Барномаҳои шумо барои торрент ва Usenet",

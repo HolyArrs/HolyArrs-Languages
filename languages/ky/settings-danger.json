@@ -1,7 +1,7 @@
 {
 	"settings.danger.stopping": "HolyArrs ишин токтотууда.",
 	"settings.danger.couldnt": "Ишке ашпады: {action}",
-	"settings.danger.title": "Кайра иштетүү жана ишин аяктоо",
+	"settings.danger.title": "Кайра иштетүү, аяктоо",
 	"settings.danger.ownerOnly": "Сервердин ээси жана админдер гана",
 	"settings.danger.ask": "{label}?",
 	"settings.danger.yes": "Ооба, {action}",

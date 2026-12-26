@@ -21,7 +21,7 @@
 	"settings.logs.ownerOnly": "Муну ээси гана өзгөртө алат.",
 	"settings.logs.lvError": "Ката",
 	"settings.logs.lvWarn": "Эскертүү",
-	"settings.logs.lvInfo": "Маалымат",
+	"settings.logs.lvInfo": "Инфо",
 	"settings.logs.lvVerbose": "Толук",
 	"settings.logs.saved": "Журналдын деңгээли сакталды.",
 	"settings.logs.repeats": "Кайталануулар",

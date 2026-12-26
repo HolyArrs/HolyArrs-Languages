@@ -87,7 +87,7 @@
 	"core.settings.parts.about": "Медиа түрлөрү жана функциялар: күйүк, паузада же өчүк",
 	"core.settings.outsideLists.label": "Тизмелер жана көргөндөр",
 	"core.settings.outsideLists.about": "Trakt жана сиз үчүн чыгарма кошкон тизмелер",
-	"core.settings.move.label": "Эски колдонмолордон импорт",
+	"core.settings.move.label": "Эски колдонмодон импорт",
 	"core.settings.move.about": "Sonarr, Radarr жана башкалардан маалыматты алып келүү",
 	"core.settings.downloaders.label": "Жүктөгүчтөр",
 	"core.settings.downloaders.about": "Торрент жана Usenet колдонмолоруңуз",
@@ -129,7 +129,7 @@
 	"core.settings.logs.about": "Колдонмонун журналын окуу жана жүктөп алуу",
 	"core.settings.thisApp.label": "Жалпы",
 	"core.settings.thisApp.about": "Негизги URL, таржымал, сүрөттөр жана папкалардын жолдору",
-	"core.settings.danger.label": "Кайра иштетүү жана ишин аяктоо",
+	"core.settings.danger.label": "Кайра иштетүү, аяктоо",
 	"core.settings.danger.about": "Кайра иштетүү же ишин аяктоо",
 	"core.settings.account.label": "Аккаунт",
 	"core.settings.account.about": "Сүрөт, аты, сырсөз жана байланышкан аккаунттар",
@@ -180,6 +180,6 @@
 	"core.settings.downloadHandling.about": "Жүктөө бүткөндө, токтоп калганда же ишке ашпаганда",
 	"core.settings.email.label": "Эл. почта",
 	"core.settings.email.about": "Билдирмелер жана чакыруулар үчүн почта сервери",
-	"core.settings.homeExplore.label": "Башкы бет жана табылгалар",
+	"core.settings.homeExplore.label": "Башкы бет, табылгалар",
 	"core.settings.homeExplore.about": "Эмнени биринчи көрөсүз жана кайсы катарлар көрүнөт"
 }

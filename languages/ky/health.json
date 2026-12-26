@@ -101,7 +101,7 @@
 	"health.link.subtitleSite": "Субтитр сайты",
 	"health.live.working": "Иштейт",
 	"health.log.error": "Ката",
-	"health.log.info": "Маалымат",
+	"health.log.info": "Инфо",
 	"health.log.lines": "{total} саптын ичинен {from}–{to}, жаңылары биринчи.",
 	"health.log.noMatch": "Дал келген сап жок.",
 	"health.log.warning": "Эскертүү",
