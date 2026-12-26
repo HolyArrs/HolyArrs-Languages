@@ -78,7 +78,7 @@ Packs for a version must be out before that HolyArrs version is released. Run **
 | `replace_unreleased` | Type the same version as `version` to replace its packs. Works only until HolyArrs releases that version |
 | `live_url` | Leave it as it is |
 
-After an upload, the workflow reads the live list back and writes the record, `state/lists.json`, to the [`published` branch](https://github.com/HolyArrs/HolyArrs-Languages/tree/published). It never commits to `main`, which only changes through pull requests. The next run stops before it signs if the live list doesn't match that record, so never edit it by hand. A run also stops if every pack is already listed, because there is nothing to sign.
+After an upload, the workflow reads the live list back and writes the record, `state/lists.json`, to the [`published` branch](https://github.com/HolyArrs/HolyArrs-Languages/tree/published). Next to it goes `site.json`, the list that [holyarrs.com/add-ons/languages](https://holyarrs.com/add-ons/languages/) shows, so a new language appears there on its own a few minutes later. The workflow never commits to `main`, which only changes through pull requests. The next run stops before it signs if the live list doesn't match that record, so never edit it by hand. A run also stops if every pack is already listed, because there is nothing to sign.
 
 ## What's in `.github`
 
@@ -89,6 +89,8 @@ After an upload, the workflow reads the live list back and writes the record, `s
 | `scripts/build.sh` | Puts `languages/` into a HolyArrs copy, checks it and builds the packs |
 | `scripts/languages.py` | Signs the list. Its tests are in `languages_test.py` |
 | `scripts/live.sh` | Downloads, uploads and checks the live files |
+| `scripts/site_list.mjs`, `scripts/flags.mjs` | Make the list for the website, with a small flag for each language |
+| `page/` | Puts that list on the languages page of holyarrs.com |
 | `scripts/readme_table.mjs` | Writes the language list in the README: the pictures, the count and the table |
 | `scripts/wording.test.mjs` | Wording tests |
 | `keys/main.pub` | The public key the language list is signed with |
