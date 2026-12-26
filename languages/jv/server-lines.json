@@ -3061,5 +3061,8 @@
 	"server.health.does-not-answer-2": "ora mangsuli: {d}",
 	"server.health.turned-down-the-sign-in": "ora nampa mlebuné HolyArrs",
 	"server.health.turned-down-the-sign-in-2": "ora nampa mlebuné HolyArrs: {d}",
-	"server.library.moved-files-to-library-folder-still": "{moved} file wis dipindhahaké menyang folder pustaka {label}; sing isih ana ing folder lawas: {left}"
+	"server.library.moved-files-to-library-folder-still": "{moved} file wis dipindhahaké menyang folder pustaka {label}; sing isih ana ing folder lawas: {left}",
+	"server.downloads.is-in-or-around-holyarrs-s": "{path} ana ing njero data HolyArrs dhéwé, utawa ngemot data kasebut",
+	"server.library.its-file-was-restored": "filé wis dibalèkaké",
+	"server.library.its-file-was-restored-after-a": "filé wis dibalèkaké sawisé dibusak déning aturan reresik"
 }
