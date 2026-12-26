@@ -839,7 +839,7 @@
 	"mediafiles.version.stopYes": "روڪيو",
 	"mediafiles.version.deleteConfirm": "{label} کي روڪي ان جون فائيلون ({files}) “تازو ڊليٽ ٿيل” ۾ منتقل ڪيون وڃن؟ ٻين ڪاپين کي هٿ نه لڳايو ويندو.",
 	"mediafiles.version.forGoodConfirm": "{label} کي روڪي ان جون فائيلون ({files}) هميشه لاءِ ڊليٽ ڪيون وڃن؟ اهو عمل واپس نه ٿي سگھندو.",
-	"mediafiles.version.filesStay": "ڊليٽ نه ٿيل: {files}.",
+	"mediafiles.version.filesStay": "ڊليٽ نه ٿيندو: {files}.",
 	"mediafiles.version.deleteYes": "روڪيو ۽ ڊليٽ ڪريو",
 	"mediafiles.version.failed": "هيءَ ڪاپي روڪي نه سگھجي",
 	"mediafiles.version.removeHeld": "“تازو ڊليٽ ٿيل” ۾ اڃا {label} جون فائيلون آهن ({files}). {label} کي هٽائڻ کان پوءِ “تازو ڊليٽ ٿيل” انهن کي واپس نه رکي سگھندو. پوءِ به ان کي هٽايو وڃي؟",

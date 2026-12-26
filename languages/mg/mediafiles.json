@@ -839,7 +839,7 @@
 	"mediafiles.version.stopYes": "Ajanony",
 	"mediafiles.version.deleteConfirm": "Hajanona ve ny {label} ary hafindra any amin'ny Voafafa vao haingana ny {files}? Tsy kitihina ny kopia hafa.",
 	"mediafiles.version.forGoodConfirm": "Hajanona ve ny {label} ary hofafana tanteraka ny {files}? Tsy azo averina intsony izany.",
-	"mediafiles.version.filesStay": "Tsy nofafana: {files}.",
+	"mediafiles.version.filesStay": "Tsy hofafana: {files}.",
 	"mediafiles.version.deleteYes": "Ajanony ary fafao",
 	"mediafiles.version.failed": "Tsy azo najanona ity kopia ity",
 	"mediafiles.version.removeHeld": "Mbola misy {files} an'ny {label} ao amin'ny Voafafa vao haingana. Rehefa esorinao ny {label}, dia tsy azo averina avy ao intsony izy ireo. Hesorina ihany ve?",

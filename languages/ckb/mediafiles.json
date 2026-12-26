@@ -839,7 +839,7 @@
 	"mediafiles.version.stopYes": "وەستاندن",
 	"mediafiles.version.deleteConfirm": "{label} بوەستێنرێت و {files} بگوازرێتەوە بۆ «تازە سڕاوەکان»؟ دەست لە کۆپییەکانی تر نادرێت.",
 	"mediafiles.version.forGoodConfirm": "{label} بوەستێنرێت و {files} بە یەکجاری بسڕدرێتەوە؟ ئەمە هەڵناوەشێتەوە.",
-	"mediafiles.version.filesStay": "نەسڕایەوە: {files}.",
+	"mediafiles.version.filesStay": "ناسڕدرێتەوە: {files}.",
 	"mediafiles.version.deleteYes": "وەستاندن و سڕینەوە",
 	"mediafiles.version.failed": "ئەم کۆپییە نەوەستێنرا",
 	"mediafiles.version.removeHeld": "«تازە سڕاوەکان» هێشتا {files} لە {label} تێدایە. کە {label} لاببرێت، «تازە سڕاوەکان» چیتر ناتوانێت ئەو پەڕگانە بگەڕێنێتەوە. هەر لاببرێت؟",

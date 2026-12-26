@@ -439,7 +439,7 @@
 	"library.deleted.onlyTitle": "تەنیا {title}",
 	"library.deleted.oneTitle": "یەک بەرهەم",
 	"library.deleted.takenTitle": "شتێکی تر لە جێیدایە",
-	"library.deleted.takenBody": "پەڕگەیەکی تر لەو شوێنەیە کە {name} بۆی دەچێت. بەسەر هیچ شتێکدا نانووسرێت.",
+	"library.deleted.takenBody": "پەڕگەیەکی تر لەو شوێنەیە کە {name} بۆی دەچێت. جێی هیچ پەڕگەیەک ناگیرێتەوە.",
 	"library.deleted.swap": "ئاڵوگۆڕکردنەوە",
 	"library.deleted.swapHint": "پەڕگەکەی ئەوێ دەچێتە «تازە سڕاوەکان» و ئەمە جێی دەگرێتەوە.",
 	"library.deleted.keepBoth": "هێشتنەوەی هەردووکیان",
