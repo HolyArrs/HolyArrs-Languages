@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Qhagamshela ii-app ezifana ne-Jellyseerr okanye i-Ombi. Ngubani onokucela nokuvunywa kwezicelo kulapha:",
+	"settings.requestApps.whoLink": "Abasebenzisi nofikelelo › Izicelo",
+	"settings.requestApps.howTitle": "Indlela yokuqhagamshela enye",
+	"settings.requestApps.how": "Kwi-app yezicelo, yongeza i-HolyArrs njengeseva ye-Sonarr okanye ye-Radarr ngedilesi yale seva nesitshixo se-API. Izicelo zayo ke ziya kufika kwi-HolyArrs njengazo naziphi na ezinye.",
+	"settings.requestApps.keyLink": "Fumana isitshixo se-API apha: Izitshixo ze-API ›",
+	"settings.downloadApps.intro": "Ii-app zokudawunlowuda nezee-indexer zisetwa kube kanye, kwiphepha elithi “Iidawunlowudi”.",
+	"settings.downloadApps.downloaders": "Izidawunlowudi",
+	"settings.downloadApps.downloadersWhat": "I-qBittorrent, i-SABnzbd nezinye ii-app zokudawunlowuda",
+	"settings.downloadApps.indexers": "Ii-indexer",
+	"settings.downloadApps.indexersWhat": "I-Prowlarr, i-Jackett neesayithi i-HolyArrs ekhangela kuzo"
+}

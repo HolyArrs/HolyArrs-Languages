@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "So àwọn áàpù bíi Jellyseerr tàbí Ombi pọ̀. Ẹni tó lè béèrè àti àwọn ìfọwọ́sí wà nínú",
+	"settings.requestApps.whoLink": "Àwọn olùlò & Àyè › Ìbéèrè",
+	"settings.requestApps.howTitle": "Bí o ṣe lè so ọ̀kan pọ̀",
+	"settings.requestApps.how": "Nínú áàpù ìbéèrè náà, fi HolyArrs kún un bíi sáfà Sonarr tàbí Radarr pẹ̀lú àdírẹ́ẹ̀sì sáfà yìí àti kọ́kọ́rọ́ API kan. Lẹ́yìn náà àwọn ìbéèrè rẹ̀ máa wọ HolyArrs bíi ti àwọn yòókù.",
+	"settings.requestApps.keyLink": "Gba kọ́kọ́rọ́ API nínú Àwọn kọ́kọ́rọ́ API ›",
+	"settings.downloadApps.intro": "Ẹ̀ẹ̀kan péré ni à ń ṣètò áàpù ìgbàsílẹ̀ àti ti atọ́ka, nínú Ìgbàsílẹ̀.",
+	"settings.downloadApps.downloaders": "Áàpù ìgbàsílẹ̀",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd àti àwọn áàpù ìgbàsílẹ̀ míì",
+	"settings.downloadApps.indexers": "Atọ́ka",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett àti àwọn ìkànnì tí HolyArrs ń wá nǹkan nínú wọn"
+}

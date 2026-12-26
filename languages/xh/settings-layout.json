@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "Iisethingi",
+	"settings.layout.home": "Ekhaya",
+	"settings.layout.sections": "Amacandelo eesethingi",
+	"settings.layout.needsAttention": "Ifuna ingqalelo",
+	"settings.layout.needsAttentionLower": "ifuna ingqalelo",
+	"settings.layout.blocked": "Awunakutshintsha oku",
+	"settings.layout.backToSettings": "Buyela kwiisethingi",
+	"settings.layout.setPasswordFirst": "Misela iphaswedi kuqala",
+	"settings.layout.setPasswordDesc": "Izitshixo, iiphaswedi, abantu nee-backup zifuna iphaswedi ye-HolyArrs. Awukabi nayo.",
+	"settings.layout.setPasswordLabel": "Misela iphaswedi",
+	"settings.layout.signInAgainTitle": "Ngena kwakhona kuqala",
+	"settings.layout.confirmPasswordLabel": "Qinisekisa iphaswedi yakho",
+	"settings.layout.confirmPasswordDesc": "Izitshixo, iiphaswedi, abantu nee-backup zifuna iphaswedi yakho. Isebenza imizuzu eli-10.",
+	"settings.layout.backTo": "Buyela ku-{name}"
+}

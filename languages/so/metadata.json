@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "Taxane",
+	"metadata.details.movie": "Filim",
+	"metadata.health.downTitle": "Server-ka xogta cinwaannada ma shaqaynayo",
+	"metadata.health.down": "Raadinta iyo sawirrada cusubi way hakanayaan ilaa uu soo noqdo. Maktabaddaadu weli way shaqaynaysaa.",
+	"metadata.health.back": "Server-ka xogta cinwaannadu mar kale wuu shaqaynayaa",
+	"metadata.health.fakeIp": "Router-kaaga ama VPN-kaaga ayaa HolyArrs u diraya ciwaan been ah (198.18.x.x). Inta badan waxaa sababa Clash ama Surge. Ku dar {host} liiskiisa tooska ah. Haddii taasi wax tari waydo, deji HOLYARRS_ALLOW_FAKEIP=1 oo dib u bilow HolyArrs."
+}

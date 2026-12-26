@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "Shirin TV",
+	"metadata.details.movie": "Fim",
+	"metadata.health.downTitle": "Sabar bayanai ba ta aiki",
+	"metadata.health.down": "An dakatar da bincike da sabbin hotuna har sai ta dawo aiki. Laburarenku na aiki har yanzu.",
+	"metadata.health.back": "Sabar bayanai ta dawo aiki",
+	"metadata.health.fakeIp": "Router ko VPN ɗinku na tura HolyArrs zuwa adireshin ƙarya (198.18.x.x). Wannan yawanci daga Clash ko Surge ne. Ku ƙara {host} a jerin direct nasa. Idan hakan bai taimaka ba, ku saita HOLYARRS_ALLOW_FAKEIP=1 ku sake kunna HolyArrs."
+}

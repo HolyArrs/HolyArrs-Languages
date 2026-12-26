@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Ṣí nínú {name}",
+	"mediaservers.owned.title": "Ka àwọn àkójọ sí ohun tí o ti ní",
+	"mediaservers.owned.hint": "Gbogbo fíìmù àti eré inú àkójọ tí o bá fi sí títàn níbí máa jẹ́ ohun tí o ti ní nínú Ṣàwárí, ojú ewé àkọlé, ìwákiri àti Ìbéèrè, a kò sì ní tún béèrè fún un. HolyArrs kò nílò àwọn fáìlì náà, nítorí náà èyí dára fún debrid, .strm àti àwọn àkójọ ọ̀nà jíjìn.",
+	"mediaservers.owned.none": "Sáfà yìí kò ní àkójọ fíìmù tàbí eré TV.",
+	"mediaservers.owned.notRead": "A kò tíì kà á",
+	"mediaservers.owned.saved": "A ti fi í pamọ́",
+	"mediaservers.owned.savedReading": "A ti fi í pamọ́. Ó ń ka àwọn àkójọ náà báyìí",
+	"mediaservers.owned.saveFailed": "A kò lè fi àṣàyàn àwọn àkójọ tí o ti ní pamọ́",
+	"mediaservers.read.title": "Àwọn àkójọ tí HolyArrs ń kà",
+	"mediaservers.read.hint": "Ìtàn ìwòran, ohùn àti àkọlé ìsàlẹ̀ àìyípadà, àti lébẹ́ẹ̀lì, ń ka àwọn àkójọ tí o fi sí títàn níbí nìkan, kí iṣẹ́ Plex má bàa pọ̀ jù.",
+	"mediaservers.read.saveFailed": "A kò lè fi àṣàyàn àwọn àkójọ tí a ó máa kà pamọ́"
+}

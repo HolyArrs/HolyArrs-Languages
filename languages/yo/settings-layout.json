@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "Ìṣètò",
+	"settings.layout.home": "Ìbẹ̀rẹ̀",
+	"settings.layout.sections": "Àwọn abala ìṣètò",
+	"settings.layout.needsAttention": "Ó nílò àmójútó",
+	"settings.layout.needsAttentionLower": "nílò àmójútó",
+	"settings.layout.blocked": "O kò lè yí èyí padà",
+	"settings.layout.backToSettings": "Padà sí Ìṣètò",
+	"settings.layout.setPasswordFirst": "Kọ́kọ́ ṣètò ọ̀rọ̀ ìgbaniwọlé",
+	"settings.layout.setPasswordDesc": "Kọ́kọ́rọ́, ọ̀rọ̀ ìgbaniwọlé, èèyàn àti ẹ̀dà ìpamọ́ nílò ọ̀rọ̀ ìgbaniwọlé HolyArrs. O kò tíì ní ọ̀kan.",
+	"settings.layout.setPasswordLabel": "Ṣètò ọ̀rọ̀ ìgbaniwọlé",
+	"settings.layout.signInAgainTitle": "Kọ́kọ́ tún wọlé",
+	"settings.layout.confirmPasswordLabel": "Jẹ́rìí sí ọ̀rọ̀ ìgbaniwọlé rẹ",
+	"settings.layout.confirmPasswordDesc": "Kọ́kọ́rọ́, ọ̀rọ̀ ìgbaniwọlé, èèyàn àti ẹ̀dà ìpamọ́ nílò ọ̀rọ̀ ìgbaniwọlé rẹ. Ó máa ṣiṣẹ́ fún ìṣẹ́jú 10.",
+	"settings.layout.backTo": "Padà sí {name}"
+}

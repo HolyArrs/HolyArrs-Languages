@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "Ntọala",
+	"settings.layout.home": "Mbido",
+	"settings.layout.sections": "Ngalaba ntọala",
+	"settings.layout.needsAttention": "Chọrọ nlebara anya",
+	"settings.layout.needsAttentionLower": "chọrọ nlebara anya",
+	"settings.layout.blocked": "I nweghị ike ịgbanwe nke a",
+	"settings.layout.backToSettings": "Laghachi na Ntọala",
+	"settings.layout.setPasswordFirst": "Buru ụzọ tọọ paswọọdụ",
+	"settings.layout.setPasswordDesc": "Igodo, paswọọdụ, ndị mmadụ na oyiri nchekwa chọrọ paswọọdụ HolyArrs. I nwebeghị otu.",
+	"settings.layout.setPasswordLabel": "Tọọ paswọọdụ",
+	"settings.layout.signInAgainTitle": "Buru ụzọ banye ọzọ",
+	"settings.layout.confirmPasswordLabel": "Kwenye paswọọdụ gị",
+	"settings.layout.confirmPasswordDesc": "Igodo, paswọọdụ, ndị mmadụ na oyiri nchekwa chọrọ paswọọdụ gị. Ọ ga-arụ ọrụ ruo nkeji 10.",
+	"settings.layout.backTo": "Laghachi na {name}"
+}

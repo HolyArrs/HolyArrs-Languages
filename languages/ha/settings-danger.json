@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "HolyArrs na tsayawa.",
+	"settings.danger.couldnt": "An kasa: {action}",
+	"settings.danger.title": "Sake kunnawa da kashewa",
+	"settings.danger.ownerOnly": "Mai shi da admins kawai",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "Ee, {action}",
+	"settings.danger.cancel": "Soke",
+	"settings.danger.expires": "Zai ƙare cikin sakan 60",
+	"settings.danger.wholeApp": "Manhajar gaba ɗaya",
+	"settings.danger.intro": "Waɗannan na tsayar da HolyArrs. Tsarin sake kunnawa na Docker na sake kunna ta cikin 'yan sakanni, sai dai idan tsarin <code>no</code> ne; a nan sai ku kunna kwantenar da kanku. Kowanne na fara tambayar ku.",
+	"settings.danger.restart": "Sake kunna HolyArrs",
+	"settings.danger.safe": "Sake kunnawa a yanayi mai aminci",
+	"settings.danger.shutdown": "Kashe HolyArrs",
+	"settings.danger.safeNote": "Ana kunna ta sau ɗaya da shiga, Saituna da Laburare kawai. Ku yi amfani da shi idan wani fasali ya hana HolyArrs farawa."
+}

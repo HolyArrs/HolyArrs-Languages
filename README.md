@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://api.holyarrs.com/addons/languages/stats.json"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.holyarrs.com%2Faddons%2Flanguages%2Fstats.json&query=%24%5B%27language-packs%27%5D.downloads&label=downloads&color=e5484d&style=flat-square" alt="downloads"></a>
-  <a href="#list"><img src="https://img.shields.io/badge/languages-79%20%2B%20English-24292f?style=flat-square" alt="languages: 79 + English"></a>
+  <a href="#list"><img src="https://img.shields.io/badge/languages-84%20%2B%20English-24292f?style=flat-square" alt="languages: 84 + English"></a>
   <img src="https://img.shields.io/badge/HolyArrs-1.4.7%2B-555?style=flat-square" alt="HolyArrs: 1.4.7+">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-AGPL--3.0-3b82f6?style=flat-square" alt="Licence: AGPL-3.0"></a>
 </p>
@@ -58,7 +58,7 @@ The pack stays on the server for everyone. The owner can remove it in **Add-ons 
 <a id="languages"></a>
 ## 🗂️ Available languages
 
-79 languages besides English.
+84 languages besides English.
 
 New in HolyArrs 1.4.15: Belarusian, Irish, Luxembourgish, Maltese and Norwegian Nynorsk. No native speaker has read them yet, so corrections are very welcome: [tell us what is wrong](https://github.com/HolyArrs/HolyArrs-Languages/issues/new?template=language.yml) or send a fix.
 
@@ -66,7 +66,7 @@ New in HolyArrs 1.4.15: Belarusian, Irish, Luxembourgish, Maltese and Norwegian 
 <a href="languages/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="docs/assets/languages-light-narrow.svg"><source media="(max-width: 600px)" srcset="docs/assets/languages-dark-narrow.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/languages-light.svg"><img src="docs/assets/languages-dark.svg" width="100%" alt="Languages you can install"></picture></a>
 
 <details>
-<summary><b>See all 79 languages</b></summary>
+<summary><b>See all 84 languages</b></summary>
 
 <a href="languages/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="docs/assets/languages-more-light-narrow.svg"><source media="(max-width: 600px)" srcset="docs/assets/languages-more-dark-narrow.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/languages-more-light.svg"><img src="docs/assets/languages-more-dark.svg" width="100%" alt="More languages"></picture></a>
 
@@ -76,33 +76,34 @@ New in HolyArrs 1.4.15: Belarusian, Irish, Luxembourgish, Maltese and Norwegian 
 <summary><sub>As a table</sub></summary>
 
 <table>
-<tr><td><a href="languages/af/"><b>Afrikaans</b></a> <sub>Afrikaans · <code>af</code></sub></td><td><a href="languages/el/"><b>Ελληνικά</b></a> <sub>Greek · <code>el</code></sub></td><td><a href="languages/ps/"><b>پښتو</b></a> <sub>Pashto · <code>ps</code></sub></td></tr>
-<tr><td><a href="languages/sq/"><b>Shqip</b></a> <sub>Albanian · <code>sq</code></sub></td><td><a href="languages/gu/"><b>ગુજરાતી</b></a> <sub>Gujarati · <code>gu</code></sub></td><td><a href="languages/fa/"><b>فارسی</b></a> <sub>Persian · <code>fa</code></sub></td></tr>
+<tr><td><a href="languages/af/"><b>Afrikaans</b></a> <sub>Afrikaans · <code>af</code></sub></td><td><a href="languages/gu/"><b>ગુજરાતી</b></a> <sub>Gujarati · <code>gu</code></sub></td><td><a href="languages/ps/"><b>پښتو</b></a> <sub>Pashto · <code>ps</code></sub></td></tr>
+<tr><td><a href="languages/sq/"><b>Shqip</b></a> <sub>Albanian · <code>sq</code></sub></td><td><a href="languages/ha/"><b>Hausa</b></a> <sub>Hausa · <code>ha</code></sub></td><td><a href="languages/fa/"><b>فارسی</b></a> <sub>Persian · <code>fa</code></sub></td></tr>
 <tr><td><a href="languages/am/"><b>አማርኛ</b></a> <sub>Amharic · <code>am</code></sub></td><td><a href="languages/he/"><b>עברית</b></a> <sub>Hebrew · <code>he</code></sub></td><td><a href="languages/pl/"><b>Polski</b></a> <sub>Polish · <code>pl</code></sub></td></tr>
 <tr><td><a href="languages/ar/"><b>العربية</b></a> <sub>Arabic · <code>ar</code></sub></td><td><a href="languages/hi/"><b>हिन्दी</b></a> <sub>Hindi · <code>hi</code></sub></td><td><a href="languages/pa/"><b>ਪੰਜਾਬੀ</b></a> <sub>Punjabi · <code>pa</code></sub></td></tr>
 <tr><td><a href="languages/hy/"><b>Հայերեն</b></a> <sub>Armenian · <code>hy</code></sub></td><td><a href="languages/hu/"><b>Magyar</b></a> <sub>Hungarian · <code>hu</code></sub></td><td><a href="languages/ro/"><b>Română</b></a> <sub>Romanian · <code>ro</code></sub></td></tr>
 <tr><td><a href="languages/az/"><b>Azərbaycan</b></a> <sub>Azerbaijani · <code>az</code></sub></td><td><a href="languages/is/"><b>Íslenska</b></a> <sub>Icelandic · <code>is</code></sub></td><td><a href="languages/ru/"><b>Русский</b></a> <sub>Russian · <code>ru</code></sub></td></tr>
-<tr><td><a href="languages/bn/"><b>বাংলা</b></a> <sub>Bangla · <code>bn</code></sub></td><td><a href="languages/id/"><b>Indonesia</b></a> <sub>Indonesian · <code>id</code></sub></td><td><a href="languages/sr/"><b>Српски</b></a> <sub>Serbian · <code>sr</code></sub></td></tr>
-<tr><td><a href="languages/eu/"><b>Euskara</b></a> <sub>Basque · <code>eu</code></sub></td><td><a href="languages/ga/"><b>Gaeilge</b></a> <sub>Irish · <code>ga</code></sub></td><td><a href="languages/zh-cn/"><b>简体中文</b></a> <sub>Simplified Chinese · <code>zh-cn</code></sub></td></tr>
-<tr><td><a href="languages/be/"><b>Беларуская</b></a> <sub>Belarusian · <code>be</code></sub></td><td><a href="languages/it/"><b>Italiano</b></a> <sub>Italian · <code>it</code></sub></td><td><a href="languages/si/"><b>සිංහල</b></a> <sub>Sinhala · <code>si</code></sub></td></tr>
-<tr><td><a href="languages/bs/"><b>Bosanski</b></a> <sub>Bosnian · <code>bs</code></sub></td><td><a href="languages/ja/"><b>日本語</b></a> <sub>Japanese · <code>ja</code></sub></td><td><a href="languages/sk/"><b>Slovenčina</b></a> <sub>Slovak · <code>sk</code></sub></td></tr>
-<tr><td><a href="languages/pt-br/"><b>Português (Brasil)</b></a> <sub>Brazilian Portuguese · <code>pt-br</code></sub></td><td><a href="languages/kn/"><b>ಕನ್ನಡ</b></a> <sub>Kannada · <code>kn</code></sub></td><td><a href="languages/sl/"><b>Slovenščina</b></a> <sub>Slovenian · <code>sl</code></sub></td></tr>
-<tr><td><a href="languages/bg/"><b>Български</b></a> <sub>Bulgarian · <code>bg</code></sub></td><td><a href="languages/kk/"><b>Қазақ тілі</b></a> <sub>Kazakh · <code>kk</code></sub></td><td><a href="languages/es/"><b>Español</b></a> <sub>Spanish · <code>es</code></sub></td></tr>
-<tr><td><a href="languages/my/"><b>မြန်မာ</b></a> <sub>Burmese · <code>my</code></sub></td><td><a href="languages/km/"><b>ខ្មែរ</b></a> <sub>Khmer · <code>km</code></sub></td><td><a href="languages/sw/"><b>Kiswahili</b></a> <sub>Swahili · <code>sw</code></sub></td></tr>
-<tr><td><a href="languages/fr-ca/"><b>Français canadien</b></a> <sub>Canadian French · <code>fr-ca</code></sub></td><td><a href="languages/ko/"><b>한국어</b></a> <sub>Korean · <code>ko</code></sub></td><td><a href="languages/sv/"><b>Svenska</b></a> <sub>Swedish · <code>sv</code></sub></td></tr>
-<tr><td><a href="languages/ca/"><b>Català</b></a> <sub>Catalan · <code>ca</code></sub></td><td><a href="languages/es-419/"><b>Español latinoamericano</b></a> <sub>Latin American Spanish · <code>es-419</code></sub></td><td><a href="languages/ta/"><b>தமிழ்</b></a> <sub>Tamil · <code>ta</code></sub></td></tr>
-<tr><td><a href="languages/hr/"><b>Hrvatski</b></a> <sub>Croatian · <code>hr</code></sub></td><td><a href="languages/lv/"><b>Latviešu</b></a> <sub>Latvian · <code>lv</code></sub></td><td><a href="languages/te/"><b>తెలుగు</b></a> <sub>Telugu · <code>te</code></sub></td></tr>
-<tr><td><a href="languages/cs/"><b>Čeština</b></a> <sub>Czech · <code>cs</code></sub></td><td><a href="languages/lt/"><b>Lietuvių</b></a> <sub>Lithuanian · <code>lt</code></sub></td><td><a href="languages/th/"><b>ไทย</b></a> <sub>Thai · <code>th</code></sub></td></tr>
-<tr><td><a href="languages/da/"><b>Dansk</b></a> <sub>Danish · <code>da</code></sub></td><td><a href="languages/lb/"><b>Lëtzebuergesch</b></a> <sub>Luxembourgish · <code>lb</code></sub></td><td><a href="languages/zh-tw/"><b>繁體中文</b></a> <sub>Traditional Chinese · <code>zh-tw</code></sub></td></tr>
-<tr><td><a href="languages/nl/"><b>Nederlands</b></a> <sub>Dutch · <code>nl</code></sub></td><td><a href="languages/mk/"><b>Македонски</b></a> <sub>Macedonian · <code>mk</code></sub></td><td><a href="languages/tr/"><b>Türkçe</b></a> <sub>Turkish · <code>tr</code></sub></td></tr>
-<tr><td><a href="languages/et/"><b>Eesti</b></a> <sub>Estonian · <code>et</code></sub></td><td><a href="languages/ms/"><b>Melayu</b></a> <sub>Malay · <code>ms</code></sub></td><td><a href="languages/uk/"><b>Українська</b></a> <sub>Ukrainian · <code>uk</code></sub></td></tr>
-<tr><td><a href="languages/pt-pt/"><b>Português europeu</b></a> <sub>European Portuguese · <code>pt-pt</code></sub></td><td><a href="languages/ml/"><b>മലയാളം</b></a> <sub>Malayalam · <code>ml</code></sub></td><td><a href="languages/ur/"><b>اردو</b></a> <sub>Urdu · <code>ur</code></sub></td></tr>
-<tr><td><a href="languages/fil/"><b>Filipino</b></a> <sub>Filipino · <code>fil</code></sub></td><td><a href="languages/mt/"><b>Malti</b></a> <sub>Maltese · <code>mt</code></sub></td><td><a href="languages/uz/"><b>O‘zbek</b></a> <sub>Uzbek · <code>uz</code></sub></td></tr>
-<tr><td><a href="languages/fi/"><b>Suomi</b></a> <sub>Finnish · <code>fi</code></sub></td><td><a href="languages/mr/"><b>मराठी</b></a> <sub>Marathi · <code>mr</code></sub></td><td><a href="languages/vi/"><b>Tiếng Việt</b></a> <sub>Vietnamese · <code>vi</code></sub></td></tr>
-<tr><td><a href="languages/fr/"><b>Français</b></a> <sub>French · <code>fr</code></sub></td><td><a href="languages/mn/"><b>Монгол</b></a> <sub>Mongolian · <code>mn</code></sub></td><td><a href="languages/cy/"><b>Cymraeg</b></a> <sub>Welsh · <code>cy</code></sub></td></tr>
-<tr><td><a href="languages/gl/"><b>Galego</b></a> <sub>Galician · <code>gl</code></sub></td><td><a href="languages/ne/"><b>नेपाली</b></a> <sub>Nepali · <code>ne</code></sub></td><td><a href="languages/zu/"><b>IsiZulu</b></a> <sub>Zulu · <code>zu</code></sub></td></tr>
-<tr><td><a href="languages/ka/"><b>Ქართული</b></a> <sub>Georgian · <code>ka</code></sub></td><td><a href="languages/nb/"><b>Norsk bokmål</b></a> <sub>Norwegian Bokmål · <code>nb</code></sub></td><td></td></tr>
-<tr><td><a href="languages/de/"><b>Deutsch</b></a> <sub>German · <code>de</code></sub></td><td><a href="languages/nn/"><b>Norsk nynorsk</b></a> <sub>Norwegian Nynorsk · <code>nn</code></sub></td><td></td></tr>
+<tr><td><a href="languages/bn/"><b>বাংলা</b></a> <sub>Bangla · <code>bn</code></sub></td><td><a href="languages/ig/"><b>Igbo</b></a> <sub>Igbo · <code>ig</code></sub></td><td><a href="languages/sr/"><b>Српски</b></a> <sub>Serbian · <code>sr</code></sub></td></tr>
+<tr><td><a href="languages/eu/"><b>Euskara</b></a> <sub>Basque · <code>eu</code></sub></td><td><a href="languages/id/"><b>Indonesia</b></a> <sub>Indonesian · <code>id</code></sub></td><td><a href="languages/zh-cn/"><b>简体中文</b></a> <sub>Simplified Chinese · <code>zh-cn</code></sub></td></tr>
+<tr><td><a href="languages/be/"><b>Беларуская</b></a> <sub>Belarusian · <code>be</code></sub></td><td><a href="languages/ga/"><b>Gaeilge</b></a> <sub>Irish · <code>ga</code></sub></td><td><a href="languages/si/"><b>සිංහල</b></a> <sub>Sinhala · <code>si</code></sub></td></tr>
+<tr><td><a href="languages/bs/"><b>Bosanski</b></a> <sub>Bosnian · <code>bs</code></sub></td><td><a href="languages/it/"><b>Italiano</b></a> <sub>Italian · <code>it</code></sub></td><td><a href="languages/sk/"><b>Slovenčina</b></a> <sub>Slovak · <code>sk</code></sub></td></tr>
+<tr><td><a href="languages/pt-br/"><b>Português (Brasil)</b></a> <sub>Brazilian Portuguese · <code>pt-br</code></sub></td><td><a href="languages/ja/"><b>日本語</b></a> <sub>Japanese · <code>ja</code></sub></td><td><a href="languages/sl/"><b>Slovenščina</b></a> <sub>Slovenian · <code>sl</code></sub></td></tr>
+<tr><td><a href="languages/bg/"><b>Български</b></a> <sub>Bulgarian · <code>bg</code></sub></td><td><a href="languages/kn/"><b>ಕನ್ನಡ</b></a> <sub>Kannada · <code>kn</code></sub></td><td><a href="languages/so/"><b>Soomaali</b></a> <sub>Somali · <code>so</code></sub></td></tr>
+<tr><td><a href="languages/my/"><b>မြန်မာ</b></a> <sub>Burmese · <code>my</code></sub></td><td><a href="languages/kk/"><b>Қазақ тілі</b></a> <sub>Kazakh · <code>kk</code></sub></td><td><a href="languages/es/"><b>Español</b></a> <sub>Spanish · <code>es</code></sub></td></tr>
+<tr><td><a href="languages/fr-ca/"><b>Français canadien</b></a> <sub>Canadian French · <code>fr-ca</code></sub></td><td><a href="languages/km/"><b>ខ្មែរ</b></a> <sub>Khmer · <code>km</code></sub></td><td><a href="languages/sw/"><b>Kiswahili</b></a> <sub>Swahili · <code>sw</code></sub></td></tr>
+<tr><td><a href="languages/ca/"><b>Català</b></a> <sub>Catalan · <code>ca</code></sub></td><td><a href="languages/ko/"><b>한국어</b></a> <sub>Korean · <code>ko</code></sub></td><td><a href="languages/sv/"><b>Svenska</b></a> <sub>Swedish · <code>sv</code></sub></td></tr>
+<tr><td><a href="languages/hr/"><b>Hrvatski</b></a> <sub>Croatian · <code>hr</code></sub></td><td><a href="languages/es-419/"><b>Español latinoamericano</b></a> <sub>Latin American Spanish · <code>es-419</code></sub></td><td><a href="languages/ta/"><b>தமிழ்</b></a> <sub>Tamil · <code>ta</code></sub></td></tr>
+<tr><td><a href="languages/cs/"><b>Čeština</b></a> <sub>Czech · <code>cs</code></sub></td><td><a href="languages/lv/"><b>Latviešu</b></a> <sub>Latvian · <code>lv</code></sub></td><td><a href="languages/te/"><b>తెలుగు</b></a> <sub>Telugu · <code>te</code></sub></td></tr>
+<tr><td><a href="languages/da/"><b>Dansk</b></a> <sub>Danish · <code>da</code></sub></td><td><a href="languages/lt/"><b>Lietuvių</b></a> <sub>Lithuanian · <code>lt</code></sub></td><td><a href="languages/th/"><b>ไทย</b></a> <sub>Thai · <code>th</code></sub></td></tr>
+<tr><td><a href="languages/nl/"><b>Nederlands</b></a> <sub>Dutch · <code>nl</code></sub></td><td><a href="languages/lb/"><b>Lëtzebuergesch</b></a> <sub>Luxembourgish · <code>lb</code></sub></td><td><a href="languages/zh-tw/"><b>繁體中文</b></a> <sub>Traditional Chinese · <code>zh-tw</code></sub></td></tr>
+<tr><td><a href="languages/et/"><b>Eesti</b></a> <sub>Estonian · <code>et</code></sub></td><td><a href="languages/mk/"><b>Македонски</b></a> <sub>Macedonian · <code>mk</code></sub></td><td><a href="languages/tr/"><b>Türkçe</b></a> <sub>Turkish · <code>tr</code></sub></td></tr>
+<tr><td><a href="languages/pt-pt/"><b>Português europeu</b></a> <sub>European Portuguese · <code>pt-pt</code></sub></td><td><a href="languages/ms/"><b>Melayu</b></a> <sub>Malay · <code>ms</code></sub></td><td><a href="languages/uk/"><b>Українська</b></a> <sub>Ukrainian · <code>uk</code></sub></td></tr>
+<tr><td><a href="languages/fil/"><b>Filipino</b></a> <sub>Filipino · <code>fil</code></sub></td><td><a href="languages/ml/"><b>മലയാളം</b></a> <sub>Malayalam · <code>ml</code></sub></td><td><a href="languages/ur/"><b>اردو</b></a> <sub>Urdu · <code>ur</code></sub></td></tr>
+<tr><td><a href="languages/fi/"><b>Suomi</b></a> <sub>Finnish · <code>fi</code></sub></td><td><a href="languages/mt/"><b>Malti</b></a> <sub>Maltese · <code>mt</code></sub></td><td><a href="languages/uz/"><b>O‘zbek</b></a> <sub>Uzbek · <code>uz</code></sub></td></tr>
+<tr><td><a href="languages/fr/"><b>Français</b></a> <sub>French · <code>fr</code></sub></td><td><a href="languages/mr/"><b>मराठी</b></a> <sub>Marathi · <code>mr</code></sub></td><td><a href="languages/vi/"><b>Tiếng Việt</b></a> <sub>Vietnamese · <code>vi</code></sub></td></tr>
+<tr><td><a href="languages/gl/"><b>Galego</b></a> <sub>Galician · <code>gl</code></sub></td><td><a href="languages/mn/"><b>Монгол</b></a> <sub>Mongolian · <code>mn</code></sub></td><td><a href="languages/cy/"><b>Cymraeg</b></a> <sub>Welsh · <code>cy</code></sub></td></tr>
+<tr><td><a href="languages/ka/"><b>Ქართული</b></a> <sub>Georgian · <code>ka</code></sub></td><td><a href="languages/ne/"><b>नेपाली</b></a> <sub>Nepali · <code>ne</code></sub></td><td><a href="languages/xh/"><b>IsiXhosa</b></a> <sub>Xhosa · <code>xh</code></sub></td></tr>
+<tr><td><a href="languages/de/"><b>Deutsch</b></a> <sub>German · <code>de</code></sub></td><td><a href="languages/nb/"><b>Norsk bokmål</b></a> <sub>Norwegian Bokmål · <code>nb</code></sub></td><td><a href="languages/yo/"><b>Èdè Yorùbá</b></a> <sub>Yoruba · <code>yo</code></sub></td></tr>
+<tr><td><a href="languages/el/"><b>Ελληνικά</b></a> <sub>Greek · <code>el</code></sub></td><td><a href="languages/nn/"><b>Norsk nynorsk</b></a> <sub>Norwegian Nynorsk · <code>nn</code></sub></td><td><a href="languages/zu/"><b>IsiZulu</b></a> <sub>Zulu · <code>zu</code></sub></td></tr>
 </table>
 
 </details>

@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Buɗe a {name}",
+	"mediaservers.owned.title": "Lissafa laburarori a matsayin mallakarku",
+	"mediaservers.owned.hint": "Kowane fim da shiri da ke laburaren da aka kunna a nan ana lissafa shi a matsayin wanda kuke da shi a Gano, shafukan fina-finai da shirye-shirye, bincike da Buƙatu, kuma ba a sake buƙatarsa. HolyArrs ba ta buƙatar fayilolin, don haka wannan ya dace da debrid, .strm da laburarori na nesa.",
+	"mediaservers.owned.none": "Wannan sabar ba ta da laburarorin fina-finai ko na TV.",
+	"mediaservers.owned.notRead": "Ba a karanta ba tukuna",
+	"mediaservers.owned.saved": "An ajiye",
+	"mediaservers.owned.savedReading": "An ajiye. Ana karanta laburarorin yanzu",
+	"mediaservers.owned.saveFailed": "An kasa ajiye zaɓin laburarorin da kuke da su",
+	"mediaservers.read.title": "Laburarorin da HolyArrs ke karantawa",
+	"mediaservers.read.hint": "Tarihin kallo, layukan sauti da subtitles da ake fara kunnawa, da labels na karanta laburarorin da aka kunna a nan kawai, don kada a nauyaya wa Plex.",
+	"mediaservers.read.saveFailed": "An kasa ajiye laburarorin da za a karanta"
+}

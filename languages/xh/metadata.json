@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "Inkqubo ye-TV",
+	"metadata.details.movie": "Imuvi",
+	"metadata.health.downTitle": "Iseva yeenkcukacha ayisebenzi",
+	"metadata.health.down": "Ukukhangela nemifanekiso emitsha kunqumama de ibuye. ILayibrari yakho isasebenza.",
+	"metadata.health.back": "Iseva yeenkcukacha isebenza kwakhona",
+	"metadata.health.fakeIp": "I-router okanye i-VPN yakho ithumela i-HolyArrs kwidilesi engeyonyani (198.18.x.x). Oku kudla ngokuvela kwi-Clash okanye kwi-Surge. Yongeza {host} kuluhlu lwayo loqhagamshelwano oluthe ngqo. Ukuba oko akuncedi, misela HOLYARRS_ALLOW_FAKEIP=1 uze uqalise i-HolyArrs ngokutsha."
+}

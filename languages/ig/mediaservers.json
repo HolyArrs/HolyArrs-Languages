@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Mepee na {name}",
+	"mediaservers.owned.title": "Gụọ Ọba ndị a dị ka ihe i nwere",
+	"mediaservers.owned.hint": "A na-agụ ihe nkiri na usoro TV niile dị n'Ọba a gbanyere ebe a dị ka ihe i nwere na Chọgharịa, peeji taịtụl, nchọ na Arịrịọ, a naghịkwa arịọ ha ọzọ. HolyArrs achọghị faịlụ ndị ahụ, ya mere nke a dị mma maka debrid, .strm na Ọba dị ebe ọzọ.",
+	"mediaservers.owned.none": "Sava a enweghị Ọba ihe nkiri ma ọ bụ usoro TV.",
+	"mediaservers.owned.notRead": "A gụbeghị ya",
+	"mediaservers.owned.saved": "Echekwara",
+	"mediaservers.owned.savedReading": "E chekwara ya. A na-agụ Ọba ndị ahụ ugbu a",
+	"mediaservers.owned.saveFailed": "E nweghị ike ichekwa Ọba ndị a họọrọ dị ka ihe i nwere",
+	"mediaservers.read.title": "Ọba HolyArrs na-agụ",
+	"mediaservers.read.hint": "Akụkọ nlele, ụda na sọbtaịtụl ndabara, na akara aha na-agụ naanị Ọba a gbanyere ebe a, ka ọrụ Plex ghara ibu ibu.",
+	"mediaservers.read.saveFailed": "E nweghị ike ichekwa Ọba ndị a ga-agụ"
+}
