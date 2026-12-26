@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "ناوی بەکارهێنەر",
 	"settings.thisApp.proxyPasswordLabel": "وشەی تێپەڕ",
 	"settings.thisApp.proxyPasswordKept": "بۆ هێشتنەوەی وشەی تێپەڕی پاشەکەوتکراو، بە بەتاڵی جێی بهێڵە",
+	"settings.thisApp.proxyPasswordAgain": "وشەی تێپەڕ دووبارە بنووسە، چونکە جۆر، هۆست یان پۆرت گۆڕاوە",
 	"settings.thisApp.proxyBypass": "پرۆکسی بەکار مەهێنە بۆ",
 	"settings.thisApp.proxyBypassHint": "ناو، ناونیشان یان مەودای ناونیشان، بە کۆما جیایان بکەرەوە. *.example.com هەموو ناوەکانی ژێر خۆی دەگرێتەوە.",
 	"settings.thisApp.proxyBypassLocal": "پرۆکسی بەکار مەهێنە بۆ ناونیشانە ناوخۆییەکان",

@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Notandanafn",
 	"settings.thisApp.proxyPasswordLabel": "Lykilorð",
 	"settings.thisApp.proxyPasswordKept": "Skildu eftir autt til að halda vistaða lykilorðinu",
+	"settings.thisApp.proxyPasswordAgain": "Sláðu lykilorðið inn aftur, því gerð, hýsill eða gátt breyttist",
 	"settings.thisApp.proxyBypass": "Sleppa proxy fyrir",
 	"settings.thisApp.proxyBypassHint": "Nöfn, vistföng eða svið, aðskilin með kommum. *.example.com nær yfir öll nöfn undir því.",
 	"settings.thisApp.proxyBypassLocal": "Sleppa proxy fyrir staðbundin vistföng",

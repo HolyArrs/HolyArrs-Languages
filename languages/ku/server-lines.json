@@ -978,6 +978,7 @@
 	"server.migrate.the-album-id-is-invalid-so": "nasnameya albûmê ne derbasdar e, loma hilbijartina wê ya “Rojane bihêle” nayê guhertin",
 	"server.migrate.the-answer-or-file-is-bigger": "bersiv an dosye ji ya ku amûra têxistinê dixwîne mezintir e",
 	"server.migrate.the-app-did-not-hand-out": "sepanê mîhengên xwe nedan; malperên binnivîsan nehatin xwendin",
+	"server.migrate.the-app-did-not-hand-out-2": "sepanê sezonên rêzefîlmên xwe nedan; kontrol bike ka kîjan daxwazên rêzefîlman wek qediyayî hatin anîn",
 	"server.migrate.the-app-does-not-answer": "sepan bersivê nade",
 	"server.migrate.the-app-has-no-list-skipped": "di sepanê de lîsteya {name} tune; hat derbaskirin",
 	"server.migrate.the-app-refused-the-key-or": "sepanê kilît an şîfre red kir",
@@ -2949,6 +2950,7 @@
 	"server.migrate.stop-looking-for-deleted-tracks": "Êdî li parçeyên jêbirî negere",
 	"server.mediafiles.is-left-to-the-other-copy": "{step} ji kopiya din re tê hiştin; ev kopiya 4K li benda 2160p ye",
 	"server.downloads.the-release-was-turned-down-before": "weşan berî ku bê şandin nehat qebûlkirin",
+	"server.downloads.the-import-of-this-download-was": "têxistina vê daxistinê nîvco ma; pêşî wê ji karta wê têxe, an heke ew bi ser nekeve, li wir “Êdî lê negere” hilbijêre, paşê daxistinê rake",
 	"server.updates.an-update-is-being-installed-try": "rojanekirinek tê sazkirin; dema ku qediya dîsa biceribîne",
 	"server.updates.only-the-owner-can-put-back": "tenê xwedî dikare daneyên berî rojanekirinê paşve bîne",
 	"server.updates.the-backup-from-before-the-update": "kopiya ewlehiyê ya berî rojanekirinê hê ne amade ye; piştî çend deqeyan dîsa biceribîne, an li tomarê binêre",
@@ -3044,6 +3046,8 @@
 	"server.health.holyarrs-cannot-write-to-the-library": "HolyArrs nikare di peldanka Pirtûkxaneyê {name} de binivîse",
 	"server.health.it-does-not-answer-holyarrs-tries": "Bersivê nade; HolyArrs bi xwe dîsa diceribîne. Hûrgilî di tomarê de ne.",
 	"server.health.library-folder-cannot-be-reached-is": "HolyArrs nikare bigihîje peldanka Pirtûkxaneyê {name} (gelo dîsk an peldanka parvekirî girêdayî ye?)",
+	"server.importer.it-is-empty-or-holds-other": "peldank vala ye an dosyeyên din tê de ne, loma ew naşibe dîska ku HolyArrs berê bi kar dianî",
+	"server.health.library-folder-is-another-drive": "Peldanka Pirtûkxaneyê {name} vala ye an naşibe dîska ku berê dihat bikaranîn, loma li wir tiştek nayê danîn. Kontrol bike ka dîsk an peldanka parvekirî girêdayî ye (di Dockerê de, piştî wê konteynerê ji nû ve bide destpêkirin). Heke ev dîska rast be, vê yekê di Mîheng › Pirtûkxane de piştrast bike",
 	"server.health.library-folder-is-not-a-folder": "Peldanka Pirtûkxaneyê {name} ne peldank e",
 	"server.health.library-folder-is-on-another-disk": "Peldanka Pirtûkxaneyê {name} li ser dîskeke din an mounteke din e ji ya daxistinan, loma têxistin tên kopîkirin, ne hardlinkkirin (her dosye heta ku tê parvekirin du caran cih digire); ji bo hardlinkê, daxistinan û vê peldankê bixe ser yek dîskê û yek mountê",
 	"server.health.sources-find-downloads-but-no-downloader": "Çavkanî daxistinên {kind} dibînin, lê tu sepana daxistinê ya {kind} nehatiye sazkirin, loma yek jî nayê şandin",
@@ -3062,5 +3066,12 @@
 	"server.health.turned-down-the-sign-in": "têketin red kir",
 	"server.health.turned-down-the-sign-in-2": "têketin red kir: {d}",
 	"server.library.moved-files-to-library-folder-still": "{moved} dosye hatin veguhastin peldanka Pirtûkxaneyê {label}; hê di peldanka kevn de: {left}",
-	"server.downloads.is-in-or-around-holyarrs-s": "{path} di nav daneyên HolyArrs bi xwe de ye an wan dihewîne"
+	"server.library.kept-another-title-or-copy-has": "nehat jêbirin: berhemeke din an kopiyeke din a di Pirtûkxaneyê de heman dosyeyê bi kar tîne",
+	"server.downloads.is-in-or-around-holyarrs-s": "{path} di nav daneyên HolyArrs bi xwe de ye an wan dihewîne",
+	"server.library.its-file-was-restored": "dosyeya wê paşve hat anîn",
+	"server.library.its-file-was-restored-after-a": "piştî ku qaydeyeke paqijkirinê dosyeya wê jê bir, dosye paşve hat anîn",
+	"server.health.the-proxy-s-type-host-or": "cure, host an porta proxyyê guheriye, loma şîfreya wê dîsa binivîse",
+	"server.migrate.left-behind-with-its-movie-which": "nehat anîn, ji ber ku fîlma wê jî nehat anîn: ew fîlm êdî li TMDB tune",
+	"server.migrate.left-behind": "nehat anîn: {why}",
+	"server.migrate.tmdb-has-no-movie-with-id": "li TMDB fîlmek bi nasnameya {old} tune"
 }

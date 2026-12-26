@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Хэрэглэгчийн нэр",
 	"settings.thisApp.proxyPasswordLabel": "Нууц үг",
 	"settings.thisApp.proxyPasswordKept": "Хадгалсан нууц үгийг үлдээхийн тулд хоосон орхино уу",
+	"settings.thisApp.proxyPasswordAgain": "Төрөл, хост эсвэл порт өөрчлөгдсөн тул нууц үгийг дахин оруулна уу",
 	"settings.thisApp.proxyBypass": "Проксиг алгасах",
 	"settings.thisApp.proxyBypassHint": "Нэр, хаяг эсвэл муж, таслалаар тусгаарлана. *.example.com нь доорх бүх нэрийг хамарна.",
 	"settings.thisApp.proxyBypassLocal": "Дотоод хаягуудад проксиг алгасах",

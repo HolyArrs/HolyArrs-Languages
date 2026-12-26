@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Nome de usuario",
 	"settings.thisApp.proxyPasswordLabel": "Contrasinal",
 	"settings.thisApp.proxyPasswordKept": "Déixao baleiro para manter o contrasinal gardado",
+	"settings.thisApp.proxyPasswordAgain": "Escribe de novo o contrasinal, porque cambiou o tipo, o host ou o porto",
 	"settings.thisApp.proxyBypass": "Saltar o proxy para",
 	"settings.thisApp.proxyBypassHint": "Nomes, enderezos ou rangos, separados por comas. *.example.com cobre todos os nomes por debaixo.",
 	"settings.thisApp.proxyBypassLocal": "Saltar o proxy para enderezos locais",

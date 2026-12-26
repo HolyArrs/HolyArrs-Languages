@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Kasutajanimi",
 	"settings.thisApp.proxyPasswordLabel": "Parool",
 	"settings.thisApp.proxyPasswordKept": "Jäta tühjaks, et salvestatud parool alles jääks",
+	"settings.thisApp.proxyPasswordAgain": "Sisesta parool uuesti, sest tüüp, host või port muutus",
 	"settings.thisApp.proxyBypass": "Jäta puhverserver vahele",
 	"settings.thisApp.proxyBypassHint": "Nimed, aadressid või vahemikud komadega eraldatult. *.example.com katab kõik selle all olevad nimed.",
 	"settings.thisApp.proxyBypassLocal": "Jäta puhverserver kohalike aadresside puhul vahele",

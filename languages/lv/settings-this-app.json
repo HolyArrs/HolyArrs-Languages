@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Lietotājvārds",
 	"settings.thisApp.proxyPasswordLabel": "Parole",
 	"settings.thisApp.proxyPasswordKept": "Atstājiet tukšu, lai paturētu saglabāto paroli",
+	"settings.thisApp.proxyPasswordAgain": "Ievadiet paroli vēlreiz, jo mainījās veids, resursdators vai ports",
 	"settings.thisApp.proxyBypass": "Apiet starpniekserveri",
 	"settings.thisApp.proxyBypassHint": "Nosaukumi, adreses vai diapazoni, atdalīti ar komatiem. *.example.com aptver visus nosaukumus zem tā.",
 	"settings.thisApp.proxyBypassLocal": "Apiet starpniekserveri vietējām adresēm",

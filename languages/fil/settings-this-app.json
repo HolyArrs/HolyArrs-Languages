@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Username",
 	"settings.thisApp.proxyPasswordLabel": "Password",
 	"settings.thisApp.proxyPasswordKept": "Iwanang blangko para panatilihin ang naka-save na password",
+	"settings.thisApp.proxyPasswordAgain": "Ilagay ulit ang password, dahil nagbago ang uri, host o port",
 	"settings.thisApp.proxyBypass": "Laktawan ang proxy para sa",
 	"settings.thisApp.proxyBypassHint": "Mga pangalan, address o range, hinati ng kuwit. Saklaw ng *.example.com ang lahat ng pangalan sa ilalim nito.",
 	"settings.thisApp.proxyBypassLocal": "Laktawan ang proxy para sa mga lokal na address",

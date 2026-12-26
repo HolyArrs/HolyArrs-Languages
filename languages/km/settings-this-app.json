@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "ឈ្មោះអ្នកប្រើ",
 	"settings.thisApp.proxyPasswordLabel": "ពាក្យសម្ងាត់",
 	"settings.thisApp.proxyPasswordKept": "ទុកទទេដើម្បីរក្សាពាក្យសម្ងាត់ដែលបានរក្សាទុក",
+	"settings.thisApp.proxyPasswordAgain": "បញ្ចូលពាក្យសម្ងាត់ម្ដងទៀត ព្រោះប្រភេទ ម៉ាស៊ីន ឬច្រកបានផ្លាស់ប្តូរ",
 	"settings.thisApp.proxyBypass": "រំលង proxy សម្រាប់",
 	"settings.thisApp.proxyBypassHint": "ឈ្មោះ អាសយដ្ឋាន ឬជួរ បំបែកដោយសញ្ញាក្បៀស។ *.example.com គ្រប់ឈ្មោះទាំងអស់ក្រោមវា។",
 	"settings.thisApp.proxyBypassLocal": "រំលង proxy សម្រាប់អាសយដ្ឋានក្នុងស្រុក",

@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Benotzernumm",
 	"settings.thisApp.proxyPasswordLabel": "Passwuert",
 	"settings.thisApp.proxyPasswordKept": "Looss et eidel, fir dat gespäichert Passwuert ze behalen",
+	"settings.thisApp.proxyPasswordAgain": "Gëff d'Passwuert nach eng Kéier an, well sech den Typ, den Host oder de Port geännert huet",
 	"settings.thisApp.proxyBypass": "Kee Proxy benotze fir",
 	"settings.thisApp.proxyBypassHint": "Nimm, Adressen oder Beräicher, mat Komma getrennt. *.example.com gëllt fir all Nimm dorënner.",
 	"settings.thisApp.proxyBypassLocal": "Kee Proxy fir lokal Adressen",

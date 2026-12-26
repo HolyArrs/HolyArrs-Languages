@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Usuario",
 	"settings.thisApp.proxyPasswordLabel": "Contraseña",
 	"settings.thisApp.proxyPasswordKept": "Déjalo vacío para conservar la contraseña guardada",
+	"settings.thisApp.proxyPasswordAgain": "Escribe de nuevo la contraseña, porque cambió el tipo, el host o el puerto",
 	"settings.thisApp.proxyBypass": "Omitir el proxy para",
 	"settings.thisApp.proxyBypassHint": "Nombres, direcciones o rangos, separados por comas. *.example.com cubre todos los nombres debajo.",
 	"settings.thisApp.proxyBypassLocal": "Omitir el proxy para direcciones locales",

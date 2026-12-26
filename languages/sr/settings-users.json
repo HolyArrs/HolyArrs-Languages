@@ -150,7 +150,7 @@
 	"settings.users.deleted": "{name} обрисан",
 	"settings.users.couldntDelete": "Брисање није успело",
 	"settings.users.confirmDeleteKeys": "Кључеви за Seerr које је направио престају да раде за све док се не направи нови.",
-	"settings.users.qualities": "Kvaliteti",
+	"settings.users.qualities": "Квалитети",
 	"settings.users.qualitiesHint": "Могу да бирају само укључене. Кад су све укључене, нуде се и нове.",
 	"settings.users.bothCopies": "Увек добија обе копије",
 	"settings.users.bothCopiesHint": "Сваки захтев додаје стандардну и 4K копију, без бирања.",

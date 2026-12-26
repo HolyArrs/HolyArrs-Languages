@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "အသုံးပြုသူအမည်",
 	"settings.thisApp.proxyPasswordLabel": "စကားဝှက်",
 	"settings.thisApp.proxyPasswordKept": "သိမ်းထားသော စကားဝှက်ကို ထားရန် အလွတ်ထားပါ",
+	"settings.thisApp.proxyPasswordAgain": "အမျိုးအစား၊ host သို့မဟုတ် port ပြောင်းသွားသောကြောင့် စကားဝှက်ကို ထပ်ထည့်ပါ",
 	"settings.thisApp.proxyBypass": "proxy ကို ကျော်ရန်",
 	"settings.thisApp.proxyBypassHint": "အမည်၊ လိပ်စာ သို့မဟုတ် range များ၊ ကော်မာဖြင့် ခွဲပါ။ *.example.com သည် ၎င်းအောက်ရှိ အမည်တိုင်းကို ပါဝင်စေသည်။",
 	"settings.thisApp.proxyBypassLocal": "local လိပ်စာများအတွက် proxy ကို ကျော်ရန်",

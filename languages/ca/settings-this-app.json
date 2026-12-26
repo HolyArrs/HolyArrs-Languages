@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Nom d’usuari",
 	"settings.thisApp.proxyPasswordLabel": "Contrasenya",
 	"settings.thisApp.proxyPasswordKept": "Deixa-ho buit per mantenir la contrasenya desada",
+	"settings.thisApp.proxyPasswordAgain": "Torna a introduir la contrasenya, perquè ha canviat el tipus, l'amfitrió o el port",
 	"settings.thisApp.proxyBypass": "Evita el servidor intermediari per a",
 	"settings.thisApp.proxyBypassHint": "Noms, adreces o rangs, separats per comes. *.example.com cobreix tots els noms de sota.",
 	"settings.thisApp.proxyBypassLocal": "Evita el servidor intermediari per a adreces locals",

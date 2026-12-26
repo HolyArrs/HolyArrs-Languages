@@ -978,6 +978,7 @@
 	"server.migrate.the-album-id-is-invalid-so": "id ຂອງອະລະບ້ຳບໍ່ຖືກຕ້ອງ, ດັ່ງນັ້ນບໍ່ໄດ້ປ່ຽນຕົວເລືອກການຕິດຕາມຂອງອະລະບ້ຳນີ້",
 	"server.migrate.the-answer-or-file-is-bigger": "ຄຳຕອບ ຫຼື ໄຟລ໌ໃຫຍ່ກວ່າທີ່ເຄື່ອງມືນຳເຂົ້າອ່ານໄດ້",
 	"server.migrate.the-app-did-not-hand-out": "ແອັບບໍ່ໄດ້ສົ່ງການຕັ້ງຄ່າໃຫ້; ບໍ່ໄດ້ອ່ານເວັບໄຊຄຳບັນຍາຍ",
+	"server.migrate.the-app-did-not-hand-out-2": "ແອັບບໍ່ໄດ້ສົ່ງຊີຊັນຂອງຊີຣີໃຫ້; ກວດເບິ່ງວ່າຄຳຂໍຊີຣີໃດແດ່ຖືກນຳມາໂດຍໝາຍວ່າສຳເລັດແລ້ວ",
 	"server.migrate.the-app-does-not-answer": "ແອັບບໍ່ຕອບ",
 	"server.migrate.the-app-has-no-list-skipped": "ແອັບບໍ່ມີລາຍການ {name}; ຂ້າມແລ້ວ",
 	"server.migrate.the-app-refused-the-key-or": "ແອັບບໍ່ຮັບກະແຈ ຫຼື ລະຫັດຜ່ານ",
@@ -2949,6 +2950,7 @@
 	"server.migrate.stop-looking-for-deleted-tracks": "ເຊົາຊອກຫາເພງທີ່ຖືກລຶບ",
 	"server.mediafiles.is-left-to-the-other-copy": "{step} ປະໃຫ້ສຳເນົາອີກຊຸດ; ສຳເນົາ 4K ນີ້ລໍຖ້າ 2160p",
 	"server.downloads.the-release-was-turned-down-before": "ຣີລີສຖືກຄັດອອກກ່ອນຖືກສົ່ງ",
+	"server.downloads.the-import-of-this-download-was": "ການນຳເຂົ້າດາວໂຫຼດນີ້ຢຸດກາງຄັນ; ນຳເຂົ້າຈາກບັດຂອງດາວໂຫຼດນີ້ກ່ອນ, ຫຼື ຖ້າບໍ່ສຳເລັດ ໃຫ້ເລືອກ “ເຊົາຊອກຫາ” ໃນບັດນັ້ນ, ແລ້ວຈຶ່ງເອົາອອກ",
 	"server.updates.an-update-is-being-installed-try": "ກຳລັງຕິດຕັ້ງອັບເດດຢູ່; ລອງໃໝ່ເມື່ອສຳເລັດແລ້ວ",
 	"server.updates.only-the-owner-can-put-back": "ສະເພາະເຈົ້າຂອງເທົ່ານັ້ນທີ່ເອົາຂໍ້ມູນຈາກກ່ອນການອັບເດດກັບມາໄດ້",
 	"server.updates.the-backup-from-before-the-update": "ຂໍ້ມູນສຳຮອງຈາກກ່ອນການອັບເດດຍັງບໍ່ພ້ອມ; ລອງໃໝ່ໃນອີກສອງສາມນາທີ, ຫຼື ເບິ່ງບັນທຶກລະບົບ",
@@ -3044,6 +3046,8 @@
 	"server.health.holyarrs-cannot-write-to-the-library": "HolyArrs ຂຽນໃສ່ໂຟນເດີຄັງສື່ {name} ບໍ່ໄດ້",
 	"server.health.it-does-not-answer-holyarrs-tries": "ບໍ່ມີຄຳຕອບ; HolyArrs ຈະລອງໃໝ່ໂດຍອັດຕະໂນມັດ. ລາຍລະອຽດຢູ່ໃນບັນທຶກລະບົບ.",
 	"server.health.library-folder-cannot-be-reached-is": "ບໍ່ສາມາດເຂົ້າເຖິງໂຟນເດີຄັງສື່ {name} ໄດ້ (ດິສກ໌ ຫຼື ໂຟນເດີເຄືອຂ່າຍ mount ແລ້ວບໍ?)",
+	"server.importer.it-is-empty-or-holds-other": "ໂຟນເດີວ່າງເປົ່າ ຫຼື ມີໄຟລ໌ອື່ນຢູ່ ຈຶ່ງເບິ່ງບໍ່ຄືດິສກ໌ທີ່ HolyArrs ເຄີຍໃຊ້",
+	"server.health.library-folder-is-another-drive": "ໂຟນເດີຄັງສື່ {name} ວ່າງເປົ່າ ຫຼື ເບິ່ງບໍ່ຄືດິສກ໌ທີ່ເຄີຍໃຊ້ ຈຶ່ງບໍ່ເອົາຫຍັງໃສ່ໃນນັ້ນ. ກວດເບິ່ງວ່າດິສກ໌ ຫຼື ໂຟນເດີເຄືອຂ່າຍ mount ໄວ້ແລ້ວ (ໃນ Docker ໃຫ້ເລີ່ມຄອນເທນເນີຄືນໃໝ່ຫຼັງຈາກນັ້ນ). ຖ້ານີ້ແມ່ນດິສກ໌ທີ່ຖືກຕ້ອງ ໃຫ້ຢືນຢັນໃນ ການຕັ້ງຄ່າ › ຄັງສື່",
 	"server.health.library-folder-is-not-a-folder": "ໂຟນເດີຄັງສື່ {name} ບໍ່ແມ່ນໂຟນເດີ",
 	"server.health.library-folder-is-on-another-disk": "ໂຟນເດີຄັງສື່ {name} ຢູ່ຄົນລະດິສກ໌ ຫຼື mount ກັບດາວໂຫຼດ, ດັ່ງນັ້ນການນຳເຂົ້າຈະສຳເນົາໄຟລ໌ ແທນທີ່ຈະໃຊ້ຮາດລິ້ງ (ແຕ່ລະໄຟລ໌ໃຊ້ພື້ນທີ່ 2 ເທົ່າໃນຂະນະທີ່ແບ່ງປັນຢູ່); ຖ້າຢາກໃຊ້ຮາດລິ້ງ ໃຫ້ວາງດາວໂຫຼດ ແລະ ໂຟນເດີນີ້ໄວ້ໃນດິສກ໌ດຽວ ແລະ mount ດຽວກັນ",
 	"server.health.sources-find-downloads-but-no-downloader": "ແຫຼ່ງທີ່ມາພົບດາວໂຫຼດແບບ {kind}, ແຕ່ຍັງບໍ່ໄດ້ຕັ້ງແອັບດາວໂຫຼດ {kind}, ດັ່ງນັ້ນສົ່ງບໍ່ໄດ້",
@@ -3062,5 +3066,12 @@
 	"server.health.turned-down-the-sign-in": "ປະຕິເສດການເຂົ້າສູ່ລະບົບ",
 	"server.health.turned-down-the-sign-in-2": "ປະຕິເສດການເຂົ້າສູ່ລະບົບ: {d}",
 	"server.library.moved-files-to-library-folder-still": "ຍ້າຍ {moved} ໄຟລ໌ໄປໂຟນເດີຄັງສື່ {label} ແລ້ວ; ຍັງຢູ່ໃນໂຟນເດີເກົ່າ: {left}",
-	"server.downloads.is-in-or-around-holyarrs-s": "{path} ຢູ່ໃນບ່ອນເກັບຂໍ້ມູນຂອງ HolyArrs ເອງ ຫຼື ມີຂໍ້ມູນນັ້ນຢູ່ຂ້າງໃນ"
+	"server.library.kept-another-title-or-copy-has": "ເກັບໄວ້: ເລື່ອງອື່ນ ຫຼື ສຳເນົາອື່ນໃນຄັງສື່ໃຊ້ໄຟລ໌ດຽວກັນນີ້",
+	"server.downloads.is-in-or-around-holyarrs-s": "{path} ຢູ່ໃນບ່ອນເກັບຂໍ້ມູນຂອງ HolyArrs ເອງ ຫຼື ມີຂໍ້ມູນນັ້ນຢູ່ຂ້າງໃນ",
+	"server.library.its-file-was-restored": "ໄຟລ໌ຖືກກູ້ຄືນແລ້ວ",
+	"server.library.its-file-was-restored-after-a": "ໄຟລ໌ຖືກກູ້ຄືນແລ້ວ ຫຼັງຈາກຖືກກົດເກນການເກັບກວາດລຶບໄປ",
+	"server.health.the-proxy-s-type-host-or": "ປະເພດ, ໂຮສ ຫຼື ພອດຂອງພຣັອກຊີປ່ຽນໄປ, ສະນັ້ນໃຫ້ໃສ່ລະຫັດຜ່ານພຣັອກຊີອີກຄັ້ງ",
+	"server.migrate.left-behind-with-its-movie-which": "ບໍ່ໄດ້ນຳມານຳ ເພາະຮູບເງົາຂອງອັນນີ້ກໍບໍ່ໄດ້ນຳມາ; TMDB ບໍ່ມີຮູບເງົານັ້ນອີກແລ້ວ",
+	"server.migrate.left-behind": "ບໍ່ໄດ້ນຳມານຳ: {why}",
+	"server.migrate.tmdb-has-no-movie-with-id": "TMDB ບໍ່ມີຮູບເງົາທີ່ໃຊ້ id {old}"
 }

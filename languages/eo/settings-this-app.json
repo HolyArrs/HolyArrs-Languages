@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Uzantnomo",
 	"settings.thisApp.proxyPasswordLabel": "Pasvorto",
 	"settings.thisApp.proxyPasswordKept": "Lasu malplena por reteni la konservitan pasvorton",
+	"settings.thisApp.proxyPasswordAgain": "Tajpu la pasvorton denove, ĉar la tipo, gastiganto aŭ pordo ŝanĝiĝis",
 	"settings.thisApp.proxyBypass": "Ne uzi la prokurilon por",
 	"settings.thisApp.proxyBypassHint": "Nomoj, adresoj aŭ intervaloj, apartigitaj per komoj. *.example.com inkluzivas ĉiun nomon sub ĝi.",
 	"settings.thisApp.proxyBypassLocal": "Ne uzi la prokurilon por lokaj adresoj",

@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "사용자 이름",
 	"settings.thisApp.proxyPasswordLabel": "비밀번호",
 	"settings.thisApp.proxyPasswordKept": "저장된 비밀번호를 유지하려면 비워 두세요",
+	"settings.thisApp.proxyPasswordAgain": "유형, 호스트 또는 포트가 바뀌었으니 비밀번호를 다시 입력하세요",
 	"settings.thisApp.proxyBypass": "프록시 제외 대상",
 	"settings.thisApp.proxyBypassHint": "이름, 주소 또는 범위를 쉼표로 구분합니다. *.example.com은 그 아래의 모든 이름에 해당합니다.",
 	"settings.thisApp.proxyBypassLocal": "로컬 주소는 프록시 제외",

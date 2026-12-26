@@ -3047,7 +3047,7 @@
 	"server.health.it-does-not-answer-holyarrs-tries": "Ọ naghị aza; HolyArrs ga-anwa ọzọ n'onwe ya. Nkọwa ya dị na ndekọ.",
 	"server.health.library-folder-cannot-be-reached-is": "E nweghị ike iru folda Ọba {name} (e jikọrọ diski ma ọ bụ folda netwọk?)",
 	"server.importer.it-is-empty-or-holds-other": "folda ahụ tọgbọrọ chakoo ma ọ bụ nwee faịlụ ndị ọzọ, ya mere o yighị diski HolyArrs ji mee ihe na mbụ",
-	"server.health.library-folder-is-another-drive": "Folda Ọba {name} tọgbọrọ chakoo ma ọ bụ na o yighị diski e ji mee ihe na mbụ, ya mere a naghị etinye ihe ọ bụla ebe ahụ. Nyochaa ma e jikọrọ diski ma ọ bụ folda netwọk ahụ (na Docker, malitegharịa kọntena ahụ mgbe e mesịrị), ma ọ bụ, ọ bụrụ na nke a bụ diski ziri ezi, kwuo ya na Ntọala › Ọba",
+	"server.health.library-folder-is-another-drive": "Folda Ọba {name} tọgbọrọ chakoo ma ọ bụ na o yighị diski e ji mee ihe na mbụ, ya mere a naghị etinye ihe ọ bụla ebe ahụ. Nyochaa ma e jikọrọ diski ma ọ bụ folda netwọk ahụ (na Docker, malitegharịa kọntena ahụ mgbe e mesịrị). Ọ bụrụ na nke a bụ diski ziri ezi, kwuo ya na Ntọala › Ọba",
 	"server.health.library-folder-is-not-a-folder": "Folda Ọba {name} abụghị folda",
 	"server.health.library-folder-is-on-another-disk": "Folda Ọba {name} dị na diski ma ọ bụ mount dị iche na nke mbudata, ya mere a na-edetu ihe e webatara, a naghị eme ha hardlink (faịlụ ọ bụla na-ewe ohere ya okpukpu abụọ ka ọ na-ekesa); ka e nwee ike ime hardlink, tinye mbudata na folda a n'otu diski na otu mount",
 	"server.health.sources-find-downloads-but-no-downloader": "Indeksa na-ahụ mbudata {kind}, mana a hazibeghị ngwa mbudata {kind} ọ bụla, ya mere e nweghị ike iziga nke ọ bụla",
@@ -3070,5 +3070,8 @@
 	"server.downloads.is-in-or-around-holyarrs-s": "{path} dị n'ime data nke HolyArrs, ma ọ bụ data ahụ dị n'ime ya",
 	"server.library.its-file-was-restored": "e weghachiri faịlụ ya",
 	"server.library.its-file-was-restored-after-a": "e weghachiri faịlụ ya mgbe otu iwu nhicha hichapụsịrị ya",
-	"server.health.the-proxy-s-type-host-or": "ụdị, host ma ọ bụ pọọtụ nke proksi gbanwere, ya mere tinye paswọọdụ ya ọzọ"
+	"server.health.the-proxy-s-type-host-or": "ụdị, host ma ọ bụ pọọtụ nke proksi gbanwere, ya mere tinye paswọọdụ ya ọzọ",
+	"server.migrate.left-behind-with-its-movie-which": "e webataghị ya, e webataghịkwa ihe nkiri ya, nke na-adịghịzi na TMDB",
+	"server.migrate.left-behind": "e webataghị ya: {why}",
+	"server.migrate.tmdb-has-no-movie-with-id": "TMDB enweghị ihe nkiri nwere ID {old}"
 }

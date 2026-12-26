@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "యూజర్ పేరు",
 	"settings.thisApp.proxyPasswordLabel": "పాస్‌వర్డ్",
 	"settings.thisApp.proxyPasswordKept": "సేవ్ చేసిన పాస్‌వర్డ్ ఉంచడానికి ఖాళీగా వదలండి",
+	"settings.thisApp.proxyPasswordAgain": "పాస్‌వర్డ్ మళ్లీ ఎంటర్ చేయండి, ఎందుకంటే రకం, హోస్ట్ లేదా పోర్ట్ మారింది",
 	"settings.thisApp.proxyBypass": "వీటికి ప్రాక్సీ దాటవేయండి",
 	"settings.thisApp.proxyBypassHint": "పేర్లు, చిరునామాలు లేదా రేంజ్‌లు, కామాలతో వేరు చేయండి. *.example.com దాని కింద ఉన్న ప్రతి పేరును కవర్ చేస్తుంది.",
 	"settings.thisApp.proxyBypassLocal": "లోకల్ చిరునామాలకు ప్రాక్సీ దాటవేయండి",

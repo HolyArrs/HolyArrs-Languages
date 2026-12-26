@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Nama pengguna",
 	"settings.thisApp.proxyPasswordLabel": "Kata laluan",
 	"settings.thisApp.proxyPasswordKept": "Biarkan kosong untuk mengekalkan kata laluan yang disimpan",
+	"settings.thisApp.proxyPasswordAgain": "Masukkan semula kata laluan, kerana jenis, hos atau port berubah",
 	"settings.thisApp.proxyBypass": "Langkau proksi untuk",
 	"settings.thisApp.proxyBypassHint": "Nama, alamat atau julat, dipisahkan dengan koma. *.example.com meliputi semua nama di bawahnya.",
 	"settings.thisApp.proxyBypassLocal": "Langkau proksi untuk alamat setempat",

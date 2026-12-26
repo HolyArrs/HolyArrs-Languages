@@ -3062,12 +3062,16 @@
 	"server.health.turned-down-the-sign-in": "ছাইন ইন প্ৰত্যাখ্যান কৰিলে",
 	"server.health.turned-down-the-sign-in-2": "ছাইন ইন প্ৰত্যাখ্যান কৰিলে: {d}",
 	"server.library.moved-files-to-library-folder-still": "{label} লাইব্ৰেৰী ফোল্ডাৰলৈ {moved} টা ফাইল স্থানান্তৰ কৰা হ’ল; এতিয়াও পুৰণি ফোল্ডাৰত আছে: {left}",
+	"server.library.kept-another-title-or-copy-has": "ৰখা হ’ল: লাইব্ৰেৰীৰ আন এটা টাইটেল বা কপিয়েও একেটা ফাইল ব্যৱহাৰ কৰে",
 	"server.downloads.is-in-or-around-holyarrs-s": "{path} HolyArrs এপৰ নিজৰ ডেটাৰ ভিতৰত আছে, বা ইয়াৰ ভিতৰত HolyArrs এপৰ নিজৰ ডেটা আছে",
 	"server.library.its-file-was-restored": "ইয়াৰ ফাইলটো পুনৰুদ্ধাৰ কৰা হ’ল",
 	"server.library.its-file-was-restored-after-a": "চাফাইৰ নিয়মে মচাৰ পাছত ইয়াৰ ফাইলটো পুনৰুদ্ধাৰ কৰা হ’ল",
 	"server.migrate.the-app-did-not-hand-out-2": "এপটোৱে নিজৰ শ্ব’বোৰৰ ছিজন নিদিলে; কোনবোৰ শ্ব’ৰ অনুৰোধ “সম্পন্ন” হিচাপে আহিল, পৰীক্ষা কৰক",
 	"server.downloads.the-import-of-this-download-was": "এই ডাউনল’ডৰ ইম্প’ৰ্ট মাজতে ৰৈ গ’ল; প্ৰথমে ইয়াৰ কাৰ্ডৰ পৰা ইম্প’ৰ্ট কৰক, বা সেয়া ব্যৰ্থ হ’লে তাত “বিচৰা ৰখাওক” বাছক, তাৰ পাছত ইয়াক আঁতৰাওক",
 	"server.health.the-proxy-s-type-host-or": "প্ৰক্সিৰ ধৰণ, হ’ষ্ট বা প’ৰ্ট সলনি হ’ল, সেয়ে ইয়াৰ পাছৱৰ্ড আকৌ দিয়ক",
+	"server.migrate.left-behind-with-its-movie-which": "ইয়াৰ চিনেমাখনৰ সৈতে পুৰণি এপটোতে থাকি গ’ল, কাৰণ TMDB ছাইটত সেই চিনেমাখন আৰু নাই",
+	"server.migrate.left-behind": "পুৰণি এপটোতে থাকি গ’ল: {why}",
+	"server.migrate.tmdb-has-no-movie-with-id": "TMDB ছাইটত {old} ID থকা কোনো চিনেমা নাই",
 	"server.importer.it-is-empty-or-holds-other": "ফোল্ডাৰটো খালী বা তাত অন্য ফাইল আছে, সেয়ে ই HolyArrs এপে আগতে ব্যৱহাৰ কৰা ড্ৰাইভখন যেন নালাগে",
-	"server.health.library-folder-is-another-drive": "লাইব্ৰেৰী ফোল্ডাৰ {name} খালী বা আগতে ব্যৱহাৰ কৰা ড্ৰাইভখন যেন নালাগে, সেয়ে তাত একো ৰখা নহয়। ডিস্ক বা শ্বেয়াৰ কৰা ফোল্ডাৰটো মাউণ্ট কৰা আছে নে নাই পৰীক্ষা কৰক (Docker ত তাৰ পাছত কণ্টেইনাৰটো ৰিষ্টাৰ্ট কৰক), বা এইখনেই শুদ্ধ ড্ৰাইভ হ’লে ছেটিং › লাইব্ৰেৰীসমূহ পৃষ্ঠাত সেইটো জনাওক"
+	"server.health.library-folder-is-another-drive": "লাইব্ৰেৰী ফোল্ডাৰ {name} খালী বা আগতে ব্যৱহাৰ কৰা ড্ৰাইভখন যেন নালাগে, সেয়ে তাত একো ৰখা নহয়। ডিস্ক বা শ্বেয়াৰ কৰা ফোল্ডাৰটো মাউণ্ট কৰা আছে নে নাই পৰীক্ষা কৰক (Docker ত তাৰ পাছত কণ্টেইনাৰটো ৰিষ্টাৰ্ট কৰক)। এইখনেই শুদ্ধ ড্ৰাইভ হ’লে ছেটিং › লাইব্ৰেৰীসমূহ পৃষ্ঠাত সেইটো জনাওক"
 }

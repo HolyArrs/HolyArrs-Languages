@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Ainm úsáideora",
 	"settings.thisApp.proxyPasswordLabel": "Pasfhocal",
 	"settings.thisApp.proxyPasswordKept": "Fág folamh é chun an pasfhocal sábháilte a choinneáil",
+	"settings.thisApp.proxyPasswordAgain": "Cuir isteach an pasfhocal arís, mar athraíodh an cineál, an t-óstach nó an port",
 	"settings.thisApp.proxyBypass": "Ná húsáid an seachfhreastalaí do",
 	"settings.thisApp.proxyBypassHint": "Ainmneacha, seoltaí nó raonta, scartha le camóga. Clúdaíonn *.example.com gach ainm faoi.",
 	"settings.thisApp.proxyBypassLocal": "Ná húsáid an seachfhreastalaí do sheoltaí áitiúla",

@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Пайдаланушы аты",
 	"settings.thisApp.proxyPasswordLabel": "Құпия сөз",
 	"settings.thisApp.proxyPasswordKept": "Сақталған құпия сөзді қалдыру үшін бос қалдырыңыз",
+	"settings.thisApp.proxyPasswordAgain": "Құпия сөзді қайта енгізіңіз, себебі түрі, хосты немесе порты өзгерді",
 	"settings.thisApp.proxyBypass": "Проксиді мыналар үшін өткізу",
 	"settings.thisApp.proxyBypassHint": "Атаулар, мекенжайлар не ауқымдар, үтірмен бөлінген. *.example.com оның астындағы әр атауды қамтиды.",
 	"settings.thisApp.proxyBypassLocal": "Жергілікті мекенжайлар үшін проксиді өткізу",

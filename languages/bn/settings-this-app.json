@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "ব্যবহারকারীর নাম",
 	"settings.thisApp.proxyPasswordLabel": "পাসওয়ার্ড",
 	"settings.thisApp.proxyPasswordKept": "সংরক্ষিত পাসওয়ার্ড রাখতে খালি রাখুন",
+	"settings.thisApp.proxyPasswordAgain": "পাসওয়ার্ড আবার দিন, কারণ ধরন, হোস্ট বা পোর্ট বদলেছে",
 	"settings.thisApp.proxyBypass": "এগুলোর জন্য প্রক্সি এড়ান",
 	"settings.thisApp.proxyBypassHint": "নাম, ঠিকানা বা রেঞ্জ, কমা দিয়ে আলাদা। *.example.com এর নিচের সব নাম ধরে।",
 	"settings.thisApp.proxyBypassLocal": "স্থানীয় ঠিকানার জন্য প্রক্সি এড়ান",

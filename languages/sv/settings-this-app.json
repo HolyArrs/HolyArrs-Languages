@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Användarnamn",
 	"settings.thisApp.proxyPasswordLabel": "Lösenord",
 	"settings.thisApp.proxyPasswordKept": "Lämna tomt för att behålla det sparade lösenordet",
+	"settings.thisApp.proxyPasswordAgain": "Ange lösenordet igen, eftersom typ, värd eller port ändrades",
 	"settings.thisApp.proxyBypass": "Hoppa över proxyn för",
 	"settings.thisApp.proxyBypassHint": "Namn, adresser eller intervall, åtskilda med kommatecken. *.example.com täcker alla namn under.",
 	"settings.thisApp.proxyBypassLocal": "Hoppa över proxyn för lokala adresser",

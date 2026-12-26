@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Kullanıcı adı",
 	"settings.thisApp.proxyPasswordLabel": "Parola",
 	"settings.thisApp.proxyPasswordKept": "Kayıtlı parolayı korumak için boş bırakın",
+	"settings.thisApp.proxyPasswordAgain": "Tür, sunucu veya port değiştiği için parolanın yeniden girilmesi gerekiyor",
 	"settings.thisApp.proxyBypass": "Proxy’yi atla",
 	"settings.thisApp.proxyBypassHint": "Adlar, adresler veya aralıklar, virgülle ayrılmış. *.example.com altındaki tüm adları kapsar.",
 	"settings.thisApp.proxyBypassLocal": "Yerel adresler için proxy’yi atla",

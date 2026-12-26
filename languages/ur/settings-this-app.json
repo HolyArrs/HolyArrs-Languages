@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "یوزر نیم",
 	"settings.thisApp.proxyPasswordLabel": "پاس ورڈ",
 	"settings.thisApp.proxyPasswordKept": "محفوظ پاس ورڈ رکھنے کے لیے خالی چھوڑیں",
+	"settings.thisApp.proxyPasswordAgain": "پاس ورڈ دوبارہ درج کریں، کیونکہ قسم، ہوسٹ یا پورٹ بدل گیا ہے",
 	"settings.thisApp.proxyBypass": "ان کے لیے پراکسی چھوڑیں",
 	"settings.thisApp.proxyBypassHint": "نام، پتے یا رینجز، کوما سے الگ۔ *.example.com اس کے نیچے ہر نام کو شامل کرتا ہے۔",
 	"settings.thisApp.proxyBypassLocal": "مقامی پتوں کے لیے پراکسی چھوڑیں",

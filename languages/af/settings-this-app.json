@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Gebruikersnaam",
 	"settings.thisApp.proxyPasswordLabel": "Wagwoord",
 	"settings.thisApp.proxyPasswordKept": "Laat leeg om die gestoorde wagwoord te hou",
+	"settings.thisApp.proxyPasswordAgain": "Voer die wagwoord weer in, want die tipe, gasheer of poort het verander",
 	"settings.thisApp.proxyBypass": "Slaan die instaanbediener oor vir",
 	"settings.thisApp.proxyBypassHint": "Name, adresse of reekse, geskei deur kommas. *.example.com dek elke naam daaronder.",
 	"settings.thisApp.proxyBypassLocal": "Slaan die instaanbediener oor vir plaaslike adresse",

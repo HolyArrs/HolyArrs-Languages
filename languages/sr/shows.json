@@ -162,7 +162,7 @@
 	"shows.page.nothingToSearch": "Нема шта да се тражи",
 	"shows.page.searchingAll": "Тражим сваку сезону",
 	"shows.page.searchingNamed": "Тражим {name}",
-	"shows.page.notSent": "{name}: izdanje je pronađeno, ali nije moglo da se pošalje",
+	"shows.page.notSent": "{name}: издање је пронађено, али није могло да се пошаље",
 	"shows.page.chooseRelease": "Изабери издање",
 	"shows.page.keepNamed": "Одржавај {name} ажурним",
 	"shows.page.seasonKept": "{name} се одржава ажурним",
@@ -235,9 +235,9 @@
 	"shows.tools.packNote": "Ова сезона стиже из свог пакета по {n} епизода одједном.",
 	"shows.tools.getNext": "Узми следећих {n} епизода",
 	"shows.page.packOneAtATime": "1 епизода одједном",
-	"shows.page.seasonFolders": "Fascikle sezona",
-	"shows.page.seasonFoldersFollow": "Prati podešavanje imena",
+	"shows.page.seasonFolders": "Фасцикле сезона",
+	"shows.page.seasonFoldersFollow": "Прати подешавање имена",
 	"shows.page.seasonFoldersOn": "Фасцикла по сезони",
-	"shows.page.seasonFoldersOff": "Epizode direktno u fascikli serije",
+	"shows.page.seasonFoldersOff": "Епизоде директно у фасцикли серије",
 	"shows.page.seasonFoldersRename": "Примењује се при преименовању."
 }

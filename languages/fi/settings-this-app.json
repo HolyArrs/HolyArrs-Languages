@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Käyttäjänimi",
 	"settings.thisApp.proxyPasswordLabel": "Salasana",
 	"settings.thisApp.proxyPasswordKept": "Jätä tyhjäksi, niin tallennettu salasana säilyy",
+	"settings.thisApp.proxyPasswordAgain": "Anna salasana uudelleen, koska tyyppi, palvelin tai portti muuttui",
 	"settings.thisApp.proxyBypass": "Ohita välityspalvelin kohteille",
 	"settings.thisApp.proxyBypassHint": "Nimet, osoitteet tai alueet pilkuilla eroteltuina. *.example.com kattaa kaikki sen alla olevat nimet.",
 	"settings.thisApp.proxyBypassLocal": "Ohita välityspalvelin paikallisille osoitteille",

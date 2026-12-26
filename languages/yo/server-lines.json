@@ -3047,7 +3047,7 @@
 	"server.health.it-does-not-answer-holyarrs-tries": "Kò dáhùn; HolyArrs máa tún gbìyànjú fúnra rẹ̀. Àlàyé rẹ̀ wà nínú àkọsílẹ̀.",
 	"server.health.library-folder-cannot-be-reached-is": "A kò lè dé fódà Àkójọ {name} (ṣé dísìkì tàbí fódà àjọpín náà so mọ́ ẹ̀rọ?)",
 	"server.importer.it-is-empty-or-holds-other": "fódà náà ṣófo tàbí fáìlì míì ló wà nínú rẹ̀, nítorí náà kò jọ dísìkì tí HolyArrs ń lò tẹ́lẹ̀",
-	"server.health.library-folder-is-another-drive": "Fódà Àkójọ {name} ṣófo tàbí kò jọ dísìkì tí a ń lò tẹ́lẹ̀, nítorí náà a kì í fi ohunkóhun síbẹ̀. Rí i dájú pé dísìkì tàbí fódà àjọpín náà so mọ́ ẹ̀rọ (nínú Docker, tún kọ́ńténà náà bẹ̀rẹ̀ lẹ́yìn ìyẹn), tàbí, tí èyí bá jẹ́ dísìkì tó tọ́, sọ bẹ́ẹ̀ ní Ìṣètò › Àwọn àkójọ",
+	"server.health.library-folder-is-another-drive": "Fódà Àkójọ {name} ṣófo tàbí kò jọ dísìkì tí a ń lò tẹ́lẹ̀, nítorí náà a kì í fi ohunkóhun síbẹ̀. Rí i dájú pé dísìkì tàbí fódà àjọpín náà so mọ́ ẹ̀rọ (nínú Docker, tún kọ́ńténà náà bẹ̀rẹ̀ lẹ́yìn ìyẹn). Tí èyí bá jẹ́ dísìkì tó tọ́, sọ bẹ́ẹ̀ ní Ìṣètò › Àwọn àkójọ",
 	"server.health.library-folder-is-not-a-folder": "Fódà Àkójọ {name} kì í ṣe fódà",
 	"server.health.library-folder-is-on-another-disk": "Fódà Àkójọ {name} wà lórí dísìkì tàbí mount tó yàtọ̀ sí ti àwọn ìgbàsílẹ̀, nítorí náà ìkówọlé ń ṣe ẹ̀dà, kì í ṣe hardlink (fáìlì kọ̀ọ̀kan máa ń gba ààyè rẹ̀ lẹ́ẹ̀mejì nígbà tí a bá ṣì ń pín in); láti ṣe hardlink, fi àwọn ìgbàsílẹ̀ àti fódà yìí sórí dísìkì kan àti mount kan",
 	"server.health.sources-find-downloads-but-no-downloader": "Àwọn orísun ń rí ìgbàsílẹ̀ {kind}, ṣùgbọ́n a kò ṣètò áàpù ìgbàsílẹ̀ {kind} kankan, nítorí náà a kò lè fi ìkankan ránṣẹ́",
@@ -3070,5 +3070,8 @@
 	"server.downloads.is-in-or-around-holyarrs-s": "{path} wà nínú dátà ti HolyArrs fúnra rẹ̀, tàbí dátà náà wà nínú rẹ̀",
 	"server.library.its-file-was-restored": "a ti mú fáìlì rẹ̀ bọ̀ sípò",
 	"server.library.its-file-was-restored-after-a": "a ti mú fáìlì rẹ̀ bọ̀ sípò lẹ́yìn tí òfin ìpalẹ̀mọ́ kan pa á rẹ́",
-	"server.health.the-proxy-s-type-host-or": "irú, orúkọ sáfà tàbí pọ́ọ̀tù proxy ti yí padà, nítorí náà tún tẹ ọ̀rọ̀ ìgbaniwọlé rẹ̀"
+	"server.health.the-proxy-s-type-host-or": "irú, orúkọ sáfà tàbí pọ́ọ̀tù proxy ti yí padà, nítorí náà tún tẹ ọ̀rọ̀ ìgbaniwọlé rẹ̀",
+	"server.migrate.left-behind-with-its-movie-which": "a kò kó o wá, bẹ́ẹ̀ náà ni fíìmù rẹ̀, tí kò sí lórí TMDB mọ́",
+	"server.migrate.left-behind": "a kò kó o wá: {why}",
+	"server.migrate.tmdb-has-no-movie-with-id": "TMDB kò ní fíìmù tó ní ID {old}"
 }

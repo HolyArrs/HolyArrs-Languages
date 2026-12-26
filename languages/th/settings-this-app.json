@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "ชื่อผู้ใช้",
 	"settings.thisApp.proxyPasswordLabel": "รหัสผ่าน",
 	"settings.thisApp.proxyPasswordKept": "เว้นว่างไว้เพื่อใช้รหัสผ่านที่บันทึกไว้",
+	"settings.thisApp.proxyPasswordAgain": "ใส่รหัสผ่านอีกครั้ง เพราะประเภท โฮสต์ หรือพอร์ตเปลี่ยนไป",
 	"settings.thisApp.proxyBypass": "ข้ามพร็อกซีสำหรับ",
 	"settings.thisApp.proxyBypassHint": "ชื่อ ที่อยู่ หรือช่วง คั่นด้วยจุลภาค *.example.com ครอบคลุมทุกชื่อที่อยู่ใต้มัน",
 	"settings.thisApp.proxyBypassLocal": "ข้ามพร็อกซีสำหรับที่อยู่ภายใน",

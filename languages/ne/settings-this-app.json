@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "प्रयोगकर्ता नाम",
 	"settings.thisApp.proxyPasswordLabel": "पासवर्ड",
 	"settings.thisApp.proxyPasswordKept": "सेभ गरिएको पासवर्ड राख्न खाली छोड्नुहोस्",
+	"settings.thisApp.proxyPasswordAgain": "पासवर्ड फेरि हाल्नुहोस्, किनभने प्रकार, होस्ट वा पोर्ट बदलियो",
 	"settings.thisApp.proxyBypass": "यसका लागि प्रोक्सी छोड्नुहोस्",
 	"settings.thisApp.proxyBypassHint": "नाम, ठेगाना वा दायरा, अल्पविरामले छुट्याएर। *.example.com ले त्यसमुनिका सबै नाम समेट्छ।",
 	"settings.thisApp.proxyBypassLocal": "स्थानीय ठेगानाका लागि प्रोक्सी छोड्नुहोस्",

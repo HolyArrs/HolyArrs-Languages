@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Erabiltzaile-izena",
 	"settings.thisApp.proxyPasswordLabel": "Pasahitza",
 	"settings.thisApp.proxyPasswordKept": "Utzi hutsik gordetako pasahitza mantentzeko",
+	"settings.thisApp.proxyPasswordAgain": "Idatzi berriro pasahitza, mota, ostalaria edo ataka aldatu delako",
 	"settings.thisApp.proxyBypass": "Saltatu proxya hauentzat",
 	"settings.thisApp.proxyBypassHint": "Izenak, helbideak edo barrutiak, komaz bereizita. *.example.com-ek haren azpiko izen guztiak hartzen ditu.",
 	"settings.thisApp.proxyBypassLocal": "Saltatu proxya helbide lokaletarako",
