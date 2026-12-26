@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "Setèlan",
+	"settings.layout.home": "Beranda",
+	"settings.layout.sections": "Bagéan setèlan",
+	"settings.layout.needsAttention": "Perlu digatèkaké",
+	"settings.layout.needsAttentionLower": "perlu digatèkaké",
+	"settings.layout.blocked": "Iki ora bisa sampéyan owahi",
+	"settings.layout.backToSettings": "Mbalik menyang Setèlan",
+	"settings.layout.setPasswordFirst": "Setèl tembung sandi dhisik",
+	"settings.layout.setPasswordDesc": "Kunci, tembung sandi, wong lan cadhangan butuh tembung sandi HolyArrs. Sampéyan durung duwé.",
+	"settings.layout.setPasswordLabel": "Setèl tembung sandi",
+	"settings.layout.signInAgainTitle": "Mlebu manèh dhisik",
+	"settings.layout.confirmPasswordLabel": "Konfirmasi tembung sandi sampéyan",
+	"settings.layout.confirmPasswordDesc": "Kunci, tembung sandi, wong lan cadhangan butuh tembung sandi sampéyan. Lumaku 10 menit.",
+	"settings.layout.backTo": "Mbalik menyang {name}"
+}

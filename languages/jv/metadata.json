@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "Sérial TV",
+	"metadata.details.movie": "Film",
+	"metadata.health.downTitle": "Metadata ora kasambung",
+	"metadata.health.down": "Panggolèkan lan gambar anyar mandheg dhisik nganti metadata bali. Pustaka sampéyan tetep mlaku.",
+	"metadata.health.back": "Metadata wis kasambung manèh",
+	"metadata.health.fakeIp": "Router utawa VPN sampéyan ngarahaké HolyArrs menyang alamat palsu (198.18.x.x). Biyasané iki saka Clash utawa Surge. Tambahna {host} menyang dhaptar direct-é. Yèn ora mbiyantu, setèlen HOLYARRS_ALLOW_FAKEIP=1 banjur wiwiti manèh HolyArrs."
+}

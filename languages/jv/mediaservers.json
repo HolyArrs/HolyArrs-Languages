@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Bukak ing {name}",
+	"mediaservers.owned.title": "Étung pustaka minangka wis diduwèni",
+	"mediaservers.owned.hint": "Saben film lan sérial ing pustaka sing diaktifaké ing kéné diétung wis diduwèni ing Jlajah, kaca judhul, panggolèkan lan Panjaluk, lan ora dijaluk manèh. HolyArrs ora mbutuhaké filé, dadi iki cocog kanggo debrid, .strm lan pustaka saka adoh.",
+	"mediaservers.owned.none": "Server iki ora duwé pustaka film utawa TV.",
+	"mediaservers.owned.notRead": "Durung diwaca",
+	"mediaservers.owned.saved": "Kasimpen",
+	"mediaservers.owned.savedReading": "Wis disimpen. Pustaka lagi diwaca saiki",
+	"mediaservers.owned.saveFailed": "Ora bisa nyimpen pilihan pustaka sing diétung wis diduwèni",
+	"mediaservers.read.title": "Pustaka sing diwaca HolyArrs",
+	"mediaservers.read.hint": "Riwayat tontonan, trèk standar lan labèl mung maca pustaka sing diaktifaké ing kéné, supaya gawéyané Plex tetep ènthèng.",
+	"mediaservers.read.saveFailed": "Ora bisa nyimpen pustaka sing kudu diwaca"
+}

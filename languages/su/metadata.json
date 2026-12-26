@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "Séri TV",
+	"metadata.details.movie": "Pilem",
+	"metadata.health.downTitle": "Métadata keur teu nyambung",
+	"metadata.health.down": "Panéangan jeung gambar anyar dijeda nepi ka nyambung deui. Pustaka anjeun tetep jalan.",
+	"metadata.health.back": "Métadata geus nyambung deui",
+	"metadata.health.fakeIp": "Router atawa VPN anjeun ngirim HolyArrs ka alamat palsu (198.18.x.x). Biasana ieu ti Clash atawa Surge. Tambahkeun {host} kana daptar direct-na. Mun teu mantuan, setél HOLYARRS_ALLOW_FAKEIP=1 tuluy mimitian deui HolyArrs."
+}

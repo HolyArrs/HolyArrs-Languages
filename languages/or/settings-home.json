@@ -1,0 +1,11 @@
+{
+	"settings.home.advanced": "ଉନ୍ନତ",
+	"settings.home.page": "{group} · ପୃଷ୍ଠା",
+	"settings.home.title": "ସେଟିଂସ",
+	"settings.home.search": "ସେଟିଂସରେ ଖୋଜନ୍ତୁ",
+	"settings.home.matching": "ମେଳ ଖାଉଥିବା ସେଟିଂସ",
+	"settings.home.noMatch": "କୌଣସି ସେଟିଂସ ମେଳ ଖାଉନାହିଁ",
+	"settings.home.noMatchText": "ଅନ୍ୟ ଶବ୍ଦ ଦେଇ ଚେଷ୍ଟା କରନ୍ତୁ, ଯେପରି ଫୋଲ୍ଡର, କୀ କିମ୍ବା ପାସୱାର୍ଡ।",
+	"settings.home.clear": "ସନ୍ଧାନ ଖାଲି କରନ୍ତୁ",
+	"settings.home.statusLogs": "ସ୍ଥିତି › ଲଗ (ସେଟିଂସ ବାହାରେ)"
+}

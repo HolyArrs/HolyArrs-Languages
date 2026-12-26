@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "Sambungkeun deui",
+	"setup.testNow": "Uji ayeuna",
+	"setup.movies": "Pilem",
+	"setup.tvShows": "Séri TV",
+	"setup.music": "Musik",
+	"setup.subtitles": "Subtitel",
+	"setup.fullPath": "Paké jalur folder nu lengkep, misalna {path}.",
+	"setup.folderUsed": "Folder ieu geus dipaké, atawa aya di jero folder nu geus dipaké.",
+	"setup.folderMissing": "Folder éta teu aya. Pariksa jalurna.",
+	"setup.addFolderOrOff": "Tambahkeun folder, atawa pencét “Liwatan heula”.",
+	"setup.notAnswering": "HolyArrs teu ngajawab. Coba deui engké.",
+	"setup.addUserPasswordHint": "Asupkeun ngaran pamaké jeung kecap sandi.",
+	"setup.folders": "Folder",
+	"setup.downloader": "Pangundeur",
+	"setup.source": "Indexer",
+	"setup.alertsNeedKeyOne": "Béwara: 1 perlu konci",
+	"setup.alertsNeedKey": "Béwara: {n} perlu konci",
+	"setup.folderNoAccess": "HolyArrs teu bisa muka folder ieu. Pariksa idinna.",
+	"setup.folderCantUse": "HolyArrs teu bisa maké folder ieu. Pariksa jalurna."
+}

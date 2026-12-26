@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Jellyseerr বা Ombi জাতীয় এপ সংযোগ কৰক। কোনে অনুৰোধ কৰিব পাৰে সেয়া আৰু অনুমোদনৰ ছেটিং ইয়াত আছে:",
+	"settings.requestApps.whoLink": "ব্যৱহাৰকাৰী আৰু এক্সেছ › অনুৰোধ",
+	"settings.requestApps.howTitle": "কেনেকৈ সংযোগ কৰিব",
+	"settings.requestApps.how": "অনুৰোধৰ এপটোত এই ছাৰ্ভাৰৰ ঠিকনা আৰু এটা API কীৰে HolyArrs এপক Sonarr বা Radarr ছাৰ্ভাৰ হিচাপে যোগ কৰক। তাৰ পাছত ইয়াৰ অনুৰোধবোৰ আন অনুৰোধৰ দৰেই HolyArrs এপলৈ আহে।",
+	"settings.requestApps.keyLink": "API কী পৃষ্ঠাত এটা কী লওক ›",
+	"settings.downloadApps.intro": "ডাউনল’ড আৰু ইনডেক্সাৰ এপবোৰ এবাৰেই ছেট আপ কৰা হয়, ডাউনল’ড অংশত।",
+	"settings.downloadApps.downloaders": "ডাউনল’ডাৰ",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd আৰু আন ডাউনল’ড এপ",
+	"settings.downloadApps.indexers": "ইনডেক্সাৰ",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett আৰু HolyArrs এপে সন্ধান কৰা ছাইটবোৰ"
+}
