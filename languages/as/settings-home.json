@@ -1,0 +1,11 @@
+{
+	"settings.home.advanced": "উচ্চখাপৰ",
+	"settings.home.page": "{group} · পৃষ্ঠা",
+	"settings.home.title": "ছেটিং",
+	"settings.home.search": "ছেটিঙত সন্ধান কৰক",
+	"settings.home.matching": "মিলা ছেটিং",
+	"settings.home.noMatch": "কোনো ছেটিং নিমিলিল",
+	"settings.home.noMatchText": "অন্য এটা শব্দ চেষ্টা কৰক, যেনে ফোল্ডাৰ, কী বা পাছৱৰ্ড।",
+	"settings.home.clear": "সন্ধান খালী কৰক",
+	"settings.home.statusLogs": "স্থিতি › লগসমূহ (ছেটিঙৰ বাহিৰত)"
+}

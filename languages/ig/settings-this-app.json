@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Aha onye ọrụ",
 	"settings.thisApp.proxyPasswordLabel": "Paswọọdụ",
 	"settings.thisApp.proxyPasswordKept": "Ka paswọọdụ echekwara nọgide, edela ihe ọ bụla",
+	"settings.thisApp.proxyPasswordAgain": "Tinye paswọọdụ ahụ ọzọ, n'ihi na ụdị, host ma ọ bụ pọọtụ gbanwere",
 	"settings.thisApp.proxyBypass": "Mafee proksi maka",
 	"settings.thisApp.proxyBypassHint": "Aha, adreesị ma ọ bụ nso adreesị, e ji rịkọma kewaa. *.example.com na-agụnye aha niile dị n'okpuru ya.",
 	"settings.thisApp.proxyBypassLocal": "Mafee proksi maka adreesị ụlọ",

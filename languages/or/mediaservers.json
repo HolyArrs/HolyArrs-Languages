@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "{name} ଆପରେ ଖୋଲନ୍ତୁ",
+	"mediaservers.owned.title": "ଲାଇବ୍ରେରୀକୁ ନିଜର ବୋଲି ଗଣନ୍ତୁ",
+	"mediaservers.owned.hint": "ଏଠାରେ ଚାଲୁ କରାଯାଇଥିବା ଲାଇବ୍ରେରୀର ପ୍ରତ୍ୟେକ ଫିଲ୍ମ ଓ ଶୋ ଏକ୍ସପ୍ଲୋର, ଟାଇଟଲ ପୃଷ୍ଠା, ସନ୍ଧାନ ଓ ଅନୁରୋଧରେ ଆପଣଙ୍କର ବୋଲି ଗଣାଯାଏ, ଏବଂ ପୁଣି ଅନୁରୋଧ କରାଯାଏ ନାହିଁ। HolyArrs ଆପକୁ ଫାଇଲ ଦରକାର ନାହିଁ, ତେଣୁ ଏହା debrid, .strm ଓ ଦୂର ଲାଇବ୍ରେରୀ ପାଇଁ ଉପଯୁକ୍ତ।",
+	"mediaservers.owned.none": "ଏହି ସର୍ଭରରେ କୌଣସି ଫିଲ୍ମ କିମ୍ବା ଟିଭି ଲାଇବ୍ରେରୀ ନାହିଁ।",
+	"mediaservers.owned.notRead": "ଏଯାଏଁ ପଢ଼ାଯାଇନାହିଁ",
+	"mediaservers.owned.saved": "ସେଭ ହୋଇଛି",
+	"mediaservers.owned.savedReading": "ସେଭ ହେଲା। ଏବେ ଲାଇବ୍ରେରୀ ପଢ଼ାଯାଉଛି",
+	"mediaservers.owned.saveFailed": "ନିଜର ବୋଲି ଗଣାଯିବାକୁ ଥିବା ଲାଇବ୍ରେରୀର ଚୟନ ସେଭ ହୋଇପାରିଲା ନାହିଁ",
+	"mediaservers.read.title": "HolyArrs ପଢ଼ୁଥିବା ଲାଇବ୍ରେରୀ",
+	"mediaservers.read.hint": "ଦେଖିବା ଇତିହାସ, ଡିଫଲ୍ଟ ଅଡିଓ ଓ ସବଟାଇଟଲ ଏବଂ ଲେବଲ ପାଇଁ କେବଳ ଏଠାରେ ଚାଲୁ ଥିବା ଲାଇବ୍ରେରୀ ପଢ଼ାଯାଏ, ଯେପରି Plex ଉପରେ ଚାପ କମ ରହିବ।",
+	"mediaservers.read.saveFailed": "ପଢ଼ିବାକୁ ଥିବା ଲାଇବ୍ରେରୀର ଚୟନ ସେଭ ହୋଇପାରିଲା ନାହିଁ"
+}

@@ -978,6 +978,7 @@
 	"server.migrate.the-album-id-is-invalid-so": "aqoonsiga albamka waa khaldan yahay, sidaas darteed doorashadiisa la socodka lama beddelin",
 	"server.migrate.the-answer-or-file-is-bigger": "jawaabta ama faylku wuu ka weyn yahay inta uu akhriyo qalabka soo gelintu",
 	"server.migrate.the-app-did-not-hand-out": "abku dejimihiisa ma bixin; bogagga qoraal-hoosaadyada lama akhrin",
+	"server.migrate.the-app-did-not-hand-out-2": "abku ma bixin xilliyada taxanayaashiisa; hubi codsiyada taxanayaasha ee yimid iyagoo “Dhammaaday” ah",
 	"server.migrate.the-app-does-not-answer": "abku ma jawaabayo",
 	"server.migrate.the-app-has-no-list-skipped": "abku ma laha liiska {name}; waa laga booday",
 	"server.migrate.the-app-refused-the-key-or": "abku wuu diiday furaha ama erayga sirta ah",
@@ -2949,6 +2950,7 @@
 	"server.migrate.stop-looking-for-deleted-tracks": "Jooji raadinta heesaha la tirtiray",
 	"server.mediafiles.is-left-to-the-other-copy": "{step} waxaa loo daayay nuqulka kale; nuqulkan 4K wuxuu sugayaa 2160p",
 	"server.downloads.the-release-was-turned-down-before": "soosaarka waa la iska diiday ka hor inta aan la dirin",
+	"server.downloads.the-import-of-this-download-was": "soo gelinta soo dejintan waa la dhex gooyay; marka hore kaarkeeda ka soo geli, ama halkaas ka dooro “Jooji raadinta” haddii ay taasi fashilanto, ka dibna saar",
 	"server.updates.an-update-is-being-installed-try": "nooc cusub ayaa la rakibayaa; isku day mar kale marka uu dhammaado",
 	"server.updates.only-the-owner-can-put-back": "milkiilaha oo keliya ayaa soo celin kara xogtii ka horreysay cusboonaysiinta",
 	"server.updates.the-backup-from-before-the-update": "nuqulka kaydka ah ee ka horreeyay cusboonaysiintu weli diyaar ma aha; dhowr daqiiqo ka dib isku day mar kale, ama eeg diiwaanka",
@@ -3044,6 +3046,8 @@
 	"server.health.holyarrs-cannot-write-to-the-library": "HolyArrs wax kuma qori karo galka Maktabadda {name}",
 	"server.health.it-does-not-answer-holyarrs-tries": "Ma jawaabayo; HolyArrs iskiis ayuu mar kale isku dayayaa. Faahfaahintu waxay ku jirtaa diiwaanka.",
 	"server.health.library-folder-cannot-be-reached-is": "Galka Maktabadda {name} lama gaari karo (diskiga ama galka la wadaago ma ku xiran yahay?)",
+	"server.importer.it-is-empty-or-holds-other": "galku wuu maran yahay ama faylal kale ayaa ku jira, sidaas darteed uma eka diskigii uu HolyArrs hore u isticmaali jiray",
+	"server.health.library-folder-is-another-drive": "Galka Maktabadda {name} wuu maran yahay ama uma eka diskigii hore loo isticmaali jiray, sidaas darteed waxba halkaas lama dhigo. Hubi in diskiga ama galka la wadaago uu ku xiran yahay (haddii aad Docker isticmaasho, intaas ka dib dib u bilow container-ka), ama, haddii kani yahay diskiga saxda ah, ka sheeg Dejimaha › Maktabadaha",
 	"server.health.library-folder-is-not-a-folder": "Galka Maktabadda {name} gal ma aha",
 	"server.health.library-folder-is-on-another-disk": "Galka Maktabadda {name} wuxuu ku yaallaa diski ama mount ka duwan kan soo dejinta, sidaas darteed faylasha la soo geliyo waa la koobi gareeyaa, hardlink-na lagama dhigo (fayl kasta laba jeer ayuu booskiisa qaataa inta la wadaagayo); si hardlink loo isticmaalo, soo dejinta iyo galkan dhig hal diski iyo hal mount",
 	"server.health.sources-find-downloads-but-no-downloader": "Iluhu waxay helaan soo dejin {kind} ah, laakiin soo-dejiye {kind} ah lama dejin, sidaas darteed midna lama diri karo",
@@ -3061,5 +3065,10 @@
 	"server.health.does-not-answer-2": "ma jawaabayo: {d}",
 	"server.health.turned-down-the-sign-in": "wuu diiday gelitaanka",
 	"server.health.turned-down-the-sign-in-2": "wuu diiday gelitaanka: {d}",
-	"server.library.moved-files-to-library-folder-still": "{moved} fayl ayaa loo wareejiyay galka Maktabadda {label}; galkii hore weli waxaa ku jira: {left}"
+	"server.library.moved-files-to-library-folder-still": "{moved} fayl ayaa loo wareejiyay galka Maktabadda {label}; galkii hore weli waxaa ku jira: {left}",
+	"server.library.kept-another-title-or-copy-has": "la sii hayay: cinwaan kale ama nuqul kale oo Maktabadda ku jira ayaa leh isla faylkan",
+	"server.downloads.is-in-or-around-holyarrs-s": "{path} wuxuu ku dhex jiraa xogta HolyArrs u gaarka ah, ama xogtaas ayaa ku dhex jirta",
+	"server.library.its-file-was-restored": "faylkiisa waa la soo celiyay",
+	"server.library.its-file-was-restored-after-a": "faylkiisa waa la soo celiyay ka dib markii xeer nadiifineed uu tirtiray",
+	"server.health.the-proxy-s-type-host-or": "caynta, host-ka ama port-ka proxy-ga ayaa isbeddelay, sidaas darteed mar kale geli eraygiisa sirta ah"
 }

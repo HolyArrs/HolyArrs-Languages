@@ -978,6 +978,7 @@
 	"server.migrate.the-album-id-is-invalid-so": "ID albọm a ezighị ezi, ya mere a gbanweghị nhọrọ nsochi ya",
 	"server.migrate.the-answer-or-file-is-bigger": "azịza ma ọ bụ faịlụ ahụ buru ibu karịa nke ngwa mwebata na-agụ",
 	"server.migrate.the-app-did-not-hand-out": "ngwa ahụ enyeghị ntọala ya; a gụghị saịtị sọbtaịtụl",
+	"server.migrate.the-app-did-not-hand-out-2": "ngwa ahụ enyeghị oge nke usoro TV ya; lelee arịrịọ usoro TV ndị batara dị ka “Emechara”",
 	"server.migrate.the-app-does-not-answer": "ngwa ahụ anaghị aza",
 	"server.migrate.the-app-has-no-list-skipped": "ngwa ahụ enweghị ndepụta {name}; a mafere ya",
 	"server.migrate.the-app-refused-the-key-or": "ngwa ahụ anabataghị igodo ma ọ bụ paswọọdụ ahụ",
@@ -2949,6 +2950,7 @@
 	"server.migrate.stop-looking-for-deleted-tracks": "Kwụsị ịchọ abụ ndị e hichapụrụ",
 	"server.mediafiles.is-left-to-the-other-copy": "a hapụụrụ oyiri nke ọzọ {step}; oyiri 4K a na-eche 2160p",
 	"server.downloads.the-release-was-turned-down-before": "e wezugara rilisi a tupu e ziga ya",
+	"server.downloads.the-import-of-this-download-was": "a kwụsịrị mwebata nke mbudata a n'etiti; buru ụzọ webata ya site na kaadị ya, ma ọ bụ họrọ “Kwụsị ịchọ ya” ebe ahụ ma ọ bụrụ na nke ahụ emezughị, wepụzie ya",
 	"server.updates.an-update-is-being-installed-try": "a na-awụnye mmelite ugbu a; nwaa ọzọ mgbe ọ gwụchara",
 	"server.updates.only-the-owner-can-put-back": "naanị onye nwe ya nwere ike iweghachi data dị tupu mmelite",
 	"server.updates.the-backup-from-before-the-update": "oyiri nchekwa e mere tupu mmelite adịbeghị njikere; nwaa ọzọ ka nkeji ole na ole gasịrị, ma ọ bụ lee ndekọ",
@@ -3044,6 +3046,8 @@
 	"server.health.holyarrs-cannot-write-to-the-library": "HolyArrs enweghị ike ide ihe na folda Ọba {name}",
 	"server.health.it-does-not-answer-holyarrs-tries": "Ọ naghị aza; HolyArrs ga-anwa ọzọ n'onwe ya. Nkọwa ya dị na ndekọ.",
 	"server.health.library-folder-cannot-be-reached-is": "E nweghị ike iru folda Ọba {name} (e jikọrọ diski ma ọ bụ folda netwọk?)",
+	"server.importer.it-is-empty-or-holds-other": "folda ahụ tọgbọrọ chakoo ma ọ bụ nwee faịlụ ndị ọzọ, ya mere o yighị diski HolyArrs ji mee ihe na mbụ",
+	"server.health.library-folder-is-another-drive": "Folda Ọba {name} tọgbọrọ chakoo ma ọ bụ na o yighị diski e ji mee ihe na mbụ, ya mere a naghị etinye ihe ọ bụla ebe ahụ. Nyochaa ma e jikọrọ diski ma ọ bụ folda netwọk ahụ (na Docker, malitegharịa kọntena ahụ mgbe e mesịrị), ma ọ bụ, ọ bụrụ na nke a bụ diski ziri ezi, kwuo ya na Ntọala › Ọba",
 	"server.health.library-folder-is-not-a-folder": "Folda Ọba {name} abụghị folda",
 	"server.health.library-folder-is-on-another-disk": "Folda Ọba {name} dị na diski ma ọ bụ mount dị iche na nke mbudata, ya mere a na-edetu ihe e webatara, a naghị eme ha hardlink (faịlụ ọ bụla na-ewe ohere ya okpukpu abụọ ka ọ na-ekesa); ka e nwee ike ime hardlink, tinye mbudata na folda a n'otu diski na otu mount",
 	"server.health.sources-find-downloads-but-no-downloader": "Indeksa na-ahụ mbudata {kind}, mana a hazibeghị ngwa mbudata {kind} ọ bụla, ya mere e nweghị ike iziga nke ọ bụla",
@@ -3061,5 +3065,10 @@
 	"server.health.does-not-answer-2": "anaghị aza: {d}",
 	"server.health.turned-down-the-sign-in": "anabataghị mbanye",
 	"server.health.turned-down-the-sign-in-2": "anabataghị mbanye: {d}",
-	"server.library.moved-files-to-library-folder-still": "E bugharịrị faịlụ {moved} gaa na folda Ọba {label}; ndị ka dị na folda ochie: {left}"
+	"server.library.moved-files-to-library-folder-still": "E bugharịrị faịlụ {moved} gaa na folda Ọba {label}; ndị ka dị na folda ochie: {left}",
+	"server.library.kept-another-title-or-copy-has": "e debere ya: taịtụl ọzọ ma ọ bụ oyiri ọzọ dị n'Ọba nwere otu faịlụ ahụ",
+	"server.downloads.is-in-or-around-holyarrs-s": "{path} dị n'ime data nke HolyArrs, ma ọ bụ data ahụ dị n'ime ya",
+	"server.library.its-file-was-restored": "e weghachiri faịlụ ya",
+	"server.library.its-file-was-restored-after-a": "e weghachiri faịlụ ya mgbe otu iwu nhicha hichapụsịrị ya",
+	"server.health.the-proxy-s-type-host-or": "ụdị, host ma ọ bụ pọọtụ nke proksi gbanwere, ya mere tinye paswọọdụ ya ọzọ"
 }

@@ -978,6 +978,7 @@
 	"server.migrate.the-album-id-is-invalid-so": "ID na kundin bai yi daidai ba, don haka ba a canza zaɓin bin sa ba",
 	"server.migrate.the-answer-or-file-is-bigger": "amsar ko fayil ɗin ya fi girman abin da kayan aikin shigo da bayanai ke karantawa",
 	"server.migrate.the-app-did-not-hand-out": "manhajar ba ta ba da saitunanta ba; ba a karanta shafukan subtitles ba",
+	"server.migrate.the-app-did-not-hand-out-2": "manhajar ba ta ba da zangunan shirye-shiryenta ba; ku duba buƙatun shirye-shirye da aka kawo a matsayin “An gama”",
 	"server.migrate.the-app-does-not-answer": "manhajar ba ta amsawa",
 	"server.migrate.the-app-has-no-list-skipped": "manhajar ba ta da jerin {name}; an tsallake",
 	"server.migrate.the-app-refused-the-key-or": "manhajar ta ƙi mabuɗin ko kalmar sirri",
@@ -2949,6 +2950,7 @@
 	"server.migrate.stop-looking-for-deleted-tracks": "Daina neman waƙoƙin da aka goge",
 	"server.mediafiles.is-left-to-the-other-copy": "an bar {step} ga ɗayan kwafin; wannan kwafin 4K na jiran 2160p",
 	"server.downloads.the-release-was-turned-down-before": "an yi watsi da release ɗin kafin a aika shi",
+	"server.downloads.the-import-of-this-download-was": "an katse shigo da fayilolin wannan saukewa; ku fara shigo da su daga katinta, ko ku zaɓi “Daina nema” a can idan hakan bai yi nasara ba, sannan ku cire ta",
 	"server.updates.an-update-is-being-installed-try": "ana girka sabuntawa; ku sake gwadawa idan an gama",
 	"server.updates.only-the-owner-can-put-back": "mai shi ne kawai zai iya mayar da bayanan da ke nan kafin sabuntawa",
 	"server.updates.the-backup-from-before-the-update": "kwafin ajiya na kafin sabuntawa bai shirya ba tukuna; ku sake gwadawa nan da mintuna kaɗan, ko ku duba rajista",
@@ -3044,6 +3046,8 @@
 	"server.health.holyarrs-cannot-write-to-the-library": "HolyArrs ba ta iya rubutu a babban fayil na Laburare {name}",
 	"server.health.it-does-not-answer-holyarrs-tries": "Ba ya amsawa; HolyArrs za ta sake gwadawa da kanta. Cikakken bayani na cikin rajista.",
 	"server.health.library-folder-cannot-be-reached-is": "Ba a iya isa ga babban fayil na Laburare {name} (ko an haɗa faifan ko babban fayil da aka raba?)",
+	"server.importer.it-is-empty-or-holds-other": "babu komai a babban fayil ɗin, ko kuma wasu fayiloli dabam ne a ciki, don haka bai yi kama da faifan da HolyArrs ta yi amfani da shi a baya ba",
+	"server.health.library-folder-is-another-drive": "Babu komai a babban fayil na Laburare {name}, ko kuma bai yi kama da faifan da aka yi amfani da shi a baya ba, don haka ba a saka komai a can. Ku tabbatar cewa an haɗa faifan ko babban fayil da aka raba (a Docker, ku sake kunna kwantenar bayan haka), ko kuma, idan wannan ne faifan da ya dace, ku faɗi haka a Saituna › Laburarori",
 	"server.health.library-folder-is-not-a-folder": "Babban fayil na Laburare {name} ba babban fayil ba ne",
 	"server.health.library-folder-is-on-another-disk": "Babban fayil na Laburare {name} na kan wani faifai ko mount dabam da na abubuwan saukewa, don haka ana kwafa fayiloli lokacin shigo da su, ba a yi musu hardlink ba (kowane fayil na cin fili sau biyu yayin da ake raba shi); don yin hardlink, ku sa abubuwan saukewa da wannan babban fayil a faifai ɗaya da mount ɗaya",
 	"server.health.sources-find-downloads-but-no-downloader": "Tushe na samun abubuwan saukewa na {kind}, amma ba a saita manhajar saukewa ta {kind} ba, don haka ba za a iya aika ko ɗaya ba",
@@ -3061,5 +3065,10 @@
 	"server.health.does-not-answer-2": "ba ta amsawa: {d}",
 	"server.health.turned-down-the-sign-in": "ta ƙi shigar",
 	"server.health.turned-down-the-sign-in-2": "ta ƙi shigar: {d}",
-	"server.library.moved-files-to-library-folder-still": "An matsar da fayiloli {moved} zuwa babban fayil na Laburare {label}; har yanzu a tsohon babban fayil: {left}"
+	"server.library.moved-files-to-library-folder-still": "An matsar da fayiloli {moved} zuwa babban fayil na Laburare {label}; har yanzu a tsohon babban fayil: {left}",
+	"server.library.kept-another-title-or-copy-has": "an bar shi: wani abu dabam ko wani kwafi a Laburare na amfani da wannan fayil ɗin",
+	"server.downloads.is-in-or-around-holyarrs-s": "{path} na cikin bayanan HolyArrs na kanta, ko kuma bayanan na cikinsa",
+	"server.library.its-file-was-restored": "an dawo da fayil ɗinsa",
+	"server.library.its-file-was-restored-after-a": "an dawo da fayil ɗinsa bayan wata ƙa'idar tsaftacewa ta goge shi",
+	"server.health.the-proxy-s-type-host-or": "iri, host ko port na proxy ya canza, don haka ku sake shigar da kalmar sirrinsa"
 }

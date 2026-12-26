@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "ئەپەکانی وەک Jellyseerr یان Ombi پەیوەست بکە. بۆ ئەوەی کێ دەتوانێت داوا بکات و بۆ پەسەندکردن، بڕۆ بۆ",
+	"settings.requestApps.whoLink": "کەسەکان و دەستگەیشتن › داواکارییەکان",
+	"settings.requestApps.howTitle": "چۆن یەکێک پەیوەست بکەیت",
+	"settings.requestApps.how": "لە ئەپی داواکارییەکەدا، HolyArrs وەک سێرڤەرێکی Sonarr یان Radarr زیاد بکە، بە ناونیشانی ئەم سێرڤەرە و کلیلێکی API. پاشان داواکارییەکانی وەک هەر داواکارییەکی تر دەگەنە HolyArrs.",
+	"settings.requestApps.keyLink": "وەرگرتنی کلیلێکی API لە کلیلەکانی API ›",
+	"settings.downloadApps.intro": "ئەپەکانی داگرتن و ئیندێکسەر تەنیا یەک جار، لە پەڕەی «داگرتنەکان»، ڕێک دەخرێن.",
+	"settings.downloadApps.downloaders": "ئەپەکانی داگرتن",
+	"settings.downloadApps.downloadersWhat": "qBittorrent، SABnzbd و ئەپەکانی تری داگرتن",
+	"settings.downloadApps.indexers": "ئیندێکسەرەکان",
+	"settings.downloadApps.indexersWhat": "Prowlarr، Jackett و ئەو ماڵپەڕانەی HolyArrs تێیاندا دەگەڕێت"
+}

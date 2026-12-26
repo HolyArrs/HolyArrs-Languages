@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "HolyArrs haltas.",
+	"settings.danger.couldnt": "Malsukcesis: {action}",
+	"settings.danger.title": "Restartigi kaj haltigi",
+	"settings.danger.ownerOnly": "Nur posedanto kaj administrantoj",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "Jes, {action}",
+	"settings.danger.cancel": "Nuligi",
+	"settings.danger.expires": "Eksvalidiĝas post 60 s",
+	"settings.danger.wholeApp": "La tuta aplikaĵo",
+	"settings.danger.intro": "Ĉi tiuj agoj haltigas HolyArrs. La restartiga regulo de Docker startigas ĝin denove post kelkaj sekundoj, krom se la regulo estas <code>no</code>. Tiam startigu la konteneron mem. Ĉiu ago unue demandas.",
+	"settings.danger.restart": "Restartigi HolyArrs",
+	"settings.danger.safe": "Restartigi en sekura reĝimo",
+	"settings.danger.shutdown": "Haltigi",
+	"settings.danger.safeNote": "Startas unufoje nur kun ensaluto, Agordoj kaj Biblioteko. Uzu tion, kiam iu funkcio malhelpas la starton de HolyArrs."
+}

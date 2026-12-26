@@ -1,0 +1,11 @@
+{
+	"settings.home.advanced": "Кеңейтилген",
+	"settings.home.page": "{group} · барак",
+	"settings.home.title": "Параметрлер",
+	"settings.home.search": "Параметрлерден издөө",
+	"settings.home.matching": "Табылган параметрлер",
+	"settings.home.noMatch": "Дал келген параметр жок",
+	"settings.home.noMatchText": "Башка сөз менен издеп көрүңүз, мисалы папка, ачкыч же сырсөз.",
+	"settings.home.clear": "Издөөнү тазалоо",
+	"settings.home.statusLogs": "Статус › Журнал (Параметрлерден тышкары)"
+}

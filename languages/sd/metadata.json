@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "ٽي وي شو",
+	"metadata.details.movie": "فلم",
+	"metadata.health.downTitle": "ميٽا ڊيٽا آف لائن",
+	"metadata.health.down": "جيستائين اهو واپس نه اچي، ڳولا ۽ نيون تصويرون وقفي تي آهن. توهان جي لائبريري پوءِ به ڪم ڪري ٿي.",
+	"metadata.health.back": "ميٽا ڊيٽا ٻيهر آن لائن",
+	"metadata.health.fakeIp": "توهان جو رائوٽر يا VPN HolyArrs کي هڪ جعلي پتي (198.18.x.x) ڏانهن موڪلي رهيو آهي. ائين گھڻو ڪري Clash يا Surge سبب ٿئي ٿو. {host} کي ان جي direct فهرست ۾ شامل ڪريو. جيڪڏهن ان سان ڪم نه ٿئي، ته HOLYARRS_ALLOW_FAKEIP=1 مقرر ڪريو ۽ HolyArrs کي ري اسٽارٽ ڪريو."
+}

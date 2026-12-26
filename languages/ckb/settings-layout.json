@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "ڕێکخستنەکان",
+	"settings.layout.home": "سەرەتا",
+	"settings.layout.sections": "بەشەکانی ڕێکخستنەکان",
+	"settings.layout.needsAttention": "پێویستی بە سەرنجە",
+	"settings.layout.needsAttentionLower": "پێویستی بە سەرنجە",
+	"settings.layout.blocked": "ناتوانیت ئەمە بگۆڕیت",
+	"settings.layout.backToSettings": "گەڕانەوە بۆ ڕێکخستنەکان",
+	"settings.layout.setPasswordFirst": "سەرەتا وشەی تێپەڕ دابنێ",
+	"settings.layout.setPasswordDesc": "کلیل، وشەی تێپەڕ، کەسەکان و باکئەپەکان پێویستیان بە وشەی تێپەڕی HolyArrs هەیە. تۆ هێشتا نیتە.",
+	"settings.layout.setPasswordLabel": "دانانی وشەی تێپەڕ",
+	"settings.layout.signInAgainTitle": "سەرەتا دووبارە بچۆ ژوورەوە",
+	"settings.layout.confirmPasswordLabel": "وشەی تێپەڕەکەت پشتڕاست بکەرەوە",
+	"settings.layout.confirmPasswordDesc": "کلیل، وشەی تێپەڕ، کەسەکان و باکئەپەکان پێویستیان بە وشەی تێپەڕەکەت هەیە. بۆ ماوەی 10 خولەک بەسە.",
+	"settings.layout.backTo": "گەڕانەوە بۆ {name}"
+}

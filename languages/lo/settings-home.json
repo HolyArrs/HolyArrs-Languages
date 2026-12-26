@@ -1,0 +1,11 @@
+{
+	"settings.home.advanced": "ຂັ້ນສູງ",
+	"settings.home.page": "{group} · ໜ້າ",
+	"settings.home.title": "ການຕັ້ງຄ່າ",
+	"settings.home.search": "ຊອກຫາໃນການຕັ້ງຄ່າ",
+	"settings.home.matching": "ການຕັ້ງຄ່າທີ່ກົງກັນ",
+	"settings.home.noMatch": "ບໍ່ມີການຕັ້ງຄ່າທີ່ກົງກັນ",
+	"settings.home.noMatchText": "ລອງໃຊ້ຄຳອື່ນ ເຊັ່ນ: ໂຟນເດີ, ກະແຈ ຫຼື ລະຫັດຜ່ານ.",
+	"settings.home.clear": "ລ້າງຊ່ອງຊອກຫາ",
+	"settings.home.statusLogs": "ສະຖານະ › ບັນທຶກລະບົບ (ຢູ່ນອກການຕັ້ງຄ່າ)"
+}

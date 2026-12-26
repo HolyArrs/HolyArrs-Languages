@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Sunan mai amfani",
 	"settings.thisApp.proxyPasswordLabel": "Kalmar sirri",
 	"settings.thisApp.proxyPasswordKept": "Ku bar wurin babu komai don ci gaba da amfani da kalmar sirrin da aka ajiye",
+	"settings.thisApp.proxyPasswordAgain": "Ku sake shigar da kalmar sirri, domin iri, host ko port ya canza",
 	"settings.thisApp.proxyBypass": "Kar a yi amfani da proxy don",
 	"settings.thisApp.proxyBypassHint": "Sunaye, adireshoshi ko jerin adireshoshi, a raba su da waƙafi. *.example.com ya haɗa da kowane suna a ƙarƙashinsa.",
 	"settings.thisApp.proxyBypassLocal": "Kar a yi amfani da proxy don adireshoshin gida",

@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Барномаҳоеро мисли Jellyseerr ё Ombi пайваст кунед. Кӣ дархост карда метавонад ва кӣ тасдиқ мекунад, инро танзим кунед дар",
+	"settings.requestApps.whoLink": "Корбарон ва дастрасӣ › Дархостҳо",
+	"settings.requestApps.howTitle": "Чӣ тавр пайваст кардан",
+	"settings.requestApps.how": "Дар барномаи дархостҳо сервери Sonarr ё Radarr илова кунед ва ба он нишонии ин сервер ва калиди API-ро нависед. Баъд дархостҳои он мисли дархостҳои дигар ба HolyArrs меоянд.",
+	"settings.requestApps.keyLink": "Калидро дар Калидҳои API гиред ›",
+	"settings.downloadApps.intro": "Барномаҳои боргирӣ ва индексаторҳо як бор дар «Боргириҳо» танзим мешаванд.",
+	"settings.downloadApps.downloaders": "Боргирандаҳо",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd ва барномаҳои дигари боргирӣ",
+	"settings.downloadApps.indexers": "Индексаторҳо",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett ва сомонаҳое, ки HolyArrs дар онҳо меҷӯяд"
+}

@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "Аз нав пайваст кардан",
+	"setup.testNow": "Ҳозир санҷидан",
+	"setup.movies": "Филмҳо",
+	"setup.tvShows": "Сериалҳо",
+	"setup.music": "Мусиқӣ",
+	"setup.subtitles": "Субтитрҳо",
+	"setup.fullPath": "Масири пурраи ҷузвдонро нависед, масалан {path}.",
+	"setup.folderUsed": "Ин ҷузвдон аллакай истифода мешавад ё дар дохили ҷузвдони истифодашаванда аст.",
+	"setup.folderMissing": "Чунин ҷузвдон нест. Масирро санҷед.",
+	"setup.addFolderOrOff": "Ҷузвдон илова кунед ё «Ҳоло нодида гузарондан»-ро пахш кунед.",
+	"setup.notAnswering": "HolyArrs ҷавоб намедиҳад. Каме баъдтар аз нав кӯшиш кунед.",
+	"setup.addUserPasswordHint": "Номи корбар ва ниҳонвожаро нависед.",
+	"setup.folders": "Ҷузвдонҳо",
+	"setup.downloader": "Боргиранда",
+	"setup.source": "Индексатор",
+	"setup.alertsNeedKeyOne": "Огоҳиҳо: ба 1 адад калид лозим",
+	"setup.alertsNeedKey": "Огоҳиҳо: ба {n} адад калид лозим",
+	"setup.folderNoAccess": "HolyArrs ин ҷузвдонро кушода наметавонад. Иҷозатҳои онро санҷед.",
+	"setup.folderCantUse": "HolyArrs ин ҷузвдонро истифода бурда наметавонад. Масирро санҷед."
+}

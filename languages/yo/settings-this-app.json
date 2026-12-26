@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Orúkọ olùlò",
 	"settings.thisApp.proxyPasswordLabel": "Ọ̀rọ̀ ìgbaniwọlé",
 	"settings.thisApp.proxyPasswordKept": "Fi í sílẹ̀ ní òfìfo láti tọ́jú ọ̀rọ̀ ìgbaniwọlé tó ti wà ní ìpamọ́",
+	"settings.thisApp.proxyPasswordAgain": "Tún tẹ ọ̀rọ̀ ìgbaniwọlé, nítorí irú, orúkọ sáfà tàbí pọ́ọ̀tù ti yí padà",
 	"settings.thisApp.proxyBypass": "Fo proxy fún",
 	"settings.thisApp.proxyBypassHint": "Orúkọ, àdírẹ́ẹ̀sì tàbí ọ̀wọ́ àdírẹ́ẹ̀sì, tí a fi kọ́mà pín. *.example.com kan gbogbo orúkọ tó wà lábẹ́ rẹ̀.",
 	"settings.thisApp.proxyBypassLocal": "Fo proxy fún àwọn àdírẹ́ẹ̀sì inú ilé",

@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "{name} ۾ کوليو",
+	"mediaservers.owned.title": "لائبريرين کي توهان وٽ موجود شمار ڪريو",
+	"mediaservers.owned.hint": "هتي آن ڪيل لائبريريءَ جي هر فلم ۽ شو “دريافت ڪريو”، ٽائيٽل جي صفحن، ڳولا ۽ درخواستن ۾ توهان وٽ موجود شمار ٿئي ٿو، ۽ ان جي ٻيهر درخواست نٿي ٿئي. HolyArrs کي فائيلن جي گھرج ناهي، تنهنڪري هي debrid، .strm ۽ پري وارين لائبريرين لاءِ مناسب آهي.",
+	"mediaservers.owned.none": "هن سرور تي فلمن يا ٽي وي جي ڪابه لائبريري ناهي.",
+	"mediaservers.owned.notRead": "اڃا پڙهيل ناهي",
+	"mediaservers.owned.saved": "محفوظ ٿي ويو",
+	"mediaservers.owned.savedReading": "محفوظ ٿي ويو. هاڻي لائبريريون پڙهيون پيون وڃن",
+	"mediaservers.owned.saveFailed": "موجود شمار ٿيندڙ لائبريريون محفوظ نه ٿي سگھيون",
+	"mediaservers.read.title": "لائبريريون جيڪي HolyArrs پڙهي ٿو",
+	"mediaservers.read.hint": "ڏسڻ جي هسٽري، ڊفالٽ ٽريڪ ۽ ليبل رڳو هتي آن ڪيل لائبريريون پڙهن ٿا، ته جيئن Plex تي بار گھٽ رهي.",
+	"mediaservers.read.saveFailed": "پڙهڻ لاءِ چونڊيل لائبريريون محفوظ نه ٿي سگھيون"
+}

@@ -1,0 +1,11 @@
+{
+	"settings.home.advanced": "Avanse",
+	"settings.home.page": "{group} · paj",
+	"settings.home.title": "Paramèt",
+	"settings.home.search": "Chèche nan paramèt yo",
+	"settings.home.matching": "Paramèt ki koresponn",
+	"settings.home.noMatch": "Pa gen paramèt ki koresponn",
+	"settings.home.noMatchText": "Eseye yon lòt mo, tankou dosye, kle oswa modpas.",
+	"settings.home.clear": "Vide rechèch la",
+	"settings.home.statusLogs": "Estati › Jounal (andeyò Paramèt)"
+}

@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Magaca isticmaalaha",
 	"settings.thisApp.proxyPasswordLabel": "Erayga sirta ah",
 	"settings.thisApp.proxyPasswordKept": "Maran uga tag si aad u sii haysato erayga sirta ah ee kaydsan",
+	"settings.thisApp.proxyPasswordAgain": "Mar kale geli erayga sirta ah, sababtoo ah caynta, host-ka ama port-ka ayaa isbeddelay",
 	"settings.thisApp.proxyBypass": "Proxy ha u marin",
 	"settings.thisApp.proxyBypassHint": "Magacyo, ciwaanno ama xadad ciwaanno, hakad ku kala saar. *.example.com wuxuu koobayaa magac kasta oo ka hooseeya.",
 	"settings.thisApp.proxyBypassLocal": "Ciwaannada gudaha proxy ha u marin",

@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "Prògram TBh",
+	"metadata.details.movie": "Film",
+	"metadata.health.downTitle": "Tha am meata-dàta far loidhne",
+	"metadata.health.down": "Bidh lorg is obair-ealain ùr na stad gus an till e. Obraichidh an Leabharlann agad fhathast.",
+	"metadata.health.back": "Tha am meata-dàta air loidhne a-rithist",
+	"metadata.health.fakeIp": "Tha an rùtair no an VPN agad a’ cur HolyArrs gu seòladh brèige (198.18.x.x). Thig seo o Clash no Surge mar as trice. Cuir {host} ris an liosta “direct” aige. Mura cuidich sin, suidhich HOLYARRS_ALLOW_FAKEIP=1 is ath-thòisich HolyArrs."
+}

@@ -1,0 +1,11 @@
+{
+	"settings.home.advanced": "پێشکەوتوو",
+	"settings.home.page": "{group} · پەڕە",
+	"settings.home.title": "ڕێکخستنەکان",
+	"settings.home.search": "گەڕان لە ڕێکخستنەکاندا",
+	"settings.home.matching": "ڕێکخستنە گونجاوەکان",
+	"settings.home.noMatch": "هیچ ڕێکخستنێکی گونجاو نییە",
+	"settings.home.noMatchText": "وشەیەکی تر تاقی بکەرەوە، وەک بوخچە، کلیل یان وشەی تێپەڕ.",
+	"settings.home.clear": "پاککردنەوەی گەڕانەکە",
+	"settings.home.statusLogs": "دۆخ › لۆگەکان (لە دەرەوەی ڕێکخستنەکان)"
+}

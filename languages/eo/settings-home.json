@@ -1,0 +1,11 @@
+{
+	"settings.home.advanced": "Altnivela",
+	"settings.home.page": "{group} · paĝo",
+	"settings.home.title": "Agordoj",
+	"settings.home.search": "Serĉi en la agordoj",
+	"settings.home.matching": "Kongruaj agordoj",
+	"settings.home.noMatch": "Neniuj kongruaj agordoj",
+	"settings.home.noMatchText": "Provu alian vorton, ekzemple dosierujo, ŝlosilo aŭ pasvorto.",
+	"settings.home.clear": "Malplenigi la serĉon",
+	"settings.home.statusLogs": "Stato › Protokoloj (ekster Agordoj)"
+}

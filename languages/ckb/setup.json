@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "پەیوەستکردنەوە",
+	"setup.testNow": "تاقیکردنەوە هەر ئێستا",
+	"setup.movies": "فیلمەکان",
+	"setup.tvShows": "زنجیرەکان",
+	"setup.music": "مۆسیقا",
+	"setup.subtitles": "ژێرنووس",
+	"setup.fullPath": "ڕێڕەوی تەواوی بوخچەکە بەکار بهێنە، وەک {path}.",
+	"setup.folderUsed": "ئەم بوخچەیە پێشتر بەکار هێنراوە، یان لە ناو بوخچەیەکدایە کە بەکار هێنراوە.",
+	"setup.folderMissing": "ئەو بوخچەیە بوونی نییە. ڕێڕەوەکە بپشکنە.",
+	"setup.addFolderOrOff": "بوخچەیەک زیاد بکە، یان کرتە لە «تێپەڕاندن بۆ ئێستا» بکە.",
+	"setup.notAnswering": "HolyArrs وەڵام ناداتەوە. دوای کەمێک دووبارە هەوڵ بدەرەوە.",
+	"setup.addUserPasswordHint": "ناوی بەکارهێنەر و وشەی تێپەڕ زیاد بکە.",
+	"setup.folders": "بوخچەکان",
+	"setup.downloader": "ئەپی داگرتن",
+	"setup.source": "ئیندێکسەر",
+	"setup.alertsNeedKeyOne": "ئاگادارییەکان: 1 پێویستی بە کلیلە",
+	"setup.alertsNeedKey": "ئاگادارییەکان: {n} پێویستیان بە کلیلە",
+	"setup.folderNoAccess": "HolyArrs ناتوانێت ئەم بوخچەیە بکاتەوە. ڕێگەپێدانەکانی بپشکنە.",
+	"setup.folderCantUse": "HolyArrs ناتوانێت ئەم بوخچەیە بەکار بهێنێت. ڕێڕەوەکە بپشکنە."
+}

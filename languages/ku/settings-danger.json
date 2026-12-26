@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "HolyArrs radiweste.",
+	"settings.danger.couldnt": "Têk çû: {action}",
+	"settings.danger.title": "Ji nû ve vekirin û girtin",
+	"settings.danger.ownerOnly": "Tenê xwedî û rêvebir",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "Erê, {action}",
+	"settings.danger.cancel": "Betal bike",
+	"settings.danger.expires": "Di 60 çirkeyan de diqede",
+	"settings.danger.wholeApp": "Tevahiya sepanê",
+	"settings.danger.intro": "Ev kiryar HolyArrs radiwestînin. Qaydeya Docker a ji nû ve vekirinê wê di çend çirkeyan de dîsa vedike, ji bilî dema ku ew qayde <code>no</code> be; wê demê konteynerê bi xwe veke. Her yek pêşî dipirse.",
+	"settings.danger.restart": "HolyArrs ji nû ve veke",
+	"settings.danger.safe": "Di moda ewle de ji nû ve veke",
+	"settings.danger.shutdown": "Bi temamî bigire",
+	"settings.danger.safeNote": "Carekê tenê bi têketin, Mîheng û Pirtûkxaneyê vedibe. Wê dema ku taybetmendiyek nahêle HolyArrs vebe bi kar bîne."
+}

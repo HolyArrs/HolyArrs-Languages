@@ -978,6 +978,7 @@
 	"server.migrate.the-album-id-is-invalid-so": "i-ID ye-albhamu ayisebenzi, ngoko ukhetho lwayo lokubekwa iliso alutshintshwanga",
 	"server.migrate.the-answer-or-file-is-bigger": "impendulo okanye ifayile inkulu kunoko isixhobo sokungenisa sikufundayo",
 	"server.migrate.the-app-did-not-hand-out": "i-app ayizikhuphanga iisethingi zayo; iisayithi zemibhalo engezantsi azifundwanga",
+	"server.migrate.the-app-did-not-hand-out-2": "i-app ayizikhuphanga iisizini zeenkqubo zayo; hlola ukuba zeziphi izicelo zeenkqubo ezifike ziphawulwe “Kugqityiwe”",
 	"server.migrate.the-app-does-not-answer": "i-app ayiphenduli",
 	"server.migrate.the-app-has-no-list-skipped": "i-app ayinalo uluhlu {name}; lutsityiwe",
 	"server.migrate.the-app-refused-the-key-or": "i-app isalile isitshixo okanye iphaswedi",
@@ -2949,6 +2950,7 @@
 	"server.migrate.stop-looking-for-deleted-tracks": "Yeka ukukhangela iithrekhi ezicinyiweyo",
 	"server.mediafiles.is-left-to-the-other-copy": "{step} ishiyelwe enye ikopi; le kopi ye-4K ilinde i-2160p",
 	"server.downloads.the-release-was-turned-down-before": "i-release ikhatyiwe phambi kokuba ithunyelwe",
+	"server.downloads.the-import-of-this-download-was": "ukungeniswa kwale dawunlowudi kuphazamisekile; qala uyingenise kwikhadi layo, okanye ukhethe “Yeka ukukhangela” apho ukuba oko akuphumeleli, uze uyisuse",
 	"server.updates.an-update-is-being-installed-try": "kusafakelwa uhlaziyo; zama kwakhona xa kugqityiwe",
 	"server.updates.only-the-owner-can-put-back": "ngumnini kuphela onokubuyisela idatha yangaphambi kohlaziyo",
 	"server.updates.the-backup-from-before-the-update": "i-backup yangaphambi kohlaziyo ayikalungi; zama kwakhona emva kwemizuzu embalwa, okanye ujonge ilogi",
@@ -3044,6 +3046,8 @@
 	"server.health.holyarrs-cannot-write-to-the-library": "I-HolyArrs ayikwazi ukubhala kwifolda yeLayibrari {name}",
 	"server.health.it-does-not-answer-holyarrs-tries": "Ayiphenduli; i-HolyArrs izama kwakhona ngokwayo. Ilogi ineenkcukacha.",
 	"server.health.library-folder-cannot-be-reached-is": "Ifolda yeLayibrari {name} ayifikeleleki (ingaba idiski okanye ifolda ekwabelwana ngayo iqhagamshelwe?)",
+	"server.importer.it-is-empty-or-holds-other": "ifolda ayinanto okanye ineefayile ezizezinye, ngoko ayikhangeleki njengedrayivu i-HolyArrs ebiyisebenzisa ngaphambili",
+	"server.health.library-folder-is-another-drive": "Ifolda yeLayibrari {name} ayinanto okanye ayikhangeleki njengedrayivu ebisetyenziswa ngaphambili, ngoko akukho nto ifakwa apho. Hlola ukuba idrayivu okanye ifolda ekwabelwana ngayo iqhagamshelwe (kwi-Docker, qalisa ikhonteyina ngokutsha emva koko), okanye, ukuba le yidrayivu elungileyo, yitsho oko apha: Iisethingi › IiLayibrari",
 	"server.health.library-folder-is-not-a-folder": "{name}, ebekwe njengefolda yeLayibrari, ayiyofolda",
 	"server.health.library-folder-is-on-another-disk": "Ifolda yeLayibrari {name} ikwidiski okanye kwi-mount eyahlukileyo kuleyo yeedawunlowudi, ngoko iifayile ezingeniswayo ziyakotshwa, azenziwa i-hardlink (ifayile nganye ithatha indawo kabini ngelixa isabelana); ukuze kwenziwe i-hardlink, beka iidawunlowudi nale folda kwidiski enye nakwi-mount enye",
 	"server.health.sources-find-downloads-but-no-downloader": "Imithombo ifumana iidawunlowudi ze-{kind}, kodwa akukho sidawunlowudi se-{kind} sisetiweyo, ngoko akukho nanye enokuthunyelwa",
@@ -3061,5 +3065,10 @@
 	"server.health.does-not-answer-2": "asiphenduli: {d}",
 	"server.health.turned-down-the-sign-in": "sikwalile ukungena",
 	"server.health.turned-down-the-sign-in-2": "sikwalile ukungena: {d}",
-	"server.library.moved-files-to-library-folder-still": "Iifayile ezishenxiselwe kwifolda yeLayibrari {label}: {moved}; ezisekwifolda endala: {left}"
+	"server.library.moved-files-to-library-folder-still": "Iifayile ezishenxiselwe kwifolda yeLayibrari {label}: {moved}; ezisekwifolda endala: {left}",
+	"server.library.kept-another-title-or-copy-has": "ayicinywanga: esinye isihloko okanye enye ikopi kwiLayibrari inefayile efanayo",
+	"server.downloads.is-in-or-around-holyarrs-s": "{path} ingaphakathi kwedatha yayo i-HolyArrs, okanye iqulathe loo datha",
+	"server.library.its-file-was-restored": "ifayile yayo ibuyiselwe",
+	"server.library.its-file-was-restored-after-a": "ifayile yayo ibuyiselwe emva kokuba umgaqo wokucoca uyicimile",
+	"server.health.the-proxy-s-type-host-or": "uhlobo, i-host okanye iphothi yeproksi itshintshile, ngoko faka iphaswedi yayo kwakhona"
 }

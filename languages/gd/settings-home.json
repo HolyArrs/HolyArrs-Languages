@@ -1,0 +1,11 @@
+{
+	"settings.home.advanced": "Adhartach",
+	"settings.home.page": "{group} · duilleag",
+	"settings.home.title": "Roghainnean",
+	"settings.home.search": "Lorg sna roghainnean",
+	"settings.home.matching": "Roghainnean a fhreagras",
+	"settings.home.noMatch": "Cha deach roghainn a lorg",
+	"settings.home.noMatchText": "Feuch facal eile, mar phasgan, iuchair no facal-faire.",
+	"settings.home.clear": "Falamhaich an lorg",
+	"settings.home.statusLogs": "Staid › Logaichean (taobh a-muigh nan roghainnean)"
+}

@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "Ath-cheangail",
+	"setup.testNow": "Cuir fo dheuchainn an-dràsta",
+	"setup.movies": "Filmichean",
+	"setup.tvShows": "Prògraman TBh",
+	"setup.music": "Ceòl",
+	"setup.subtitles": "Fo-thiotalan",
+	"setup.fullPath": "Cleachd slighe shlàn a’ phasgain, mar {path}.",
+	"setup.folderUsed": "Tha am pasgan seo ga chleachdadh mu thràth, no tha e am broinn fear a tha.",
+	"setup.folderMissing": "Chan eil am pasgan sin ann. Thoir sùil air an t-slighe.",
+	"setup.addFolderOrOff": "Cuir pasgan ris, no brùth “Leum thairis an-dràsta”.",
+	"setup.notAnswering": "Chan eil HolyArrs a’ freagairt. Feuch ris a-rithist ann am mionaid.",
+	"setup.addUserPasswordHint": "Cuir a-steach an t-ainm-cleachdaiche is am facal-faire.",
+	"setup.folders": "Pasganan",
+	"setup.downloader": "Aplacaid luchdaidh",
+	"setup.source": "Inneacsair",
+	"setup.alertsNeedKeyOne": "Brathan: 1 gun iuchair",
+	"setup.alertsNeedKey": "Brathan: {n} gun iuchair",
+	"setup.folderNoAccess": "Chan urrainn do HolyArrs am pasgan seo fhosgladh. Thoir sùil air na ceadan aige.",
+	"setup.folderCantUse": "Chan urrainn do HolyArrs am pasgan seo a chleachdadh. Thoir sùil air an t-slighe."
+}

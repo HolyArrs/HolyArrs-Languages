@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "Rekonekti",
+	"setup.testNow": "Testi nun",
+	"setup.movies": "Filmoj",
+	"setup.tvShows": "Serioj",
+	"setup.music": "Muziko",
+	"setup.subtitles": "Subtekstoj",
+	"setup.fullPath": "Uzu la plenan vojon de la dosierujo, ekzemple {path}.",
+	"setup.folderUsed": "Ĉi tiu dosierujo jam estas uzata, aŭ ĝi estas en alia, kiu jam estas uzata.",
+	"setup.folderMissing": "Tiu dosierujo ne ekzistas. Kontrolu la vojon.",
+	"setup.addFolderOrOff": "Aldonu dosierujon, aŭ premu “Preterpasi nun”.",
+	"setup.notAnswering": "HolyArrs ne respondas. Reprovu post momento.",
+	"setup.addUserPasswordHint": "Aldonu la uzantnomon kaj la pasvorton.",
+	"setup.folders": "Dosierujoj",
+	"setup.downloader": "Elŝutilo",
+	"setup.source": "Indeksilo",
+	"setup.alertsNeedKeyOne": "Atentigoj: 1 bezonas ŝlosilon",
+	"setup.alertsNeedKey": "Atentigoj: {n} bezonas ŝlosilon",
+	"setup.folderNoAccess": "HolyArrs ne povas malfermi ĉi tiun dosierujon. Kontrolu ĝiajn permesojn.",
+	"setup.folderCantUse": "HolyArrs ne povas uzi ĉi tiun dosierujon. Kontrolu la vojon."
+}

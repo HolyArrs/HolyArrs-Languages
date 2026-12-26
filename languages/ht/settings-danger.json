@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "HolyArrs ap etenn.",
+	"settings.danger.couldnt": "Sa echwe: {action}",
+	"settings.danger.title": "Redemare ak etenn",
+	"settings.danger.ownerOnly": "Pwopriyetè ak administratè sèlman",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "Wi, {action}",
+	"settings.danger.cancel": "Anile",
+	"settings.danger.expires": "Ekspire nan 60 s",
+	"settings.danger.wholeApp": "Tout aplikasyon an",
+	"settings.danger.intro": "Aksyon sa yo sispann HolyArrs. Règ redemaraj Docker la fè li demare ankò nan kèk segonn, sof si règ la se <code>no</code>; lè sa a, demare kontenè a ou menm. Chak aksyon mande konfimasyon anvan.",
+	"settings.danger.restart": "Redemare HolyArrs",
+	"settings.danger.safe": "Redemare nan mòd sekirite",
+	"settings.danger.shutdown": "Etenn",
+	"settings.danger.safeNote": "Li demare yon fwa ak koneksyon, Paramèt ak Bibliyotèk la sèlman. Sèvi ak li lè yon fonksyon anpeche HolyArrs demare."
+}

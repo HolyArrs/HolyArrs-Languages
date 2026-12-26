@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "Параметрлер",
+	"settings.layout.home": "Башкы бет",
+	"settings.layout.sections": "Параметрлердин бөлүмдөрү",
+	"settings.layout.needsAttention": "Көңүл буруу керек",
+	"settings.layout.needsAttentionLower": "көңүл буруу керек",
+	"settings.layout.blocked": "Муну өзгөртө албайсыз",
+	"settings.layout.backToSettings": "Параметрлерге кайтуу",
+	"settings.layout.setPasswordFirst": "Адегенде сырсөз коюңуз",
+	"settings.layout.setPasswordDesc": "Ачкычтар, сырсөздөр, адамдар жана камдык көчүрмөлөр үчүн HolyArrs сырсөзү керек. Сизде ал азырынча жок.",
+	"settings.layout.setPasswordLabel": "Сырсөз коюу",
+	"settings.layout.signInAgainTitle": "Адегенде кайра кириңиз",
+	"settings.layout.confirmPasswordLabel": "Сырсөзүңүздү ырастаңыз",
+	"settings.layout.confirmPasswordDesc": "Ачкычтар, сырсөздөр, адамдар жана камдык көчүрмөлөр үчүн сырсөзүңүз керек. Ырастоо 10 мүнөт күчүндө болот.",
+	"settings.layout.backTo": "Артка: {name}"
+}

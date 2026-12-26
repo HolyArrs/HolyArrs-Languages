@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "Eo am-pijanonana ny HolyArrs.",
+	"settings.danger.couldnt": "Tsy nahomby: {action}",
+	"settings.danger.title": "Atombohy indray na vonoy",
+	"settings.danger.ownerOnly": "Ny tompony sy ny mpitantana ihany",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "Eny, {action}",
+	"settings.danger.cancel": "Foano",
+	"settings.danger.expires": "Ho tapitra afaka 60 s",
+	"settings.danger.wholeApp": "Ny rindranasa manontolo",
+	"settings.danger.intro": "Mampijanona ny HolyArrs ireto. Averin'ny Docker atomboka ao anatin'ny segondra vitsivitsy izy araka ny fitsipiny momba ny fanombohana indray, raha tsy hoe <code>no</code> ilay fitsipika; amin'izay dia ianao no manomboka ny kaontenera. Samy manontany anao aloha izy ireo.",
+	"settings.danger.restart": "Atombohy indray ny HolyArrs",
+	"settings.danger.safe": "Atombohy indray amin'ny fomba azo antoka",
+	"settings.danger.shutdown": "Vonoy",
+	"settings.danger.safeNote": "Manomboka indray mandeha miaraka amin'ny fidirana, ny Fikirana ary ny Tahiry ihany. Ampiasao rehefa misy fiasa manakana ny HolyArrs tsy hanomboka."
+}
