@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "TV show",
+	"metadata.details.movie": "Pelikula",
+	"metadata.health.downTitle": "Offline ang metadata",
+	"metadata.health.down": "Mohunong una ang pagpangita ug mga bag-ong hulagway hangtod nga mobalik kini. Mogana gihapon ang imong Library.",
+	"metadata.health.back": "Online na pag-usab ang metadata",
+	"metadata.health.fakeIp": "Gipadala sa imong router o VPN ang HolyArrs sa peke nga address (198.18.x.x). Kasagaran gikan kini sa Clash o Surge. Idugang ang {host} sa direct list niini. Kon dili kana makatabang, i-set ang HOLYARRS_ALLOW_FAKEIP=1 ug i-restart ang HolyArrs."
+}
