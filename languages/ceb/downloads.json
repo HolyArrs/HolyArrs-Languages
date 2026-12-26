@@ -748,7 +748,7 @@
 	"downloads.list.free": "{size} ang bakante",
 	"downloads.list.gripTitle": "I-drag aron usbon ang gidak-on, i-double-click aron mohaom",
 	"downloads.list.headTitle": "I-click aron i-sort · i-drag aron ibalhin · i-right-click para sa mga column",
-	"downloads.list.left": "{time} ang nahibilin",
+	"downloads.list.left": "{time} nahibilin",
 	"downloads.list.limitChange": "Limit sa speed: {speed}. Usba kini",
 	"downloads.list.limitSr": "Limit sa speed",
 	"downloads.list.notFromHere": "Dili gikan dinhi",
