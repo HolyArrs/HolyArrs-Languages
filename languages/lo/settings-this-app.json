@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "ຊື່ຜູ້ໃຊ້",
 	"settings.thisApp.proxyPasswordLabel": "ລະຫັດຜ່ານ",
 	"settings.thisApp.proxyPasswordKept": "ປະຫວ່າງໄວ້ເພື່ອໃຊ້ລະຫັດຜ່ານທີ່ບັນທຶກໄວ້ຕໍ່ໄປ",
+	"settings.thisApp.proxyPasswordAgain": "ໃສ່ລະຫັດຜ່ານອີກຄັ້ງ, ເພາະປະເພດ, ໂຮສ ຫຼື ພອດປ່ຽນໄປ",
 	"settings.thisApp.proxyBypass": "ບໍ່ໃຊ້ພຣັອກຊີສຳລັບ",
 	"settings.thisApp.proxyBypassHint": "ຊື່ ທີ່ຢູ່ ຫຼື ຊ່ວງທີ່ຢູ່ ຄັ່ນດ້ວຍ “,”. *.example.com ລວມທຸກຊື່ທີ່ຢູ່ກ້ອງ example.com.",
 	"settings.thisApp.proxyBypassLocal": "ບໍ່ໃຊ້ພຣັອກຊີສຳລັບທີ່ຢູ່ພາຍໃນ",

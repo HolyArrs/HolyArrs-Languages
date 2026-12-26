@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Používateľské meno",
 	"settings.thisApp.proxyPasswordLabel": "Heslo",
 	"settings.thisApp.proxyPasswordKept": "Nechajte prázdne, aby zostalo uložené heslo",
+	"settings.thisApp.proxyPasswordAgain": "Zadajte heslo znova, pretože sa zmenil typ, hostiteľ alebo port",
 	"settings.thisApp.proxyBypass": "Obísť proxy pre",
 	"settings.thisApp.proxyBypassHint": "Názvy, adresy alebo rozsahy oddelené čiarkami. *.example.com pokrýva všetky názvy pod ním.",
 	"settings.thisApp.proxyBypassLocal": "Obísť proxy pre miestne adresy",

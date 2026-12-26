@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "שם משתמש",
 	"settings.thisApp.proxyPasswordLabel": "סיסמה",
 	"settings.thisApp.proxyPasswordKept": "השאירו ריק כדי לשמור את הסיסמה השמורה",
+	"settings.thisApp.proxyPasswordAgain": "הזינו שוב את הסיסמה, כי הסוג, המארח או הפורט השתנו",
 	"settings.thisApp.proxyBypass": "לדלג על הפרוקסי עבור",
 	"settings.thisApp.proxyBypassHint": "שמות, כתובות או טווחים, מופרדים בפסיקים. ‎*.example.com מכסה כל שם מתחתיו.",
 	"settings.thisApp.proxyBypassLocal": "לדלג על הפרוקסי לכתובות מקומיות",

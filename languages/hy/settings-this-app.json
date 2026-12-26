@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Օգտանուն",
 	"settings.thisApp.proxyPasswordLabel": "Գաղտնաբառ",
 	"settings.thisApp.proxyPasswordKept": "Թողեք դատարկ՝ պահված գաղտնաբառը պահելու համար",
+	"settings.thisApp.proxyPasswordAgain": "Կրկին մուտքագրեք գաղտնաբառը, քանի որ տեսակը, հոսթը կամ պորտը փոխվել է",
 	"settings.thisApp.proxyBypass": "Շրջանցել պրոքսին՝",
 	"settings.thisApp.proxyBypassHint": "Անուններ, հասցեներ կամ տիրույթներ՝ ստորակետերով։ *.example.com-ը ներառում է դրա տակ գտնվող բոլոր անունները։",
 	"settings.thisApp.proxyBypassLocal": "Շրջանցել պրոքսին տեղական հասցեների համար",

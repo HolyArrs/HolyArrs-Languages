@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "ಬಳಕೆದಾರ ಹೆಸರು",
 	"settings.thisApp.proxyPasswordLabel": "ಪಾಸ್‌ವರ್ಡ್",
 	"settings.thisApp.proxyPasswordKept": "ಉಳಿಸಿದ ಪಾಸ್‌ವರ್ಡ್ ಇಡಲು ಖಾಲಿ ಬಿಡಿ",
+	"settings.thisApp.proxyPasswordAgain": "ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ಮತ್ತೆ ನಮೂದಿಸಿ, ಏಕೆಂದರೆ ವಿಧ, ಹೋಸ್ಟ್ ಅಥವಾ ಪೋರ್ಟ್ ಬದಲಾಗಿದೆ",
 	"settings.thisApp.proxyBypass": "ಇವುಗಳಿಗೆ ಪ್ರಾಕ್ಸಿ ಬಿಡಿ",
 	"settings.thisApp.proxyBypassHint": "ಹೆಸರುಗಳು, ವಿಳಾಸಗಳು ಅಥವಾ ಶ್ರೇಣಿಗಳು, ಅಲ್ಪವಿರಾಮದಿಂದ ಬೇರ್ಪಡಿಸಿ. *.example.com ಅದರಡಿಯ ಎಲ್ಲಾ ಹೆಸರುಗಳನ್ನು ಒಳಗೊಳ್ಳುತ್ತದೆ.",
 	"settings.thisApp.proxyBypassLocal": "ಸ್ಥಳೀಯ ವಿಳಾಸಗಳಿಗೆ ಪ್ರಾಕ್ಸಿ ಬಿಡಿ",

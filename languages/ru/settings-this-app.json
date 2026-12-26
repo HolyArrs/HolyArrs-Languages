@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Имя пользователя",
 	"settings.thisApp.proxyPasswordLabel": "Пароль",
 	"settings.thisApp.proxyPasswordKept": "Оставьте пустым, чтобы сохранить прежний пароль",
+	"settings.thisApp.proxyPasswordAgain": "Введите пароль ещё раз, потому что изменился тип, хост или порт",
 	"settings.thisApp.proxyBypass": "Не использовать прокси для",
 	"settings.thisApp.proxyBypassHint": "Имена, адреса или диапазоны через запятую. *.example.com охватывает все имена под ним.",
 	"settings.thisApp.proxyBypassLocal": "Не использовать прокси для локальных адресов",

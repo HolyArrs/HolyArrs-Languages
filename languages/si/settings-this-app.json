@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "පරිශීලක නාමය",
 	"settings.thisApp.proxyPasswordLabel": "මුරපදය",
 	"settings.thisApp.proxyPasswordKept": "සුරැකි මුරපදය තබා ගැනීමට හිස්ව තබන්න",
+	"settings.thisApp.proxyPasswordAgain": "වර්ගය, සත්කාරකය හෝ පෝට් වෙනස් වූ නිසා මුරපදය නැවත ඇතුළත් කරන්න",
 	"settings.thisApp.proxyBypass": "proxy මඟ හරින්නේ",
 	"settings.thisApp.proxyBypassHint": "නම්, ලිපින හෝ පරාස, කොමා වලින් වෙන් කර. *.example.com එය යටතේ ඇති සෑම නමක්ම ආවරණය කරයි.",
 	"settings.thisApp.proxyBypassLocal": "දේශීය ලිපින සඳහා proxy මඟ හරින්න",

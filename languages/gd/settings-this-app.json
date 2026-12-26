@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Ainm-cleachdaiche",
 	"settings.thisApp.proxyPasswordLabel": "Facal-faire",
 	"settings.thisApp.proxyPasswordKept": "Fàg falamh e gus am facal-faire a chaidh a shàbhaladh a chumail",
+	"settings.thisApp.proxyPasswordAgain": "Cuir a-steach am facal-faire a-rithist, on a dh’atharraich an seòrsa, an t-òstair no am port",
 	"settings.thisApp.proxyBypass": "Na cleachd am progsaidh airson",
 	"settings.thisApp.proxyBypassHint": "Ainmean, seòlaidhean no rainsean, le cromagan eatarra. Gabhaidh *.example.com a-steach gach ainm foidhe.",
 	"settings.thisApp.proxyBypassLocal": "Na cleachd am progsaidh airson sheòlaidhean ionadail",

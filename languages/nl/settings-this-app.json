@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Gebruikersnaam",
 	"settings.thisApp.proxyPasswordLabel": "Wachtwoord",
 	"settings.thisApp.proxyPasswordKept": "Laat leeg om het opgeslagen wachtwoord te houden",
+	"settings.thisApp.proxyPasswordAgain": "Voer het wachtwoord opnieuw in, want de soort, host of poort is gewijzigd",
 	"settings.thisApp.proxyBypass": "Proxy overslaan voor",
 	"settings.thisApp.proxyBypassHint": "Namen, adressen of bereiken, gescheiden door komma’s. *.example.com dekt alle namen eronder.",
 	"settings.thisApp.proxyBypassLocal": "Proxy overslaan voor lokale adressen",

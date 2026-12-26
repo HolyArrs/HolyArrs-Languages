@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Naudotojo vardas",
 	"settings.thisApp.proxyPasswordLabel": "Slaptažodis",
 	"settings.thisApp.proxyPasswordKept": "Palikite tuščią, kad liktų išsaugotas slaptažodis",
+	"settings.thisApp.proxyPasswordAgain": "Įveskite slaptažodį dar kartą, nes pasikeitė tipas, serveris arba prievadas",
 	"settings.thisApp.proxyBypass": "Aplenkti tarpinį serverį",
 	"settings.thisApp.proxyBypassHint": "Vardai, adresai ar intervalai, atskirti kableliais. *.example.com apima visus vardus po juo.",
 	"settings.thisApp.proxyBypassLocal": "Aplenkti tarpinį serverį vietiniams adresams",

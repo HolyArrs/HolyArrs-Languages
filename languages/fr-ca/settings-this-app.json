@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Nom d'utilisateur",
 	"settings.thisApp.proxyPasswordLabel": "Mot de passe",
 	"settings.thisApp.proxyPasswordKept": "Laissez vide pour garder le mot de passe enregistré",
+	"settings.thisApp.proxyPasswordAgain": "Entrez de nouveau le mot de passe, car le type, l'hôte ou le port a changé",
 	"settings.thisApp.proxyBypass": "Contourner le proxy pour",
 	"settings.thisApp.proxyBypassHint": "Noms, adresses ou plages, séparés par des virgules. *.example.com couvre tous les noms en dessous.",
 	"settings.thisApp.proxyBypassLocal": "Contourner le proxy pour les adresses locales",

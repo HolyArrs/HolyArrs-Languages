@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Όνομα χρήστη",
 	"settings.thisApp.proxyPasswordLabel": "Κωδικός",
 	"settings.thisApp.proxyPasswordKept": "Αφήστε κενό για να κρατήσετε τον αποθηκευμένο κωδικό",
+	"settings.thisApp.proxyPasswordAgain": "Εισαγάγετε ξανά τον κωδικό, επειδή άλλαξε ο τύπος, ο διακομιστής ή η θύρα",
 	"settings.thisApp.proxyBypass": "Παράκαμψη για",
 	"settings.thisApp.proxyBypassHint": "Ονόματα, διευθύνσεις ή εύρη, χωρισμένα με κόμματα. Το *.example.com καλύπτει όλα τα ονόματα από κάτω.",
 	"settings.thisApp.proxyBypassLocal": "Παράκαμψη για τοπικές διευθύνσεις",

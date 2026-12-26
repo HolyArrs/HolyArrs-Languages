@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Uporabniško ime",
 	"settings.thisApp.proxyPasswordLabel": "Geslo",
 	"settings.thisApp.proxyPasswordKept": "Pusti prazno, da obdržiš shranjeno geslo",
+	"settings.thisApp.proxyPasswordAgain": "Znova vnesi geslo, ker so se vrsta, gostitelj ali vrata spremenila",
 	"settings.thisApp.proxyBypass": "Obidi proxy za",
 	"settings.thisApp.proxyBypassHint": "Imena, naslovi ali obsegi, ločeni z vejicami. *.example.com pokrije vsa imena pod njim.",
 	"settings.thisApp.proxyBypassLocal": "Obidi proxy za lokalne naslove",

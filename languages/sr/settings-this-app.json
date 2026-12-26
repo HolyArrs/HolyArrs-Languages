@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Korisničko ime",
 	"settings.thisApp.proxyPasswordLabel": "Lozinka",
 	"settings.thisApp.proxyPasswordKept": "Ostavite prazno da zadržite sačuvanu lozinku",
+	"settings.thisApp.proxyPasswordAgain": "Унеси лозинку поново, јер је промењен тип, хост или порт",
 	"settings.thisApp.proxyBypass": "Zaobiđi proksi za",
 	"settings.thisApp.proxyBypassHint": "Imena, adrese ili opsezi, odvojeni zarezima. *.example.com pokriva sva imena ispod.",
 	"settings.thisApp.proxyBypassLocal": "Zaobiđi proksi za lokalne adrese",

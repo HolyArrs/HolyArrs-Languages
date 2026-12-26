@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Navê bikarhêner",
 	"settings.thisApp.proxyPasswordLabel": "Şîfre",
 	"settings.thisApp.proxyPasswordKept": "Ji bo hiştina şîfreya tomarkirî vala bihêle",
+	"settings.thisApp.proxyPasswordAgain": "Şîfreyê dîsa binivîse, ji ber ku cure, host an port guheriye",
 	"settings.thisApp.proxyBypass": "Proxy bi kar neyne ji bo",
 	"settings.thisApp.proxyBypassHint": "Nav, navnîşan an rêzikên navnîşanan, bi bêhnokê ji hev cuda. *.example.com hemû navên di bin xwe de digire nav xwe.",
 	"settings.thisApp.proxyBypassLocal": "Ji bo navnîşanên herêmî proxy bi kar neyne",

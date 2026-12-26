@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Igama lomsebenzisi",
 	"settings.thisApp.proxyPasswordLabel": "Iphasiwedi",
 	"settings.thisApp.proxyPasswordKept": "Shiya kungenalutho ukuze ugcine iphasiwedi elondoloziwe",
+	"settings.thisApp.proxyPasswordAgain": "Faka iphasiwedi futhi, ngoba uhlobo, i-host noma iphothi kushintshile",
 	"settings.thisApp.proxyBypass": "Yeqa i-proxy ku",
 	"settings.thisApp.proxyBypassHint": "Amagama, amakheli noma izigaba, kuhlukaniswe ngokhefana. *.example.com ihlanganisa wonke amagama angaphansi kwayo.",
 	"settings.thisApp.proxyBypassLocal": "Yeqa i-proxy kumakheli asekhaya",

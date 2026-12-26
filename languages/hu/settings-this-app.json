@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Felhasználónév",
 	"settings.thisApp.proxyPasswordLabel": "Jelszó",
 	"settings.thisApp.proxyPasswordKept": "Hagyd üresen a mentett jelszó megtartásához",
+	"settings.thisApp.proxyPasswordAgain": "Add meg újra a jelszót, mert a típus, a gazdagép vagy a port megváltozott",
 	"settings.thisApp.proxyBypass": "Proxy kihagyása ezeknél",
 	"settings.thisApp.proxyBypassHint": "Nevek, címek vagy tartományok vesszővel elválasztva. A *.example.com minden alatta lévő nevet lefed.",
 	"settings.thisApp.proxyBypassLocal": "Proxy kihagyása helyi címeknél",

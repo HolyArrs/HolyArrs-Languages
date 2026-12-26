@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Foydalanuvchi nomi",
 	"settings.thisApp.proxyPasswordLabel": "Parol",
 	"settings.thisApp.proxyPasswordKept": "Saqlangan parolni qoldirish uchun bo'sh qoldiring",
+	"settings.thisApp.proxyPasswordAgain": "Parolni qayta kiriting, chunki turi, xosti yoki porti o‘zgardi",
 	"settings.thisApp.proxyBypass": "Proksini chetlab o'tish",
 	"settings.thisApp.proxyBypassHint": "Nomlar, manzillar yoki diapazonlar, vergul bilan ajratilgan. *.example.com uning ostidagi har bir nomni qamraydi.",
 	"settings.thisApp.proxyBypassLocal": "Mahalliy manzillar uchun proksini chetlab o'tish",

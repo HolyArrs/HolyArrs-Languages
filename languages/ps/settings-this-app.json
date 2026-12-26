@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "کارن نوم",
 	"settings.thisApp.proxyPasswordLabel": "پټنوم",
 	"settings.thisApp.proxyPasswordKept": "د خوندي پټنوم ساتلو لپاره یې تش پرېږده",
+	"settings.thisApp.proxyPasswordAgain": "پټنوم بیا ولیکئ، ځکه چې ډول، کوربه یا پورټ بدل شوی",
 	"settings.thisApp.proxyBypass": "پراکسي پرېږده د",
 	"settings.thisApp.proxyBypassHint": "نومونه، پتې یا لړۍ، په کامو جلا. *.example.com د هغې لاندې هر نوم پوښي.",
 	"settings.thisApp.proxyBypassLocal": "د سیمه ییزو پتو لپاره پراکسي پرېږده",

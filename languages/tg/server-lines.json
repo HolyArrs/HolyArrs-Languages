@@ -978,6 +978,7 @@
 	"server.migrate.the-album-id-is-invalid-so": "шиносаи албом нодуруст аст, бинобар ин танзими пайгирии он бетағйир мемонад",
 	"server.migrate.the-answer-or-file-is-bigger": "ҷавоб ё файл аз он калонтар аст, ки воситаи воридкунӣ мехонад",
 	"server.migrate.the-app-did-not-hand-out": "барнома танзимоти худро надод; сомонаҳои субтитрҳо хонда нашуданд",
+	"server.migrate.the-app-did-not-hand-out-2": "барнома мавсимҳои сериалҳои худро надод; санҷед, ки кадом дархостҳои сериалҳо ҳамчун иҷрошуда оварда шуданд",
 	"server.migrate.the-app-does-not-answer": "барнома ҷавоб намедиҳад",
 	"server.migrate.the-app-has-no-list-skipped": "барнома рӯйхати {name} надорад; нодида гузаронда шуд",
 	"server.migrate.the-app-refused-the-key-or": "барнома калид ё ниҳонвожаро қабул накард",
@@ -2949,6 +2950,7 @@
 	"server.migrate.stop-looking-for-deleted-tracks": "Қатъ кардани ҷустуҷӯи трекҳои нестшуда",
 	"server.mediafiles.is-left-to-the-other-copy": "{step} ба нусхаи дигар вогузор карда мешавад; ин нусхаи 4K 2160p-ро интизор аст",
 	"server.downloads.the-release-was-turned-down-before": "релиз пеш аз фиристодан қабул нашуд",
+	"server.downloads.the-import-of-this-download-was": "воридкунии ин боргирӣ дар нимароҳ қатъ шуд; аввал онро аз корташ ворид кунед ё, агар ин иҷро нашавад, дар он ҷо «Қатъ кардани ҷустуҷӯ»-ро интихоб кунед, баъд боргириро хориҷ кунед",
 	"server.updates.an-update-is-being-installed-try": "навсозӣ насб мешавад; пас аз анҷоми он аз нав кӯшиш кунед",
 	"server.updates.only-the-owner-can-put-back": "маълумоти пеш аз навсозиро танҳо соҳиб баргардонида метавонад",
 	"server.updates.the-backup-from-before-the-update": "нусхаи эҳтиётии пеш аз навсозӣ ҳанӯз тайёр нест; пас аз чанд дақиқа аз нав кӯшиш кунед ё сабтро бинед",
@@ -3044,6 +3046,8 @@
 	"server.health.holyarrs-cannot-write-to-the-library": "HolyArrs ба ҷузвдони Медиатека {name} навишта наметавонад",
 	"server.health.it-does-not-answer-holyarrs-tries": "Ҷавоб намедиҳад; HolyArrs худаш аз нав кӯшиш мекунад. Тафсилот дар сабт ҳаст.",
 	"server.health.library-folder-cannot-be-reached-is": "Ҷузвдони Медиатека {name} дастнорас аст (оё диск ё ҷузвдони шабакавӣ пайваст аст?)",
+	"server.importer.it-is-empty-or-holds-other": "ҷузвдон холӣ аст ё файлҳои дигар дорад, бинобар ин он ба диске, ки HolyArrs пештар истифода мебурд, монанд нест",
+	"server.health.library-folder-is-another-drive": "Ҷузвдони Медиатека {name} холӣ аст ё ба диски пештар истифодашуда монанд нест, бинобар ин дар он ҷо чизе гузошта намешавад. Санҷед, ки диск ё ҷузвдони шабакавӣ пайваст аст (дар Docker пас аз ин контейнерро аз нав оғоз кунед). Агар ин диски дуруст бошад, инро дар Танзимот › Медиатекаҳо тасдиқ кунед",
 	"server.health.library-folder-is-not-a-folder": "Ҷузвдони Медиатека {name} ҷузвдон нест",
 	"server.health.library-folder-is-on-another-disk": "Ҷузвдони Медиатека {name} назар ба боргириҳо дар диск ё нуқтаи пайвасти дигар аст, бинобар ин ҳангоми воридкунӣ нусха бардошта мешавад, на пайванди сахт (ҳар файл то анҷоми паҳнкунӣ ду баробар ҷой мегирад); барои пайванди сахт боргириҳо ва ин ҷузвдонро дар як диск ва як нуқтаи пайваст гузоред",
 	"server.health.sources-find-downloads-but-no-downloader": "Манбаъҳо боргириҳои {kind} меёбанд, вале боргирандаи {kind} танзим нашудааст, бинобар ин ягонтоашро фиристодан мумкин нест",
@@ -3062,5 +3066,12 @@
 	"server.health.turned-down-the-sign-in": "вурудро қабул накард",
 	"server.health.turned-down-the-sign-in-2": "вурудро қабул накард: {d}",
 	"server.library.moved-files-to-library-folder-still": "{moved} файл ба ҷузвдони Медиатека {label} кӯчонида шуд; дар ҷузвдони кӯҳна боқӣ монд: {left}",
-	"server.downloads.is-in-or-around-holyarrs-s": "{path} дар дохили маълумоти худи HolyArrs аст ё онро дар бар мегирад"
+	"server.library.kept-another-title-or-copy-has": "боқӣ монд: асар ё нусхаи дигар дар Медиатека ҳамин файлро истифода мебарад",
+	"server.downloads.is-in-or-around-holyarrs-s": "{path} дар дохили маълумоти худи HolyArrs аст ё онро дар бар мегирад",
+	"server.library.its-file-was-restored": "файли он барқарор карда шуд",
+	"server.library.its-file-was-restored-after-a": "файли он пас аз он ки қоидаи тозакунӣ онро нест карда буд, барқарор карда шуд",
+	"server.health.the-proxy-s-type-host-or": "навъ, хост ё порти прокси тағйир ёфт, бинобар ин ниҳонвожаи онро аз нав нависед",
+	"server.migrate.left-behind-with-its-movie-which": "оварда нашуд, зеро филми он низ оварда нашуд: TMDB дигар ин филмро надорад",
+	"server.migrate.left-behind": "оварда нашуд: {why}",
+	"server.migrate.tmdb-has-no-movie-with-id": "TMDB филме бо шиносаи {old} надорад"
 }

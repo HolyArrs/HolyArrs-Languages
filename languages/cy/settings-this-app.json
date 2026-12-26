@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Enw defnyddiwr",
 	"settings.thisApp.proxyPasswordLabel": "Cyfrinair",
 	"settings.thisApp.proxyPasswordKept": "Gadewch yn wag i gadw'r cyfrinair a gadwyd",
+	"settings.thisApp.proxyPasswordAgain": "Rhowch y cyfrinair eto, oherwydd newidiodd y math, y gwesteiwr neu'r porth",
 	"settings.thisApp.proxyBypass": "Hepgor y dirprwy ar gyfer",
 	"settings.thisApp.proxyBypassHint": "Enwau, cyfeiriadau neu ystodau, wedi'u gwahanu gan atalnodau. Mae *.example.com yn cwmpasu pob enw oddi tano.",
 	"settings.thisApp.proxyBypassLocal": "Hepgor y dirprwy ar gyfer cyfeiriadau lleol",

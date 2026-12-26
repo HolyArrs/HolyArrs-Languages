@@ -978,6 +978,7 @@
 	"server.migrate.the-album-id-is-invalid-so": "альбомдун ID номери жараксыз, ошондуктан анын жаңылап туруу тандоосу өзгөргөн жок",
 	"server.migrate.the-answer-or-file-is-bigger": "жооп же файл импорт куралы окуй ала тургандан чоң",
 	"server.migrate.the-app-did-not-hand-out": "колдонмо параметрлерин берген жок; субтитр сайттары окулган жок",
+	"server.migrate.the-app-did-not-hand-out-2": "колдонмо сериалдарынын сезондорун берген жок; кайсы сериал сурамдары аткарылган катары алып келингенин текшериңиз",
 	"server.migrate.the-app-does-not-answer": "колдонмо жооп бербей жатат",
 	"server.migrate.the-app-has-no-list-skipped": "колдонмодо {name} тизмеси жок; өткөрүлүп жиберилди",
 	"server.migrate.the-app-refused-the-key-or": "колдонмо ачкычты же сырсөздү кабыл алган жок",
@@ -2949,6 +2950,7 @@
 	"server.migrate.stop-looking-for-deleted-tracks": "Жок кылынган тректерди издөөнү токтотуу",
 	"server.mediafiles.is-left-to-the-other-copy": "{step} башка көчүрмөгө калтырылат; бул 4K көчүрмө 2160p күтөт",
 	"server.downloads.the-release-was-turned-down-before": "релиз жөнөтүлө электе эле четке кагылган",
+	"server.downloads.the-import-of-this-download-was": "бул жүктөөнүн импорту үзүлүп калды; адегенде аны карточкасынан импорттоңуз же ал ишке ашпаса, ошол жерден «Издөөнү токтотуу» дегенди тандаңыз, андан кийин жүктөөнү алып салыңыз",
 	"server.updates.an-update-is-being-installed-try": "жаңыртуу орнотулуп жатат; ал бүткөндө кайра аракет кылыңыз",
 	"server.updates.only-the-owner-can-put-back": "жаңыртууга чейинки маалыматтарды сервердин ээси гана кайтара алат",
 	"server.updates.the-backup-from-before-the-update": "жаңыртууга чейинки камдык көчүрмө азырынча даяр эмес; бир нече мүнөттөн кийин кайра аракет кылыңыз же журналды караңыз",
@@ -3044,6 +3046,8 @@
 	"server.health.holyarrs-cannot-write-to-the-library": "HolyArrs {name} Медиатека папкасына жаза албай жатат",
 	"server.health.it-does-not-answer-holyarrs-tries": "Ал жооп бербей жатат; HolyArrs кайра өзү аракет кылат. Чоо-жайы журналда.",
 	"server.health.library-folder-cannot-be-reached-is": "{name} Медиатека папкасына жетүүгө болбой жатат (диск же жалпы папка туташтырылганбы?)",
+	"server.importer.it-is-empty-or-holds-other": "папка бош же анда башка файлдар бар, ошондуктан ал HolyArrs мурун колдонгон дискке окшобойт",
+	"server.health.library-folder-is-another-drive": "{name} Медиатека папкасы бош же мурун колдонулган дискке окшобойт, ошондуктан ал жерге эч нерсе салынбайт. Дисктин же жалпы папканын туташканын текшериңиз (Docker колдонсоңуз, андан кийин контейнерди кайра иштетиңиз). Эгер бул туура диск болсо, муну Параметрлер › Медиатекалар барагында ырастаңыз",
 	"server.health.library-folder-is-not-a-folder": "{name} Медиатека папкасы папка эмес",
 	"server.health.library-folder-is-on-another-disk": "{name} Медиатека папкасы жүктөөлөрдөн башка дискте же башка туташтырууда турат, ошондуктан импорттогондо катуу шилтеме (hardlink) эмес, көчүрмө түзүлөт (ар бир файл таратылып жатканда эки эсе орун ээлейт); катуу шилтеме үчүн жүктөөлөр менен бул папканы бир дискке жана бир туташтырууга коюңуз",
 	"server.health.sources-find-downloads-but-no-downloader": "Булактар {kind} жүктөөлөрүн табат, бирок бир да {kind} жүктөгүчү жөндөлгөн эмес, ошондуктан аларды жөнөтүүгө болбойт",
@@ -3062,5 +3066,12 @@
 	"server.health.turned-down-the-sign-in": "кирүүнү кабыл алган жок",
 	"server.health.turned-down-the-sign-in-2": "кирүүнү кабыл алган жок: {d}",
 	"server.library.moved-files-to-library-folder-still": "{moved} файл {label} Медиатека папкасына жылдырылды; эски папкада дагы эле калганы: {left}",
-	"server.downloads.is-in-or-around-holyarrs-s": "{path} HolyArrs колдонмосунун өз маалыматтарынын ичинде турат же аларды камтыйт"
+	"server.library.kept-another-title-or-copy-has": "калтырылды: Медиатекадагы башка чыгарма же көчүрмө ошол эле файлды колдонот",
+	"server.downloads.is-in-or-around-holyarrs-s": "{path} HolyArrs колдонмосунун өз маалыматтарынын ичинде турат же аларды камтыйт",
+	"server.library.its-file-was-restored": "анын файлы калыбына келтирилди",
+	"server.library.its-file-was-restored-after-a": "тазалоо эрежеси жок кылгандан кийин анын файлы калыбына келтирилди",
+	"server.health.the-proxy-s-type-host-or": "проксинин түрү, хосту же порту өзгөрдү, ошондуктан анын сырсөзүн кайра киргизиңиз",
+	"server.migrate.left-behind-with-its-movie-which": "импорттолгон жок, анткени анын тасмасы да импорттолгон жок: ал тасма TMDB сайтында эми жок",
+	"server.migrate.left-behind": "импорттолгон жок: {why}",
+	"server.migrate.tmdb-has-no-movie-with-id": "TMDB сайтында ID номери {old} болгон тасма жок"
 }

@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Non itilizatè",
 	"settings.thisApp.proxyPasswordLabel": "Modpas",
 	"settings.thisApp.proxyPasswordKept": "Pa ekri anyen si ou vle kenbe modpas ki anrejistre a",
+	"settings.thisApp.proxyPasswordAgain": "Antre modpas la ankò, paske tip la, non sèvè a oswa pò a chanje",
 	"settings.thisApp.proxyBypass": "Sote pwoksi a pou",
 	"settings.thisApp.proxyBypassHint": "Non, adrès oswa seri adrès, separe ak vigil. *.example.com kouvri tout non ki anba li.",
 	"settings.thisApp.proxyBypassLocal": "Sote pwoksi a pou adrès lokal yo",

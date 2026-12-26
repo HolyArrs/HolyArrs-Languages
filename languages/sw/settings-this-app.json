@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Jina la mtumiaji",
 	"settings.thisApp.proxyPasswordLabel": "Nenosiri",
 	"settings.thisApp.proxyPasswordKept": "Acha tupu ili kuweka nenosiri lililohifadhiwa",
+	"settings.thisApp.proxyPasswordAgain": "Weka nenosiri tena, kwa sababu aina, seva au mlango umebadilika",
 	"settings.thisApp.proxyBypass": "Ruka proksi kwa",
 	"settings.thisApp.proxyBypassHint": "Majina, anwani au masafa, yakitenganishwa kwa koma. *.example.com hujumuisha kila jina chini yake.",
 	"settings.thisApp.proxyBypassLocal": "Ruka proksi kwa anwani za ndani",

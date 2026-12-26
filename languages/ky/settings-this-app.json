@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Колдонуучу аты",
 	"settings.thisApp.proxyPasswordLabel": "Сырсөз",
 	"settings.thisApp.proxyPasswordKept": "Сакталган сырсөздү калтыруу үчүн бош калтырыңыз",
+	"settings.thisApp.proxyPasswordAgain": "Сырсөздү кайра киргизиңиз, анткени түрү, хосту же порту өзгөрдү",
 	"settings.thisApp.proxyBypass": "Проксисиз туташуучу даректер",
 	"settings.thisApp.proxyBypassHint": "Аттар, даректер же диапазондор, үтүр менен бөлүнөт. *.example.com анын алдындагы бардык аттарды камтыйт.",
 	"settings.thisApp.proxyBypassLocal": "Жергиликтүү даректерге проксисиз туташуу",

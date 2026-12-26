@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "მომხმარებლის სახელი",
 	"settings.thisApp.proxyPasswordLabel": "პაროლი",
 	"settings.thisApp.proxyPasswordKept": "დატოვეთ ცარიელი, რომ შენახული პაროლი დარჩეს",
+	"settings.thisApp.proxyPasswordAgain": "ხელახლა შეიყვანეთ პაროლი, რადგან ტიპი, ჰოსტი ან პორტი შეიცვალა",
 	"settings.thisApp.proxyBypass": "პროქსის გამოტოვება",
 	"settings.thisApp.proxyBypassHint": "სახელები, მისამართები ან დიაპაზონები, მძიმით გამოყოფილი. *.example.com ფარავს მის ქვეშ ყველა სახელს.",
 	"settings.thisApp.proxyBypassLocal": "პროქსის გამოტოვება ლოკალური მისამართებისთვის",

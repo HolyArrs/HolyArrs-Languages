@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "ഉപയോക്തൃനാമം",
 	"settings.thisApp.proxyPasswordLabel": "പാസ്‌വേഡ്",
 	"settings.thisApp.proxyPasswordKept": "സേവ് ചെയ്ത പാസ്‌വേഡ് നിലനിർത്താൻ ശൂന്യമാക്കി വിടുക",
+	"settings.thisApp.proxyPasswordAgain": "പാസ്‌വേഡ് വീണ്ടും നൽകുക, കാരണം തരം, ഹോസ്റ്റ് അല്ലെങ്കിൽ പോർട്ട് മാറി",
 	"settings.thisApp.proxyBypass": "ഇവയ്ക്ക് പ്രോക്സി ഒഴിവാക്കുക",
 	"settings.thisApp.proxyBypassHint": "പേരുകൾ, വിലാസങ്ങൾ അല്ലെങ്കിൽ ശ്രേണികൾ, കോമ കൊണ്ട് വേർതിരിച്ച്. *.example.com അതിന് കീഴിലുള്ള എല്ലാ പേരുകളും ഉൾക്കൊള്ളും.",
 	"settings.thisApp.proxyBypassLocal": "ലോക്കൽ വിലാസങ്ങൾക്ക് പ്രോക്സി ഒഴിവാക്കുക",

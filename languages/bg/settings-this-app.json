@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Потребителско име",
 	"settings.thisApp.proxyPasswordLabel": "Парола",
 	"settings.thisApp.proxyPasswordKept": "Оставете празно, за да запазите записаната парола",
+	"settings.thisApp.proxyPasswordAgain": "Въведете паролата отново, защото типът, хостът или портът е променен",
 	"settings.thisApp.proxyBypass": "Без прокси за",
 	"settings.thisApp.proxyBypassHint": "Имена, адреси или диапазони, разделени със запетаи. *.example.com покрива всички имена под него.",
 	"settings.thisApp.proxyBypassLocal": "Без прокси за локални адреси",

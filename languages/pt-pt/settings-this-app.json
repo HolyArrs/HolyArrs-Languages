@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Nome de utilizador",
 	"settings.thisApp.proxyPasswordLabel": "Palavra-passe",
 	"settings.thisApp.proxyPasswordKept": "Deixe vazio para manter a palavra-passe guardada",
+	"settings.thisApp.proxyPasswordAgain": "Introduza novamente a palavra-passe, porque o tipo, o anfitrião ou a porta mudou",
 	"settings.thisApp.proxyBypass": "Ignorar o proxy para",
 	"settings.thisApp.proxyBypassHint": "Nomes, endereços ou intervalos, separados por vírgulas. *.example.com abrange todos os nomes abaixo.",
 	"settings.thisApp.proxyBypassLocal": "Ignorar o proxy para endereços locais",

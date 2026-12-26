@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "İstifadəçi adı",
 	"settings.thisApp.proxyPasswordLabel": "Parol",
 	"settings.thisApp.proxyPasswordKept": "Saxlanmış parolu qorumaq üçün boş buraxın",
+	"settings.thisApp.proxyPasswordAgain": "Parolu yenidən daxil edin, çünki növ, host və ya port dəyişib",
 	"settings.thisApp.proxyBypass": "Bunlar üçün proksini ötür",
 	"settings.thisApp.proxyBypassHint": "Adlar, ünvanlar və ya aralıqlar, vergüllə ayrılmış. *.example.com altındakı hər adı əhatə edir.",
 	"settings.thisApp.proxyBypassLocal": "Yerli ünvanlar üçün proksini ötür",

@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Isem tal-utent",
 	"settings.thisApp.proxyPasswordLabel": "Password",
 	"settings.thisApp.proxyPasswordKept": "Ħallih vojt biex iżżomm il-password issejvjata",
+	"settings.thisApp.proxyPasswordAgain": "Erġa' daħħal il-password, għax inbidel it-tip, il-host jew il-port",
 	"settings.thisApp.proxyBypass": "Aqbeż il-proxy għal",
 	"settings.thisApp.proxyBypassHint": "Ismijiet, indirizzi jew firxiet, separati b'virgoli. *.example.com ikopri kull isem taħtu.",
 	"settings.thisApp.proxyBypassLocal": "Aqbeż il-proxy għall-indirizzi lokali",

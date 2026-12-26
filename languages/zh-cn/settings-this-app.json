@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "用户名",
 	"settings.thisApp.proxyPasswordLabel": "密码",
 	"settings.thisApp.proxyPasswordKept": "留空以保留已保存的密码",
+	"settings.thisApp.proxyPasswordAgain": "类型、主机或端口已更改，请重新输入密码",
 	"settings.thisApp.proxyBypass": "不使用代理的地址",
 	"settings.thisApp.proxyBypassHint": "名称、地址或网段，用逗号分隔。*.example.com 涵盖其下所有名称。",
 	"settings.thisApp.proxyBypassLocal": "本地地址不使用代理",

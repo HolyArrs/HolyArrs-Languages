@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "Номи корбар",
 	"settings.thisApp.proxyPasswordLabel": "Ниҳонвожа",
 	"settings.thisApp.proxyPasswordKept": "Барои боқӣ гузоштани ниҳонвожаи нигоҳдошташуда холӣ гузоред",
+	"settings.thisApp.proxyPasswordAgain": "Ниҳонвожаро аз нав нависед, зеро навъ, хост ё порт тағйир ёфт",
 	"settings.thisApp.proxyBypass": "Бе прокси барои",
 	"settings.thisApp.proxyBypassHint": "Номҳо, нишониҳо ё диапазонҳо, ки бо вергул ҷудо шудаанд. *.example.com ҳамаи номҳои зери онро дар бар мегирад.",
 	"settings.thisApp.proxyBypassLocal": "Бе прокси барои нишониҳои маҳаллӣ",

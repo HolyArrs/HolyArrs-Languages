@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "የተጠቃሚ ስም",
 	"settings.thisApp.proxyPasswordLabel": "የይለፍ ቃል",
 	"settings.thisApp.proxyPasswordKept": "የተቀመጠውን የይለፍ ቃል ለማቆየት ባዶ ይተዉ",
+	"settings.thisApp.proxyPasswordAgain": "አይነቱ፣ አስተናጋጁ ወይም ፖርቱ ስለተቀየረ የይለፍ ቃሉን እንደገና ያስገቡ",
 	"settings.thisApp.proxyBypass": "ለእነዚህ proxyውን ዝለል",
 	"settings.thisApp.proxyBypassHint": "ስሞች፣ አድራሻዎች ወይም ክልሎች፣ በኮማ የተለዩ። *.example.com ከሱ ስር ያለ እያንዳንዱን ስም ይሸፍናል።",
 	"settings.thisApp.proxyBypassLocal": "ለአካባቢ አድራሻዎች proxyውን ዝለል",

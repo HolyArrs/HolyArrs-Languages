@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "يوزر نيم",
 	"settings.thisApp.proxyPasswordLabel": "پاسورڊ",
 	"settings.thisApp.proxyPasswordKept": "محفوظ ٿيل پاسورڊ برقرار رکڻ لاءِ خالي ڇڏيو",
+	"settings.thisApp.proxyPasswordAgain": "پاسورڊ ٻيهر لکو، ڇاڪاڻ ته قسم، هوسٽ يا پورٽ بدلجي ويو آهي",
 	"settings.thisApp.proxyBypass": "پراڪسي هنن لاءِ استعمال نه ڪريو",
 	"settings.thisApp.proxyBypassHint": "نالا، پتا يا رينج، ڪاما سان ڌار. *.example.com ۾ ان هيٺ ايندڙ هر نالو شامل آهي.",
 	"settings.thisApp.proxyBypassLocal": "مقامي پتن لاءِ پراڪسي استعمال نه ڪريو",

@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "பயனர்பெயர்",
 	"settings.thisApp.proxyPasswordLabel": "கடவுச்சொல்",
 	"settings.thisApp.proxyPasswordKept": "சேமித்த கடவுச்சொல்லை வைத்திருக்க காலியாக விடவும்",
+	"settings.thisApp.proxyPasswordAgain": "கடவுச்சொல்லை மீண்டும் உள்ளிடவும், ஏனெனில் வகை, ஹோஸ்ட் அல்லது போர்ட் மாறியுள்ளது",
 	"settings.thisApp.proxyBypass": "இவற்றுக்கு ப்ராக்ஸியைத் தவிர்",
 	"settings.thisApp.proxyBypassHint": "பெயர்கள், முகவரிகள் அல்லது வரம்புகள், காற்புள்ளியால் பிரிக்கப்பட்டவை. *.example.com அதன் கீழுள்ள எல்லா பெயர்களையும் உள்ளடக்கும்.",
 	"settings.thisApp.proxyBypassLocal": "உள்ளூர் முகவரிகளுக்கு ப்ராக்ஸியைத் தவிர்",

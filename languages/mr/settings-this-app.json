@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "युजरनेम",
 	"settings.thisApp.proxyPasswordLabel": "पासवर्ड",
 	"settings.thisApp.proxyPasswordKept": "सेव्ह केलेला पासवर्ड ठेवण्यासाठी रिकामे सोडा",
+	"settings.thisApp.proxyPasswordAgain": "पासवर्ड पुन्हा टाका, कारण प्रकार, होस्ट किंवा पोर्ट बदलला आहे",
 	"settings.thisApp.proxyBypass": "यासाठी प्रॉक्सी वगळा",
 	"settings.thisApp.proxyBypassHint": "नावे, पत्ते किंवा श्रेणी, स्वल्पविरामांनी वेगळे. *.example.com त्याखालील प्रत्येक नाव समाविष्ट करते.",
 	"settings.thisApp.proxyBypassLocal": "स्थानिक पत्त्यांसाठी प्रॉक्सी वगळा",

@@ -46,6 +46,7 @@
 	"settings.thisApp.proxyUser": "اسم المستخدم",
 	"settings.thisApp.proxyPasswordLabel": "كلمة المرور",
 	"settings.thisApp.proxyPasswordKept": "اتركه فارغًا للإبقاء على كلمة المرور المحفوظة",
+	"settings.thisApp.proxyPasswordAgain": "أدخل كلمة المرور مرة أخرى، لأن النوع أو المضيف أو المنفذ تغيّر",
 	"settings.thisApp.proxyBypass": "تخطي الوكيل لـ",
 	"settings.thisApp.proxyBypassHint": "أسماء أو عناوين أو نطاقات مفصولة بفواصل. يشمل ‎*.example.com كل الأسماء تحته.",
 	"settings.thisApp.proxyBypassLocal": "تخطي الوكيل للعناوين المحلية",

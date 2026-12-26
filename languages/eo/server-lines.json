@@ -978,6 +978,7 @@
 	"server.migrate.the-album-id-is-invalid-so": "la identigilo de la albumo ne validas, do la elekto pri ĝia observado restas neŝanĝita",
 	"server.migrate.the-answer-or-file-is-bigger": "la respondo aŭ dosiero estas pli granda, ol la importilo legas",
 	"server.migrate.the-app-did-not-hand-out": "la aplikaĵo ne donis siajn agordojn; subtekstaj retejoj ne estis legitaj",
+	"server.migrate.the-app-did-not-hand-out-2": "la aplikaĵo ne donis la sezonojn de siaj serioj; kontrolu, kiuj petoj pri serioj estis transprenitaj kiel plenumitaj",
 	"server.migrate.the-app-does-not-answer": "la aplikaĵo ne respondas",
 	"server.migrate.the-app-has-no-list-skipped": "la aplikaĵo ne havas la liston {name}; preterpasita",
 	"server.migrate.the-app-refused-the-key-or": "la aplikaĵo rifuzis la ŝlosilon aŭ pasvorton",
@@ -2949,6 +2950,7 @@
 	"server.migrate.stop-looking-for-deleted-tracks": "Ne plu serĉi forviŝitajn trakojn",
 	"server.mediafiles.is-left-to-the-other-copy": "{step} estas lasita al la alia kopio; ĉi tiu 4K-kopio atendas 2160p",
 	"server.downloads.the-release-was-turned-down-before": "la eldono estis malakceptita, antaŭ ol ĝi estis sendita",
+	"server.downloads.the-import-of-this-download-was": "la importo de ĉi tiu elŝuto estis interrompita; unue importu ĝin per ĝia karto aŭ, se tio malsukcesas, elektu tie “Ĉesi serĉi”; nur poste forigu ĝin",
 	"server.updates.an-update-is-being-installed-try": "ĝisdatigo estas nun instalata; reprovu, kiam tio finiĝos",
 	"server.updates.only-the-owner-can-put-back": "nur la posedanto povas remeti la datumojn de antaŭ la ĝisdatigo",
 	"server.updates.the-backup-from-before-the-update": "la savkopio de antaŭ la ĝisdatigo ankoraŭ ne estas preta; reprovu post kelkaj minutoj, aŭ vidu la protokolon",
@@ -3044,6 +3046,8 @@
 	"server.health.holyarrs-cannot-write-to-the-library": "HolyArrs ne povas skribi en la bibliotekan dosierujon {name}",
 	"server.health.it-does-not-answer-holyarrs-tries": "Ĝi ne respondas; HolyArrs mem reprovos. La protokolo havas la detalojn.",
 	"server.health.library-folder-cannot-be-reached-is": "La biblioteka dosierujo {name} ne estas atingebla (ĉu la disko aŭ kundividata dosierujo estas muntita?)",
+	"server.importer.it-is-empty-or-holds-other": "la dosierujo estas malplena aŭ enhavas aliajn dosierojn, do ĝi ne aspektas kiel la disko, kiun HolyArrs uzis antaŭe",
+	"server.health.library-folder-is-another-drive": "La biblioteka dosierujo {name} estas malplena aŭ ne aspektas kiel la disko uzita antaŭe, do nenio estas metata tien. Kontrolu, ĉu la disko aŭ la kundividata dosierujo estas muntita (en Docker, poste restartigu la konteneron). Se ĉi tiu estas la ĝusta disko, indiku tion en Agordoj › Bibliotekoj",
 	"server.health.library-folder-is-not-a-folder": "La biblioteka dosierujo {name} ne estas dosierujo",
 	"server.health.library-folder-is-on-another-disk": "La biblioteka dosierujo {name} estas sur alia disko aŭ muntopunkto ol la elŝutoj, do importoj estas kopiataj anstataŭ ligataj per rektaj ligiloj (ĉiu dosiero okupas duoblan spacon, dum ĝi estas fontsendata); por rektaj ligiloj metu la elŝutojn kaj ĉi tiun dosierujon sur unu diskon kaj unu muntopunkton",
 	"server.health.sources-find-downloads-but-no-downloader": "Fontoj trovas elŝutojn de la speco {kind}, sed neniu elŝutilo por {kind} estas agordita, do neniu estas sendebla",
@@ -3062,5 +3066,12 @@
 	"server.health.turned-down-the-sign-in": "rifuzis la ensaluton",
 	"server.health.turned-down-the-sign-in-2": "rifuzis la ensaluton: {d}",
 	"server.library.moved-files-to-library-folder-still": "Dosieroj movitaj en la bibliotekan dosierujon {label}: {moved}; ankoraŭ en la malnova dosierujo: {left}",
-	"server.downloads.is-in-or-around-holyarrs-s": "{path} estas inter la propraj datumoj de HolyArrs aŭ enhavas ilin"
+	"server.library.kept-another-title-or-copy-has": "retenita: alia titolo aŭ alia kopio en la Biblioteko uzas la saman dosieron",
+	"server.downloads.is-in-or-around-holyarrs-s": "{path} estas inter la propraj datumoj de HolyArrs aŭ enhavas ilin",
+	"server.library.its-file-was-restored": "ĝia dosiero estis restaŭrita",
+	"server.library.its-file-was-restored-after-a": "ĝia dosiero estis restaŭrita, post kiam purigregulo forviŝis ĝin",
+	"server.health.the-proxy-s-type-host-or": "la tipo, gastiganto aŭ pordo de la prokurilo ŝanĝiĝis, do tajpu ĝian pasvorton denove",
+	"server.migrate.left-behind-with-its-movie-which": "ne transprenita, same kiel ĝia filmo, kiu ne plu estas en TMDB",
+	"server.migrate.left-behind": "ne transprenita: {why}",
+	"server.migrate.tmdb-has-no-movie-with-id": "TMDB havas neniun filmon kun la identigilo {old}"
 }
