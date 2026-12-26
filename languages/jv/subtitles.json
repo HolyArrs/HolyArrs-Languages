@@ -135,7 +135,7 @@
 	"subtitles.score.unknown": "{part} ora dingertèni",
 	"subtitles.score.unknownPoints": "+{points} {part} ora dingertèni",
 	"subtitles.site.needsAccount": "Butuh akun sampéyan",
-	"subtitles.site.needsAccountText": "Isinen rincian akuné; sadurungé iku situs iki ora tau ditakoni.",
+	"subtitles.site.needsAccountText": "Isinen rincian akuné; sadurungé diisi, situs iki ora bakal ditakoni.",
 	"subtitles.site.on": "Aktif",
 	"subtitles.site.onText": "Ditakoni ing saben panggolèkan subtitel.",
 	"subtitles.site.paused": "Dijeda",

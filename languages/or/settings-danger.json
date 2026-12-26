@@ -8,7 +8,7 @@
 	"settings.danger.cancel": "ବାତିଲ କରନ୍ତୁ",
 	"settings.danger.expires": "60 ସେକେଣ୍ଡରେ ସମୟ ସରିବ",
 	"settings.danger.wholeApp": "ପୂରା ଆପ",
-	"settings.danger.intro": "ଏଗୁଡ଼ିକ HolyArrs ଆପକୁ ଅଟକାଏ। Docker ଆପର ରିଷ୍ଟାର୍ଟ ନୀତି ଏହାକୁ କିଛି ସେକେଣ୍ଡରେ ପୁଣି ଆରମ୍ଭ କରେ, ଯଦି ନୀତିଟି <code>no</code> ନ ହୋଇଥାଏ; ସେପରି ହୋଇଥିଲେ କଣ୍ଟେନରକୁ ନିଜେ ଆରମ୍ଭ କରନ୍ତୁ। ପ୍ରତ୍ୟେକଟି ପ୍ରଥମେ ଆପଣଙ୍କୁ ପଚାରେ।",
+	"settings.danger.intro": "ଏଗୁଡ଼ିକ HolyArrs ଆପକୁ ଅଟକାଏ। Docker ଆପର ରିଷ୍ଟାର୍ଟ ନୀତି ଏହାକୁ କିଛି ସେକେଣ୍ଡରେ ପୁଣି ଆରମ୍ଭ କରେ। ନୀତିଟି <code>no</code> ଥିଲେ କଣ୍ଟେନରକୁ ନିଜେ ଆରମ୍ଭ କରନ୍ତୁ। ପ୍ରତ୍ୟେକଟି ପ୍ରଥମେ ଆପଣଙ୍କୁ ପଚାରେ।",
 	"settings.danger.restart": "HolyArrs ରିଷ୍ଟାର୍ଟ କରନ୍ତୁ",
 	"settings.danger.safe": "ସେଫ ମୋଡରେ ରିଷ୍ଟାର୍ଟ କରନ୍ତୁ",
 	"settings.danger.shutdown": "ସଟ ଡାଉନ କରନ୍ତୁ",

@@ -251,7 +251,7 @@
 	"settings.index.sign-in.local-card.skip-sign-in-on-my-local-network.words": "local network lan walay password no password authentication required disabled for local addresses",
 	"settings.index.sign-in.twofactor-card.admins-must-use-two-factor-sign-in.label": "Kinahanglang mogamit ang mga admin ug two-factor nga pag-sign in",
 	"settings.index.sign-in.twofactor-card.admins-must-use-two-factor-sign-in.words": "2fa two-factor otp totp lagda rule",
-	"settings.index.sign-in.min-pw.shortest-password-allowed.label": "Kinamub-ang password nga gitugotan",
+	"settings.index.sign-in.min-pw.shortest-password-allowed.label": "Labing mubo nga password nga gitugotan",
 	"settings.index.sign-in.min-pw.shortest-password-allowed.words": "gitas-on sa password kinamub-an password length minimum",
 	"settings.index.sign-in.plex-card.sign-in-with-plex.label": "Pag-sign in gamit ang Plex",
 	"settings.index.sign-in.plex-card.sign-in-with-plex.words": "plex pag-sign in sign-in login",

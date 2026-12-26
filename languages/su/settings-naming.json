@@ -111,7 +111,7 @@
 	"settings.naming.deletedStop": "Eureun néanganana",
 	"settings.naming.deletedLookAgain": "Téangan deui",
 	"settings.naming.deletedHint": "Naon nu dilakukeun ku pindai deui mun berkasna geus teu aya dina disk. “Eureun néanganana” mareuman “Jaga tetep mutahir”.",
-	"settings.naming.deletedEarlier": "Berkas nu geus ditandaan leungit teu robah. Pikeun néangan nu éta ogé, paké “Cocogkeun berkas jeung disk” dina folderna. Di dinya didaptarkeun berkas tina judul nu dijaga tetep mutahir.",
+	"settings.naming.deletedEarlier": "Berkas nu geus ditandaan leungit teu robah. Pikeun néangan nu éta ogé, paké “Cocogkeun berkas jeung disk” dina folderna. Di dinya ditémbongkeun daptar berkas tina judul nu dijaga tetep mutahir.",
 	"settings.naming.deletedEarlierLink": "Buka folder Pustaka",
 	"settings.naming.idFiles": "Berkas ID pikeun server média",
 	"settings.naming.idFilesHint": "Nulis ID unggal séri jeung pilem dina folderna, sangkan Plex, Jellyfin jeung Emby nyocogkeunana tina ID. .plexmatch nu heubeul diganti iwal mun aya baris # holyarrs: off; NFO nu lain ditulis ku HolyArrs tara diganti.",
