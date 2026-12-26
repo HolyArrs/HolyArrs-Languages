@@ -160,7 +160,7 @@
 	"mediafiles.delete.heldDays": "{files} ga-aga na folda nchere ruo {days}",
 	"mediafiles.delete.held": "{files} ga-aga na folda nchere",
 	"mediafiles.delete.forGood": "Ndị a na-ehichapụ kpamkpam: {files}",
-	"mediafiles.delete.goneForGood": "Ehichapụrụ kpamkpam, e nweghị ike iweghachi",
+	"mediafiles.delete.goneForGood": "Ihichapụ kpamkpam, e nweghị ike iweghachi",
 	"mediafiles.delete.keptOne": "Faịlụ {n} ga-anọgide na diski",
 	"mediafiles.delete.keptOther": "Faịlụ {n} ga-anọgide na diski",
 	"mediafiles.delete.noFiles": "O nweghị faịlụ dị na diski",

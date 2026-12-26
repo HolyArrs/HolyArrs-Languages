@@ -2516,7 +2516,7 @@
 	"server.migrate.album-choices-are-not-here-yet": "{d}; waxaa laga booday {n} doorasho albam oo aan weli halkan joogin: {names}. Marka ay soo muuqdaan, ka deji bogga fannaanka",
 	"server.subtitles.put-back-the-timing-of-from": "Waqtiga {rel} waxaa lagu celiyay sidii uu ahaa ka hor “Hagaajinta waqtiga”",
 	"server.shows.keep-up-to-date-only-episodes": "{name}: Mar walba cusboonaysii xalqadaha aad haysato oo keliya",
-	"server.library.deleted-for-good": "{path} si joogto ah ayaa loo tirtiray",
+	"server.library.deleted-for-good": "{path} si joogto ah ayaa loo tirtiray, lama soo celin karo",
 	"server.library.send-kind-movie-show-or-music": "dir ?kind=movie, show ama music",
 	"server.library.this-version-s-file-is-back": "faylka noocan mar kale ayuu diskiga ku jiraa; marka hore cinwaanka dib u baar",
 	"server.library.version-library-folder-unread": "galka Maktabadda ee noocan lama akhrin karo ama wuu maran yahay; hubi in diskigiisu ku xiran yahay",

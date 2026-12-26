@@ -160,7 +160,7 @@
 	"mediafiles.delete.heldDays": "{files} · kwifolda yokulinda · {days}",
 	"mediafiles.delete.held": "{files} · kwifolda yokulinda",
 	"mediafiles.delete.forGood": "Kucinywa ngokusisigxina: {files}",
-	"mediafiles.delete.goneForGood": "Icinywe ngokusisigxina, akunakubuyiswa umva",
+	"mediafiles.delete.goneForGood": "Ukucima ngokusisigxina, akunakubuyiswa umva",
 	"mediafiles.delete.keptOne": "Ifayile e-{n} ihlala kwidiski",
 	"mediafiles.delete.keptOther": "Iifayile ezihlala kwidiski: {n}",
 	"mediafiles.delete.noFiles": "Akukho zifayile kwidiski",

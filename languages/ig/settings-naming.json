@@ -15,7 +15,7 @@
 	"settings.naming.holdingTitle": "Faịlụ ndị e hichapụrụ na ndị e dochiri na-eche na folda nchere (.holyarrs-replaced) dị n'ime folda Ọba ha, emesịa a na-ehichapụ ha kpamkpam.",
 	"settings.naming.holdingHint": "Faịlụ ehichapụrụ na-ebu ụzọ eche na folda nchere; 0 na-edebe ha ruo mgbe i hichapụrụ ha",
 	"settings.naming.deleteAtOnce": "Hichapụ faịlụ ozugbo",
-	"settings.naming.deleteAtOnceHint": "A na-ehichapụ faịlụ ndị e hichapụrụ na ndị e dochiri kpamkpam, na-enweghị folda nchere, e nweghịkwa ike iweghachi ha",
+	"settings.naming.deleteAtOnceHint": "A na-ehichapụ kpamkpam faịlụ ndị e hichapụrụ na ndị e dochiri, na-enweghị folda nchere, e nweghịkwa ike iweghachi ha",
 	"settings.naming.scanLimit": "Folda a na-agụ n'otu nyocha Ọba",
 	"settings.naming.scanLimitHint": "A na-enyocha nnukwu Ọba n'akụkụ n'akụkụ",
 	"settings.naming.musicScanLimit": "Folda omenka a na-agụ n'otu nyocha egwu",

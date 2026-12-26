@@ -15,7 +15,7 @@
 	"settings.naming.holdingTitle": "Fayilolin da aka goge da waɗanda aka maye gurbinsu na jira a babban fayil na jira (.holyarrs-replaced) da ke cikin babban fayil ɗinsu na Laburare, sannan a goge su har abada.",
 	"settings.naming.holdingHint": "Fayilolin da aka goge na fara jira a babban fayil na jira; 0 na barin su har sai kun goge su",
 	"settings.naming.deleteAtOnce": "Goge fayiloli nan take",
-	"settings.naming.deleteAtOnceHint": "Ana goge fayilolin da aka goge da waɗanda aka maye gurbinsu har abada, babu babban fayil na jira kuma ba za a iya warwarewa ba",
+	"settings.naming.deleteAtOnceHint": "Ana goge har abada fayilolin da aka goge da waɗanda aka maye gurbinsu, babu babban fayil na jira kuma ba za a iya warwarewa ba",
 	"settings.naming.scanLimit": "Manyan fayiloli da ake karantawa a kowane sikanin Laburare",
 	"settings.naming.scanLimitHint": "Ana yin sikanin manyan laburarori mataki-mataki",
 	"settings.naming.musicScanLimit": "Manyan fayilolin mawaƙa da ake karantawa a kowane sikanin kiɗa",
