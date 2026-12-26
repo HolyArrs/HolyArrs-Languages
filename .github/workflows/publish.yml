@@ -114,7 +114,7 @@ jobs:
       name: language-signing
       deployment: false   # keep the key protected, no public deployment record
     permissions:
-      # write: the run pushes state/lists.json to the published branch after a successful upload.
+      # write: the run pushes state/lists.json and site.json to the published branch after a successful upload.
       # Nothing is ever pushed to main.
       contents: write
     steps:
@@ -203,8 +203,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           bash list/.github/scripts/live.sh record "$RUNNER_TEMP/site" pub/state/lists.json
+          # The list holyarrs.com/add-ons/languages/ shows. The packs are live already, so a problem here only warns.
+          node list/.github/scripts/site_list.mjs "$RUNNER_TEMP/site/languages.json" pub/site.json || echo "::warning::site.json was not made: the languages page keeps its old list"
           cd pub
-          git add state/lists.json
+          git add -A
           if git diff --cached --quiet; then echo "record unchanged"; exit 0; fi
           git -c user.name=CoderLuii -c user.email=ship@coderluii.dev commit -m "Record signed lists from ${GITHUB_SHA}"
           git -c user.name=CoderLuii -c user.email=ship@coderluii.dev pull --rebase "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" published
