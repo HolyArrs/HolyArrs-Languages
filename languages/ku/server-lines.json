@@ -3061,5 +3061,6 @@
 	"server.health.does-not-answer-2": "bersivê nade: {d}",
 	"server.health.turned-down-the-sign-in": "têketin red kir",
 	"server.health.turned-down-the-sign-in-2": "têketin red kir: {d}",
-	"server.library.moved-files-to-library-folder-still": "{moved} dosye hatin veguhastin peldanka Pirtûkxaneyê {label}; hê di peldanka kevn de: {left}"
+	"server.library.moved-files-to-library-folder-still": "{moved} dosye hatin veguhastin peldanka Pirtûkxaneyê {label}; hê di peldanka kevn de: {left}",
+	"server.downloads.is-in-or-around-holyarrs-s": "{path} di nav daneyên HolyArrs bi xwe de ye an wan dihewîne"
 }

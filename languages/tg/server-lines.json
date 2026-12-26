@@ -3061,5 +3061,6 @@
 	"server.health.does-not-answer-2": "ҷавоб намедиҳад: {d}",
 	"server.health.turned-down-the-sign-in": "вурудро қабул накард",
 	"server.health.turned-down-the-sign-in-2": "вурудро қабул накард: {d}",
-	"server.library.moved-files-to-library-folder-still": "{moved} файл ба ҷузвдони Медиатека {label} кӯчонида шуд; дар ҷузвдони кӯҳна боқӣ монд: {left}"
+	"server.library.moved-files-to-library-folder-still": "{moved} файл ба ҷузвдони Медиатека {label} кӯчонида шуд; дар ҷузвдони кӯҳна боқӣ монд: {left}",
+	"server.downloads.is-in-or-around-holyarrs-s": "{path} дар дохили маълумоти худи HolyArrs аст ё онро дар бар мегирад"
 }

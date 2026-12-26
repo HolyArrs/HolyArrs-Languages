@@ -3061,5 +3061,6 @@
 	"server.health.does-not-answer-2": "ບໍ່ຕອບ: {d}",
 	"server.health.turned-down-the-sign-in": "ປະຕິເສດການເຂົ້າສູ່ລະບົບ",
 	"server.health.turned-down-the-sign-in-2": "ປະຕິເສດການເຂົ້າສູ່ລະບົບ: {d}",
-	"server.library.moved-files-to-library-folder-still": "ຍ້າຍ {moved} ໄຟລ໌ໄປໂຟນເດີຄັງສື່ {label} ແລ້ວ; ຍັງຢູ່ໃນໂຟນເດີເກົ່າ: {left}"
+	"server.library.moved-files-to-library-folder-still": "ຍ້າຍ {moved} ໄຟລ໌ໄປໂຟນເດີຄັງສື່ {label} ແລ້ວ; ຍັງຢູ່ໃນໂຟນເດີເກົ່າ: {left}",
+	"server.downloads.is-in-or-around-holyarrs-s": "{path} ຢູ່ໃນບ່ອນເກັບຂໍ້ມູນຂອງ HolyArrs ເອງ ຫຼື ມີຂໍ້ມູນນັ້ນຢູ່ຂ້າງໃນ"
 }

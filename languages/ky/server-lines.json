@@ -3061,5 +3061,6 @@
 	"server.health.does-not-answer-2": "жооп бербей жатат: {d}",
 	"server.health.turned-down-the-sign-in": "кирүүнү кабыл алган жок",
 	"server.health.turned-down-the-sign-in-2": "кирүүнү кабыл алган жок: {d}",
-	"server.library.moved-files-to-library-folder-still": "{moved} файл {label} Медиатека папкасына жылдырылды; эски папкада дагы эле калганы: {left}"
+	"server.library.moved-files-to-library-folder-still": "{moved} файл {label} Медиатека папкасына жылдырылды; эски папкада дагы эле калганы: {left}",
+	"server.downloads.is-in-or-around-holyarrs-s": "{path} HolyArrs колдонмосунун өз маалыматтарынын ичинде турат же аларды камтыйт"
 }
