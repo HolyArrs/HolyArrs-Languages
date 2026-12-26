@@ -111,7 +111,7 @@
 	"settings.users.custom": "Custom",
 	"settings.users.customHint": "Imong kaugalingong sagol sa mga switch sa ubos. Ilisan kini kon mopili ka ug preset; pilia pag-usab ang Custom aron mabalik kini.",
 	"settings.users.personalView": "Personal nga tan-aw",
-	"settings.users.personalViewText": "Ang Kalendaryo ug Umaabot karong semanaha mopakita lang sa ilang gina-follow ug sa mga show nga ilang natan-aw sa milabayng 12 ka bulan",
+	"settings.users.personalViewText": "Ang Kalendaryo ug Karong semanaha mopakita lang sa ilang gina-follow ug sa mga show nga ilang natan-aw sa milabayng 12 ka bulan",
 	"settings.users.ageRating": "Rating sa edad",
 	"settings.users.newPasswordFor": "Bag-ong password para kang {name}",
 	"settings.users.passwordNote": "Gamita kini kon nakalimot si {name} sa iyang password. Ma-sign out siya sa tanang device ug mo-sign in pag-usab gamit ang bag-o. Sultihi siya niini sa personal.",
