@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "পুনৰ সংযোগ কৰক",
+	"setup.testNow": "এতিয়াই টেষ্ট কৰক",
+	"setup.movies": "চিনেমা",
+	"setup.tvShows": "টিভি শ্ব’",
+	"setup.music": "সংগীত",
+	"setup.subtitles": "ছাবটাইটেল",
+	"setup.fullPath": "ফোল্ডাৰৰ সম্পূৰ্ণ পাথটো দিয়ক, যেনে {path}।",
+	"setup.folderUsed": "এই ফোল্ডাৰটো ইতিমধ্যে ব্যৱহাৰ হৈ আছে, বা ব্যৱহাৰ হৈ থকা এটা ফোল্ডাৰৰ ভিতৰত আছে।",
+	"setup.folderMissing": "সেই ফোল্ডাৰটো নাই। পাথটো পৰীক্ষা কৰক।",
+	"setup.addFolderOrOff": "এটা ফোল্ডাৰ যোগ কৰক, বা “এতিয়া এৰি যাওক” টিপক।",
+	"setup.notAnswering": "HolyArrs এপে সঁহাৰি দিয়া নাই। অলপ পাছত আকৌ চেষ্টা কৰক।",
+	"setup.addUserPasswordHint": "ব্যৱহাৰকাৰীৰ নাম আৰু পাছৱৰ্ড দিয়ক।",
+	"setup.folders": "ফোল্ডাৰ",
+	"setup.downloader": "ডাউনল’ডাৰ",
+	"setup.source": "ইনডেক্সাৰ",
+	"setup.alertsNeedKeyOne": "এলাৰ্ট: 1 টাক এটা কী লাগে",
+	"setup.alertsNeedKey": "এলাৰ্ট: {n} টাক এটা কী লাগে",
+	"setup.folderNoAccess": "HolyArrs এপে এই ফোল্ডাৰটো খুলিব নোৱাৰে। ইয়াৰ অনুমতিবোৰ পৰীক্ষা কৰক।",
+	"setup.folderCantUse": "HolyArrs এপে এই ফোল্ডাৰটো ব্যৱহাৰ কৰিব নোৱাৰে। পাথটো পৰীক্ষা কৰক।"
+}

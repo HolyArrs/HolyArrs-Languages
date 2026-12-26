@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "HolyArrs keur dieureunkeun.",
+	"settings.danger.couldnt": "Gagal: {action}",
+	"settings.danger.title": "Mimitian Deui & Pareuman",
+	"settings.danger.ownerOnly": "Ngan pamilik jeung admin",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "Enya, {action}",
+	"settings.danger.cancel": "Batal",
+	"settings.danger.expires": "Béak waktuna dina 60 dtk",
+	"settings.danger.wholeApp": "Aplikasi sagemblengna",
+	"settings.danger.intro": "Pilihan di dieu ngeureunkeun HolyArrs. Aturan restart Docker ngamimitianana deui dina sababaraha detik, iwal mun aturanana <code>no</code>; mun kitu, mimitian sorangan kontainerna. Unggal pilihan nanya heula.",
+	"settings.danger.restart": "Mimitian deui HolyArrs",
+	"settings.danger.safe": "Mimitian deui dina mode aman",
+	"settings.danger.shutdown": "Pareuman HolyArrs",
+	"settings.danger.safeNote": "Dimimitian sakali ngan maké asup, Setélan jeung Pustaka. Paké ieu mun aya fitur nu ngalantarankeun HolyArrs teu bisa dimimitian."
+}

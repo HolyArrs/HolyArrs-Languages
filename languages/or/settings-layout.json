@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "ସେଟିଂସ",
+	"settings.layout.home": "ହୋମ",
+	"settings.layout.sections": "ସେଟିଂସ ବିଭାଗ",
+	"settings.layout.needsAttention": "ଧ୍ୟାନ ଦରକାର",
+	"settings.layout.needsAttentionLower": "ଧ୍ୟାନ ଦରକାର",
+	"settings.layout.blocked": "ଆପଣ ଏହାକୁ ବଦଳାଇ ପାରିବେ ନାହିଁ",
+	"settings.layout.backToSettings": "ସେଟିଂସକୁ ଫେରନ୍ତୁ",
+	"settings.layout.setPasswordFirst": "ପ୍ରଥମେ ଏକ ପାସୱାର୍ଡ ସେଟ କରନ୍ତୁ",
+	"settings.layout.setPasswordDesc": "କୀ, ପାସୱାର୍ଡ, ଲୋକ ଓ ବ୍ୟାକଅପ ପାଇଁ ଏକ HolyArrs ପାସୱାର୍ଡ ଦରକାର। ଆପଣଙ୍କର ଏଯାଏଁ ପାସୱାର୍ଡ ନାହିଁ।",
+	"settings.layout.setPasswordLabel": "ଏକ ପାସୱାର୍ଡ ସେଟ କରନ୍ତୁ",
+	"settings.layout.signInAgainTitle": "ପ୍ରଥମେ ପୁଣି ସାଇନ-ଇନ କରନ୍ତୁ",
+	"settings.layout.confirmPasswordLabel": "ଆପଣଙ୍କ ପାସୱାର୍ଡ ନିଶ୍ଚିତ କରନ୍ତୁ",
+	"settings.layout.confirmPasswordDesc": "କୀ, ପାସୱାର୍ଡ, ଲୋକ ଓ ବ୍ୟାକଅପ ପାଇଁ ଆପଣଙ୍କ ପାସୱାର୍ଡ ଦରକାର। ଏହା 10 ମିନିଟ ଯାଏଁ ଚଳେ।",
+	"settings.layout.backTo": "{name} ପୃଷ୍ଠାକୁ ଫେରନ୍ତୁ"
+}

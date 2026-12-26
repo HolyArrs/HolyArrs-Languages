@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "I-connect ang mga app sama sa Jellyseerr o Ombi. Kon kinsay pwedeng mag-request ug ang mga pag-aprobar naa sa",
+	"settings.requestApps.whoLink": "Mga user ug access › Mga request",
+	"settings.requestApps.howTitle": "Unsaon pag-connect ug usa",
+	"settings.requestApps.how": "Sa request app, idugang ang HolyArrs isip Sonarr o Radarr server gamit ang address niini nga server ug usa ka API key. Unya mosulod sa HolyArrs ang mga request niini sama sa uban.",
+	"settings.requestApps.keyLink": "Pagkuha ug API key sa Mga API key ›",
+	"settings.downloadApps.intro": "Kausa ra i-set up ang mga download ug indexer app, sa Mga download.",
+	"settings.downloadApps.downloaders": "Mga downloader",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd ug ubang download app",
+	"settings.downloadApps.indexers": "Mga indexer",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett ug ang mga site nga pangitaan sa HolyArrs"
+}

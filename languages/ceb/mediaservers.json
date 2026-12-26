@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Ablihi sa {name}",
+	"mediaservers.owned.title": "Ihapa ang mga library isip naa na",
+	"mediaservers.owned.hint": "Ang tanang pelikula ug show sa library nga gi-on dinhi giihap nga naa na sa Explore, sa mga page sa title, sa pagpangita ug sa Mga request, ug dili na i-request pag-usab. Dili kinahanglan sa HolyArrs ang mga file, busa haom kini sa debrid, .strm ug mga remote nga library.",
+	"mediaservers.owned.none": "Walay library sa pelikula o TV kini nga server.",
+	"mediaservers.owned.notRead": "Wala pa mabasa",
+	"mediaservers.owned.saved": "Na-save",
+	"mediaservers.owned.savedReading": "Na-save. Ginabasa na karon ang mga library",
+	"mediaservers.owned.saveFailed": "Wala ma-save ang mga library nga giihap nga naa na",
+	"mediaservers.read.title": "Mga library nga basahon sa HolyArrs",
+	"mediaservers.read.hint": "Ang history sa pagtan-aw, mga default nga track ug mga label mobasa lang sa mga library nga gi-on dinhi, aron magpabiling gamay ang load sa Plex.",
+	"mediaservers.read.saveFailed": "Wala ma-save ang mga library nga basahon"
+}

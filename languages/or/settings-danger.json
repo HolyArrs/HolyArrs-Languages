@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "HolyArrs ଅଟକୁଛି।",
+	"settings.danger.couldnt": "ବିଫଳ: {action}",
+	"settings.danger.title": "ରିଷ୍ଟାର୍ଟ ଓ ସଟ ଡାଉନ",
+	"settings.danger.ownerOnly": "କେବଳ ମାଲିକ ଓ ଆଡମିନମାନେ",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "ହଁ, {action}",
+	"settings.danger.cancel": "ବାତିଲ କରନ୍ତୁ",
+	"settings.danger.expires": "60 ସେକେଣ୍ଡରେ ସମୟ ସରିବ",
+	"settings.danger.wholeApp": "ପୂରା ଆପ",
+	"settings.danger.intro": "ଏଗୁଡ଼ିକ HolyArrs ଆପକୁ ଅଟକାଏ। Docker ଆପର ରିଷ୍ଟାର୍ଟ ନୀତି ଏହାକୁ କିଛି ସେକେଣ୍ଡରେ ପୁଣି ଆରମ୍ଭ କରେ, ଯଦି ନୀତିଟି <code>no</code> ନ ହୋଇଥାଏ; ସେପରି ହୋଇଥିଲେ କଣ୍ଟେନରକୁ ନିଜେ ଆରମ୍ଭ କରନ୍ତୁ। ପ୍ରତ୍ୟେକଟି ପ୍ରଥମେ ଆପଣଙ୍କୁ ପଚାରେ।",
+	"settings.danger.restart": "HolyArrs ରିଷ୍ଟାର୍ଟ କରନ୍ତୁ",
+	"settings.danger.safe": "ସେଫ ମୋଡରେ ରିଷ୍ଟାର୍ଟ କରନ୍ତୁ",
+	"settings.danger.shutdown": "ସଟ ଡାଉନ କରନ୍ତୁ",
+	"settings.danger.safeNote": "ଥରେ କେବଳ ସାଇନ-ଇନ, ସେଟିଂସ ଓ ଲାଇବ୍ରେରୀ ସହ ଆରମ୍ଭ ହୁଏ। କୌଣସି ଫିଚର ଯୋଗୁଁ HolyArrs ଆରମ୍ଭ ନ ହେଲେ ଏହାକୁ ବ୍ୟବହାର କରନ୍ତୁ।"
+}

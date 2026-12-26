@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "টিভি শ্ব’",
+	"metadata.details.movie": "চিনেমা",
+	"metadata.health.downTitle": "মেটাডেটা অফলাইন",
+	"metadata.health.down": "ই ঘূৰি নহালৈকে সন্ধান আৰু নতুন ছবি পজ হৈ থাকে। আপোনাৰ লাইব্ৰেৰীয়ে তেতিয়াও কাম কৰে।",
+	"metadata.health.back": "মেটাডেটা আকৌ অনলাইন",
+	"metadata.health.fakeIp": "আপোনাৰ ৰাউটাৰ বা VPN এ HolyArrs এপক এটা ভুৱা ঠিকনালৈ (198.18.x.x) পঠিয়াই আছে। ই সাধাৰণতে Clash বা Surge এপৰ পৰা হয়। ইয়াৰ ডাইৰেক্ট তালিকাত এইটো যোগ কৰক: {host}। তাতো কাম নহ’লে HOLYARRS_ALLOW_FAKEIP=1 ছেট কৰি HolyArrs ৰিষ্টাৰ্ট কৰক।"
+}

@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "HolyArrs ৰখোৱা হৈছে।",
+	"settings.danger.couldnt": "ব্যৰ্থ হ’ল: {action}",
+	"settings.danger.title": "ৰিষ্টাৰ্ট আৰু শ্বাট ডাউন",
+	"settings.danger.ownerOnly": "কেৱল গৰাকী আৰু এডমিনসকল",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "হয়, {action}",
+	"settings.danger.cancel": "বাতিল কৰক",
+	"settings.danger.expires": "60 ছেকেণ্ডত ম্যাদ উকলে",
+	"settings.danger.wholeApp": "গোটেই এপটো",
+	"settings.danger.intro": "এইবোৰে HolyArrs এপক ৰখায়। Docker এপৰ ৰিষ্টাৰ্ট নীতিয়ে কেইছেকেণ্ডমানতে ইয়াক আকৌ আৰম্ভ কৰে, কিন্তু নীতিটো <code>no</code> হ’লে নকৰে; তেতিয়া কণ্টেইনাৰটো নিজে আৰম্ভ কৰক। প্ৰতিটোৱে প্ৰথমে আপোনাক সোধে।",
+	"settings.danger.restart": "HolyArrs ৰিষ্টাৰ্ট কৰক",
+	"settings.danger.safe": "সুৰক্ষিত ম’ডত ৰিষ্টাৰ্ট কৰক",
+	"settings.danger.shutdown": "শ্বাট ডাউন কৰক",
+	"settings.danger.safeNote": "কেৱল ছাইন ইন, ছেটিং আৰু লাইব্ৰেৰীৰ সৈতে এবাৰ আৰম্ভ হয়। কোনো সুবিধাই HolyArrs এপক আৰম্ভ হ’বলৈ নিদিলে ব্যৱহাৰ কৰক।"
+}

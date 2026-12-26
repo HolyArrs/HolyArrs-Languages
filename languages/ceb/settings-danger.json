@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "Mohunong na ang HolyArrs.",
+	"settings.danger.couldnt": "Napakyas: {action}",
+	"settings.danger.title": "I-restart ug i-shut down",
+	"settings.danger.ownerOnly": "Para lang sa tag-iya ug mga admin",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "Oo, {action}",
+	"settings.danger.cancel": "I-cancel",
+	"settings.danger.expires": "Ma-expire sulod sa 60 seg",
+	"settings.danger.wholeApp": "Ang tibuok app",
+	"settings.danger.intro": "Kini mopahunong sa HolyArrs. Sugdan kini pag-usab sa restart policy sa Docker human sa pipila ka segundo, gawas kon <code>no</code> ang policy. Kon mao, ikaw na ang mosugod sa container. Mangutana una ang matag usa.",
+	"settings.danger.restart": "I-restart ang HolyArrs",
+	"settings.danger.safe": "I-restart sa safe mode",
+	"settings.danger.shutdown": "I-shut down",
+	"settings.danger.safeNote": "Mosugod kausa nga pag-sign in, Mga setting ug Library lang ang naa. Gamita kini kon naay feature nga nakapugong sa HolyArrs sa pagsugod."
+}

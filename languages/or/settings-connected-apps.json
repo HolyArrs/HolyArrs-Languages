@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Jellyseerr କିମ୍ବା Ombi ଭଳି ଆପ ସଂଯୋଗ କରନ୍ତୁ। କିଏ ଅନୁରୋଧ କରିପାରିବେ ଓ ମଞ୍ଜୁରିର ସେଟିଂସ ଏଠାରେ ଅଛି:",
+	"settings.requestApps.whoLink": "ୟୁଜର ଓ ଆକ୍ସେସ › ଅନୁରୋଧ",
+	"settings.requestApps.howTitle": "କିପରି ସଂଯୋଗ କରିବେ",
+	"settings.requestApps.how": "ଅନୁରୋଧ ଆପରେ, ଏହି ସର୍ଭରର ଠିକଣା ଓ ଏକ API କୀ ଦେଇ HolyArrs ଆପକୁ Sonarr କିମ୍ବା Radarr ସର୍ଭର ଭାବେ ଯୋଗ କରନ୍ତୁ। ତା’ପରେ ତାହାର ଅନୁରୋଧ ଅନ୍ୟ ଅନୁରୋଧ ଭଳି HolyArrs ଆପକୁ ଆସିବ।",
+	"settings.requestApps.keyLink": "“API କୀ” ପୃଷ୍ଠାରୁ API କୀ ନିଅନ୍ତୁ ›",
+	"settings.downloadApps.intro": "ଡାଉନଲୋଡ ଓ ଇଣ୍ଡେକ୍ସର ଆପ ଥରେ ମାତ୍ର ସେଟ କରାଯାଏ, “ଡାଉନଲୋଡ” ବିଭାଗରେ।",
+	"settings.downloadApps.downloaders": "ଡାଉନଲୋଡ ଆପ",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd ଓ ଅନ୍ୟ ଡାଉନଲୋଡ ଆପ",
+	"settings.downloadApps.indexers": "ଇଣ୍ଡେକ୍ସର",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett ଏବଂ HolyArrs ଖୋଜୁଥିବା ସାଇଟ"
+}

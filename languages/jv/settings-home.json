@@ -1,0 +1,11 @@
+{
+	"settings.home.advanced": "Lanjutan",
+	"settings.home.page": "{group} · kaca",
+	"settings.home.title": "Setèlan",
+	"settings.home.search": "Golèk ing setèlan",
+	"settings.home.matching": "Setèlan sing cocog",
+	"settings.home.noMatch": "Ora ana setèlan sing cocog",
+	"settings.home.noMatchText": "Coba tembung liya, kaya ta folder, kunci utawa tembung sandi.",
+	"settings.home.clear": "Kosongna panggolèkan",
+	"settings.home.statusLogs": "Status › Log (ing njaban Setèlan)"
+}
