@@ -252,7 +252,7 @@
 	"welcome.folders.addFolder": "Peldankê lê zêde bike",
 	"welcome.folders.remove": "{path} rake",
 	"welcome.folders.addPart": "Çalak bike û peldankekê lê zêde bike",
-	"welcome.folders.inUse": "Di vê peldankê de jixwe berhemên têxistî hene, lewma ew di dema sazkirinê de nayê rakirin. Tu dikarî wan paşê di Mîheng › Pirtûkxane de veguhêzî.",
+	"welcome.folders.inUse": "Di vê peldankê de jixwe berhemên têxistî hene, loma ew di dema sazkirinê de nayê rakirin. Tu dikarî wan paşê di Mîheng › Pirtûkxane de veguhêzî.",
 	"welcome.choose.nIndexers": "{n} îndekser",
 	"welcome.skipSetup": "Sazkirinê paşê biqedîne",
 	"welcome.finishSetup": "Sazkirinê biqedîne",
@@ -267,6 +267,6 @@
 	"welcome.dl.brings.progress": "Pêşketin di HolyArrs de xuya dibe",
 	"welcome.dl.brings.imports": "Dosyeyên qediyayî tên têxistin",
 	"welcome.dl.brings.stays": "{name} wek berê dixebite. HolyArrs tenê daxistinan lê zêde dike.",
-	"welcome.dl.keyNotBrought": "{app} kilîta API ya SABnzbd parve nake, lewma ew nehat anîn. Wê carekê ji SABnzbd bigire û li vir pêve bike.",
+	"welcome.dl.keyNotBrought": "{app} kilîta API ya SABnzbd parve nake, loma ew nehat anîn. Wê carekê ji SABnzbd bigire û li vir pêve bike.",
 	"welcome.dl.checked": "{name} bersiv da. Ji bo ku ew bimîne “{action}” bitikîne."
 }

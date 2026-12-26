@@ -21,7 +21,7 @@
 	"arrapi.seerr.urlBase": "URL base <code>{path}</code>, bi navnîşan û porta HolyArrs.",
 	"arrapi.seerr.keyUsed": "Kilîta ku bi {hint} diqede, çêker: {owner}, bikaranîna dawî: {ago}.",
 	"arrapi.seerr.keyNew": "Kilîta ku bi {hint} diqede, çêker: {owner}, hê nehatiye bikaranîn.",
-	"arrapi.seerr.ownerOff": "Hesabê {owner} neçalak e an êdî destûra wî tune ku Pirtûkxaneyê birêve bibe, lewma ev kilît tê redkirin. Yeke nû çêbike.",
+	"arrapi.seerr.ownerOff": "Hesabê {owner} neçalak e an êdî destûra wî tune ku Pirtûkxaneyê birêve bibe, loma ev kilît tê redkirin. Yeke nû çêbike.",
 	"arrapi.seerr.noKey": "Kilît tune",
 	"arrapi.seerr.urlCopied": "URL base hat kopîkirin",
 	"arrapi.seerr.copyUrl": "URL base ya {app} kopî bike",

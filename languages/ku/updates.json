@@ -50,7 +50,7 @@
 	"updates.inApp.fromUpdate": "Guhertoyeke ku ji sepanê hatiye sazkirin dixebite.",
 	"updates.inApp.rolledBack": "Bi xwe vegeriya: {text}",
 	"updates.inApp.wentBack": "Wek ku te xwest, dîsa {to} dixebite. {left} careke din nayê sazkirin; guhertoya din a nûtir wek her car tê pêşniyarkirin.",
-	"updates.inApp.execError": "Guhertoya daxistî nikarî li vir dest pê bike, lewma guhertoya di image de dixebite: {message}",
+	"updates.inApp.execError": "Guhertoya daxistî nikarî li vir dest pê bike, loma guhertoya di image de dixebite: {message}",
 	"updates.inApp.downloading": "{version} tê daxistin…",
 	"updates.inApp.checking": "{version} tê kontrolkirin…",
 	"updates.inApp.waiting": "Li benda qedandina {what}…",

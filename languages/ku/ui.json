@@ -5,7 +5,7 @@
 	"ui.confirm.twoFactorCode": "Koda têketina du-gavî",
 	"ui.confirm.confirm": "Piştrast bike",
 	"ui.confirm.cancel": "Betal bike",
-	"ui.confirm.localVisit": "Di vê serdanê de têketin nehat xwestin, lewma şîfreya te nayê piştrastkirin. Pêşî bi şîfreya xwe têkeve, paşê tu ê vegerî vir.",
+	"ui.confirm.localVisit": "Di vê serdanê de têketin nehat xwestin, loma şîfreya te nayê piştrastkirin. Pêşî bi şîfreya xwe têkeve, paşê tu ê vegerî vir.",
 	"ui.confirm.signInFirst": "Bi şîfreya xwe têkeve",
 	"ui.confirm.outsideAgain": "Ji bo piştrastkirina ku ev tu yî, dîsa bi {method} têkeve. Tu ê vegerî vir. Tu dikarî di Hesabê min de şîfreyeke HolyArrs jî deynî.",
 	"ui.confirm.signInAgainWith": "Dîsa bi {method} têkeve",
