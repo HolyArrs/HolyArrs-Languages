@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Ku fur {name}",
+	"mediaservers.owned.title": "Maktabadaha loo tiriyo kuwo aad leedahay",
+	"mediaservers.owned.hint": "Filim kasta iyo taxane kasta oo ku jira maktabad halkan laga daaray waxaa bogga Sahami, bogagga cinwaannada, raadinta iyo Codsiyada loogu tiriyaa wax aad leedahay, mar kalena lama codsado. HolyArrs uma baahna faylasha, sidaas darteed tani waxay ku habboon tahay debrid, .strm iyo maktabadaha meel fog.",
+	"mediaservers.owned.none": "Server-kan ma laha maktabado filimaan ama taxanayaal.",
+	"mediaservers.owned.notRead": "Weli lama akhrin",
+	"mediaservers.owned.saved": "La kaydiyay",
+	"mediaservers.owned.savedReading": "Waa la kaydiyay. Maktabadaha hadda waa la akhrinayaa",
+	"mediaservers.owned.saveFailed": "Maktabadaha aad leedahay lama kaydin karin",
+	"mediaservers.read.title": "Maktabadaha uu HolyArrs akhriyo",
+	"mediaservers.read.hint": "Taariikhda daawashada, codadka iyo qoraal-hoosaadyada caadiga ah iyo sumaduhu waxay akhriyaan oo keliya maktabadaha halkan laga daaray, si culayska Plex u yaraado.",
+	"mediaservers.read.saveFailed": "Maktabadaha la akhriyo lama kaydin karin"
+}

@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "Usoro TV",
+	"metadata.details.movie": "Ihe nkiri",
+	"metadata.health.downTitle": "Sava ozi nkọwa anaghị arụ ọrụ",
+	"metadata.health.down": "Nchọ na foto ọhụrụ ga-akwụsịtụ ruo mgbe ọ ga-alaghachi. Ọba gị ka na-arụ ọrụ.",
+	"metadata.health.back": "Sava ozi nkọwa na-arụkwa ọrụ ọzọ",
+	"metadata.health.fakeIp": "Rawụta ma ọ bụ VPN gị na-eduga HolyArrs n'adreesị adịgboroja (198.18.x.x). Nke a na-esikarị na Clash ma ọ bụ Surge. Tinye {host} na ndepụta njikọ ozugbo ya. Ọ bụrụ na nke ahụ enyereghị aka, tọọ HOLYARRS_ALLOW_FAKEIP=1 ma malitegharịa HolyArrs."
+}

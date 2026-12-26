@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "Saituna",
+	"settings.layout.home": "Shafin farko",
+	"settings.layout.sections": "Sassan saituna",
+	"settings.layout.needsAttention": "Na buƙatar kulawa",
+	"settings.layout.needsAttentionLower": "na buƙatar kulawa",
+	"settings.layout.blocked": "Ba za ku iya canza wannan ba",
+	"settings.layout.backToSettings": "Koma Saituna",
+	"settings.layout.setPasswordFirst": "Ku fara saita kalmar sirri",
+	"settings.layout.setPasswordDesc": "Mabuɗai, kalmomin sirri, mutane da kwafin ajiya na buƙatar kalmar sirri ta HolyArrs. Ba ku da ita tukuna.",
+	"settings.layout.setPasswordLabel": "Saita kalmar sirri",
+	"settings.layout.signInAgainTitle": "Ku fara sake shiga",
+	"settings.layout.confirmPasswordLabel": "Tabbatar da kalmar sirrinku",
+	"settings.layout.confirmPasswordDesc": "Mabuɗai, kalmomin sirri, mutane da kwafin ajiya na buƙatar kalmar sirrinku. Tana aiki na minti 10.",
+	"settings.layout.backTo": "Koma zuwa {name}"
+}

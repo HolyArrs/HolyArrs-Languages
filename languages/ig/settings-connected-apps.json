@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Jikọọ ngwa ndị dị ka Jellyseerr ma ọ bụ Ombi. Onye nwere ike ịrịọ ihe na nkwado dị na",
+	"settings.requestApps.whoLink": "Ndị ọrụ na ikike › Arịrịọ",
+	"settings.requestApps.howTitle": "Otu esi ejikọ otu",
+	"settings.requestApps.how": "Na ngwa arịrịọ ahụ, tinye HolyArrs dị ka sava Sonarr ma ọ bụ Radarr, jiri adreesị sava a na igodo API. Arịrịọ ya na-abịazi na HolyArrs dị ka ndị ọzọ niile.",
+	"settings.requestApps.keyLink": "Nweta igodo API n'Igodo API ›",
+	"settings.downloadApps.intro": "A na-ahazi ngwa mbudata na indeksa otu ugboro, na Mbudata.",
+	"settings.downloadApps.downloaders": "Ngwa mbudata",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd na ngwa mbudata ndị ọzọ",
+	"settings.downloadApps.indexers": "Indeksa",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett na saịtị ndị HolyArrs na-achọ ihe na ha"
+}

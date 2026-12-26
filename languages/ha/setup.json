@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "Sake haɗawa",
+	"setup.testNow": "Gwada yanzu",
+	"setup.movies": "Fina-finai",
+	"setup.tvShows": "Shirye-shiryen TV",
+	"setup.music": "Kiɗa",
+	"setup.subtitles": "Subtitles",
+	"setup.fullPath": "Ku yi amfani da cikakkiyar hanyar babban fayil, kamar {path}.",
+	"setup.folderUsed": "An riga ana amfani da wannan babban fayil ɗin, ko yana cikin wani da ake amfani da shi.",
+	"setup.folderMissing": "Babu wannan babban fayil ɗin. Ku duba hanyar.",
+	"setup.addFolderOrOff": "Ku ƙara babban fayil, ko ku danna Tsallake yanzu.",
+	"setup.notAnswering": "HolyArrs ba ta amsawa. Ku sake gwadawa nan da ɗan lokaci.",
+	"setup.addUserPasswordHint": "Ku ƙara sunan mai amfani da kalmar sirri.",
+	"setup.folders": "Manyan fayiloli",
+	"setup.downloader": "Manhajar saukewa",
+	"setup.source": "Indexer",
+	"setup.alertsNeedKeyOne": "Faɗakarwa: 1 na buƙatar mabuɗi",
+	"setup.alertsNeedKey": "Faɗakarwa: {n} na buƙatar mabuɗi",
+	"setup.folderNoAccess": "HolyArrs ba za ta iya buɗe wannan babban fayil ɗin ba. Ku duba izininsa.",
+	"setup.folderCantUse": "HolyArrs ba za ta iya amfani da wannan babban fayil ɗin ba. Ku duba hanyar."
+}

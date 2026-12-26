@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "HolyArrs na-akwụsị.",
+	"settings.danger.couldnt": "Emezughị: {action}",
+	"settings.danger.title": "Malitegharịa ma ọ bụ gbanyụọ",
+	"settings.danger.ownerOnly": "Naanị onye nwe ya na ndị nchịkwa",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "Ee, {action}",
+	"settings.danger.cancel": "Kagbuo",
+	"settings.danger.expires": "Oge ga-agwụ na sekọnd 60",
+	"settings.danger.wholeApp": "Ngwa a dum",
+	"settings.danger.intro": "Ihe atọ ndị a na-akwụsị HolyArrs. Iwu mmalitegharị nke Docker na-amalite ya ọzọ n'ime sekọnd ole na ole, belụsọ ma iwu ahụ bụ <code>no</code>; mgbe ahụ, malite kọntena ahụ n'onwe gị. Nke ọ bụla na-ebu ụzọ ajụ gị.",
+	"settings.danger.restart": "Malitegharịa HolyArrs",
+	"settings.danger.safe": "Malitegharịa n'ọnọdụ nchebe",
+	"settings.danger.shutdown": "Gbanyụọ HolyArrs",
+	"settings.danger.safeNote": "Ọ na-amalite otu ugboro na naanị mbanye, Ntọala na Ọba. Jiri ya mgbe otu akụkụ ngwa na-egbochi HolyArrs ịmalite."
+}

@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "Tún so pọ̀",
+	"setup.testNow": "Dán an wò báyìí",
+	"setup.movies": "Fíìmù",
+	"setup.tvShows": "Eré TV",
+	"setup.music": "Orin",
+	"setup.subtitles": "Àkọlé ìsàlẹ̀",
+	"setup.fullPath": "Lo ọ̀nà fódà ní kíkún, bíi {path}.",
+	"setup.folderUsed": "A ti ń lo fódà yìí, tàbí ó wà nínú èyí tí a ti ń lò.",
+	"setup.folderMissing": "Fódà yẹn kò sí. Yẹ ọ̀nà náà wò.",
+	"setup.addFolderOrOff": "Fi fódà kan kún un, tàbí tẹ Fò ó ná.",
+	"setup.notAnswering": "HolyArrs kò dáhùn. Tún gbìyànjú láìpẹ́.",
+	"setup.addUserPasswordHint": "Tẹ orúkọ olùlò àti ọ̀rọ̀ ìgbaniwọlé.",
+	"setup.folders": "Fódà",
+	"setup.downloader": "Áàpù ìgbàsílẹ̀",
+	"setup.source": "Atọ́ka",
+	"setup.alertsNeedKeyOne": "Ìtanilólobó: 1 nílò kọ́kọ́rọ́",
+	"setup.alertsNeedKey": "Ìtanilólobó: {n} nílò kọ́kọ́rọ́",
+	"setup.folderNoAccess": "HolyArrs kò lè ṣí fódà yìí. Yẹ àwọn ìyọ̀nda rẹ̀ wò.",
+	"setup.folderCantUse": "HolyArrs kò lè lo fódà yìí. Yẹ ọ̀nà náà wò."
+}

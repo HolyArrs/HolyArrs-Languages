@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "Jikọọ ọzọ",
+	"setup.testNow": "Nwalee ugbu a",
+	"setup.movies": "Ihe nkiri",
+	"setup.tvShows": "Usoro TV",
+	"setup.music": "Egwu",
+	"setup.subtitles": "Sọbtaịtụl",
+	"setup.fullPath": "Jiri ụzọ folda zuru oke, dị ka {path}.",
+	"setup.folderUsed": "A na-ejilarị folda a, ma ọ bụ ọ dị n'ime nke a na-ejilarị.",
+	"setup.folderMissing": "Folda ahụ adịghị. Nyochaa ụzọ folda.",
+	"setup.addFolderOrOff": "Tinye folda, ma ọ bụ pịa Mafee ugbu a.",
+	"setup.notAnswering": "HolyArrs anaghị aza. Nwaa ọzọ mgbe obere oge gasịrị.",
+	"setup.addUserPasswordHint": "Tinye aha onye ọrụ na paswọọdụ.",
+	"setup.folders": "Folda",
+	"setup.downloader": "Ngwa mbudata",
+	"setup.source": "Indeksa",
+	"setup.alertsNeedKeyOne": "Ọkwa: 1 chọrọ igodo",
+	"setup.alertsNeedKey": "Ọkwa: {n} chọrọ igodo",
+	"setup.folderNoAccess": "HolyArrs enweghị ike imepe folda a. Nyochaa ikike ya.",
+	"setup.folderCantUse": "HolyArrs enweghị ike iji folda a. Nyochaa ụzọ folda."
+}

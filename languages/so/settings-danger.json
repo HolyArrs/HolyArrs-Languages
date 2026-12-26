@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "HolyArrs wuu istaagayaa.",
+	"settings.danger.couldnt": "Fashilmay: {action}",
+	"settings.danger.title": "Dib u bilowga iyo daminta",
+	"settings.danger.ownerOnly": "Milkiilaha iyo maamulayaasha oo keliya",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "Haa, {action}",
+	"settings.danger.cancel": "Baaji",
+	"settings.danger.expires": "60 ilb ka dib lama xaqiijin karo",
+	"settings.danger.wholeApp": "Abka oo dhan",
+	"settings.danger.intro": "Kuwani waxay joojiyaan HolyArrs. Siyaasadda dib u bilowga ee Docker ayaa dhowr ilbiriqsi gudahood mar kale u bilowda, haddii aysan ahayn <code>no</code>; markaas adigu container-ka bilow. Mid kasta marka hore wuu ku weydiinayaa.",
+	"settings.danger.restart": "Dib u bilow HolyArrs",
+	"settings.danger.safe": "Dib ugu bilow habka badbaadada",
+	"settings.danger.shutdown": "Dami HolyArrs",
+	"settings.danger.safeNote": "Hal mar ayuu ku bilaabmaa gelitaanka, Dejimaha iyo Maktabadda oo keliya. Isticmaal marka astaani HolyArrs u diiddo inuu bilowdo."
+}

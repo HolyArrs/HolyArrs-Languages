@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Ku xir ababka sida Jellyseerr ama Ombi. Cidda wax codsan karta iyo ansixintu waxay ku jiraan",
+	"settings.requestApps.whoLink": "Isticmaalayaasha iyo gelitaanka › Codsiyada",
+	"settings.requestApps.howTitle": "Sida mid loogu xiro",
+	"settings.requestApps.how": "Abka codsiyada, HolyArrs ugu dar server Sonarr ama Radarr ahaan, adigoo isticmaalaya ciwaanka server-kan iyo fure API. Codsiyadiisu markaas HolyArrs ayay u yimaadaan sida kuwa kale.",
+	"settings.requestApps.keyLink": "Fure API ka hel Furayaasha API ›",
+	"settings.downloadApps.intro": "Ababka soo dejinta iyo indexer-rada hal mar ayaa la dejiyaa, Soo dejinta gudaheeda.",
+	"settings.downloadApps.downloaders": "Soo-dejiyayaal",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd iyo ababka kale ee soo dejinta",
+	"settings.downloadApps.indexers": "Indexer-ro",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett iyo bogagga HolyArrs wax ka raadiyo"
+}

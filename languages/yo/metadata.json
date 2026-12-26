@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "Eré TV",
+	"metadata.details.movie": "Fíìmù",
+	"metadata.health.downTitle": "Dátà àlàyé kò ṣiṣẹ́",
+	"metadata.health.down": "Ìwákiri àti àwòrán tuntun dúró ná títí ó fi máa padà. Àkójọ rẹ ṣì ń ṣiṣẹ́.",
+	"metadata.health.back": "Dátà àlàyé ti padà ń ṣiṣẹ́",
+	"metadata.health.fakeIp": "Router tàbí VPN rẹ ń darí HolyArrs sí àdírẹ́ẹ̀sì ayédèrú (198.18.x.x). Clash tàbí Surge ló sábà máa ń fa èyí. Fi {host} kún àtòkọ direct rẹ̀. Tí ìyẹn kò bá ràn ọ́ lọ́wọ́, yan HOLYARRS_ALLOW_FAKEIP=1, kí o sì tún HolyArrs bẹ̀rẹ̀."
+}

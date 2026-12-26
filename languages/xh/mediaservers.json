@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Vula ku-{name}",
+	"mediaservers.owned.title": "Bala iiLayibrari njengezinto osele unazo",
+	"mediaservers.owned.hint": "Yonke imuvi nenkqubo ekwiLayibrari evulwe apha ibalwa njengosele unayo kwiphepha elithi “Phonononga”, kumaphepha ezihloko, xa ukhangela nakwizicelo, kwaye ayiphindi icelwe. I-HolyArrs ayizidingi iifayile, ngoko oku kulungele i-debrid, i-.strm neeLayibrari ezikude.",
+	"mediaservers.owned.none": "Le seva ayinazo iiLayibrari zeemuvi okanye ze-TV.",
+	"mediaservers.owned.notRead": "Ayikafundwa",
+	"mediaservers.owned.saved": "Igciniwe",
+	"mediaservers.owned.savedReading": "Igciniwe. Kufundwa iiLayibrari ngoku",
+	"mediaservers.owned.saveFailed": "Akukwazekanga ukugcina ukhetho lweeLayibrari osele unazo",
+	"mediaservers.read.title": "IiLayibrari ezifundwa yi-HolyArrs",
+	"mediaservers.read.hint": "Imbali yokubukela, iithrekhi zesandi nemibhalo engezantsi eziqhelekileyo neeleyibhile zifunda kuphela iiLayibrari ezivulwe apha, ukuze i-Plex ingasindwa ngumsebenzi.",
+	"mediaservers.read.saveFailed": "Akukwazekanga ukugcina iiLayibrari eziza kufundwa"
+}
