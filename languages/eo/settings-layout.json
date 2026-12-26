@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "Agordoj",
+	"settings.layout.home": "Ĉefpaĝo",
+	"settings.layout.sections": "Sekcioj de la agordoj",
+	"settings.layout.needsAttention": "Bezonas atenton",
+	"settings.layout.needsAttentionLower": "bezonas atenton",
+	"settings.layout.blocked": "Vi ne povas ŝanĝi ĉi tion",
+	"settings.layout.backToSettings": "Reen al Agordoj",
+	"settings.layout.setPasswordFirst": "Unue agordu pasvorton",
+	"settings.layout.setPasswordDesc": "Ŝlosiloj, pasvortoj, homoj kaj savkopioj postulas pasvorton de HolyArrs. Vi ankoraŭ ne havas ĝin.",
+	"settings.layout.setPasswordLabel": "Agordi pasvorton",
+	"settings.layout.signInAgainTitle": "Unue ensalutu denove",
+	"settings.layout.confirmPasswordLabel": "Konfirmu vian pasvorton",
+	"settings.layout.confirmPasswordDesc": "Ŝlosiloj, pasvortoj, homoj kaj savkopioj postulas vian pasvorton. Tio validas dum 10 minutoj.",
+	"settings.layout.backTo": "Reen al {name}"
+}

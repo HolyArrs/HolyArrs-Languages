@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "Dîsa girê bide",
+	"setup.testNow": "Niha biceribîne",
+	"setup.movies": "Fîlm",
+	"setup.tvShows": "Rêzefîlm",
+	"setup.music": "Muzîk",
+	"setup.subtitles": "Binnivîs",
+	"setup.fullPath": "Rêya peldankê ya tevahî bi kar bîne, wek {path}.",
+	"setup.folderUsed": "Ev peldank jixwe tê bikaranîn, an di hundirê yeke wisa de ye.",
+	"setup.folderMissing": "Peldankeke wisa tune. Rêyê kontrol bike.",
+	"setup.addFolderOrOff": "Peldankekê lê zêde bike, an “Niha derbas bike” bitikîne.",
+	"setup.notAnswering": "HolyArrs bersivê nade. Piştî bîskekê dîsa biceribîne.",
+	"setup.addUserPasswordHint": "Navê bikarhêner û şîfreyê lê zêde bike.",
+	"setup.folders": "Peldank",
+	"setup.downloader": "Sepana daxistinê",
+	"setup.source": "Îndekser",
+	"setup.alertsNeedKeyOne": "Hişyarî: kilîta 1 hebê kêm e",
+	"setup.alertsNeedKey": "Hişyarî: kilîta {n} heban kêm e",
+	"setup.folderNoAccess": "HolyArrs nikare vê peldankê veke. Destûrên wê kontrol bike.",
+	"setup.folderCantUse": "HolyArrs nikare vê peldankê bi kar bîne. Rêyê kontrol bike."
+}

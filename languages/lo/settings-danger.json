@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "HolyArrs ກຳລັງຢຸດ.",
+	"settings.danger.couldnt": "ບໍ່ສຳເລັດ: {action}",
+	"settings.danger.title": "ຣີສະຕາດ ແລະ ປິດລະບົບ",
+	"settings.danger.ownerOnly": "ສະເພາະເຈົ້າຂອງ ແລະ ຜູ້ເບິ່ງແຍງ",
+	"settings.danger.ask": "{label} ບໍ?",
+	"settings.danger.yes": "ແມ່ນ, {action}",
+	"settings.danger.cancel": "ຍົກເລີກ",
+	"settings.danger.expires": "ໝົດອາຍຸໃນ 60 ວິນາທີ",
+	"settings.danger.wholeApp": "ທັງແອັບ",
+	"settings.danger.intro": "ທັງສາມຢ່າງນີ້ຈະຢຸດ HolyArrs. ນະໂຍບາຍຣີສະຕາດຂອງ Docker ຈະເລີ່ມໃຫ້ໃໝ່ໃນອີກບໍ່ເທົ່າໃດວິນາທີ ຍົກເວັ້ນເມື່ອນະໂຍບາຍແມ່ນ <code>no</code>. ໃນກໍລະນີນັ້ນ ໃຫ້ເລີ່ມຄອນເທນເນີດ້ວຍຕົນເອງ. ທຸກຢ່າງຈະຖາມກ່ອນ.",
+	"settings.danger.restart": "ຣີສະຕາດ HolyArrs",
+	"settings.danger.safe": "ຣີສະຕາດໃນໂໝດປອດໄພ",
+	"settings.danger.shutdown": "ປິດລະບົບ",
+	"settings.danger.safeNote": "ເລີ່ມ 1 ຄັ້ງໂດຍມີແຕ່ການເຂົ້າສູ່ລະບົບ ການຕັ້ງຄ່າ ແລະ ຄັງສື່. ໃຊ້ເມື່ອມີຄຸນສົມບັດໃດເຮັດໃຫ້ HolyArrs ເລີ່ມບໍ່ໄດ້."
+}

@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "ການຕັ້ງຄ່າ",
+	"settings.layout.home": "ໜ້າຫຼັກ",
+	"settings.layout.sections": "ພາກສ່ວນຂອງການຕັ້ງຄ່າ",
+	"settings.layout.needsAttention": "ຕ້ອງກວດເບິ່ງ",
+	"settings.layout.needsAttentionLower": "ຕ້ອງກວດເບິ່ງ",
+	"settings.layout.blocked": "ທ່ານປ່ຽນສ່ວນນີ້ບໍ່ໄດ້",
+	"settings.layout.backToSettings": "ກັບຄືນໄປ ການຕັ້ງຄ່າ",
+	"settings.layout.setPasswordFirst": "ຕັ້ງລະຫັດຜ່ານກ່ອນ",
+	"settings.layout.setPasswordDesc": "ກະແຈ, ລະຫັດຜ່ານ, ຜູ້ໃຊ້ ແລະ ຂໍ້ມູນສຳຮອງຕ້ອງໃຊ້ລະຫັດຜ່ານ HolyArrs. ທ່ານຍັງບໍ່ມີ.",
+	"settings.layout.setPasswordLabel": "ຕັ້ງລະຫັດຜ່ານ",
+	"settings.layout.signInAgainTitle": "ເຂົ້າສູ່ລະບົບອີກຄັ້ງກ່ອນ",
+	"settings.layout.confirmPasswordLabel": "ຢືນຢັນລະຫັດຜ່ານຂອງທ່ານ",
+	"settings.layout.confirmPasswordDesc": "ກະແຈ, ລະຫັດຜ່ານ, ຜູ້ໃຊ້ ແລະ ຂໍ້ມູນສຳຮອງຕ້ອງໃຊ້ລະຫັດຜ່ານຂອງທ່ານ. ການຢືນຢັນໃຊ້ໄດ້ 10 ນາທີ.",
+	"settings.layout.backTo": "ກັບຄືນໄປ {name}"
+}

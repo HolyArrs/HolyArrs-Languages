@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Jellyseerr же Ombi сыяктуу колдонмолорду туташтырыңыз. Ким сурай аларын жана жактырууларды бул жерден жөндөңүз",
+	"settings.requestApps.whoLink": "Колдонуучулар жана уруксаттар › Сурамдар",
+	"settings.requestApps.howTitle": "Кантип туташтыруу керек",
+	"settings.requestApps.how": "Сурам колдонмосунда HolyArrs колдонмосун бул сервердин дареги жана API ачкычы менен Sonarr же Radarr сервери катары кошуңуз. Андан кийин анын сурамдары HolyArrs колдонмосуна башкалары сыяктуу эле түшөт.",
+	"settings.requestApps.keyLink": "«API ачкычтары» барагынан API ачкычын алыңыз ›",
+	"settings.downloadApps.intro": "Жүктөп алуу жана индексатор колдонмолору «Жүктөөлөр» бөлүмүндө бир жолу жөндөлөт.",
+	"settings.downloadApps.downloaders": "Жүктөгүчтөр",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd жана башка жүктөп алуу колдонмолору",
+	"settings.downloadApps.indexers": "Индексаторлор",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett жана HolyArrs издеген сайттар"
+}

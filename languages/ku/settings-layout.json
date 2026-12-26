@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "Mîheng",
+	"settings.layout.home": "Destpêk",
+	"settings.layout.sections": "Komên mîhengan",
+	"settings.layout.needsAttention": "Bala te dixwaze",
+	"settings.layout.needsAttentionLower": "bala te dixwaze",
+	"settings.layout.blocked": "Tu nikarî vê biguherînî",
+	"settings.layout.backToSettings": "Vegere Mîhengan",
+	"settings.layout.setPasswordFirst": "Pêşî şîfreyekê deyne",
+	"settings.layout.setPasswordDesc": "Ji bo kilît, şîfre, kes û kopiyên ewlehiyê şîfreyeke HolyArrs pêwîst e. Şîfreya te hê tune.",
+	"settings.layout.setPasswordLabel": "Şîfreyekê deyne",
+	"settings.layout.signInAgainTitle": "Pêşî dîsa têkeve",
+	"settings.layout.confirmPasswordLabel": "Şîfreya xwe piştrast bike",
+	"settings.layout.confirmPasswordDesc": "Ji bo kilît, şîfre, kes û kopiyên ewlehiyê şîfreya te pêwîst e. 10 deqeyan derbasdar e.",
+	"settings.layout.backTo": "Vegere {name}"
+}

@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "Сериал",
+	"metadata.details.movie": "Тасма",
+	"metadata.health.downTitle": "Метамаалымат жеткиликсиз",
+	"metadata.health.down": "Ал кайтып келгенче издөө жана жаңы сүрөттөр паузада. Медиатекаңыз иштей берет.",
+	"metadata.health.back": "Метамаалымат кайра жеткиликтүү",
+	"metadata.health.fakeIp": "Роутериңиз же VPN HolyArrs колдонмосун жасалма дарекке (198.18.x.x) жөнөтүп жатат. Көбүнчө муну Clash же Surge кылат. {host} дарегин анын түз туташуулар тизмесине кошуңуз. Бул жардам бербесе, HOLYARRS_ALLOW_FAKEIP=1 деп коюп, HolyArrs колдонмосун кайра иштетиңиз."
+}

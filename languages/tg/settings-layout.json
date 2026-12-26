@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "Танзимот",
+	"settings.layout.home": "Саҳифаи асосӣ",
+	"settings.layout.sections": "Бахшҳои танзимот",
+	"settings.layout.needsAttention": "Диққат лозим аст",
+	"settings.layout.needsAttentionLower": "диққат лозим аст",
+	"settings.layout.blocked": "Шумо инро иваз карда наметавонед",
+	"settings.layout.backToSettings": "Бозгашт ба Танзимот",
+	"settings.layout.setPasswordFirst": "Аввал ниҳонвожа муқаррар кунед",
+	"settings.layout.setPasswordDesc": "Барои калидҳо, ниҳонвожаҳо, одамон ва нусхаҳои эҳтиётӣ ниҳонвожаи HolyArrs лозим аст. Шумо ҳоло онро надоред.",
+	"settings.layout.setPasswordLabel": "Муқаррар кардани ниҳонвожа",
+	"settings.layout.signInAgainTitle": "Аввал аз нав ворид шавед",
+	"settings.layout.confirmPasswordLabel": "Ниҳонвожаи худро тасдиқ кунед",
+	"settings.layout.confirmPasswordDesc": "Барои калидҳо, ниҳонвожаҳо, одамон ва нусхаҳои эҳтиётӣ ниҳонвожаи шумо лозим аст. 10 дақиқа эътибор дорад.",
+	"settings.layout.backTo": "Бозгашт ба {name}"
+}
