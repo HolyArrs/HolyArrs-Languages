@@ -101,7 +101,7 @@
 	"health.link.subtitleSite": "Tranonkala dikanteny",
 	"health.live.working": "Miasa",
 	"health.log.error": "Fahadisoana",
-	"health.log.info": "Fampahafantarana",
+	"health.log.info": "Info",
 	"health.log.lines": "Andalana {from} ka hatramin'ny {to} amin'ny {total}, ny vaovao indrindra no voalohany.",
 	"health.log.noMatch": "Tsy misy andalana mifanaraka.",
 	"health.log.warning": "Fampitandremana",

@@ -239,7 +239,7 @@
 	"mediafiles.state.complete": "Feno",
 	"mediafiles.view.out": "Fivoahana {date}",
 	"mediafiles.view.homeRelease": "Ao an-trano manomboka ny {date}",
-	"mediafiles.view.inCinemas": "Ao amin'ny sinema {date}",
+	"mediafiles.view.inCinemas": "Sinema {date}",
 	"mediafiles.view.cinemas": "Sinema {date}",
 	"mediafiles.view.notKnown": "Tsy fantatra",
 	"mediafiles.view.ended": "Tapitra",

@@ -101,7 +101,7 @@
 	"health.link.subtitleSite": "Làrach fho-thiotalan",
 	"health.live.working": "Ag obrachadh",
 	"health.log.error": "Mearachd",
-	"health.log.info": "Fiosrachadh",
+	"health.log.info": "Fios",
 	"health.log.lines": "Loidhnichean {from} gu {to} à {total}, as ùire an toiseach.",
 	"health.log.noMatch": "Chan eil loidhne ann a tha a’ freagairt.",
 	"health.log.warning": "Rabhadh",

@@ -1,6 +1,6 @@
 {
 	"downloads.space.wait": "A’ feitheamh ri àite",
-	"downloads.space.unknown": "Cha ghabh an t-àite a sgrùdadh. Thoir sùil air na pasganan ann an Roghainnean > Làimhseachadh nan luchdaidhean a-nuas.",
+	"downloads.space.unknown": "Cha ghabh an t-àite a sgrùdadh. Thoir sùil air na pasganan ann an Roghainnean > Làimhseachadh luchdaidh.",
 	"downloads.space.control": "Cha b’ urrainn do HolyArrs an luchdadh a-nuas seo a chur na stad no leantainn air leis. Thoir sùil air an aplacaid luchdaidh.",
 	"downloads.space.behind": "A’ feitheamh ri {name}.",
 	"downloads.space.short": "Tha feum air {size} a bharrachd.",
@@ -757,7 +757,7 @@
 	"downloads.list.search": "Lorg sna luchdaidhean a-nuas",
 	"downloads.list.selectAll": "Tagh a h-uile luchdadh a-nuas",
 	"downloads.list.selectAllTitle": "Tagh na h-uile",
-	"downloads.list.setLimit": "Suidhich cuingeachadh astair",
+	"downloads.list.setLimit": "Cuingich an astar",
 	"downloads.list.speedSr": "Astar:",
 	"downloads.list.status": "Staid",
 	"downloads.list.swarmSort": "Sgaoth: seòrsaich a rèir",

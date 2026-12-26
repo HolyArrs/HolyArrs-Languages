@@ -239,7 +239,7 @@
 	"mediafiles.state.complete": "Coileanta",
 	"mediafiles.view.out": "A-mach {date}",
 	"mediafiles.view.homeRelease": "Sgaoileadh airson an taighe {date}",
-	"mediafiles.view.inCinemas": "Sna taighean-dhealbh {date}",
+	"mediafiles.view.inCinemas": "Taigh-dhealbh {date}",
 	"mediafiles.view.cinemas": "Taighean-dhealbh {date}",
 	"mediafiles.view.notKnown": "Gun fhios",
 	"mediafiles.view.ended": "Crìochnaichte",

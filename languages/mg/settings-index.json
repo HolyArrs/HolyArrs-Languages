@@ -285,7 +285,7 @@
 	"settings.index.api.api-routes.every-api-route.words": "api route endpoints openapi routes",
 	"settings.index.api.seerr-card.requests-from-seerr-and-overseerr.label": "Fangatahana avy amin'ny Seerr sy Overseerr",
 	"settings.index.api.seerr-card.requests-from-seerr-and-overseerr.words": "seerr overseerr jellyseerr sonarr radarr fangatahana ampifandraisina requests connect",
-	"settings.index.remote-access.remote-access.remote-access.label": "Fidirana avy lavitra",
+	"settings.index.remote-access.remote-access.remote-access.label": "Fidirana lavitra",
 	"settings.index.remote-access.remote-access.remote-access.words": "tailscale avy lavitra ivelan'ny trano finday tele acces a distance remote away from home phone tv tailnet",
 	"settings.index.move.page.import-from-other-apps.label": "Fampidirana avy amin'ny rindranasa taloha",
 	"settings.index.move.page.import-from-other-apps.words": "ampidirina afindra radarr sonarr lidarr prowlarr bazarr seerr overseerr import move migrate",
