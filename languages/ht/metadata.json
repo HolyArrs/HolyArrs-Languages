@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "Seri",
+	"metadata.details.movie": "Fim",
+	"metadata.health.downTitle": "Metadone pa disponib",
+	"metadata.health.down": "Rechèch ak nouvo imaj sou poz jiskaske li tounen. Bibliyotèk ou toujou mache.",
+	"metadata.health.back": "Metadone disponib ankò",
+	"metadata.health.fakeIp": "Routè ou oswa VPN ou voye HolyArrs sou yon fo adrès (198.18.x.x). Dabitid, sa soti nan Clash oswa Surge. Ajoute {host} nan lis dirèk li. Si sa pa ede, mete HOLYARRS_ALLOW_FAKEIP=1 epi redemare HolyArrs."
+}

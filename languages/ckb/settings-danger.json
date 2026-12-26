@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "HolyArrs دەوەستێت.",
+	"settings.danger.couldnt": "سەرکەوتوو نەبوو: {action}",
+	"settings.danger.title": "دەستپێکردنەوە و کوژاندنەوە",
+	"settings.danger.ownerOnly": "تەنیا خاوەن و بەڕێوەبەران",
+	"settings.danger.ask": "{label}؟",
+	"settings.danger.yes": "بەڵێ، {action}",
+	"settings.danger.cancel": "پاشگەزبوونەوە",
+	"settings.danger.expires": "دوای 60 چرکە بەسەر دەچێت",
+	"settings.danger.wholeApp": "هەموو ئەپەکە",
+	"settings.danger.intro": "ئەمانە HolyArrs دەوەستێنن. سیاسەتی دەستپێکردنەوەی Docker دوای چەند چرکەیەک دووبارە دەستی پێ دەکاتەوە، مەگەر سیاسەتەکە <code>no</code> بێت؛ ئەو کاتە خۆت کۆنتەینەرەکە دەست پێ بکە. هەر یەکێکیان سەرەتا پرسیار دەکات.",
+	"settings.danger.restart": "دەستپێکردنەوەی HolyArrs",
+	"settings.danger.safe": "دەستپێکردنەوە لە دۆخی پارێزراودا",
+	"settings.danger.shutdown": "کوژاندنەوە",
+	"settings.danger.safeNote": "یەک جار تەنیا بە چوونەژوورەوە، ڕێکخستنەکان و کتێبخانە دەست پێ دەکات. کاتێک بەکاری بهێنە کە تایبەتمەندییەک ڕێگە نادات HolyArrs دەست پێ بکات."
+}

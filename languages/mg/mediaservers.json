@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Sokafy ao amin'ny {name}",
+	"mediaservers.owned.title": "Isao ho efa anananao ny tahiry",
+	"mediaservers.owned.hint": "Isaina ho efa anananao ao amin'ny Fitsidihana, ny pejin'ny lohateny, ny fikarohana ary ny Fangatahana ny sarimihetsika sy andian-tantara rehetra ao amin'ny tahiry ampandehanina eto, ary tsy angatahina indray. Tsy mila ny rakitra ny HolyArrs, ka mety amin'ny debrid, .strm ary tahiry lavitra izany.",
+	"mediaservers.owned.none": "Tsy misy tahiry sarimihetsika na andian-tantara ity lohamilina ity.",
+	"mediaservers.owned.notRead": "Mbola tsy novakina",
+	"mediaservers.owned.saved": "Voatahiry",
+	"mediaservers.owned.savedReading": "Voatahiry. Eo am-pamakiana ny tahiry izao",
+	"mediaservers.owned.saveFailed": "Tsy voatahiry ny safidy momba ny tahiry efa anananao",
+	"mediaservers.read.title": "Tahiry vakin'ny HolyArrs",
+	"mediaservers.read.hint": "Ny tahiry ampandehanina eto ihany no vakin'ny tantaran'ny fijerena, ny feo sy dikanteny mahazatra ary ny etikety, mba tsy hanavesatra ny Plex.",
+	"mediaservers.read.saveFailed": "Tsy voatahiry ny safidy momba ny tahiry hovakina"
+}

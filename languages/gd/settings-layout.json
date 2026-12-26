@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "Roghainnean",
+	"settings.layout.home": "Dachaigh",
+	"settings.layout.sections": "Earrannan nan roghainnean",
+	"settings.layout.needsAttention": "Feumach air aire",
+	"settings.layout.needsAttentionLower": "feumach air aire",
+	"settings.layout.blocked": "Chan urrainn dhut seo atharrachadh",
+	"settings.layout.backToSettings": "Air ais dha na roghainnean",
+	"settings.layout.setPasswordFirst": "Suidhich facal-faire an toiseach",
+	"settings.layout.setPasswordDesc": "Tha facal-faire HolyArrs a dhìth airson iuchraichean, fhaclan-faire, dhaoine is lethbhreacan-glèidhidh. Chan eil fear agad fhathast.",
+	"settings.layout.setPasswordLabel": "Suidhich facal-faire",
+	"settings.layout.signInAgainTitle": "Clàraich a-steach a-rithist an toiseach",
+	"settings.layout.confirmPasswordLabel": "Dearbh am facal-faire agad",
+	"settings.layout.confirmPasswordDesc": "Tha am facal-faire agad a dhìth airson iuchraichean, fhaclan-faire, dhaoine is lethbhreacan-glèidhidh. Mairidh seo 10 mionaidean.",
+	"settings.layout.backTo": "Air ais gu {name}"
+}

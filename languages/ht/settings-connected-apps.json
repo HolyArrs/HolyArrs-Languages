@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Konekte aplikasyon tankou Jellyseerr oswa Ombi. Kiyès ki ka mande ak apwobasyon yo nan",
+	"settings.requestApps.whoLink": "Itilizatè ak aksè › Demann",
+	"settings.requestApps.howTitle": "Kijan pou konekte youn",
+	"settings.requestApps.how": "Nan aplikasyon demann nan, ajoute HolyArrs kòm yon sèvè Sonarr oswa Radarr ak adrès sèvè sa a ak yon kle API. Apre sa, demann li yo rive nan HolyArrs tankou tout lòt demann.",
+	"settings.requestApps.keyLink": "Jwenn yon kle API nan Kle API ›",
+	"settings.downloadApps.intro": "Ou konfigire aplikasyon telechajman ak endeksè yon sèl fwa, nan Telechajman.",
+	"settings.downloadApps.downloaders": "Aplikasyon telechajman",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd ak lòt aplikasyon telechajman",
+	"settings.downloadApps.indexers": "Endeksè",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett ak sit kote HolyArrs chèche"
+}
