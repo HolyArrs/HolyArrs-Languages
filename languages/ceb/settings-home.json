@@ -1,0 +1,11 @@
+{
+	"settings.home.advanced": "Advanced",
+	"settings.home.page": "{group} · page",
+	"settings.home.title": "Mga setting",
+	"settings.home.search": "Pangita sa mga setting",
+	"settings.home.matching": "Mga mitugmang setting",
+	"settings.home.noMatch": "Walay mitugmang setting",
+	"settings.home.noMatchText": "Sulayi ang laing pulong, sama sa folder, key o password.",
+	"settings.home.clear": "I-clear ang pagpangita",
+	"settings.home.statusLogs": "Status › Mga log (gawas sa Mga setting)"
+}

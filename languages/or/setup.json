@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "ପୁଣି ସଂଯୋଗ କରନ୍ତୁ",
+	"setup.testNow": "ଏବେ ଟେଷ୍ଟ କରନ୍ତୁ",
+	"setup.movies": "ଫିଲ୍ମ",
+	"setup.tvShows": "ଟିଭି ଶୋ",
+	"setup.music": "ସଙ୍ଗୀତ",
+	"setup.subtitles": "ସବଟାଇଟଲ",
+	"setup.fullPath": "ପୂରା ଫୋଲ୍ଡର ପାଥ ଦିଅନ୍ତୁ, ଯେପରି {path}।",
+	"setup.folderUsed": "ଏହି ଫୋଲ୍ଡର ଆଗରୁ ବ୍ୟବହାରରେ ଅଛି, କିମ୍ବା ବ୍ୟବହାରରେ ଥିବା ଏକ ଫୋଲ୍ଡର ଭିତରେ ଅଛି।",
+	"setup.folderMissing": "ସେହି ଫୋଲ୍ଡର ନାହିଁ। ପାଥଟି ଯାଞ୍ଚ କରନ୍ତୁ।",
+	"setup.addFolderOrOff": "ଏକ ଫୋଲ୍ଡର ଯୋଗ କରନ୍ତୁ, କିମ୍ବା “ଏବେ ପାଇଁ ଛାଡ଼ି ଦିଅନ୍ତୁ” ଦବାନ୍ତୁ।",
+	"setup.notAnswering": "HolyArrs ଉତ୍ତର ଦେଉନାହିଁ। କିଛି ସମୟ ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",
+	"setup.addUserPasswordHint": "ୟୁଜରନେମ ଓ ପାସୱାର୍ଡ ଦିଅନ୍ତୁ।",
+	"setup.folders": "ଫୋଲ୍ଡର",
+	"setup.downloader": "ଡାଉନଲୋଡ ଆପ",
+	"setup.source": "ଇଣ୍ଡେକ୍ସର",
+	"setup.alertsNeedKeyOne": "ଆଲର୍ଟ: 1 ଟିରେ କୀ ଦରକାର",
+	"setup.alertsNeedKey": "ଆଲର୍ଟ: {n} ଟିରେ କୀ ଦରକାର",
+	"setup.folderNoAccess": "HolyArrs ଏହି ଫୋଲ୍ଡର ଖୋଲିପାରୁନାହିଁ। ଏହାର ଅନୁମତି ଯାଞ୍ଚ କରନ୍ତୁ।",
+	"setup.folderCantUse": "HolyArrs ଏହି ଫୋଲ୍ଡର ବ୍ୟବହାର କରିପାରୁନାହିଁ। ପାଥଟି ଯାଞ୍ଚ କରନ୍ତୁ।"
+}

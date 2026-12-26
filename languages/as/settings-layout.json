@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "ছেটিং",
+	"settings.layout.home": "হ’ম",
+	"settings.layout.sections": "ছেটিঙৰ শিতানবোৰ",
+	"settings.layout.needsAttention": "মনোযোগৰ প্ৰয়োজন",
+	"settings.layout.needsAttentionLower": "মনোযোগৰ প্ৰয়োজন",
+	"settings.layout.blocked": "আপুনি এইটো সলনি কৰিব নোৱাৰে",
+	"settings.layout.backToSettings": "ছেটিংলৈ উভতি যাওক",
+	"settings.layout.setPasswordFirst": "প্ৰথমে এটা পাছৱৰ্ড ছেট কৰক",
+	"settings.layout.setPasswordDesc": "কী, পাছৱৰ্ড, লোক আৰু বেকআপৰ বাবে এটা HolyArrs পাছৱৰ্ড লাগে। আপোনাৰ এতিয়াও নাই।",
+	"settings.layout.setPasswordLabel": "এটা পাছৱৰ্ড ছেট কৰক",
+	"settings.layout.signInAgainTitle": "প্ৰথমে আকৌ ছাইন ইন কৰক",
+	"settings.layout.confirmPasswordLabel": "আপোনাৰ পাছৱৰ্ড নিশ্চিত কৰক",
+	"settings.layout.confirmPasswordDesc": "কী, পাছৱৰ্ড, লোক আৰু বেকআপৰ বাবে আপোনাৰ পাছৱৰ্ড লাগে। 10 মিনিটলৈ বৈধ।",
+	"settings.layout.backTo": "{name} পৃষ্ঠালৈ উভতি যাওক"
+}

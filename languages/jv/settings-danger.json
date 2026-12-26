@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "HolyArrs lagi mandheg.",
+	"settings.danger.couldnt": "Gagal: {action}",
+	"settings.danger.title": "Wiwiti manèh & patèni",
+	"settings.danger.ownerOnly": "Mung pamilik lan admin",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "Ya, {action}",
+	"settings.danger.cancel": "Batal",
+	"settings.danger.expires": "Entèk sajroné 60 dtk",
+	"settings.danger.wholeApp": "Aplikasi sakabèhé",
+	"settings.danger.intro": "Tombol-tombol iki mandhegaké HolyArrs. Aturan restart Docker miwiti HolyArrs manèh sajroné sawetara detik, kajaba yèn aturané <code>no</code>; yèn ngono, wiwiti dhéwé containeré. Saben tombol takon dhisik.",
+	"settings.danger.restart": "Wiwiti manèh HolyArrs",
+	"settings.danger.safe": "Wiwiti manèh ing mode aman",
+	"settings.danger.shutdown": "Patèni",
+	"settings.danger.safeNote": "Diwiwiti sepisan mung karo mlebu, Setèlan lan Pustaka. Anggo iki yèn ana fitur sing gawé HolyArrs ora bisa diwiwiti."
+}

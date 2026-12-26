@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "ଟିଭି ଶୋ",
+	"metadata.details.movie": "ଫିଲ୍ମ",
+	"metadata.health.downTitle": "ମେଟାଡାଟା ଅଫଲାଇନ",
+	"metadata.health.down": "ଏହା ଫେରିବା ଯାଏଁ ସନ୍ଧାନ ଓ ନୂଆ ଛବି ପଜ ରହିବ। ଆପଣଙ୍କ ଲାଇବ୍ରେରୀ ତଥାପି କାମ କରିବ।",
+	"metadata.health.back": "ମେଟାଡାଟା ପୁଣି ଅନଲାଇନ",
+	"metadata.health.fakeIp": "ଆପଣଙ୍କ ରାଉଟର କିମ୍ବା VPN HolyArrs ଆପକୁ ଏକ ନକଲି ଠିକଣାକୁ (198.18.x.x) ପଠାଉଛି। ଏହା ସାଧାରଣତଃ Clash କିମ୍ବା Surge ଯୋଗୁଁ ହୁଏ। {host} ଠିକଣାକୁ ତାହାର ସିଧା ସଂଯୋଗ ତାଲିକାରେ ଯୋଗ କରନ୍ତୁ। ସେଥିରେ କାମ ନ ହେଲେ HOLYARRS_ALLOW_FAKEIP=1 ସେଟ କରି HolyArrs ରିଷ୍ଟାର୍ଟ କରନ୍ତୁ।"
+}

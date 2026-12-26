@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "Setélan",
+	"settings.layout.home": "Tepas",
+	"settings.layout.sections": "Bagian setélan",
+	"settings.layout.needsAttention": "Perlu ditengetan",
+	"settings.layout.needsAttentionLower": "perlu ditengetan",
+	"settings.layout.blocked": "Ieu teu bisa dirobah ku anjeun",
+	"settings.layout.backToSettings": "Balik ka Setélan",
+	"settings.layout.setPasswordFirst": "Setél heula kecap sandi",
+	"settings.layout.setPasswordDesc": "Konci, kecap sandi, jalma jeung cadangan perlu kecap sandi HolyArrs. Anjeun can boga.",
+	"settings.layout.setPasswordLabel": "Setél kecap sandi",
+	"settings.layout.signInAgainTitle": "Asup deui heula",
+	"settings.layout.confirmPasswordLabel": "Konfirmasi kecap sandi anjeun",
+	"settings.layout.confirmPasswordDesc": "Konci, kecap sandi, jalma jeung cadangan perlu kecap sandi anjeun. Lumaku salila 10 menit.",
+	"settings.layout.backTo": "Balik ka {name}"
+}

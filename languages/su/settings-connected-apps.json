@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Sambungkeun aplikasi saperti Jellyseerr atawa Ombi. Saha nu bisa ménta jeung panyatujuan aya di",
+	"settings.requestApps.whoLink": "Pamaké & Aksés › Paménta",
+	"settings.requestApps.howTitle": "Cara nyambungkeunana",
+	"settings.requestApps.how": "Dina aplikasi paméntana, tambahkeun HolyArrs jadi server Sonarr atawa Radarr maké alamat server ieu jeung konci API. Sanggeus éta paméntana asup ka HolyArrs saperti paménta séjén.",
+	"settings.requestApps.keyLink": "Jieun konci API di Konci API ›",
+	"settings.downloadApps.intro": "Aplikasi undeuran jeung indexer cukup disetél sakali, di Undeuran.",
+	"settings.downloadApps.downloaders": "Pangundeur",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd jeung aplikasi undeuran séjén",
+	"settings.downloadApps.indexers": "Indexer",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett jeung situs nu ditéangan ku HolyArrs"
+}

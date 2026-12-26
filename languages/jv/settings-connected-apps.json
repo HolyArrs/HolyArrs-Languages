@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Sambungna aplikasi kaya Jellyseerr utawa Ombi. Sapa sing olèh njaluk lan nyetujoni ana ing",
+	"settings.requestApps.whoLink": "Panganggo & aksès › Panjaluk",
+	"settings.requestApps.howTitle": "Cara nyambungaké",
+	"settings.requestApps.how": "Ing aplikasi panjaluk, tambahna HolyArrs minangka server Sonarr utawa Radarr nganggo alamat server iki lan kunci API. Sawisé iku panjaluké mlebu HolyArrs kaya liyané.",
+	"settings.requestApps.keyLink": "Jupuk kunci API ing Kunci API ›",
+	"settings.downloadApps.intro": "Aplikasi undhuhan lan indexer disetèl sepisan, ing Undhuhan.",
+	"settings.downloadApps.downloaders": "Pangundhuh",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd lan aplikasi undhuhan liyané",
+	"settings.downloadApps.indexers": "Indexer",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett lan situs sing digolèki HolyArrs"
+}

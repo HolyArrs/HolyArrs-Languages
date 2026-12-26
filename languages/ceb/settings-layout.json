@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "Mga setting",
+	"settings.layout.home": "Home",
+	"settings.layout.sections": "Mga seksyon sa setting",
+	"settings.layout.needsAttention": "Kinahanglang tan-awon",
+	"settings.layout.needsAttentionLower": "kinahanglang tan-awon",
+	"settings.layout.blocked": "Dili nimo kini mausab",
+	"settings.layout.backToSettings": "Balik sa Mga setting",
+	"settings.layout.setPasswordFirst": "Pag-set una ug password",
+	"settings.layout.setPasswordDesc": "Ang mga key, password, tawo ug backup nagkinahanglan ug password sa HolyArrs. Wala pa kay password.",
+	"settings.layout.setPasswordLabel": "Pag-set ug password",
+	"settings.layout.signInAgainTitle": "Pag-sign in una pag-usab",
+	"settings.layout.confirmPasswordLabel": "Kumpirmaha ang imong password",
+	"settings.layout.confirmPasswordDesc": "Ang mga key, password, tawo ug backup nagkinahanglan sa imong password. Balido kini sulod sa 10 ka minuto.",
+	"settings.layout.backTo": "Balik sa {name}"
+}
