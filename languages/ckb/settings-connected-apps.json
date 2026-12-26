@@ -1,6 +1,6 @@
 {
 	"settings.requestApps.intro": "ئەپەکانی وەک Jellyseerr یان Ombi پەیوەست بکە. بۆ ئەوەی کێ دەتوانێت داوا بکات و بۆ پەسەندکردن، بڕۆ بۆ",
-	"settings.requestApps.whoLink": "بەکارهێنەران و دەستگەیشتن › داواکارییەکان",
+	"settings.requestApps.whoLink": "کەسەکان و دەستگەیشتن › داواکارییەکان",
 	"settings.requestApps.howTitle": "چۆن یەکێک پەیوەست بکەیت",
 	"settings.requestApps.how": "لە ئەپی داواکارییەکەدا، HolyArrs وەک سێرڤەرێکی Sonarr یان Radarr زیاد بکە، بە ناونیشانی ئەم سێرڤەرە و کلیلێکی API. پاشان داواکارییەکانی وەک هەر داواکارییەکی تر دەگەنە HolyArrs.",
 	"settings.requestApps.keyLink": "وەرگرتنی کلیلێکی API لە کلیلەکانی API ›",

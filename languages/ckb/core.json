@@ -159,7 +159,7 @@
 	"core.settings.sec.quality.label": "کوالیتیی میدیا",
 	"core.settings.sec.quality.line": "کام ڕیلیزەکان بەپێی پێویست باشن، لەگەڵ باشترکردن",
 	"core.settings.sec.quality.about": "پرۆفایلی کوالیتی کوالێتی باشترکردن نەبوو گەڕان دواخستن quality profiles custom formats cutoff upgrades missing search delay profiles",
-	"core.settings.sec.access.label": "بەکارهێنەران و دەستگەیشتن",
+	"core.settings.sec.access.label": "کەسەکان و دەستگەیشتن",
 	"core.settings.sec.access.line": "کەسەکان، داواکارییەکان و چۆنیەتیی چوونەژوورەوەیان",
 	"core.settings.sec.access.about": "داواکاری سنووری داواکاری وشەی تێپەڕ پاسوۆرد چاودێری منداڵ دەستگەیشتن لە دوورەوە ڕێگەپێدان requests request limits 2fa sso passwords parental controls remote access permissions",
 	"core.settings.sec.apps.label": "ئەپە پەیوەستەکان",

@@ -87,7 +87,7 @@
 	"core.settings.parts.about": "Karazana media sy fiasa: mandeha, miato na natsahatra",
 	"core.settings.outsideLists.label": "Lisitra sy fanarahana",
 	"core.settings.outsideLists.about": "Trakt sy lisitra manampy lohateny ho anao",
-	"core.settings.move.label": "Fampidirana avy amin'ny rindranasa taloha",
+	"core.settings.move.label": "Fampidirana angona taloha",
 	"core.settings.move.about": "Mampiditra ny avy amin'ny Sonarr, Radarr sy ny hafa",
 	"core.settings.downloaders.label": "Mpisintona",
 	"core.settings.downloaders.about": "Ny rindranasanao ho an'ny torrent sy Usenet",

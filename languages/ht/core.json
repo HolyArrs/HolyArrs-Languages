@@ -87,7 +87,7 @@
 	"core.settings.parts.about": "Tip medya ak fonksyon: aktif, sou poz oswa pa aktif",
 	"core.settings.outsideLists.label": "Lis ak swivi",
 	"core.settings.outsideLists.about": "Trakt ak lis ki ajoute tit pou ou",
-	"core.settings.move.label": "Enpòte done ansyen aplikasyon yo",
+	"core.settings.move.label": "Enpòte ansyen done yo",
 	"core.settings.move.about": "Pote done Sonarr, Radarr ak lòt ankò",
 	"core.settings.downloaders.label": "Aplikasyon telechajman",
 	"core.settings.downloaders.about": "Aplikasyon torrent ak Usenet ou yo",

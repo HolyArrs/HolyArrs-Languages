@@ -87,7 +87,7 @@
 	"core.settings.parts.about": "Seòrsaichean mheadhanan is gleusan: air, na stad no dheth",
 	"core.settings.outsideLists.label": "Liostaichean is tracadh",
 	"core.settings.outsideLists.about": "Trakt is liostaichean a chuireas tiotalan ris dhut",
-	"core.settings.move.label": "Ion-phortaich o sheann aplacaidean",
+	"core.settings.move.label": "Ion-phortaich seann dàta",
 	"core.settings.move.about": "Thoir a-nall Sonarr, Radarr is barrachd",
 	"core.settings.downloaders.label": "Aplacaidean luchdaidh",
 	"core.settings.downloaders.about": "Na h-aplacaidean torrent is Usenet agad",
