@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "ຊີຣີ",
+	"metadata.details.movie": "ຮູບເງົາ",
+	"metadata.health.downTitle": "ເມຕາເດຕາໃຊ້ບໍ່ໄດ້",
+	"metadata.health.down": "ການຊອກຫາ ແລະ ຮູບພາບໃໝ່ຈະຢຸດຊົ່ວຄາວ ຈົນກວ່າຈະໃຊ້ໄດ້ອີກ. ຄັງສື່ຂອງທ່ານຍັງໃຊ້ໄດ້.",
+	"metadata.health.back": "ເມຕາເດຕາກັບມາໃຊ້ໄດ້ແລ້ວ",
+	"metadata.health.fakeIp": "ເຣົາເຕີ ຫຼື VPN ຂອງທ່ານກຳລັງສົ່ງ HolyArrs ໄປທີ່ຢູ່ປອມ (198.18.x.x). ສ່ວນຫຼາຍມາຈາກ Clash ຫຼື Surge. ເພີ່ມ {host} ໃສ່ລາຍການເຊື່ອມຕໍ່ໂດຍກົງຂອງແອັບນັ້ນ. ຖ້າຍັງບໍ່ໄດ້ຜົນ ໃຫ້ຕັ້ງ HOLYARRS_ALLOW_FAKEIP=1 ແລ້ວຣີສະຕາດ HolyArrs."
+}

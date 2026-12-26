@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Malfermi en {name}",
+	"mediaservers.owned.title": "Kalkuli bibliotekojn kiel posedatajn",
+	"mediaservers.owned.hint": "Ĉiu filmo kaj serio en biblioteko ŝaltita ĉi tie kalkuliĝas kiel posedata en Esplori, sur titolpaĝoj, en la serĉo kaj en Petoj, kaj ne estas petata denove. HolyArrs ne bezonas la dosierojn, do tio taŭgas por debrid, .strm kaj foraj bibliotekoj.",
+	"mediaservers.owned.none": "Ĉi tiu servilo havas neniujn bibliotekojn de filmoj aŭ serioj.",
+	"mediaservers.owned.notRead": "Ankoraŭ ne legita",
+	"mediaservers.owned.saved": "Konservita",
+	"mediaservers.owned.savedReading": "Konservita. Nun legas la bibliotekojn",
+	"mediaservers.owned.saveFailed": "Ne eblis konservi la elekton de posedataj bibliotekoj",
+	"mediaservers.read.title": "Bibliotekoj, kiujn HolyArrs legas",
+	"mediaservers.read.hint": "La historio de spektado, defaŭltaj trakoj kaj etikedoj legas nur la bibliotekojn ŝaltitajn ĉi tie, por ne multe ŝarĝi Plex.",
+	"mediaservers.read.saveFailed": "Ne eblis konservi la elekton de legataj bibliotekoj"
+}

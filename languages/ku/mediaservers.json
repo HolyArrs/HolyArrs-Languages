@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Di {name} de veke",
+	"mediaservers.owned.title": "Pirtûkxaneyan wek yên li cem te bihesibîne",
+	"mediaservers.owned.hint": "Her fîlm û rêzefîlma pirtûkxaneyên ku li vir çalak in di “Keşf bike”, rûpelên berheman, lêgerîn û Daxwazan de wek ya li cem te tê hesibandin û dîsa nayê xwestin. HolyArrs hewcedarî dosyeyan nabe, loma ev ji bo pirtûkxaneyên debrid, .strm û yên ji dûr ve guncaw e.",
+	"mediaservers.owned.none": "Di vê serverê de pirtûkxaneyên fîlm an rêzefîlman tune ne.",
+	"mediaservers.owned.notRead": "Hê nehatiye xwendin",
+	"mediaservers.owned.saved": "Hat tomarkirin",
+	"mediaservers.owned.savedReading": "Hat tomarkirin. Pirtûkxane niha tên xwendin",
+	"mediaservers.owned.saveFailed": "Hilbijartina pirtûkxaneyên li cem te nehat tomarkirin",
+	"mediaservers.read.title": "Pirtûkxaneyên ku HolyArrs dixwîne",
+	"mediaservers.read.hint": "Raboriya temaşeyê, şopên standard û etîket tenê pirtûkxaneyên ku li vir çalak in dixwînin, da ku barê li ser Plex kêm bimîne.",
+	"mediaservers.read.saveFailed": "Pirtûkxaneyên ku bên xwendin nehatin tomarkirin"
+}

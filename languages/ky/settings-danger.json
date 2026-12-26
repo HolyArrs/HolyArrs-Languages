@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "HolyArrs ишин токтотууда.",
+	"settings.danger.couldnt": "Ишке ашпады: {action}",
+	"settings.danger.title": "Кайра иштетүү, аяктоо",
+	"settings.danger.ownerOnly": "Сервердин ээси жана админдер гана",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "Ооба, {action}",
+	"settings.danger.cancel": "Баш тартуу",
+	"settings.danger.expires": "Мөөнөтү: 60 сек",
+	"settings.danger.wholeApp": "Бүт колдонмо",
+	"settings.danger.intro": "Булар HolyArrs колдонмосун токтотот. Docker кайра иштетүү саясаты аны бир нече секунддан кийин кайра иштетет, саясат <code>no</code> болсо гана иштетпейт; анда контейнерди өзүңүз иштетиңиз. Ар бири адегенде ырастоону сурайт.",
+	"settings.danger.restart": "HolyArrs колдонмосун кайра иштетүү",
+	"settings.danger.safe": "Коопсуз режимде кайра иштетүү",
+	"settings.danger.shutdown": "Ишин аяктоо",
+	"settings.danger.safeNote": "Кирүү, «Параметрлер» жана «Медиатека» менен гана бир жолу иштетилет. Кайсы бир функция HolyArrs колдонмосунун ишке киришине тоскоол болсо колдонуңуз."
+}

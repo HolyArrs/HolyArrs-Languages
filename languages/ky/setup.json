@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "Кайра туташтыруу",
+	"setup.testNow": "Азыр текшерүү",
+	"setup.movies": "Тасмалар",
+	"setup.tvShows": "Сериалдар",
+	"setup.music": "Музыка",
+	"setup.subtitles": "Субтитрлер",
+	"setup.fullPath": "Папканын толук жолун жазыңыз, мисалы {path}.",
+	"setup.folderUsed": "Бул папка колдонулуп жатат же колдонулуп жаткан папканын ичинде турат.",
+	"setup.folderMissing": "Мындай папка жок. Жолун текшериңиз.",
+	"setup.addFolderOrOff": "Папка кошуңуз же «Азырынча өткөрүп жиберүү» баскычын басыңыз.",
+	"setup.notAnswering": "HolyArrs жооп бербей жатат. Бир аздан кийин кайра аракет кылыңыз.",
+	"setup.addUserPasswordHint": "Колдонуучу атын жана сырсөздү кошуңуз.",
+	"setup.folders": "Папкалар",
+	"setup.downloader": "Жүктөгүч",
+	"setup.source": "Индексатор",
+	"setup.alertsNeedKeyOne": "Билдирмелер: 1 жерге ачкыч керек",
+	"setup.alertsNeedKey": "Билдирмелер: {n} жерге ачкыч керек",
+	"setup.folderNoAccess": "HolyArrs бул папканы ача албай жатат. Уруксаттарын текшериңиз.",
+	"setup.folderCantUse": "HolyArrs бул папканы колдоно албайт. Жолун текшериңиз."
+}

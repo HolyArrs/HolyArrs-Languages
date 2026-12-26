@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Konektu aplikaĵojn kiel Jellyseerr aŭ Ombi. Kiu rajtas peti kaj aprobi, tion vi agordas en",
+	"settings.requestApps.whoLink": "Uzantoj kaj aliro › Petoj",
+	"settings.requestApps.howTitle": "Kiel konekti aplikaĵon",
+	"settings.requestApps.how": "En la peta aplikaĵo aldonu HolyArrs kiel servilon Sonarr aŭ Radarr, kun la adreso de ĉi tiu servilo kaj API-ŝlosilo. Tiam ĝiaj petoj alvenas en HolyArrs kiel ĉiuj aliaj.",
+	"settings.requestApps.keyLink": "Akiri API-ŝlosilon en API-ŝlosiloj ›",
+	"settings.downloadApps.intro": "Aplikaĵoj por elŝutoj kaj indeksiloj estas agordataj nur unufoje, en Elŝutoj.",
+	"settings.downloadApps.downloaders": "Elŝutiloj",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd kaj aliaj elŝutaj aplikaĵoj",
+	"settings.downloadApps.indexers": "Indeksiloj",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett kaj la retejoj, en kiuj HolyArrs serĉas"
+}

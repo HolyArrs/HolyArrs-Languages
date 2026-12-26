@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "ເຊື່ອມຕໍ່ແອັບເຊັ່ນ Jellyseerr ຫຼື Ombi. ໃຜຂໍໄດ້ ແລະ ການອະນຸມັດ ຕັ້ງຢູ່ໃນ",
+	"settings.requestApps.whoLink": "ຜູ້ໃຊ້ ແລະ ການເຂົ້າເຖິງ › ຄຳຂໍ",
+	"settings.requestApps.howTitle": "ວິທີເຊື່ອມຕໍ່",
+	"settings.requestApps.how": "ໃນແອັບສຳລັບຂໍ ໃຫ້ເພີ່ມ HolyArrs ເປັນເຊີບເວີ Sonarr ຫຼື Radarr ດ້ວຍທີ່ຢູ່ຂອງເຊີບເວີນີ້ ແລະ ກະແຈ API. ຈາກນັ້ນຄຳຂໍຈາກແອັບນັ້ນຈະເຂົ້າມາໃນ HolyArrs ຄືກັນກັບຄຳຂໍອື່ນ.",
+	"settings.requestApps.keyLink": "ຮັບກະແຈ API ໃນ ກະແຈ API ›",
+	"settings.downloadApps.intro": "ແອັບດາວໂຫຼດ ແລະ ແອັບອິນເດັກເຊີ ຕັ້ງຄ່າຄັ້ງດຽວໃນ ດາວໂຫຼດ.",
+	"settings.downloadApps.downloaders": "ແອັບດາວໂຫຼດ",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd ແລະ ແອັບດາວໂຫຼດອື່ນ",
+	"settings.downloadApps.indexers": "ອິນເດັກເຊີ",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett ແລະ ເວັບໄຊທີ່ HolyArrs ຊອກຫາ"
+}
