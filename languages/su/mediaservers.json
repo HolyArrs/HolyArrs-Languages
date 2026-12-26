@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Buka di {name}",
+	"mediaservers.owned.title": "Anggap eusi pustaka geus dipiboga",
+	"mediaservers.owned.hint": "Unggal pilem jeung séri dina pustaka nu dihurungkeun di dieu diitung geus dipiboga di Langlang, dina kaca judul, panéangan jeung Paménta. Éta moal dipénta deui. HolyArrs teu butuh berkasna, jadi ieu cocog pikeun pustaka debrid, .strm jeung pustaka jarak jauh.",
+	"mediaservers.owned.none": "Server ieu teu boga pustaka pilem atawa TV.",
+	"mediaservers.owned.notRead": "Can dibaca",
+	"mediaservers.owned.saved": "Disimpen",
+	"mediaservers.owned.savedReading": "Geus disimpen. Pustakana keur dibaca ayeuna",
+	"mediaservers.owned.saveFailed": "Gagal nyimpen pilihan pustaka nu dipiboga",
+	"mediaservers.read.title": "Pustaka nu dibaca ku HolyArrs",
+	"mediaservers.read.hint": "Riwayat lalajo, jalur bawaan jeung labél ngan maca pustaka nu dihurungkeun di dieu, sangkan beban Plex tetep hampang.",
+	"mediaservers.read.saveFailed": "Gagal nyimpen pustaka nu dibaca"
+}

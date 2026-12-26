@@ -1,0 +1,11 @@
+{
+	"settings.home.advanced": "Lanjutan",
+	"settings.home.page": "{group} · kaca",
+	"settings.home.title": "Setélan",
+	"settings.home.search": "Téangan setélan",
+	"settings.home.matching": "Setélan nu cocog",
+	"settings.home.noMatch": "Teu aya setélan nu cocog",
+	"settings.home.noMatchText": "Coba kecap séjén, misalna folder, konci atawa kecap sandi.",
+	"settings.home.clear": "Kosongkeun panéangan",
+	"settings.home.statusLogs": "Status › Log (di luar Setélan)"
+}

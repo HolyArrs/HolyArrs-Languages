@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "I-connect pag-usab",
+	"setup.testNow": "I-test karon",
+	"setup.movies": "Mga pelikula",
+	"setup.tvShows": "Mga TV show",
+	"setup.music": "Musika",
+	"setup.subtitles": "Mga subtitle",
+	"setup.fullPath": "Gamita ang tibuok path sa folder, sama sa {path}.",
+	"setup.folderUsed": "Gigamit na kini nga folder, o naa kini sulod sa usa nga gigamit na.",
+	"setup.folderMissing": "Walay ingon niana nga folder. Susiha ang path.",
+	"setup.addFolderOrOff": "Pagdugang ug folder, o pislita ang \"Laktawi una\".",
+	"setup.notAnswering": "Wala motubag ang HolyArrs. Sulayi pag-usab taod-taod.",
+	"setup.addUserPasswordHint": "Idugang ang username ug password.",
+	"setup.folders": "Mga folder",
+	"setup.downloader": "Downloader",
+	"setup.source": "Indexer",
+	"setup.alertsNeedKeyOne": "Mga alert: 1 ang nagkinahanglan ug key",
+	"setup.alertsNeedKey": "Mga alert: {n} ang nagkinahanglan ug key",
+	"setup.folderNoAccess": "Dili maablihan sa HolyArrs kini nga folder. Susiha ang mga permiso niini.",
+	"setup.folderCantUse": "Dili magamit sa HolyArrs kini nga folder. Susiha ang path."
+}
