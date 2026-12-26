@@ -101,5 +101,8 @@
 	"settings.libraryFolders.trailersLanguageHint": "Dianggo yèn traileré duwé basa iki. Umumé trailer mung duwé siji basa.",
 	"settings.libraryFolders.trailersOriginal": "Basa asli",
 	"settings.libraryFolders.trailersSaved": "Setèlan trailer wis disimpen",
-	"settings.libraryFolders.trailersNotSaved": "Ora bisa nyimpen setèlan trailer"
+	"settings.libraryFolders.trailersNotSaved": "Ora bisa nyimpen setèlan trailer",
+	"settings.libraryFolders.otherDrive": "Folder iki kosong utawa katoné dudu disk sing biyèn dianggo, dadi ora ana sing disèlèhaké ing kéné. Priksa apa disk utawa folder jaringané wis di-mount. Ing Docker, wiwitana manèh containeré sawisé iku. Yèn iki disk sing bener, utawa disk anyar, anggonen.",
+	"settings.libraryFolders.otherDriveState": "Dudu disk sing biyasané",
+	"settings.libraryFolders.useThisDrive": "Anggo disk iki"
 }

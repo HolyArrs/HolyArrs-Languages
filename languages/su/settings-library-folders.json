@@ -101,5 +101,8 @@
 	"settings.libraryFolders.trailersLanguageHint": "Dipaké mun trailerna boga. Lolobana trailer ngan boga hiji basa.",
 	"settings.libraryFolders.trailersOriginal": "Basa asli",
 	"settings.libraryFolders.trailersSaved": "Setélan trailer geus disimpen",
-	"settings.libraryFolders.trailersNotSaved": "Gagal nyimpen setélan trailer"
+	"settings.libraryFolders.trailersNotSaved": "Gagal nyimpen setélan trailer",
+	"settings.libraryFolders.otherDrive": "Folder ieu kosong atawa sigana lain disk nu tadina dipaké, jadi teu aya nu ditempatkeun di dieu. Pariksa naha disk atawa folder jaringan geus dipasang (mount). Dina Docker, mimitian deui kontainerna sanggeus éta. Mun ieu disk nu bener, atawa disk anyar, paké.",
+	"settings.libraryFolders.otherDriveState": "Lain disk nu biasana",
+	"settings.libraryFolders.useThisDrive": "Paké disk ieu"
 }

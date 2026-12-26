@@ -3067,5 +3067,7 @@
 	"server.library.its-file-was-restored-after-a": "filé wis dibalèkaké sawisé dibusak déning aturan reresik",
 	"server.migrate.the-app-did-not-hand-out-2": "aplikasi ora mènèhaké dhaptar musim sérialé; priksanen panjaluk sérial endi sing diimpor minangka rampung",
 	"server.downloads.the-import-of-this-download-was": "impor undhuhan iki pedhot ing tengah dalan; imporen dhisik saka kertuné, utawa pilihen “Mandheg nggolèki” ing kana yèn gagal, banjur copoten",
-	"server.health.the-proxy-s-type-host-or": "jinis, host utawa port proxy wis ganti, mula lebokna manèh tembung sandiné"
+	"server.health.the-proxy-s-type-host-or": "jinis, host utawa port proxy wis ganti, mula lebokna manèh tembung sandiné",
+	"server.importer.it-is-empty-or-holds-other": "folder iki kosong utawa isi file liya, dadi katoné dudu disk sing biyèn dianggo HolyArrs",
+	"server.health.library-folder-is-another-drive": "Folder pustaka {name} kosong utawa katoné dudu disk sing biyèn dianggo, dadi ora ana sing disèlèhaké ing kana. Priksa apa disk utawa folder jaringané wis di-mount (ing Docker, wiwitana manèh containeré sawisé iku), utawa tandhanana ing Setèlan › Pustaka yèn disk iki pancèn bener"
 }

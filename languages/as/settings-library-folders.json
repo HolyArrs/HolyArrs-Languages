@@ -101,5 +101,8 @@
 	"settings.libraryFolders.trailersLanguageHint": "ট্ৰেইলাৰত এই ভাষাটো থাকিলে ব্যৱহাৰ হয়। বেছিভাগ ট্ৰেইলাৰৰ এটাহে ভাষা থাকে।",
 	"settings.libraryFolders.trailersOriginal": "মূল ভাষা",
 	"settings.libraryFolders.trailersSaved": "ট্ৰেইলাৰৰ ছেটিং ছেভ কৰা হ’ল",
-	"settings.libraryFolders.trailersNotSaved": "ট্ৰেইলাৰৰ ছেটিং ছেভ কৰিব পৰা নগ’ল"
+	"settings.libraryFolders.trailersNotSaved": "ট্ৰেইলাৰৰ ছেটিং ছেভ কৰিব পৰা নগ’ল",
+	"settings.libraryFolders.otherDrive": "এই ফোল্ডাৰটো খালী বা আগতে ব্যৱহাৰ কৰা ড্ৰাইভখন যেন নালাগে, সেয়ে ইয়াত একো ৰখা নহয়। ড্ৰাইভ বা শ্বেয়াৰ কৰা ফোল্ডাৰটো মাউণ্ট কৰা আছে নে নাই পৰীক্ষা কৰক। Docker ত তাৰ পাছত কণ্টেইনাৰটো ৰিষ্টাৰ্ট কৰক। এইখন শুদ্ধ ড্ৰাইভ বা নতুন ড্ৰাইভ হ’লে ইয়াক ব্যৱহাৰ কৰক।",
+	"settings.libraryFolders.otherDriveState": "সচৰাচৰ ব্যৱহাৰ কৰা ড্ৰাইভ নহয়",
+	"settings.libraryFolders.useThisDrive": "এই ড্ৰাইভখন ব্যৱহাৰ কৰক"
 }

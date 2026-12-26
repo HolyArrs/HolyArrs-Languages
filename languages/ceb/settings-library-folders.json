@@ -101,5 +101,8 @@
 	"settings.libraryFolders.trailersLanguageHint": "Gamiton kon naa kini sa trailer. Kadaghanan sa mga trailer usa ra ang pinulongan.",
 	"settings.libraryFolders.trailersOriginal": "Orihinal nga pinulongan",
 	"settings.libraryFolders.trailersSaved": "Na-save ang mga setting sa trailer",
-	"settings.libraryFolders.trailersNotSaved": "Wala ma-save ang mga setting sa trailer"
+	"settings.libraryFolders.trailersNotSaved": "Wala ma-save ang mga setting sa trailer",
+	"settings.libraryFolders.otherDrive": "Walay sulod kini nga folder o morag dili kini ang drive nga gigamit kaniadto, busa walay ibutang dinhi. Siguroha nga naka-mount ang drive o share. Sa Docker, i-restart ang container pagkahuman niana. Kon kini ang husto nga drive, o bag-o nga drive, gamita kini.",
+	"settings.libraryFolders.otherDriveState": "Dili ang naandan nga drive",
+	"settings.libraryFolders.useThisDrive": "Gamita kini nga drive"
 }

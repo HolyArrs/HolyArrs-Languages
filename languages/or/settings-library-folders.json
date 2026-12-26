@@ -101,5 +101,8 @@
 	"settings.libraryFolders.trailersLanguageHint": "ଟ୍ରେଲରରେ ଏହି ଭାଷା ଥିଲେ ବ୍ୟବହାର ହୁଏ। ଅଧିକାଂଶ ଟ୍ରେଲରରେ କେବଳ ଗୋଟିଏ ଭାଷା ଥାଏ।",
 	"settings.libraryFolders.trailersOriginal": "ମୂଳ ଭାଷା",
 	"settings.libraryFolders.trailersSaved": "ଟ୍ରେଲର ସେଟିଂସ ସେଭ ହେଲା",
-	"settings.libraryFolders.trailersNotSaved": "ଟ୍ରେଲର ସେଟିଂସ ସେଭ ହୋଇପାରିଲା ନାହିଁ"
+	"settings.libraryFolders.trailersNotSaved": "ଟ୍ରେଲର ସେଟିଂସ ସେଭ ହୋଇପାରିଲା ନାହିଁ",
+	"settings.libraryFolders.otherDrive": "ଏହି ଫୋଲ୍ଡର ଖାଲି ଅଛି କିମ୍ବା ଆଗରୁ ବ୍ୟବହୃତ ଡ୍ରାଇଭ ଭଳି ଲାଗୁନାହିଁ, ତେଣୁ ଏଠାରେ କିଛି ରଖାଯାଏ ନାହିଁ। ଡ୍ରାଇଭ କିମ୍ବା ସେୟାର ଫୋଲ୍ଡର ମାଉଣ୍ଟ ହୋଇଛି କି ନାହିଁ ଯାଞ୍ଚ କରନ୍ତୁ। Docker ରେ ତା’ପରେ କଣ୍ଟେନରକୁ ରିଷ୍ଟାର୍ଟ କରନ୍ତୁ। ଯଦି ଏହା ଠିକ ଡ୍ରାଇଭ କିମ୍ବା ନୂଆ ଡ୍ରାଇଭ, ତେବେ ଏହାକୁ ବ୍ୟବହାର କରନ୍ତୁ।",
+	"settings.libraryFolders.otherDriveState": "ସାଧାରଣତଃ ବ୍ୟବହୃତ ଡ୍ରାଇଭ ନୁହେଁ",
+	"settings.libraryFolders.useThisDrive": "ଏହି ଡ୍ରାଇଭ ବ୍ୟବହାର କରନ୍ତୁ"
 }
