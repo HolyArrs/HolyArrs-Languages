@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "Mar kale ku xir",
+	"setup.testNow": "Hadda tijaabi",
+	"setup.movies": "Filimaan",
+	"setup.tvShows": "Taxanayaal",
+	"setup.music": "Muusig",
+	"setup.subtitles": "Qoraal-hoosaadyo",
+	"setup.fullPath": "Isticmaal waddada galka oo buuxda, sida {path}.",
+	"setup.folderUsed": "Galkan hore ayaa loo isticmaalay, ama wuxuu ku dhex jiraa mid la isticmaalay.",
+	"setup.folderMissing": "Galkaasi ma jiro. Hubi waddada.",
+	"setup.addFolderOrOff": "Gal ku dar, ama riix “Hadda ka bood”.",
+	"setup.notAnswering": "HolyArrs ma jawaabayo. Wax yar ka dib isku day mar kale.",
+	"setup.addUserPasswordHint": "Ku dar magaca isticmaalaha iyo erayga sirta ah.",
+	"setup.folders": "Galal",
+	"setup.downloader": "Soo-dejiye",
+	"setup.source": "Indexer",
+	"setup.alertsNeedKeyOne": "Wargelinno: 1 ayaa fure u baahan",
+	"setup.alertsNeedKey": "Wargelinno: {n} ayaa fure u baahan",
+	"setup.folderNoAccess": "HolyArrs galkan ma furi karo. Hubi oggolaanshihiisa.",
+	"setup.folderCantUse": "HolyArrs galkan ma isticmaali karo. Hubi waddada."
+}

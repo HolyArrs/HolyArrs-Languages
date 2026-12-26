@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "I-HolyArrs iyema.",
+	"settings.danger.couldnt": "Akuphumelelanga: {action}",
+	"settings.danger.title": "Ukuqalisa ngokutsha nokuvala",
+	"settings.danger.ownerOnly": "Umnini nabalawuli kuphela",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "Ewe, {action}",
+	"settings.danger.cancel": "Rhoxisa",
+	"settings.danger.expires": "Iphelelwa lixesha emva kwe-60 s",
+	"settings.danger.wholeApp": "I-app yonke",
+	"settings.danger.intro": "Ezi zinto zimisa i-HolyArrs. Umgaqo we-Docker wokuqalisa ngokutsha uyayiqalisa kwakhona emva kwemizuzwana embalwa, ngaphandle kokuba lo mgaqo ngu-<code>no</code>; ukuba kunjalo, qalisa ikhonteyina ngokwakho. Nganye iyabuza kuqala.",
+	"settings.danger.restart": "Qalisa i-HolyArrs ngokutsha",
+	"settings.danger.safe": "Qalisa ngokutsha kwimowudi ekhuselekileyo",
+	"settings.danger.shutdown": "Vala ngokupheleleyo",
+	"settings.danger.safeNote": "Iqala kube kanye ngokungena, iisethingi neLayibrari kuphela. Yisebenzise xa enye into ithintela i-HolyArrs ekuqaleni."
+}

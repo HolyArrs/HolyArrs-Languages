@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "Dejimaha",
+	"settings.layout.home": "Hoyga",
+	"settings.layout.sections": "Qaybaha dejimaha",
+	"settings.layout.needsAttention": "Fiiro u baahan",
+	"settings.layout.needsAttentionLower": "fiiro u baahan",
+	"settings.layout.blocked": "Tan ma beddeli kartid",
+	"settings.layout.backToSettings": "Ku noqo Dejimaha",
+	"settings.layout.setPasswordFirst": "Marka hore deji eray sir ah",
+	"settings.layout.setPasswordDesc": "Furayaasha, erayada sirta ah, dadka iyo nuqullada kaydka ah waxay u baahan yihiin erayga sirta ah ee HolyArrs. Weli mid ma haysatid.",
+	"settings.layout.setPasswordLabel": "Deji eray sir ah",
+	"settings.layout.signInAgainTitle": "Marka hore mar kale soo gal",
+	"settings.layout.confirmPasswordLabel": "Xaqiiji eraygaaga sirta ah",
+	"settings.layout.confirmPasswordDesc": "Furayaasha, erayada sirta ah, dadka iyo nuqullada kaydka ah waxay u baahan yihiin eraygaaga sirta ah. Wuxuu shaqaynayaa 10 daqiiqo.",
+	"settings.layout.backTo": "Ku noqo {name}"
+}

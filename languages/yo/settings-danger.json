@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "HolyArrs ń dáwọ́ iṣẹ́ dúró.",
+	"settings.danger.couldnt": "Ó kùnà: {action}",
+	"settings.danger.title": "Ìtúnbẹ̀rẹ̀ & Títìpa",
+	"settings.danger.ownerOnly": "Onínǹkan àti àwọn alábòójútó nìkan",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "Bẹ́ẹ̀ ni, {action}",
+	"settings.danger.cancel": "Fagilé",
+	"settings.danger.expires": "Ó máa parí ní ìṣẹ́jú àáyá 60 sí i",
+	"settings.danger.wholeApp": "Gbogbo áàpù náà",
+	"settings.danger.intro": "Àwọn wọ̀nyí máa ń dá HolyArrs dúró. Ìlànà ìtúnbẹ̀rẹ̀ Docker máa tún un bẹ̀rẹ̀ láàárín ìṣẹ́jú àáyá díẹ̀, àyàfi tí ìlànà náà bá jẹ́ <code>no</code>; tó bá rí bẹ́ẹ̀, bẹ̀rẹ̀ kọ́ńténà náà fúnra rẹ. Ọ̀kọ̀ọ̀kan máa ń kọ́kọ́ béèrè.",
+	"settings.danger.restart": "Tún HolyArrs bẹ̀rẹ̀",
+	"settings.danger.safe": "Tún bẹ̀rẹ̀ ní ipò ààbò",
+	"settings.danger.shutdown": "Tì pa",
+	"settings.danger.safeNote": "Ó máa bẹ̀rẹ̀ lẹ́ẹ̀kan pẹ̀lú ìwọlé, Ìṣètò àti Àkójọ nìkan. Lò ó nígbà tí ohun kan kò bá jẹ́ kí HolyArrs bẹ̀rẹ̀."
+}
