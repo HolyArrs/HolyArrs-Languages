@@ -3064,5 +3064,6 @@
 	"server.library.moved-files-to-library-folder-still": "Gibalhin ang {moved} ka file ngadto sa folder sa Library nga {label}; naa pa sa daan nga folder: {left}",
 	"server.downloads.is-in-or-around-holyarrs-s": "ang {path} naa sa sulod sa kaugalingong data sa HolyArrs, o naa sa sulod niini ang maong data",
 	"server.library.its-file-was-restored": "na-restore ang file niini",
-	"server.library.its-file-was-restored-after-a": "na-restore ang file niini human kini gi-delete sa lagda sa paghinlo"
+	"server.library.its-file-was-restored-after-a": "na-restore ang file niini human kini gi-delete sa lagda sa paghinlo",
+	"server.migrate.the-app-did-not-hand-out-2": "wala ihatag sa app ang mga season sa mga show niini; susiha kon asang mga request sa show ang miabot nga gimarkahang “Human na”"
 }

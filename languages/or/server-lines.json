@@ -3062,7 +3062,8 @@
 	"server.health.turned-down-the-sign-in": "ସାଇନ-ଇନ ଗ୍ରହଣ କଲା ନାହିଁ",
 	"server.health.turned-down-the-sign-in-2": "ସାଇନ-ଇନ ଗ୍ରହଣ କଲା ନାହିଁ: {d}",
 	"server.library.moved-files-to-library-folder-still": "{moved} ଟି ଫାଇଲ {label} ଲାଇବ୍ରେରୀ ଫୋଲ୍ଡରକୁ ଘୁଞ୍ଚାଗଲା; ପୁରୁଣା ଫୋଲ୍ଡରରେ ଏବେ ବି ଅଛି: {left}",
-	"server.downloads.is-in-or-around-holyarrs-s": "{path} HolyArrs ର ନିଜ ଡାଟା ଭିତରେ ଅଛି, କିମ୍ବା ଏହା ଭିତରେ HolyArrs ର ନିଜ ଡାଟା ଅଛି",
+	"server.downloads.is-in-or-around-holyarrs-s": "{path} HolyArrs ଆପର ନିଜ ଡାଟା ଭିତରେ ଅଛି, କିମ୍ବା ଏହା ଭିତରେ HolyArrs ଆପର ନିଜ ଡାଟା ଅଛି",
 	"server.library.its-file-was-restored": "ଏହାର ଫାଇଲ ଫେରାଇ ଅଣାଗଲା",
-	"server.library.its-file-was-restored-after-a": "ସଫେଇ ନିୟମ ଡିଲିଟ କରିବା ପରେ ଏହାର ଫାଇଲ ଫେରାଇ ଅଣାଗଲା"
+	"server.library.its-file-was-restored-after-a": "ସଫେଇ ନିୟମ ଦ୍ୱାରା ଡିଲିଟ ହେବା ପରେ ଏହାର ଫାଇଲ ଫେରାଇ ଅଣାଗଲା",
+	"server.migrate.the-app-did-not-hand-out-2": "ଆପଟି ନିଜ ଶୋଗୁଡ଼ିକର ସିଜନ ଦେଲା ନାହିଁ; କେଉଁ ଶୋ ଅନୁରୋଧ “ସରିଛି” ଭାବେ ଆସିଛି, ଯାଞ୍ଚ କରନ୍ତୁ"
 }

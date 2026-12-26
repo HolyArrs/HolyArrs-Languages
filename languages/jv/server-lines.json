@@ -3064,5 +3064,6 @@
 	"server.library.moved-files-to-library-folder-still": "{moved} file wis dipindhahaké menyang folder pustaka {label}; sing isih ana ing folder lawas: {left}",
 	"server.downloads.is-in-or-around-holyarrs-s": "{path} ana ing njero data HolyArrs dhéwé, utawa ngemot data kasebut",
 	"server.library.its-file-was-restored": "filé wis dibalèkaké",
-	"server.library.its-file-was-restored-after-a": "filé wis dibalèkaké sawisé dibusak déning aturan reresik"
+	"server.library.its-file-was-restored-after-a": "filé wis dibalèkaké sawisé dibusak déning aturan reresik",
+	"server.migrate.the-app-did-not-hand-out-2": "aplikasi ora mènèhaké dhaptar musim sérialé; priksanen panjaluk sérial endi sing diimpor minangka rampung"
 }

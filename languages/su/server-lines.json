@@ -3064,5 +3064,6 @@
 	"server.library.moved-files-to-library-folder-still": "{moved} berkas geus dipindahkeun kana folder Pustaka {label}; nu aya kénéh dina folder heubeul: {left}",
 	"server.downloads.is-in-or-around-holyarrs-s": "{path} aya di jero data HolyArrs sorangan, atawa di jerona aya data HolyArrs",
 	"server.library.its-file-was-restored": "berkasna geus dipulihkeun",
-	"server.library.its-file-was-restored-after-a": "berkasna geus dipulihkeun sanggeus dihapus ku aturan beberesih"
+	"server.library.its-file-was-restored-after-a": "berkasna geus dipulihkeun sanggeus dihapus ku aturan beberesih",
+	"server.migrate.the-app-did-not-hand-out-2": "aplikasina teu mikeun daptar usum sérina; pariksa paménta séri mana nu dibawa salaku réngsé"
 }
