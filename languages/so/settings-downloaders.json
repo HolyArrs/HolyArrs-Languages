@@ -190,7 +190,7 @@
 	"settings.downloaders.keyWrongLogin": "SABnzbd ma aqbalin magacaas isticmaalaha iyo eraygaas sirta ah.",
 	"settings.downloaders.keyNotFound": "Furaha lama akhrin karin. Isticmaal “Hel furaha” oo halkaas ka koobi garee.",
 	"settings.downloaders.pluginKind": "Plugin",
-	"settings.downloaders.handlingLead": "Waxa HolyArrs sameeyo marka soo dejin dhammaato, istaagto ama fashilanto, soo-dejiye kasta.",
+	"settings.downloaders.handlingLead": "Waxa HolyArrs sameeyo marka soo dejin dhammaato, istaagto ama fashilanto. Waxay khusaysaa soo-dejiye kasta.",
 	"settings.downloaders.prefer": "Ka doorbid",
 	"settings.downloaders.preferUsenet": "Usenet",
 	"settings.downloaders.preferTorrent": "Torrent",

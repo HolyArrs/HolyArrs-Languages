@@ -52,7 +52,7 @@
 	"settings.sources.capHint": "0 waa xad la'aan",
 	"settings.sources.window": "Muddada",
 	"settings.sources.gap": "Waqtiga ugu yar ee u dhexeeya wicitaannada",
-	"settings.sources.timeout": "Ka tanaasul ka dib",
+	"settings.sources.timeout": "Muddada ugu badan ee la sugo",
 	"settings.sources.proxy": "Proxy",
 	"settings.sources.proxyAddress": "Ciwaanka proxy-ga",
 	"settings.sources.proxyExample": "socks5://name@host:1080 ama http://host:3128",

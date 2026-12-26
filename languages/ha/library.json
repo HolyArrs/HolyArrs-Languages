@@ -439,7 +439,7 @@
 	"library.deleted.onlyTitle": "{title} kawai",
 	"library.deleted.oneTitle": "Take ɗaya",
 	"library.deleted.takenTitle": "Akwai wani abu a wurinsa",
-	"library.deleted.takenBody": "Akwai wani fayil a wurin da za a sa {name}. Ba za a rubuta a kan komai ba.",
+	"library.deleted.takenBody": "Akwai wani fayil a wurin da za a sa {name}. Ba za a goge wani fayil ko a maye gurbinsa ba.",
 	"library.deleted.swap": "Musanya su",
 	"library.deleted.swapHint": "Fayil ɗin da ke wurin zai koma “An goge kwanan nan”, wannan kuma zai maye gurbinsa.",
 	"library.deleted.keepBoth": "Bar duka biyun",

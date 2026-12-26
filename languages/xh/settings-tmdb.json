@@ -51,7 +51,7 @@
 	"settings.tmdb.keyTvdbPin": "I-PIN ye-TheTVDB",
 	"settings.tmdb.keyTvdbPinHint": "Yesitshixo esixhaswa ngumsebenzisi (user-supported) kuphela: i-PIN yakho yomrhumi we-TheTVDB. Kungenjalo, shiya kungekho nto.",
 	"settings.tmdb.keyMdblist": "Isitshixo se-MDBList",
-	"settings.tmdb.keyMdblistHint": "Asinyanzelekanga. Songeza imilinganiselo yangaphandle. Sisitshixo se-API esikukhetho lwakho lwe-MDBList.",
+	"settings.tmdb.keyMdblistHint": "Asinyanzelekanga. Songeza imilinganiselo yangaphandle. Sisitshixo se-API esikwiphepha elithi “Preferences” le-MDBList.",
 	"settings.tmdb.keyFanart": "Isitshixo se-fanart.tv",
 	"settings.tmdb.keyFanartHint": "Asinyanzelekanga. Songeza iilogo zezihloko nemifanekiso ebanzi yangasemva. Sisitshixo se-API sobuqu esivela kwi-fanart.tv.",
 	"settings.tmdb.keyOmdb": "Isitshixo se-OMDb",

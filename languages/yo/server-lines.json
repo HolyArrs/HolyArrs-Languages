@@ -510,7 +510,7 @@
 	"server.migrate.bazarr": "Bazarr",
 	"server.migrate.downloaders": "Áàpù ìgbàsílẹ̀",
 	"server.migrate.holyarrs-started-in-safe-mode-restart": "HolyArrs bẹ̀rẹ̀ ní ipò ààbò; tún un bẹ̀rẹ̀ bó ṣe máa ń ṣe kí o lè kó nǹkan wọlé tàbí dá ìkówọlé padà",
-	"server.migrate.imported-settings-from-a-secrets-file": "A kó ìṣètò wọlé láti inú fáìlì secrets: {set} ti wà ní àyè, {unchanged} kò yí padà, {failed} kùnà",
+	"server.migrate.imported-settings-from-a-secrets-file": "A kó ìṣètò wọlé láti inú fáìlì secrets: a ṣètò {set}, {unchanged} kò yí padà, {failed} kùnà",
 	"server.migrate.library-folders": "Àwọn fódà Àkójọ",
 	"server.migrate.lidarr": "Lidarr",
 	"server.migrate.lossless-first": "Lossless ṣáájú",

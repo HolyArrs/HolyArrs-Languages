@@ -1076,7 +1076,7 @@
 	"server.migrate.wait-before-grabbing": "sugitaanka ka hor dirista soo-dejiyaha: {tags}",
 	"server.migrate.was-off-there": "halkaas wuu ka damsanaa",
 	"server.migrate.was-on-there": "halkaas wuu ka daarnaa",
-	"server.migrate.was-on-there-but-added-no": "halkaas wuu ka daarnaa, laakiin iskiis filimaan uma darin",
+	"server.migrate.was-on-there-but-added-no": "halkaas wuu ka daarnaa, laakiin iskiis filimaan kuma darin",
 	"server.migrate.you-changed-it-since-the-import": "waad beddeshay soo gelinta ka dib, sidaas darteed wuxuu ahaanayaa sidaad uga tagtay",
 	"server.migrate.you-confirmed-they-are-you-the": "waxaad xaqiijisay inuu adiga yahay (milkiilaha {kind})",
 	"server.migrate.you-left-out": "waad ka reebtay {name}",
