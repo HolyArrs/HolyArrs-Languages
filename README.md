@@ -60,7 +60,7 @@ The pack stays on the server for everyone. The owner can remove it in **Add-ons 
 
 89 languages besides English.
 
-New in HolyArrs 1.4.16: Esperanto, Kurdish (Kurmanji), Kyrgyz, Lao and Tajik. New in 1.4.15: Belarusian, Irish, Luxembourgish, Maltese and Norwegian Nynorsk. No native speaker has read them yet, so corrections are very welcome: [tell us what is wrong](https://github.com/HolyArrs/HolyArrs-Languages/issues/new?template=language.yml) or send a fix.
+New in HolyArrs 1.4.16: Assamese, Cebuano, Esperanto, Javanese, Kurdish (Kurmanji), Kyrgyz, Lao, Odia, Sundanese and Tajik. New in 1.4.15: Belarusian, Irish, Luxembourgish, Maltese and Norwegian Nynorsk. No native speaker has read them yet, so corrections are very welcome: [tell us what is wrong](https://github.com/HolyArrs/HolyArrs-Languages/issues/new?template=language.yml) or send a fix.
 
 <!-- languages:start -->
 <a href="languages/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="docs/assets/languages-light-narrow.svg"><source media="(max-width: 600px)" srcset="docs/assets/languages-dark-narrow.svg"><source media="(prefers-color-scheme: light)" srcset="docs/assets/languages-light.svg"><img src="docs/assets/languages-dark.svg" width="100%" alt="Languages you can install"></picture></a>
