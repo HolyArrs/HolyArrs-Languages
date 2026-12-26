@@ -58,12 +58,16 @@ async function list(env) {
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const size = (n) => (n >= 1048576 ? `${(n / 1048576).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
 
+// A flag is plain shapes and nothing else; anything different is left out.
+const SHAPES = /^(?:<(?:rect|circle|polygon|path)(?: (?:x|y|width|height|cx|cy|r|points|d|fill|stroke|stroke-width|transform|opacity)="[\w#.,() -]*")*\/>)*$/;
+const flag = (svg) => (SHAPES.test(String(svg ?? "")) ? svg ?? "" : "");
+
 // The same markup as the website's own rows, so its styles, search and sorting fit.
 function row(l) {
   const words = `${l.native} ${l.english} ${l.code} ${l.country}`.toLowerCase();
   return `<li class="ix-row" data-code="${esc(l.code)}" data-name="${esc(l.english)}" data-text="${esc(words)}" data-region="${esc(l.region)}" data-country="${esc(l.country)}" data-version="${esc(l.version)}" data-size="${Number(l.size) || 0}" data-downloads="${l.downloads ?? ""}">
         <div class="ix-site"><b><bdi lang="${esc(l.code)}">${esc(l.native)}</bdi></b>${l.english !== l.native ? `<span>${esc(l.english)}</span>` : ""}</div>
-        <div class="ix-lang"><span class="ix-lc"><svg viewBox="0 0 30 20" width="22" height="15" aria-hidden="true">${l.flag}</svg>${esc(l.code.toUpperCase())}</span></div>
+        <div class="ix-lang"><span class="ix-lc"><svg viewBox="0 0 30 20" width="22" height="15" aria-hidden="true">${flag(l.flag)}</svg>${esc(l.code.toUpperCase())}</span></div>
         <div class="lg-country">${esc(l.country)}</div>
         <div class="lg-num lg-dl">${l.downloads === null ? "" : l.downloads.toLocaleString("en-US")}</div>
         <div class="lg-num lg-ver">v${esc(l.version)}</div>
