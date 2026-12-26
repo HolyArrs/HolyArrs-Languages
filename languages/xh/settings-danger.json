@@ -1,7 +1,7 @@
 {
 	"settings.danger.stopping": "I-HolyArrs iyema.",
 	"settings.danger.couldnt": "Akuphumelelanga: {action}",
-	"settings.danger.title": "Ukuqalisa ngokutsha nokuvala",
+	"settings.danger.title": "Ukuqala ngokutsha nokuvala",
 	"settings.danger.ownerOnly": "Umnini nabalawuli kuphela",
 	"settings.danger.ask": "{label}?",
 	"settings.danger.yes": "Ewe, {action}",

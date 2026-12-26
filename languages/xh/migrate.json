@@ -195,7 +195,7 @@
 	"migrate.tryingAgain": "kuzanywa kwakhona",
 	"migrate.moveProgress": "Inkqubela yokungenisa",
 	"migrate.youCanLeaveThis": "Ungalishiya eli phepha. Ukungenisa kuyaqhubeka.",
-	"migrate.holyarrsStartedInSafe2": "I-HolyArrs iqale kwimowudi ekhuselekileyo. Yiqalise ngokutsha ngendlela eqhelekileyo ukuze ungenise okanye ubuyise umva. <a>Ukuqalisa ngokutsha nokuvala</a>",
+	"migrate.holyarrsStartedInSafe2": "I-HolyArrs iqale kwimowudi ekhuselekileyo. Yiqalise ngokutsha ngendlela eqhelekileyo ukuze ungenise okanye ubuyise umva. <a>Ukuqala ngokutsha nokuvala</a>",
 	"migrate.sourcesAndDownloadersArrive": "Ii-indexer nezidawunlowudi zifika zinqumamile. Azinakufikelela kwinethiwekhi yekhaya lakho de uvule “Fikelela kwinethiwekhi yasekhaya”.",
 	"migrate.keyOrPasswordTo": "isitshixo okanye iphaswedi e-{n} emayibhalwe kwakhona emva koko",
 	"migrate.keysAndPasswordsTo": "izitshixo neephaswedi emazibhalwe kwakhona emva koko: {n}",
