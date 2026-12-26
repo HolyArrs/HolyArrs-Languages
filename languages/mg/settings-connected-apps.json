@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Mampifandray rindranasa toy ny Jellyseerr na Ombi. Ny olona afaka mangataka sy ny fankatoavana dia ao amin'ny",
+	"settings.requestApps.whoLink": "Mpampiasa sy fidirana › Fangatahana",
+	"settings.requestApps.howTitle": "Fomba fampifandraisana",
+	"settings.requestApps.how": "Ao amin'ny rindranasa fangatahana, ampio ho lohamilina Sonarr na Radarr ny HolyArrs, miaraka amin'ny adiresin'ity lohamilina ity sy fanalahidy API. Tonga ao amin'ny HolyArrs toy ny rehetra ny fangatahana avy aminy.",
+	"settings.requestApps.keyLink": "Makà fanalahidy API ao amin'ny Fanalahidy API ›",
+	"settings.downloadApps.intro": "Indray mandeha ihany, ao amin'ny Fisintonana, no amboarina ny rindranasa fisintonana sy ny mpanondro.",
+	"settings.downloadApps.downloaders": "Mpisintona",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd ary rindranasa fisintonana hafa",
+	"settings.downloadApps.indexers": "Mpanondro",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett ary ny tranonkala itadiavan'ny HolyArrs"
+}

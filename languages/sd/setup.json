@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "ٻيهر ڪنيڪٽ ڪريو",
+	"setup.testNow": "هاڻي ٽيسٽ ڪريو",
+	"setup.movies": "فلمون",
+	"setup.tvShows": "ٽي وي شو",
+	"setup.music": "موسيقي",
+	"setup.subtitles": "سب ٽائيٽل",
+	"setup.fullPath": "فولڊر جو پورو پاٿ لکو، جھڙوڪ {path}.",
+	"setup.folderUsed": "هي فولڊر اڳي ئي استعمال ۾ آهي، يا استعمال ٿيندڙ فولڊر جي اندر آهي.",
+	"setup.folderMissing": "اهو فولڊر موجود ناهي. پاٿ جانچيو.",
+	"setup.addFolderOrOff": "فولڊر شامل ڪريو، يا “في الحال ڇڏيو” دٻايو.",
+	"setup.notAnswering": "HolyArrs جواب نٿو ڏئي. ٿوري دير ۾ ٻيهر ڪوشش ڪريو.",
+	"setup.addUserPasswordHint": "يوزر نيم ۽ پاسورڊ شامل ڪريو.",
+	"setup.folders": "فولڊر",
+	"setup.downloader": "ڊائون لوڊر",
+	"setup.source": "انڊيڪسر",
+	"setup.alertsNeedKeyOne": "الرٽ: 1 لاءِ چاٻي گھرجي",
+	"setup.alertsNeedKey": "الرٽ: {n} لاءِ چاٻي گھرجي",
+	"setup.folderNoAccess": "HolyArrs هي فولڊر کولي نٿو سگھي. ان جون اجازتون جانچيو.",
+	"setup.folderCantUse": "HolyArrs هي فولڊر استعمال نٿو ڪري سگھي. پاٿ جانچيو."
+}

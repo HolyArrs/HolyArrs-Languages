@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "Andian-tantara",
+	"metadata.details.movie": "Sarimihetsika",
+	"metadata.health.downTitle": "Tsy mandeha ny metadata",
+	"metadata.health.down": "Miato ny fikarohana sy ny sary vaovao mandra-piverenany. Mbola mandeha ny Tahirinao.",
+	"metadata.health.back": "Mandeha indray ny metadata",
+	"metadata.health.fakeIp": "Mandefa ny HolyArrs any amin'ny adiresy sandoka (198.18.x.x) ny router na VPN anao. Avy amin'ny Clash na Surge matetika izany. Ampio ao amin'ny lisitra mivantana ao aminy ny {host}. Raha tsy mahavaha izany, ataovy HOLYARRS_ALLOW_FAKEIP=1 dia atombohy indray ny HolyArrs."
+}

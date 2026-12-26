@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "Paramèt",
+	"settings.layout.home": "Akèy",
+	"settings.layout.sections": "Seksyon paramèt yo",
+	"settings.layout.needsAttention": "Bezwen atansyon",
+	"settings.layout.needsAttentionLower": "bezwen atansyon",
+	"settings.layout.blocked": "Ou pa ka chanje sa",
+	"settings.layout.backToSettings": "Retounen nan Paramèt",
+	"settings.layout.setPasswordFirst": "Mete yon modpas anvan",
+	"settings.layout.setPasswordDesc": "Kle, modpas, moun ak sovgad bezwen yon modpas HolyArrs. Ou poko genyen youn.",
+	"settings.layout.setPasswordLabel": "Mete yon modpas",
+	"settings.layout.signInAgainTitle": "Konekte ankò anvan",
+	"settings.layout.confirmPasswordLabel": "Konfime modpas ou",
+	"settings.layout.confirmPasswordDesc": "Kle, modpas, moun ak sovgad bezwen modpas ou. Li valab pandan 10 minit.",
+	"settings.layout.backTo": "Retounen nan {name}"
+}

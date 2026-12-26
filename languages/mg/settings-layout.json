@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "Fikirana",
+	"settings.layout.home": "Fandraisana",
+	"settings.layout.sections": "Tokon'ny Fikirana",
+	"settings.layout.needsAttention": "Mila jerena",
+	"settings.layout.needsAttentionLower": "mila jerena",
+	"settings.layout.blocked": "Tsy azonao ovaina ity",
+	"settings.layout.backToSettings": "Hiverina amin'ny Fikirana",
+	"settings.layout.setPasswordFirst": "Mametraha tenimiafina aloha",
+	"settings.layout.setPasswordDesc": "Mila tenimiafina HolyArrs ny fanalahidy, tenimiafina, olona ary kopia vonjy. Mbola tsy manana ianao.",
+	"settings.layout.setPasswordLabel": "Mametraha tenimiafina",
+	"settings.layout.signInAgainTitle": "Midira indray aloha",
+	"settings.layout.confirmPasswordLabel": "Hamafiso ny tenimiafinao",
+	"settings.layout.confirmPasswordDesc": "Mila ny tenimiafinao ny fanalahidy, tenimiafina, olona ary kopia vonjy. Manan-kery 10 minitra izany.",
+	"settings.layout.backTo": "Hiverina amin'ny {name}"
+}

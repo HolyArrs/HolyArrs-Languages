@@ -1,0 +1,11 @@
+{
+	"settings.home.advanced": "Lalina kokoa",
+	"settings.home.page": "{group} · pejy",
+	"settings.home.title": "Fikirana",
+	"settings.home.search": "Mitadiava ao amin'ny Fikirana",
+	"settings.home.matching": "Fikirana mifanaraka",
+	"settings.home.noMatch": "Tsy misy fikirana mifanaraka",
+	"settings.home.noMatchText": "Andramo teny hafa, toy ny lahatahiry, fanalahidy na tenimiafina.",
+	"settings.home.clear": "Diovy ny fikarohana",
+	"settings.home.statusLogs": "Toe-javatra › Firaketana (ivelan'ny Fikirana)"
+}

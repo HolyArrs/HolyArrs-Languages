@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "زنجیرە",
+	"metadata.details.movie": "فیلم",
+	"metadata.health.downTitle": "مێتاداتا بەردەست نییە",
+	"metadata.health.down": "گەڕان و وێنەی نوێ ڕاگیراون تا بگەڕێتەوە. کتێبخانەکەت هێشتا کار دەکات.",
+	"metadata.health.back": "مێتاداتا گەڕایەوە",
+	"metadata.health.fakeIp": "ڕاوتەرەکەت یان VPN، HolyArrs بۆ ناونیشانێکی ساختە (198.18.x.x) دەنێرێت. زۆرجار ئەمە لە Clash یان Surge دێت. {host} بۆ لیستی ڕاستەوخۆی (direct) زیاد بکە. ئەگەر سوودی نەبوو، HOLYARRS_ALLOW_FAKEIP=1 دابنێ و دووبارە HolyArrs دەست پێ بکەرەوە."
+}

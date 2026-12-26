@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "Rekonekte",
+	"setup.testNow": "Teste kounye a",
+	"setup.movies": "Fim",
+	"setup.tvShows": "Seri",
+	"setup.music": "Mizik",
+	"setup.subtitles": "Soutit",
+	"setup.fullPath": "Sèvi ak chemen konplè dosye a, tankou {path}.",
+	"setup.folderUsed": "Dosye sa a deja itilize, oswa li andedan yon dosye ki deja itilize.",
+	"setup.folderMissing": "Dosye sa a pa egziste. Verifye chemen an.",
+	"setup.addFolderOrOff": "Ajoute yon dosye, oswa peze “Sote pou kounye a”.",
+	"setup.notAnswering": "HolyArrs pa reponn. Eseye ankò talè.",
+	"setup.addUserPasswordHint": "Ajoute non itilizatè a ak modpas la.",
+	"setup.folders": "Dosye",
+	"setup.downloader": "Aplikasyon telechajman",
+	"setup.source": "Endeksè",
+	"setup.alertsNeedKeyOne": "Alèt: 1 bezwen yon kle",
+	"setup.alertsNeedKey": "Alèt: {n} bezwen yon kle",
+	"setup.folderNoAccess": "HolyArrs pa ka ouvri dosye sa a. Verifye pèmisyon li yo.",
+	"setup.folderCantUse": "HolyArrs pa ka sèvi ak dosye sa a. Verifye chemen an."
+}

@@ -1,0 +1,12 @@
+{
+	"settings.requestApps.intro": "Ceangail aplacaidean mar Jellyseerr no Ombi. Tha na roghainnean mu cò dh’fhaodas iarraidh is mu aontachadh fo",
+	"settings.requestApps.whoLink": "Cleachdaichean is inntrigeadh › Iarrtasan",
+	"settings.requestApps.howTitle": "Mar a cheanglas tu tè",
+	"settings.requestApps.how": "San aplacaid iarrtasan, cuir HolyArrs ris mar fhrithealaiche Sonarr no Radarr le seòladh an fhrithealaiche seo is iuchair API. Thig na h-iarrtasan aice a-steach gu HolyArrs an uair sin mar iarrtas sam bith eile.",
+	"settings.requestApps.keyLink": "Faigh iuchair API fo “Iuchraichean API” ›",
+	"settings.downloadApps.intro": "Thèid aplacaidean luchdaidh is inneacsairean a shuidheachadh aon turas, fo “Luchdaidhean a-nuas”.",
+	"settings.downloadApps.downloaders": "Aplacaidean luchdaidh",
+	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd is aplacaidean luchdaidh eile",
+	"settings.downloadApps.indexers": "Inneacsairean",
+	"settings.downloadApps.indexersWhat": "Prowlarr, Jackett is na làraichean a lorgas HolyArrs annta"
+}

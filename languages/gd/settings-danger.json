@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "Tha HolyArrs a’ stad.",
+	"settings.danger.couldnt": "Dh’fhàillig seo: {action}",
+	"settings.danger.title": "Ath-thòisich is dùin sìos",
+	"settings.danger.ownerOnly": "An sealbhadair is rianairean a-mhàin",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "Dearbh: {action}",
+	"settings.danger.cancel": "Sguir dheth",
+	"settings.danger.expires": "Falbhaidh an ùine an ceann 60 diog",
+	"settings.danger.wholeApp": "An aplacaid gu lèir",
+	"settings.danger.intro": "Cuiridh iad seo stad air HolyArrs. Tòisichidh poileasaidh ath-thòiseachaidh Docker a-rithist e ann am beagan dhiogan, ach ma ’s e <code>no</code> am poileasaidh; an uair sin tòisich an soitheach thu fhèin. Thèid dearbhadh iarraidh ro gach fear.",
+	"settings.danger.restart": "Ath-thòisich HolyArrs",
+	"settings.danger.safe": "Ath-thòisich sa mhodh shàbhailte",
+	"settings.danger.shutdown": "Dùin sìos",
+	"settings.danger.safeNote": "Tòisichidh e aon turas le clàradh a-steach, roghainnean is an Leabharlann a-mhàin. Cleachd seo nuair a tha gleus a’ cumail HolyArrs o thòiseachadh."
+}

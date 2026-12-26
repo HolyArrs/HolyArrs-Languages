@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Fosgail ann an {name}",
+	"mediaservers.owned.title": "Cunnt leabharlannan mar rudan a tha agad",
+	"mediaservers.owned.hint": "Thèid gach film is prògram ann an leabharlann a tha air an seo a chunntadh mar rud a tha agad air “Rùraich”, air duilleagan nan tiotalan, ann an lorg is ann an “Iarrtasan”, is cha tèid iarraidh a-rithist. Chan fheum HolyArrs na faidhlichean, is mar sin tha seo freagarrach airson leabharlannan debrid, .strm is cèin.",
+	"mediaservers.owned.none": "Chan eil leabharlann fhilmichean no TBh air an fhrithealaiche seo.",
+	"mediaservers.owned.notRead": "Gun leughadh fhathast",
+	"mediaservers.owned.saved": "Air a shàbhaladh",
+	"mediaservers.owned.savedReading": "Air a shàbhaladh. A’ leughadh nan leabharlannan an-dràsta",
+	"mediaservers.owned.saveFailed": "Cha deach taghadh nan leabharlannan a tha agad a shàbhaladh",
+	"mediaservers.read.title": "Leabharlannan a leughas HolyArrs",
+	"mediaservers.read.hint": "Cha leugh an eachdraidh-choimhid, na tracaichean bunaiteach is na leubailean ach na leabharlannan a tha air an seo, gus an t-eallach air Plex a chumail ìosal.",
+	"mediaservers.read.saveFailed": "Cha deach taghadh nan leabharlannan ri leughadh a shàbhaladh"
+}

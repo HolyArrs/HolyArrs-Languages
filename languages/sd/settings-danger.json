@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "HolyArrs بند ٿي رهيو آهي.",
+	"settings.danger.couldnt": "نه ٿي سگھيو: {action}",
+	"settings.danger.title": "ري اسٽارٽ ۽ شٽ ڊائون",
+	"settings.danger.ownerOnly": "رڳو مالڪ ۽ ايڊمن",
+	"settings.danger.ask": "{label}؟",
+	"settings.danger.yes": "ها، {action}",
+	"settings.danger.cancel": "منسوخ ڪريو",
+	"settings.danger.expires": "60 سيڪنڊن ۾ ختم ٿيندو",
+	"settings.danger.wholeApp": "سڄي ايپ",
+	"settings.danger.intro": "اهي عمل HolyArrs کي روڪين ٿا. Docker جي ري اسٽارٽ پاليسي ان کي ڪجھ سيڪنڊن ۾ ٻيهر شروع ڪري ٿي. پر جيڪڏهن پاليسي <code>no</code> آهي ته ڪنٽينر پاڻ شروع ڪريو. هر عمل پهرين پڇي ٿو.",
+	"settings.danger.restart": "HolyArrs ري اسٽارٽ ڪريو",
+	"settings.danger.safe": "سيف موڊ ۾ ري اسٽارٽ ڪريو",
+	"settings.danger.shutdown": "شٽ ڊائون ڪريو",
+	"settings.danger.safeNote": "هڪ ڀيرو رڳو سائن اِن، سيٽنگن ۽ لائبريريءَ سان شروع ٿئي ٿو. ان کي تڏهن استعمال ڪريو، جڏهن ڪو فيچر HolyArrs کي شروع ٿيڻ نه ڏئي."
+}
