@@ -1,0 +1,16 @@
+{
+	"settings.layout.settings": "سيٽنگون",
+	"settings.layout.home": "هوم",
+	"settings.layout.sections": "سيٽنگن جا حصا",
+	"settings.layout.needsAttention": "ڌيان گھرجي",
+	"settings.layout.needsAttentionLower": "ڌيان گھرجي",
+	"settings.layout.blocked": "توهان اهو بدلائي نٿا سگھو",
+	"settings.layout.backToSettings": "واپس سيٽنگن ڏانهن",
+	"settings.layout.setPasswordFirst": "پهرين پاسورڊ مقرر ڪريو",
+	"settings.layout.setPasswordDesc": "چاٻين، پاسورڊن، ماڻهن ۽ بيڪ اپ لاءِ HolyArrs پاسورڊ گھرجي. توهان وٽ اڃا اهو ناهي.",
+	"settings.layout.setPasswordLabel": "پاسورڊ مقرر ڪريو",
+	"settings.layout.signInAgainTitle": "پهرين ٻيهر سائن اِن ڪريو",
+	"settings.layout.confirmPasswordLabel": "پنهنجي پاسورڊ جي تصديق ڪريو",
+	"settings.layout.confirmPasswordDesc": "چاٻين، پاسورڊن، ماڻهن ۽ بيڪ اپ لاءِ توهان جو پاسورڊ گھرجي. 10 منٽن تائين ڪم ڪري ٿو.",
+	"settings.layout.backTo": "واپس {name} ڏانهن"
+}

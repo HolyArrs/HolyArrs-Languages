@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "Ouvri nan {name}",
+	"mediaservers.owned.title": "Konte bibliyotèk yo kòm sa ou genyen deja",
+	"mediaservers.owned.hint": "Chak fim ak seri ki nan yon bibliyotèk ou aktive isit la konte kòm sa ou genyen deja nan Eksplore, paj tit yo, rechèch ak Demann, epi HolyArrs pa mande yo ankò. HolyArrs pa bezwen fichye yo, kidonk sa bon pou bibliyotèk debrid, .strm ak bibliyotèk a distans.",
+	"mediaservers.owned.none": "Sèvè sa a pa gen bibliyotèk fim oswa seri.",
+	"mediaservers.owned.notRead": "Poko li",
+	"mediaservers.owned.saved": "Fin anrejistre",
+	"mediaservers.owned.savedReading": "Fin anrejistre. HolyArrs ap li bibliyotèk yo kounye a",
+	"mediaservers.owned.saveFailed": "Pa t ka anrejistre bibliyotèk ou genyen deja yo",
+	"mediaservers.read.title": "Bibliyotèk HolyArrs li",
+	"mediaservers.read.hint": "Pou istorik gade, odyo ak soutit pa defo ak etikèt, HolyArrs li sèlman bibliyotèk ou aktive isit la, pou pa bay Plex twòp travay.",
+	"mediaservers.read.saveFailed": "Pa t ka anrejistre bibliyotèk pou li yo"
+}

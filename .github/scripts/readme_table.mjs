@@ -5,8 +5,11 @@
 //   node .github/scripts/readme_table.mjs [--check]
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 const tag = { 'es-419': 'es-419', 'pt-br': 'pt-BR', 'pt-pt': 'pt-PT', 'zh-cn': 'zh-Hans', 'zh-tw': 'zh-Hant', 'fr-ca': 'fr-CA' };
+// Names Intl lacks or gives in a form few people use: own name, English name.
+const named = { ht: ['Kreyòl ayisyen', 'Haitian Creole'], ckb: ['کوردی (سۆرانی)', 'Kurdish (Sorani)'] };
 const rows = readdirSync('languages').sort().map((code) => {
 	const t = tag[code] ?? code;
+	if (named[code]) return { code, own: named[code][0], en: named[code][1] };
 	const own = new Intl.DisplayNames([t], { type: 'language' }).of(t);
 	const en = new Intl.DisplayNames(['en'], { type: 'language' }).of(t);
 	return { code, own: own[0].toLocaleUpperCase(t) + own.slice(1), en };

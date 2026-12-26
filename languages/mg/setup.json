@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "Ampifandraiso indray",
+	"setup.testNow": "Andramo izao",
+	"setup.movies": "Sarimihetsika",
+	"setup.tvShows": "Andian-tantara",
+	"setup.music": "Mozika",
+	"setup.subtitles": "Dikanteny",
+	"setup.fullPath": "Ampiasao ny lalana manontolon'ny lahatahiry, toy ny {path}.",
+	"setup.folderUsed": "Efa ampiasaina ity lahatahiry ity, na ao anatin'ny iray efa ampiasaina.",
+	"setup.folderMissing": "Tsy misy io lahatahiry io. Hamarino ny lalana.",
+	"setup.addFolderOrOff": "Ampio lahatahiry, na tsindrio ny Dingano aloha.",
+	"setup.notAnswering": "Tsy mamaly ny HolyArrs. Andramo indray afaka kelikely.",
+	"setup.addUserPasswordHint": "Ampidiro ny anaran'ny mpampiasa sy ny tenimiafina.",
+	"setup.folders": "Lahatahiry",
+	"setup.downloader": "Mpisintona",
+	"setup.source": "Mpanondro",
+	"setup.alertsNeedKeyOne": "Fampilazana: 1 mila fanalahidy",
+	"setup.alertsNeedKey": "Fampilazana: {n} mila fanalahidy",
+	"setup.folderNoAccess": "Tsy afaka manokatra ity lahatahiry ity ny HolyArrs. Hamarino ny alalana aminy.",
+	"setup.folderCantUse": "Tsy afaka mampiasa ity lahatahiry ity ny HolyArrs. Hamarino ny lalana."
+}
