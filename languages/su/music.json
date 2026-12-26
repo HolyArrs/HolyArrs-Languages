@@ -425,7 +425,7 @@
 	"music.unmatched.album": "Album",
 	"music.unmatched.pickTrack": "Pilih lagu nu eusina berkas ieu",
 	"music.unmatched.noTracks": "Album ieu teu boga daptar lagu",
-	"music.unmatched.replaceAsk": "Lagu ieu geus boga berkas. Berkas éta tetep aya dina disk jeung didaptarkeun di dieu.",
+	"music.unmatched.replaceAsk": "Lagu ieu geus boga berkas. Berkas éta tetep aya dina disk jeung ditémbongkeun di dieu.",
 	"music.unmatched.closest": "Pangdeukeutna: {album}",
 	"music.unmatched.closestTrack": "Pangdeukeutna: {track}, dina album {album}",
 	"music.unmatched.nextStep": "Cocogkeun jeung lagu, atawa antep waé.",

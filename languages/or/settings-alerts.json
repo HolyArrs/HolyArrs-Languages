@@ -50,7 +50,7 @@
 	"settings.alerts.gotifyTokenNew": "Gotify ଆପରେ: Apps, Create application, ତା’ପରେ ତାହାର ଟୋକନ କପି କରନ୍ତୁ। ଏନକ୍ରିପ୍ଟ କରି ରଖାଯାଏ ଏବଂ ଆଉ କେବେ ବି ଦେଖାଯାଏ ନାହିଁ।",
 	"settings.alerts.userKey": "ୟୁଜର କୀ",
 	"settings.alerts.userKeyHint": "ଆପଣଙ୍କ pushover.net ପୃଷ୍ଠାର ଉପରେ ଥାଏ। ଗ୍ରୁପ କୀ ମଧ୍ୟ କାମ କରେ।",
-	"settings.alerts.pushoverTokenNew": "pushover.net ସାଇଟରେ: Create an Application, ତା’ପରେ ତାହାର API ଟୋକନ କପି କରନ୍ତୁ। ଏନକ୍ରିପ୍ଟ କରି ରଖାଯାଏ ଏବଂ ଆଉ କେବେ ବି ଦେଖାଯାଏ ନାହିଁ।",
+	"settings.alerts.pushoverTokenNew": "pushover.net ସାଇଟରେ “Create an Application” ବାଛନ୍ତୁ, ତା’ପରେ ତାହାର API ଟୋକନ କପି କରନ୍ତୁ। ଏନକ୍ରିପ୍ଟ କରି ରଖାଯାଏ ଏବଂ ଆଉ କେବେ ବି ଦେଖାଯାଏ ନାହିଁ।",
 	"settings.alerts.discordLink": "Discord ଲିଙ୍କ",
 	"settings.alerts.discordLinkHint": "Channel settings › Integrations › Webhooks › Copy link",
 	"settings.alerts.mailServer": "ମେଲ ସର୍ଭର",

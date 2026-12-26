@@ -102,7 +102,7 @@
 	"settings.downloaders.attemptLine": "Release {release} · slot {slot} · gisugdan: {ago}",
 	"settings.downloaders.giveUp": "Ayaw na kini ipadayon",
 	"settings.downloaders.wontRetry": "Dili na ipadala pag-usab sa HolyArrs kini nga release. Magpabilin ang download sa {app}.",
-	"settings.downloaders.couldNotCheck": "Wala masusi ang mga dili sigurado nga pagpadala: {error}",
+	"settings.downloaders.couldNotCheck": "Wala masusi ang mga gipadala nga dili sigurado kon miabot: {error}",
 	"settings.downloaders.wrong": "Kon naay problema ang mga download",
 	"settings.downloaders.wrongAdvanced": "mga natanggong, patay ug gitangtang nga download",
 	"settings.downloaders.removeFailedDl": "Tangtanga sa downloader ang mga napakyas nga download",

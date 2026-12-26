@@ -31,7 +31,7 @@
 	"settings.schedules.every": "Unggal ({unit})",
 	"settings.schedules.range": "{min} nepi ka {max} {unit}. Waktu jalan satuluyna diitung ti ayeuna ditambah waktu nu anyar.",
 	"settings.schedules.autoRefresh": "Nyegerkeun otomatis",
-	"settings.schedules.refreshOn": "Hurung. Rincian pilem dibaca deui nurutkeun waktu ieu.",
+	"settings.schedules.refreshOn": "Hurung. Rincian pilem dibaca deui nurutkeun jadwal ieu.",
 	"settings.schedules.refreshOff": "Pareum. Rincian pilem moal robah nepi ka disegerkeun sacara manual.",
 	"settings.schedules.refreshTurnOff": "Pareuman nyegerkeun otomatis",
 	"settings.schedules.refreshTurnOn": "Hurungkeun nyegerkeun otomatis",

@@ -38,7 +38,7 @@
 	"settings.signIn.hostsSaved": "Na-save ang mga host name",
 	"settings.signIn.title": "Pag-sign in ug seguridad",
 	"settings.signIn.passwords": "Mga password",
-	"settings.signIn.shortest": "Kinamub-ang password nga gitugotan",
+	"settings.signIn.shortest": "Labing mubo nga password nga gitugotan",
 	"settings.signIn.shortestHint": "4 hangtod 64 ka karakter, para lang sa mga bag-ong password",
 	"settings.signIn.shortWarn": "Dali ra matag-an ang mugbo nga password. Pahinayon sa HolyArrs ang balik-balik nga sayop nga pag-sign in, ug makatabang kana, apan dili gihapon luwas ang mugbo nga password. Kon maabot ang HolyArrs gikan sa gawas sa imong balay, gamit ug 8 o labaw pa.",
 	"settings.signIn.save": "I-save",

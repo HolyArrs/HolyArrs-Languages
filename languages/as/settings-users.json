@@ -114,7 +114,7 @@
 	"settings.users.personalViewText": "কেলেণ্ডাৰ আৰু “এই সপ্তাহত আহিব” অংশত কেৱল তেওঁ অনুসৰণ কৰা টাইটেল আৰু যোৱা এবছৰত চোৱা শ্ব’হে দেখা যায়",
 	"settings.users.ageRating": "বয়সৰ ৰেটিং",
 	"settings.users.newPasswordFor": "{name} একাউণ্টৰ নতুন পাছৱৰ্ড",
-	"settings.users.passwordNote": "{name} একাউণ্টৰ পাছৱৰ্ড পাহৰিলে ইয়াক ব্যৱহাৰ কৰক। তেওঁ সকলো ঠাইতে ছাইন আউট হয় আৰু নতুনটোৰে আকৌ ছাইন ইন কৰে। নতুন পাছৱৰ্ডটো তেওঁক নিজে লগ পাই কওক।",
+	"settings.users.passwordNote": "{name} নামৰ লোকজনে নিজৰ পাছৱৰ্ড পাহৰিলে ইয়াক ব্যৱহাৰ কৰক। তেওঁ সকলো ঠাইতে ছাইন আউট হয় আৰু নতুনটোৰে আকৌ ছাইন ইন কৰে। নতুন পাছৱৰ্ডটো তেওঁক নিজে লগ পাই কওক।",
 	"settings.users.newPasswordLabel": "নতুন পাছৱৰ্ড",
 	"settings.users.cancel": "বাতিল কৰক",
 	"settings.users.change2": "{name} সলনি কৰক",

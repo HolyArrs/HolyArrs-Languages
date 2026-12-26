@@ -29,7 +29,7 @@
 	"requests.moment.import.title": "Naa sa Library",
 	"requests.moment.import.body": "Sa staff: nabutang na ang mga file (apil usab ang mas maayong kopya).",
 	"requests.moment.rename.title": "Gi-rename",
-	"requests.moment.rename.body": "Sa staff: nakabaton ug bag-ong ngalan ang mga file.",
+	"requests.moment.rename.body": "Sa staff: gi-rename ang mga file.",
 	"requests.moment.add.title": "Gidugang",
 	"requests.moment.add.body": "Sa staff: pelikula o show nga gidugang nga mano-mano, gikan sa listahan o gikan sa giaprobahang request.",
 	"requests.moment.delete.title": "Gi-delete",

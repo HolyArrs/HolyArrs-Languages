@@ -233,7 +233,7 @@
 	"health.sections.version": "ଭର୍ସନ",
 	"health.sections.view": "ସ୍ଥିତିର ଦୃଶ୍ୟ",
 	"health.sections.writes": "ଡାଟାବେସରେ ଲେଖା",
-	"health.sections.writesValue": "{count} (95% ଅପେକ୍ଷା {ms} ms ଭିତରେ)",
+	"health.sections.writesValue": "{count} (95% କ୍ଷେତ୍ରରେ ଅପେକ୍ଷା ସମୟ {ms} ms ଭିତରେ)",
 	"health.sections.yes": "ହଁ",
 	"health.state.broken": "ଖରାପ",
 	"health.state.fine": "ଠିକ",

@@ -3045,7 +3045,7 @@
 	"server.health.it-does-not-answer-holyarrs-tries": "Teu ngajawab; HolyArrs bakal nyoba deui sacara otomatis. Rincianana aya dina log.",
 	"server.health.library-folder-cannot-be-reached-is": "Folder Pustaka {name} teu kahontal (naha disk atawa folder jaringan geus di-mount?)",
 	"server.health.library-folder-is-not-a-folder": "Folder Pustaka {name} lain folder",
-	"server.health.library-folder-is-on-another-disk": "Folder Pustaka {name} aya dina disk atawa mount nu béda jeung undeuran, jadi impor disalin, lain di-hardlink (unggal berkas nyokot rohangan dua kali salila seeding); sangkan bisa hardlink, tempatkeun undeuran jeung folder ieu dina hiji disk jeung hiji mount",
+	"server.health.library-folder-is-on-another-disk": "Folder Pustaka {name} aya dina disk atawa mount nu béda jeung undeuran, jadi impor disalin, lain di-hardlink (unggal berkas ngeusian disk dua kali salila seeding); sangkan bisa hardlink, tempatkeun undeuran jeung folder ieu dina hiji disk jeung hiji mount",
 	"server.health.sources-find-downloads-but-no-downloader": "Sumber manggihan undeuran {kind}, tapi can aya pangundeur {kind} nu disetél, jadi teu aya nu bisa dikirim",
 	"server.health.sources-find-torrent-downloads-but-no": "Sumber manggihan undeuran torrent, tapi can aya pangundeur torrent nu disetél, jadi teu aya nu bisa dikirim",
 	"server.health.sources-find-usenet-downloads-but-no": "Sumber manggihan undeuran Usenet, tapi can aya pangundeur Usenet nu disetél, jadi teu aya nu bisa dikirim",

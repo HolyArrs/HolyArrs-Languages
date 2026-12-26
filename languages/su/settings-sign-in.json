@@ -22,7 +22,7 @@
 	"settings.signIn.everyoneText": "Ieu ngidinan {who} nyieun akun HolyArrs waktu mimiti asup{count}. Akunna jadi Anggota nu bisa ménta judul.",
 	"settings.signIn.unreachable": "Alamat {app} teu kahontal",
 	"settings.signIn.savedNotWorking": "Geus disimpen, tapi asupna can bisa dipaké",
-	"settings.signIn.waySaved": "Asup maké {app} geus disimpen",
+	"settings.signIn.waySaved": "Setélan asup maké {app} geus disimpen",
 	"settings.signIn.couldntSave": "Gagal nyimpen",
 	"settings.signIn.tfRequired": "Dua faktor wajib pikeun admin",
 	"settings.signIn.tfOptional": "Dua faktor teu wajib pikeun admin",

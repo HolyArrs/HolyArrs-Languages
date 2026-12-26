@@ -76,7 +76,7 @@
 	"settings.libraryFolders.processKeepNeeds": "Pikeun ngahapus jalur audio, eusian heula “{label}”.",
 	"settings.libraryFolders.processHint": "Kode basa, saperti fr. Plugin nu ngarobah berkas nulis salinan anyar tina unggal pilem atawa épisode anyar, kalawan jalur audio basa ieu ditandaan jadi bawaan. HolyArrs mariksa salinanana jeung nyimpen nu aslina di “Karék dihapus”. Server média jeung panéangan subtitel nungguan nepi ka 15 menit.",
 	"settings.libraryFolders.lookOnly": "Ngan tingali: ulah ngarobah berkas di dieu",
-	"settings.libraryFolders.lookOnlyHint": "HolyArrs ngadaptarkeun eusi folder ieu sangkan anjeun nyaho geus boga, tapi tara ngundeur ka dinya, jeung tara ngaganti ngaran, mindahkeun atawa ngahapus nanaon di dinya. Pikeun berkas nu dikokolakeun ku aplikasi séjén, saperti tutumbu .strm.",
+	"settings.libraryFolders.lookOnlyHint": "HolyArrs némbongkeun eusi folder ieu sangkan anjeun nyaho geus boga, tapi tara ngundeur ka dinya, jeung tara ngaganti ngaran, mindahkeun atawa ngahapus nanaon di dinya. Pikeun berkas nu dikokolakeun ku aplikasi séjén, saperti tutumbu .strm.",
 	"settings.libraryFolders.lookOnlyOneFile": "Mun ngan hiji berkas nu ulah diganti, paké {label} di kaca judulna.",
 	"settings.libraryFolders.lookOnlyState": "Ngan tingali",
 	"settings.libraryFolders.flat": "Pilem mangrupa berkas langsung dina folder ieu",

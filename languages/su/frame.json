@@ -91,7 +91,7 @@
 	"frame.layout.safeBody": "Ngan bagian inti nu jalan: asup, Pustaka, setélan, cadangan jeung kaséhatan. Panéangan, undeuran, impor, subtitel jeung jadwal pareum nepi ka HolyArrs dimimitian deui tanpa mode aman.",
 	"frame.layout.loading": "HolyArrs keur dimuat",
 	"frame.layout.skip": "Langsung ka eusi",
-	"frame.layout.partOff": "Bagian ieu pareum",
+	"frame.layout.partOff": "Fitur ieu pareum",
 	"frame.layout.partIsOff": "{parts} dipareuman, jadi kaca ieu disumputkeun. Teu aya nu dihapus: kabéhna balik deui mun dihurungkeun deui.",
 	"frame.layout.partsAreOff": "{parts} dipareuman, jadi kaca ieu disumputkeun. Teu aya nu dihapus: kabéhna balik deui mun dihurungkeun deui.",
 	"frame.layout.partOffHint": "Pamilik atawa admin bisa ngahurungkeun deui.",
