@@ -439,7 +439,7 @@
 	"library.deleted.onlyTitle": "{title} nìkan",
 	"library.deleted.oneTitle": "Àkọlé kan",
 	"library.deleted.takenTitle": "Nǹkan míì ti wà ní àyè rẹ̀",
-	"library.deleted.takenBody": "Fáìlì míì wà níbi tó yẹ kí {name} wà. A kò ní kọ nǹkan kan lé e lórí.",
+	"library.deleted.takenBody": "Fáìlì míì wà níbi tó yẹ kí {name} wà. A kò ní pa fáìlì kankan rẹ́, a kò sì ní fi míì rọ́pò rẹ̀.",
 	"library.deleted.swap": "Pààrọ̀ wọn padà",
 	"library.deleted.swapHint": "Fáìlì tó wà níbẹ̀ máa lọ sí “Àwọn tí a ṣẹ̀ṣẹ̀ pa rẹ́”, èyí á sì gba àyè rẹ̀.",
 	"library.deleted.keepBoth": "Tọ́jú méjèèjì",

@@ -12,7 +12,7 @@
 	"settings.naming.where": "Meesha faylashu tagaan",
 	"settings.naming.whereAdvanced": "booska bannaan iyo xarfaha gaarka ah",
 	"settings.naming.holdingDays": "Muddada la sii hayo faylasha la tirtiray",
-	"settings.naming.holdingTitle": "Faylasha la tirtiray iyo kuwa la beddelay waxay ku sugaan galka sugitaanka (.holyarrs-replaced) ee ku dhex jira galkooda Maktabadda, ka dibna si joogto ah ayaa loo tirtiraa.",
+	"settings.naming.holdingTitle": "Faylasha la tirtiray iyo kuwa la beddelay waxay ku sugaan galka sugitaanka (.holyarrs-replaced) ee ku dhex jira galkooda Maktabadda, ka dibna si joogto ah ayaa loo tirtiraa, lamana soo celin karo.",
 	"settings.naming.holdingHint": "Faylasha la tirtiray marka hore waxay ku sugaan galka sugitaanka; 0 waa in la hayo ilaa adigu aad tirtirto",
 	"settings.naming.deleteAtOnce": "Faylasha isla markiiba tirtir",
 	"settings.naming.deleteAtOnceHint": "Faylasha la tirtiray iyo kuwa la beddelay si joogto ah ayaa loo tirtiraa, gal sugitaan la'aan, dibna loogama noqon karo",

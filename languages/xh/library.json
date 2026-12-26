@@ -439,7 +439,7 @@
 	"library.deleted.onlyTitle": "{title} kuphela",
 	"library.deleted.oneTitle": "Isihloko esinye",
 	"library.deleted.takenTitle": "Kukho enye into endaweni yayo",
-	"library.deleted.takenBody": "Kukho enye ifayile apho bekumele kuye khona {name}. Akukho nto ekubhalwa ngaphezu kwayo.",
+	"library.deleted.takenBody": "Kukho enye ifayile apho bekumele kuye khona {name}. Akukho fayile iza kucinywa okanye itshintshwe.",
 	"library.deleted.swap": "Yibuyisele endaweni yayo",
 	"library.deleted.swapHint": "Ifayile ekhoyo iya kwindawo ethi “Ezicinywe kutshanje”, kuze kufakwe le endaweni yayo.",
 	"library.deleted.keepBoth": "Zigcine zombini",
