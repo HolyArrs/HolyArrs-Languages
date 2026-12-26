@@ -31,7 +31,7 @@
 	"settings.move.setPasswordMove": "Apetraho ny tenimiafina ary ampidiro",
 	"settings.move.moveItems": "Hampidirina ve ny {items}?",
 	"settings.move.from": "Avy amin'ny {apps}.",
-	"settings.move.undoLaterEmbedded": "Mbola miato ihany izay miato. Azonao foanana any aoriana ity avy amin'ny Fampidirana teo aloha eo amin'ny efijery manaraka, na aorian'ny fametrahana voalohany ao amin'ny Fikirana › Fampidirana avy amin'ny rindranasa taloha.",
+	"settings.move.undoLaterEmbedded": "Mbola miato ihany izay miato. Azonao foanana any aoriana ity avy amin'ny Fampidirana teo aloha eo amin'ny efijery manaraka, na aorian'ny fametrahana voalohany ao amin'ny Fikirana › Fampidirana angona taloha.",
 	"settings.move.undoLaterPage": "Mbola miato ihany izay miato. Azonao foanana any aoriana ity avy amin'ny Fampidirana teo aloha eo amin'ity pejy ity.",
 	"settings.move.undoId": "Hofoanana ve ny fampidirana {id}?",
 	"settings.move.undoQuestion": "Hofoanana ve ity fampidirana ity?",

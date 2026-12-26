@@ -111,7 +111,7 @@
 	"settings.users.custom": "Gnàthaichte",
 	"settings.users.customHint": "Do mheasgachadh fhèin dhe na suidsichean gu h-ìosal. Ma thaghas tu ro-shuidheachadh, thèid e na àite; tagh “Gnàthaichte” a-rithist gus fhaighinn air ais.",
 	"settings.users.personalView": "Sealladh pearsanta",
-	"settings.users.personalViewText": "Cha seall “Mìosachan” is “A’ tighinn an t-seachdain seo” ach na tha an neach a’ leantainn is prògraman a choimhead e sa bhliadhna mu dheireadh",
+	"settings.users.personalViewText": "Cha seall “Mìosachan” is “An t-seachdain seo” ach na tha an neach a’ leantainn is prògraman a choimhead e sa bhliadhna mu dheireadh",
 	"settings.users.ageRating": "Rangachadh aoise",
 	"settings.users.newPasswordFor": "Facal-faire ùr airson {name}",
 	"settings.users.passwordNote": "Cleachd seo nuair a dhìochuimhnich {name} am facal-faire. Thèid an neach a chlàradh a-mach anns gach àite, is feumaidh e clàradh a-steach a-rithist leis an fhear ùr. Innis dha e aghaidh ri aghaidh.",

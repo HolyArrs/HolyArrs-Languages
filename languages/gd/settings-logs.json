@@ -21,7 +21,7 @@
 	"settings.logs.ownerOnly": "Cha ghabh seo atharrachadh ach leis an t-sealbhadair.",
 	"settings.logs.lvError": "Mearachd",
 	"settings.logs.lvWarn": "Rabhadh",
-	"settings.logs.lvInfo": "Fiosrachadh",
+	"settings.logs.lvInfo": "Fios",
 	"settings.logs.lvVerbose": "Mionaideach",
 	"settings.logs.saved": "Chaidh leibheil an loga a shàbhaladh.",
 	"settings.logs.repeats": "Ath-aithris",

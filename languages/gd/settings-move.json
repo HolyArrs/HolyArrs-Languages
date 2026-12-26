@@ -31,7 +31,7 @@
 	"settings.move.setPasswordMove": "Suidhich facal-faire is ion-phortaich",
 	"settings.move.moveItems": "A bheil thu airson seo ion-phortadh: {items}?",
 	"settings.move.from": "O {apps}.",
-	"settings.move.undoLaterEmbedded": "Fuirichidh rudan a tha nan stad mar sin. Faodaidh tu seo a neo-dhèanamh an dèidh làimh o “Ion-phortaidhean roimhe” air an ath sgrìn, no an dèidh an t-suidheachaidh ann an Roghainnean › Ion-phortaich o sheann aplacaidean.",
+	"settings.move.undoLaterEmbedded": "Fuirichidh rudan a tha nan stad mar sin. Faodaidh tu seo a neo-dhèanamh an dèidh làimh o “Ion-phortaidhean roimhe” air an ath sgrìn, no an dèidh an t-suidheachaidh ann an Roghainnean › Ion-phortaich seann dàta.",
 	"settings.move.undoLaterPage": "Fuirichidh rudan a tha nan stad mar sin. Faodaidh tu seo a neo-dhèanamh an dèidh làimh o “Ion-phortaidhean roimhe” air an duilleag seo.",
 	"settings.move.undoId": "A bheil thu airson an t-ion-phortadh {id} a neo-dhèanamh?",
 	"settings.move.undoQuestion": "A bheil thu airson an t-ion-phortadh seo a neo-dhèanamh?",

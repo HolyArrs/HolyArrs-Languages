@@ -31,7 +31,7 @@
 	"settings.move.setPasswordMove": "Mete modpas la epi enpòte",
 	"settings.move.moveItems": "Enpòte {items}?",
 	"settings.move.from": "Soti nan {apps}.",
-	"settings.move.undoLaterEmbedded": "Sa ki sou poz yo rete sou poz. Ou ka defè sa pita nan “Ansyen enpòtasyon yo” sou pwochen ekran an, oswa apre konfigirasyon an nan Paramèt › Enpòte done ansyen aplikasyon yo.",
+	"settings.move.undoLaterEmbedded": "Sa ki sou poz yo rete sou poz. Ou ka defè sa pita nan “Ansyen enpòtasyon yo” sou pwochen ekran an, oswa apre konfigirasyon an nan Paramèt › Enpòte ansyen done yo.",
 	"settings.move.undoLaterPage": "Sa ki sou poz yo rete sou poz. Ou ka defè sa pita nan “Ansyen enpòtasyon yo” sou paj sa a.",
 	"settings.move.undoId": "Defè enpòtasyon {id}?",
 	"settings.move.undoQuestion": "Defè enpòtasyon sa a?",
