@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "Сериал",
+	"metadata.details.movie": "Филм",
+	"metadata.health.downTitle": "Метамаълумот дастнорас аст",
+	"metadata.health.down": "То барқарор шудани он ҷустуҷӯ ва тасвирҳои нав дар таваққуфанд. Медиатекаи шумо кор мекунад.",
+	"metadata.health.back": "Метамаълумот боз дастрас аст",
+	"metadata.health.fakeIp": "Роутер ё VPN барои HolyArrs нишонии қалбакӣ (198.18.x.x) медиҳад. Ин одатан аз Clash ё Surge аст. {host} бояд ба рӯйхати пайвастҳои мустақими он илова шавад. Агар ин кӯмак накунад, HOLYARRS_ALLOW_FAKEIP=1 гузоред ва барномаро бозоғозӣ кунед."
+}

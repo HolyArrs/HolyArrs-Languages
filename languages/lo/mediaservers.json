@@ -1,0 +1,13 @@
+{
+	"mediaservers.openIn": "ເປີດໃນ {name}",
+	"mediaservers.owned.title": "ນັບຄັງສື່ເປັນເລື່ອງທີ່ມີແລ້ວ",
+	"mediaservers.owned.hint": "ທຸກຮູບເງົາ ແລະ ຊີຣີໃນຄັງສື່ທີ່ເປີດໃຊ້ຢູ່ບ່ອນນີ້ ຈະນັບວ່າມີແລ້ວໃນໜ້າ ສຳຫຼວດ, ໜ້າຂອງເລື່ອງ, ການຊອກຫາ ແລະ ຄຳຂໍ, ແລະ ຈະບໍ່ຖືກຂໍອີກ. HolyArrs ບໍ່ຕ້ອງໃຊ້ໄຟລ໌ ຈຶ່ງເໝາະກັບ debrid, .strm ແລະ ຄັງສື່ທາງໄກ.",
+	"mediaservers.owned.none": "ເຊີບເວີນີ້ບໍ່ມີຄັງສື່ຮູບເງົາ ຫຼື ຊີຣີ.",
+	"mediaservers.owned.notRead": "ຍັງບໍ່ທັນອ່ານ",
+	"mediaservers.owned.saved": "ບັນທຶກແລ້ວ",
+	"mediaservers.owned.savedReading": "ບັນທຶກແລ້ວ. ກຳລັງອ່ານຄັງສື່",
+	"mediaservers.owned.saveFailed": "ບັນທຶກຄັງສື່ທີ່ນັບວ່າມີແລ້ວບໍ່ສຳເລັດ",
+	"mediaservers.read.title": "ຄັງສື່ທີ່ HolyArrs ອ່ານ",
+	"mediaservers.read.hint": "ປະຫວັດການເບິ່ງ, ແທຣັກເລີ່ມຕົ້ນ ແລະ ປ້າຍ ຈະອ່ານສະເພາະຄັງສື່ທີ່ເປີດໃຊ້ຢູ່ບ່ອນນີ້ ເພື່ອບໍ່ໃຫ້ Plex ເຮັດວຽກໜັກ.",
+	"mediaservers.read.saveFailed": "ບັນທຶກຄັງສື່ທີ່ຈະອ່ານບໍ່ສຳເລັດ"
+}

@@ -1,0 +1,16 @@
+{
+	"settings.danger.stopping": "HolyArrs қатъ мешавад.",
+	"settings.danger.couldnt": "Иҷро нашуд: {action}",
+	"settings.danger.title": "Бозоғозӣ ва хомӯшкунӣ",
+	"settings.danger.ownerOnly": "Танҳо соҳиб ва администраторҳо",
+	"settings.danger.ask": "{label}?",
+	"settings.danger.yes": "Ҳа, {action}",
+	"settings.danger.cancel": "Бекор кардан",
+	"settings.danger.expires": "Пас аз 60 сон беэътибор мешавад",
+	"settings.danger.wholeApp": "Тамоми барнома",
+	"settings.danger.intro": "Бо ин амалҳо HolyArrs қатъ мешавад. Қоидаи бозоғозии Docker онро пас аз чанд сония аз нав оғоз мекунад, магар ин ки қоида <code>no</code> бошад; дар ин ҳолат контейнерро худатон оғоз кунед. Ҳар амал аввал тасдиқ мепурсад.",
+	"settings.danger.restart": "Бозоғозии HolyArrs",
+	"settings.danger.safe": "Бозоғозӣ дар реҷаи бехатар",
+	"settings.danger.shutdown": "Хомӯш кардани барнома",
+	"settings.danger.safeNote": "Як бор танҳо бо вуруд, Танзимот ва Медиатека оғоз мешавад. Инро вақте истифода баред, ки ягон имконият ба оғози HolyArrs халал мерасонад."
+}

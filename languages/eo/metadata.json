@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "Serio",
+	"metadata.details.movie": "Filmo",
+	"metadata.health.downTitle": "Metadatumoj ne atingeblaj",
+	"metadata.health.down": "Serĉado kaj novaj bildoj paŭzas, ĝis la servo revenos. Via Biblioteko plu funkcias.",
+	"metadata.health.back": "Metadatumoj denove atingeblaj",
+	"metadata.health.fakeIp": "Via enkursigilo aŭ VPN sendas HolyArrs al falsa adreso (198.18.x.x). Kutime tio venas de Clash aŭ Surge. Aldonu “{host}” al ĝia listo de rektaj konektoj. Se tio ne helpas, agordu HOLYARRS_ALLOW_FAKEIP=1 kaj restartigu HolyArrs."
+}

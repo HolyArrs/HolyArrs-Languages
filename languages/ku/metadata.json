@@ -1,0 +1,8 @@
+{
+	"metadata.details.tvShow": "Rêzefîlm",
+	"metadata.details.movie": "Fîlm",
+	"metadata.health.downTitle": "Metadata ne girêdayî ye",
+	"metadata.health.down": "Heta ku vegere, lêgerîn û wêneyên nû radiwestin. Pirtûkxaneya te hê jî dixebite.",
+	"metadata.health.back": "Metadata dîsa girêdayî ye",
+	"metadata.health.fakeIp": "Router an VPNa te HolyArrs dişîne navnîşaneke sexte (198.18.x.x). Ev bi piranî ji Clash an Surge tê. {host} li lîsteya wê ya girêdana rasterast zêde bike. Heke ev alîkarî neke, HOLYARRS_ALLOW_FAKEIP=1 deyne û HolyArrs ji nû ve veke."
+}

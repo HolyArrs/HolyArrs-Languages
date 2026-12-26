@@ -1,0 +1,21 @@
+{
+	"setup.reconnect": "ເຊື່ອມຕໍ່ໃໝ່",
+	"setup.testNow": "ທົດສອບດຽວນີ້",
+	"setup.movies": "ຮູບເງົາ",
+	"setup.tvShows": "ຊີຣີ",
+	"setup.music": "ເພງ",
+	"setup.subtitles": "ຄຳບັນຍາຍ",
+	"setup.fullPath": "ໃຊ້ເສັ້ນທາງເຕັມຂອງໂຟນເດີ ເຊັ່ນ: {path}.",
+	"setup.folderUsed": "ໂຟນເດີນີ້ຖືກໃຊ້ຢູ່ແລ້ວ ຫຼື ຢູ່ໃນໂຟນເດີທີ່ຖືກໃຊ້ຢູ່.",
+	"setup.folderMissing": "ບໍ່ມີໂຟນເດີນັ້ນ. ກວດເສັ້ນທາງ.",
+	"setup.addFolderOrOff": "ເພີ່ມໂຟນເດີ ຫຼື ກົດ “ຂ້າມໄປກ່ອນ”.",
+	"setup.notAnswering": "HolyArrs ບໍ່ຕອບ. ລອງໃໝ່ໃນອີກບໍ່ດົນ.",
+	"setup.addUserPasswordHint": "ໃສ່ຊື່ຜູ້ໃຊ້ ແລະ ລະຫັດຜ່ານ.",
+	"setup.folders": "ໂຟນເດີ",
+	"setup.downloader": "ແອັບດາວໂຫຼດ",
+	"setup.source": "ອິນເດັກເຊີ",
+	"setup.alertsNeedKeyOne": "ການແຈ້ງເຕືອນ: 1 ລາຍການຕ້ອງໃຊ້ກະແຈ",
+	"setup.alertsNeedKey": "ການແຈ້ງເຕືອນ: {n} ລາຍການຕ້ອງໃຊ້ກະແຈ",
+	"setup.folderNoAccess": "HolyArrs ເປີດໂຟນເດີນີ້ບໍ່ໄດ້. ກວດສິດອະນຸຍາດຂອງໂຟນເດີ.",
+	"setup.folderCantUse": "HolyArrs ໃຊ້ໂຟນເດີນີ້ບໍ່ໄດ້. ກວດເສັ້ນທາງ."
+}

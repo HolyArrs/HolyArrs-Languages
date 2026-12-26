@@ -1,0 +1,11 @@
+{
+	"settings.home.advanced": "Иловагӣ",
+	"settings.home.page": "{group} · саҳифа",
+	"settings.home.title": "Танзимот",
+	"settings.home.search": "Ҷустуҷӯ дар танзимот",
+	"settings.home.matching": "Танзимоти ёфтшуда",
+	"settings.home.noMatch": "Танзими мувофиқ нест",
+	"settings.home.noMatchText": "Калимаи дигарро санҷед, масалан ҷузвдон, калид ё ниҳонвожа.",
+	"settings.home.clear": "Пок кардани ҷустуҷӯ",
+	"settings.home.statusLogs": "Вазъият › Сабтҳо (берун аз Танзимот)"
+}
