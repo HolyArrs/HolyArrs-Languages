@@ -51,5 +51,6 @@
 	"settings.thisApp.proxyBypassLocal": "Laktawi ang proxy para sa mga local nga address",
 	"settings.thisApp.proxyBypassLocalHint": "Direkta nga mo-connect kini nga machine ug ang network sa imong balay",
 	"settings.thisApp.proxySaved": "Na-save ang proxy",
-	"settings.thisApp.proxyOffSaved": "Naka-off ang proxy"
+	"settings.thisApp.proxyOffSaved": "Naka-off ang proxy",
+	"settings.thisApp.proxyPasswordAgain": "Isulod pag-usab ang password, kay nausab ang matang, host o port"
 }

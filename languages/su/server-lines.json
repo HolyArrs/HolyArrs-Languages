@@ -3065,5 +3065,7 @@
 	"server.downloads.is-in-or-around-holyarrs-s": "{path} aya di jero data HolyArrs sorangan, atawa di jerona aya data HolyArrs",
 	"server.library.its-file-was-restored": "berkasna geus dipulihkeun",
 	"server.library.its-file-was-restored-after-a": "berkasna geus dipulihkeun sanggeus dihapus ku aturan beberesih",
-	"server.migrate.the-app-did-not-hand-out-2": "aplikasina teu mikeun daptar usum sérina; pariksa paménta séri mana nu dibawa salaku réngsé"
+	"server.migrate.the-app-did-not-hand-out-2": "aplikasina teu mikeun daptar usum sérina; pariksa paménta séri mana nu dibawa salaku réngsé",
+	"server.downloads.the-import-of-this-download-was": "impor undeuran ieu kapegat di tengah jalan; impor heula tina kartuna, atawa pilih “Eureun néangan” di dinya mun gagal, tuluy kaluarkeun",
+	"server.health.the-proxy-s-type-host-or": "jinis, host atawa port proxy-na geus robah, jadi asupkeun deui kecap sandina"
 }

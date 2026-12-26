@@ -3065,5 +3065,7 @@
 	"server.downloads.is-in-or-around-holyarrs-s": "{path} HolyArrs ଆପର ନିଜ ଡାଟା ଭିତରେ ଅଛି, କିମ୍ବା ଏହା ଭିତରେ HolyArrs ଆପର ନିଜ ଡାଟା ଅଛି",
 	"server.library.its-file-was-restored": "ଏହାର ଫାଇଲ ଫେରାଇ ଅଣାଗଲା",
 	"server.library.its-file-was-restored-after-a": "ସଫେଇ ନିୟମ ଦ୍ୱାରା ଡିଲିଟ ହେବା ପରେ ଏହାର ଫାଇଲ ଫେରାଇ ଅଣାଗଲା",
-	"server.migrate.the-app-did-not-hand-out-2": "ଆପଟି ନିଜ ଶୋଗୁଡ଼ିକର ସିଜନ ଦେଲା ନାହିଁ; କେଉଁ ଶୋ ଅନୁରୋଧ “ସରିଛି” ଭାବେ ଆସିଛି, ଯାଞ୍ଚ କରନ୍ତୁ"
+	"server.migrate.the-app-did-not-hand-out-2": "ଆପଟି ନିଜ ଶୋଗୁଡ଼ିକର ସିଜନ ଦେଲା ନାହିଁ; କେଉଁ ଶୋ ଅନୁରୋଧ “ସରିଛି” ଭାବେ ଆସିଛି, ଯାଞ୍ଚ କରନ୍ତୁ",
+	"server.downloads.the-import-of-this-download-was": "ଏହି ଡାଉନଲୋଡର ଇମ୍ପୋର୍ଟ ଅଧାରେ ବନ୍ଦ ହୋଇଗଲା; ପ୍ରଥମେ ଏହାର କାର୍ଡରୁ ଇମ୍ପୋର୍ଟ କରନ୍ତୁ, କିମ୍ବା ତାହା ବିଫଳ ହେଲେ ସେଠାରେ “ଖୋଜିବା ଅଟକାନ୍ତୁ” ବାଛନ୍ତୁ, ତା’ପରେ ଏହାକୁ କାଢ଼ି ଦିଅନ୍ତୁ",
+	"server.health.the-proxy-s-type-host-or": "ପ୍ରକ୍ସିର ପ୍ରକାର, ହୋଷ୍ଟ କିମ୍ବା ପୋର୍ଟ ବଦଳିଛି, ତେଣୁ ଏହାର ପାସୱାର୍ଡ ପୁଣି ଦିଅନ୍ତୁ"
 }

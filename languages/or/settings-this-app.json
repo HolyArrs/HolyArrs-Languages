@@ -51,5 +51,6 @@
 	"settings.thisApp.proxyBypassLocal": "ଲୋକାଲ ଠିକଣା ପାଇଁ ପ୍ରକ୍ସି ଛାଡ଼ି ଦିଅନ୍ତୁ",
 	"settings.thisApp.proxyBypassLocalHint": "ଏହି ମେସିନ ଓ ଆପଣଙ୍କ ଘର ନେଟୱାର୍କ ସିଧା ସଂଯୋଗ ହୁଏ",
 	"settings.thisApp.proxySaved": "ପ୍ରକ୍ସି ସେଭ ହେଲା",
-	"settings.thisApp.proxyOffSaved": "ପ୍ରକ୍ସି ବନ୍ଦ ହେଲା"
+	"settings.thisApp.proxyOffSaved": "ପ୍ରକ୍ସି ବନ୍ଦ ହେଲା",
+	"settings.thisApp.proxyPasswordAgain": "ପାସୱାର୍ଡ ପୁଣି ଦିଅନ୍ତୁ, କାରଣ ପ୍ରକାର, ହୋଷ୍ଟ କିମ୍ବା ପୋର୍ଟ ବଦଳିଛି"
 }

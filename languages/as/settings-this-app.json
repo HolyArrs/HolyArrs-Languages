@@ -51,5 +51,6 @@
 	"settings.thisApp.proxyBypassLocal": "স্থানীয় ঠিকনাৰ বাবে প্ৰক্সি এৰি যাওক",
 	"settings.thisApp.proxyBypassLocalHint": "এই মেচিন আৰু আপোনাৰ ঘৰৰ নেটৱৰ্ক পোনপটীয়াকৈ সংযোগ হয়",
 	"settings.thisApp.proxySaved": "প্ৰক্সি ছেভ কৰা হ’ল",
-	"settings.thisApp.proxyOffSaved": "প্ৰক্সি অফ কৰা হ’ল"
+	"settings.thisApp.proxyOffSaved": "প্ৰক্সি অফ কৰা হ’ল",
+	"settings.thisApp.proxyPasswordAgain": "পাছৱৰ্ডটো আকৌ দিয়ক, কাৰণ ধৰণ, হ’ষ্ট বা প’ৰ্ট সলনি হ’ল"
 }

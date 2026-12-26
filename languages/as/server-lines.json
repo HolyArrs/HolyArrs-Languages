@@ -3065,5 +3065,7 @@
 	"server.downloads.is-in-or-around-holyarrs-s": "{path} HolyArrs এপৰ নিজৰ ডেটাৰ ভিতৰত আছে, বা ইয়াৰ ভিতৰত HolyArrs এপৰ নিজৰ ডেটা আছে",
 	"server.library.its-file-was-restored": "ইয়াৰ ফাইলটো পুনৰুদ্ধাৰ কৰা হ’ল",
 	"server.library.its-file-was-restored-after-a": "চাফাইৰ নিয়মে মচাৰ পাছত ইয়াৰ ফাইলটো পুনৰুদ্ধাৰ কৰা হ’ল",
-	"server.migrate.the-app-did-not-hand-out-2": "এপটোৱে নিজৰ শ্ব’বোৰৰ ছিজন নিদিলে; কোনবোৰ শ্ব’ৰ অনুৰোধ “সম্পন্ন” হিচাপে আহিল, পৰীক্ষা কৰক"
+	"server.migrate.the-app-did-not-hand-out-2": "এপটোৱে নিজৰ শ্ব’বোৰৰ ছিজন নিদিলে; কোনবোৰ শ্ব’ৰ অনুৰোধ “সম্পন্ন” হিচাপে আহিল, পৰীক্ষা কৰক",
+	"server.downloads.the-import-of-this-download-was": "এই ডাউনল’ডৰ ইম্প’ৰ্ট মাজতে ৰৈ গ’ল; প্ৰথমে ইয়াৰ কাৰ্ডৰ পৰা ইম্প’ৰ্ট কৰক, বা সেয়া ব্যৰ্থ হ’লে তাত “বিচৰা ৰখাওক” বাছক, তাৰ পাছত ইয়াক আঁতৰাওক",
+	"server.health.the-proxy-s-type-host-or": "প্ৰক্সিৰ ধৰণ, হ’ষ্ট বা প’ৰ্ট সলনি হ’ল, সেয়ে ইয়াৰ পাছৱৰ্ড আকৌ দিয়ক"
 }

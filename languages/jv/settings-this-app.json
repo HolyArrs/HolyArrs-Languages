@@ -51,5 +51,6 @@
 	"settings.thisApp.proxyBypassLocal": "Aja nganggo proxy kanggo alamat lokal",
 	"settings.thisApp.proxyBypassLocalHint": "Mesin iki lan jaringan omah sampéyan nyambung langsung",
 	"settings.thisApp.proxySaved": "Proxy wis disimpen",
-	"settings.thisApp.proxyOffSaved": "Proxy nonaktif"
+	"settings.thisApp.proxyOffSaved": "Proxy nonaktif",
+	"settings.thisApp.proxyPasswordAgain": "Lebokna manèh tembung sandiné, amarga jinis, host utawa port wis ganti"
 }
