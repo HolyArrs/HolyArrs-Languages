@@ -133,7 +133,7 @@
 	"settings.downloaders.tryNextHint": "Air a chunntadh on adhartas mu dheireadh.",
 	"settings.downloaders.failPrograms": "Comharraich mar “dh’fhàillig” luchdaidhean a-nuas anns a bheil prògraman coimpiutair no faidhlichean brèige",
 	"settings.downloaders.failProgramsHint": ".exe, .bat, .scr, .lnk (fiù ’s mar movie.mkv.exe), notaichean mu fhaclan-faire, ath-ghoiridean lìn, torrentan anns nach eil ach tasglannan",
-	"settings.downloaders.replace": "Faigh fear eile an àite luchdadh a-nuas a chaidh a thoirt air falbh taobh a-muigh HolyArrs",
+	"settings.downloaders.replace": "Faigh fear eile an àite luchdaidh a-nuas a chaidh a thoirt air falbh taobh a-muigh HolyArrs",
 	"settings.downloaders.replaceHint": "Ma tha seo dheth, feithidh an tiotal riut",
 	"settings.downloaders.tryNextDl": "Feuch an ath aplacaid luchdaidh",
 	"settings.downloaders.tryNextDlHint": "Nuair a dh’fhàilligeas tè, cleachd an ath thè dhen aon seòrsa",

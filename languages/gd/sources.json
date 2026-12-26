@@ -34,7 +34,7 @@
 	"sources.bridge.removeIts.other": "Thoir air falbh na h-inneacsairean aige ({count})",
 	"sources.bridge.removesProwlarr.one": "Bheir seo HolyArrs air falbh o Prowlarr is sguabaidh e às an t-inneacsair a chuir Prowlarr ris ({count}).",
 	"sources.bridge.removesProwlarr.other": "Bheir seo HolyArrs air falbh o Prowlarr is sguabaidh e às na h-inneacsairean a chuir Prowlarr ris ({count}).",
-	"sources.bridge.replaceKeys": "Cuir iuchraichean ùra nan àite. Cuir na h-iuchraichean ùra dha na h-aplacaidean a chleachdas iad, mar Seerr.",
+	"sources.bridge.replaceKeys": "Cuir iuchraichean ùra nan àite. Cuir a-steach na h-iuchraichean ùra sna h-aplacaidean a chleachdas iad, mar Seerr.",
 	"sources.bridge.save": "Sàbhail",
 	"sources.bridge.setPasswordLine": "<a>Suidhich facal-faire HolyArrs</a> gus Prowlarr a cheangal.",
 	"sources.bridge.sources.one": "{count} inneacsair",

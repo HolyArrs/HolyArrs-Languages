@@ -114,7 +114,7 @@
 	"settings.naming.deletedEarlier": "Fuirichidh faidhlichean air an comharrachadh mar a dhìth mu thràth mar a tha iad. Gus an fheadhainn sin a lorg cuideachd, cleachd “Coimeas na faidhlichean ris an diosg” air a’ phasgan. Seallaidh sin liosta dhen fheadhainn air a bheil “Cùm ùraichte” air.",
 	"settings.naming.deletedEarlierLink": "Fosgail pasganan na Leabharlainn",
 	"settings.naming.idFiles": "Faidhlichean ID airson fhrithealaichean mheadhanan",
-	"settings.naming.idFilesHint": "Sgrìobhaidh seo IDan gach prògraim is film dhan phasgan aige, gus am maidsich Plex, Jellyfin is Emby e a rèir ID. Thèid fear ùr a chur an àite seann .plexmatch mura h-eil an loidhne # holyarrs: off ann; cha tèid dad a chur an àite NFO nach do sgrìobh HolyArrs gu bràth.",
+	"settings.naming.idFilesHint": "Sgrìobhaidh seo IDan gach prògraim is film dhan phasgan aige, gus am maidsich Plex, Jellyfin is Emby e a rèir ID. Thèid fear ùr a chur an àite seann .plexmatch mura h-eil an loidhne # holyarrs: off ann; cha tèid dad a chur gu bràth an àite NFO nach do sgrìobh HolyArrs.",
 	"settings.naming.idFilesOff": "Dheth",
 	"settings.naming.idFilesPlex": "Plex (.plexmatch)",
 	"settings.naming.idFilesNfo": "Jellyfin, Emby is Kodi (NFO)",

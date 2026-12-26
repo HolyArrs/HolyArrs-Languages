@@ -434,7 +434,7 @@
 	"library.deleted.keptDays": "فائيلون هتي {n} ڏينهن رهن ٿيون، پوءِ هميشه لاءِ ڊليٽ ٿي وڃن ٿيون.",
 	"library.deleted.keptOneDay": "فائيلون هتي 1 ڏينهن رهن ٿيون، پوءِ هميشه لاءِ ڊليٽ ٿي وڃن ٿيون.",
 	"library.deleted.keptUntilEmptied": "فائيلون تيستائين هتي رهن ٿيون جيستائين توهان مقرر نه ڪريو ته انهن کي ڪيترا ڏينهن رکڻو آهي.",
-	"library.deleted.keptIntro": "ڊليٽ ۽ تبديل ٿيل فائيلون هميشه لاءِ ڊليٽ ٿيڻ کان اڳ هتي ترسن ٿيون.",
+	"library.deleted.keptIntro": "ڊليٽ ٿيل فائيلون، ۽ اهي پراڻيون فائيلون جن جي جاءِ تي نيون آيون، هميشه لاءِ ڊليٽ ٿيڻ کان اڳ هتي ترسن ٿيون.",
 	"library.deleted.change": "بدلايو",
 	"library.deleted.onlyTitle": "رڳو {title}",
 	"library.deleted.oneTitle": "هڪ ٽائيٽل",

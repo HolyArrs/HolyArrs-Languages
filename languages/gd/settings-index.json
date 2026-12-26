@@ -203,7 +203,7 @@
 	"settings.index.download-handling.st-act.give-up-and-try-the-next-release-after.words": "leig seachad uairean feuch ris a-rithist give up hours retry",
 	"settings.index.download-handling.remove-failed.remove-failed-downloads-from-the-downloa.label": "Thoir luchdaidhean a-nuas a dh’fhàillig air falbh on aplacaid luchdaidh",
 	"settings.index.download-handling.remove-failed.remove-failed-downloads-from-the-downloa.words": "dh’fhàillig thoir air falbh sgioblachadh failed remove cleanup",
-	"settings.index.download-handling.replace-removed.replace-downloads-removed-outside-holyar.label": "Faigh fear eile an àite luchdadh a-nuas a chaidh a thoirt air falbh taobh a-muigh HolyArrs",
+	"settings.index.download-handling.replace-removed.replace-downloads-removed-outside-holyar.label": "Faigh fear eile an àite luchdaidh a-nuas a chaidh a thoirt air falbh taobh a-muigh HolyArrs",
 	"settings.index.download-handling.replace-removed.replace-downloads-removed-outside-holyar.words": "air a thoirt air falbh taobh a-muigh removed outside",
 	"settings.index.download-handling.remove-defaults.what-removing-a-download-does-by-default.label": "Na thachras a ghnàth nuair a bheirear luchdadh a-nuas air falbh",
 	"settings.index.download-handling.remove-defaults.what-removing-a-download-does-by-default.words": "thoir air falbh sguab às faidhlichean cha deach gabhail ris lorg a-rithist remove delete files turned down search again",

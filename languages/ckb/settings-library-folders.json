@@ -57,7 +57,7 @@
 	"settings.libraryFolders.sideOnHint": "پەڕگەیەک کە پێشتر لە کتێبخانەدایە هەرگیز جێی ناگیرێتەوە.",
 	"settings.libraryFolders.sideTypes": "جۆرەکانی پەڕگە",
 	"settings.libraryFolders.sideTypesHint": "جۆرەکان بە کۆما جیا بکەرەوە، وەک srt, ass.",
-	"settings.libraryFolders.notMounted": "HolyArrs ناتوانێت {path} ببینێت. تەنیا ئەو بوخچانە دەبینێت کە لە کۆنتەینەرەکەیدا mount کراون. ڤۆڵیومێکی وەک {path}:{inside} زیاد بکە، پاشان لێرە {inside} بەکار بهێنە.",
+	"settings.libraryFolders.notMounted": "HolyArrs ناتوانێت {path} ببینێت. تەنیا ئەو بوخچانە دەبینێت کە لە کۆنتەینەرەکەیدا مۆنت کراون. ڤۆڵیومێکی وەک {path}:{inside} زیاد بکە، پاشان لێرە {inside} بەکار بهێنە.",
 	"settings.libraryFolders.quality": "کوالیتی",
 	"settings.libraryFolders.qualityHint": "بەرهەمە نوێیەکانی ئەم بوخچەیە بەم کوالیتییە دەست پێ دەکەن.",
 	"settings.libraryFolders.newTags": "تاگ بۆ بەرهەمە نوێیەکان",

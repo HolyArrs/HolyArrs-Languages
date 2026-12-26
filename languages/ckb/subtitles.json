@@ -72,7 +72,7 @@
 	"subtitles.panel.noneMissing": "هیچ ژێرنووسێک کەم نییە. هەر ئەڵقەیەک ژێرنووسی خۆی هەیە.",
 	"subtitles.panel.noneYet": "هێشتا هیچ ژێرنووسێک نییە",
 	"subtitles.panel.nothingFound": "بۆ ئەم زمانە هیچ نەدۆزرایەوە.",
-	"subtitles.panel.offsetLine": "{words}. زۆرترین 10 خولەک بۆ هەر لایەک.",
+	"subtitles.panel.offsetLine": "{words}. زۆرترین 10 خولەک، زووتر یان درەنگتر.",
 	"subtitles.panel.oldInHolding": "پەڕگە کۆنەکە لە بوخچەی هەڵگرتندایە",
 	"subtitles.panel.own": "زمانەکانی خۆی",
 	"subtitles.panel.passMark": "گەڕانی خۆکار تەنیا نمرەی {mark} یان زیاتر وەردەگرێت؛ بە دەست دەتوانیت هەر نمرەیەک هەڵبژێریت.",

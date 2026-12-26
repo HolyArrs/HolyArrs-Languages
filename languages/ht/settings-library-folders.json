@@ -80,7 +80,7 @@
 	"settings.libraryFolders.lookOnlyOneFile": "Si se yon sèl fichye ou pa vle HolyArrs ranplase, sèvi ak {label} sou paj tit la pito.",
 	"settings.libraryFolders.lookOnlyState": "Gade sèlman",
 	"settings.libraryFolders.flat": "Fim yo se fichye ki dirèkteman nan dosye sa a",
-	"settings.libraryFolders.flatHint": "Aktive sa lè fim ou yo isit la kòm fichye, san yon dosye pou chak. HolyArrs ap anrejistre nouvo fim isit la kòm fichye tou. Chanje paramèt sa a pa janm deplase yon fichye.",
+	"settings.libraryFolders.flatHint": "Aktive sa lè fim ou yo isit la kòm fichye, san yon dosye pou chak. HolyArrs ap anrejistre nouvo fim isit la kòm fichye tou. Si ou chanje paramèt sa a, HolyArrs pa janm deplase yon fichye.",
 	"settings.libraryFolders.handsOff": "Mòd pa manyen",
 	"settings.libraryFolders.handsOffDesc": "HolyArrs chwazi yon piblikasyon epi voye li bay aplikasyon telechajman an. Apre sa, li pa manyen fichye yo. Se pou lè yon lòt aplikasyon jere fichye ou yo.",
 	"settings.libraryFolders.handsOffOnLabel": "Sèvi ak mòd pa manyen",

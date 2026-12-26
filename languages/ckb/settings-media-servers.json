@@ -54,7 +54,7 @@
 	"settings.mediaServers.remove": "لابردن",
 	"settings.mediaServers.watchTitle": "مێژووی بینین",
 	"settings.mediaServers.watchRead": "خوێندنەوەی مێژووی بینین",
-	"settings.mediaServers.watchHint": "لە «ئامارەکانی کتێبخانە» پیشان دەدات کێ چی بینیوە، بۆ ئەوانەی کتێبخانە بەڕێوە دەبەن. ناچالاککردن ئەوەی خوێنراوەتەوە دەیسڕێتەوە.",
+	"settings.mediaServers.watchHint": "لە «ئامارەکانی کتێبخانە» پیشان دەدات کێ چی بینیوە، بۆ ئەوانەی کتێبخانە بەڕێوە دەبەن. ئەگەر ناچالاکی بکەیت، ئەوەی خوێنراوەتەوە دەسڕدرێتەوە.",
 	"settings.mediaServers.watchConfirmOff": "مێژووی بینین ناچالاک بکرێت؟ هەموو ئەوەی تا ئێستا خوێنراوەتەوە دەسڕدرێتەوە.",
 	"settings.mediaServers.watchTurnedOn": "مێژووی بینین چالاکە. یەکەم خوێندنەوە لە ماوەی 30 خولەکدا دێت.",
 	"settings.mediaServers.watchTurnedOff": "مێژووی بینین ناچالاکە",

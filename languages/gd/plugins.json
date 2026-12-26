@@ -1,6 +1,6 @@
 {
 	"plugins.warn.artwork": "Faodaidh e postairean is dealbhan-cùlaibh nan tiotalan agad atharrachadh",
-	"plugins.warn.import-replace": "Faodaidh e na thèid ion-phortadh atharrachadh: faodaidh e na faidhlichean aige fhèin a chur an àite faidhlichean luchdaidh a-nuas dheiseil",
+	"plugins.warn.import-replace": "Faodaidh e na thèid ion-phortadh atharrachadh: faodaidh e na faidhlichean aige fhèin a chur an àite fhaidhlichean luchdaidh a-nuas dheiseil",
 	"plugins.warn.notify": "Faodaidh e teachdaireachdan a chur thugad tro na brathan agad",
 	"plugins.warn.ratings": "Cuiridh e rangachaidhean ri duilleagan nan tiotalan",
 	"plugins.warn.subtitles": "Cuiridh e fo-thiotalan a nì e fhèin ri taobh nam bhidiothan agad",

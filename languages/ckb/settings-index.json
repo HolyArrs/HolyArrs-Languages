@@ -203,7 +203,7 @@
 	"settings.index.download-handling.st-act.give-up-and-try-the-next-release-after.words": "وازهێنان کاتژمێر هەوڵدانەوە give up hours retry",
 	"settings.index.download-handling.remove-failed.remove-failed-downloads-from-the-downloa.label": "لابردنی داگرتنە شکستخواردووەکان لە ئەپی داگرتن",
 	"settings.index.download-handling.remove-failed.remove-failed-downloads-from-the-downloa.words": "شکستخواردوو لابردن خاوێنکردنەوە failed remove cleanup",
-	"settings.index.download-handling.replace-removed.replace-downloads-removed-outside-holyar.label": "دانانی شتی تر لە جێی ئەو داگرتنانەی لە دەرەوەی HolyArrs لابراون",
+	"settings.index.download-handling.replace-removed.replace-downloads-removed-outside-holyar.label": "دانانی داگرتنی تر لە جێی ئەو داگرتنانەی لە دەرەوەی HolyArrs لابراون",
 	"settings.index.download-handling.replace-removed.replace-downloads-removed-outside-holyar.words": "لابراو لە دەرەوە removed outside",
 	"settings.index.download-handling.remove-defaults.what-removing-a-download-does-by-default.label": "لابردنی داگرتنێک بە بنەڕەت چی دەکات",
 	"settings.index.download-handling.remove-defaults.what-removing-a-download-does-by-default.words": "لابردن سڕینەوەی پەڕگەکان قبووڵنەکراو گەڕانی دووبارە remove delete files turned down search again",

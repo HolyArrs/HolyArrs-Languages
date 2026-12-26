@@ -76,7 +76,7 @@
 	"settings.pickRuleEdit.prefer": "Tiana kokoa",
 	"settings.pickRuleEdit.winsTie": "Mandresy raha mitovy",
 	"settings.pickRuleEdit.protocolFirst": "Ny protokola tiana kokoa no voalohany",
-	"settings.pickRuleEdit.protocolFirstHint": "Mandresy ny ambaratonga ambony kokoa na isa betsaka kokoa amin'ny protokola hafa izany. Tsy ampiasaina ny hafa raha tsy hoe tsy misy mety ny amin'ilay tiana kokoa.",
+	"settings.pickRuleEdit.protocolFirstHint": "Mandresy ny ambaratonga ambony kokoa na isa betsaka kokoa amin'ny protokola hafa izany. Tsy ampiasaina ny hafa afa-tsy rehefa tsy misy mety amin'ilay protokola tiana kokoa.",
 	"settings.pickRuleEdit.waitTorrent": "Miandry torrent",
 	"settings.pickRuleEdit.waitUsenet": "Miandry Usenet",
 	"settings.pickRuleEdit.skipWait": "Dingano ny fiandrasana rehefa ampy tsara",

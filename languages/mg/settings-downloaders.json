@@ -181,7 +181,7 @@
 	"settings.downloaders.state.resting": "Miato kely",
 	"settings.downloaders.state.signInRefused": "Nolavina ny fidirana",
 	"settings.downloaders.state.working": "Miasa",
-	"settings.downloaders.categoriesPicked": "Rehefa mitahiry ianao, dia ampiasain'ny HolyArrs ny sokajin'ilay rindranasa ho an'ny sarimihetsika, andian-tantara ary mozika, ary tsy mamorona vaovao izy raha tsy hoe tsy misy mety.",
+	"settings.downloaders.categoriesPicked": "Rehefa mitahiry ianao, dia ampiasain'ny HolyArrs ny sokajin'ilay rindranasa ho an'ny sarimihetsika, andian-tantara ary mozika, ary raha tsy misy mety ihany vao mamorona iray izy.",
 	"settings.downloaders.sameAsMain": "Mitovy amin'ny Sokajy ({name})",
 	"settings.downloaders.keyFetched": "Azo avy tamin'ny SABnzbd ny fanalahidy.",
 	"settings.downloaders.keyNeedsLogin": "Mitaky fidirana ny SABnzbd. Soraty ny anaran'ny mpampiasa sy ny tenimiafina ao aminy, dia tsindrio indray ny Alao ny fanalahidy.",

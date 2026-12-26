@@ -133,7 +133,7 @@
 	"settings.downloaders.tryNextHint": "لە دوایین پێشکەوتنەوە دەژمێردرێت.",
 	"settings.downloaders.failPrograms": "دانانی ئەو داگرتنانەی بەرنامە یان پەڕگەی ساختەیان تێدایە وەک شکستخواردوو",
 	"settings.downloaders.failProgramsHint": ".exe، .bat، .scr، .lnk (تەنانەت وەک movie.mkv.exe)، تێبینیی وشەی تێپەڕ، قەدبڕی وێب، ئەو تۆرێنتانەی تەنیا ئەرشیفیان تێدایە",
-	"settings.downloaders.replace": "دانانی شتی تر لە جێی ئەو داگرتنانەی لە دەرەوەی HolyArrs لابراون",
+	"settings.downloaders.replace": "دانانی داگرتنی تر لە جێی ئەو داگرتنانەی لە دەرەوەی HolyArrs لابراون",
 	"settings.downloaders.replaceHint": "ناچالاک: بەرهەمەکە چاوەڕێی تۆ دەکات",
 	"settings.downloaders.tryNextDl": "تاقیکردنەوەی ئەپی داگرتنی داهاتوو",
 	"settings.downloaders.tryNextDlHint": "کاتێک یەکێکیان سەرکەوتوو نابێت، ئەوەی دواتری هەمان جۆر بەکار بهێنە",

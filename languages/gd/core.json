@@ -141,7 +141,7 @@
 	"core.plain.deleted": "air a sguabadh às",
 	"core.plain.deletedName": "{name} (air a sguabadh às)",
 	"core.api.handsOffFiles": "Tha am modh gun làimhseachadh air, mar sin cha bhean HolyArrs ris na faidhlichean a chaidh a luchdadh a-nuas. Cuir dheth e sna roghainnean gus faidhlichean ion-phortadh, ainmean ùra a thoirt orra, an gluasad no an sganadh.",
-	"core.api.handsOffSubtitles": "Tha am modh gun làimhseachadh air, mar sin chan fhosgail HolyArrs na faidhlichean a chaidh a luchdadh a-nuas gu bràth. Cuir dheth e sna roghainnean gus fo-thiotalan a chleachdadh.",
+	"core.api.handsOffSubtitles": "Tha am modh gun làimhseachadh air, mar sin chan fhosgail HolyArrs gu bràth na faidhlichean a chaidh a luchdadh a-nuas. Cuir dheth e sna roghainnean gus fo-thiotalan a chleachdadh.",
 	"core.settings.requestApps.label": "Aplacaidean iarrtais",
 	"core.settings.requestApps.about": "Jellyseerr, Ombi is aplacaidean iarrtais eile",
 	"core.settings.downloadApps.label": "Aplacaidean luchdaidh",

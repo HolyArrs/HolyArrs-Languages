@@ -822,7 +822,7 @@
 	"discover.leftovers.reason.whole_season": "ناوەکە هەموو وەرزێک دەگرێتەوە",
 	"discover.leftovers.reason.episode_not_listed": "ئەڵقەکەی لە لیستی ئەڵقەکاندا نییە",
 	"discover.leftovers.reason.name_disagrees": "ناوی ئەڵقەکەی هی ئەڵقەیەکی ترە",
-	"discover.leftovers.reason.season_numbered_otherwise": "پەڕگەکانی تری وەرزەکەی بە شێوەیەکی تر ژمارە کراون",
+	"discover.leftovers.reason.season_numbered_otherwise": "پەڕگەکانی تری وەرزەکەی بە شێوەیەکی تر ژمارەیان بۆ دانراوە",
 	"discover.leftovers.reason.season_not_listed": "لە وەرزی {n} بوو، چیتر لە لیستی ئەڵقەکاندا نییە",
 	"discover.leftovers.reason.bigger_file_same_episode": "پەڕگەیەکی گەورەتر هەمان ئەڵقەی تێدایە",
 	"discover.leftovers.reason.episode_has_file": "ئەڵقەکەی هەر ئێستا پەڕگەی هەیە",

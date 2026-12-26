@@ -33,7 +33,7 @@
 	"settings.storage.cleared": "Fin vide {n} eleman",
 	"settings.storage.couldntClear": "Pa t ka vide li",
 	"settings.storage.reclaim": "Libere espas andedan baz done a",
-	"settings.storage.reclaimAbout": "Lè ou vide yon bagay, espas la rete lib andedan fichye baz done a. Diminye gwosè a remèt disk la espas sa a. Anrejistreman yo kanpe yon ti moman, kidonk chwazi yon lè ki kalm.",
+	"settings.storage.reclaimAbout": "Lè ou vide yon bagay, espas la rete lib andedan fichye baz done a. Lè ou diminye gwosè baz done a, disk la jwenn espas sa a ankò. Anrejistreman yo kanpe yon ti moman, kidonk chwazi yon lè ki kalm.",
 	"settings.storage.shrink": "Diminye gwosè baz done a",
 	"settings.storage.shrunk": "Fin diminye gwosè baz done a",
 	"settings.storage.noRoom": "Pa gen ase espas lib sou disk la pou diminye gwosè baz done a. Libere kèk espas epi eseye ankò.",

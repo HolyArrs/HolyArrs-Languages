@@ -441,7 +441,7 @@
 	"library.deleted.takenTitle": "Misy zavatra hafa eo amin'ny toerany",
 	"library.deleted.takenBody": "Misy rakitra hafa eo amin'ny toerana haleha ny {name}. Tsy misy rakitra hosoloina.",
 	"library.deleted.swap": "Avereno ny taloha",
-	"library.deleted.swapHint": "Hankany amin'ny Voafafa vao haingana ny rakitra ao, ary ity no haka ny toerany.",
+	"library.deleted.swapHint": "Hankany amin'ny Voafafa vao haingana ny rakitra efa ao, ary ity no haka ny toerany.",
 	"library.deleted.keepBoth": "Tazony izy roa",
 	"library.deleted.keepBothHint": "Avereno eo anilan'ilay rakitra hafa izy, miaraka amin'ny (2) ao amin'ny anarany.",
 	"library.deleted.swappedBack": "Naverina ny {name}",

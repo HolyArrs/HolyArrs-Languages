@@ -77,7 +77,7 @@
 	"plugins.remoteConnect": "Mifandray amin'ny Tailscale",
 	"plugins.remoteGettingLink": "Eo am-pakana ny rohy fidiranao…",
 	"plugins.remoteConnectAbout": "Midira amin'ny Tailscale ao amin'ny takelaka vaovao mba hahatratrarana ny HolyArrs avy amin'ny fitaovanao.",
-	"plugins.remoteScan": "Na tarafo amin'ny telefaoninao ity",
+	"plugins.remoteScan": "Na skaneo amin'ny telefaoninao ity",
 	"plugins.remoteQr": "Kaody QR ho an'ny rohy fidirana Tailscale",
 	"plugins.remoteName": "Adiresy",
 	"plugins.remotePluginVersion": "Versionan'ny plugin",

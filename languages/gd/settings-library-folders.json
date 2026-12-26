@@ -54,7 +54,7 @@
 	"settings.libraryFolders.sideFiles": "Faidhlichean fo-thiotalan",
 	"settings.libraryFolders.sideFilesDesc": "Gabhaidh faidhlichean fo-thiotalan a thig le luchdadh a-nuas a thoirt a-steach dhan Leabharlann ri taobh a’ bhidio aca.",
 	"settings.libraryFolders.sideOn": "Thoir a-steach faidhlichean fo-thiotalan cuideachd",
-	"settings.libraryFolders.sideOnHint": "Cha tèid dad a chur an àite faidhle a tha san Leabharlann mu thràth gu bràth.",
+	"settings.libraryFolders.sideOnHint": "Cha tèid dad a chur gu bràth an àite faidhle a tha san Leabharlann mu thràth.",
 	"settings.libraryFolders.sideTypes": "Seòrsaichean fhaidhlichean",
 	"settings.libraryFolders.sideTypesHint": "Cuir cromagan eadar na seòrsaichean, mar srt, ass.",
 	"settings.libraryFolders.notMounted": "Chan fhaic HolyArrs {path}. Chan fhaic e ach pasganan a tha air am munntachadh san t-soitheach aige. Cuir ris “volume” mar {path}:{inside}, an uair sin cleachd {inside} an seo.",
