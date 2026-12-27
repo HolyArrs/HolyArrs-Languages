@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "არ შემოწმებულა",
 	"sources.sites.experimental": "ექსპერიმენტული",
 	"sources.sites.experimentalTip": "ჯერ გამოცდა სჭირდება. დამატებამდე საიტის წესებს გაეცანით.",
-	"sources.sites.nowTip.unknown": "ჯერ არ შემოწმებულა",
 	"sources.sites.noAnswer": "პასუხი არ არის",
 	"sources.sites.checked": "შემოწმდა {n} საათის წინ",
 	"sources.sites.checkedHour": "შემოწმდა 1 საათის წინ",

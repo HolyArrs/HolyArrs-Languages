@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "ຍັງບໍ່ໄດ້ກວດ",
 	"sources.sites.experimental": "ທົດລອງ",
 	"sources.sites.experimentalTip": "ຍັງຕ້ອງທົດສອບ. ກວດກົດເກນຂອງເວັບໄຊກ່ອນ.",
-	"sources.sites.nowTip.unknown": "ຍັງບໍ່ໄດ້ກວດ",
 	"sources.sites.noAnswer": "ບໍ່ຕອບ",
 	"sources.sites.checked": "ກວດແລ້ວ {n} ຊົ່ວໂມງກ່ອນ",
 	"sources.sites.checkedHour": "ກວດແລ້ວ 1 ຊົ່ວໂມງກ່ອນ",

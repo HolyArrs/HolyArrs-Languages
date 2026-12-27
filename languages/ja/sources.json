@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "未確認",
 	"sources.sites.experimental": "試験的",
 	"sources.sites.experimentalTip": "テストが必要です。先にサイトのルールを確認してください。",
-	"sources.sites.nowTip.unknown": "まだ確認していません",
 	"sources.sites.noAnswer": "応答なし",
 	"sources.sites.checked": "{n} 時間前に確認",
 	"sources.sites.checkedHour": "1時間前に確認",

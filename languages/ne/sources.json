@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "जाँचिएको छैन",
 	"sources.sites.experimental": "प्रयोगात्मक",
 	"sources.sites.experimentalTip": "परीक्षण गर्न अझै बाँकी छ। पहिले साइटका नियमहरू हेर्नुहोस्।",
-	"sources.sites.nowTip.unknown": "अझै जाँचिएको छैन",
 	"sources.sites.noAnswer": "जवाफ आएन",
 	"sources.sites.checked": "{n} घण्टा अघि जाँचियो",
 	"sources.sites.checkedHour": "१ घण्टा अघि जाँचियो",

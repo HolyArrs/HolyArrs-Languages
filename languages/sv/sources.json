@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "Inte kontrollerad",
 	"sources.sites.experimental": "Experimentell",
 	"sources.sites.experimentalTip": "Behöver fortfarande testas. Läs webbplatsens regler först.",
-	"sources.sites.nowTip.unknown": "Inte kontrollerad än",
 	"sources.sites.noAnswer": "Inget svar",
 	"sources.sites.checked": "Kontrollerad för {n} tim sedan",
 	"sources.sites.checkedHour": "Kontrollerad för 1 timme sedan",

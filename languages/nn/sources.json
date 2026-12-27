@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "Ikkje sjekka",
 	"sources.sites.experimental": "Eksperimentell",
 	"sources.sites.experimentalTip": "Må framleis testast. Les reglane til sida først.",
-	"sources.sites.nowTip.unknown": "Ikkje sjekka enno",
 	"sources.sites.noAnswer": "Ikkje noko svar",
 	"sources.sites.checked": "Sjekka {n} timar sidan",
 	"sources.sites.checkedHour": "Sjekka 1 time sidan",

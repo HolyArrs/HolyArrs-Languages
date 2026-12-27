@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "Nincs ellenőrizve",
 	"sources.sites.experimental": "Kísérleti",
 	"sources.sites.experimentalTip": "Még tesztelni kell. Előbb nézd meg az oldal szabályait.",
-	"sources.sites.nowTip.unknown": "Még nincs ellenőrizve",
 	"sources.sites.noAnswer": "Nincs válasz",
 	"sources.sites.checked": "Ellenőrizve {n} órája",
 	"sources.sites.checkedHour": "Ellenőrizve: 1 órája",

@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "未檢查",
 	"sources.sites.experimental": "實驗性",
 	"sources.sites.experimentalTip": "有待測試。請先查看此網站的規則。",
-	"sources.sites.nowTip.unknown": "尚未檢查",
 	"sources.sites.noAnswer": "沒有回應",
 	"sources.sites.checked": "{n} 小時前檢查",
 	"sources.sites.checkedHour": "1 小時前檢查過",

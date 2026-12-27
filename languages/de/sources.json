@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "Nicht geprüft",
 	"sources.sites.experimental": "Experimentell",
 	"sources.sites.experimentalTip": "Muss noch getestet werden. Lies zuerst die Regeln der Seite.",
-	"sources.sites.nowTip.unknown": "Noch nicht geprüft",
 	"sources.sites.noAnswer": "Keine Antwort",
 	"sources.sites.checked": "Vor {n} Std. geprüft",
 	"sources.sites.checkedHour": "Vor 1 Stunde geprüft",

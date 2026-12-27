@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "No comprovat",
 	"sources.sites.experimental": "Experimental",
 	"sources.sites.experimentalTip": "Encara s'ha de provar. Llegeix primer les regles del lloc.",
-	"sources.sites.nowTip.unknown": "Encara no comprovat",
 	"sources.sites.noAnswer": "Sense resposta",
 	"sources.sites.checked": "Comprovat fa {n} hores",
 	"sources.sites.checkedHour": "Comprovat fa 1 hora",

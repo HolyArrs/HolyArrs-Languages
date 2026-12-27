@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "Sin comprobar",
 	"sources.sites.experimental": "Experimental",
 	"sources.sites.experimentalTip": "Falta probarlo. Lee primero las reglas del sitio.",
-	"sources.sites.nowTip.unknown": "Aún sin comprobar",
 	"sources.sites.noAnswer": "Sin respuesta",
 	"sources.sites.checked": "Comprobado hace {n} h",
 	"sources.sites.checkedHour": "Comprobado hace 1 hora",

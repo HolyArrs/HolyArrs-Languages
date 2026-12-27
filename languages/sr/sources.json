@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "Није проверено",
 	"sources.sites.experimental": "Експериментално",
 	"sources.sites.experimentalTip": "Још га треба тестирати. Прво прочитај правила сајта.",
-	"sources.sites.nowTip.unknown": "Још није проверено",
 	"sources.sites.noAnswer": "Нема одговора",
 	"sources.sites.checked": "Проверено пре {n} ч",
 	"sources.sites.checkedHour": "Проверено пре 1 сат",

@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "Nije provjereno",
 	"sources.sites.experimental": "Eksperimentalno",
 	"sources.sites.experimentalTip": "Treba je još testirati. Prvo pročitaj pravila stranice.",
-	"sources.sites.nowTip.unknown": "Još nije provjereno",
 	"sources.sites.noAnswer": "Nema odgovora",
 	"sources.sites.checked": "Provjereno prije {n} h",
 	"sources.sites.checkedHour": "Provjereno prije 1 sat",

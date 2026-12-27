@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "לא נבדק",
 	"sources.sites.experimental": "ניסיוני",
 	"sources.sites.experimentalTip": "דרושה בדיקה. כדאי לקרוא קודם את כללי האתר.",
-	"sources.sites.nowTip.unknown": "עדיין לא נבדק",
 	"sources.sites.noAnswer": "אין תשובה",
 	"sources.sites.checked": "נבדק לפני {n} שעות",
 	"sources.sites.checkedHour": "נבדק לפני שעה",
