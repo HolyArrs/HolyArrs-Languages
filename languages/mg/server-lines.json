@@ -1469,6 +1469,7 @@
 	"server.health.only-the-owner-may-change-the": "ny tompony ihany no mahazo manova ny proxy",
 	"server.updates.in-app-updates-are-not-available": "Tsy misy fanavaozana ao anatin'ny rindranasa amin'ity versiona ity.",
 	"server.updates.imports": "fampidirana {n}",
+	"server.updates.an-import": "fampidirana",
 	"server.updates.a-download-is-already-running": "efa misy fisintonana mandeha",
 	"server.updates.holyarrs-updates-sets-the-update-mode": "HOLYARRS_UPDATES no mamaritra ny fomba fanavaozana, ka tsy azo ovaina eto izany",
 	"server.updates.no-newer-version": "tsy misy versiona vaovao kokoa",
@@ -2954,6 +2955,9 @@
 	"server.updates.an-update-is-being-installed-try": "eo am-pametrahana fanavaozana; andramo indray rehefa vita izany",
 	"server.updates.only-the-owner-can-put-back": "ny tompony ihany no afaka mamerina ny angona talohan'ny fanavaozana",
 	"server.updates.the-backup-from-before-the-update": "mbola tsy vonona ny kopia vonjy talohan'ny fanavaozana; andramo indray afaka minitra vitsivitsy, na jereo ny firaketana",
+	"server.updates.your-release-feed-names-another-version": "milaza versiona hafa ny feed-nao ho an'ny versiona; andramo indray any aoriana",
+	"server.updates.this-version-is-no-longer-offered": "tsy atolotra intsony ity versiona ity; hamarino indray",
+	"server.updates.this-version-can-t-be-installed": "mbola tsy azo apetraka avy ao amin'ny rindranasa ity versiona ity; andramo indray any aoriana",
 	"server.updates.the-older-version-cannot-read-the": "tsy afaka mamaky ny angona talohan'ny fanavaozana ny versiona taloha kokoa, ka tsy nisy novaina; jereo ny firaketana",
 	"server.library.changed-the-match-from-to": "Novaina ho {t} ny mifanaraka, {was} teo aloha",
 	"server.core.not-found-on-the-server-if": "Tsy hita ao amin'ny lohamilina: {path}. Raha hafa ny lalany any, dia ampio lalana mifanandrify ao amin'ny Fikirana › Lohamilina media.",
@@ -2975,7 +2979,7 @@
 	"server.sources.anime-music-and-games-from-chinese": "Anime, mozika ary lalao avy amin'ny vondrona sinoa sy japoney.",
 	"server.sources.any-tracker-that-runs-unit3d-read": "Izay tracker mampiasa UNIT3D, vakina amin'ny token API anao manokana ao aminy.",
 	"server.sources.new-anime-episodes-with-english-subtitles": "Fizarana anime vaovao misy dikanteny anglisy, matetika ao anatin'ny ora vitsivitsy aorian'ny fandefasana.",
-	"server.sources.private-tracker-for-movies-shows-and": "Tracker tsy ampahibemaso ho an'ny sarimihetsika, andian-tantara ary mozika. Mila ny cookie an'ny mpitety tranonkalanao.",
+	"server.sources.private-tracker-for-movies-shows-and": "Tracker tsy ampahibemaso ho an'ny sarimihetsika, andian-tantara ary mozika.",
 	"server.sources.public-domain-and-freely-shared-films": "Sarimihetsika, andian-tantara ary mozika an'ny daholobe na zaraina malalaka, avy amin'ny archive.org.",
 	"server.sources.searches-many-public-torrent-sites-at": "Mitady amin'ny tranonkala torrent ampahibemaso maro indray miaraka ary mamaly amin'ny lisitra tokana.",
 	"server.sources.small-good-quality-movie-encodes-searchable": "Sarimihetsika kely habe nefa tsara kalitao, azo tadiavina amin'ny anarana na ID IMDb.",
@@ -3073,5 +3077,8 @@
 	"server.health.the-proxy-s-type-host-or": "niova ny karazana, ny lohamilina na ny port an'ny proxy, ka soraty indray ny tenimiafiny",
 	"server.migrate.left-behind-with-its-movie-which": "tsy nampidirina, toy ny sarimihetsiny, izay tsy ao amin'ny TMDB intsony",
 	"server.migrate.left-behind": "tsy nampidirina: {why}",
-	"server.migrate.tmdb-has-no-movie-with-id": "tsy misy sarimihetsika manana ny ID {old} ao amin'ny TMDB"
+	"server.migrate.tmdb-has-no-movie-with-id": "tsy misy sarimihetsika manana ny ID {old} ao amin'ny TMDB",
+	"server.sources.couldn-t-get-the-newest-list": "tsy azo ny lisitra vaovao indrindra an'ny tranonkala; mbola miasa ny tranonkala hitanao",
+	"server.sources.holyarrs-can-t-read-this-site": "Tsy afaka mamaky ity tranonkala ity ny HolyArrs amin'izao fotoana izao. Nesorina tao amin'ny lisitry ny tranonkala efa ao anatiny izy, na mila HolyArrs vaovao kokoa.",
+	"server.sources.offline-mode-is-on": "Mandeha ny fomba tsy misy internet"
 }

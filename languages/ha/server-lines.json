@@ -1469,6 +1469,7 @@
 	"server.health.only-the-owner-may-change-the": "mai shi ne kawai zai iya canza proxy",
 	"server.updates.in-app-updates-are-not-available": "Babu sabuntawa daga cikin manhaja a wannan sigar.",
 	"server.updates.imports": "shigo da fayiloli guda {n}",
+	"server.updates.an-import": "shigo da fayil",
 	"server.updates.a-download-is-already-running": "ana kan wata saukewa tuni",
 	"server.updates.holyarrs-updates-sets-the-update-mode": "HOLYARRS_UPDATES ne ke saita yanayin sabuntawa, don haka ba za a iya canza shi a nan ba",
 	"server.updates.no-newer-version": "babu wata sabuwar siga",
@@ -2954,6 +2955,9 @@
 	"server.updates.an-update-is-being-installed-try": "ana girka sabuntawa; ku sake gwadawa idan an gama",
 	"server.updates.only-the-owner-can-put-back": "mai shi ne kawai zai iya mayar da bayanan da ke nan kafin sabuntawa",
 	"server.updates.the-backup-from-before-the-update": "kwafin ajiya na kafin sabuntawa bai shirya ba tukuna; ku sake gwadawa nan da mintuna kaɗan, ko ku duba rajista",
+	"server.updates.your-release-feed-names-another-version": "feed ɗinku na sabbin sigogi ya ambaci wata siga daban; ku sake gwadawa daga baya",
+	"server.updates.this-version-is-no-longer-offered": "ba a ƙara ba da wannan sigar ba; ku sake dubawa",
+	"server.updates.this-version-can-t-be-installed": "ba za a iya girka wannan sigar daga manhajar ba tukuna; ku sake gwadawa daga baya",
 	"server.updates.the-older-version-cannot-read-the": "tsohuwar sigar ba ta iya karanta bayanan kafin sabuntawa, don haka ba a canza komai ba; ku duba rajista",
 	"server.library.changed-the-match-from-to": "An canza dangantawa daga {was} zuwa {t}",
 	"server.core.not-found-on-the-server-if": "Ba a samu a sabar ba: {path}. Idan hanyar ta bambanta a can, ku ƙara hanyoyi biyu a Saituna > Sabobin media.",
@@ -2975,7 +2979,7 @@
 	"server.sources.anime-music-and-games-from-chinese": "Anime, kiɗa da wasanni daga ƙungiyoyin China da Japan.",
 	"server.sources.any-tracker-that-runs-unit3d-read": "Kowane tracker da ke amfani da UNIT3D, ana karanta shi da token na API ɗinku na can.",
 	"server.sources.new-anime-episodes-with-english-subtitles": "Sabbin kashi-kashi na anime da subtitles na Turanci, yawanci cikin awanni bayan nunawa.",
-	"server.sources.private-tracker-for-movies-shows-and": "Tracker na sirri don fina-finai, shirye-shirye da kiɗa. Yana buƙatar cookie na burauzarku.",
+	"server.sources.private-tracker-for-movies-shows-and": "Tracker na sirri don fina-finai, shirye-shirye da kiɗa.",
 	"server.sources.public-domain-and-freely-shared-films": "Fina-finai, shirye-shirye da kiɗa marasa haƙƙin mallaka ko da ake rabawa kyauta, daga archive.org.",
 	"server.sources.searches-many-public-torrent-sites-at": "Yana bincika shafukan torrent da yawa a lokaci ɗaya ya ba da amsa da jeri ɗaya.",
 	"server.sources.small-good-quality-movie-encodes-searchable": "Ƙananan fayilolin fim masu inganci, ana neman su da suna ko ID na IMDb.",
@@ -3073,5 +3077,8 @@
 	"server.health.the-proxy-s-type-host-or": "iri, host ko port na proxy ya canza, don haka ku sake shigar da kalmar sirrinsa",
 	"server.migrate.left-behind-with-its-movie-which": "ba a kawo shi ba, haka ma fim ɗinsa, wanda yanzu babu shi a TMDB",
 	"server.migrate.left-behind": "ba a kawo shi ba: {why}",
-	"server.migrate.tmdb-has-no-movie-with-id": "babu fim mai ID {old} a TMDB"
+	"server.migrate.tmdb-has-no-movie-with-id": "babu fim mai ID {old} a TMDB",
+	"server.sources.couldn-t-get-the-newest-list": "an kasa samo sabon jerin shafuka; shafukan da kuke gani na aiki har yanzu",
+	"server.sources.holyarrs-can-t-read-this-site": "HolyArrs ba ta iya karanta wannan shafin a yanzu. An cire shi daga jerin shafukan cikin manhaja, ko kuma yana buƙatar sabuwar sigar HolyArrs.",
+	"server.sources.offline-mode-is-on": "Yanayin aiki ba intanet a kunne yake"
 }

@@ -1469,6 +1469,7 @@
 	"server.health.only-the-owner-may-change-the": "naanị onye nwe ya nwere ike ịgbanwe proksi",
 	"server.updates.in-app-updates-are-not-available": "Mmelite n'ime ngwa adịghị n'ụdị a nke HolyArrs.",
 	"server.updates.imports": "mwebata {n}",
+	"server.updates.an-import": "mwebata",
 	"server.updates.a-download-is-already-running": "otu mbudata na-agalarị",
 	"server.updates.holyarrs-updates-sets-the-update-mode": "HOLYARRS_UPDATES na-atọ ọnọdụ mmelite, ya mere e nweghị ike ịgbanwe ya ebe a",
 	"server.updates.no-newer-version": "o nweghị ụdị ọhụrụ karịa",
@@ -2954,6 +2955,9 @@
 	"server.updates.an-update-is-being-installed-try": "a na-awụnye mmelite ugbu a; nwaa ọzọ mgbe ọ gwụchara",
 	"server.updates.only-the-owner-can-put-back": "naanị onye nwe ya nwere ike iweghachi data dị tupu mmelite",
 	"server.updates.the-backup-from-before-the-update": "oyiri nchekwa e mere tupu mmelite adịbeghị njikere; nwaa ọzọ ka nkeji ole na ole gasịrị, ma ọ bụ lee ndekọ",
+	"server.updates.your-release-feed-names-another-version": "feed rilisi gị na-egosi ụdị ọzọ; nwaa ọzọ ma emechaa",
+	"server.updates.this-version-is-no-longer-offered": "a naghịzi enye ụdị a; nyochaa ọzọ",
+	"server.updates.this-version-can-t-be-installed": "e nwebeghị ike isi na ngwa wụnye ụdị a; nwaa ọzọ ma emechaa",
 	"server.updates.the-older-version-cannot-read-the": "ụdị ochie ahụ enweghị ike ịgụ data dị tupu mmelite, ya mere a gbanweghị ihe ọ bụla; lee ndekọ",
 	"server.library.changed-the-match-from-to": "A gbanwere nke ọ bụ site na {was} gaa na {t}",
 	"server.core.not-found-on-the-server-if": "A hụghị ya na sava ahụ: {path}. Ọ bụrụ na ụzọ ya dị iche ebe ahụ, tinye ụzọ folda abụọ na Ntọala > Sava midia.",
@@ -2975,7 +2979,7 @@
 	"server.sources.anime-music-and-games-from-chinese": "Anime, egwu na egwuregwu sitere na grọp China na Japan.",
 	"server.sources.any-tracker-that-runs-unit3d-read": "Traka ọ bụla ji UNIT3D arụ ọrụ, a na-eji token API gị nke ebe ahụ agụ ya.",
 	"server.sources.new-anime-episodes-with-english-subtitles": "Ihe omume anime ọhụrụ nwere sọbtaịtụl Bekee, ọtụtụ mgbe n'ime awa ole na ole ka e gosichara ha.",
-	"server.sources.private-tracker-for-movies-shows-and": "Traka nzuzo maka ihe nkiri, usoro TV na egwu. Ọ chọrọ cookie nke brauza gị.",
+	"server.sources.private-tracker-for-movies-shows-and": "Traka nzuzo maka ihe nkiri, usoro TV na egwu.",
 	"server.sources.public-domain-and-freely-shared-films": "Ihe nkiri, usoro TV na egwu si archive.org, nke bụ nke ọha ma ọ bụ nke e kekọrịtara n'efu.",
 	"server.sources.searches-many-public-torrent-sites-at": "Na-achọ n'ọtụtụ saịtị torrent ọha n'otu mgbe ma jiri otu ndepụta zaa.",
 	"server.sources.small-good-quality-movie-encodes-searchable": "Faịlụ ihe nkiri dị obere ma nwee ezigbo ogo, a na-eji aha ma ọ bụ ID IMDb achọ ha.",
@@ -3073,5 +3077,8 @@
 	"server.health.the-proxy-s-type-host-or": "ụdị, host ma ọ bụ pọọtụ nke proksi gbanwere, ya mere tinye paswọọdụ ya ọzọ",
 	"server.migrate.left-behind-with-its-movie-which": "e webataghị ya, e webataghịkwa ihe nkiri ya, nke na-adịghịzi na TMDB",
 	"server.migrate.left-behind": "e webataghị ya: {why}",
-	"server.migrate.tmdb-has-no-movie-with-id": "TMDB enweghị ihe nkiri nwere ID {old}"
+	"server.migrate.tmdb-has-no-movie-with-id": "TMDB enweghị ihe nkiri nwere ID {old}",
+	"server.sources.couldn-t-get-the-newest-list": "e nweghị ike inweta ndepụta saịtị kachasị ọhụrụ; saịtị ndị ị na-ahụ ka na-arụ ọrụ",
+	"server.sources.holyarrs-can-t-read-this-site": "HolyArrs enweghị ike ịgụ saịtị a ugbu a. E wepụrụ ya na ndepụta saịtị ndị dị n'ime HolyArrs, ma ọ bụ na ọ chọrọ HolyArrs ọhụrụ karịa.",
+	"server.sources.offline-mode-is-on": "A gbanyere ọnọdụ enweghị ịntanetị"
 }

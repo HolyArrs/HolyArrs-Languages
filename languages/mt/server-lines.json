@@ -1469,6 +1469,7 @@
 	"server.health.only-the-owner-may-change-the": "is-sid biss jista' jibdel il-proxy",
 	"server.updates.in-app-updates-are-not-available": "L-aġġornamenti minn ġewwa l-app mhumiex disponibbli f'dan il-build.",
 	"server.updates.imports": "importazzjonijiet ({n})",
+	"server.updates.an-import": "importazzjoni",
 	"server.updates.a-download-is-already-running": "diġà għaddej download",
 	"server.updates.holyarrs-updates-sets-the-update-mode": "HOLYARRS_UPDATES jissettja l-modalità tal-aġġornament, għalhekk ma tistax tinbidel hawn",
 	"server.updates.no-newer-version": "l-ebda verżjoni aktar ġdida",
@@ -2954,6 +2955,9 @@
 	"server.updates.an-update-is-being-installed-try": "qed jiġi installat aġġornament; erġa' pprova meta jkun lest",
 	"server.updates.only-the-owner-can-put-back": "is-sid biss jista' jreġġa' lura d-dejta minn qabel l-aġġornament",
 	"server.updates.the-backup-from-before-the-update": "il-backup minn qabel l-aġġornament għadu mhux lest; erġa' pprova wara ftit minuti, jew ara l-log",
+	"server.updates.your-release-feed-names-another-version": "il-feed tal-verżjonijiet tiegħek isemmi verżjoni oħra; erġa' pprova aktar tard",
+	"server.updates.this-version-is-no-longer-offered": "din il-verżjoni m'għadhiex tiġi offruta; erġa' ċċekkja",
+	"server.updates.this-version-can-t-be-installed": "din il-verżjoni għadha ma tistax tiġi installata mill-app; erġa' pprova aktar tard",
 	"server.updates.the-older-version-cannot-read-the": "il-verżjoni eqdem ma tistax taqra d-dejta minn qabel l-aġġornament, għalhekk ma nbidel xejn; ara l-log",
 	"server.library.changed-the-match-from-to": "It-tqabbil inbidel minn {was} għal {t}",
 	"server.core.not-found-on-the-server-if": "Ma nstabx fuq is-server: {path}. Jekk hemmhekk il-path hu differenti, żid par ta' paths fis-Settings > Servers tal-midja.",
@@ -2975,7 +2979,7 @@
 	"server.sources.anime-music-and-games-from-chinese": "Anime, mużika u logħob minn gruppi Ċiniżi u Ġappuniżi.",
 	"server.sources.any-tracker-that-runs-unit3d-read": "Kull tracker li juża UNIT3D, moqri bit-token API tiegħek minn hemmhekk.",
 	"server.sources.new-anime-episodes-with-english-subtitles": "Episodji ġodda tal-anime b'sottotitoli bl-Ingliż, is-soltu fi ftit sigħat mix-xandir.",
-	"server.sources.private-tracker-for-movies-shows-and": "Tracker privat għal films, sensiliet u mużika. Jeħtieġ il-cookie tal-brawżer tiegħek.",
+	"server.sources.private-tracker-for-movies-shows-and": "Tracker privat għal films, sensiliet u mużika.",
 	"server.sources.public-domain-and-freely-shared-films": "Films, sensiliet u mużika fid-dominju pubbliku jew maqsuma b'xejn minn archive.org.",
 	"server.sources.searches-many-public-torrent-sites-at": "Ifittex f'ħafna siti pubbliċi tat-torrents f'daqqa u jirrispondi b'lista waħda.",
 	"server.sources.small-good-quality-movie-encodes-searchable": "Films żgħar fid-daqs u ta' kwalità tajba, li jistgħu jitfittxu skont l-isem jew l-ID ta' IMDb.",
@@ -3073,5 +3077,8 @@
 	"server.health.the-proxy-s-type-host-or": "it-tip, il-host jew il-port tal-proxy inbidel, għalhekk erġa' daħħal il-password tiegħu",
 	"server.migrate.left-behind-with-its-movie-which": "baqa' fl-app il-qadima flimkien mal-film tiegħu, li m'għadux fuq TMDB",
 	"server.migrate.left-behind": "baqa' fl-app il-qadima: {why}",
-	"server.migrate.tmdb-has-no-movie-with-id": "TMDB m'għandux film bl-ID {old}"
+	"server.migrate.tmdb-has-no-movie-with-id": "TMDB m'għandux film bl-ID {old}",
+	"server.sources.couldn-t-get-the-newest-list": "ma setax iġib l-aktar lista ġdida tas-siti; is-siti li tara għadhom jaħdmu",
+	"server.sources.holyarrs-can-t-read-this-site": "HolyArrs ma jistax jaqra dan is-sit bħalissa. Tneħħa mil-lista tas-siti inklużi, jew jeħtieġ HolyArrs aktar ġdid.",
+	"server.sources.offline-mode-is-on": "Il-modalità offline hi mixgħula"
 }

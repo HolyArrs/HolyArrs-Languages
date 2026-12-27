@@ -1469,6 +1469,7 @@
 	"server.health.only-the-owner-may-change-the": "milkiilaha oo keliya ayaa beddeli kara proxy-ga",
 	"server.updates.in-app-updates-are-not-available": "Cusboonaysiinta abka gudihiisa laguma heli karo noocan.",
 	"server.updates.imports": "Soo gelinta: {n}",
+	"server.updates.an-import": "soo gelin",
 	"server.updates.a-download-is-already-running": "soo dejin ayaa hore u socota",
 	"server.updates.holyarrs-updates-sets-the-update-mode": "HOLYARRS_UPDATES ayaa dejiya habka cusboonaysiinta, sidaas darteed halkan lagama beddeli karo",
 	"server.updates.no-newer-version": "nooc ka cusub ma jiro",
@@ -2954,6 +2955,9 @@
 	"server.updates.an-update-is-being-installed-try": "nooc cusub ayaa la rakibayaa; isku day mar kale marka uu dhammaado",
 	"server.updates.only-the-owner-can-put-back": "milkiilaha oo keliya ayaa soo celin kara xogtii ka horreysay cusboonaysiinta",
 	"server.updates.the-backup-from-before-the-update": "nuqulka kaydka ah ee ka horreeyay cusboonaysiintu weli diyaar ma aha; dhowr daqiiqo ka dib isku day mar kale, ama eeg diiwaanka",
+	"server.updates.your-release-feed-names-another-version": "feed-kaaga noocyada cusub wuxuu sheegayaa nooc kale; mar dambe isku day",
+	"server.updates.this-version-is-no-longer-offered": "noocan hadda lama bixiyo; mar kale hubi",
+	"server.updates.this-version-can-t-be-installed": "noocan weli abka lagama rakibi karo; mar dambe isku day",
 	"server.updates.the-older-version-cannot-read-the": "noocii hore ma akhrin karo xogtii ka horreysay cusboonaysiinta, sidaas darteed waxba lama beddelin; eeg diiwaanka",
 	"server.library.changed-the-match-from-to": "Waafajinta waxaa laga beddelay {was}, waxaana laga dhigay {t}",
 	"server.core.not-found-on-the-server-if": "Server-ka lagama helin: {path}. Haddii waddadu halkaas ku kala duwan tahay, laba waddo oo isku beegan ku dar Dejimaha > Server-rada warbaahinta.",
@@ -2975,7 +2979,7 @@
 	"server.sources.anime-music-and-games-from-chinese": "Anime, muusig iyo ciyaaro ka yimid kooxo Shiinees iyo Jabaaniis ah.",
 	"server.sources.any-tracker-that-runs-unit3d-read": "Tracker kasta oo ku shaqeeya UNIT3D, waxaa lagu akhriyaa token-kaaga API ee boggaas.",
 	"server.sources.new-anime-episodes-with-english-subtitles": "Xalqado anime oo cusub oo leh qoraal-hoosaad Ingiriisi ah, badanaa saacado gudahood marka la baahiyo.",
-	"server.sources.private-tracker-for-movies-shows-and": "Tracker gaar ah oo filimaan, taxanayaal iyo muusig leh. Wuxuu u baahan yahay cookie-ga biraawsarkaaga.",
+	"server.sources.private-tracker-for-movies-shows-and": "Tracker gaar ah oo filimaan, taxanayaal iyo muusig leh.",
 	"server.sources.public-domain-and-freely-shared-films": "Filimaan, taxanayaal iyo muusig xuquuqdoodu furan tahay ama si xor ah loo wadaago, laga keenay archive.org.",
 	"server.sources.searches-many-public-torrent-sites-at": "Wuxuu hal mar ka raadiyaa bogag torrent oo badan oo dadweynaha u furan, wuxuuna ku jawaabaa hal liis.",
 	"server.sources.small-good-quality-movie-encodes-searchable": "Filimaan cabbir yar oo tayo fiican, lagu raadiyo magac ama aqoonsi IMDb.",
@@ -3073,5 +3077,8 @@
 	"server.health.the-proxy-s-type-host-or": "caynta, host-ka ama port-ka proxy-ga ayaa isbeddelay, sidaas darteed mar kale geli eraygiisa sirta ah",
 	"server.migrate.left-behind-with-its-movie-which": "lama keenin, filimkiisana lama keenin, maadaama aanu hadda ku jirin TMDB",
 	"server.migrate.left-behind": "lama keenin: {why}",
-	"server.migrate.tmdb-has-no-movie-with-id": "TMDB ma laha filim leh aqoonsiga {old}"
+	"server.migrate.tmdb-has-no-movie-with-id": "TMDB ma laha filim leh aqoonsiga {old}",
+	"server.sources.couldn-t-get-the-newest-list": "liiska ugu cusub ee bogagga lama heli karin; bogagga aad aragto weli way shaqaynayaan",
+	"server.sources.holyarrs-can-t-read-this-site": "HolyArrs hadda boggan ma akhrin karo. Waxaa laga saaray liiska bogagga ku dhex jira, ama wuxuu u baahan yahay nooc HolyArrs ah oo ka cusub.",
+	"server.sources.offline-mode-is-on": "Habka offline-ka waa daaran yahay"
 }

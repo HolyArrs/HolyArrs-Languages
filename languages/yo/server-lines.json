@@ -1469,6 +1469,7 @@
 	"server.health.only-the-owner-may-change-the": "onínǹkan nìkan ló lè yí proxy padà",
 	"server.updates.in-app-updates-are-not-available": "Ìmúdójúìwọ̀n láti inú áàpù kò sí nínú ẹ̀yà yìí.",
 	"server.updates.imports": "ìkówọlé {n}",
+	"server.updates.an-import": "ìkówọlé",
 	"server.updates.a-download-is-already-running": "ìgbàsílẹ̀ kan ti ń lọ lọ́wọ́",
 	"server.updates.holyarrs-updates-sets-the-update-mode": "HOLYARRS_UPDATES ló ń pinnu ipò ìmúdójúìwọ̀n, nítorí náà a kò lè yí i padà níbí",
 	"server.updates.no-newer-version": "kò sí ẹ̀yà tó tuntun ju èyí lọ",
@@ -2954,6 +2955,9 @@
 	"server.updates.an-update-is-being-installed-try": "à ń fi ìmúdójúìwọ̀n kan sórí ẹ̀rọ; tún gbìyànjú tó bá ti parí",
 	"server.updates.only-the-owner-can-put-back": "onínǹkan nìkan ló lè dá dátà tó wà ṣáájú ìmúdójúìwọ̀n padà",
 	"server.updates.the-backup-from-before-the-update": "ẹ̀dà ìpamọ́ tó wà ṣáájú ìmúdójúìwọ̀n kò tíì ṣetán; tún gbìyànjú ní ìṣẹ́jú díẹ̀ sí i, tàbí wo àkọsílẹ̀",
+	"server.updates.your-release-feed-names-another-version": "fíìdì ẹ̀yà tuntun rẹ dárúkọ ẹ̀yà míì; tún gbìyànjú tó bá yá",
+	"server.updates.this-version-is-no-longer-offered": "a kò pèsè ẹ̀yà yìí mọ́; tún yẹ ìmúdójúìwọ̀n wò",
+	"server.updates.this-version-can-t-be-installed": "a kò tíì lè fi ẹ̀yà yìí sórí ẹ̀rọ láti inú áàpù; tún gbìyànjú tó bá yá",
 	"server.updates.the-older-version-cannot-read-the": "ẹ̀yà àtijọ́ kò lè ka dátà tó wà ṣáájú ìmúdójúìwọ̀n, nítorí náà a kò yí nǹkan kan padà; wo àkọsílẹ̀",
 	"server.library.changed-the-match-from-to": "A yí ìbámu padà láti {was} sí {t}",
 	"server.core.not-found-on-the-server-if": "A kò rí i lórí sáfà náà: {path}. Tí ọ̀nà náà bá yàtọ̀ níbẹ̀, fi ìbádọ́gba ọ̀nà kan kún un nínú Ìṣètò > Àwọn sáfà mídíà.",
@@ -2975,7 +2979,7 @@
 	"server.sources.anime-music-and-games-from-chinese": "Áníìmè, orin àti géèmù láti ọ̀dọ̀ ẹgbẹ́ China àti Japan.",
 	"server.sources.any-tracker-that-runs-unit3d-read": "Tracker èyíkéyìí tó ń lo UNIT3D, tí a fi tókìnì API tìrẹ níbẹ̀ kà.",
 	"server.sources.new-anime-episodes-with-english-subtitles": "Apá áníìmè tuntun pẹ̀lú àkọlé ìsàlẹ̀ Gẹ̀ẹ́sì, ó sábà máa ń dé láàárín wákàtí díẹ̀ lẹ́yìn ìfihàn.",
-	"server.sources.private-tracker-for-movies-shows-and": "Tracker àdáni fún fíìmù, eré àti orin. Ó nílò cookie bíráúsà rẹ.",
+	"server.sources.private-tracker-for-movies-shows-and": "Tracker àdáni fún fíìmù, eré àti orin.",
 	"server.sources.public-domain-and-freely-shared-films": "Fíìmù, eré àti orin tí gbogbo èèyàn ní ẹ̀tọ́ sí àti àwọn tí a pín lọ́fẹ̀ẹ́ láti archive.org.",
 	"server.sources.searches-many-public-torrent-sites-at": "Ó ń wá nǹkan nínú ọ̀pọ̀ ìkànnì torrent gbangba lẹ́ẹ̀kan náà, á sì dáhùn pẹ̀lú àtòkọ kan ṣoṣo.",
 	"server.sources.small-good-quality-movie-encodes-searchable": "Fáìlì fíìmù kékeré tó ní ìdára tó dára, tí o lè wá nípa orúkọ tàbí ID IMDb.",
@@ -3073,5 +3077,8 @@
 	"server.health.the-proxy-s-type-host-or": "irú, orúkọ sáfà tàbí pọ́ọ̀tù proxy ti yí padà, nítorí náà tún tẹ ọ̀rọ̀ ìgbaniwọlé rẹ̀",
 	"server.migrate.left-behind-with-its-movie-which": "a kò kó o wá, bẹ́ẹ̀ náà ni fíìmù rẹ̀, tí kò sí lórí TMDB mọ́",
 	"server.migrate.left-behind": "a kò kó o wá: {why}",
-	"server.migrate.tmdb-has-no-movie-with-id": "TMDB kò ní fíìmù tó ní ID {old}"
+	"server.migrate.tmdb-has-no-movie-with-id": "TMDB kò ní fíìmù tó ní ID {old}",
+	"server.sources.couldn-t-get-the-newest-list": "a kò lè gba àtòkọ ìkànnì tó tuntun jù; àwọn ìkànnì tí o ń rí ṣì ń ṣiṣẹ́",
+	"server.sources.holyarrs-can-t-read-this-site": "HolyArrs kò lè ka ìkànnì yìí báyìí. A ti yọ ọ́ kúrò nínú àtòkọ àwọn ìkànnì tó ti wà nínú HolyArrs, tàbí ó nílò HolyArrs tó tuntun ju èyí lọ.",
+	"server.sources.offline-mode-is-on": "Ipò àìlo íńtánẹ́ẹ̀tì wà ní títàn"
 }

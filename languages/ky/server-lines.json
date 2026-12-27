@@ -1469,6 +1469,7 @@
 	"server.health.only-the-owner-may-change-the": "проксини сервердин ээси гана өзгөртө алат",
 	"server.updates.in-app-updates-are-not-available": "Бул версияда колдонмонун ичинен жаңыртууга болбойт.",
 	"server.updates.imports": "{n} импорт",
+	"server.updates.an-import": "импорт",
 	"server.updates.a-download-is-already-running": "жүктөө мурунтан эле жүрүп жатат",
 	"server.updates.holyarrs-updates-sets-the-update-mode": "жаңыртуу режимин HOLYARRS_UPDATES коёт, ошондуктан аны бул жерден өзгөртүүгө болбойт",
 	"server.updates.no-newer-version": "мындан жаңы версия жок",
@@ -2954,6 +2955,9 @@
 	"server.updates.an-update-is-being-installed-try": "жаңыртуу орнотулуп жатат; ал бүткөндө кайра аракет кылыңыз",
 	"server.updates.only-the-owner-can-put-back": "жаңыртууга чейинки маалыматтарды сервердин ээси гана кайтара алат",
 	"server.updates.the-backup-from-before-the-update": "жаңыртууга чейинки камдык көчүрмө азырынча даяр эмес; бир нече мүнөттөн кийин кайра аракет кылыңыз же журналды караңыз",
+	"server.updates.your-release-feed-names-another-version": "релиз лентаңызда башка версия көрсөтүлгөн; кийинчерээк кайра аракет кылыңыз",
+	"server.updates.this-version-is-no-longer-offered": "бул версия эми сунушталбайт; кайра текшериңиз",
+	"server.updates.this-version-can-t-be-installed": "бул версияны азырынча колдонмодон орнотууга болбойт; кийинчерээк кайра аракет кылыңыз",
 	"server.updates.the-older-version-cannot-read-the": "эски версия жаңыртууга чейинки маалыматтарды окуй албайт, ошондуктан эч нерсе өзгөргөн жок; журналды караңыз",
 	"server.library.changed-the-match-from-to": "Дал келүү өзгөртүлдү, мурункусу: {was}, жаңысы: {t}",
 	"server.core.not-found-on-the-server-if": "Серверден табылган жок: {path}. Ал жерде жол башка болсо, Параметрлер › Медиасерверлер барагынан жолдор жубун кошуңуз.",
@@ -2975,7 +2979,7 @@
 	"server.sources.anime-music-and-games-from-chinese": "Кытай жана япон топторунан аниме, музыка жана оюндар.",
 	"server.sources.any-tracker-that-runs-unit3d-read": "UNIT3D менен иштеген каалаган трекер, ал жердеги өз API токениңиз менен окулат.",
 	"server.sources.new-anime-episodes-with-english-subtitles": "Англисче субтитри бар жаңы аниме сериялары, адатта эфирден кийин бир нече сааттын ичинде.",
-	"server.sources.private-tracker-for-movies-shows-and": "Тасмалардын, сериалдардын жана музыканын жабык трекери. Браузериңиздин cookie файлы керек.",
+	"server.sources.private-tracker-for-movies-shows-and": "Тасмалардын, сериалдардын жана музыканын жабык трекери.",
 	"server.sources.public-domain-and-freely-shared-films": "archive.org сайтынан баарына ачык жана эркин таратылган тасмалар, сериалдар жана музыка.",
 	"server.sources.searches-many-public-torrent-sites-at": "Көп ачык торрент сайтынан бир убакта издеп, бир тизме менен жооп берет.",
 	"server.sources.small-good-quality-movie-encodes-searchable": "Көлөмү кичине, сапаты жакшы тасмалар, аталышы же IMDb ID номери боюнча изделет.",
@@ -3073,5 +3077,8 @@
 	"server.health.the-proxy-s-type-host-or": "проксинин түрү, хосту же порту өзгөрдү, ошондуктан анын сырсөзүн кайра киргизиңиз",
 	"server.migrate.left-behind-with-its-movie-which": "импорттолгон жок, анткени анын тасмасы да импорттолгон жок: ал тасма TMDB сайтында эми жок",
 	"server.migrate.left-behind": "импорттолгон жок: {why}",
-	"server.migrate.tmdb-has-no-movie-with-id": "TMDB сайтында ID номери {old} болгон тасма жок"
+	"server.migrate.tmdb-has-no-movie-with-id": "TMDB сайтында ID номери {old} болгон тасма жок",
+	"server.sources.couldn-t-get-the-newest-list": "сайттардын эң жаңы тизмеси алынбай калды; көрүнүп турган сайттар мурдагыдай эле иштейт",
+	"server.sources.holyarrs-can-t-read-this-site": "HolyArrs бул сайтты азыр окуй албайт. Ал камтылган сайттардын тизмесинен алынып салынган же ага HolyArrs колдонмосунун жаңыраак версиясы керек.",
+	"server.sources.offline-mode-is-on": "Офлайн режими күйүк"
 }

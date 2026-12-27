@@ -1469,6 +1469,7 @@
 	"server.health.only-the-owner-may-change-the": "змяняць проксі можа толькі ўладальнік",
 	"server.updates.in-app-updates-are-not-available": "У гэтай зборцы абнаўленне праз праграму недаступнае.",
 	"server.updates.imports": "імпартаў: {n}",
+	"server.updates.an-import": "імпарт",
 	"server.updates.a-download-is-already-running": "спампоўка ўжо ідзе",
 	"server.updates.holyarrs-updates-sets-the-update-mode": "рэжым абнаўлення зададзены ў HOLYARRS_UPDATES, таму тут яго змяніць нельга",
 	"server.updates.no-newer-version": "навейшай версіі няма",
@@ -2954,6 +2955,9 @@
 	"server.updates.an-update-is-being-installed-try": "зараз усталёўваецца абнаўленне; паспрабуйце яшчэ раз, калі яно скончыцца",
 	"server.updates.only-the-owner-can-put-back": "вярнуць даныя, якія былі да абнаўлення, можа толькі ўладальнік",
 	"server.updates.the-backup-from-before-the-update": "рэзервовая копія, зробленая да абнаўлення, яшчэ не гатова; паспрабуйце яшчэ раз праз некалькі хвілін або гл. журнал",
+	"server.updates.your-release-feed-names-another-version": "у вашай стужцы рэлізаў пазначана іншая версія; паспрабуйце пазней",
+	"server.updates.this-version-is-no-longer-offered": "гэтая версія больш не прапануецца; праверце абнаўленні яшчэ раз",
+	"server.updates.this-version-can-t-be-installed": "гэтую версію пакуль нельга ўсталяваць з праграмы; паспрабуйце пазней",
 	"server.updates.the-older-version-cannot-read-the": "старэйшая версія не можа прачытаць даныя, якія былі да абнаўлення, таму нічога не зменена; гл. журнал",
 	"server.library.changed-the-match-from-to": "Суаднясенне зменена з {was} на {t}",
 	"server.core.not-found-on-the-server-if": "На серверы не знойдзена: {path}. Калі шлях там іншы, дадайце пару шляхоў на старонцы «Налады › Медыясерверы».",
@@ -2975,7 +2979,7 @@
 	"server.sources.anime-music-and-games-from-chinese": "Анімэ, музыка і гульні ад кітайскіх і японскіх груп.",
 	"server.sources.any-tracker-that-runs-unit3d-read": "Любы трэкер на UNIT3D, чытаецца з вашым токенам API на гэтым трэкеры.",
 	"server.sources.new-anime-episodes-with-english-subtitles": "Новыя серыі анімэ з англійскімі субцітрамі, звычайна праз некалькі гадзін пасля эфіру.",
-	"server.sources.private-tracker-for-movies-shows-and": "Прыватны трэкер з фільмамі, серыяламі і музыкай. Патрэбны cookie вашага браўзера.",
+	"server.sources.private-tracker-for-movies-shows-and": "Прыватны трэкер з фільмамі, серыяламі і музыкай.",
 	"server.sources.public-domain-and-freely-shared-films": "Фільмы, серыялы і музыка з archive.org, якія ў грамадскім набытку або распаўсюджваюцца свабодна.",
 	"server.sources.searches-many-public-torrent-sites-at": "Шукае адразу на многіх публічных торэнт-сайтах і дае адзін спіс.",
 	"server.sources.small-good-quality-movie-encodes-searchable": "Невялікія якасныя рэлізы фільмаў, пошук па назве або ID IMDb.",
@@ -3073,5 +3077,8 @@
 	"server.health.the-proxy-s-type-host-or": "змяніўся тып, хост або порт проксі, таму ўвядзіце пароль проксі зноў",
 	"server.migrate.left-behind-with-its-movie-which": "не перанесена, як і яго фільм, якога больш няма ў TMDB",
 	"server.migrate.left-behind": "не перанесена: {why}",
-	"server.migrate.tmdb-has-no-movie-with-id": "у TMDB няма фільма з ID {old}"
+	"server.migrate.tmdb-has-no-movie-with-id": "у TMDB няма фільма з ID {old}",
+	"server.sources.couldn-t-get-the-newest-list": "не ўдалося атрымаць найноўшы спіс сайтаў; сайты, якія вы бачыце, працуюць і далей",
+	"server.sources.holyarrs-can-t-read-this-site": "HolyArrs зараз не можа прачытаць гэты сайт. Яго прыбралі са спіса ўбудаваных сайтаў, або для яго патрэбна навейшая версія HolyArrs.",
+	"server.sources.offline-mode-is-on": "Уключаны аўтаномны рэжым"
 }
