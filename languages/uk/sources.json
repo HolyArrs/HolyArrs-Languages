@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "Не перевірено",
 	"sources.sites.experimental": "Експериментальний",
 	"sources.sites.experimentalTip": "Ще потрібно протестувати. Спершу прочитайте правила сайту.",
-	"sources.sites.nowTip.unknown": "Ще не перевірено",
 	"sources.sites.noAnswer": "Немає відповіді",
 	"sources.sites.checked": "Перевірено {n} год тому",
 	"sources.sites.checkedHour": "Перевірено 1 годину тому",

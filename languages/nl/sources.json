@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "Niet gecontroleerd",
 	"sources.sites.experimental": "Experimenteel",
 	"sources.sites.experimentalTip": "Moet nog worden getest. Lees eerst de regels van de site.",
-	"sources.sites.nowTip.unknown": "Nog niet gecontroleerd",
 	"sources.sites.noAnswer": "Geen antwoord",
 	"sources.sites.checked": "{n} uur geleden gecontroleerd",
 	"sources.sites.checkedHour": "1 uur geleden gecontroleerd",

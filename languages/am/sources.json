@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "አልተፈተሸም",
 	"sources.sites.experimental": "የሙከራ",
 	"sources.sites.experimentalTip": "መሞከር ያስፈልገዋል። መጀመሪያ የጣቢያውን ደንቦች ይመልከቱ።",
-	"sources.sites.nowTip.unknown": "ገና አልተረጋገጠም",
 	"sources.sites.noAnswer": "መልስ የለም",
 	"sources.sites.checked": "ከ{n} ሰዓታት በፊት ተረጋግጧል",
 	"sources.sites.checkedHour": "ከ1 ሰዓት በፊት ተፈትሿል",

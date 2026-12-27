@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "لم يُفحص",
 	"sources.sites.experimental": "تجريبي",
 	"sources.sites.experimentalTip": "يحتاج إلى اختبار. راجع قواعد الموقع أولًا.",
-	"sources.sites.nowTip.unknown": "لم يُفحص بعد",
 	"sources.sites.noAnswer": "لا يوجد رد",
 	"sources.sites.checked": "آخر فحص منذ {n} س",
 	"sources.sites.checkedHour": "فُحص قبل ساعة واحدة",

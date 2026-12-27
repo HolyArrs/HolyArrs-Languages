@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "Ei tarkistettu",
 	"sources.sites.experimental": "Kokeellinen",
 	"sources.sites.experimentalTip": "Vaatii vielä testausta. Lue ensin sivuston säännöt.",
-	"sources.sites.nowTip.unknown": "Ei vielä tarkistettu",
 	"sources.sites.noAnswer": "Ei vastausta",
 	"sources.sites.checked": "Tarkistettu {n} h sitten",
 	"sources.sites.checkedHour": "Tarkistettu 1 tunti sitten",

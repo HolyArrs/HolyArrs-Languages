@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "Ekki athugað",
 	"sources.sites.experimental": "Á tilraunastigi",
 	"sources.sites.experimentalTip": "Enn á eftir að prófa þessa síðu. Lestu reglur hennar fyrst.",
-	"sources.sites.nowTip.unknown": "Ekki athuguð enn",
 	"sources.sites.noAnswer": "Ekkert svar",
 	"sources.sites.checked": "Athuguð fyrir {n} klst.",
 	"sources.sites.checkedHour": "Athugað fyrir 1 klukkustund",

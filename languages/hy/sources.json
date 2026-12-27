@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "Ստուգված չէ",
 	"sources.sites.experimental": "Փորձնական",
 	"sources.sites.experimentalTip": "Դեռ պետք է փորձարկել։ Նախ կարդացեք կայքի կանոնները։",
-	"sources.sites.nowTip.unknown": "Դեռ ստուգված չէ",
 	"sources.sites.noAnswer": "Պատասխան չկա",
 	"sources.sites.checked": "Ստուգվել է {n} ժամ առաջ",
 	"sources.sites.checkedHour": "Ստուգվել է 1 ժամ առաջ",

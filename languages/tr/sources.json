@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "Denetlenmedi",
 	"sources.sites.experimental": "Deneysel",
 	"sources.sites.experimentalTip": "Test edilmesi gerekiyor. Önce sitenin kurallarına bakın.",
-	"sources.sites.nowTip.unknown": "Henüz denetlenmedi",
 	"sources.sites.noAnswer": "Yanıt yok",
 	"sources.sites.checked": "{n} saat önce denetlendi",
 	"sources.sites.checkedHour": "1 saat önce denetlendi",

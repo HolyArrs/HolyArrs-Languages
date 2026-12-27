@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "Nezkontrolováno",
 	"sources.sites.experimental": "Experimentální",
 	"sources.sites.experimentalTip": "Ještě je potřeba ho otestovat. Nejdřív si přečtěte pravidla webu.",
-	"sources.sites.nowTip.unknown": "Zatím nezkontrolováno",
 	"sources.sites.noAnswer": "Neodpovídá",
 	"sources.sites.checked": "Zkontrolováno před {n} h",
 	"sources.sites.checkedHour": "Zkontrolováno před 1 hodinou",

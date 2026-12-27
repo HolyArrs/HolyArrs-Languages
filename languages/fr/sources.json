@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "Non vérifié",
 	"sources.sites.experimental": "Expérimental",
 	"sources.sites.experimentalTip": "Reste à tester. Lisez d'abord les règles du site.",
-	"sources.sites.nowTip.unknown": "Pas encore vérifié",
 	"sources.sites.noAnswer": "Aucune réponse",
 	"sources.sites.checked": "Vérifié il y a {n} h",
 	"sources.sites.checkedHour": "Vérifié il y a 1 heure",

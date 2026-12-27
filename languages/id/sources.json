@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "Belum diperiksa",
 	"sources.sites.experimental": "Eksperimental",
 	"sources.sites.experimentalTip": "Perlu diuji. Periksa aturan situsnya dulu.",
-	"sources.sites.nowTip.unknown": "Belum diperiksa",
 	"sources.sites.noAnswer": "Tidak ada jawaban",
 	"sources.sites.checked": "Diperiksa {n} jam lalu",
 	"sources.sites.checkedHour": "Diperiksa 1 jam yang lalu",

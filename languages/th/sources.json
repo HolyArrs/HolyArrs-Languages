@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "ยังไม่ได้ตรวจ",
 	"sources.sites.experimental": "ทดลอง",
 	"sources.sites.experimentalTip": "ยังต้องทดสอบ ตรวจกฎของเว็บไซต์ก่อน",
-	"sources.sites.nowTip.unknown": "ยังไม่ได้ตรวจสอบ",
 	"sources.sites.noAnswer": "ไม่ตอบสนอง",
 	"sources.sites.checked": "ตรวจสอบเมื่อ {n} ชั่วโมงที่แล้ว",
 	"sources.sites.checkedHour": "ตรวจสอบเมื่อ 1 ชั่วโมงที่แล้ว",

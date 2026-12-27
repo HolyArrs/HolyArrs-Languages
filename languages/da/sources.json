@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "Ikke tjekket",
 	"sources.sites.experimental": "Eksperimentel",
 	"sources.sites.experimentalTip": "Skal stadig testes. Læs sidens regler først.",
-	"sources.sites.nowTip.unknown": "Ikke tjekket endnu",
 	"sources.sites.noAnswer": "Intet svar",
 	"sources.sites.checked": "Tjekket for {n} timer siden",
 	"sources.sites.checkedHour": "Tjekket for 1 time siden",

@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "Не проверено",
 	"sources.sites.experimental": "Экспериментальный",
 	"sources.sites.experimentalTip": "Ещё нужно протестировать. Сначала прочитайте правила сайта.",
-	"sources.sites.nowTip.unknown": "Ещё не проверен",
 	"sources.sites.noAnswer": "Нет ответа",
 	"sources.sites.checked": "Проверено {n} ч назад",
 	"sources.sites.checkedHour": "Проверено 1 час назад",

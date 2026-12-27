@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "未检查",
 	"sources.sites.experimental": "实验性",
 	"sources.sites.experimentalTip": "有待测试。请先查看此站点的规则。",
-	"sources.sites.nowTip.unknown": "尚未检查",
 	"sources.sites.noAnswer": "无响应",
 	"sources.sites.checked": "{n} 小时前检查",
 	"sources.sites.checkedHour": "1 小时前检查过",

@@ -149,7 +149,6 @@
 	"sources.sites.now.unknown": "بررسی نشده",
 	"sources.sites.experimental": "آزمایشی",
 	"sources.sites.experimentalTip": "هنوز باید آزمایش شود. اول قوانین سایت را ببینید.",
-	"sources.sites.nowTip.unknown": "هنوز بررسی نشده",
 	"sources.sites.noAnswer": "بدون پاسخ",
 	"sources.sites.checked": "{n} ساعت پیش بررسی شد",
 	"sources.sites.checkedHour": "بررسی ۱ ساعت پیش",
