@@ -1469,6 +1469,7 @@
 	"server.health.only-the-owner-may-change-the": "tenê xwedî dikare proxyyê biguherîne",
 	"server.updates.in-app-updates-are-not-available": "Rojanekirina di nav sepanê de di vê guhertoyê de tune.",
 	"server.updates.imports": "{n} têxistin",
+	"server.updates.an-import": "têxistinekê",
 	"server.updates.a-download-is-already-running": "daxistinek jixwe dixebite",
 	"server.updates.holyarrs-updates-sets-the-update-mode": "HOLYARRS_UPDATES moda rojanekirinê datîne, loma ew li vir nayê guhertin",
 	"server.updates.no-newer-version": "guhertoyeke nûtir tune",
@@ -2954,6 +2955,9 @@
 	"server.updates.an-update-is-being-installed-try": "rojanekirinek tê sazkirin; dema ku qediya dîsa biceribîne",
 	"server.updates.only-the-owner-can-put-back": "tenê xwedî dikare daneyên berî rojanekirinê paşve bîne",
 	"server.updates.the-backup-from-before-the-update": "kopiya ewlehiyê ya berî rojanekirinê hê ne amade ye; piştî çend deqeyan dîsa biceribîne, an li tomarê binêre",
+	"server.updates.your-release-feed-names-another-version": "feeda guhertoyan a te guhertoyeke din nîşan dide; paşê dîsa biceribîne",
+	"server.updates.this-version-is-no-longer-offered": "ev guherto êdî nayê pêşniyarkirin; dîsa kontrol bike",
+	"server.updates.this-version-can-t-be-installed": "ev guherto hê nikare ji sepanê bê sazkirin; paşê dîsa biceribîne",
 	"server.updates.the-older-version-cannot-read-the": "guhertoya kevntir nikare daneyên berî rojanekirinê bixwîne, loma tiştek nehat guhertin; li tomarê binêre",
 	"server.library.changed-the-match-from-to": "Lihevanîn ji {was} bo {t} hat guhertin",
 	"server.core.not-found-on-the-server-if": "Li ser serverê nehat dîtin: {path}. Heke rê li wir cuda be, di Mîheng > Serverên medyayê de cotek rê lê zêde bike.",
@@ -2975,7 +2979,7 @@
 	"server.sources.anime-music-and-games-from-chinese": "Anîme, muzîk û lîstik ji komên çînî û japonî.",
 	"server.sources.any-tracker-that-runs-unit3d-read": "Her trackera ku bi UNIT3D dixebite, bi tokena te ya API ya li wir tê xwendin.",
 	"server.sources.new-anime-episodes-with-english-subtitles": "Beşên nû yên anîmeyê bi binnivîsên îngilîzî, bi piranî di nav çend saetên piştî weşanê de.",
-	"server.sources.private-tracker-for-movies-shows-and": "Trackera taybet ji bo fîlm, rêzefîlm û muzîkê. Cookieya geroka te pêwîst e.",
+	"server.sources.private-tracker-for-movies-shows-and": "Trackera taybet ji bo fîlm, rêzefîlm û muzîkê.",
 	"server.sources.public-domain-and-freely-shared-films": "Fîlm, rêzefîlm û muzîka bê mafê kopîkirinê û ya ku serbest tê parvekirin, ji archive.org.",
 	"server.sources.searches-many-public-torrent-sites-at": "Di gelek malperên torrentan ên ji her kesî re vekirî de bi carekê digere û bi yek lîsteyê bersivê dide.",
 	"server.sources.small-good-quality-movie-encodes-searchable": "Fîlmên biçûk û bi kalîteya baş, bi nav an nasnameya IMDb lê tê gerîn.",
@@ -3073,5 +3077,8 @@
 	"server.health.the-proxy-s-type-host-or": "cure, host an porta proxyyê guheriye, loma şîfreya wê dîsa binivîse",
 	"server.migrate.left-behind-with-its-movie-which": "nehat anîn, ji ber ku fîlma wê jî nehat anîn: ew fîlm êdî li TMDB tune",
 	"server.migrate.left-behind": "nehat anîn: {why}",
-	"server.migrate.tmdb-has-no-movie-with-id": "li TMDB fîlmek bi nasnameya {old} tune"
+	"server.migrate.tmdb-has-no-movie-with-id": "li TMDB fîlmek bi nasnameya {old} tune",
+	"server.sources.couldn-t-get-the-newest-list": "lîsteya herî nû ya malperan nehat standin; malperên ku tu dibînî hê jî dixebitin",
+	"server.sources.holyarrs-can-t-read-this-site": "HolyArrs niha nikare vê malperê bixwîne. Ew ji lîsteya malperên amade hatiye rakirin, an jî guhertoyeke nûtir a HolyArrs jê re pêwîst e.",
+	"server.sources.offline-mode-is-on": "Moda bê înternet çalak e"
 }

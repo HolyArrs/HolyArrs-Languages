@@ -1469,6 +1469,7 @@
 	"server.health.only-the-owner-may-change-the": "تەنیا خاوەن دەتوانێت پرۆکسییەکە بگۆڕێت",
 	"server.updates.in-app-updates-are-not-available": "نوێکاری لە ناو ئەپەکەدا لەم وەشانەی ئەپەکەدا بەردەست نییە.",
 	"server.updates.imports": "{n} هاوردەکردن",
+	"server.updates.an-import": "هاوردەکردنێک",
 	"server.updates.a-download-is-already-running": "داگرتنێک پێشتر لە کاردایە",
 	"server.updates.holyarrs-updates-sets-the-update-mode": "HOLYARRS_UPDATES دۆخی نوێکاری دیاری دەکات، بۆیە لێرە ناگۆڕدرێت",
 	"server.updates.no-newer-version": "هیچ وەشانێکی نوێتر نییە",
@@ -2954,6 +2955,9 @@
 	"server.updates.an-update-is-being-installed-try": "نوێکارییەک دادەمەزرێنرێت؛ کە تەواو بوو دووبارە هەوڵ بدەرەوە",
 	"server.updates.only-the-owner-can-put-back": "تەنیا خاوەن دەتوانێت داتاکانی پێش نوێکارییەکە بگەڕێنێتەوە",
 	"server.updates.the-backup-from-before-the-update": "باکئەپی پێش نوێکارییەکە هێشتا ئامادە نییە؛ دوای چەند خولەکێک دووبارە هەوڵ بدەرەوە، یان سەیری لۆگەکە بکە",
+	"server.updates.your-release-feed-names-another-version": "فیدی وەشانەکانت وەشانێکی تر نیشان دەدات؛ دواتر دووبارە هەوڵ بدەرەوە",
+	"server.updates.this-version-is-no-longer-offered": "ئەم وەشانە چیتر پێشنیار ناکرێت؛ دووبارە بپشکنە",
+	"server.updates.this-version-can-t-be-installed": "هێشتا ناتوانرێت ئەم وەشانە لە ئەپەکەوە دابمەزرێنرێت؛ دواتر دووبارە هەوڵ بدەرەوە",
 	"server.updates.the-older-version-cannot-read-the": "وەشانە کۆنەکە ناتوانێت داتاکانی پێش نوێکارییەکە بخوێنێتەوە، بۆیە هیچ شتێک نەگۆڕدرا؛ سەیری لۆگەکە بکە",
 	"server.library.changed-the-match-from-to": "ناسینەوەکە لە {was} گۆڕدرا بۆ {t}",
 	"server.core.not-found-on-the-server-if": "لەسەر سێرڤەرەکە نەدۆزرایەوە: {path}. ئەگەر ڕێڕەوەکە لەوێ جیاوازە، لە ڕێکخستنەکان › سێرڤەرەکانی میدیا جووتەڕێڕەوێک زیاد بکە.",
@@ -2975,7 +2979,7 @@
 	"server.sources.anime-music-and-games-from-chinese": "ئەنیمێ، مۆسیقا و یاری لە گرووپە چینی و ژاپۆنییەکان.",
 	"server.sources.any-tracker-that-runs-unit3d-read": "هەر تراکەرێک کە بە UNIT3D کار دەکات، بە تۆکنی خۆت بۆ API لەوێ دەخوێنرێتەوە.",
 	"server.sources.new-anime-episodes-with-english-subtitles": "ئەڵقەی نوێی ئەنیمێ بە ژێرنووسی ئینگلیزی، زۆرجار لە ماوەی چەند کاتژمێرێک دوای پەخش.",
-	"server.sources.private-tracker-for-movies-shows-and": "تراکەرێکی تایبەت بۆ فیلم، زنجیرە و مۆسیقا. پێویستی بە کوکیی وێبگەڕەکەتە.",
+	"server.sources.private-tracker-for-movies-shows-and": "تراکەرێکی تایبەت بۆ فیلم، زنجیرە و مۆسیقا.",
 	"server.sources.public-domain-and-freely-shared-films": "فیلم، زنجیرە و مۆسیقای ئازاد لە مافی بڵاوکردنەوە و بەخۆڕایی هاوبەشکراو لە archive.org.",
 	"server.sources.searches-many-public-torrent-sites-at": "لە یەک کاتدا لە زۆر ماڵپەڕی گشتیی تۆرێنت دەگەڕێت و بە یەک لیست وەڵام دەداتەوە.",
 	"server.sources.small-good-quality-movie-encodes-searchable": "فیلم بە قەبارەی بچووک و کوالیتیی باش، گەڕان بە ناو یان ناسنامەی IMDb.",
@@ -3073,5 +3077,8 @@
 	"server.health.the-proxy-s-type-host-or": "جۆر، هۆست یان پۆرتی پرۆکسییەکە گۆڕاوە، بۆیە وشەی تێپەڕەکەی دووبارە بنووسە",
 	"server.migrate.left-behind-with-its-movie-which": "نەهێنرا، چونکە فیلمەکەشی نەهێنرا: TMDB چیتر ئەو فیلمەی نییە",
 	"server.migrate.left-behind": "نەهێنرا: {why}",
-	"server.migrate.tmdb-has-no-movie-with-id": "TMDB هیچ فیلمێکی بە ناسنامەی {old} نییە"
+	"server.migrate.tmdb-has-no-movie-with-id": "TMDB هیچ فیلمێکی بە ناسنامەی {old} نییە",
+	"server.sources.couldn-t-get-the-newest-list": "نوێترین لیستی ماڵپەڕەکان وەرنەگیرا؛ ئەو ماڵپەڕانەی دەیانبینیت هەر کار دەکەن",
+	"server.sources.holyarrs-can-t-read-this-site": "HolyArrs ئێستا ناتوانێت ئەم ماڵپەڕە بخوێنێتەوە. لە لیستی ماڵپەڕەکانی ناو HolyArrs لابراوە، یان پێویستی بە وەشانێکی نوێتری HolyArrs هەیە.",
+	"server.sources.offline-mode-is-on": "دۆخی ئۆفلاین چالاکە"
 }

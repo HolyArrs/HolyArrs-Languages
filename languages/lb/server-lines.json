@@ -1469,6 +1469,7 @@
 	"server.health.only-the-owner-may-change-the": "nëmmen de Proprietär däerf de Proxy änneren",
 	"server.updates.in-app-updates-are-not-available": "Updaten aus der App eraus sinn an dësem Build net disponibel.",
 	"server.updates.imports": "{n} Importer",
+	"server.updates.an-import": "en Import",
 	"server.updates.a-download-is-already-running": "et leeft schonn en Download",
 	"server.updates.holyarrs-updates-sets-the-update-mode": "HOLYARRS_UPDATES leet den Update-Modus fest, dofir kann en hei net geännert ginn",
 	"server.updates.no-newer-version": "keng méi nei Versioun",
@@ -2954,6 +2955,9 @@
 	"server.updates.an-update-is-being-installed-try": "et gëtt grad en Update installéiert; probéier et nach eng Kéier, wann e fäerdeg ass",
 	"server.updates.only-the-owner-can-put-back": "nëmmen de Proprietär kann d'Date vu virum Update zerécksetzen",
 	"server.updates.the-backup-from-before-the-update": "de Backup vu virum Update ass nach net prett; probéier et an e puer Minutten nach eng Kéier oder kuck an de Log",
+	"server.updates.your-release-feed-names-another-version": "däi Release-Feed nennt eng aner Versioun; probéier et méi spéit nach eng Kéier",
+	"server.updates.this-version-is-no-longer-offered": "dës Versioun gëtt net méi ugebueden; kuck nach eng Kéier no",
+	"server.updates.this-version-can-t-be-installed": "dës Versioun kann nach net aus der App installéiert ginn; probéier et méi spéit nach eng Kéier",
 	"server.updates.the-older-version-cannot-read-the": "déi méi al Versioun kann d'Date vu virum Update net liesen, dofir gouf näischt geännert; kuck an de Log",
 	"server.library.changed-the-match-from-to": "Zouuerdnung geännert: {was} → {t}",
 	"server.core.not-found-on-the-server-if": "Net um Server fonnt: {path}. Wann de Pad do anescht ass, setz ënner Astellungen > Medieserveren eng Pad-Zouuerdnung derbäi.",
@@ -2975,7 +2979,7 @@
 	"server.sources.anime-music-and-games-from-chinese": "Anime, Musek a Spiller vu chineeseschen a japanesche Gruppen.",
 	"server.sources.any-tracker-that-runs-unit3d-read": "All Tracker, deen op UNIT3D leeft, gelies mat dengem eegenen API-Token vun do.",
 	"server.sources.new-anime-episodes-with-english-subtitles": "Nei Anime-Episode mat engleschen Ënnertitelen, meeschtens e puer Stonnen no der Ausstralung.",
-	"server.sources.private-tracker-for-movies-shows-and": "Privaten Tracker fir Filmer, Serien a Musek. Brauch däi Browser-Cookie.",
+	"server.sources.private-tracker-for-movies-shows-and": "Privaten Tracker fir Filmer, Serien a Musek.",
 	"server.sources.public-domain-and-freely-shared-films": "Filmer, Serien a Musek vun archive.org, déi jidderee fräi benotzen a weiderginn däerf.",
 	"server.sources.searches-many-public-torrent-sites-at": "Sicht op villen ëffentlechen Torrent-Sitte mateneen an äntwert mat enger Lëscht.",
 	"server.sources.small-good-quality-movie-encodes-searchable": "Kleng Film-Encodes a gudder Qualitéit, no Numm oder IMDb-ID ze sichen.",
@@ -3073,5 +3077,8 @@
 	"server.health.the-proxy-s-type-host-or": "den Typ, den Host oder de Port vum Proxy huet sech geännert, gëff dofir säi Passwuert nach eng Kéier an",
 	"server.migrate.left-behind-with-its-movie-which": "net iwwerholl, genee wéi säi Film, deen TMDB net méi huet",
 	"server.migrate.left-behind": "net iwwerholl: {why}",
-	"server.migrate.tmdb-has-no-movie-with-id": "TMDB huet kee Film mat der ID {old}"
+	"server.migrate.tmdb-has-no-movie-with-id": "TMDB huet kee Film mat der ID {old}",
+	"server.sources.couldn-t-get-the-newest-list": "konnt déi neist Lëscht vun de Sitten net eroflueden; d'Sitten, déi s de gesäis, funktionéieren nach",
+	"server.sources.holyarrs-can-t-read-this-site": "HolyArrs kann dëse Site grad net liesen. E gouf aus der Lëscht vun den agebaute Sitten ewechgeholl, oder e brauch eng méi nei Versioun vun HolyArrs.",
+	"server.sources.offline-mode-is-on": "Den Offline-Modus ass un"
 }

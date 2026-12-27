@@ -1469,6 +1469,7 @@
 	"server.health.only-the-owner-may-change-the": "ສະເພາະເຈົ້າຂອງເທົ່ານັ້ນທີ່ປ່ຽນພຣັອກຊີໄດ້",
 	"server.updates.in-app-updates-are-not-available": "ລຸ້ນນີ້ອັບເດດຢູ່ໃນແອັບບໍ່ໄດ້.",
 	"server.updates.imports": "ການນຳເຂົ້າ {n} ລາຍການ",
+	"server.updates.an-import": "ການນຳເຂົ້າ",
 	"server.updates.a-download-is-already-running": "ມີການດາວໂຫຼດເຮັດວຽກຢູ່ແລ້ວ",
 	"server.updates.holyarrs-updates-sets-the-update-mode": "HOLYARRS_UPDATES ກຳນົດໂໝດການອັບເດດ, ດັ່ງນັ້ນປ່ຽນຢູ່ບ່ອນນີ້ບໍ່ໄດ້",
 	"server.updates.no-newer-version": "ບໍ່ມີເວີຊັນໃໝ່ກວ່ານີ້",
@@ -2954,6 +2955,9 @@
 	"server.updates.an-update-is-being-installed-try": "ກຳລັງຕິດຕັ້ງອັບເດດຢູ່; ລອງໃໝ່ເມື່ອສຳເລັດແລ້ວ",
 	"server.updates.only-the-owner-can-put-back": "ສະເພາະເຈົ້າຂອງເທົ່ານັ້ນທີ່ເອົາຂໍ້ມູນຈາກກ່ອນການອັບເດດກັບມາໄດ້",
 	"server.updates.the-backup-from-before-the-update": "ຂໍ້ມູນສຳຮອງຈາກກ່ອນການອັບເດດຍັງບໍ່ພ້ອມ; ລອງໃໝ່ໃນອີກສອງສາມນາທີ, ຫຼື ເບິ່ງບັນທຶກລະບົບ",
+	"server.updates.your-release-feed-names-another-version": "ຟີດເວີຊັນໃໝ່ຂອງທ່ານລະບຸເວີຊັນອື່ນ; ລອງໃໝ່ພາຍຫຼັງ",
+	"server.updates.this-version-is-no-longer-offered": "ເວີຊັນນີ້ບໍ່ມີໃຫ້ອັບເດດອີກຕໍ່ໄປ; ກວດອີກຄັ້ງ",
+	"server.updates.this-version-can-t-be-installed": "ຍັງຕິດຕັ້ງເວີຊັນນີ້ຈາກແອັບບໍ່ໄດ້; ລອງໃໝ່ພາຍຫຼັງ",
 	"server.updates.the-older-version-cannot-read-the": "ເວີຊັນເກົ່າອ່ານຂໍ້ມູນຈາກກ່ອນການອັບເດດບໍ່ໄດ້, ດັ່ງນັ້ນບໍ່ໄດ້ປ່ຽນຫຍັງ; ເບິ່ງບັນທຶກລະບົບ",
 	"server.library.changed-the-match-from-to": "ປ່ຽນການຈັບຄູ່ຈາກ {was} ເປັນ {t} ແລ້ວ",
 	"server.core.not-found-on-the-server-if": "ບໍ່ພົບໃນເຊີບເວີ: {path}. ຖ້າເສັ້ນທາງຢູ່ບ່ອນນັ້ນຕ່າງກັນ ໃຫ້ເພີ່ມຄູ່ເສັ້ນທາງໃນ ການຕັ້ງຄ່າ > ເຊີບເວີສື່.",
@@ -2975,7 +2979,7 @@
 	"server.sources.anime-music-and-games-from-chinese": "ອະນິເມະ, ເພງ ແລະ ເກມຈາກກຸ່ມຈີນ ແລະ ຍີ່ປຸ່ນ.",
 	"server.sources.any-tracker-that-runs-unit3d-read": "ແທຣັກເກີໃດກໍໄດ້ທີ່ໃຊ້ UNIT3D, ອ່ານດ້ວຍໂທເຄັນ API ຂອງທ່ານເອງຈາກບ່ອນນັ້ນ.",
 	"server.sources.new-anime-episodes-with-english-subtitles": "ອະນິເມະຕອນໃໝ່ພ້ອມຄຳບັນຍາຍພາສາອັງກິດ, ສ່ວນຫຼາຍມາພາຍໃນບໍ່ເທົ່າໃດຊົ່ວໂມງຫຼັງອອກອາກາດ.",
-	"server.sources.private-tracker-for-movies-shows-and": "ແທຣັກເກີສ່ວນຕົວສຳລັບຮູບເງົາ, ຊີຣີ ແລະ ເພງ. ຕ້ອງໃຊ້ຄຸກກີ້ຂອງໂປຣແກຣມທ່ອງເວັບຂອງທ່ານ.",
+	"server.sources.private-tracker-for-movies-shows-and": "ແທຣັກເກີສ່ວນຕົວສຳລັບຮູບເງົາ, ຊີຣີ ແລະ ເພງ.",
 	"server.sources.public-domain-and-freely-shared-films": "ຮູບເງົາ, ຊີຣີ ແລະ ເພງທີ່ເປັນສາທາລະນະ ຫຼື ແບ່ງປັນໄດ້ຢ່າງເສລີ ຈາກ archive.org.",
 	"server.sources.searches-many-public-torrent-sites-at": "ຊອກຫາໃນຫຼາຍເວັບໄຊທໍເຣນສາທາລະນະພ້ອມກັນ ແລະ ຕອບເປັນລາຍການດຽວ.",
 	"server.sources.small-good-quality-movie-encodes-searchable": "ໄຟລ໌ຮູບເງົາຂະໜາດນ້ອຍ ຄຸນນະພາບດີ, ຊອກຫາຕາມຊື່ ຫຼື IMDb id ໄດ້.",
@@ -3073,5 +3077,8 @@
 	"server.health.the-proxy-s-type-host-or": "ປະເພດ, ໂຮສ ຫຼື ພອດຂອງພຣັອກຊີປ່ຽນໄປ, ສະນັ້ນໃຫ້ໃສ່ລະຫັດຜ່ານພຣັອກຊີອີກຄັ້ງ",
 	"server.migrate.left-behind-with-its-movie-which": "ບໍ່ໄດ້ນຳມານຳ ເພາະຮູບເງົາຂອງອັນນີ້ກໍບໍ່ໄດ້ນຳມາ; TMDB ບໍ່ມີຮູບເງົານັ້ນອີກແລ້ວ",
 	"server.migrate.left-behind": "ບໍ່ໄດ້ນຳມານຳ: {why}",
-	"server.migrate.tmdb-has-no-movie-with-id": "TMDB ບໍ່ມີຮູບເງົາທີ່ໃຊ້ id {old}"
+	"server.migrate.tmdb-has-no-movie-with-id": "TMDB ບໍ່ມີຮູບເງົາທີ່ໃຊ້ id {old}",
+	"server.sources.couldn-t-get-the-newest-list": "ດຶງລາຍຊື່ເວັບໄຊຫຼ້າສຸດບໍ່ສຳເລັດ; ເວັບໄຊທີ່ທ່ານເຫັນຍັງໃຊ້ໄດ້ຕາມປົກກະຕິ",
+	"server.sources.holyarrs-can-t-read-this-site": "ຕອນນີ້ HolyArrs ອ່ານເວັບໄຊນີ້ບໍ່ໄດ້. ເວັບໄຊນີ້ຖືກເອົາອອກຈາກລາຍຊື່ເວັບໄຊທີ່ມີໃນຕົວແລ້ວ, ຫຼື ຕ້ອງໃຊ້ HolyArrs ເວີຊັນໃໝ່ກວ່າ.",
+	"server.sources.offline-mode-is-on": "ໂໝດອອບລາຍເປີດຢູ່"
 }

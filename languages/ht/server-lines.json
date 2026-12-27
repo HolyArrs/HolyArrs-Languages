@@ -1469,6 +1469,7 @@
 	"server.health.only-the-owner-may-change-the": "se pwopriyetè a sèlman ki ka chanje pwoksi a",
 	"server.updates.in-app-updates-are-not-available": "Mizajou nan aplikasyon an pa disponib nan vèsyon HolyArrs sa a.",
 	"server.updates.imports": "{n} enpòtasyon",
+	"server.updates.an-import": "yon enpòtasyon",
 	"server.updates.a-download-is-already-running": "gen yon telechajman an mach deja",
 	"server.updates.holyarrs-updates-sets-the-update-mode": "se HOLYARRS_UPDATES ki fikse mòd mizajou a, kidonk ou pa ka chanje li isit la",
 	"server.updates.no-newer-version": "pa gen vèsyon ki pi resan",
@@ -2954,6 +2955,9 @@
 	"server.updates.an-update-is-being-installed-try": "yon mizajou ap enstale; eseye ankò lè li fini",
 	"server.updates.only-the-owner-can-put-back": "se pwopriyetè a sèlman ki ka remete done ki te la anvan mizajou a",
 	"server.updates.the-backup-from-before-the-update": "sovgad ki te fèt anvan mizajou a poko pare; eseye ankò nan kèk minit, oswa gade jounal la",
+	"server.updates.your-release-feed-names-another-version": "fil vèsyon ou yo montre yon lòt vèsyon; eseye ankò pita",
+	"server.updates.this-version-is-no-longer-offered": "vèsyon sa a pa disponib ankò; verifye ankò",
+	"server.updates.this-version-can-t-be-installed": "ou poko ka enstale vèsyon sa a nan aplikasyon an; eseye ankò pita",
 	"server.updates.the-older-version-cannot-read-the": "ansyen vèsyon an pa ka li done ki te la anvan mizajou a, kidonk HolyArrs pa chanje anyen; gade jounal la",
 	"server.library.changed-the-match-from-to": "Fin chanje sa li asosye ak li: {was} vin {t}",
 	"server.core.not-found-on-the-server-if": "Pa jwenn sou sèvè a: {path}. Si chemen an pa menm sou li, ajoute yon pè chemen nan Paramèt > Sèvè medya.",
@@ -2975,7 +2979,7 @@
 	"server.sources.anime-music-and-games-from-chinese": "Anime, mizik ak jwèt gwoup chinwa ak japonè.",
 	"server.sources.any-tracker-that-runs-unit3d-read": "Nenpòt tracker ki sèvi ak UNIT3D; HolyArrs li li ak pwòp jeton API ou sou sit la.",
 	"server.sources.new-anime-episodes-with-english-subtitles": "Nouvo epizòd anime ak soutit angle, anjeneral kèk èdtan apre yo fin pase.",
-	"server.sources.private-tracker-for-movies-shows-and": "Tracker prive pou fim, seri ak mizik. Li bezwen cookie navigatè ou.",
+	"server.sources.private-tracker-for-movies-shows-and": "Tracker prive pou fim, seri ak mizik.",
 	"server.sources.public-domain-and-freely-shared-films": "Fim, seri ak mizik ki nan domèn piblik oswa ki pataje lib, sou archive.org.",
 	"server.sources.searches-many-public-torrent-sites-at": "Li chèche sou anpil sit torrent piblik alafwa epi li reponn ak yon sèl lis.",
 	"server.sources.small-good-quality-movie-encodes-searchable": "Ti fichye fim ak bon kalite; ou ka chèche yo selon non oswa ID IMDb.",
@@ -3073,5 +3077,8 @@
 	"server.health.the-proxy-s-type-host-or": "tip, non sèvè oswa pò pwoksi a chanje, kidonk antre modpas li ankò",
 	"server.migrate.left-behind-with-its-movie-which": "li rete nan ansyen aplikasyon an ansanm ak fim li a, ki pa sou TMDB ankò",
 	"server.migrate.left-behind": "li rete nan ansyen aplikasyon an: {why}",
-	"server.migrate.tmdb-has-no-movie-with-id": "TMDB pa gen fim ki gen ID {old}"
+	"server.migrate.tmdb-has-no-movie-with-id": "TMDB pa gen fim ki gen ID {old}",
+	"server.sources.couldn-t-get-the-newest-list": "pa t ka jwenn dènye lis sit yo; sit ou wè yo toujou mache",
+	"server.sources.holyarrs-can-t-read-this-site": "HolyArrs pa ka li sit sa a kounye a. Yo retire li nan lis sit entegre yo, oswa li bezwen yon vèsyon HolyArrs ki pi resan.",
+	"server.sources.offline-mode-is-on": "Mòd san entènèt aktif"
 }

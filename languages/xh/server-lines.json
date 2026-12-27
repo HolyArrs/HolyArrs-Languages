@@ -1469,6 +1469,7 @@
 	"server.health.only-the-owner-may-change-the": "ngumnini kuphela onokutshintsha iproksi",
 	"server.updates.in-app-updates-are-not-available": "Uhlaziyo olwenziwa ngaphakathi kwi-app alufumaneki kolu guqulelo lwe-HolyArrs.",
 	"server.updates.imports": "Ezingenisiweyo: {n}",
+	"server.updates.an-import": "ukungenisa",
 	"server.updates.a-download-is-already-running": "sele kukho into edawunlowudwayo",
 	"server.updates.holyarrs-updates-sets-the-update-mode": "HOLYARRS_UPDATES imisela imowudi yohlaziyo, ngoko ayinakutshintshwa apha",
 	"server.updates.no-newer-version": "akukho luguqulelo lutsha",
@@ -2954,6 +2955,9 @@
 	"server.updates.an-update-is-being-installed-try": "kusafakelwa uhlaziyo; zama kwakhona xa kugqityiwe",
 	"server.updates.only-the-owner-can-put-back": "ngumnini kuphela onokubuyisela idatha yangaphambi kohlaziyo",
 	"server.updates.the-backup-from-before-the-update": "i-backup yangaphambi kohlaziyo ayikalungi; zama kwakhona emva kwemizuzu embalwa, okanye ujonge ilogi",
+	"server.updates.your-release-feed-names-another-version": "i-feed yakho yeenguqulelo ikhankanya olunye uguqulelo; zama kwakhona kamva",
+	"server.updates.this-version-is-no-longer-offered": "olu guqulelo alusafumaneki; hlola uhlaziyo kwakhona",
+	"server.updates.this-version-can-t-be-installed": "olu guqulelo alukakwazi ukufakelwa kwi-app; zama kwakhona kamva",
 	"server.updates.the-older-version-cannot-read-the": "uguqulelo oludala alukwazi ukufunda idatha yangaphambi kohlaziyo, ngoko akukho nto itshintshiweyo; jonga ilogi",
 	"server.library.changed-the-match-from-to": "Ukungqanyaniswa kutshintshiwe ukusuka ku-{was} ukuya ku-{t}",
 	"server.core.not-found-on-the-server-if": "Ayifunyenwanga kwiseva: {path}. Ukuba indlela yahlukile apho, yongeza isibini seendlela apha: Iisethingi › Iiseva zemidiya.",
@@ -2975,7 +2979,7 @@
 	"server.sources.anime-music-and-games-from-chinese": "I-anime, umculo nemidlalo yamaqela aseTshayina naseJapan.",
 	"server.sources.any-tracker-that-runs-unit3d-read": "Nayiphi na i-tracker eqhuba i-UNIT3D, efundwa ngethokheni yakho ye-API apho.",
 	"server.sources.new-anime-episodes-with-english-subtitles": "Iziqendu ezitsha ze-anime ezinemibhalo engezantsi yesiNgesi, zidla ngokufika kwiiyure ezimbalwa emva kokusasazwa.",
-	"server.sources.private-tracker-for-movies-shows-and": "I-tracker yabucala yeemuvi, iinkqubo nomculo. Ifuna i-cookie yebhrawuza yakho.",
+	"server.sources.private-tracker-for-movies-shows-and": "I-tracker yabucala yeemuvi, iinkqubo nomculo.",
 	"server.sources.public-domain-and-freely-shared-films": "Iimuvi, iinkqubo nomculo zikawonkewonke okanye ekwabelwana ngazo ngokukhululekileyo ezivela ku-archive.org.",
 	"server.sources.searches-many-public-torrent-sites-at": "Ikhangela kwiisayithi ezininzi zee-torrent zikawonkewonke ngaxeshanye ize iphendule ngoluhlu olunye.",
 	"server.sources.small-good-quality-movie-encodes-searchable": "Iimuvi ezincinci ezinomgangatho olungileyo, ezikhangelwa ngegama okanye nge-ID ye-IMDb.",
@@ -3073,5 +3077,8 @@
 	"server.health.the-proxy-s-type-host-or": "uhlobo, i-host okanye iphothi yeproksi itshintshile, ngoko faka iphaswedi yayo kwakhona",
 	"server.migrate.left-behind-with-its-movie-which": "ayifikanga, njengemuvi yayo engasekhoyo kwi-TMDB",
 	"server.migrate.left-behind": "ayifikanga: {why}",
-	"server.migrate.tmdb-has-no-movie-with-id": "i-TMDB ayinamuvi ene-ID engu-{old}"
+	"server.migrate.tmdb-has-no-movie-with-id": "i-TMDB ayinamuvi ene-ID engu-{old}",
+	"server.sources.couldn-t-get-the-newest-list": "akukwazekanga ukufumana olona luhlu lutsha lweesayithi; iisayithi ozibonayo zisasebenza",
+	"server.sources.holyarrs-can-t-read-this-site": "I-HolyArrs ayikwazi ukufunda le sayithi ngoku. Isusiwe kuluhlu lweesayithi ezakhelwe ngaphakathi, okanye ifuna i-HolyArrs entsha kunale.",
+	"server.sources.offline-mode-is-on": "Imowudi yangaphandle kwe-intanethi ivuliwe"
 }

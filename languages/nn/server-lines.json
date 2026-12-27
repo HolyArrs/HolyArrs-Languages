@@ -1469,6 +1469,7 @@
 	"server.health.only-the-owner-may-change-the": "berre eigaren kan endre proxyen",
 	"server.updates.in-app-updates-are-not-available": "Denne versjonen kan ikkje oppdaterast i appen.",
 	"server.updates.imports": "{n} importar",
+	"server.updates.an-import": "ein import",
 	"server.updates.a-download-is-already-running": "ei nedlasting køyrer allereie",
 	"server.updates.holyarrs-updates-sets-the-update-mode": "HOLYARRS_UPDATES bestemmer oppdateringsmodusen, så han kan ikkje endrast her",
 	"server.updates.no-newer-version": "ingen nyare versjon",
@@ -2954,6 +2955,9 @@
 	"server.updates.an-update-is-being-installed-try": "ei oppdatering blir installert no. Prøv igjen når ho er ferdig",
 	"server.updates.only-the-owner-can-put-back": "berre eigaren kan leggje tilbake dataa frå før oppdateringa",
 	"server.updates.the-backup-from-before-the-update": "sikkerheitskopien frå før oppdateringa er ikkje klar enno. Prøv igjen om nokre minutt, eller sjå i loggen",
+	"server.updates.your-release-feed-names-another-version": "utgivingsfeeden din oppgir ein annan versjon. Prøv igjen seinare",
+	"server.updates.this-version-is-no-longer-offered": "denne versjonen er ikkje tilgjengeleg lenger. Sjekk igjen",
+	"server.updates.this-version-can-t-be-installed": "denne versjonen kan ikkje installerast frå appen enno. Prøv igjen seinare",
 	"server.updates.the-older-version-cannot-read-the": "den eldre versjonen kan ikkje lese dataa frå før oppdateringa, så ingenting blei endra. Sjå i loggen",
 	"server.library.changed-the-match-from-to": "Endra tilknytinga frå {was} til {t}",
 	"server.core.not-found-on-the-server-if": "Ikkje funne på tenaren: {path}. Viss stien er annleis der, legg du til eit stipar i Innstillingar › Medietenarar.",
@@ -2975,7 +2979,7 @@
 	"server.sources.anime-music-and-games-from-chinese": "Anime, musikk og spel frå kinesiske og japanske grupper.",
 	"server.sources.any-tracker-that-runs-unit3d-read": "Alle trackerar som køyrer UNIT3D, lesne med ditt eige API-token derifrå.",
 	"server.sources.new-anime-episodes-with-english-subtitles": "Nye animeepisodar med engelsk undertekst, som regel nokre timar etter sending.",
-	"server.sources.private-tracker-for-movies-shows-and": "Privat tracker for filmar, seriar og musikk. Treng informasjonskapselen frå nettlesaren din.",
+	"server.sources.private-tracker-for-movies-shows-and": "Privat tracker for filmar, seriar og musikk.",
 	"server.sources.public-domain-and-freely-shared-films": "Filmar, seriar og musikk som er fritt delte eller ikkje har opphavsrett, frå archive.org.",
 	"server.sources.searches-many-public-torrent-sites-at": "Søkjer på mange offentlege torrentsider på éin gong og svarer med éi liste.",
 	"server.sources.small-good-quality-movie-encodes-searchable": "Små filmkodingar med god kvalitet. Søk på namn eller IMDb-ID.",
@@ -3073,5 +3077,8 @@
 	"server.health.the-proxy-s-type-host-or": "typen, verten eller porten til proxyen er endra, så skriv inn passordet på nytt",
 	"server.migrate.left-behind-with-its-movie-which": "blei ikkje med over, og heller ikkje filmen, som TMDB ikkje har lenger",
 	"server.migrate.left-behind": "blei ikkje med over: {why}",
-	"server.migrate.tmdb-has-no-movie-with-id": "TMDB har ingen film med ID {old}"
+	"server.migrate.tmdb-has-no-movie-with-id": "TMDB har ingen film med ID {old}",
+	"server.sources.couldn-t-get-the-newest-list": "kunne ikkje hente den nyaste lista over sider. Sidene du ser, verkar framleis",
+	"server.sources.holyarrs-can-t-read-this-site": "HolyArrs kan ikkje lese denne sida akkurat no. Anten er ho fjerna frå lista over innebygde sider, eller så treng ho ein nyare versjon av HolyArrs.",
+	"server.sources.offline-mode-is-on": "Fråkopla modus er på"
 }

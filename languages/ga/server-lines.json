@@ -1469,6 +1469,7 @@
 	"server.health.only-the-owner-may-change-the": "is é an t-úinéir amháin atá in ann an seachfhreastalaí a athrú",
 	"server.updates.in-app-updates-are-not-available": "Níl nuashonruithe laistigh den aip ar fáil sa leagan seo.",
 	"server.updates.imports": "iompórtálacha: {n}",
+	"server.updates.an-import": "iompórtáil",
 	"server.updates.a-download-is-already-running": "tá íoslódáil ar siúl cheana",
 	"server.updates.holyarrs-updates-sets-the-update-mode": "socraíonn HOLYARRS_UPDATES an mód nuashonraithe, mar sin ní féidir é a athrú anseo",
 	"server.updates.no-newer-version": "níl aon leagan níos nuaí ann",
@@ -2954,6 +2955,9 @@
 	"server.updates.an-update-is-being-installed-try": "tá nuashonrú á shuiteáil; triail arís nuair a bheidh sé déanta",
 	"server.updates.only-the-owner-can-put-back": "is é an t-úinéir amháin atá in ann na sonraí ón am roimh an nuashonrú a chur ar ais",
 	"server.updates.the-backup-from-before-the-update": "níl an cúltaca ón am roimh an nuashonrú réidh fós; triail arís i gceann cúpla nóiméad, nó féach an loga",
+	"server.updates.your-release-feed-names-another-version": "tá leagan eile luaite i d'fhotha nuashonruithe; triail arís ar ball",
+	"server.updates.this-version-is-no-longer-offered": "ní thairgtear an leagan seo a thuilleadh; seiceáil arís",
+	"server.updates.this-version-can-t-be-installed": "ní féidir an leagan seo a shuiteáil ón aip fós; triail arís ar ball",
 	"server.updates.the-older-version-cannot-read-the": "ní féidir leis an leagan níos sine na sonraí ón am roimh an nuashonrú a léamh, mar sin níor athraíodh aon rud; féach an loga",
 	"server.library.changed-the-match-from-to": "Athraíodh an mheaitseáil ó {was} go {t}",
 	"server.core.not-found-on-the-server-if": "Níor aimsíodh ar an bhfreastalaí é: {path}. Má tá cosán eile aige ansin, cuir péire cosán leis i Socruithe > Freastalaithe meán.",
@@ -2975,7 +2979,7 @@
 	"server.sources.anime-music-and-games-from-chinese": "Anime, ceol agus cluichí ó ghrúpaí Síneacha agus Seapánacha.",
 	"server.sources.any-tracker-that-runs-unit3d-read": "Aon rianaire a ritheann UNIT3D, léite le do cheadchomhartha API féin ansin.",
 	"server.sources.new-anime-episodes-with-english-subtitles": "Eipeasóidí nua anime le fotheidil Bhéarla, laistigh de chúpla uair an chloig tar éis a gcraolta de ghnáth.",
-	"server.sources.private-tracker-for-movies-shows-and": "Rianaire príobháideach do scannáin, cláir agus ceol. Tá fianán do bhrabhsálaí de dhíth air.",
+	"server.sources.private-tracker-for-movies-shows-and": "Rianaire príobháideach do scannáin, cláir agus ceol.",
 	"server.sources.public-domain-and-freely-shared-films": "Scannáin, cláir agus ceol san fhearann poiblí nó roinnte go saor ó archive.org.",
 	"server.sources.searches-many-public-torrent-sites-at": "Cuardaíonn sé go leor suíomhanna torrent poiblí in éineacht agus freagraíonn sé le liosta amháin.",
 	"server.sources.small-good-quality-movie-encodes-searchable": "Ionchóduithe beaga ardcháilíochta de scannáin, inchuardaithe de réir ainm nó ID IMDb.",
@@ -3073,5 +3077,8 @@
 	"server.health.the-proxy-s-type-host-or": "athraíodh cineál, óstach nó port an tseachfhreastalaí, mar sin cuir isteach a phasfhocal arís",
 	"server.migrate.left-behind-with-its-movie-which": "fágadh sa tseanaip é in éineacht lena scannán, nach bhfuil ag TMDB a thuilleadh",
 	"server.migrate.left-behind": "fágadh sa tseanaip é: {why}",
-	"server.migrate.tmdb-has-no-movie-with-id": "níl aon scannán leis an ID {old} ag TMDB"
+	"server.migrate.tmdb-has-no-movie-with-id": "níl aon scannán leis an ID {old} ag TMDB",
+	"server.sources.couldn-t-get-the-newest-list": "níorbh fhéidir an liosta is nuaí de shuíomhanna a fháil; leanann na suíomhanna a fheiceann tú de bheith ag obair",
+	"server.sources.holyarrs-can-t-read-this-site": "Ní féidir le HolyArrs an suíomh seo a léamh faoi láthair. Baineadh de liosta na suíomhanna ionsuite é, nó tá HolyArrs níos nuaí de dhíth air.",
+	"server.sources.offline-mode-is-on": "Tá an mód as líne ar siúl"
 }

@@ -1469,6 +1469,7 @@
 	"server.health.only-the-owner-may-change-the": "nur la posedanto rajtas ŝanĝi la prokurilon",
 	"server.updates.in-app-updates-are-not-available": "Ĝisdatigoj ene de la aplikaĵo ne haveblas en ĉi tiu programversio.",
 	"server.updates.imports": "{n} importoj",
+	"server.updates.an-import": "importo",
 	"server.updates.a-download-is-already-running": "elŝuto jam ruliĝas",
 	"server.updates.holyarrs-updates-sets-the-update-mode": "HOLYARRS_UPDATES difinas la reĝimon de ĝisdatigo, do ĝi ne estas ŝanĝebla ĉi tie",
 	"server.updates.no-newer-version": "neniu pli nova versio",
@@ -2954,6 +2955,9 @@
 	"server.updates.an-update-is-being-installed-try": "ĝisdatigo estas nun instalata; reprovu, kiam tio finiĝos",
 	"server.updates.only-the-owner-can-put-back": "nur la posedanto povas remeti la datumojn de antaŭ la ĝisdatigo",
 	"server.updates.the-backup-from-before-the-update": "la savkopio de antaŭ la ĝisdatigo ankoraŭ ne estas preta; reprovu post kelkaj minutoj, aŭ vidu la protokolon",
+	"server.updates.your-release-feed-names-another-version": "via fluo de versioj indikas alian version; reprovu poste",
+	"server.updates.this-version-is-no-longer-offered": "ĉi tiu versio ne plu estas proponata; kontrolu denove",
+	"server.updates.this-version-can-t-be-installed": "ankoraŭ ne eblas instali ĉi tiun version el la aplikaĵo; reprovu poste",
 	"server.updates.the-older-version-cannot-read-the": "la pli malnova versio ne povas legi la datumojn de antaŭ la ĝisdatigo, do nenio estis ŝanĝita; vidu la protokolon",
 	"server.library.changed-the-match-from-to": "Atribuo ŝanĝita de {was} al {t}",
 	"server.core.not-found-on-the-server-if": "Ne trovita en la servilo: {path}. Se la vojo estas tie alia, aldonu paron da vojoj en Agordoj > Aŭdvidaj serviloj.",
@@ -2975,7 +2979,7 @@
 	"server.sources.anime-music-and-games-from-chinese": "Animeo, muziko kaj ludoj de ĉinaj kaj japanaj grupoj.",
 	"server.sources.any-tracker-that-runs-unit3d-read": "Iu ajn spurilo, kiu uzas UNIT3D, legata per via propra API-ĵetono tie.",
 	"server.sources.new-anime-episodes-with-english-subtitles": "Novaj animeaj epizodoj kun anglaj subtekstoj, kutime kelkajn horojn post la elsendo.",
-	"server.sources.private-tracker-for-movies-shows-and": "Privata spurilo por filmoj, serioj kaj muziko. Bezonas la kuketon de via retumilo.",
+	"server.sources.private-tracker-for-movies-shows-and": "Privata spurilo por filmoj, serioj kaj muziko.",
 	"server.sources.public-domain-and-freely-shared-films": "Publikhavaj kaj libere kunhavigataj filmoj, serioj kaj muziko el archive.org.",
 	"server.sources.searches-many-public-torrent-sites-at": "Serĉas samtempe en multaj publikaj torentejoj kaj respondas per unu listo.",
 	"server.sources.small-good-quality-movie-encodes-searchable": "Malgrandaj, bonkvalitaj filmdosieroj, serĉeblaj laŭ nomo aŭ IMDb-identigilo.",
@@ -3073,5 +3077,8 @@
 	"server.health.the-proxy-s-type-host-or": "la tipo, gastiganto aŭ pordo de la prokurilo ŝanĝiĝis, do tajpu ĝian pasvorton denove",
 	"server.migrate.left-behind-with-its-movie-which": "ne transprenita, same kiel ĝia filmo, kiu ne plu estas en TMDB",
 	"server.migrate.left-behind": "ne transprenita: {why}",
-	"server.migrate.tmdb-has-no-movie-with-id": "TMDB havas neniun filmon kun la identigilo {old}"
+	"server.migrate.tmdb-has-no-movie-with-id": "TMDB havas neniun filmon kun la identigilo {old}",
+	"server.sources.couldn-t-get-the-newest-list": "ne eblis elŝuti la plej novan liston de retejoj; la retejoj, kiujn vi vidas, plu funkcias",
+	"server.sources.holyarrs-can-t-read-this-site": "HolyArrs nun ne povas legi ĉi tiun retejon. Aŭ ĝi estis forigita el la listo de enkonstruitaj retejoj, aŭ ĝi bezonas pli novan HolyArrs.",
+	"server.sources.offline-mode-is-on": "La senkonekta reĝimo estas ŝaltita"
 }

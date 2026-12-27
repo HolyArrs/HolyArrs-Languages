@@ -1469,6 +1469,7 @@
 	"server.health.only-the-owner-may-change-the": "پراڪسي رڳو مالڪ بدلائي سگھي ٿو",
 	"server.updates.in-app-updates-are-not-available": "هن بلڊ ۾ ايپ اندر اپڊيٽ موجود ناهي.",
 	"server.updates.imports": "{n} امپورٽون",
+	"server.updates.an-import": "هڪ امپورٽ",
 	"server.updates.a-download-is-already-running": "هڪ ڊائون لوڊ اڳي ئي هلي رهيو آهي",
 	"server.updates.holyarrs-updates-sets-the-update-mode": "اپڊيٽ جو طريقو HOLYARRS_UPDATES مقرر ڪري ٿو، تنهنڪري هتي نٿو بدلائي سگھجي",
 	"server.updates.no-newer-version": "ڪوبه نئون ورزن ناهي",
@@ -2954,6 +2955,9 @@
 	"server.updates.an-update-is-being-installed-try": "هڪ اپڊيٽ انسٽال ٿي رهي آهي؛ مڪمل ٿئي ته ٻيهر ڪوشش ڪريو",
 	"server.updates.only-the-owner-can-put-back": "اپڊيٽ کان اڳ وارو ڊيٽا رڳو مالڪ واپس آڻي سگھي ٿو",
 	"server.updates.the-backup-from-before-the-update": "اپڊيٽ کان اڳ وارو بيڪ اپ اڃا تيار ناهي؛ ڪجھ منٽن ۾ ٻيهر ڪوشش ڪريو، يا لاگ ڏسو",
+	"server.updates.your-release-feed-names-another-version": "توهان جي رليز فيڊ ۾ ڪنهن ٻئي ورزن جو نالو آهي؛ پوءِ ٻيهر ڪوشش ڪريو",
+	"server.updates.this-version-is-no-longer-offered": "هي ورزن هاڻي پيش نٿو ڪيو وڃي؛ ٻيهر جانچيو",
+	"server.updates.this-version-can-t-be-installed": "هي ورزن اڃا ايپ مان انسٽال نٿو ٿي سگھي؛ پوءِ ٻيهر ڪوشش ڪريو",
 	"server.updates.the-older-version-cannot-read-the": "پراڻو ورزن اپڊيٽ کان اڳ وارو ڊيٽا نٿو پڙهي سگھي، تنهنڪري ڪجھ به نه بدلايو ويو؛ لاگ ڏسو",
 	"server.library.changed-the-match-from-to": "ميل {was} مان بدلائي {t} ڪيو ويو",
 	"server.core.not-found-on-the-server-if": "سرور تي نه مليو: {path}. جيڪڏهن اتي پاٿ ٻيو آهي ته سيٽنگون > ميڊيا سرور ۾ پاٿن جو جوڙو شامل ڪريو.",
@@ -2975,7 +2979,7 @@
 	"server.sources.anime-music-and-games-from-chinese": "چيني ۽ جاپاني گروپن جي اينيمي، موسيقي ۽ گيمون.",
 	"server.sources.any-tracker-that-runs-unit3d-read": "ڪوبه UNIT3D تي هلندڙ ٽريڪر، جيڪو اتي جي توهان جي پنهنجي API ٽوڪن سان پڙهيو وڃي ٿو.",
 	"server.sources.new-anime-episodes-with-english-subtitles": "انگريزي سب ٽائيٽلن سان اينيمي جون نيون قسطون، عام طور نشر ٿيڻ جي ڪجھ ڪلاڪن اندر.",
-	"server.sources.private-tracker-for-movies-shows-and": "فلمن، شو ۽ موسيقيءَ لاءِ نجي ٽريڪر. توهان جي برائوزر ڪوڪي گھرجي.",
+	"server.sources.private-tracker-for-movies-shows-and": "فلمن، شو ۽ موسيقيءَ لاءِ نجي ٽريڪر.",
 	"server.sources.public-domain-and-freely-shared-films": "archive.org تان ڪاپي رائيٽ کان آزاد ۽ کليل نموني شيئر ٿيل فلمون، شو ۽ موسيقي.",
 	"server.sources.searches-many-public-torrent-sites-at": "هڪ ئي وقت ڪيترين ئي عوامي ٽورنٽ سائيٽن ۾ ڳولي ٿو ۽ هڪ ئي فهرست ڏئي ٿو.",
 	"server.sources.small-good-quality-movie-encodes-searchable": "فلمن جون ننڍيون، سٺي معيار واريون فائيلون، جيڪي نالي يا IMDb ID سان ڳولي سگھجن ٿيون.",
@@ -3073,5 +3077,8 @@
 	"server.health.the-proxy-s-type-host-or": "پراڪسيءَ جو قسم، هوسٽ يا پورٽ بدلجي ويو آهي، تنهنڪري ان جو پاسورڊ ٻيهر لکو",
 	"server.migrate.left-behind-with-its-movie-which": "پنهنجي فلم سان گڏ پراڻي ايپ ۾ ئي رهجي ويو، ڇاڪاڻ ته اها فلم هاڻي TMDB تي ناهي",
 	"server.migrate.left-behind": "پراڻي ايپ ۾ ئي رهجي ويو: {why}",
-	"server.migrate.tmdb-has-no-movie-with-id": "TMDB تي ID {old} سان ڪابه فلم ناهي"
+	"server.migrate.tmdb-has-no-movie-with-id": "TMDB تي ID {old} سان ڪابه فلم ناهي",
+	"server.sources.couldn-t-get-the-newest-list": "سائيٽن جي تازي ۾ تازي فهرست نه ملي سگھي؛ جيڪي سائيٽون توهان کي نظر اچن ٿيون، سي اڃا به ڪم ڪن ٿيون",
+	"server.sources.holyarrs-can-t-read-this-site": "HolyArrs هينئر هيءَ سائيٽ پڙهي نٿو سگھي. ان کي اڳي ئي شامل سائيٽن جي فهرست مان هٽايو ويو آهي، يا ان لاءِ HolyArrs جو وڌيڪ نئون ورزن گھرجي.",
+	"server.sources.offline-mode-is-on": "آف لائين موڊ آن آهي"
 }

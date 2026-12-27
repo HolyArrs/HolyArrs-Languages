@@ -1469,6 +1469,7 @@
 	"server.health.only-the-owner-may-change-the": "танзими проксиро танҳо соҳиб иваз карда метавонад",
 	"server.updates.in-app-updates-are-not-available": "Дар ин версия навсозӣ аз дохили барнома дастрас нест.",
 	"server.updates.imports": "{n} воридкунӣ",
+	"server.updates.an-import": "воридкунӣ",
 	"server.updates.a-download-is-already-running": "боргирӣ аллакай иҷро мешавад",
 	"server.updates.holyarrs-updates-sets-the-update-mode": "реҷаи навсозиро HOLYARRS_UPDATES муқаррар мекунад, бинобар ин онро дар ин ҷо иваз кардан мумкин нест",
 	"server.updates.no-newer-version": "версияи навтар нест",
@@ -2954,6 +2955,9 @@
 	"server.updates.an-update-is-being-installed-try": "навсозӣ насб мешавад; пас аз анҷоми он аз нав кӯшиш кунед",
 	"server.updates.only-the-owner-can-put-back": "маълумоти пеш аз навсозиро танҳо соҳиб баргардонида метавонад",
 	"server.updates.the-backup-from-before-the-update": "нусхаи эҳтиётии пеш аз навсозӣ ҳанӯз тайёр нест; пас аз чанд дақиқа аз нав кӯшиш кунед ё сабтро бинед",
+	"server.updates.your-release-feed-names-another-version": "дар лентаи версияҳои шумо версияи дигар нишон дода шудааст; баъдтар аз нав кӯшиш кунед",
+	"server.updates.this-version-is-no-longer-offered": "ин версия дигар пешниҳод намешавад; аз нав санҷед",
+	"server.updates.this-version-can-t-be-installed": "ин версияро ҳоло аз барнома насб кардан мумкин нест; баъдтар аз нав кӯшиш кунед",
 	"server.updates.the-older-version-cannot-read-the": "версияи кӯҳна маълумоти пеш аз навсозиро хонда наметавонад, бинобар ин ҳеҷ чиз тағйир наёфт; сабтро бинед",
 	"server.library.changed-the-match-from-to": "Мутобиқат аз {was} ба {t} иваз шуд",
 	"server.core.not-found-on-the-server-if": "Дар сервер ёфт нашуд: {path}. Агар масир дар он ҷо дигар бошад, дар Танзимот > Медиасерверҳо ҷуфти масирҳоро илова кунед.",
@@ -2975,7 +2979,7 @@
 	"server.sources.anime-music-and-games-from-chinese": "Аниме, мусиқӣ ва бозиҳо аз гурӯҳҳои чинӣ ва ҷопонӣ.",
 	"server.sources.any-tracker-that-runs-unit3d-read": "Трекери дилхоҳе, ки бо UNIT3D кор мекунад; бо токени шумо барои API дар он ҷо хонда мешавад.",
 	"server.sources.new-anime-episodes-with-english-subtitles": "Қисмҳои нави аниме бо субтитрҳои англисӣ, одатан чанд соат пас аз намоиш.",
-	"server.sources.private-tracker-for-movies-shows-and": "Трекери хусусӣ барои филмҳо, сериалҳо ва мусиқӣ. Ба он cookie аз браузери шумо лозим аст.",
+	"server.sources.private-tracker-for-movies-shows-and": "Трекери хусусӣ барои филмҳо, сериалҳо ва мусиқӣ.",
 	"server.sources.public-domain-and-freely-shared-films": "Филмҳо, сериалҳо ва мусиқии озод ва ройгон дастрас аз archive.org.",
 	"server.sources.searches-many-public-torrent-sites-at": "Дар бисёр сомонаҳои оммавии торрентӣ якбора меҷӯяд ва як рӯйхат медиҳад.",
 	"server.sources.small-good-quality-movie-encodes-searchable": "Филмҳои ҳаҷман хурд ва хушсифат, ки аз рӯи ном ё шиносаи IMDb ҷуста мешаванд.",
@@ -3073,5 +3077,8 @@
 	"server.health.the-proxy-s-type-host-or": "навъ, хост ё порти прокси тағйир ёфт, бинобар ин ниҳонвожаи онро аз нав нависед",
 	"server.migrate.left-behind-with-its-movie-which": "оварда нашуд, зеро филми он низ оварда нашуд: TMDB дигар ин филмро надорад",
 	"server.migrate.left-behind": "оварда нашуд: {why}",
-	"server.migrate.tmdb-has-no-movie-with-id": "TMDB филме бо шиносаи {old} надорад"
+	"server.migrate.tmdb-has-no-movie-with-id": "TMDB филме бо шиносаи {old} надорад",
+	"server.sources.couldn-t-get-the-newest-list": "рӯйхати навтарини сомонаҳо гирифта нашуд; сомонаҳое, ки мебинед, мисли пештара кор мекунанд",
+	"server.sources.holyarrs-can-t-read-this-site": "HolyArrs ҳоло ин сомонаро хонда наметавонад. Он аз рӯйхати сомонаҳои дарунсохт хориҷ карда шудааст ё ба он версияи навтари HolyArrs лозим аст.",
+	"server.sources.offline-mode-is-on": "Реҷаи офлайн фаъол аст"
 }

@@ -1469,6 +1469,7 @@
 	"server.health.only-the-owner-may-change-the": "chan fhaod ach an sealbhadair am progsaidh atharrachadh",
 	"server.updates.in-app-updates-are-not-available": "Chan eil ùrachadh san aplacaid ri fhaighinn san tionndadh seo.",
 	"server.updates.imports": "ion-phortaidhean: {n}",
+	"server.updates.an-import": "ion-phortadh",
 	"server.updates.a-download-is-already-running": "tha luchdadh a-nuas a’ ruith mu thràth",
 	"server.updates.holyarrs-updates-sets-the-update-mode": "’s e HOLYARRS_UPDATES a shuidhicheas am modh ùrachaidh, mar sin cha ghabh atharrachadh an seo",
 	"server.updates.no-newer-version": "chan eil tionndadh nas ùire ann",
@@ -2954,6 +2955,9 @@
 	"server.updates.an-update-is-being-installed-try": "tha ùrachadh ga stàladh; feuch ris a-rithist nuair a bhios e deiseil",
 	"server.updates.only-the-owner-can-put-back": "chan urrainn ach dhan t-sealbhadair an dàta on àm ron ùrachadh a chur air ais",
 	"server.updates.the-backup-from-before-the-update": "chan eil an lethbhreac-glèidhidh on àm ron ùrachadh deiseil fhathast; feuch ris a-rithist an ceann beagan mhionaidean, no thoir sùil air an loga",
+	"server.updates.your-release-feed-names-another-version": "tha tionndadh eile ga ainmeachadh ann an inbhir nan ùrachaidhean agad; feuch ris a-rithist an ceann greis",
+	"server.updates.this-version-is-no-longer-offered": "chan eil an tionndadh seo ga thairgsinn tuilleadh; thoir sùil a-rithist",
+	"server.updates.this-version-can-t-be-installed": "cha ghabh an tionndadh seo a stàladh on aplacaid fhathast; feuch ris a-rithist an ceann greis",
 	"server.updates.the-older-version-cannot-read-the": "chan urrainn dhan tionndadh nas sine an dàta on àm ron ùrachadh a leughadh, mar sin cha deach dad atharrachadh; thoir sùil air an loga",
 	"server.library.changed-the-match-from-to": "Chaidh am maidseadh atharrachadh o {was} gu {t}",
 	"server.core.not-found-on-the-server-if": "Cha deach a lorg air an fhrithealaiche: {path}. Ma tha an t-slighe eadar-dhealaichte an sin, cuir paidhir shlighean ris ann an Roghainnean > Frithealaichean mheadhanan.",
@@ -2975,7 +2979,7 @@
 	"server.sources.anime-music-and-games-from-chinese": "Anime, ceòl is geamannan o bhuidhnean Sìneach is Seapanach.",
 	"server.sources.any-tracker-that-runs-unit3d-read": "Tracar sam bith a tha a’ ruith UNIT3D, air a leughadh leis an tòcan API agad fhèin an sin.",
 	"server.sources.new-anime-episodes-with-english-subtitles": "Eapasodan anime ùra le fo-thiotalan Beurla, mar as trice taobh a-staigh uairean an dèidh craolaidh.",
-	"server.sources.private-tracker-for-movies-shows-and": "Tracar prìobhaideach airson fhilmichean, phrògraman is ciùil. Feumaidh e a’ bhriosgaid on bhrabhsair agad.",
+	"server.sources.private-tracker-for-movies-shows-and": "Tracar prìobhaideach airson fhilmichean, phrògraman is ciùil.",
 	"server.sources.public-domain-and-freely-shared-films": "Filmichean, prògraman is ceòl san raon phoblach no air an co-roinn gu saor o archive.org.",
 	"server.sources.searches-many-public-torrent-sites-at": "Lorgaidh e air iomadh làrach torrent phoblach aig an aon àm is freagraidh e le aon liosta.",
 	"server.sources.small-good-quality-movie-encodes-searchable": "Filmichean beaga aig càileachd mhath, a ghabhas lorg a rèir ainm no ID IMDb.",
@@ -3073,5 +3077,8 @@
 	"server.health.the-proxy-s-type-host-or": "dh’atharraich seòrsa, òstair no port a’ phrogsaidh, is mar sin cuir a-steach am facal-faire aige a-rithist",
 	"server.migrate.left-behind-with-its-movie-which": "dh’fhuirich e san t-seann aplacaid còmhla ris an fhilm aige, nach eil aig TMDB tuilleadh",
 	"server.migrate.left-behind": "dh’fhuirich e san t-seann aplacaid: {why}",
-	"server.migrate.tmdb-has-no-movie-with-id": "chan eil film leis an ID {old} aig TMDB"
+	"server.migrate.tmdb-has-no-movie-with-id": "chan eil film leis an ID {old} aig TMDB",
+	"server.sources.couldn-t-get-the-newest-list": "cha deach an liosta as ùire de làraichean fhaighinn; tha na làraichean a chì thu ag obrachadh fhathast",
+	"server.sources.holyarrs-can-t-read-this-site": "Chan urrainn do HolyArrs an làrach seo a leughadh an-dràsta. Chaidh a toirt far liosta nan làraichean na bhroinn, no tha feum aice air HolyArrs nas ùire.",
+	"server.sources.offline-mode-is-on": "Tha am modh far loidhne air"
 }
