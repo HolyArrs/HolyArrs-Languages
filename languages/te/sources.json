@@ -118,6 +118,7 @@
 	"sources.groups.download": "డౌన్‌లోడ్",
 	"sources.groups.sent": "పంపబడింది",
 	"sources.groups.sentTo": "{name}కి పంపబడింది",
+	"sources.groups.waits": "ఇండెక్సర్ ఎంపిక పరిమితి కోసం వేచి ఉంది, {date}న మళ్లీ ప్రయత్నించాం",
 	"sources.sites.category": "వర్గం",
 	"sources.sites.languages": "భాషలు",
 	"sources.sites.language": "భాష",

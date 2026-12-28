@@ -504,7 +504,7 @@
 	"library.tidy.failed": "Faylasha aan la wareejin: {n}",
 	"library.tidy.undo": "Ka noqo nidaamintii u dambaysay",
 	"library.tidy.undone": "Faylasha meeshoodii lagu celiyay: {n}",
-	"library.tidy.undoNote": "Faylasha ay nidaamintii u dambaysay wareejisay: {n}. “Ka noqo” waxay ku celisaa meeshii ay ku jireen.",
+	"library.tidy.undoNote": "Faylasha ay Ka noqo ku celin karto meeshii ay yaalleen: {n}.",
 	"library.tidy.changed": "Galku wuu isbeddelay tan iyo markii liiskan la sameeyay. Waa kan liiska cusub.",
 	"library.report.audio.one": "Luqadaha codka waxaa loo dejiyay {n} cinwaan",
 	"library.report.audio.many": "Luqadaha codka waxaa loo dejiyay {n} cinwaan",

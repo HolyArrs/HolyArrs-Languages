@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Sem pridejo izdaje, ki jih zavrneš, in napačni prenosi.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "poslano {date}",
+	"mediafiles.releaseList.triedAgain": "znova poskusimo {date}",
 	"mediafiles.releaseList.since": "od {date}",
 	"mediafiles.releaseList.pages": "Strani",
 	"mediafiles.releaseList.back": "Nazaj",

@@ -118,6 +118,7 @@
 	"sources.groups.download": "下載",
 	"sources.groups.sent": "已傳送",
 	"sources.groups.sentTo": "已傳送到 {name}",
+	"sources.groups.waits": "正在等待索引器的選取上限，已於 {date} 重試",
 	"sources.sites.category": "類別",
 	"sources.sites.languages": "語言",
 	"sources.sites.language": "語言",

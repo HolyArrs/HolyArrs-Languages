@@ -498,7 +498,7 @@
 	"library.tidy.failed": "যে ফাইলগুলো সরেনি: {n}",
 	"library.tidy.undo": "শেষ গোছানো বাতিল করুন",
 	"library.tidy.undone": "ফেরত রাখা ফাইল: {n}",
-	"library.tidy.undoNote": "শেষ গোছানোয় সরানো ফাইল: {n}। বাতিল করলে সেগুলো আগের জায়গায় ফিরে যাবে।",
+	"library.tidy.undoNote": "আনডু যেসব ফাইল আগের জায়গায় ফেরত রাখতে পারে: {n}।",
 	"library.tidy.changed": "এই তালিকা তৈরির পর ফোল্ডারটি বদলেছে। এই হলো নতুন তালিকা।",
 	"library.report.audio.one": "{n}টি টাইটেলে অডিও ভাষা ঠিক হয়েছে",
 	"library.report.audio.many": "{n}টি টাইটেলে অডিও ভাষা ঠিক হয়েছে",

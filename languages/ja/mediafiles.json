@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "不採用にしたリリースと、誤ったダウンロードがここに入ります。",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "{date} に送信",
+	"mediafiles.releaseList.triedAgain": "再試行 {date}",
 	"mediafiles.releaseList.since": "{date} から",
 	"mediafiles.releaseList.pages": "ページ",
 	"mediafiles.releaseList.back": "戻る",

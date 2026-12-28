@@ -118,6 +118,7 @@
 	"sources.groups.download": "Dawunlowuda",
 	"sources.groups.sent": "Ithunyelwe",
 	"sources.groups.sentTo": "Ithunyelwe ku-{name}",
+	"sources.groups.waits": "Kulindwe umda wokukhetha we-indexer, kuzanywe kwakhona {date}",
 	"sources.sites.category": "Udidi",
 	"sources.sites.languages": "Iilwimi",
 	"sources.sites.language": "Ulwimi",

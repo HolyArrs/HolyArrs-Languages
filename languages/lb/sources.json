@@ -118,6 +118,7 @@
 	"sources.groups.download": "Eroflueden",
 	"sources.groups.sent": "Geschéckt",
 	"sources.groups.sentTo": "Geschéckt un: {name}",
+	"sources.groups.waits": "Waart op d'Auswiellimitt vum Indexer, nei Versuch {date}",
 	"sources.sites.category": "Kategorie",
 	"sources.sites.languages": "Sproochen",
 	"sources.sites.language": "Sprooch",

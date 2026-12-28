@@ -118,6 +118,7 @@
 	"sources.groups.download": "Descargar",
 	"sources.groups.sent": "Enviado",
 	"sources.groups.sentTo": "Enviado a {name}",
+	"sources.groups.waits": "Esperando el límite de elecciones del indexador, se reintentará {date}",
 	"sources.sites.category": "Categoría",
 	"sources.sites.languages": "Idiomas",
 	"sources.sites.language": "Idioma",

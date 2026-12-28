@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Els Llançaments que descartes i les baixades equivocades acaben aquí.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "enviat {date}",
+	"mediafiles.releaseList.triedAgain": "es tornarà a provar {date}",
 	"mediafiles.releaseList.since": "des de {date}",
 	"mediafiles.releaseList.pages": "Pàgines",
 	"mediafiles.releaseList.back": "Enrere",

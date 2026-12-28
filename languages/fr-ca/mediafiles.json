@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Les sorties que vous rejetez et les mauvais téléchargements arrivent ici.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "envoyée {date}",
+	"mediafiles.releaseList.triedAgain": "nouvel essai {date}",
 	"mediafiles.releaseList.since": "depuis {date}",
 	"mediafiles.releaseList.pages": "Pages",
 	"mediafiles.releaseList.back": "Précédent",

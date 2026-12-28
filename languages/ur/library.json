@@ -498,7 +498,7 @@
 	"library.tidy.failed": "منتقل نہ ہونے والی فائلیں: {n}",
 	"library.tidy.undo": "آخری ترتیب واپس لیں",
 	"library.tidy.undone": "واپس رکھی گئی فائلیں: {n}",
-	"library.tidy.undoNote": "آخری ترتیب میں منتقل شدہ فائلیں: {n}۔ واپس لینے سے وہ اپنی پرانی جگہ چلی جاتی ہیں۔",
+	"library.tidy.undoNote": "وہ فائلیں جنہیں واپس لیں ان کی پرانی جگہ رکھ سکتا ہے: {n}۔",
 	"library.tidy.changed": "یہ فہرست بننے کے بعد فولڈر بدل گیا۔ یہ نئی فہرست ہے۔",
 	"library.report.audio.one": "{n} ٹائٹل پر آڈیو زبانیں سیٹ",
 	"library.report.audio.many": "{n} ٹائٹلز پر آڈیو زبانیں سیٹ",

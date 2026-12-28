@@ -498,7 +498,7 @@
 	"library.tidy.failed": "未移动的文件：{n}",
 	"library.tidy.undo": "撤销上次整理",
 	"library.tidy.undone": "已放回的文件：{n}",
-	"library.tidy.undoNote": "上次整理移动的文件：{n}。撤销会把它们放回原处。",
+	"library.tidy.undoNote": "撤销可以放回原位的文件：{n}。",
 	"library.tidy.changed": "生成此列表后文件夹已有变化。这是新的列表。",
 	"library.report.audio.one": "已为 {n} 部作品设置音轨语言",
 	"library.report.audio.many": "已为 {n} 部作品设置音轨语言",

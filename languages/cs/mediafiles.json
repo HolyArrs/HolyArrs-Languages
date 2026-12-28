@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Release, která zamítnete, a špatná stahování skončí tady.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "odesláno {date}",
+	"mediafiles.releaseList.triedAgain": "další pokus {date}",
 	"mediafiles.releaseList.since": "od {date}",
 	"mediafiles.releaseList.pages": "Stránky",
 	"mediafiles.releaseList.back": "Zpět",

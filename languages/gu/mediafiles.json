@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "તમે નામંજૂર કરેલા Release અને ખોટા ડાઉનલોડ અહીં આવે છે.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "{date} એ મોકલ્યું",
+	"mediafiles.releaseList.triedAgain": "ફરી પ્રયાસ થશે {date}",
 	"mediafiles.releaseList.since": "{date} થી",
 	"mediafiles.releaseList.pages": "પેજ",
 	"mediafiles.releaseList.back": "પાછળ",

@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Релийзите, които отхвърлите, и грешните изтегляния попадат тук.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "изпратен {date}",
+	"mediafiles.releaseList.triedAgain": "нов опит {date}",
 	"mediafiles.releaseList.since": "от {date}",
 	"mediafiles.releaseList.pages": "Страници",
 	"mediafiles.releaseList.back": "Назад",

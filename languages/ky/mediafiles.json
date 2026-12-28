@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "Сиз четке каккан релиздер жана туура эмес жүктөөлөр ушул жерге түшөт.",
 	"mediafiles.releaseList.undoOf": "{word}: {name}",
 	"mediafiles.releaseList.sent": "{date} жөнөтүлөт",
+	"mediafiles.releaseList.triedAgain": "кайра аракет {date}",
 	"mediafiles.releaseList.since": "{date} күнүнөн бери",
 	"mediafiles.releaseList.pages": "Барактар",
 	"mediafiles.releaseList.back": "Артка",

@@ -118,6 +118,7 @@
 	"sources.groups.download": "ડાઉનલોડ કરો",
 	"sources.groups.sent": "મોકલ્યું",
 	"sources.groups.sentTo": "{name} ને મોકલ્યું",
+	"sources.groups.waits": "ઇન્ડેક્સરની પસંદગી મર્યાદાની રાહ જોવાય છે, ફરી પ્રયાસ થશે {date}",
 	"sources.sites.category": "શ્રેણી",
 	"sources.sites.languages": "ભાષાઓ",
 	"sources.sites.language": "ભાષા",

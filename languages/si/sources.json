@@ -118,6 +118,7 @@
 	"sources.groups.download": "බාගන්න",
 	"sources.groups.sent": "යැව්වා",
 	"sources.groups.sentTo": "{name} වෙත යැව්වා",
+	"sources.groups.waits": "ඉන්ඩෙක්සරයේ තේරීම් සීමාව සඳහා රැඳී සිටී, {date} නැවත උත්සාහ කරයි",
 	"sources.sites.category": "කාණ්ඩය",
 	"sources.sites.languages": "භාෂා",
 	"sources.sites.language": "භාෂාව",

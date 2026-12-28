@@ -118,6 +118,7 @@
 	"sources.groups.download": "Lawrlwytho",
 	"sources.groups.sent": "Anfonwyd",
 	"sources.groups.sentTo": "Anfonwyd i {name}",
+	"sources.groups.waits": "Yn aros am derfyn dewis y mynegeiwr, ceisir eto {date}",
 	"sources.sites.category": "Categori",
 	"sources.sites.languages": "Ieithoedd",
 	"sources.sites.language": "Iaith",

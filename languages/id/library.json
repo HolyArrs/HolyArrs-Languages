@@ -498,7 +498,7 @@
 	"library.tidy.failed": "File yang tidak dipindah: {n}",
 	"library.tidy.undo": "Urungkan perapian terakhir",
 	"library.tidy.undone": "File dikembalikan: {n}",
-	"library.tidy.undoNote": "File yang dipindah perapian terakhir: {n}. Urungkan mengembalikannya ke tempat semula.",
+	"library.tidy.undoNote": "File yang bisa dikembalikan Urungkan ke tempat semula: {n}.",
 	"library.tidy.changed": "Folder berubah sejak daftar ini dibuat. Ini daftar yang baru.",
 	"library.report.audio.one": "Bahasa audio diatur pada {n} judul",
 	"library.report.audio.many": "Bahasa audio diatur pada {n} judul",

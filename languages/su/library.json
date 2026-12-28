@@ -504,7 +504,7 @@
 	"library.tidy.failed": "Berkas nu teu pindah: {n}",
 	"library.tidy.undo": "Bolaykeun rarapih panungtung",
 	"library.tidy.undone": "Berkas nu dibalikkeun: {n}",
-	"library.tidy.undoNote": "Berkas nu dipindahkeun dina rarapih panungtung: {n}. Mun dibolaykeun, berkasna dibalikkeun ka tempat asalna.",
+	"library.tidy.undoNote": "Berkas anu bisa dibalikkeun ku Bolaykeun ka tempat asalna: {n}.",
 	"library.tidy.changed": "Folderna robah saprak daptar ieu dijieun. Ieu daptar nu anyar.",
 	"library.report.audio.one": "Basa audio disetél pikeun {n} judul",
 	"library.report.audio.many": "Basa audio disetél pikeun {n} judul",

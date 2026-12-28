@@ -498,7 +498,7 @@
 	"library.tidy.failed": "ያልተንቀሳቀሱ ፋይሎች፦ {n}",
 	"library.tidy.undo": "የመጨረሻውን ማስተካከያ ቀልብስ",
 	"library.tidy.undone": "የተመለሱ ፋይሎች፦ {n}",
-	"library.tidy.undoNote": "የመጨረሻው ማስተካከያ ያንቀሳቀሳቸው ፋይሎች፦ {n}። መቀልበስ ወደነበሩበት ይመልሳቸዋል።",
+	"library.tidy.undoNote": "ቀልብስ ወደነበሩበት ሊመልሳቸው የሚችላቸው ፋይሎች፦ {n}።",
 	"library.tidy.changed": "ይህ ዝርዝር ከተሰራ በኋላ አቃፊው ተቀይሯል። አዲሱ ዝርዝር ይኸውና።",
 	"library.report.audio.one": "በ{n} ርዕስ ላይ የድምፅ ቋንቋዎች ተዘጋጅተዋል",
 	"library.report.audio.many": "በ{n} ርዕሶች ላይ የድምፅ ቋንቋዎች ተዘጋጅተዋል",

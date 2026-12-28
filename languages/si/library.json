@@ -498,7 +498,7 @@
 	"library.tidy.failed": "ගෙන නොගිය ගොනු: {n}",
 	"library.tidy.undo": "අවසන් පිළිවෙළ කිරීම අහෝසි කරන්න",
 	"library.tidy.undone": "ආපසු තැබූ ගොනු: {n}",
-	"library.tidy.undoNote": "අවසන් පිළිවෙළ කිරීම ගෙන ගිය ගොනු: {n}. අහෝසි කිරීම ඒවා තිබූ තැනට ආපසු දමයි.",
+	"library.tidy.undoNote": "අහෝසි කරන්න මගින් තිබූ තැනට ආපසු තැබිය හැකි ගොනු: {n}.",
 	"library.tidy.changed": "මෙම ලැයිස්තුව සෑදූ පසු ෆෝල්ඩරය වෙනස් විය. මෙන්න නව ලැයිස්තුව.",
 	"library.report.audio.one": "මාතෘකා {n}ක ශ්‍රව්‍ය භාෂා සැකසුවා",
 	"library.report.audio.many": "මාතෘකා {n}ක ශ්‍රව්‍ය භාෂා සැකසුවා",

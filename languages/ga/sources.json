@@ -118,6 +118,7 @@
 	"sources.groups.download": "Íoslódáil",
 	"sources.groups.sent": "Seolta",
 	"sources.groups.sentTo": "Seolta chuig {name}",
+	"sources.groups.waits": "Ag fanacht le teorainn roghnúcháin an innéacsóra, triailfear arís {date}",
 	"sources.sites.category": "Catagóir",
 	"sources.sites.languages": "Teangacha",
 	"sources.sites.language": "Teanga",

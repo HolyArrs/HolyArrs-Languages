@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Datoteke, ki se niso premaknile: {n}",
 	"library.tidy.undo": "Razveljavi zadnjo ureditev",
 	"library.tidy.undone": "Vrnjene datoteke: {n}",
-	"library.tidy.undoNote": "Datoteke, ki jih je premaknila zadnja ureditev: {n}. Razveljavitev jih vrne, kjer so bile.",
+	"library.tidy.undoNote": "Datoteke, ki jih Razveljavi lahko vrne tja, kjer so bile: {n}.",
 	"library.tidy.changed": "Mapa se je spremenila, odkar je bil ta seznam narejen. Tukaj je nov seznam.",
 	"library.report.audio.one": "Jeziki zvoka nastavljeni za {n} naslov",
 	"library.report.audio.many": "Jeziki zvoka nastavljeni za naslove: {n}",

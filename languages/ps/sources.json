@@ -118,6 +118,7 @@
 	"sources.groups.download": "ډاونلوډ",
 	"sources.groups.sent": "ولېږل شو",
 	"sources.groups.sentTo": "{name} ته ولېږل شو",
+	"sources.groups.waits": "د انډېکسر د ټاکنې حد ته انتظار، په {date} به بیا هڅه وشي",
 	"sources.sites.category": "کټګوري",
 	"sources.sites.languages": "ژبې",
 	"sources.sites.language": "ژبه",

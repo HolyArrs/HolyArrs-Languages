@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Az Ön által elvetett release-ek és a téves letöltések itt landolnak.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "elküldve: {date}",
+	"mediafiles.releaseList.triedAgain": "újrapróbálja: {date}",
 	"mediafiles.releaseList.since": "{date} óta",
 	"mediafiles.releaseList.pages": "Oldalak",
 	"mediafiles.releaseList.back": "Vissza",

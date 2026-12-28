@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Át nem helyezett fájlok: {n}",
 	"library.tidy.undo": "Utolsó rendbetétel visszavonása",
 	"library.tidy.undone": "Visszatett fájlok: {n}",
-	"library.tidy.undoNote": "Az utolsó rendbetétel által áthelyezett fájlok: {n}. A visszavonás visszateszi őket a helyükre.",
+	"library.tidy.undoNote": "A Visszavonás által a helyükre visszatehető fájlok: {n}.",
 	"library.tidy.changed": "A mappa megváltozott a lista elkészülte óta. Íme az új lista.",
 	"library.report.audio.one": "Hangnyelvek beállítva {n} címen",
 	"library.report.audio.many": "Hangnyelvek beállítva {n} címen",

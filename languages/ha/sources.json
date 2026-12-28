@@ -118,6 +118,7 @@
 	"sources.groups.download": "Sauke",
 	"sources.groups.sent": "An aika",
 	"sources.groups.sentTo": "An aika zuwa {name}",
+	"sources.groups.waits": "Ana jiran iyakar zaɓin indexer, za a sake gwadawa {date}",
 	"sources.sites.category": "Rukuni",
 	"sources.sites.languages": "Harsuna",
 	"sources.sites.language": "Harshe",

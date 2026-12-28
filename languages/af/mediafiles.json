@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Vrystellings wat jy afwys en verkeerde aflaaie beland hier.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "gestuur {date}",
+	"mediafiles.releaseList.triedAgain": "word {date} weer probeer",
 	"mediafiles.releaseList.since": "sedert {date}",
 	"mediafiles.releaseList.pages": "Bladsye",
 	"mediafiles.releaseList.back": "Terug",

@@ -118,6 +118,7 @@
 	"sources.groups.download": "Lejupielādēt",
 	"sources.groups.sent": "Nosūtīts",
 	"sources.groups.sentTo": "Nosūtīts uz {name}",
+	"sources.groups.waits": "Gaida indeksētāja izvēļu limitu, mēģinās vēlreiz {date}",
 	"sources.sites.category": "Kategorija",
 	"sources.sites.languages": "Valodas",
 	"sources.sites.language": "Valoda",

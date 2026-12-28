@@ -118,6 +118,7 @@
 	"sources.groups.download": "ਡਾਊਨਲੋਡ ਕਰੋ",
 	"sources.groups.sent": "ਭੇਜਿਆ",
 	"sources.groups.sentTo": "{name} ਨੂੰ ਭੇਜਿਆ",
+	"sources.groups.waits": "ਇੰਡੈਕਸਰ ਦੀ ਚੋਣ ਹੱਦ ਦੀ ਉਡੀਕ, {date} ਨੂੰ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼",
 	"sources.sites.category": "ਸ਼੍ਰੇਣੀ",
 	"sources.sites.languages": "ਭਾਸ਼ਾਵਾਂ",
 	"sources.sites.language": "ਭਾਸ਼ਾ",

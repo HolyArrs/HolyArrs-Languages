@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Filer som ikke ble flyttet: {n}",
 	"library.tidy.undo": "Angre siste opprydding",
 	"library.tidy.undone": "Filer lagt tilbake: {n}",
-	"library.tidy.undoNote": "Filer flyttet ved siste opprydding: {n}. Angre legger dem tilbake der de var.",
+	"library.tidy.undoNote": "Filer som Angre kan legge tilbake der de var: {n}.",
 	"library.tidy.changed": "Mappen har endret seg siden listen ble laget. Her er den nye listen.",
 	"library.report.audio.one": "Lydspråk angitt for {n} tittel",
 	"library.report.audio.many": "Lydspråk angitt for {n} titler",

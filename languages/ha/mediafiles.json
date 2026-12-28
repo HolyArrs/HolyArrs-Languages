@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "Releases da kuka yi watsi da su da waɗanda aka sauke ba daidai ba na zuwa nan.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "za a aika {date}",
+	"mediafiles.releaseList.triedAgain": "za a sake gwadawa {date}",
 	"mediafiles.releaseList.since": "tun {date}",
 	"mediafiles.releaseList.pages": "Shafuka",
 	"mediafiles.releaseList.back": "Baya",

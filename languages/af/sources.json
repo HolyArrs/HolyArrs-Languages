@@ -118,6 +118,7 @@
 	"sources.groups.download": "Laai af",
 	"sources.groups.sent": "Gestuur",
 	"sources.groups.sentTo": "Gestuur na {name}",
+	"sources.groups.waits": "Wag vir die indekseerder se keuselimiet, word {date} weer probeer",
 	"sources.sites.category": "Kategorie",
 	"sources.sites.languages": "Tale",
 	"sources.sites.language": "Taal",

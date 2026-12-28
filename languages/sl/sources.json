@@ -118,6 +118,7 @@
 	"sources.groups.download": "Prenesi",
 	"sources.groups.sent": "Poslano",
 	"sources.groups.sentTo": "Poslano v {name}",
+	"sources.groups.waits": "Čakanje na omejitev izbir indekserja, znova poskusimo {date}",
 	"sources.sites.category": "Kategorija",
 	"sources.sites.languages": "Jeziki",
 	"sources.sites.language": "Jezik",

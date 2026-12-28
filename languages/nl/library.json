@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Niet verplaatste bestanden: {n}",
 	"library.tidy.undo": "Laatste opruimactie ongedaan maken",
 	"library.tidy.undone": "Teruggezette bestanden: {n}",
-	"library.tidy.undoNote": "Door de laatste opruimactie verplaatste bestanden: {n}. Ongedaan maken zet ze terug waar ze stonden.",
+	"library.tidy.undoNote": "Bestanden die Ongedaan maken kan terugzetten waar ze stonden: {n}.",
 	"library.tidy.changed": "De map is veranderd sinds deze lijst is gemaakt. Hier is de nieuwe lijst.",
 	"library.report.audio.one": "Audiotalen ingesteld voor {n} titel",
 	"library.report.audio.many": "Audiotalen ingesteld voor {n} titels",

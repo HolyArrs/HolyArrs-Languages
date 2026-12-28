@@ -504,7 +504,7 @@
 	"library.tidy.failed": "Faidhlichean nach deach a ghluasad: {n}",
 	"library.tidy.undo": "Neo-dhèan an cur an òrdugh mu dheireadh",
 	"library.tidy.undone": "Faidhlichean a chaidh a chur air ais: {n}",
-	"library.tidy.undoNote": "Faidhlichean a chaidh a ghluasad leis a’ chur an òrdugh mu dheireadh: {n}. Cuiridh “Neo-dhèan” air ais iad far an robh iad.",
+	"library.tidy.undoNote": "Faidhlichean as urrainn do Neo-dhèan a chur air ais far an robh iad: {n}.",
 	"library.tidy.changed": "Dh’atharraich am pasgan on a chaidh an liosta seo a dhèanamh. Seo an liosta ùr.",
 	"library.report.audio.one": "Cànain na fuaime air an suidheachadh ({n} tiotal)",
 	"library.report.audio.many": "Cànain na fuaime air an suidheachadh (tiotalan: {n})",

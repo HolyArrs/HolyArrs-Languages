@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Hylkäämäsi julkaisut ja väärät lataukset päätyvät tänne.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "lähetetty {date}",
+	"mediafiles.releaseList.triedAgain": "yritetään uudelleen {date}",
 	"mediafiles.releaseList.since": "alkaen {date}",
 	"mediafiles.releaseList.pages": "Sivut",
 	"mediafiles.releaseList.back": "Takaisin",

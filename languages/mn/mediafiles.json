@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Таны татгалзсан Гаралт болон буруу таталтууд энд ирнэ.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "{date} илгээсэн",
+	"mediafiles.releaseList.triedAgain": "дахин оролдох {date}",
 	"mediafiles.releaseList.since": "{date}-с хойш",
 	"mediafiles.releaseList.pages": "Хуудсууд",
 	"mediafiles.releaseList.back": "Буцах",

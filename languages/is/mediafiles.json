@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Útgáfur sem þú hafnar og röng niðurhöl lenda hér.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "sent {date}",
+	"mediafiles.releaseList.triedAgain": "reynt aftur {date}",
 	"mediafiles.releaseList.since": "síðan {date}",
 	"mediafiles.releaseList.pages": "Síður",
 	"mediafiles.releaseList.back": "Til baka",

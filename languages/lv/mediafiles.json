@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Šeit nonāk Izlaidumi, ko noraidi, un nepareizas lejupielādes.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "nosūtīts {date}",
+	"mediafiles.releaseList.triedAgain": "mēģinās vēlreiz {date}",
 	"mediafiles.releaseList.since": "kopš {date}",
 	"mediafiles.releaseList.pages": "Lapas",
 	"mediafiles.releaseList.back": "Atpakaļ",

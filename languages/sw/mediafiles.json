@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Matoleo unayokataa na upakuaji usio sahihi huja hapa.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "imetumwa {date}",
+	"mediafiles.releaseList.triedAgain": "ilijaribiwa tena {date}",
 	"mediafiles.releaseList.since": "tangu {date}",
 	"mediafiles.releaseList.pages": "Kurasa",
 	"mediafiles.releaseList.back": "Nyuma",

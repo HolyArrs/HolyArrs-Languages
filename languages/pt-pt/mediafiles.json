@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Lançamentos que descarta e downloads errados vêm parar aqui.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "enviado {date}",
+	"mediafiles.releaseList.triedAgain": "nova tentativa {date}",
 	"mediafiles.releaseList.since": "desde {date}",
 	"mediafiles.releaseList.pages": "Páginas",
 	"mediafiles.releaseList.back": "Voltar",

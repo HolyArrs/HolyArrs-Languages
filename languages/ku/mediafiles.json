@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "Weşanên ku tu qebûl nakî û daxistinên şaş tên vir.",
 	"mediafiles.releaseList.undoOf": "{word}: {name}",
 	"mediafiles.releaseList.sent": "hat şandin: {date}",
+	"mediafiles.releaseList.triedAgain": "dîsa tê ceribandin {date}",
 	"mediafiles.releaseList.since": "ji {date} ve",
 	"mediafiles.releaseList.pages": "Rûpel",
 	"mediafiles.releaseList.back": "Paşve",

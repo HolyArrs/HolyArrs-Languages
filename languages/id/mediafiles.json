@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Rilis yang kamu tolak dan unduhan yang salah masuk ke sini.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "dikirim {date}",
+	"mediafiles.releaseList.triedAgain": "dicoba lagi {date}",
 	"mediafiles.releaseList.since": "sejak {date}",
 	"mediafiles.releaseList.pages": "Halaman",
 	"mediafiles.releaseList.back": "Kembali",

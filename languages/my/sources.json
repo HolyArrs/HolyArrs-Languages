@@ -118,6 +118,7 @@
 	"sources.groups.download": "ဒေါင်းလုဒ်",
 	"sources.groups.sent": "ပို့ပြီး",
 	"sources.groups.sentTo": "{name} သို့ ပို့ပြီး",
+	"sources.groups.waits": "အင်ဒက်ဆာ၏ ရွေးချယ်မှု ကန့်သတ်ချက်ကို စောင့်နေသည်၊ {date} တွင် ထပ်ကြိုးစားမည်",
 	"sources.sites.category": "အမျိုးအစား",
 	"sources.sites.languages": "ဘာသာစကားများ",
 	"sources.sites.language": "ဘာသာစကား",

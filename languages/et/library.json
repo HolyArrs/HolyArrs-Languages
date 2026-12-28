@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Faile, mis ei liikunud: {n}",
 	"library.tidy.undo": "Võta viimane korrastus tagasi",
 	"library.tidy.undone": "Tagasi pandud faile: {n}",
-	"library.tidy.undoNote": "Viimase korrastusega liigutatud faile: {n}. Tagasivõtmine paneb need endisele kohale.",
+	"library.tidy.undoNote": "Faile, mille „Võta tagasi“ saab oma kohale tagasi panna: {n}.",
 	"library.tidy.changed": "Kaust on pärast selle loendi tegemist muutunud. Siin on uus loend.",
 	"library.report.audio.one": "Helikeeled määratud {n} pealkirjale",
 	"library.report.audio.many": "Helikeeled määratud {n} pealkirjale",

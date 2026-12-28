@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Mae Rhyddhadau rydych chi'n eu gwrthod a lawrlwythiadau anghywir yn dod yma.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "anfonwyd {date}",
+	"mediafiles.releaseList.triedAgain": "ceisir eto {date}",
 	"mediafiles.releaseList.since": "ers {date}",
 	"mediafiles.releaseList.pages": "Tudalennau",
 	"mediafiles.releaseList.back": "Yn ôl",

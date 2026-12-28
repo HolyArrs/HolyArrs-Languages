@@ -118,6 +118,7 @@
 	"sources.groups.download": "डाउनलोड",
 	"sources.groups.sent": "भेजा गया",
 	"sources.groups.sentTo": "{name} को भेजा गया",
+	"sources.groups.waits": "इंडेक्सर की चुनाव सीमा का इंतज़ार, फिर कोशिश होगी {date}",
 	"sources.sites.category": "श्रेणी",
 	"sources.sites.languages": "भाषाएँ",
 	"sources.sites.language": "भाषा",

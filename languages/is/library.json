@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Skrár sem voru ekki færðar: {n}",
 	"library.tidy.undo": "Afturkalla síðustu tiltekt",
 	"library.tidy.undone": "Skrár settar til baka: {n}",
-	"library.tidy.undoNote": "Skrár sem síðasta tiltekt færði: {n}. Afturköllun setur þær aftur á sinn stað.",
+	"library.tidy.undoNote": "Skrár sem Afturkalla getur sett aftur á sinn stað: {n}.",
 	"library.tidy.changed": "Mappan hefur breyst síðan þessi listi var gerður. Hér er nýi listinn.",
 	"library.report.audio.one": "Hljóðtungumál stillt á {n} titil",
 	"library.report.audio.many": "Hljóðtungumál stillt á {n} titla",

@@ -118,6 +118,7 @@
 	"sources.groups.download": "داگرتن",
 	"sources.groups.sent": "نێردرا",
 	"sources.groups.sentTo": "بۆ {name} نێردرا",
+	"sources.groups.waits": "چاوەڕێی سنووری هەڵبژاردنی ئیندێکسەرەکە، {date} دووبارە هەوڵ دەدرێتەوە",
 	"sources.sites.category": "پۆل",
 	"sources.sites.languages": "زمانەکان",
 	"sources.sites.language": "زمان",

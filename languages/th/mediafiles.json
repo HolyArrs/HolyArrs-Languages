@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "รีลีสที่คุณปฏิเสธและการดาวน์โหลดที่ผิดจะมาอยู่ที่นี่",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "ส่งเมื่อ {date}",
+	"mediafiles.releaseList.triedAgain": "ลองอีกครั้งแล้ว {date}",
 	"mediafiles.releaseList.since": "ตั้งแต่ {date}",
 	"mediafiles.releaseList.pages": "หน้า",
 	"mediafiles.releaseList.back": "ย้อนกลับ",

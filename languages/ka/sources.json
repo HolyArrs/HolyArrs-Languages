@@ -118,6 +118,7 @@
 	"sources.groups.download": "ჩამოტვირთვა",
 	"sources.groups.sent": "გაიგზავნა",
 	"sources.groups.sentTo": "გაიგზავნა: {name}",
+	"sources.groups.waits": "ველოდებით ინდექსერის არჩევის ლიმიტს, ხელახლა ცდა {date}",
 	"sources.sites.category": "კატეგორია",
 	"sources.sites.languages": "ენები",
 	"sources.sites.language": "ენა",

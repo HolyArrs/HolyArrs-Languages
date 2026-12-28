@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Pliki, których nie przeniesiono: {n}",
 	"library.tidy.undo": "Cofnij ostatnie porządkowanie",
 	"library.tidy.undone": "Przywrócone pliki: {n}",
-	"library.tidy.undoNote": "Pliki przeniesione przy ostatnim porządkowaniu: {n}. Cofnięcie odkłada je na dawne miejsce.",
+	"library.tidy.undoNote": "Pliki, które Cofnij może przywrócić na dawne miejsce: {n}.",
 	"library.tidy.changed": "Folder zmienił się od czasu utworzenia tej listy. Oto nowa lista.",
 	"library.report.audio.one": "Ustawiono języki audio dla {n} tytułu",
 	"library.report.audio.many": "Ustawiono języki audio dla {n} tytułów",

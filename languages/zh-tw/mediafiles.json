@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "你排除的資源和下錯的下載會出現在這裡。",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "傳送於 {date}",
+	"mediafiles.releaseList.triedAgain": "已於 {date} 重試",
 	"mediafiles.releaseList.since": "自 {date} 起",
 	"mediafiles.releaseList.pages": "分頁",
 	"mediafiles.releaseList.back": "返回",

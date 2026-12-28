@@ -118,6 +118,7 @@
 	"sources.groups.download": "I-download",
 	"sources.groups.sent": "Gipadala",
 	"sources.groups.sentTo": "Gipadala sa {name}",
+	"sources.groups.waits": "Naghulat sa limit sa pagpili sa indexer, sulayan pag-usab {date}",
 	"sources.sites.category": "Kategoriya",
 	"sources.sites.languages": "Mga pinulongan",
 	"sources.sites.language": "Pinulongan",

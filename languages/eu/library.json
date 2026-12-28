@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Mugitu ez diren fitxategiak: {n}",
 	"library.tidy.undo": "Desegin azken antolaketa",
 	"library.tidy.undone": "Berriro jarritako fitxategiak: {n}",
-	"library.tidy.undoNote": "Azken antolaketak mugitutako fitxategiak: {n}. Desegin aukerak zeuden lekura itzultzen ditu.",
+	"library.tidy.undoNote": "Desegin aukerak lehengo lekuan jar ditzakeen fitxategiak: {n}.",
 	"library.tidy.changed": "Karpeta aldatu egin da zerrenda hau egin zenetik. Hona zerrenda berria.",
 	"library.report.audio.one": "Audio-hizkuntzak ezarrita: {n} izenburu",
 	"library.report.audio.many": "Audio-hizkuntzak ezarrita: {n} izenburu",

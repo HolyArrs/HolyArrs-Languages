@@ -118,6 +118,7 @@
 	"sources.groups.download": "Ladda ner",
 	"sources.groups.sent": "Skickad",
 	"sources.groups.sentTo": "Skickad till {name}",
+	"sources.groups.waits": "Väntar på indexerarens valgräns, försökte igen {date}",
 	"sources.sites.category": "Kategori",
 	"sources.sites.languages": "Språk",
 	"sources.sites.language": "Språk",

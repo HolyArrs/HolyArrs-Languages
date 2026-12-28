@@ -504,7 +504,7 @@
 	"library.tidy.failed": "Iye fáìlì tí a kò lè kó lọ: {n}",
 	"library.tidy.undo": "Dá títò tó kẹ́yìn padà",
 	"library.tidy.undone": "Iye fáìlì tí a dá padà: {n}",
-	"library.tidy.undoNote": "Iye fáìlì tí títò tó kẹ́yìn kó lọ: {n}. “Dá padà” máa kó wọn padà síbi tí wọ́n wà tẹ́lẹ̀.",
+	"library.tidy.undoNote": "Àwọn fáìlì tí Dá padà lè dá sí ibi tí wọ́n wà tẹ́lẹ̀: {n}.",
 	"library.tidy.changed": "Fódà náà ti yí padà láti ìgbà tí a ṣe àtòkọ yìí. Àtòkọ tuntun nìyí.",
 	"library.report.audio.one": "A ti yan èdè ohùn fún àkọlé {n}",
 	"library.report.audio.many": "A ti yan èdè ohùn fún àkọlé {n}",

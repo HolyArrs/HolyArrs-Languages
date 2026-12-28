@@ -118,6 +118,7 @@
 	"sources.groups.download": "下载",
 	"sources.groups.sent": "已发送",
 	"sources.groups.sentTo": "已发送到 {name}",
+	"sources.groups.waits": "正在等待索引器的选取上限，已于 {date} 重试",
 	"sources.sites.category": "类别",
 	"sources.sites.languages": "语言",
 	"sources.sites.language": "语言",

@@ -118,6 +118,7 @@
 	"sources.groups.download": "डाउनलोड",
 	"sources.groups.sent": "पठाइयो",
 	"sources.groups.sentTo": "{name} मा पठाइयो",
+	"sources.groups.waits": "इन्डेक्सरको छनोट सीमाको प्रतीक्षा गर्दै, {date} मा फेरि प्रयास हुन्छ",
 	"sources.sites.category": "श्रेणी",
 	"sources.sites.languages": "भाषाहरू",
 	"sources.sites.language": "भाषा",

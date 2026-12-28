@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Lêers wat nie geskuif het nie: {n}",
 	"library.tidy.undo": "Ontdoen laaste opruiming",
 	"library.tidy.undone": "Lêers teruggesit: {n}",
-	"library.tidy.undoNote": "Lêers wat die laaste opruiming geskuif het: {n}. Ontdoen sit hulle terug waar hulle was.",
+	"library.tidy.undoNote": "Lêers wat Ontdoen kan terugsit waar hulle was: {n}.",
 	"library.tidy.changed": "Die gids het verander sedert hierdie lys gemaak is. Hier is die nuwe lys.",
 	"library.report.audio.one": "Klanktale gestel op {n} titel",
 	"library.report.audio.many": "Klanktale gestel op {n} titels",

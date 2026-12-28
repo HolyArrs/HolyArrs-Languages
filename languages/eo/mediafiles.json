@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "Eldonoj, kiujn vi malakceptas, kaj malĝustaj elŝutoj venas ĉi tien.",
 	"mediafiles.releaseList.undoOf": "{word}: {name}",
 	"mediafiles.releaseList.sent": "sendota {date}",
+	"mediafiles.releaseList.triedAgain": "nova provo {date}",
 	"mediafiles.releaseList.since": "ekde {date}",
 	"mediafiles.releaseList.pages": "Paĝoj",
 	"mediafiles.releaseList.back": "Reen",

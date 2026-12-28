@@ -118,6 +118,7 @@
 	"sources.groups.download": "Luchdaich a-nuas",
 	"sources.groups.sent": "Air a chur",
 	"sources.groups.sentTo": "Air a chur gu {name}",
+	"sources.groups.waits": "A’ feitheamh ri crìoch taghaidh an inneacsair, thèid feuchainn a-rithist {date}",
 	"sources.sites.category": "Roinn-seòrsa",
 	"sources.sites.languages": "Cànain",
 	"sources.sites.language": "Cànan",

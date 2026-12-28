@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "Сюды трапляюць рэлізы, якія вы адкінулі, і памылковыя спампоўкі.",
 	"mediafiles.releaseList.undoOf": "{word}: {name}",
 	"mediafiles.releaseList.sent": "адпраўлена {date}",
+	"mediafiles.releaseList.triedAgain": "новая спроба {date}",
 	"mediafiles.releaseList.since": "з {date}",
 	"mediafiles.releaseList.pages": "Старонкі",
 	"mediafiles.releaseList.back": "Назад",

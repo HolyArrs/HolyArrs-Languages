@@ -118,6 +118,7 @@
 	"sources.groups.download": "Жүктеу",
 	"sources.groups.sent": "Жіберілді",
 	"sources.groups.sentTo": "{name} жіберілді",
+	"sources.groups.waits": "Индексатордың таңдау шегін күтуде, қайта көру {date}",
 	"sources.sites.category": "Санат",
 	"sources.sites.languages": "Тілдер",
 	"sources.sites.language": "Тіл",

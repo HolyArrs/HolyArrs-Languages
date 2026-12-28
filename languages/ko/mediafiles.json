@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "직접 거부한 릴리스와 잘못된 다운로드가 여기에 쌓입니다.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "{date} 전송",
+	"mediafiles.releaseList.triedAgain": "다시 시도 {date}",
 	"mediafiles.releaseList.since": "{date}부터",
 	"mediafiles.releaseList.pages": "페이지",
 	"mediafiles.releaseList.back": "이전",

@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Datoteke koje nisu premještene: {n}",
 	"library.tidy.undo": "Poništi zadnje pospremanje",
 	"library.tidy.undone": "Vraćene datoteke: {n}",
-	"library.tidy.undoNote": "Datoteke premještene zadnjim pospremanjem: {n}. Poništavanje ih vraća na staro mjesto.",
+	"library.tidy.undoNote": "Datoteke koje Poništi može vratiti na prijašnje mjesto: {n}.",
 	"library.tidy.changed": "Mapa se promijenila otkad je napravljen ovaj popis. Evo novog popisa.",
 	"library.report.audio.one": "Audio jezici postavljeni za {n} naslov",
 	"library.report.audio.many": "Audio jezici postavljeni za {n} naslova",

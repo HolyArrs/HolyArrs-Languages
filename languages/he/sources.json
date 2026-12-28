@@ -118,6 +118,7 @@
 	"sources.groups.download": "הורדה",
 	"sources.groups.sent": "נשלח",
 	"sources.groups.sentTo": "נשלח אל {name}",
+	"sources.groups.waits": "ממתין למגבלת הבחירות של האינדקסר, ינסה שוב {date}",
 	"sources.sites.category": "קטגוריה",
 	"sources.sites.languages": "שפות",
 	"sources.sites.language": "שפה",

@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "ನೀವು ತಿರಸ್ಕರಿಸುವ ಬಿಡುಗಡೆಗಳು ಮತ್ತು ತಪ್ಪು ಡೌನ್‌ಲೋಡ್‌ಗಳು ಇಲ್ಲಿ ಬರುತ್ತವೆ.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "ಕಳುಹಿಸಿದ್ದು {date}",
+	"mediafiles.releaseList.triedAgain": "ಮತ್ತೆ ಪ್ರಯತ್ನ {date}",
 	"mediafiles.releaseList.since": "{date} ರಿಂದ",
 	"mediafiles.releaseList.pages": "ಪುಟಗಳು",
 	"mediafiles.releaseList.back": "ಹಿಂದೆ",

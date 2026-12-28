@@ -118,6 +118,7 @@
 	"sources.groups.download": "ڈاؤن لوڈ",
 	"sources.groups.sent": "بھیج دیا",
 	"sources.groups.sentTo": "{name} کو بھیج دیا",
+	"sources.groups.waits": "انڈیکسر کی چناؤ کی حد کا انتظار، {date} کو دوبارہ کوشش کی گئی",
 	"sources.sites.category": "زمرہ",
 	"sources.sites.languages": "زبانیں",
 	"sources.sites.language": "زبان",

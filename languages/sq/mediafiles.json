@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Publikimet që hedh poshtë dhe shkarkimet e gabuara përfundojnë këtu.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "dërguar {date}",
+	"mediafiles.releaseList.triedAgain": "u provua sërish {date}",
 	"mediafiles.releaseList.since": "që nga {date}",
 	"mediafiles.releaseList.pages": "Faqet",
 	"mediafiles.releaseList.back": "Prapa",

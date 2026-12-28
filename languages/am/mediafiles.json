@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "ውድቅ የሚያደርጓቸው ልቀቶችና የተሳሳቱ ማውረዶች እዚህ ይደርሳሉ።",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "የተላከው {date}",
+	"mediafiles.releaseList.triedAgain": "{date} እንደገና ይሞከራል",
 	"mediafiles.releaseList.since": "ከ{date} ጀምሮ",
 	"mediafiles.releaseList.pages": "ገጾች",
 	"mediafiles.releaseList.back": "ተመለስ",

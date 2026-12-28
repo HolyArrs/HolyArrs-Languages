@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Qui finiscono le release che scarti e i download sbagliati.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "inviata il {date}",
+	"mediafiles.releaseList.triedAgain": "nuovo tentativo {date}",
 	"mediafiles.releaseList.since": "dal {date}",
 	"mediafiles.releaseList.pages": "Pagine",
 	"mediafiles.releaseList.back": "Indietro",

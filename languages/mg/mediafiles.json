@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "Tonga eto ny famoahana tsy raisinao sy ny fisintonana diso.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "halefa {date}",
+	"mediafiles.releaseList.triedAgain": "handramana indray {date}",
 	"mediafiles.releaseList.since": "nanomboka {date}",
 	"mediafiles.releaseList.pages": "Pejy",
 	"mediafiles.releaseList.back": "Hiverina",

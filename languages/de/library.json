@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Nicht verschobene Dateien: {n}",
 	"library.tidy.undo": "Letztes Aufräumen rückgängig machen",
 	"library.tidy.undone": "Zurückgelegte Dateien: {n}",
-	"library.tidy.undoNote": "Beim letzten Aufräumen verschobene Dateien: {n}. Rückgängig legt sie dorthin zurück, wo sie waren.",
+	"library.tidy.undoNote": "Dateien, die Rückgängig an ihren früheren Ort zurücklegen kann: {n}.",
 	"library.tidy.changed": "Der Ordner hat sich seit dieser Liste geändert. Hier ist die neue Liste.",
 	"library.report.audio.one": "Audiosprachen für {n} Titel festgelegt",
 	"library.report.audio.many": "Audiosprachen für {n} Titel festgelegt",

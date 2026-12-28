@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "तुम्ही नाकारलेले रिलीज आणि चुकीचे डाउनलोड इथे येतात.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "पाठवले {date}",
+	"mediafiles.releaseList.triedAgain": "पुन्हा प्रयत्न {date}",
 	"mediafiles.releaseList.since": "{date} पासून",
 	"mediafiles.releaseList.pages": "पेज",
 	"mediafiles.releaseList.back": "मागे",

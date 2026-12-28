@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Các Bản phát hành bạn loại và các lượt tải sai sẽ vào đây.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "đã gửi {date}",
+	"mediafiles.releaseList.triedAgain": "đã thử lại {date}",
 	"mediafiles.releaseList.since": "từ {date}",
 	"mediafiles.releaseList.pages": "Trang",
 	"mediafiles.releaseList.back": "Quay lại",

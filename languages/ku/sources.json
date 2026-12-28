@@ -118,6 +118,7 @@
 	"sources.groups.download": "Daxe",
 	"sources.groups.sent": "Hat şandin",
 	"sources.groups.sentTo": "Ji {name} re hat şandin",
+	"sources.groups.waits": "Li benda sînorê hilbijartinê yê îndekserê ye, dîsa tê ceribandin {date}",
 	"sources.sites.category": "Kategorî",
 	"sources.sites.languages": "Ziman",
 	"sources.sites.language": "Ziman",

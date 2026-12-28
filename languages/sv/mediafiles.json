@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Releaser du nekar och felaktiga nedladdningar hamnar här.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "skickad {date}",
+	"mediafiles.releaseList.triedAgain": "försökte igen {date}",
 	"mediafiles.releaseList.since": "sedan {date}",
 	"mediafiles.releaseList.pages": "Sidor",
 	"mediafiles.releaseList.back": "Tillbaka",

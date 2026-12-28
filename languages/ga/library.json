@@ -504,7 +504,7 @@
 	"library.tidy.failed": "Comhaid nár bogadh: {n}",
 	"library.tidy.undo": "Aisiompaigh an slachtú deireanach",
 	"library.tidy.undone": "Comhaid a cuireadh ar ais: {n}",
-	"library.tidy.undoNote": "Comhaid a bogadh sa slachtú deireanach: {n}. Le haisiompú, cuirtear ar ais iad san áit a raibh siad.",
+	"library.tidy.undoNote": "Comhaid is féidir le hAisiompaigh a chur ar ais san áit a raibh siad: {n}.",
 	"library.tidy.changed": "Athraíodh an fillteán ó rinneadh an liosta seo. Seo an liosta nua.",
 	"library.report.audio.one": "Teangacha fuaime socraithe ({n} teideal)",
 	"library.report.audio.many": "Teangacha fuaime socraithe (teidil: {n})",

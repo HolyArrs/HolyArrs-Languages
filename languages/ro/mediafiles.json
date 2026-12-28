@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Lansările pe care le respingi și descărcările greșite ajung aici.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "trimis {date}",
+	"mediafiles.releaseList.triedAgain": "reîncercare {date}",
 	"mediafiles.releaseList.since": "din {date}",
 	"mediafiles.releaseList.pages": "Pagini",
 	"mediafiles.releaseList.back": "Înapoi",

@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "ଆପଣ ପ୍ରତ୍ୟାଖ୍ୟାନ କରିଥିବା ରିଲିଜ ଓ ଭୁଲ ଡାଉନଲୋଡ ଏଠାକୁ ଆସେ।",
 	"mediafiles.releaseList.undoOf": "{word}: {name}",
 	"mediafiles.releaseList.sent": "ପଠାଯିବ: {date}",
+	"mediafiles.releaseList.triedAgain": "{date} ରେ ପୁଣି ଚେଷ୍ଟା ହେବ",
 	"mediafiles.releaseList.since": "{date} ତାରିଖରୁ",
 	"mediafiles.releaseList.pages": "ପୃଷ୍ଠା",
 	"mediafiles.releaseList.back": "ପଛକୁ",

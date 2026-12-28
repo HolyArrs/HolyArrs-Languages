@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "നിങ്ങൾ ഒഴിവാക്കുന്ന റിലീസുകളും തെറ്റായ ഡൗൺലോഡുകളും ഇവിടെ വരും.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "അയച്ചത് {date}",
+	"mediafiles.releaseList.triedAgain": "വീണ്ടും ശ്രമം {date}",
 	"mediafiles.releaseList.since": "{date} മുതൽ",
 	"mediafiles.releaseList.pages": "പേജുകൾ",
 	"mediafiles.releaseList.back": "പിന്നോട്ട്",

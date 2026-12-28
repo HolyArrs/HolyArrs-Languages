@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Faili ambazo hazikuhamishwa: {n}",
 	"library.tidy.undo": "Tendua upangaji wa mwisho",
 	"library.tidy.undone": "Faili zilizorudishwa: {n}",
-	"library.tidy.undoNote": "Faili ambazo upangaji wa mwisho ulihamisha: {n}. Kutendua kunazirudisha zilipokuwa.",
+	"library.tidy.undoNote": "Faili ambazo Tendua inaweza kurudisha zilipokuwa: {n}.",
 	"library.tidy.changed": "Folda imebadilika tangu orodha hii ilipotengenezwa. Hii ndiyo orodha mpya.",
 	"library.report.audio.one": "Lugha za sauti zimewekwa kwenye jina {n}",
 	"library.report.audio.many": "Lugha za sauti zimewekwa kwenye majina {n}",

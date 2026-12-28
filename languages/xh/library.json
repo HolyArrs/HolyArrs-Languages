@@ -504,7 +504,7 @@
 	"library.tidy.failed": "Iifayile ezingashenxiswanga: {n}",
 	"library.tidy.undo": "Buyisa umva ulungelelaniso lokugqibela",
 	"library.tidy.undone": "Iifayile ezibuyiselwe endaweni yazo: {n}",
-	"library.tidy.undoNote": "Iifayile ezishenxiswe lulungelelaniso lokugqibela: {n}. “Buyisa umva” izibuyisela apho bezikhona.",
+	"library.tidy.undoNote": "Iifayile onokuthi u-Buyisa umva azibuyisele apho bezikhona: {n}.",
 	"library.tidy.changed": "Ifolda itshintshile emva kokuba olu luhlu lwenziwe. Nalu uluhlu olutsha.",
 	"library.report.audio.one": "Iilwimi zesandi zimiselwe kwisihloko esi-{n}",
 	"library.report.audio.many": "Izihloko ezimiselwe iilwimi zesandi: {n}",

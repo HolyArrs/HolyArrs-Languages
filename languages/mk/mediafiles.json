@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Тука завршуваат Изданијата што ги отфрлате и погрешните преземања.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "испратено {date}",
+	"mediafiles.releaseList.triedAgain": "нов обид {date}",
 	"mediafiles.releaseList.since": "од {date}",
 	"mediafiles.releaseList.pages": "Страници",
 	"mediafiles.releaseList.back": "Назад",

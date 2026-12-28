@@ -118,6 +118,7 @@
 	"sources.groups.download": "Спампаваць",
 	"sources.groups.sent": "Адпраўлена",
 	"sources.groups.sentTo": "Адпраўлена ў спампоўвальнік {name}",
+	"sources.groups.waits": "Чаканне ліміту выбараў індэксатара, новая спроба {date}",
 	"sources.sites.category": "Катэгорыя",
 	"sources.sites.languages": "Мовы",
 	"sources.sites.language": "Мова",

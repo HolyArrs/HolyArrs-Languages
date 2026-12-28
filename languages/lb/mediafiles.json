@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "Releases, déi s de refuséiers, a falsch Downloads kommen heihinner.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "geschéckt {date}",
+	"mediafiles.releaseList.triedAgain": "nei Versuch {date}",
 	"mediafiles.releaseList.since": "zënter {date}",
 	"mediafiles.releaseList.pages": "Säiten",
 	"mediafiles.releaseList.back": "Zeréck",

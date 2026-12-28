@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "మీరు తిరస్కరించిన రిలీజ్‌లు మరియు తప్పు డౌన్‌లోడ్‌లు ఇక్కడికి వస్తాయి.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "పంపబడింది {date}",
+	"mediafiles.releaseList.triedAgain": "{date}న మళ్లీ ప్రయత్నించాం",
 	"mediafiles.releaseList.since": "{date} నుండి",
 	"mediafiles.releaseList.pages": "పేజీలు",
 	"mediafiles.releaseList.back": "వెనుకకు",

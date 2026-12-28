@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Ffeiliau na symudodd: {n}",
 	"library.tidy.undo": "Dadwneud y tacluso diwethaf",
 	"library.tidy.undone": "Ffeiliau wedi'u rhoi'n ôl: {n}",
-	"library.tidy.undoNote": "Ffeiliau a symudodd y tacluso diwethaf: {n}. Mae Dadwneud yn eu rhoi'n ôl lle roedden nhw.",
+	"library.tidy.undoNote": "Ffeiliau y gall Dadwneud eu rhoi'n ôl lle'r oeddent: {n}.",
 	"library.tidy.changed": "Mae'r ffolder wedi newid ers gwneud y rhestr hon. Dyma'r rhestr newydd.",
 	"library.report.audio.one": "Ieithoedd sain wedi'u gosod ar {n} teitl",
 	"library.report.audio.many": "Ieithoedd sain wedi'u gosod ar {n} teitl",

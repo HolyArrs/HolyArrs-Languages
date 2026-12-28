@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Бас тартқан Релиздер мен қате жүктеулер осында түседі.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "жіберілді {date}",
+	"mediafiles.releaseList.triedAgain": "қайта көру {date}",
 	"mediafiles.releaseList.since": "{date} бастап",
 	"mediafiles.releaseList.pages": "Беттер",
 	"mediafiles.releaseList.back": "Артқа",

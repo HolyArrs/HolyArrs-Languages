@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "Tagann eisiúintí a eitíonn tú agus íoslódálacha míchearta anseo.",
 	"mediafiles.releaseList.undoOf": "{word}: {name}",
 	"mediafiles.releaseList.sent": "le seoladh ar an {date}",
+	"mediafiles.releaseList.triedAgain": "trialfear arís {date}",
 	"mediafiles.releaseList.since": "ón {date}",
 	"mediafiles.releaseList.pages": "Leathanaigh",
 	"mediafiles.releaseList.back": "Siar",

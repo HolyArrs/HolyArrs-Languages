@@ -118,6 +118,7 @@
 	"sources.groups.download": "አውርድ",
 	"sources.groups.sent": "ተልኳል",
 	"sources.groups.sentTo": "ወደ {name} ተልኳል",
+	"sources.groups.waits": "የኢንዴክሰሩን የምርጫ ገደብ በመጠበቅ ላይ፣ {date} እንደገና ይሞከራል",
 	"sources.sites.category": "ምድብ",
 	"sources.sites.languages": "ቋንቋዎች",
 	"sources.sites.language": "ቋንቋ",

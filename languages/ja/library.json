@@ -498,7 +498,7 @@
 	"library.tidy.failed": "移動できなかったファイル：{n}",
 	"library.tidy.undo": "前回の整理を元に戻す",
 	"library.tidy.undone": "元に戻したファイル：{n}",
-	"library.tidy.undoNote": "前回の整理で移動したファイル：{n}。元に戻すと元の場所に戻ります。",
+	"library.tidy.undoNote": "「元に戻す」で元の場所に戻せるファイル：{n}。",
 	"library.tidy.changed": "この一覧を作った後にフォルダーが変わりました。新しい一覧です。",
 	"library.report.audio.one": "{n}件のタイトルに音声言語を設定しました",
 	"library.report.audio.many": "{n}件のタイトルに音声言語を設定しました",

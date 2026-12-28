@@ -118,6 +118,7 @@
 	"sources.groups.download": "다운로드",
 	"sources.groups.sent": "보냄",
 	"sources.groups.sentTo": "{name}(으)로 보냄",
+	"sources.groups.waits": "인덱서의 선택 한도를 기다리는 중, 다시 시도 {date}",
 	"sources.sites.category": "카테고리",
 	"sources.sites.languages": "언어",
 	"sources.sites.language": "언어",

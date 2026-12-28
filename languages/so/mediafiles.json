@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "Soosaarrada aad iska diiddo iyo soo dejinta khaldan halkan ayay yimaaddaan.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "la diri doono {date}",
+	"mediafiles.releaseList.triedAgain": "mar kale ayaa la isku dayayaa {date}",
 	"mediafiles.releaseList.since": "laga soo bilaabo {date}",
 	"mediafiles.releaseList.pages": "Bogagga",
 	"mediafiles.releaseList.back": "Gadaal",

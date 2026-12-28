@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Tu trafiają release'y, które odrzucisz, i błędne pobrania.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "wysłano {date}",
+	"mediafiles.releaseList.triedAgain": "kolejna próba {date}",
 	"mediafiles.releaseList.since": "od {date}",
 	"mediafiles.releaseList.pages": "Strony",
 	"mediafiles.releaseList.back": "Wstecz",

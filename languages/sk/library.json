@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Súbory, ktoré sa nepresunuli: {n}",
 	"library.tidy.undo": "Vrátiť posledné upratovanie",
 	"library.tidy.undone": "Vrátené súbory: {n}",
-	"library.tidy.undoNote": "Súbory presunuté posledným upratovaním: {n}. Vrátenie ich dá späť na pôvodné miesto.",
+	"library.tidy.undoNote": "Súbory, ktoré Späť môže vrátiť tam, kde boli: {n}.",
 	"library.tidy.changed": "Priečinok sa od vytvorenia tohto zoznamu zmenil. Tu je nový zoznam.",
 	"library.report.audio.one": "Jazyky zvuku nastavené pre {n} titul",
 	"library.report.audio.many": "Jazyky zvuku nastavené pre {n} titulov",

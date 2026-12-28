@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "Ir-rilaxxi li tiskarta u d-downloads il-ħżiena jaslu hawn.",
 	"mediafiles.releaseList.undoOf": "{word}: {name}",
 	"mediafiles.releaseList.sent": "mibgħut {date}",
+	"mediafiles.releaseList.triedAgain": "jerġa' jipprova {date}",
 	"mediafiles.releaseList.since": "minn {date}",
 	"mediafiles.releaseList.pages": "Paġni",
 	"mediafiles.releaseList.back": "Lura",

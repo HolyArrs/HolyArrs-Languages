@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "آپ کی مسترد کردہ ریلیزز اور غلط ڈاؤن لوڈ یہاں آتے ہیں۔",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "بھیجا {date}",
+	"mediafiles.releaseList.triedAgain": "{date} کو دوبارہ کوشش کی گئی",
 	"mediafiles.releaseList.since": "{date} سے",
 	"mediafiles.releaseList.pages": "صفحات",
 	"mediafiles.releaseList.back": "واپس",

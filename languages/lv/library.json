@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Nepārvietoti faili: {n}",
 	"library.tidy.undo": "Atsaukt pēdējo kārtošanu",
 	"library.tidy.undone": "Atlikti atpakaļ faili: {n}",
-	"library.tidy.undoNote": "Pēdējās kārtošanas pārvietotie faili: {n}. Atsaukšana tos noliek atpakaļ vietā.",
+	"library.tidy.undoNote": "Faili, ko Atsaukt var atlikt atpakaļ to vietā: {n}.",
 	"library.tidy.changed": "Mape ir mainījusies kopš šī saraksta izveides. Lūk, jaunais saraksts.",
 	"library.report.audio.one": "Audio valodas iestatītas {n} nosaukumam",
 	"library.report.audio.many": "Audio valodas iestatītas {n} nosaukumiem",

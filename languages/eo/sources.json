@@ -118,6 +118,7 @@
 	"sources.groups.download": "Elŝuti",
 	"sources.groups.sent": "Sendita",
 	"sources.groups.sentTo": "Sendita al {name}",
+	"sources.groups.waits": "Atendas la elektolimon de la indeksilo, nova provo {date}",
 	"sources.sites.category": "Kategorio",
 	"sources.sites.languages": "Lingvoj",
 	"sources.sites.language": "Lingvo",

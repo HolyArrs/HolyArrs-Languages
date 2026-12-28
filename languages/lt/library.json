@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Neperkelta failų: {n}",
 	"library.tidy.undo": "Atšaukti paskutinį tvarkymą",
 	"library.tidy.undone": "Grąžinta failų: {n}",
-	"library.tidy.undoNote": "Paskutinio tvarkymo perkelti failai: {n}. Atšaukus jie grąžinami į senas vietas.",
+	"library.tidy.undoNote": "Failai, kuriuos Anuliuoti gali grąžinti į buvusią vietą: {n}.",
 	"library.tidy.changed": "Aplankas pasikeitė nuo šio sąrašo sudarymo. Štai naujas sąrašas.",
 	"library.report.audio.one": "Garso kalbos nustatytos {n} kūriniui",
 	"library.report.audio.many": "Garso kalbos nustatytos {n} kūriniams",

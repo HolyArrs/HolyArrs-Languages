@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Skedarë që nuk u zhvendosën: {n}",
 	"library.tidy.undo": "Zhbëj rregullimin e fundit",
 	"library.tidy.undone": "Skedarë të kthyer: {n}",
-	"library.tidy.undoNote": "Skedarë që zhvendosi rregullimi i fundit: {n}. Zhbëj i kthen ku ishin.",
+	"library.tidy.undoNote": "Skedarë që Zhbëj mund t'i kthejë aty ku ishin: {n}.",
 	"library.tidy.changed": "Dosja ndryshoi që kur u bë kjo listë. Ja lista e re.",
 	"library.report.audio.one": "Gjuhët e audios u caktuan për {n} titull",
 	"library.report.audio.many": "Gjuhët e audios u caktuan për {n} tituj",

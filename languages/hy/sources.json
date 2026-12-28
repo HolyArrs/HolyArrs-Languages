@@ -118,6 +118,7 @@
 	"sources.groups.download": "Ներբեռնել",
 	"sources.groups.sent": "Ուղարկված",
 	"sources.groups.sentTo": "Ուղարկվեց {name}-ին",
+	"sources.groups.waits": "Սպասում է ինդեքսերի ընտրության սահմանին, կրկին կփորձվի {date}",
 	"sources.sites.category": "Կատեգորիա",
 	"sources.sites.languages": "Լեզուներ",
 	"sources.sites.language": "Լեզու",

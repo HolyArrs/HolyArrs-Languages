@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "Piblikasyon ou rejte ak move telechajman vin isit la.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "HolyArrs ap voye li {date}",
+	"mediafiles.releaseList.triedAgain": "HolyArrs pral eseye ankò {date}",
 	"mediafiles.releaseList.since": "depi {date}",
 	"mediafiles.releaseList.pages": "Paj",
 	"mediafiles.releaseList.back": "Retounen",

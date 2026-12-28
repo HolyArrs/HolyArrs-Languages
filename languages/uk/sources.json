@@ -118,6 +118,7 @@
 	"sources.groups.download": "Завантажити",
 	"sources.groups.sent": "Надіслано",
 	"sources.groups.sentTo": "Надіслано до {name}",
+	"sources.groups.waits": "Очікування ліміту вибору індексатора, повторна спроба {date}",
 	"sources.sites.category": "Категорія",
 	"sources.sites.languages": "Мови",
 	"sources.sites.language": "Мова",

@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "هغه خپرونې چې تاسو یې ردوئ او ناسم ښکته کول دلته راځي.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "ولېږل شو {date}",
+	"mediafiles.releaseList.triedAgain": "په {date} به بیا هڅه وشي",
 	"mediafiles.releaseList.since": "له {date} راهیسې",
 	"mediafiles.releaseList.pages": "پاڼې",
 	"mediafiles.releaseList.back": "شاته",

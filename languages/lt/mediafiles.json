@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Čia atsiduria jūsų atmesti Leidimai ir neteisingi atsisiuntimai.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "išsiųsta {date}",
+	"mediafiles.releaseList.triedAgain": "bus bandoma dar kartą {date}",
 	"mediafiles.releaseList.since": "nuo {date}",
 	"mediafiles.releaseList.pages": "Puslapiai",
 	"mediafiles.releaseList.back": "Atgal",

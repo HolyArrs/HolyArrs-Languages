@@ -118,6 +118,7 @@
 	"sources.groups.download": "I-download",
 	"sources.groups.sent": "Naipadala",
 	"sources.groups.sentTo": "Naipadala sa {name}",
+	"sources.groups.waits": "Naghihintay sa pick limit ng indexer, susubukan ulit {date}",
 	"sources.sites.category": "Kategorya",
 	"sources.sites.languages": "Mga wika",
 	"sources.sites.language": "Wika",

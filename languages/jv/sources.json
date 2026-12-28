@@ -118,6 +118,7 @@
 	"sources.groups.download": "Undhuh",
 	"sources.groups.sent": "Wis dikirim",
 	"sources.groups.sentTo": "Dikirim menyang {name}",
+	"sources.groups.waits": "Ngentèni wates pilihan indexer, dicoba manèh {date}",
 	"sources.sites.category": "Katégori",
 	"sources.sites.languages": "Basa",
 	"sources.sites.language": "Basa",

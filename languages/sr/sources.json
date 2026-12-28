@@ -118,6 +118,7 @@
 	"sources.groups.download": "Преузми",
 	"sources.groups.sent": "Послато",
 	"sources.groups.sentTo": "Послато у {name}",
+	"sources.groups.waits": "Чека се ограничење избора индексера, поново покушано {date}",
 	"sources.sites.category": "Категорија",
 	"sources.sites.languages": "Језици",
 	"sources.sites.language": "Језик",

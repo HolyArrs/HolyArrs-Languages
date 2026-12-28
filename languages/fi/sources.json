@@ -118,6 +118,7 @@
 	"sources.groups.download": "Lataa",
 	"sources.groups.sent": "Lähetetty",
 	"sources.groups.sentTo": "Lähetetty: {name}",
+	"sources.groups.waits": "Odotetaan indeksoijan valintarajaa, yritetään uudelleen {date}",
 	"sources.sites.category": "Luokka",
 	"sources.sites.languages": "Kielet",
 	"sources.sites.language": "Kieli",

@@ -118,6 +118,7 @@
 	"sources.groups.download": "ទាញយក",
 	"sources.groups.sent": "បានផ្ញើ",
 	"sources.groups.sentTo": "បានផ្ញើទៅ {name}",
+	"sources.groups.waits": "កំពុងរង់ចាំដែនកំណត់ការជ្រើសរបស់ indexer ព្យាយាមម្ដងទៀត {date}",
 	"sources.sites.category": "ប្រភេទ",
 	"sources.sites.languages": "ភាសា",
 	"sources.sites.language": "ភាសា",
