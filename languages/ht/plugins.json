@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Bay chak fichye fim ak seri yon nòt sou 100, sou pwòp paj li, sou paj Akèy ak sou paj chak fim.",
 	"plugins.about.flaresolverr": "Fè endeksè yo pase verifikasyon anti-robo yon sit (Cloudflare, DDoS-Guard) ak pwòp FlareSolverr ou.",
 	"plugins.about.ha-sync": "Voye evènman HolyArrs, chif kaptè yo ak sa k ap soti byento bay Home Assistant.",
+	"plugins.about.hymnarr": "Li bezwen pwòp kontenè asistan pa li. Li telechaje mizik ki nan lyen Spotify ak YouTube ou yo epi li kenbe lis mizik yo menm jan ak orijinal yo.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby ak Plex sou yon sèl paj “Ap jwe kounye a”, nan stil Tautulli. Kiyès k ap gade kisa, ak istorik epi estatistik.",
 	"plugins.about.language-checker": "Rejte piblikasyon HolyArrs refize paske yon lang odyo manke: yo bloke pou fim oswa epizòd sa a, epi HolyArrs chèche ankò.",
 	"plugins.about.music-checks": "Verifye mizik ou: chak fichye jwe jiska lafen, kantite moso ak dire yo koresponn ak albòm nan, etikèt anrejistreman yo kòrèk, epi verifikasyon AcoustID si ou vle. Li ka bloke move telechajman anvan enpòtasyon an.",

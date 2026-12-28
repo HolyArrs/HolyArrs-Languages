@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Gir kvar film- og seriefil ein poengsum opp til 100, på ei eiga side, på «Heim» og på kvar filmside.",
 	"plugins.about.flaresolverr": "Får indekserarar forbi botsjekken på ei side (Cloudflare, DDoS-Guard) med FlareSolverr som du køyrer sjølv.",
 	"plugins.about.ha-sync": "Sender hendingar, sensortal og komande utgivingar frå HolyArrs til Home Assistant.",
+	"plugins.about.hymnarr": "Treng sin eigen hjelpecontainer. Lastar ned musikken frå Spotify- og YouTube-lenkjene dine og held spelelistene i takt.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby og Plex på éi side som viser kva som blir spelt no, i Tautulli-stil. Kven som ser kva, pluss historikk og statistikk.",
 	"plugins.about.language-checker": "Avviser utgivingar som HolyArrs ikkje godtek fordi eit lydspråk manglar. Dei blir blokkerte for den filmen eller episoden, og HolyArrs søkjer på nytt.",
 	"plugins.about.music-checks": "Sjekkar musikken din: at kvar fil kan spelast til slutten, at talet på spor og lengdene stemmer med albumet, at opptakstaggane er rette, og AcoustID-treff om du vil. Kan stoppe dårlege nedlastingar før import.",

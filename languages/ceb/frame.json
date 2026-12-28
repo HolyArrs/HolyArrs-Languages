@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Itago ang sidebar",
 	"frame.sidebar.needsAttentionComma": ", kinahanglang tan-awon",
 	"frame.sidebar.needsAttention": "Kinahanglang tan-awon",
+	"frame.sidebar.sectionPages": "Mga page sa {name}",
 	"frame.top.back": "Balik",
 	"frame.top.forward": "Abante",
 	"frame.top.breadcrumb": "Breadcrumb",

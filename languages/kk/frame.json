@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Бүйір тақтаны жасыру",
 	"frame.sidebar.needsAttentionComma": ", назар аудару керек",
 	"frame.sidebar.needsAttention": "Назар аудару керек",
+	"frame.sidebar.sectionPages": "{name} бөліміндегі беттер",
 	"frame.top.back": "Артқа",
 	"frame.top.forward": "Алға",
 	"frame.top.breadcrumb": "Жол",

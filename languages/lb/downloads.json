@@ -1110,6 +1110,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision ouni HDR10 als Reserv",
 	"downloads.pr.traits.sdr_4k": "4K ouni HDR (SDR)",
+	"downloads.pr.traits.h264_4k": "4K an H.264 (dacks héichskaléiert)",
 	"downloads.pr.traits.executable": "Enthält e Programm",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (leeft bal iwwerall)",

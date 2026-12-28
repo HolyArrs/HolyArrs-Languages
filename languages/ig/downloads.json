@@ -1110,6 +1110,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision na-enweghị HDR10 ndabere",
 	"downloads.pr.traits.sdr_4k": "4K na-enweghị HDR (SDR)",
+	"downloads.pr.traits.h264_4k": "4K na H.264 (na-abụkarị nke e mere ka o buo)",
 	"downloads.pr.traits.executable": "Nwere program n'ime ya",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (na-akpọ ihe fọrọ nke nta ka ọ bụrụ ebe niile)",

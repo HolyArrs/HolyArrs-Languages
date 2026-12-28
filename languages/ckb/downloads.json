@@ -1110,6 +1110,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision بەبێ یەدەگی HDR10",
 	"downloads.pr.traits.sdr_4k": "4K بەبێ HDR (SDR)",
+	"downloads.pr.traits.h264_4k": "4K بە H.264 (زۆرجار گەورە کراوە)",
 	"downloads.pr.traits.executable": "بەرنامەیەکی تێدایە",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (نزیکەی لە هەموو شوێنێک پەخش دەبێت)",

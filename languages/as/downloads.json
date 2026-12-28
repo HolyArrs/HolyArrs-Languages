@@ -1110,6 +1110,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "HDR10 বিকল্প নথকা Dolby Vision",
 	"downloads.pr.traits.sdr_4k": "HDR নথকা 4K (SDR)",
+	"downloads.pr.traits.h264_4k": "H.264 ত 4K (প্ৰায়ে আপস্কেল কৰা)",
 	"downloads.pr.traits.executable": "এটা প্ৰ’গ্ৰাম আছে",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (প্ৰায় সকলোতে চলে)",

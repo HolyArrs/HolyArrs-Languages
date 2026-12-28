@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Skjul sidepanel",
 	"frame.sidebar.needsAttentionComma": ", kræver opmærksomhed",
 	"frame.sidebar.needsAttention": "Kræver opmærksomhed",
+	"frame.sidebar.sectionPages": "Sider i {name}",
 	"frame.top.back": "Tilbage",
 	"frame.top.forward": "Frem",
 	"frame.top.breadcrumb": "Brødkrumme",

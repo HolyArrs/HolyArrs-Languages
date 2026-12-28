@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Puntua cada fitxer de pel·lícula i sèrie sobre 100, a la seva pròpia pàgina, a Inici i a la pàgina de cada pel·lícula.",
 	"plugins.about.flaresolverr": "Fa passar els indexadors per la comprovació anti-bots d'un lloc (Cloudflare, DDoS-Guard) amb el FlareSolverr que executes.",
 	"plugins.about.ha-sync": "Envia a Home Assistant els esdeveniments de HolyArrs, recomptes per a sensors i les properes estrenes.",
+	"plugins.about.hymnarr": "Necessita el seu propi contenidor auxiliar. Baixa la música dels teus enllaços de Spotify i YouTube i manté les llistes de reproducció al dia.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby i Plex en una sola pàgina d'ara en reproducció, estil Tautulli. Qui mira què, amb historial i estadístiques.",
 	"plugins.about.language-checker": "Descarta les versions que HolyArrs rebutja per falta d'un idioma d'àudio: es bloquegen per a aquella pel·lícula o episodi i es torna a cercar.",
 	"plugins.about.music-checks": "Revisa la música: cada fitxer sona sencer, nombre i durada de pistes quadren amb l'àlbum, les etiquetes de gravació coincideixen, AcoustID opcional. Pot aturar males baixades abans d'importar.",

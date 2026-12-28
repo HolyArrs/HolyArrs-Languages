@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Сакриј бочну траку",
 	"frame.sidebar.needsAttentionComma": ", захтева пажњу",
 	"frame.sidebar.needsAttention": "Захтева пажњу",
+	"frame.sidebar.sectionPages": "Странице у одељку {name}",
 	"frame.top.back": "Назад",
 	"frame.top.forward": "Напред",
 	"frame.top.breadcrumb": "Путања",

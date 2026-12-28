@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "サイドバーを隠す",
 	"frame.sidebar.needsAttentionComma": "、要確認",
 	"frame.sidebar.needsAttention": "要確認",
+	"frame.sidebar.sectionPages": "{name} のページ",
 	"frame.top.back": "戻る",
 	"frame.top.forward": "進む",
 	"frame.top.breadcrumb": "パンくずリスト",

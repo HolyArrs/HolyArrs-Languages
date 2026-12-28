@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Ocjenjuje svaki fajl filma i serije od 100, na vlastitoj stranici, na Početnoj i na stranici svakog filma.",
 	"plugins.about.flaresolverr": "Provodi indeksere kroz provjeru botova stranice (Cloudflare, DDoS-Guard) pomoću FlareSolverra koji pokrećeš.",
 	"plugins.about.ha-sync": "Šalje HolyArrs događaje, brojeve za senzore i nadolazeća izdanja u Home Assistant.",
+	"plugins.about.hymnarr": "Treba mu vlastiti pomoćni kontejner. Preuzima muziku sa tvojih Spotify i YouTube linkova i drži playliste usklađenim.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby i Plex na jednoj stranici „sada se gleda“, u stilu Tautullija. Ko šta gleda, uz historiju i statistiku.",
 	"plugins.about.language-checker": "Odbija izdanja koja HolyArrs ne prihvata jer nedostaje jezik zvuka: blokiraju se za taj film ili epizodu i traži se ponovo.",
 	"plugins.about.music-checks": "Provjerava muziku: svaki fajl svira do kraja, broj i trajanje pjesama odgovaraju albumu, oznake snimaka se slažu, opcionalno AcoustID. Može zaustaviti loša preuzimanja prije uvoza.",

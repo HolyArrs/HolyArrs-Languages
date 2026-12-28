@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Piilota sivupalkki",
 	"frame.sidebar.needsAttentionComma": ", vaatii huomiota",
 	"frame.sidebar.needsAttention": "Vaatii huomiota",
+	"frame.sidebar.sectionPages": "Sivut osiossa {name}",
 	"frame.top.back": "Takaisin",
 	"frame.top.forward": "Eteenpäin",
 	"frame.top.breadcrumb": "Polku",

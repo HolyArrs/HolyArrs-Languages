@@ -1103,6 +1103,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision ที่ไม่มี HDR10 สำรอง",
 	"downloads.pr.traits.sdr_4k": "4K ที่ไม่มี HDR (SDR)",
+	"downloads.pr.traits.h264_4k": "4K แบบ H.264 (มักขยายมาจากขั้นที่ต่ำกว่า)",
 	"downloads.pr.traits.executable": "มีโปรแกรมอยู่ข้างใน",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (เล่นได้แทบทุกที่)",

@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Dhelikna sidebar",
 	"frame.sidebar.needsAttentionComma": ", perlu digatèkaké",
 	"frame.sidebar.needsAttention": "Perlu digatèkaké",
+	"frame.sidebar.sectionPages": "Kaca ing {name}",
 	"frame.top.back": "Mbalik",
 	"frame.top.forward": "Maju",
 	"frame.top.breadcrumb": "Urutan kaca",

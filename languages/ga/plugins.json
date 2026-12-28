@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Tugann sé scór as 100 do gach comhad scannáin agus sraithe teilifíse, ar a leathanach féin, ar an leathanach baile agus ar leathanach gach scannáin.",
 	"plugins.about.flaresolverr": "Tugann sé innéacsóirí thar sheiceáil róbat suímh (Cloudflare, DDoS-Guard) leis an FlareSolverr atá á rith agat.",
 	"plugins.about.ha-sync": "Seolann sé imeachtaí HolyArrs, comhairimh do bhraiteoirí agus eisiúintí atá le teacht chuig Home Assistant.",
+	"plugins.about.hymnarr": "Tá a choimeádán cúnta féin ag teastáil uaidh. Íoslódálann sé an ceol ó do naisc Spotify agus YouTube agus coinníonn sé na seinmliostaí ag teacht leis na cinn bhunaidh.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby agus Plex ar aon leathanach amháin a thaispeánann cad atá á sheinm anois, i stíl Tautulli. Cé atá ag féachaint ar cad, mar aon le stair agus staitisticí.",
 	"plugins.about.language-checker": "Eitíonn sé eisiúintí a ndiúltaíonn HolyArrs dóibh toisc teanga fuaime a bheith ar iarraidh, sa chaoi go mblocáiltear iad don scannán nó don eipeasóid sin agus go ndéantar cuardach arís.",
 	"plugins.about.music-checks": "Seiceálann sé do chuid ceoil: go seinneann gach comhad go dtí an deireadh, go bhfuil líon agus fad na rianta ag teacht leis an albam, go bhfuil clibeanna na dtaifeadtaí ceart, agus meaitseáil AcoustID más mian leat. Is féidir leis drochíoslódálacha a stopadh roimh an iompórtáil.",

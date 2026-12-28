@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Kache ba lateral la",
 	"frame.sidebar.needsAttentionComma": ", bezwen atansyon",
 	"frame.sidebar.needsAttention": "Bezwen atansyon",
+	"frame.sidebar.sectionPages": "Paj ki nan {name}",
 	"frame.top.back": "Retounen",
 	"frame.top.forward": "Ale devan",
 	"frame.top.breadcrumb": "Chemen paj la",

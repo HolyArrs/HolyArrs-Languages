@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Memberi skor daripada 100 kepada setiap fail filem dan rancangan TV, di halamannya sendiri, di Utama dan di setiap halaman filem.",
 	"plugins.about.flaresolverr": "Membantu pengindeks melepasi semakan bot laman (Cloudflare, DDoS-Guard) dengan FlareSolverr anda.",
 	"plugins.about.ha-sync": "Menghantar acara HolyArrs, kiraan sensor dan keluaran akan datang ke Home Assistant.",
+	"plugins.about.hymnarr": "Memerlukan bekas pembantunya sendiri. Memuat turun muzik daripada pautan Spotify dan YouTube anda serta memastikan senarai main sentiasa sepadan.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby dan Plex dalam satu halaman sedang dimainkan, gaya Tautulli. Siapa tonton apa, serta sejarah dan statistik.",
 	"plugins.about.language-checker": "Menolak keluaran yang HolyArrs tolak kerana tiada bahasa audio, supaya disekat untuk filem atau episod itu dan dicari semula.",
 	"plugins.about.music-checks": "Menyemak muzik: setiap fail dimainkan hingga habis, bilangan dan panjang lagu sepadan dengan album, tag rakaman betul, AcoustID pilihan. Boleh hentikan muat turun rosak.",

@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "ເຊື່ອງແຖບດ້ານຂ້າງ",
 	"frame.sidebar.needsAttentionComma": ", ຕ້ອງກວດເບິ່ງ",
 	"frame.sidebar.needsAttention": "ຕ້ອງກວດເບິ່ງ",
+	"frame.sidebar.sectionPages": "ໜ້າຕ່າງໆໃນ {name}",
 	"frame.top.back": "ກັບຄືນ",
 	"frame.top.forward": "ໄປທາງໜ້າ",
 	"frame.top.breadcrumb": "ເສັ້ນທາງຂອງໜ້າ",

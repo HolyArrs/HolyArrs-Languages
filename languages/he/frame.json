@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "הסתרת סרגל הצד",
 	"frame.sidebar.needsAttentionComma": ", דורש תשומת לב",
 	"frame.sidebar.needsAttention": "דורש תשומת לב",
+	"frame.sidebar.sectionPages": "עמודים בקטע {name}",
 	"frame.top.back": "חזרה",
 	"frame.top.forward": "קדימה",
 	"frame.top.breadcrumb": "נתיב ניווט",

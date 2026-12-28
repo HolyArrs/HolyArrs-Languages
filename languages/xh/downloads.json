@@ -1110,6 +1110,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "I-Dolby Vision engenayo i-HDR10 njengokhetho lwesibini",
 	"downloads.pr.traits.sdr_4k": "I-4K engenayo i-HDR (SDR)",
+	"downloads.pr.traits.h264_4k": "I-4K nge-H.264 (ihlala ikhulisiwe)",
 	"downloads.pr.traits.executable": "Inesoftwe ngaphakathi",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (idlala phantse naphi na)",

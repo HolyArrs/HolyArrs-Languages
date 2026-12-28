@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Ẩn thanh bên",
 	"frame.sidebar.needsAttentionComma": "; cần chú ý",
 	"frame.sidebar.needsAttention": "Cần chú ý",
+	"frame.sidebar.sectionPages": "Các trang trong {name}",
 	"frame.top.back": "Quay lại",
 	"frame.top.forward": "Tiến tới",
 	"frame.top.breadcrumb": "Đường dẫn trang",

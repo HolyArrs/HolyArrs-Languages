@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Chấm điểm mọi tệp phim lẻ và phim bộ theo thang 100, trên trang riêng, trên Trang chủ và trên trang của từng phim.",
 	"plugins.about.flaresolverr": "Giúp Trình chỉ mục vượt kiểm tra bot của trang (Cloudflare, DDoS-Guard) bằng FlareSolverr bạn chạy.",
 	"plugins.about.ha-sync": "Gửi sự kiện HolyArrs, số đếm cảm biến và các bản sắp ra mắt sang Home Assistant.",
+	"plugins.about.hymnarr": "Cần một container phụ trợ riêng. Tải nhạc từ các liên kết Spotify và YouTube của bạn và giữ cho danh sách phát luôn khớp.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby và Plex trong một trang đang phát, kiểu Tautulli. Ai đang xem gì, kèm lịch sử và thống kê.",
 	"plugins.about.language-checker": "Từ chối các bản phát hành HolyArrs loại vì thiếu ngôn ngữ âm thanh, chặn chúng cho phim hoặc tập đó và tìm lại.",
 	"plugins.about.music-checks": "Kiểm tra nhạc: mọi tệp phát đến hết, số bài và độ dài khớp album, thẻ bản thu đúng, tùy chọn khớp AcoustID. Có thể chặn bản tải lỗi trước khi nhập.",

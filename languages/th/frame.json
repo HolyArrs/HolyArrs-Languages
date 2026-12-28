@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "ซ่อนแถบด้านข้าง",
 	"frame.sidebar.needsAttentionComma": " ต้องดูแล",
 	"frame.sidebar.needsAttention": "ต้องดูแล",
+	"frame.sidebar.sectionPages": "หน้าใน {name}",
 	"frame.top.back": "ย้อนกลับ",
 	"frame.top.forward": "ไปข้างหน้า",
 	"frame.top.breadcrumb": "เส้นทางนำทาง",

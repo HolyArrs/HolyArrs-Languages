@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "ለእያንዳንዱ የፊልም እና የተከታታይ ፋይል ከ100 ውጤት ይሰጣል፣ በራሱ ገጽ፣ በመነሻ እና በእያንዳንዱ የፊልም ገጽ ላይ።",
 	"plugins.about.flaresolverr": "በሚያሄዱት FlareSolverr ኢንዴክሰሮችን የጣቢያን የቦት ፍተሻ (Cloudflare፣ DDoS-Guard) ያሳልፋል።",
 	"plugins.about.ha-sync": "የHolyArrs ክስተቶችን፣ የሴንሰር ቆጠራዎችን እና መጪ ልቀቶችን ወደ Home Assistant ይልካል።",
+	"plugins.about.hymnarr": "የራሱ ረዳት ኮንቴይነር ያስፈልገዋል። ከSpotify እና YouTube አገናኞችዎ ሙዚቃውን ያወርዳል፣ አጫዋች ዝርዝሮችንም ከምንጩ ጋር እኩል ያቆያል።",
 	"plugins.about.jemplex": "Jemplex፦ Jellyfin፣ Emby እና Plex በአንድ አሁን እየታየ ገጽ፣ በTautulli ዘይቤ። ማን ምን እያየ እንደሆነ፣ ታሪክ እና ስታቲስቲክስ።",
 	"plugins.about.language-checker": "HolyArrs በጎደለ የድምፅ ቋንቋ ምክንያት የማይቀበላቸውን ልቀቶች ይከለክላል፤ ለዚያ ፊልም ወይም ክፍል ታግደው እንደገና ይፈለጋል።",
 	"plugins.about.music-checks": "ሙዚቃዎን ይፈትሻል፦ እያንዳንዱ ፋይል እስከ መጨረሻ ይጫወታል፣ የትራኮች ብዛትና ርዝመት ከአልበሙ ይመሳሰላል፣ የቅጂ መለያዎች ይስማማሉ፣ አማራጭ AcoustID ማዛመድ። መጥፎ ውርዶችን ከማስገባት በፊት ያቆማል።",

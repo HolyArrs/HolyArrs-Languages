@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "شاردنەوەی شریتی لاتەنیشت",
 	"frame.sidebar.needsAttentionComma": "، پێویستی بە سەرنجە",
 	"frame.sidebar.needsAttention": "پێویستی بە سەرنجە",
+	"frame.sidebar.sectionPages": "پەڕەکانی ناو {name}",
 	"frame.top.back": "گەڕانەوە",
 	"frame.top.forward": "بۆ پێشەوە",
 	"frame.top.breadcrumb": "ڕێڕەوی پەڕە",

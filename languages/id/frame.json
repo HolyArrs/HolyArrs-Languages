@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Sembunyikan sidebar",
 	"frame.sidebar.needsAttentionComma": ", perlu perhatian",
 	"frame.sidebar.needsAttention": "Perlu perhatian",
+	"frame.sidebar.sectionPages": "Halaman di {name}",
 	"frame.top.back": "Kembali",
 	"frame.top.forward": "Maju",
 	"frame.top.breadcrumb": "Breadcrumb",

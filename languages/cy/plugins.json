@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Yn sgorio pob ffeil ffilm a chyfres deledu allan o 100, ar ei dudalen ei hun, ar Cartref ac ar dudalen pob ffilm.",
 	"plugins.about.flaresolverr": "Yn cael Mynegeiwyr heibio gwiriad bot gwefan (Cloudflare, DDoS-Guard) gyda'r FlareSolverr rydych chi'n ei redeg.",
 	"plugins.about.ha-sync": "Yn anfon digwyddiadau HolyArrs, cyfrifon synwyryddion a datganiadau sydd ar ddod i Home Assistant.",
+	"plugins.about.hymnarr": "Mae angen ei gynhwysydd cynorthwyol ei hun arno. Mae'n lawrlwytho'r gerddoriaeth o'ch dolenni Spotify a YouTube ac yn cadw rhestrau chwarae yn gyson.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby a Plex ar un dudalen yn chwarae nawr, yn null Tautulli. Pwy sy'n gwylio beth, ynghyd â hanes ac ystadegau.",
 	"plugins.about.language-checker": "Yn gwrthod datganiadau nad yw HolyArrs yn eu derbyn am fod iaith sain ar goll: cânt eu rhwystro i'r ffilm neu bennod honno a chwilir eto.",
 	"plugins.about.music-checks": "Yn gwirio'ch cerddoriaeth: pob ffeil yn chwarae i'r diwedd, nifer a hyd traciau'n cyfateb, tagiau recordio'n cytuno, AcoustID dewisol. Gall atal lawrlwythiadau gwael cyn mewnforio.",

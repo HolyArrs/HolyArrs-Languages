@@ -1110,6 +1110,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision bê alternatîfa HDR10",
 	"downloads.pr.traits.sdr_4k": "4K bê HDR (SDR)",
+	"downloads.pr.traits.h264_4k": "4K di H.264 de (gelek caran hatiye mezinkirin)",
 	"downloads.pr.traits.executable": "Bernameyek tê de ye",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (hema hema li her derê dixebite)",

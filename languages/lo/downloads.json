@@ -1110,6 +1110,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision ທີ່ບໍ່ມີ HDR10 ສຳຮອງ",
 	"downloads.pr.traits.sdr_4k": "4K ທີ່ບໍ່ມີ HDR (SDR)",
+	"downloads.pr.traits.h264_4k": "4K ໃນ H.264 (ມັກຂະຫຍາຍພາບຈາກຄວາມລະອຽດຕ່ຳ)",
 	"downloads.pr.traits.executable": "ມີໂປຣແກຣມຢູ່ໃນນັ້ນ",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (ຫຼິ້ນໄດ້ເກືອບທຸກບ່ອນ)",

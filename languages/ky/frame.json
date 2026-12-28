@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Каптал панелди жашыруу",
 	"frame.sidebar.needsAttentionComma": ", көңүл буруу керек",
 	"frame.sidebar.needsAttention": "Көңүл буруу керек",
+	"frame.sidebar.sectionPages": "{name} бөлүмүндөгү барактар",
 	"frame.top.back": "Артка",
 	"frame.top.forward": "Алдыга",
 	"frame.top.breadcrumb": "Барактын жолу",

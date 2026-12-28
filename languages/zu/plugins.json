@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Inikeza ifayela ngalinye lefilimu nohlelo lwe-TV amaphuzu aku-100, ekhasini layo, Ekhaya nasekhasini lefilimu ngayinye.",
 	"plugins.about.flaresolverr": "Idlulisa ama-Indexer ekuhloleni kwamarobhothi kwesayithi (Cloudflare, DDoS-Guard) nge-FlareSolverr oyiqhubayo.",
 	"plugins.about.ha-sync": "Ithumela imicimbi ye-HolyArrs, izibalo zezinzwa nokukhishwa okuzayo ku-Home Assistant.",
+	"plugins.about.hymnarr": "Idinga isiqukathi sayo esisizayo. Ilanda umculo kumalinki akho e-Spotify nawe-YouTube futhi igcine izinhlu zokudlalayo zihambisana.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby ne-Plex ekhasini elilodwa elidlalwa manje, ngesitayela se-Tautulli. Ubani obukeleni, kanye nomlando nezibalo.",
 	"plugins.about.language-checker": "Yenqaba ukukhishwa i-HolyArrs ekwalayo ngenxa yolimi lomsindo olungekho, ikuvimbele kuleyo filimu noma isiqephu bese isesha futhi.",
 	"plugins.about.music-checks": "Ihlola umculo: yonke ifayela idlala kuze kuphele, inani nobude bamathrekhi kufana ne-albhamu, amathegi okurekhoda alungile, ne-AcoustID uma uthanda. Imisa ukulanda okubi kungakangeniswa.",

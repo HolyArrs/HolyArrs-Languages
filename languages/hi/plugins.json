@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "हर मूवी और टीवी शो फ़ाइल को 100 में से स्कोर देता है, अपने अलग पेज पर, होम पर और हर मूवी के पेज पर।",
 	"plugins.about.flaresolverr": "आपके FlareSolverr से इंडेक्सर को साइट की बॉट जांच (Cloudflare, DDoS-Guard) से पार कराता है।",
 	"plugins.about.ha-sync": "HolyArrs के इवेंट, सेंसर गिनती और आने वाली रिलीज़ Home Assistant को भेजता है।",
+	"plugins.about.hymnarr": "इसे अपना अलग सहायक कंटेनर चाहिए। आपके Spotify और YouTube लिंक से संगीत डाउनलोड करता है और प्लेलिस्ट को मूल प्लेलिस्ट जैसा ही रखता है।",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby और Plex एक ही 'अभी चल रहा' पेज पर, Tautulli जैसा। कौन क्या देख रहा है, साथ में इतिहास और आंकड़े।",
 	"plugins.about.language-checker": "ऑडियो भाषा न होने पर HolyArrs जिन रिलीज़ को मना करता है उन्हें ठुकराता है, ताकि वे उस फ़िल्म या एपिसोड के लिए ब्लॉक हों और फिर खोज हो।",
 	"plugins.about.music-checks": "आपका म्यूज़िक जांचता है: हर फ़ाइल पूरी चले, ट्रैक संख्या और लंबाई मेल खाए, रिकॉर्डिंग टैग सही हों, AcoustID वैकल्पिक। खराब डाउनलोड रोक सकता है।",

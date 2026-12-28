@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Peida külgriba",
 	"frame.sidebar.needsAttentionComma": ", vajab tähelepanu",
 	"frame.sidebar.needsAttention": "Vajab tähelepanu",
+	"frame.sidebar.sectionPages": "Lehed jaotises {name}",
 	"frame.top.back": "Tagasi",
 	"frame.top.forward": "Edasi",
 	"frame.top.breadcrumb": "Leivapuru rada",

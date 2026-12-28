@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Folaigh an taobhbharra",
 	"frame.sidebar.needsAttentionComma": ", aird ag teastáil",
 	"frame.sidebar.needsAttention": "Aird ag teastáil",
+	"frame.sidebar.sectionPages": "Leathanaigh sa roinn {name}",
 	"frame.top.back": "Siar",
 	"frame.top.forward": "Ar aghaidh",
 	"frame.top.breadcrumb": "Mionrian",

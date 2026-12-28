@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Amaga la barra lateral",
 	"frame.sidebar.needsAttentionComma": ", requereix atenció",
 	"frame.sidebar.needsAttention": "Requereix atenció",
+	"frame.sidebar.sectionPages": "Pàgines de {name}",
 	"frame.top.back": "Enrere",
 	"frame.top.forward": "Endavant",
 	"frame.top.breadcrumb": "Ruta de navegació",

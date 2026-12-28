@@ -1103,6 +1103,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision uden HDR10-reserve",
 	"downloads.pr.traits.sdr_4k": "4K uden HDR (SDR)",
+	"downloads.pr.traits.h264_4k": "4K i H.264 (ofte opskaleret)",
 	"downloads.pr.traits.executable": "Indeholder et program",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (afspilles næsten overalt)",

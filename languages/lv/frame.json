@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Paslēpt sānjoslu",
 	"frame.sidebar.needsAttentionComma": ", jāpievērš uzmanība",
 	"frame.sidebar.needsAttention": "Jāpievērš uzmanība",
+	"frame.sidebar.sectionPages": "Lapas sadaļā {name}",
 	"frame.top.back": "Atpakaļ",
 	"frame.top.forward": "Uz priekšu",
 	"frame.top.breadcrumb": "Navigācijas ceļš",

@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Skryť bočný panel",
 	"frame.sidebar.needsAttentionComma": ", vyžaduje pozornosť",
 	"frame.sidebar.needsAttention": "Vyžaduje pozornosť",
+	"frame.sidebar.sectionPages": "Stránky v sekcii {name}",
 	"frame.top.back": "Späť",
 	"frame.top.forward": "Dopredu",
 	"frame.top.breadcrumb": "Cesta stránkou",

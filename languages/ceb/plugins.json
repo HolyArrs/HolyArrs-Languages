@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Mohatag ug score nga hangtod 100 sa matag file sa pelikula ug TV show, sa kaugalingong page niini, sa Home ug sa page sa matag pelikula.",
 	"plugins.about.flaresolverr": "Palusoton ang mga indexer sa bot check sa usa ka site (Cloudflare, DDoS-Guard) gamit ang FlareSolverr nga imong gipadagan.",
 	"plugins.about.ha-sync": "Magpadala sa Home Assistant ug mga event sa HolyArrs, mga ihap sa sensor ug mga umaabot nga release.",
+	"plugins.about.hymnarr": "Nagkinahanglan og kaugalingong helper container. Mag-download sa musika gikan sa imong mga link sa Spotify ug YouTube ug magpabiling parehas ang mga playlist.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby ug Plex sa usa ka page sa gina-play karon, sama sa Tautulli. Kinsay nagtan-aw ug unsa, apil ang history ug stats.",
 	"plugins.about.language-checker": "Isalikway ang mga release nga dili dawaton sa HolyArrs tungod sa kulang nga pinulongan sa audio, aron ma-block kini para niana nga pelikula o episode ug mangita pag-usab.",
 	"plugins.about.music-checks": "Susihon ang imong musika: ma-play ba ang matag file hangtod sa katapusan, tugma ba sa album ang ihap ug gitas-on sa mga track, husto ba ang mga tag sa recording, ug kon gusto nimo, ang AcoustID. Makapugong sa mga guba nga download sa dili pa i-import.",

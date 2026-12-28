@@ -1103,6 +1103,7 @@
 	"downloads.pr.traits.dv": "杜比視界",
 	"downloads.pr.traits.dv_no_fallback": "沒有 HDR10 備援的 Dolby Vision",
 	"downloads.pr.traits.sdr_4k": "無 HDR 的 4K（SDR）",
+	"downloads.pr.traits.h264_4k": "H.264 編碼的 4K（常為升頻畫質）",
 	"downloads.pr.traits.executable": "含有程式",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264(幾乎到處都能播放)",

@@ -1110,6 +1110,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision tanpa cadhangan HDR10",
 	"downloads.pr.traits.sdr_4k": "4K tanpa HDR (SDR)",
+	"downloads.pr.traits.h264_4k": "4K ing H.264 (asring asil upscale)",
 	"downloads.pr.traits.executable": "Ngemot program",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (bisa diputer mèh ing endi waé)",

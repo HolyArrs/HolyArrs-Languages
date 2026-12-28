@@ -1103,6 +1103,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "HDR10 උපස්ථයක් නැති Dolby Vision",
 	"downloads.pr.traits.sdr_4k": "HDR නැති 4K (SDR)",
+	"downloads.pr.traits.h264_4k": "H.264 හි 4K (බොහෝ විට ඉහළට විශාල කළ)",
 	"downloads.pr.traits.executable": "වැඩසටහනක් අඩංගුයි",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (පාහේ සෑම තැනම වාදනය වේ)",

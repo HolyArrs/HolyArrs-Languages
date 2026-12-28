@@ -1103,6 +1103,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision bez rezervnog HDR10",
 	"downloads.pr.traits.sdr_4k": "4K bez HDR-a (SDR)",
+	"downloads.pr.traits.h264_4k": "4K u H.264 (često povećana rezolucija)",
 	"downloads.pr.traits.executable": "Sadrži program",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (radi gotovo svugdje)",

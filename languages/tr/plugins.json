@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Her film ve dizi dosyasını 100 üzerinden puanlar: kendi sayfasında, Ana sayfada ve her filmin sayfasında.",
 	"plugins.about.flaresolverr": "Çalıştırdığınız FlareSolverr ile indeksleyicilerin bir sitenin bot denetimini (Cloudflare, DDoS-Guard) geçmesini sağlar.",
 	"plugins.about.ha-sync": "HolyArrs olaylarını, sensör sayılarını ve yaklaşan çıkışları Home Assistant'a gönderir.",
+	"plugins.about.hymnarr": "Kendi yardımcı konteynerine ihtiyaç duyar. Spotify ve YouTube bağlantılarından müzikleri indirir ve çalma listelerini eşit tutar.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby ve Plex tek bir “şimdi oynatılıyor” sayfasında, Tautulli tarzında. Kim ne izliyor, geçmiş ve istatistiklerle.",
 	"plugins.about.language-checker": "HolyArrs'ın eksik ses dili yüzünden reddettiği sürümleri geri çevirir, o film ya da bölüm için engeller ve yeniden arar.",
 	"plugins.about.music-checks": "Müziğinizi denetler: her dosya sonuna kadar çalar, parça sayısı ve süreleri albümle eşleşir, kayıt etiketleri tutar, isteğe bağlı AcoustID. Kötü indirmeleri içe aktarmadan durdurur.",

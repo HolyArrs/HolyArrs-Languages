@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Falaich am bàr-taoibh",
 	"frame.sidebar.needsAttentionComma": ", feumach air aire",
 	"frame.sidebar.needsAttention": "Feumach air aire",
+	"frame.sidebar.sectionPages": "Duilleagan ann an {name}",
 	"frame.top.back": "Air ais",
 	"frame.top.forward": "Air adhart",
 	"frame.top.breadcrumb": "Slighe na duilleige",

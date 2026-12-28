@@ -1110,6 +1110,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision nga walay reserbang HDR10",
 	"downloads.pr.traits.sdr_4k": "4K nga walay HDR (SDR)",
+	"downloads.pr.traits.h264_4k": "4K sa H.264 (kasagaran gi-upscale)",
 	"downloads.pr.traits.executable": "Naay sulod nga program",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (mo-play halos bisan asa)",

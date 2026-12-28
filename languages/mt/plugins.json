@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Jagħti punteġġ minn 100 lil kull fajl ta' film u serje televiżiva, f'paġna għalih, fil-paġna tal-Bidu u fil-paġna ta' kull film.",
 	"plugins.about.flaresolverr": "Jgħaddi l-indexers mill-kontroll kontra l-bots ta' sit (Cloudflare, DDoS-Guard) bil-FlareSolverr li tħaddem int.",
 	"plugins.about.ha-sync": "Jibgħat lil Home Assistant l-avvenimenti ta' HolyArrs, l-għadd tas-sensers u l-ħruġ li ġej.",
+	"plugins.about.hymnarr": "Jeħtieġ kontejner ta' għajnuna tiegħu stess. Iniżżel il-mużika mil-links tiegħek ta' Spotify u YouTube u jżomm il-playlists allinjati.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby u Plex f'paġna waħda ta' x'qed jintwera, bħal Tautulli. Min qed jara xiex, bil-kronoloġija u l-istatistika.",
 	"plugins.about.language-checker": "Jiskarta r-rilaxxi li HolyArrs jirrifjuta għax tonqos lingwa tal-awdjo, biex jiġu mblukkati għal dak il-film jew episodju u jerġa' jfittex.",
 	"plugins.about.music-checks": "Jiċċekkja l-mużika tiegħek: kull fajl jindaqq sal-aħħar, l-għadd u t-tul tat-trekks jaqblu mal-album, it-tags tar-reġistrazzjoni huma korretti, u jekk trid iqabbel b'AcoustID. Jista' jwaqqaf downloads ħżiena qabel l-importazzjoni.",

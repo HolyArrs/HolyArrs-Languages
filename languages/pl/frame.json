@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Ukryj pasek boczny",
 	"frame.sidebar.needsAttentionComma": ", wymaga uwagi",
 	"frame.sidebar.needsAttention": "Wymaga uwagi",
+	"frame.sidebar.sectionPages": "Strony w sekcji {name}",
 	"frame.top.back": "Wstecz",
 	"frame.top.forward": "Dalej",
 	"frame.top.breadcrumb": "Ścieżka nawigacji",

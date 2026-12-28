@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Скриј ја страничната лента",
 	"frame.sidebar.needsAttentionComma": ", бара внимание",
 	"frame.sidebar.needsAttention": "Бара внимание",
+	"frame.sidebar.sectionPages": "Страници во {name}",
 	"frame.top.back": "Назад",
 	"frame.top.forward": "Напред",
 	"frame.top.breadcrumb": "Патека",

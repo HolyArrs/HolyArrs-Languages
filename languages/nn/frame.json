@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Gøym sidestolpen",
 	"frame.sidebar.needsAttentionComma": ", treng merksemd",
 	"frame.sidebar.needsAttention": "Treng merksemd",
+	"frame.sidebar.sectionPages": "Sider i {name}",
 	"frame.top.back": "Tilbake",
 	"frame.top.forward": "Fram",
 	"frame.top.breadcrumb": "Brødsmulesti",

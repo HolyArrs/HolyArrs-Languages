@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Bheir e sgòr a-mach à 100 do gach faidhle film is prògraim TV, air duilleag dha fhèin, air “Dachaigh” is air duilleag gach film.",
 	"plugins.about.flaresolverr": "Bheir e inneacsairean seachad air sgrùdadh bhotaichean làraich (Cloudflare, DDoS-Guard) leis an FlareSolverr a tha thu a’ ruith.",
 	"plugins.about.ha-sync": "Cuiridh e tachartasan HolyArrs, àireamhan airson mhothachairean is tiotalan ri thighinn gu Home Assistant.",
+	"plugins.about.hymnarr": "Feumaidh e soitheach-cuideachaidh dha fhèin. Luchdaichidh e a-nuas an ceòl o na ceanglaichean Spotify is YouTube agad agus cumaidh e na liostaichean-cluiche co-ionnan ris an fheadhainn thùsail.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby is Plex air aon duilleag a sheallas na tha a’ cluich, ann an stoidhle Tautulli. Cò tha a’ coimhead air dè, le eachdraidh is stadastaireachd.",
 	"plugins.about.language-checker": "Cha ghabh e ri sgaoilidhean a dhiùltas HolyArrs a chionn ’s gu bheil cànan fuaime a dhìth, mar sin thèid am bacadh airson an fhilm no an eapasoid sin is thèid lorg a-rithist.",
 	"plugins.about.music-checks": "Nì e sgrùdadh air a’ cheòl agad: gun cluich gach faidhle gu a dheireadh, gu bheil àireamh is faid nan tracaichean a’ freagairt air an albam, gu bheil tagaichean nan clàraidhean ceart, is maidseadh AcoustID ma thogras tu. Faodaidh e stad a chur air droch luchdaidhean a-nuas ron ion-phortadh.",

@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "هر فلم او سریال فایل ته له 100 څخه نمره ورکوي، په خپله پاڼه، په کور او د هر فلم په پاڼه کې.",
 	"plugins.about.flaresolverr": "انډېکسرونه ستاسو د خپل FlareSolverr په مرسته د سایټ له بوټ ازموینې (Cloudflare، DDoS-Guard) تېروي.",
 	"plugins.about.ha-sync": "د HolyArrs پېښې، د سینسر شمېرې او راتلونکې خپرونې Home Assistant ته لېږي.",
+	"plugins.about.hymnarr": "خپل جلا مرستندوی کانټینر ته اړتیا لري. ستاسو د Spotify او YouTube له لینکونو موسیقي ډاونلوډوي او پلې لیسټونه برابر ساتي.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin، Emby او Plex په یوه 'اوس روان' پاڼه کې، د Tautulli په څېر. څوک څه ګوري، تاریخچه او شمېرې.",
 	"plugins.about.language-checker": "هغه خپرونې ردوي چې HolyArrs یې د غږ ژبې نشتوالي له امله نه مني، ترڅو د هغه فلم یا برخې لپاره بند شي او بیا ولټول شي.",
 	"plugins.about.music-checks": "موسیقي ګوري: هر فایل تر پایه غږېږي، د ټریکونو شمېر او اوږدوالی له البوم سره سمون لري، د ثبت ټاګونه سم وي، AcoustID اختیاري. خراب ډاونلوډونه درولی شي.",

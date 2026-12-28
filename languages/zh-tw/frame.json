@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "隱藏側邊欄",
 	"frame.sidebar.needsAttentionComma": "，需要處理",
 	"frame.sidebar.needsAttention": "需要處理",
+	"frame.sidebar.sectionPages": "{name} 中的頁面",
 	"frame.top.back": "後退",
 	"frame.top.forward": "前進",
 	"frame.top.breadcrumb": "階層導覽",

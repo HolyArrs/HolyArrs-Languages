@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Ascunde bara laterală",
 	"frame.sidebar.needsAttentionComma": ", necesită atenție",
 	"frame.sidebar.needsAttention": "Necesită atenție",
+	"frame.sidebar.sectionPages": "Paginile din {name}",
 	"frame.top.back": "Înapoi",
 	"frame.top.forward": "Înainte",
 	"frame.top.breadcrumb": "Cale de navigare",

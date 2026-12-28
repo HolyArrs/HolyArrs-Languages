@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Binibigyan ng score na hanggang 100 ang bawat movie at TV show file, sa sarili nitong page, sa Home at sa page ng bawat pelikula.",
 	"plugins.about.flaresolverr": "Pinalulusot ang mga Indexer sa bot check ng isang site (Cloudflare, DDoS-Guard) gamit ang FlareSolverr mo.",
 	"plugins.about.ha-sync": "Ipinapadala ang mga event ng HolyArrs, bilang ng sensor at paparating na release sa Home Assistant.",
+	"plugins.about.hymnarr": "Kailangan nito ng sariling helper container. Dina-download ang musika mula sa mga link mo sa Spotify at YouTube at pinapanatiling tugma ang mga playlist.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby at Plex sa iisang Now Playing page, gaya ng Tautulli. Sino ang nanonood ng ano, kasama ang history at stats.",
 	"plugins.about.language-checker": "Tinatanggihan ang mga release na ayaw ng HolyArrs dahil kulang sa audio language, kaya naba-block ito para sa pelikula o episode at hahanap ulit.",
 	"plugins.about.music-checks": "Sinusuri ang music mo: buong tumutugtog ang file, tugma ang bilang at haba ng track, tama ang mga recording tag, may AcoustID kung gusto. Kayang pigilan ang sirang download.",

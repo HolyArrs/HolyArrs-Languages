@@ -1110,6 +1110,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision aan lahayn beddel HDR10 ah",
 	"downloads.pr.traits.sdr_4k": "4K aan HDR lahayn (SDR)",
+	"downloads.pr.traits.h264_4k": "4K oo ah H.264 (inta badan la weyneeyay)",
 	"downloads.pr.traits.executable": "Waxaa ku jira barnaamij",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (ku dhowaad meel kasta wuu ka daarmaa)",

@@ -1103,6 +1103,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision be atsarginio HDR10",
 	"downloads.pr.traits.sdr_4k": "4K be HDR (SDR)",
+	"downloads.pr.traits.h264_4k": "4K su H.264 (dažnai padidintas)",
 	"downloads.pr.traits.executable": "Turi programą",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (groja beveik visur)",

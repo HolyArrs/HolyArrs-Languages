@@ -1110,6 +1110,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision، HDR10 متبادل کان سواءِ",
 	"downloads.pr.traits.sdr_4k": "4K، HDR کان سواءِ (SDR)",
+	"downloads.pr.traits.h264_4k": "H.264 ۾ 4K (اڪثر هيٺئين درجي مان وڌايل)",
 	"downloads.pr.traits.executable": "ان ۾ پروگرام آهي",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (لڳ ڀڳ هر هنڌ هلي ٿو)",

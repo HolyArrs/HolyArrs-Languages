@@ -1103,6 +1103,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision без резервног HDR10",
 	"downloads.pr.traits.sdr_4k": "4K без HDR-а (SDR)",
+	"downloads.pr.traits.h264_4k": "4K у H.264 (често увећано)",
 	"downloads.pr.traits.executable": "Садржи програм",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (ради скоро свуда)",
