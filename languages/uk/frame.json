@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Сховати бічну панель",
 	"frame.sidebar.needsAttentionComma": ", потребує уваги",
 	"frame.sidebar.needsAttention": "Потребує уваги",
+	"frame.sidebar.sectionPages": "Сторінки розділу {name}",
 	"frame.top.back": "Назад",
 	"frame.top.forward": "Уперед",
 	"frame.top.breadcrumb": "Навігаційний ланцюжок",

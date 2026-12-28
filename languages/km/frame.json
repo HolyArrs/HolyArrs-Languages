@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "លាក់របារចំហៀង",
 	"frame.sidebar.needsAttentionComma": ", ត្រូវការការយកចិត្តទុកដាក់",
 	"frame.sidebar.needsAttention": "ត្រូវការការយកចិត្តទុកដាក់",
+	"frame.sidebar.sectionPages": "ទំព័រក្នុង {name}",
 	"frame.top.back": "ថយក្រោយ",
 	"frame.top.forward": "ទៅមុខ",
 	"frame.top.breadcrumb": "ផ្លូវទំព័រ",

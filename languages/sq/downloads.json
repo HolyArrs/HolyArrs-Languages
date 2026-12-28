@@ -1103,6 +1103,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision pa rezervë HDR10",
 	"downloads.pr.traits.sdr_4k": "4K pa HDR (SDR)",
+	"downloads.pr.traits.h264_4k": "4K në H.264 (shpesh i zmadhuar artificialisht)",
 	"downloads.pr.traits.executable": "Përmban një program",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (luhet pothuajse kudo)",

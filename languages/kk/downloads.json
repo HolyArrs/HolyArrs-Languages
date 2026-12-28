@@ -1103,6 +1103,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "HDR10 қосалқысыз Dolby Vision",
 	"downloads.pr.traits.sdr_4k": "HDR-сыз 4K (SDR)",
+	"downloads.pr.traits.h264_4k": "H.264 пішіміндегі 4K (көбіне үлкейтілген)",
 	"downloads.pr.traits.executable": "Бағдарлама бар",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (барлық жерде дерлік ойнайды)",

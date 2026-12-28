@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Novērtē katru filmas un seriāla failu no 100 punktiem savā lapā, Sākumā un katras filmas lapā.",
 	"plugins.about.flaresolverr": "Palīdz indeksētājiem tikt garām vietnes robotu pārbaudei (Cloudflare, DDoS-Guard) ar jūsu darbināto FlareSolverr.",
 	"plugins.about.ha-sync": "Sūta HolyArrs notikumus, sensoru skaitus un gaidāmos izlaidumus uz Home Assistant.",
+	"plugins.about.hymnarr": "Vajag savu palīgkonteineru. Lejupielādē mūziku no tavām Spotify un YouTube saitēm un uztur atskaņošanas sarakstus saskaņotus.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby un Plex vienā „tagad skatās” lapā, kā Tautulli. Kas ko skatās, kā arī vēsture un statistika.",
 	"plugins.about.language-checker": "Noraida izlaidumus, ko HolyArrs atsaka trūkstošas audio valodas dēļ, lai tie tiktu bloķēti šai filmai vai sērijai un meklēti no jauna.",
 	"plugins.about.music-checks": "Pārbauda mūziku: katrs fails skan līdz galam, celiņu skaits un garumi atbilst albumam, ierakstu tagi sakrīt, pēc izvēles AcoustID. Var apturēt sliktas lejupielādes.",

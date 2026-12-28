@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Oldalsáv elrejtése",
 	"frame.sidebar.needsAttentionComma": ", figyelmet igényel",
 	"frame.sidebar.needsAttention": "Figyelmet igényel",
+	"frame.sidebar.sectionPages": "A(z) {name} menüpont oldalai",
 	"frame.top.back": "Vissza",
 	"frame.top.forward": "Előre",
 	"frame.top.breadcrumb": "Elérési út",

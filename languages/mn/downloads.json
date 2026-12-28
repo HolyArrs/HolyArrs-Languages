@@ -1103,6 +1103,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "HDR10 нөөцгүй Dolby Vision",
 	"downloads.pr.traits.sdr_4k": "HDR-гүй 4K (SDR)",
+	"downloads.pr.traits.h264_4k": "H.264 форматтай 4K (ихэвчлэн томруулсан)",
 	"downloads.pr.traits.executable": "Програм агуулсан",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (бараг хаана ч тоглоно)",

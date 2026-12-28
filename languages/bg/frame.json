@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Скриване на страничната лента",
 	"frame.sidebar.needsAttentionComma": ", изисква внимание",
 	"frame.sidebar.needsAttention": "Изисква внимание",
+	"frame.sidebar.sectionPages": "Страници в {name}",
 	"frame.top.back": "Назад",
 	"frame.top.forward": "Напред",
 	"frame.top.breadcrumb": "Навигационна пътека",

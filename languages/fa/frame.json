@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "پنهان کردن نوار کناری",
 	"frame.sidebar.needsAttentionComma": "، نیاز به توجه دارد",
 	"frame.sidebar.needsAttention": "نیاز به توجه دارد",
+	"frame.sidebar.sectionPages": "صفحه‌های بخش {name}",
 	"frame.top.back": "بازگشت",
 	"frame.top.forward": "جلو",
 	"frame.top.breadcrumb": "مسیر صفحه",

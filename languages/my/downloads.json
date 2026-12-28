@@ -1103,6 +1103,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "HDR10 အရန်မပါသော Dolby Vision",
 	"downloads.pr.traits.sdr_4k": "HDR မပါသော 4K (SDR)",
+	"downloads.pr.traits.h264_4k": "H.264 ဖြင့် 4K (မကြာခဏ upscale လုပ်ထားသည်)",
 	"downloads.pr.traits.executable": "ပရိုဂရမ် ပါဝင်သည်",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (နေရာတိုင်းနီးပါး ဖွင့်နိုင်)",

@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Méré skor ti 100 ka unggal berkas pilem jeung acara TV, dina kacana sorangan, di Tepas jeung dina unggal kaca pilem.",
 	"plugins.about.flaresolverr": "Mantuan indexer ngaliwatan pamariksaan bot situs (Cloudflare, DDoS-Guard) maké FlareSolverr nu dijalankeun ku anjeun.",
 	"plugins.about.ha-sync": "Ngirim kajadian HolyArrs, jumlah sénsor jeung judul nu bakal dirilis ka Home Assistant.",
+	"plugins.about.hymnarr": "Merlukeun kontainer pembantu sorangan. Ngundeur musik tina tautan Spotify jeung YouTube anjeun sarta ngajaga daptar puter tetep sarua jeung aslina.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby jeung Plex dina hiji kaca nu keur diputer, siga Tautulli. Saha nu keur lalajo naon, katut riwayat jeung statistik.",
 	"plugins.about.language-checker": "Nampik rilisan nu ditolak ku HolyArrs sabab basa audiona teu aya, jadi rilisanana diblokir pikeun pilem atawa épisode éta tuluy ditéangan deui.",
 	"plugins.about.music-checks": "Mariksa musik anjeun: unggal berkas bisa diputer nepi ka tamat, jumlah jeung panjang laguna cocog jeung albumna, tag rekamanana bener, bisa ogé dicocogkeun ku AcoustID. Bisa ngeureunkeun undeuran goréng saméméh diimpor.",

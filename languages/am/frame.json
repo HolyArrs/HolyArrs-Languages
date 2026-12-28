@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "የጎን አሞሌን ደብቅ",
 	"frame.sidebar.needsAttentionComma": "፣ ትኩረት ይፈልጋል",
 	"frame.sidebar.needsAttention": "ትኩረት ይፈልጋል",
+	"frame.sidebar.sectionPages": "በ{name} ውስጥ ያሉ ገጾች",
 	"frame.top.back": "ተመለስ",
 	"frame.top.forward": "ወደፊት",
 	"frame.top.breadcrumb": "የመንገድ ምልክት",

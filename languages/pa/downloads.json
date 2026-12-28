@@ -1103,6 +1103,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "HDR10 ਬੈਕਅੱਪ ਤੋਂ ਬਿਨਾਂ Dolby Vision",
 	"downloads.pr.traits.sdr_4k": "HDR ਤੋਂ ਬਿਨਾਂ 4K (SDR)",
+	"downloads.pr.traits.h264_4k": "H.264 ਵਿੱਚ 4K (ਅਕਸਰ ਅੱਪਸਕੇਲ ਕੀਤਾ)",
 	"downloads.pr.traits.executable": "ਇਸ ਵਿੱਚ ਪ੍ਰੋਗਰਾਮ ਹੈ",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (ਲਗਭਗ ਹਰ ਥਾਂ ਚੱਲਦਾ ਹੈ)",

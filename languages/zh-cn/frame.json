@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "隐藏侧边栏",
 	"frame.sidebar.needsAttentionComma": "，需要处理",
 	"frame.sidebar.needsAttention": "需要处理",
+	"frame.sidebar.sectionPages": "{name} 中的页面",
 	"frame.top.back": "后退",
 	"frame.top.forward": "前进",
 	"frame.top.breadcrumb": "面包屑导航",

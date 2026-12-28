@@ -1110,6 +1110,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision tsy misy HDR10 ho solony",
 	"downloads.pr.traits.sdr_4k": "4K tsy misy HDR (SDR)",
+	"downloads.pr.traits.h264_4k": "4K amin'ny H.264 (matetika nohalehibeazina)",
 	"downloads.pr.traits.executable": "Misy programa ao anatiny",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (mandeha saika na aiza na aiza)",

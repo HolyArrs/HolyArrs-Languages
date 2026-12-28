@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "映画と番組のすべてのファイルを100点満点で採点し、専用ページ、ホーム、各映画のページに表示します。",
 	"plugins.about.flaresolverr": "お使いの FlareSolverr で、サイトのボット確認（Cloudflare、DDoS-Guard）をインデクサーが通過できるようにします。",
 	"plugins.about.ha-sync": "HolyArrs のイベント、センサーの数値、今後のリリースを Home Assistant に送ります。",
+	"plugins.about.hymnarr": "専用の補助コンテナが必要です。Spotify と YouTube のリンクから音楽をダウンロードし、プレイリストをそろえ続けます。",
 	"plugins.about.jemplex": "Jemplex：Jellyfin、Emby、Plex をひとつの再生中ページに、Tautulli 風に。誰が何を見ているか、履歴と統計も。",
 	"plugins.about.language-checker": "音声言語が足りないためHolyArrsが受け付けないリリースを拒否します。その映画やエピソードではブロックされ、再検索されます。",
 	"plugins.about.music-checks": "音楽をチェック：各ファイルが最後まで再生でき、曲数と長さがアルバムと一致、録音タグも正しいか確認、AcoustID は任意。不良ダウンロードを取り込み前に止められます。",

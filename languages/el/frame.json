@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Απόκρυψη πλαϊνής στήλης",
 	"frame.sidebar.needsAttentionComma": ", θέλει προσοχή",
 	"frame.sidebar.needsAttention": "Θέλει προσοχή",
+	"frame.sidebar.sectionPages": "Σελίδες στην ενότητα {name}",
 	"frame.top.back": "Πίσω",
 	"frame.top.forward": "Μπροστά",
 	"frame.top.breadcrumb": "Διαδρομή πλοήγησης",

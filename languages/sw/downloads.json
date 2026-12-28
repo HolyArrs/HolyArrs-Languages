@@ -1103,6 +1103,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision bila akiba ya HDR10",
 	"downloads.pr.traits.sdr_4k": "4K bila HDR (SDR)",
+	"downloads.pr.traits.h264_4k": "4K katika H.264 (mara nyingi imekuzwa)",
 	"downloads.pr.traits.executable": "Ina programu ndani",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (inacheza karibu kila mahali)",

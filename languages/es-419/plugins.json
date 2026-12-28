@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Califica cada archivo de película y serie sobre 100, en su propia página, en Inicio y en la página de cada película.",
 	"plugins.about.flaresolverr": "Hace que los indexadores pasen la comprobación anti-bots de un sitio (Cloudflare, DDoS-Guard) con el FlareSolverr que tú ejecutas.",
 	"plugins.about.ha-sync": "Envía a Home Assistant los eventos de HolyArrs, conteos para sensores y los próximos estrenos.",
+	"plugins.about.hymnarr": "Necesita su propio contenedor auxiliar. Descarga la música de tus enlaces de Spotify y YouTube y mantiene las listas de reproducción al día.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby y Plex en una sola página de reproducción actual, estilo Tautulli. Quién ve qué, además de historial y estadísticas.",
 	"plugins.about.language-checker": "Descarta lanzamientos que HolyArrs rechaza por falta de un idioma de audio: se bloquean para esa película o episodio y se busca de nuevo.",
 	"plugins.about.music-checks": "Revisa tu música: cada archivo suena hasta el final, cantidad y duración de pistas coinciden, las etiquetas de grabación concuerdan, AcoustID opcional. Puede frenar malas descargas antes de importar.",

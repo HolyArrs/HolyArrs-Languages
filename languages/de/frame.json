@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Seitenleiste ausblenden",
 	"frame.sidebar.needsAttentionComma": ", braucht Aufmerksamkeit",
 	"frame.sidebar.needsAttention": "Braucht Aufmerksamkeit",
+	"frame.sidebar.sectionPages": "Seiten in {name}",
 	"frame.top.back": "Zurück",
 	"frame.top.forward": "Vor",
 	"frame.top.breadcrumb": "Brotkrumenpfad",

@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Kenar çubuğunu gizle",
 	"frame.sidebar.needsAttentionComma": ", ilgi bekliyor",
 	"frame.sidebar.needsAttention": "İlgi bekliyor",
+	"frame.sidebar.sectionPages": "{name} bölümündeki sayfalar",
 	"frame.top.back": "Geri",
 	"frame.top.forward": "İleri",
 	"frame.top.breadcrumb": "Gezinti yolu",

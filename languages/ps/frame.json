@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "اړخ پټه پټه کړئ",
 	"frame.sidebar.needsAttentionComma": "، پاملرنې ته اړتیا لري",
 	"frame.sidebar.needsAttention": "پاملرنې ته اړتیا لري",
+	"frame.sidebar.sectionPages": "په {name} کې پاڼې",
 	"frame.top.back": "شاته",
 	"frame.top.forward": "مخکې",
 	"frame.top.breadcrumb": "د لارې نښه",

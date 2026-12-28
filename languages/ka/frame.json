@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "გვერდითი პანელის დამალვა",
 	"frame.sidebar.needsAttentionComma": ", საჭიროებს ყურადღებას",
 	"frame.sidebar.needsAttention": "საჭიროებს ყურადღებას",
+	"frame.sidebar.sectionPages": "გვერდები განყოფილებაში {name}",
 	"frame.top.back": "უკან",
 	"frame.top.forward": "წინ",
 	"frame.top.breadcrumb": "ნავიგაციის ბილიკი",

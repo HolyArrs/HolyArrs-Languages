@@ -1103,6 +1103,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision heb gopi wrth gefn HDR10",
 	"downloads.pr.traits.sdr_4k": "4K heb HDR (SDR)",
+	"downloads.pr.traits.h264_4k": "4K mewn H.264 (wedi'i chwyddo'n aml)",
 	"downloads.pr.traits.executable": "Yn cynnwys rhaglen",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (yn chwarae bron ym mhobman)",

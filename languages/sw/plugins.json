@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Hupa kila faili ya filamu na kipindi cha TV alama kati ya 100, kwenye ukurasa wake, Nyumbani na kwenye kila ukurasa wa filamu.",
 	"plugins.about.flaresolverr": "Husaidia Indeksa kupita ukaguzi wa roboti wa tovuti (Cloudflare, DDoS-Guard) kwa FlareSolverr unayoendesha.",
 	"plugins.about.ha-sync": "Hutuma matukio ya HolyArrs, hesabu za vitambuzi na matoleo yajayo kwa Home Assistant.",
+	"plugins.about.hymnarr": "Inahitaji kontena lake saidizi. Inapakua muziki kutoka kwenye viungo vyako vya Spotify na YouTube na kuweka orodha za nyimbo sawa na za asili.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby na Plex kwenye ukurasa mmoja wa kinachochezwa sasa, mtindo wa Tautulli. Nani anatazama nini, pamoja na historia na takwimu.",
 	"plugins.about.language-checker": "Hukataa matoleo ambayo HolyArrs inakataa kwa kukosa lugha ya sauti, huyazuia kwa filamu au kipindi hicho na hutafuta tena.",
 	"plugins.about.music-checks": "Hukagua muziki: kila faili linacheza hadi mwisho, idadi na urefu wa nyimbo vinalingana na albamu, lebo za rekodi ni sahihi, AcoustID hiari. Huzuia upakuaji mbovu kabla ya kuingizwa.",

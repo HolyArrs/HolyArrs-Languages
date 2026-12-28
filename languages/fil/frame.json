@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Itago ang sidebar",
 	"frame.sidebar.needsAttentionComma": ", kailangan ng pansin",
 	"frame.sidebar.needsAttention": "Kailangan ng pansin",
+	"frame.sidebar.sectionPages": "Mga pahina sa {name}",
 	"frame.top.back": "Bumalik",
 	"frame.top.forward": "Pasulong",
 	"frame.top.breadcrumb": "Breadcrumb",

@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Na-enye faịlụ ihe nkiri na ihe omume TV ọ bụla akara n'ime 100, na peeji nke ya, na Mbido na na peeji ihe nkiri ọ bụla.",
 	"plugins.about.flaresolverr": "Na-eme ka indeksa gafee nyocha bot nke saịtị (Cloudflare, DDoS-Guard) site na FlareSolverr ị na-elekọta.",
 	"plugins.about.ha-sync": "Na-ezigara Home Assistant ihe na-eme na HolyArrs, ọnụ ọgụgụ sensọ na taịtụl ga-apụta n'isi nso.",
+	"plugins.about.hymnarr": "Ọ chọrọ kọntena enyemaka nke ya. Ọ na-ebudata egwu si na njikọ Spotify na YouTube gị, ma na-eme ka ndepụta egwu kwekọọ na nke mbụ.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby na Plex n'otu peeji “Na-akpọ ugbu a”, dị ka Tautulli. Onye na-ele gịnị, tinyere akụkọ nlele na ọnụ ọgụgụ.",
 	"plugins.about.language-checker": "Na-ewezuga rilisi HolyArrs na-anabataghị n'ihi asụsụ ụda na-adịghị, ka e gbochie ha maka ihe nkiri ma ọ bụ ihe omume ahụ ma chọọ ọzọ.",
 	"plugins.about.music-checks": "Na-enyocha egwu gị: faịlụ ọ bụla na-akpọ ruo ọgwụgwụ, ọnụ ọgụgụ abụ na ogologo ha dabara n'albọm ahụ, mkpado ndekọ ziri ezi, nyocha AcoustID ma ị chọọ. Nwere ike ịkwụsị mbudata ọjọọ tupu e webata ha.",

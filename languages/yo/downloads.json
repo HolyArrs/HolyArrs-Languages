@@ -1110,6 +1110,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision tí kò ní HDR10 pẹ̀lú rẹ̀",
 	"downloads.pr.traits.sdr_4k": "4K tí kò ní HDR (SDR)",
+	"downloads.pr.traits.h264_4k": "4K nínú H.264 (ọ̀pọ̀ ìgbà a mú un tóbi ni)",
 	"downloads.pr.traits.executable": "Ó ní ètò kọ̀ǹpútà nínú",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (ó ń ṣiṣẹ́ níbi púpọ̀ jù lọ)",

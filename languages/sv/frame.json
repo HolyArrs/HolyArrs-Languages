@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Dölj sidofältet",
 	"frame.sidebar.needsAttentionComma": ", behöver åtgärdas",
 	"frame.sidebar.needsAttention": "Behöver åtgärdas",
+	"frame.sidebar.sectionPages": "Sidor i {name}",
 	"frame.top.back": "Tillbaka",
 	"frame.top.forward": "Framåt",
 	"frame.top.breadcrumb": "Sökväg",

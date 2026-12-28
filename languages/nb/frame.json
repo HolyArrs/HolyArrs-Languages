@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Skjul sidepanelet",
 	"frame.sidebar.needsAttentionComma": ", trenger oppmerksomhet",
 	"frame.sidebar.needsAttention": "Trenger oppmerksomhet",
+	"frame.sidebar.sectionPages": "Sider i {name}",
 	"frame.top.back": "Tilbake",
 	"frame.top.forward": "Fremover",
 	"frame.top.breadcrumb": "Brødsmulesti",

@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "사이드바 숨기기",
 	"frame.sidebar.needsAttentionComma": ", 확인 필요",
 	"frame.sidebar.needsAttention": "확인 필요",
+	"frame.sidebar.sectionPages": "{name}의 페이지",
 	"frame.top.back": "뒤로",
 	"frame.top.forward": "앞으로",
 	"frame.top.breadcrumb": "탐색 경로",

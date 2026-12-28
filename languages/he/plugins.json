@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "נותן לכל קובץ של סרט או סדרה ציון מתוך 100, בעמוד משלו, בעמוד הבית ובעמוד של כל סרט.",
 	"plugins.about.flaresolverr": "מעביר אינדקסרים את בדיקת הבוטים של אתר (Cloudflare, DDoS-Guard) בעזרת ה־FlareSolverr שאתה מריץ.",
 	"plugins.about.ha-sync": "שולח ל-Home Assistant אירועים של HolyArrs, ספירות חיישנים ויציאות קרובות.",
+	"plugins.about.hymnarr": "דורש קונטיינר עזר משלו. מוריד את המוזיקה מקישורי Spotify ו־YouTube שלך ושומר על הפלייליסטים מסונכרנים.",
 	"plugins.about.jemplex": "Jemplex: ‏Jellyfin, ‏Emby ו-Plex בדף 'מתנגן עכשיו' אחד, בסגנון Tautulli. מי צופה במה, עם היסטוריה וסטטיסטיקה.",
 	"plugins.about.language-checker": "דוחה גרסאות ש-HolyArrs מסרב לקבל בגלל שפת שמע חסרה, כך שהן נחסמות לאותו סרט או פרק והחיפוש מתבצע שוב.",
 	"plugins.about.music-checks": "בודק את המוזיקה: כל קובץ מתנגן עד הסוף, מספר הרצועות והאורכים תואמים, תגי ההקלטה נכונים, AcoustID לבחירה. יכול לעצור הורדות פגומות.",

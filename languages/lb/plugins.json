@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Gëtt all Film- a Seriefichier e Score op 100, op enger eegener Säit, op der Startsäit an op der Säit vun all Film.",
 	"plugins.about.flaresolverr": "Bréngt Indexeren duerch de Bot-Test vun engem Site (Cloudflare, DDoS-Guard), mat dengem eegene FlareSolverr.",
 	"plugins.about.ha-sync": "Schéckt Evenementer vun HolyArrs, Zuele fir Sensoren a kommend Verëffentlechungen un Home Assistant.",
+	"plugins.about.hymnarr": "Brauch en eegenen Hëllefscontainer. Lued d'Musek vun denge Spotify- a YouTube-Linken erof an hält d'Playlisten synchron.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby a Plex op enger Säit, déi weist, wat grad leeft, am Stil vun Tautulli. Wie wat kuckt, dobäi Historique a Statistiken.",
 	"plugins.about.language-checker": "Refuséiert Releases, déi HolyArrs net hëlt, well eng Audiosprooch feelt: Si gi fir dee Film oder déi Episod gespaart, an et gëtt nei gesicht.",
 	"plugins.about.music-checks": "Kontrolléiert deng Musek: All Fichier spillt bis zum Schluss, Zuel a Längt vun den Tracks passen zum Album, d'Tags vun den Opname stëmmen, op Wonsch och mat AcoustID. Ka schlecht Downloads virum Import stoppen.",

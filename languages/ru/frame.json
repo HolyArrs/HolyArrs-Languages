@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Скрыть боковую панель",
 	"frame.sidebar.needsAttentionComma": ", требует внимания",
 	"frame.sidebar.needsAttention": "Требует внимания",
+	"frame.sidebar.sectionPages": "Страницы в разделе «{name}»",
 	"frame.top.back": "Назад",
 	"frame.top.forward": "Вперёд",
 	"frame.top.breadcrumb": "Навигационная цепочка",

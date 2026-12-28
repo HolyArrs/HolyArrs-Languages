@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Sakrij bočnu traku",
 	"frame.sidebar.needsAttentionComma": ", traži pažnju",
 	"frame.sidebar.needsAttention": "Traži pažnju",
+	"frame.sidebar.sectionPages": "Stranice u odjeljku {name}",
 	"frame.top.back": "Nazad",
 	"frame.top.forward": "Naprijed",
 	"frame.top.breadcrumb": "Putanja",

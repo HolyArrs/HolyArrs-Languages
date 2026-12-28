@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Ezkutatu alboko barra",
 	"frame.sidebar.needsAttentionComma": ", arreta behar du",
 	"frame.sidebar.needsAttention": "Arreta behar du",
+	"frame.sidebar.sectionPages": "{name} ataleko orriak",
 	"frame.top.back": "Atzera",
 	"frame.top.forward": "Aurrera",
 	"frame.top.breadcrumb": "Ogi-apurrak",

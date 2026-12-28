@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Zijbalk verbergen",
 	"frame.sidebar.needsAttentionComma": ", heeft aandacht nodig",
 	"frame.sidebar.needsAttention": "Heeft aandacht nodig",
+	"frame.sidebar.sectionPages": "Pagina's in {name}",
 	"frame.top.back": "Terug",
 	"frame.top.forward": "Vooruit",
 	"frame.top.breadcrumb": "Kruimelpad",

@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Aħbi l-menu tal-ġenb",
 	"frame.sidebar.needsAttentionComma": ", jeħtieġ attenzjoni",
 	"frame.sidebar.needsAttention": "Jeħtieġ attenzjoni",
+	"frame.sidebar.sectionPages": "Paġni f'{name}",
 	"frame.top.back": "Lura",
 	"frame.top.forward": "'Il quddiem",
 	"frame.top.breadcrumb": "Fejn tinsab fl-app",

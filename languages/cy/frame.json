@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Cuddio'r bar ochr",
 	"frame.sidebar.needsAttentionComma": ", angen sylw",
 	"frame.sidebar.needsAttention": "Angen sylw",
+	"frame.sidebar.sectionPages": "Tudalennau yn {name}",
 	"frame.top.back": "Yn ôl",
 	"frame.top.forward": "Ymlaen",
 	"frame.top.breadcrumb": "Briwsion bara",

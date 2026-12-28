@@ -1103,6 +1103,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision bez HDR10 rezerves",
 	"downloads.pr.traits.sdr_4k": "4K bez HDR (SDR)",
+	"downloads.pr.traits.h264_4k": "4K ar H.264 (bieži palielināts)",
 	"downloads.pr.traits.executable": "Satur programmu",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (atskaņojas gandrīz visur)",

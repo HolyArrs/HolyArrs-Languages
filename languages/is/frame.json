@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Fela hliðarstiku",
 	"frame.sidebar.needsAttentionComma": "; þarfnast athygli",
 	"frame.sidebar.needsAttention": "Þarfnast athygli",
+	"frame.sidebar.sectionPages": "Síður í {name}",
 	"frame.top.back": "Til baka",
 	"frame.top.forward": "Áfram",
 	"frame.top.breadcrumb": "Brauðmolar",

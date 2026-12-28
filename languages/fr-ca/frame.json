@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Masquer le panneau latéral",
 	"frame.sidebar.needsAttentionComma": ", demande ton attention",
 	"frame.sidebar.needsAttention": "Demande ton attention",
+	"frame.sidebar.sectionPages": "Pages de la section {name}",
 	"frame.top.back": "Retour",
 	"frame.top.forward": "Suivant",
 	"frame.top.breadcrumb": "Fil d'Ariane",

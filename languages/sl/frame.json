@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Skrij stransko vrstico",
 	"frame.sidebar.needsAttentionComma": ", potrebuje pozornost",
 	"frame.sidebar.needsAttention": "Potrebuje pozornost",
+	"frame.sidebar.sectionPages": "Strani v razdelku {name}",
 	"frame.top.back": "Nazaj",
 	"frame.top.forward": "Naprej",
 	"frame.top.breadcrumb": "Drobtinice",

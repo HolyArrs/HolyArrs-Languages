@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Pisteyttää jokaisen elokuva- ja sarjatiedoston asteikolla 0–100 omalla sivullaan, Etusivulla ja jokaisen elokuvan sivulla.",
 	"plugins.about.flaresolverr": "Vie indeksoijat sivuston bottitarkistuksen (Cloudflare, DDoS-Guard) ohi ajamasi FlareSolverrin avulla.",
 	"plugins.about.ha-sync": "Lähettää HolyArrsin tapahtumat, anturilukemat ja tulevat julkaisut Home Assistantiin.",
+	"plugins.about.hymnarr": "Tarvitsee oman apukontin. Lataa musiikin Spotify- ja YouTube-linkeistäsi ja pitää soittolistat niiden tasalla.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby ja Plex yhdellä Nyt toistetaan -sivulla Tautullin tapaan. Kuka katsoo mitä, sekä historia ja tilastot.",
 	"plugins.about.language-checker": "Hylkää julkaisut, joita HolyArrs ei huoli puuttuvan äänikielen takia: ne estetään kyseiselle elokuvalle tai jaksolle ja haetaan uudelleen.",
 	"plugins.about.music-checks": "Tarkistaa musiikkisi: tiedostot soivat loppuun, kappalemäärä ja kestot täsmäävät albumiin, äänitteen tunnisteet pitävät paikkansa, valinnainen AcoustID. Voi pysäyttää huonot lataukset ennen tuontia.",

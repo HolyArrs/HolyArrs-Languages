@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Yon panelni yashirish",
 	"frame.sidebar.needsAttentionComma": ", e'tibor kerak",
 	"frame.sidebar.needsAttention": "E'tibor kerak",
+	"frame.sidebar.sectionPages": "{name} bo‘limidagi sahifalar",
 	"frame.top.back": "Orqaga",
 	"frame.top.forward": "Oldinga",
 	"frame.top.breadcrumb": "Yo'l",

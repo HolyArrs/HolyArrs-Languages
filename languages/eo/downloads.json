@@ -1110,6 +1110,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision sen HDR10 kiel rezervo",
 	"downloads.pr.traits.sdr_4k": "4K sen HDR (SDR)",
+	"downloads.pr.traits.h264_4k": "4K en H.264 (ofte pligrandigita)",
 	"downloads.pr.traits.executable": "Enhavas programon",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (ludeblas preskaŭ ĉie)",

@@ -1110,6 +1110,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision gun HDR10 air a chùlaibh",
 	"downloads.pr.traits.sdr_4k": "4K gun HDR (SDR)",
+	"downloads.pr.traits.h264_4k": "4K ann an H.264 (air a mheudachadh gu tric)",
 	"downloads.pr.traits.executable": "Tha prògram coimpiutair na bhroinn",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (cluichidh e cha mhòr anns gach àite)",

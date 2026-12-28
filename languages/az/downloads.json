@@ -1103,6 +1103,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "HDR10 ehtiyatı olmayan Dolby Vision",
 	"downloads.pr.traits.sdr_4k": "HDR-siz 4K (SDR)",
+	"downloads.pr.traits.h264_4k": "H.264-də 4K (çox vaxt aşağı keyfiyyətdən böyüdülüb)",
 	"downloads.pr.traits.executable": "Proqram var",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (demək olar hər yerdə oynayır)",

@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "ဘေးဘားကို ဖျောက်ရန်",
 	"frame.sidebar.needsAttentionComma": "၊ သတိပြုရန် လိုသည်",
 	"frame.sidebar.needsAttention": "သတိပြုရန် လိုသည်",
+	"frame.sidebar.sectionPages": "{name} ရှိ စာမျက်နှာများ",
 	"frame.top.back": "နောက်သို့",
 	"frame.top.forward": "ရှေ့သို့",
 	"frame.top.breadcrumb": "လမ်းကြောင်းပြ",

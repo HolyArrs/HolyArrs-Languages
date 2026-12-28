@@ -1103,6 +1103,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "HDR10 대체가 없는 Dolby Vision",
 	"downloads.pr.traits.sdr_4k": "HDR 없는 4K (SDR)",
+	"downloads.pr.traits.h264_4k": "H.264 4K (업스케일인 경우가 많음)",
 	"downloads.pr.traits.executable": "프로그램 포함",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (거의 모든 기기에서 재생)",

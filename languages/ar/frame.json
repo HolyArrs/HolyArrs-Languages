@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "إخفاء الشريط الجانبي",
 	"frame.sidebar.needsAttentionComma": "، بحاجة إلى انتباه",
 	"frame.sidebar.needsAttention": "بحاجة إلى انتباه",
+	"frame.sidebar.sectionPages": "الصفحات في {name}",
 	"frame.top.back": "رجوع",
 	"frame.top.forward": "تقدّم",
 	"frame.top.breadcrumb": "مسار التنقل",

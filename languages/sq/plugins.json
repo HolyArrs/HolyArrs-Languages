@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Vlerëson çdo skedar filmi dhe seriali me pikë nga 100, në faqen e vet, te Kreu dhe në faqen e çdo filmi.",
 	"plugins.about.flaresolverr": "I kalon indeksuesit përtej kontrollit të botëve të një faqeje (Cloudflare, DDoS-Guard) me FlareSolverr që ekzekuton ti.",
 	"plugins.about.ha-sync": "Dërgon ngjarje të HolyArrs, numërime sensorësh dhe publikime të ardhshme në Home Assistant.",
+	"plugins.about.hymnarr": "Ka nevojë për kontejnerin e vet ndihmës. Shkarkon muzikën nga lidhjet e tua Spotify dhe YouTube dhe i mban listat e këngëve të njëjta me origjinalet.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby dhe Plex në një faqe “po luhet tani”, në stilin e Tautulli. Kush po shikon çfarë, plus historik dhe statistika.",
 	"plugins.about.language-checker": "Refuzon publikimet që HolyArrs i hedh poshtë për mungesë gjuhe audio, i bllokon për atë film ose episod dhe kërkon sërish.",
 	"plugins.about.music-checks": "Kontrollon muzikën: çdo skedar luan deri në fund, numri e gjatësia e këngëve përputhen me albumin, etiketat e regjistrimit janë të sakta, AcoustID opsional. Ndal shkarkimet e këqija para importit.",

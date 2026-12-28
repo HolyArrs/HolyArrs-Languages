@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Mènèhi skor saben file film lan acara TV saka 100, ing kacané dhéwé, ing Beranda lan ing saben kaca film.",
 	"plugins.about.flaresolverr": "Gawé indexer lolos saka pamriksan bot ing situs (Cloudflare, DDoS-Guard) nganggo FlareSolverr sing sampéyan lakokaké dhéwé.",
 	"plugins.about.ha-sync": "Ngirim kadadéan HolyArrs, angka sensor lan judhul sing bakal rilis menyang Home Assistant.",
+	"plugins.about.hymnarr": "Butuh kontainer pambantu dhéwé. Ngundhuh musik saka tautan Spotify lan YouTube panjenengan lan njaga playlist tetep padha karo asliné.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby lan Plex ing siji kaca sing nuduhaké apa sing lagi diputer, gayané Tautulli. Sapa nonton apa, uga riwayat lan statistik.",
 	"plugins.about.language-checker": "Nampik rilisan sing ora ditampa HolyArrs amarga basa audioné kurang, supaya rilisan iku diblokir kanggo film utawa épisodé lan digolèki manèh.",
 	"plugins.about.music-checks": "Mriksa musik sampéyan: saben file bisa diputer nganti rampung, cacah lan dawané trèk cocog karo albumé, tag rekamané bener, uga bisa dicocogaké nganggo AcoustID (ora wajib). Bisa mandhegaké undhuhan rusak sadurungé diimpor.",

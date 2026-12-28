@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "ਸਾਈਡਬਾਰ ਲੁਕਾਓ",
 	"frame.sidebar.needsAttentionComma": ", ਧਿਆਨ ਦੀ ਲੋੜ ਹੈ",
 	"frame.sidebar.needsAttention": "ਧਿਆਨ ਦੀ ਲੋੜ ਹੈ",
+	"frame.sidebar.sectionPages": "{name} ਵਿਚਲੇ ਪੰਨੇ",
 	"frame.top.back": "ਪਿੱਛੇ",
 	"frame.top.forward": "ਅੱਗੇ",
 	"frame.top.breadcrumb": "ਰਾਹ",

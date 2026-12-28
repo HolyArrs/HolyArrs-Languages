@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Slėpti šoninę juostą",
 	"frame.sidebar.needsAttentionComma": ", reikia dėmesio",
 	"frame.sidebar.needsAttention": "Reikia dėmesio",
+	"frame.sidebar.sectionPages": "Puslapiai skiltyje {name}",
 	"frame.top.back": "Atgal",
 	"frame.top.forward": "Pirmyn",
 	"frame.top.breadcrumb": "Naršymo kelias",

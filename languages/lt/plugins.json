@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Įvertina kiekvieną filmo ir serialo failą iš 100 balų: savo puslapyje, Pradžioje ir kiekvieno filmo puslapyje.",
 	"plugins.about.flaresolverr": "Padeda indeksuotojams įveikti svetainės robotų patikrą (Cloudflare, DDoS-Guard) jūsų paleistu FlareSolverr.",
 	"plugins.about.ha-sync": "Siunčia HolyArrs įvykius, jutiklių skaičius ir artėjančius leidimus į Home Assistant.",
+	"plugins.about.hymnarr": "Reikia atskiro pagalbinio konteinerio. Atsisiunčia muziką iš jūsų Spotify ir YouTube nuorodų ir derina grojaraščius su originalais.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby ir Plex viename „dabar žiūrima“ puslapyje, kaip Tautulli. Kas ką žiūri, istorija ir statistika.",
 	"plugins.about.language-checker": "Atmeta leidimus, kuriuos HolyArrs atsisako dėl trūkstamos garso kalbos, kad jie būtų užblokuoti tam filmui ar serijai ir ieškoma vėl.",
 	"plugins.about.music-checks": "Tikrina muziką: kiekvienas failas groja iki galo, takelių skaičius ir trukmės atitinka albumą, įrašų žymos teisingos, pasirinktinai AcoustID. Gali sustabdyti blogus atsisiuntimus.",

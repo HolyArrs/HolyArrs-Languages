@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "为每个电影和剧集文件打分（满分 100），并显示在专属页面、首页和每部电影的页面上。",
 	"plugins.about.flaresolverr": "借助你运行的 FlareSolverr，让索引器通过站点的机器人检查（Cloudflare、DDoS-Guard）。",
 	"plugins.about.ha-sync": "将 HolyArrs 事件、传感器计数和即将发布的内容发送到 Home Assistant。",
+	"plugins.about.hymnarr": "需要单独的辅助容器。从你的 Spotify 和 YouTube 链接下载音乐，并让播放列表保持同步。",
 	"plugins.about.jemplex": "Jemplex：将 Jellyfin、Emby 和 Plex 汇集到一个正在播放页面，类似 Tautulli。谁在看什么，另有历史和统计。",
 	"plugins.about.language-checker": "拒绝 HolyArrs 因缺少音频语言而不接受的版本，将其在该电影或剧集中加入黑名单并重新搜索。",
 	"plugins.about.music-checks": "检查你的音乐：每个文件都能完整播放，曲目数和时长与专辑一致，录音标签正确，可选 AcoustID 匹配。可在导入前拦下有问题的下载。",

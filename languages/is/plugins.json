@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Gefur hverri kvikmynda- og þáttaskrá einkunn af 100, á eigin síðu, á Heim og á síðu hverrar kvikmyndar.",
 	"plugins.about.flaresolverr": "Kemur indexerum fram hjá vélmennaprófi síðu (Cloudflare, DDoS-Guard) með þínum FlareSolverr.",
 	"plugins.about.ha-sync": "Sendir atburði HolyArrs, skynjaratölur og væntanlegar útgáfur til Home Assistant.",
+	"plugins.about.hymnarr": "Þarf eigin hjálpargám. Sækir tónlistina úr Spotify- og YouTube-tenglunum þínum og heldur spilunarlistum í takt.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby og Plex á einni 'Í spilun' síðu, í anda Tautulli. Hver horfir á hvað, ásamt sögu og tölfræði.",
 	"plugins.about.language-checker": "Hafnar útgáfum sem HolyArrs vill ekki vegna þess að hljóðtungumál vantar: þær eru útilokaðar fyrir þá mynd eða þátt og leitað er aftur.",
 	"plugins.about.music-checks": "Athugar tónlistina: hver skrá spilast til enda, fjöldi og lengd laga passa, upptökumerki stemma, AcoustID valfrjálst. Getur stöðvað gallað niðurhal.",

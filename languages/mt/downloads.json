@@ -1110,6 +1110,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision mingħajr riżerva HDR10",
 	"downloads.pr.traits.sdr_4k": "4K mingħajr HDR (SDR)",
+	"downloads.pr.traits.h264_4k": "4K f'H.264 (spiss imkabbar)",
 	"downloads.pr.traits.executable": "Fih programm",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (jaħdem kważi kullimkien)",

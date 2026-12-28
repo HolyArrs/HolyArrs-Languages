@@ -110,6 +110,7 @@
 	"plugins.about.fidelity": "Ji her dosyeya fîlm û rêzefîlman re ji 100î pûanekê dide: li ser rûpela xwe, li Destpêkê û li rûpela her fîlmê.",
 	"plugins.about.flaresolverr": "Bi FlareSolverr a ku tu dixebitînî, îndekseran ji kontrola botan a malperan (Cloudflare, DDoS-Guard) derbas dike.",
 	"plugins.about.ha-sync": "Bûyerên HolyArrs, hejmarên sensoran û berhemên ku di nêzîk de derdikevin ji Home Assistant re dişîne.",
+	"plugins.about.hymnarr": "Konteynereke alîkar a xwe dixwaze. Muzîkê ji lînkên te yên Spotify û YouTube dadixe û lîsteyên lêdanê wek yên eslî dihêle.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby û Plex li ser yek rûpela “Niha tê lîzandin”, wek Tautulli. Kî çi temaşe dike, bi raborî û statîstîkan.",
 	"plugins.about.language-checker": "Weşanên ku HolyArrs ji ber kêmbûna zimanekî dengî qebûl nake wek qebûlnekirî nîşan dike, da ku ew ji bo wê fîlmê an beşê bên astengkirin û dîsa lê bê gerîn.",
 	"plugins.about.music-checks": "Muzîka te kontrol dike: her dosye heta dawiyê tê lîzandin, hejmar û dirêjiya parçeyan li albûmê tên, etîketên tomarê rast in, bi xwestina te lihevhatina AcoustID. Dikare daxistinên xirab berî têxistinê rawestîne.",

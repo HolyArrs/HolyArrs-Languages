@@ -49,6 +49,7 @@
 	"frame.sidebar.hide": "Ocultar barra lateral",
 	"frame.sidebar.needsAttentionComma": ", requiere atención",
 	"frame.sidebar.needsAttention": "Requiere atención",
+	"frame.sidebar.sectionPages": "Páginas de {name}",
 	"frame.top.back": "Atrás",
 	"frame.top.forward": "Adelante",
 	"frame.top.breadcrumb": "Ruta de navegación",

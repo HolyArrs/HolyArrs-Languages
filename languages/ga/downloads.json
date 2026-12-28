@@ -1110,6 +1110,7 @@
 	"downloads.pr.traits.dv": "Dolby Vision",
 	"downloads.pr.traits.dv_no_fallback": "Dolby Vision gan HDR10 mar chúltaca",
 	"downloads.pr.traits.sdr_4k": "4K gan HDR (SDR)",
+	"downloads.pr.traits.h264_4k": "4K in H.264 (uas-scálaithe go minic)",
 	"downloads.pr.traits.executable": "Tá ríomhchlár ann",
 	"downloads.pr.traits.flac": "FLAC",
 	"downloads.pr.traits.h264": "H.264 (seinneann beagnach gach gléas é)",
