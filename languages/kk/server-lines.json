@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "жауап бермейді",
 	"server.health.does-not-answer-2": "жауап бермейді: {d}",
 	"server.health.turned-down-the-sign-in": "кіруді қабылдамады",
-	"server.health.turned-down-the-sign-in-2": "кіруді қабылдамады: {d}"
+	"server.health.turned-down-the-sign-in-2": "кіруді қабылдамады: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "әкімшілерді тек иесі жасай алады",
+	"server.migrate.you-don-t-have-this-permission": "бұл рұқсат сіздің өзіңізде жоқ, сондықтан ол берілмейді"
 }

@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "பதிலளிக்கவில்லை",
 	"server.health.does-not-answer-2": "பதிலளிக்கவில்லை: {d}",
 	"server.health.turned-down-the-sign-in": "உள்நுழைவை மறுத்தது",
-	"server.health.turned-down-the-sign-in-2": "உள்நுழைவை மறுத்தது: {d}"
+	"server.health.turned-down-the-sign-in-2": "உள்நுழைவை மறுத்தது: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "நிர்வாகிகளை உரிமையாளர் மட்டுமே உருவாக்கலாம்",
+	"server.migrate.you-don-t-have-this-permission": "இந்த அனுமதி உங்களிடமே இல்லை, எனவே இது வழங்கப்படாது"
 }

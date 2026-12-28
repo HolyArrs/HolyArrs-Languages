@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "neodpovedá",
 	"server.health.does-not-answer-2": "neodpovedá: {d}",
 	"server.health.turned-down-the-sign-in": "odmietol prihlásenie",
-	"server.health.turned-down-the-sign-in-2": "odmietol prihlásenie: {d}"
+	"server.health.turned-down-the-sign-in-2": "odmietol prihlásenie: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "správcov môže vytvárať iba vlastník",
+	"server.migrate.you-don-t-have-this-permission": "toto oprávnenie sami nemáte, preto sa neudeľuje"
 }

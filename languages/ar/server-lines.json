@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "لا يستجيب",
 	"server.health.does-not-answer-2": "لا يستجيب: {d}",
 	"server.health.turned-down-the-sign-in": "رفض تسجيل الدخول",
-	"server.health.turned-down-the-sign-in-2": "رفض تسجيل الدخول: {d}"
+	"server.health.turned-down-the-sign-in-2": "رفض تسجيل الدخول: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "المالك وحده يستطيع إنشاء مشرفين",
+	"server.migrate.you-don-t-have-this-permission": "ليس لديك هذا الإذن أنت نفسك، لذا لا يُمنح"
 }

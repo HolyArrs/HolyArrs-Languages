@@ -3099,5 +3099,7 @@
 	"server.migrate.left-out-another-app-seeds-longer": "кошулган жок: бул сайтта башка колдонмо узагыраак таратат, бул таратууну өтө эрте бүтүрүп коюшу мүмкүн",
 	"server.migrate.brought-over-cut-to-the-most": "көчүрүлдү, HolyArrs кабыл алган эң чоң мааниге чейин азайтылды",
 	"server.migrate.the-same-as-a-source-that-2": "мурунтан бар {name} булагы менен бирдей; эски колдонмонун таратуу максаты көчүрүлбөйт",
-	"server.library.deleted-files-of": "{name}: {held} файл жок кылынды"
+	"server.library.deleted-files-of": "{name}: {held} файл жок кылынды",
+	"server.migrate.only-the-owner-can-make-admins": "админдерди сервердин ээси гана түзө алат",
+	"server.migrate.you-don-t-have-this-permission": "бул уруксат өзүңүздө жок, ошондуктан берилбейт"
 }

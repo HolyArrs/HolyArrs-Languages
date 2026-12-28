@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "پاسخ نمی‌دهد",
 	"server.health.does-not-answer-2": "پاسخ نمی‌دهد: {d}",
 	"server.health.turned-down-the-sign-in": "ورود را رد کرد",
-	"server.health.turned-down-the-sign-in-2": "ورود را رد کرد: {d}"
+	"server.health.turned-down-the-sign-in-2": "ورود را رد کرد: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "فقط مالک می‌تواند مدیر بسازد",
+	"server.migrate.you-don-t-have-this-permission": "خودت این دسترسی را نداری، پس داده نمی‌شود"
 }

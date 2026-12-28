@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "មិនឆ្លើយតប",
 	"server.health.does-not-answer-2": "មិនឆ្លើយតប៖ {d}",
 	"server.health.turned-down-the-sign-in": "បានបដិសេធការចូល",
-	"server.health.turned-down-the-sign-in-2": "បានបដិសេធការចូល៖ {d}"
+	"server.health.turned-down-the-sign-in-2": "បានបដិសេធការចូល៖ {d}",
+	"server.migrate.only-the-owner-can-make-admins": "មានតែម្ចាស់ប៉ុណ្ណោះអាចបង្កើតអ្នកគ្រប់គ្រង",
+	"server.migrate.you-don-t-have-this-permission": "អ្នកខ្លួនឯងគ្មានសិទ្ធិនេះទេ ដូច្នេះវាមិនត្រូវបានផ្តល់ឱ្យ"
 }

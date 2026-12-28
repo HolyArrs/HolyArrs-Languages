@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "አይመልስም",
 	"server.health.does-not-answer-2": "አይመልስም፦ {d}",
 	"server.health.turned-down-the-sign-in": "መግቢያውን አልተቀበለም",
-	"server.health.turned-down-the-sign-in-2": "መግቢያውን አልተቀበለም፦ {d}"
+	"server.health.turned-down-the-sign-in-2": "መግቢያውን አልተቀበለም፦ {d}",
+	"server.migrate.only-the-owner-can-make-admins": "አስተዳዳሪዎችን መፍጠር የሚችለው ባለቤቱ ብቻ ነው",
+	"server.migrate.you-don-t-have-this-permission": "ይህ ፈቃድ እርስዎ ራስዎ ስለሌለዎት አይሰጥም"
 }

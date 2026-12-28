@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "hindi sumasagot",
 	"server.health.does-not-answer-2": "hindi sumasagot: {d}",
 	"server.health.turned-down-the-sign-in": "tinanggihan ang sign-in",
-	"server.health.turned-down-the-sign-in-2": "tinanggihan ang sign-in: {d}"
+	"server.health.turned-down-the-sign-in-2": "tinanggihan ang sign-in: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "ang owner lang ang makakagawa ng mga admin",
+	"server.migrate.you-don-t-have-this-permission": "ikaw mismo ay walang pahintulot na ito, kaya hindi ito ibinigay"
 }

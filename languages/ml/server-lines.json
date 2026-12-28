@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "മറുപടി നൽകുന്നില്ല",
 	"server.health.does-not-answer-2": "മറുപടി നൽകുന്നില്ല: {d}",
 	"server.health.turned-down-the-sign-in": "സൈൻ ഇൻ നിരസിച്ചു",
-	"server.health.turned-down-the-sign-in-2": "സൈൻ ഇൻ നിരസിച്ചു: {d}"
+	"server.health.turned-down-the-sign-in-2": "സൈൻ ഇൻ നിരസിച്ചു: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "ഉടമയ്ക്ക് മാത്രമേ അഡ്മിൻമാരെ ഉണ്ടാക്കാനാകൂ",
+	"server.migrate.you-don-t-have-this-permission": "ഈ അനുമതി നിങ്ങൾക്ക് തന്നെ ഇല്ല, അതിനാൽ അത് നൽകുന്നില്ല"
 }

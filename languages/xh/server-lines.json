@@ -3099,5 +3099,7 @@
 	"server.migrate.left-out-another-app-seeds-longer": "ishiywe ngaphandle: enye i-app yabelana ixesha elide kule sayithi, kwaye oku bekunokukuphelisa kusasa kakhulu",
 	"server.migrate.brought-over-cut-to-the-most": "iziswe, yancitshiswa yaya kobona buninzi buthathwa yi-HolyArrs",
 	"server.migrate.the-same-as-a-source-that-2": "iyafana no-{name}, umthombo olapha; injongo yokwabelana ye-app endala ayiziswa",
-	"server.library.deleted-files-of": "Kucinywe iifayile ezi-{held} ze-{name}"
+	"server.library.deleted-files-of": "Kucinywe iifayile ezi-{held} ze-{name}",
+	"server.migrate.only-the-owner-can-make-admins": "ngumnini kuphela onokwenza abalawuli",
+	"server.migrate.you-don-t-have-this-permission": "wena ngokwakho awunayo le mvume, ngoko ayinikwa"
 }

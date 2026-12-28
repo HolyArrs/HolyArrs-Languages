@@ -3099,5 +3099,7 @@
 	"server.migrate.left-out-another-app-seeds-longer": "ບໍ່ໄດ້ລວມ: ແອັບອື່ນແບ່ງປັນດົນກວ່າຢູ່ເວັບໄຊນີ້ ແລະ ອັນນີ້ອາດເຮັດໃຫ້ມັນຈົບໄວເກີນໄປ",
 	"server.migrate.brought-over-cut-to-the-most": "ນຳມາແລ້ວ, ຕັດລົງເຫຼືອຄ່າສູງສຸດທີ່ HolyArrs ຮັບ",
 	"server.migrate.the-same-as-a-source-that-2": "ອັນດຽວກັນກັບ {name}, ແຫຼ່ງທີ່ມາທີ່ມີຢູ່ບ່ອນນີ້ແລ້ວ; ບໍ່ໄດ້ນຳເປົ້າໝາຍການແບ່ງປັນຂອງແອັບເກົ່າມາ",
-	"server.library.deleted-files-of": "ລຶບ {held} ໄຟລ໌ຂອງ {name} ແລ້ວ"
+	"server.library.deleted-files-of": "ລຶບ {held} ໄຟລ໌ຂອງ {name} ແລ້ວ",
+	"server.migrate.only-the-owner-can-make-admins": "ມີແຕ່ເຈົ້າຂອງທີ່ຕັ້ງຜູ້ເບິ່ງແຍງໄດ້",
+	"server.migrate.you-don-t-have-this-permission": "ທ່ານເອງບໍ່ມີສິດອະນຸຍາດນີ້, ດັ່ງນັ້ນຈຶ່ງບໍ່ໄດ້ໃຫ້"
 }

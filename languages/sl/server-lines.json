@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "se ne odziva",
 	"server.health.does-not-answer-2": "se ne odziva: {d}",
 	"server.health.turned-down-the-sign-in": "je zavrnil prijavo",
-	"server.health.turned-down-the-sign-in-2": "je zavrnil prijavo: {d}"
+	"server.health.turned-down-the-sign-in-2": "je zavrnil prijavo: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "skrbnike lahko ustvarja samo lastnik",
+	"server.migrate.you-don-t-have-this-permission": "tega dovoljenja nimaš niti sam, zato ni dodeljeno"
 }

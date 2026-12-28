@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "haijibu",
 	"server.health.does-not-answer-2": "haijibu: {d}",
 	"server.health.turned-down-the-sign-in": "ilikataa kuingia",
-	"server.health.turned-down-the-sign-in-2": "ilikataa kuingia: {d}"
+	"server.health.turned-down-the-sign-in-2": "ilikataa kuingia: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "mmiliki pekee anaweza kuunda wasimamizi",
+	"server.migrate.you-don-t-have-this-permission": "wewe mwenyewe huna ruhusa hii, kwa hivyo haitolewi"
 }

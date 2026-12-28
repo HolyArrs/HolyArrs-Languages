@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "उत्तर देत नाही",
 	"server.health.does-not-answer-2": "उत्तर देत नाही: {d}",
 	"server.health.turned-down-the-sign-in": "साइन-इन नाकारले",
-	"server.health.turned-down-the-sign-in-2": "साइन-इन नाकारले: {d}"
+	"server.health.turned-down-the-sign-in-2": "साइन-इन नाकारले: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "फक्त मालक ॲडमिन बनवू शकतो",
+	"server.migrate.you-don-t-have-this-permission": "तुमच्याकडे स्वतः ही परवानगी नाही, म्हणून ती दिली जात नाही"
 }

@@ -3099,5 +3099,7 @@
 	"server.migrate.left-out-another-app-seeds-longer": "an tsallake: wata manhaja tana rabawa da tsawon lokaci a wannan shafi, kuma wannan zai iya ƙare shi da wuri sosai",
 	"server.migrate.brought-over-cut-to-the-most": "an kawo shi, an rage zuwa mafi yawan da HolyArrs ke karɓa",
 	"server.migrate.the-same-as-a-source-that-2": "iri ɗaya ne da {name}, tushen da ke nan; ba a kawo iyakar rabawar tsohuwar manhajar",
-	"server.library.deleted-files-of": "An goge fayiloli {held} na {name}"
+	"server.library.deleted-files-of": "An goge fayiloli {held} na {name}",
+	"server.migrate.only-the-owner-can-make-admins": "mai shi ne kawai zai iya yin admin",
+	"server.migrate.you-don-t-have-this-permission": "kai kanka ba ka da wannan izinin, don haka ba a bayar da shi"
 }

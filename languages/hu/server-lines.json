@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "nem válaszol",
 	"server.health.does-not-answer-2": "nem válaszol: {d}",
 	"server.health.turned-down-the-sign-in": "elutasította a bejelentkezést",
-	"server.health.turned-down-the-sign-in-2": "elutasította a bejelentkezést: {d}"
+	"server.health.turned-down-the-sign-in-2": "elutasította a bejelentkezést: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "csak a tulajdonos hozhat létre adminokat",
+	"server.migrate.you-don-t-have-this-permission": "Önnek magának sincs meg ez a jogosultsága, ezért nem kerül megadásra"
 }

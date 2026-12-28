@@ -3099,5 +3099,7 @@
 	"server.migrate.left-out-another-app-seeds-longer": "ikkje med: ein annan app deler lenger på denne nettstaden, og dette kunne ha avslutta delinga for tidleg",
 	"server.migrate.brought-over-cut-to-the-most": "teken med, redusert til det høgaste HolyArrs tek imot",
 	"server.migrate.the-same-as-a-source-that-2": "det same som {name}, ei kjelde som allereie er her; delingsmålet frå den gamle appen blir ikkje teke med",
-	"server.library.deleted-files-of": "Sletta filer til {name}: {held}"
+	"server.library.deleted-files-of": "Sletta filer til {name}: {held}",
+	"server.migrate.only-the-owner-can-make-admins": "berre eigaren kan lage adminar",
+	"server.migrate.you-don-t-have-this-permission": "du har ikkje dette løyvet sjølv, så det blir ikkje gitt"
 }

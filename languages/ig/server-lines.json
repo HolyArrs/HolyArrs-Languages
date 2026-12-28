@@ -3099,5 +3099,7 @@
 	"server.migrate.left-out-another-app-seeds-longer": "a mafere: ngwa ọzọ na-ekesa ogologo oge karị na saịtị a, nke a pụkwara ịkwụsị ya n'oge na-adịghị anya",
 	"server.migrate.brought-over-cut-to-the-most": "e bubatara ya, e belatara ya ruo n'ọnụ ọgụgụ kacha elu HolyArrs na-anata",
 	"server.migrate.the-same-as-a-source-that-2": "otu ihe ahụ dị ka {name}, indeksa dịlarị ebe a; anaghị ebubata ebumnuche nkesa nke ngwa ochie",
-	"server.library.deleted-files-of": "E hichapụrụ faịlụ {held} nke {name}"
+	"server.library.deleted-files-of": "E hichapụrụ faịlụ {held} nke {name}",
+	"server.migrate.only-the-owner-can-make-admins": "naanị onye nwe ya nwere ike ime ndị nchịkwa",
+	"server.migrate.you-don-t-have-this-permission": "gị onwe gị enweghị ikike a, ya mere e nyeghị ya"
 }

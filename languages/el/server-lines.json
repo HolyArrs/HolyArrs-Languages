@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "δεν απαντά",
 	"server.health.does-not-answer-2": "δεν απαντά: {d}",
 	"server.health.turned-down-the-sign-in": "απέρριψε τη σύνδεση",
-	"server.health.turned-down-the-sign-in-2": "απέρριψε τη σύνδεση: {d}"
+	"server.health.turned-down-the-sign-in-2": "απέρριψε τη σύνδεση: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "μόνο ο ιδιοκτήτης μπορεί να δημιουργεί διαχειριστές",
+	"server.migrate.you-don-t-have-this-permission": "δεν έχετε οι ίδιοι αυτό το δικαίωμα, γι' αυτό δεν παραχωρείται"
 }

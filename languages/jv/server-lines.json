@@ -3099,5 +3099,7 @@
 	"server.migrate.the-same-as-a-source-that-2": "padha karo {name}, sumber sing wis ana ing kéné; target seeding aplikasi lawas ora digawa mrene",
 	"server.library.deleted-files-of": "{held} file saka {name} wis dibusak",
 	"server.importer.it-is-empty-or-holds-other": "folder iki kosong utawa isi file liya, dadi katoné dudu disk sing biyèn dianggo HolyArrs",
-	"server.health.library-folder-is-another-drive": "Folder pustaka {name} kosong utawa katoné dudu disk sing biyèn dianggo, dadi ora ana sing disèlèhaké ing kana. Priksa apa disk utawa folder jaringané wis di-mount (ing Docker, wiwitana manèh containeré sawisé iku). Yèn iki pancèn disk sing bener, tandhanana ing Setèlan › Pustaka"
+	"server.health.library-folder-is-another-drive": "Folder pustaka {name} kosong utawa katoné dudu disk sing biyèn dianggo, dadi ora ana sing disèlèhaké ing kana. Priksa apa disk utawa folder jaringané wis di-mount (ing Docker, wiwitana manèh containeré sawisé iku). Yèn iki pancèn disk sing bener, tandhanana ing Setèlan › Pustaka",
+	"server.migrate.only-the-owner-can-make-admins": "mung pamilik sing bisa nggawé admin",
+	"server.migrate.you-don-t-have-this-permission": "sampéyan dhéwé ora duwé idin iki, mula ora diwènèhaké"
 }

@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "ไม่ตอบสนอง",
 	"server.health.does-not-answer-2": "ไม่ตอบสนอง: {d}",
 	"server.health.turned-down-the-sign-in": "ปฏิเสธการลงชื่อเข้าใช้",
-	"server.health.turned-down-the-sign-in-2": "ปฏิเสธการลงชื่อเข้าใช้: {d}"
+	"server.health.turned-down-the-sign-in-2": "ปฏิเสธการลงชื่อเข้าใช้: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "เฉพาะเจ้าของที่สร้างผู้ดูแลได้",
+	"server.migrate.you-don-t-have-this-permission": "คุณเองไม่มีสิทธิ์นี้ จึงไม่ได้ให้สิทธิ์นี้"
 }

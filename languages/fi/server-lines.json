@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "ei vastaa",
 	"server.health.does-not-answer-2": "ei vastaa: {d}",
 	"server.health.turned-down-the-sign-in": "hylkäsi kirjautumisen",
-	"server.health.turned-down-the-sign-in-2": "hylkäsi kirjautumisen: {d}"
+	"server.health.turned-down-the-sign-in-2": "hylkäsi kirjautumisen: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "vain omistaja voi luoda ylläpitäjiä",
+	"server.migrate.you-don-t-have-this-permission": "sinulla ei itselläsi ole tätä oikeutta, joten sitä ei myönnetä"
 }

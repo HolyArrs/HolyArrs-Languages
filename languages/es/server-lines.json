@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "no responde",
 	"server.health.does-not-answer-2": "no responde: {d}",
 	"server.health.turned-down-the-sign-in": "rechazó el inicio de sesión",
-	"server.health.turned-down-the-sign-in-2": "rechazó el inicio de sesión: {d}"
+	"server.health.turned-down-the-sign-in-2": "rechazó el inicio de sesión: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "solo el propietario puede crear administradores",
+	"server.migrate.you-don-t-have-this-permission": "tú no tienes este permiso, así que no se concede"
 }

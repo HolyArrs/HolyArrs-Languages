@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "antwoordt niet",
 	"server.health.does-not-answer-2": "antwoordt niet: {d}",
 	"server.health.turned-down-the-sign-in": "heeft de aanmelding geweigerd",
-	"server.health.turned-down-the-sign-in-2": "heeft de aanmelding geweigerd: {d}"
+	"server.health.turned-down-the-sign-in-2": "heeft de aanmelding geweigerd: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "alleen de eigenaar kan beheerders maken",
+	"server.migrate.you-don-t-have-this-permission": "je hebt dit recht zelf niet, dus het wordt niet gegeven"
 }

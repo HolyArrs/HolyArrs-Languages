@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "svarar ekki",
 	"server.health.does-not-answer-2": "svarar ekki: {d}",
 	"server.health.turned-down-the-sign-in": "hafnaði innskráningunni",
-	"server.health.turned-down-the-sign-in-2": "hafnaði innskráningunni: {d}"
+	"server.health.turned-down-the-sign-in-2": "hafnaði innskráningunni: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "aðeins eigandinn getur búið til stjórnendur",
+	"server.migrate.you-don-t-have-this-permission": "þú hefur ekki þessa heimild, svo hún er ekki veitt"
 }

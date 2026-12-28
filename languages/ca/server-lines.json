@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "no respon",
 	"server.health.does-not-answer-2": "no respon: {d}",
 	"server.health.turned-down-the-sign-in": "ha rebutjat l'inici de sessió",
-	"server.health.turned-down-the-sign-in-2": "ha rebutjat l'inici de sessió: {d}"
+	"server.health.turned-down-the-sign-in-2": "ha rebutjat l'inici de sessió: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "només el propietari pot crear administradors",
+	"server.migrate.you-don-t-have-this-permission": "tu no tens aquest permís, així que no es concedeix"
 }

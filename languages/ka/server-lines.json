@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "არ პასუხობს",
 	"server.health.does-not-answer-2": "არ პასუხობს: {d}",
 	"server.health.turned-down-the-sign-in": "შესვლა უარყო",
-	"server.health.turned-down-the-sign-in-2": "შესვლა უარყო: {d}"
+	"server.health.turned-down-the-sign-in-2": "შესვლა უარყო: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "ადმინების შექმნა მხოლოდ მფლობელს შეუძლია",
+	"server.migrate.you-don-t-have-this-permission": "თქვენ თავად არ გაქვთ ეს უფლება, ამიტომ ის არ გაიცემა"
 }

@@ -3099,5 +3099,7 @@
 	"server.migrate.left-out-another-app-seeds-longer": "air fhàgail às: tha aplacaid eile a’ sìolachadh nas fhaide air an làrach seo, agus dh’fhaodadh seo crìoch a chur air ro thràth",
 	"server.migrate.brought-over-cut-to-the-most": "chaidh a thoirt a-null, air a ghearradh chun a’ chuid as motha a ghabhas HolyArrs",
 	"server.migrate.the-same-as-a-source-that-2": "co-ionnan ri {name}, tùs a tha an seo; cha tèid amas sìolachaidh na seann aplacaid a thoirt a-null",
-	"server.library.deleted-files-of": "Faidhlichean aig {name} a chaidh a sguabadh às: {held}"
+	"server.library.deleted-files-of": "Faidhlichean aig {name} a chaidh a sguabadh às: {held}",
+	"server.migrate.only-the-owner-can-make-admins": "chan fhaod ach an sealbhadair rianairean a dhèanamh",
+	"server.migrate.you-don-t-have-this-permission": "chan eil an cead seo agad fhèin, mar sin cha tèid a thoirt seachad"
 }

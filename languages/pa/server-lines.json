@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "ਜਵਾਬ ਨਹੀਂ ਦਿੰਦਾ",
 	"server.health.does-not-answer-2": "ਜਵਾਬ ਨਹੀਂ ਦਿੰਦਾ: {d}",
 	"server.health.turned-down-the-sign-in": "ਸਾਈਨ-ਇਨ ਨਾਮਨਜ਼ੂਰ ਕਰ ਦਿੱਤਾ",
-	"server.health.turned-down-the-sign-in-2": "ਸਾਈਨ-ਇਨ ਨਾਮਨਜ਼ੂਰ ਕਰ ਦਿੱਤਾ: {d}"
+	"server.health.turned-down-the-sign-in-2": "ਸਾਈਨ-ਇਨ ਨਾਮਨਜ਼ੂਰ ਕਰ ਦਿੱਤਾ: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "ਸਿਰਫ਼ ਮਾਲਕ ਹੀ ਐਡਮਿਨ ਬਣਾ ਸਕਦਾ ਹੈ",
+	"server.migrate.you-don-t-have-this-permission": "ਤੁਹਾਡੇ ਕੋਲ ਖੁਦ ਇਹ ਇਜਾਜ਼ਤ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਇਹ ਨਹੀਂ ਦਿੱਤੀ ਜਾਂਦੀ"
 }

@@ -3099,5 +3099,7 @@
 	"server.migrate.left-out-another-app-seeds-longer": "وەلانرا: ئەپێکی تر لەم ماڵپەڕەدا ماوەیەکی درێژتر هاوبەشی دەکات، و ئەمە دەکرێت زوو کۆتایی پێبهێنێت",
 	"server.migrate.brought-over-cut-to-the-most": "هێنرا، کەمکرایەوە بۆ زۆرترین بڕ کە HolyArrs وەریدەگرێت",
 	"server.migrate.the-same-as-a-source-that-2": "هەمان {name}، سەرچاوەیەک کە لێرە هەیە؛ ئامانجی هاوبەشکردنی ئەپە کۆنەکە ناهێنرێت",
-	"server.library.deleted-files-of": "{held} پەڕگەی {name} سڕانەوە"
+	"server.library.deleted-files-of": "{held} پەڕگەی {name} سڕانەوە",
+	"server.migrate.only-the-owner-can-make-admins": "تەنیا خاوەن دەتوانێت بەڕێوەبەر دروست بکات",
+	"server.migrate.you-don-t-have-this-permission": "خۆت ئەم ڕێگەپێدانەت نییە، بۆیە نادرێت"
 }

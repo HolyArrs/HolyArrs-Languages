@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "ne odgovara",
 	"server.health.does-not-answer-2": "ne odgovara: {d}",
 	"server.health.turned-down-the-sign-in": "odbio je prijavu",
-	"server.health.turned-down-the-sign-in-2": "odbio je prijavu: {d}"
+	"server.health.turned-down-the-sign-in-2": "odbio je prijavu: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "administratore može praviti samo vlasnik",
+	"server.migrate.you-don-t-have-this-permission": "ni ti nemaš ovu dozvolu, pa se ne dodjeljuje"
 }

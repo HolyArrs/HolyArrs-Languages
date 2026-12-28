@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "antwortet nicht",
 	"server.health.does-not-answer-2": "antwortet nicht: {d}",
 	"server.health.turned-down-the-sign-in": "hat die Anmeldung abgelehnt",
-	"server.health.turned-down-the-sign-in-2": "hat die Anmeldung abgelehnt: {d}"
+	"server.health.turned-down-the-sign-in-2": "hat die Anmeldung abgelehnt: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "nur der Besitzer kann Admins ernennen",
+	"server.migrate.you-don-t-have-this-permission": "du hast diese Berechtigung selbst nicht, deshalb wird sie nicht vergeben"
 }

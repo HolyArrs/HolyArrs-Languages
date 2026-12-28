@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "svarer ikke",
 	"server.health.does-not-answer-2": "svarer ikke: {d}",
 	"server.health.turned-down-the-sign-in": "avviste innloggingen",
-	"server.health.turned-down-the-sign-in-2": "avviste innloggingen: {d}"
+	"server.health.turned-down-the-sign-in-2": "avviste innloggingen: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "bare eieren kan opprette admins",
+	"server.migrate.you-don-t-have-this-permission": "du har ikke denne tillatelsen selv, så den gis ikke"
 }

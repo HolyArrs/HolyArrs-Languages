@@ -3099,5 +3099,7 @@
 	"server.migrate.left-out-another-app-seeds-longer": "a yọ ọ́ sílẹ̀: áàpù mìíràn ń pín pẹ́ jù bẹ́ẹ̀ lọ lórí sáìtì yìí, èyí sì lè parí rẹ̀ kíákíá jù",
 	"server.migrate.brought-over-cut-to-the-most": "a gbé e wá, a gé e sí èyí tó pọ̀ jù tí HolyArrs gbà",
 	"server.migrate.the-same-as-a-source-that-2": "ọ̀kan náà ni pẹ̀lú {name}, orísun kan tó ti wà níbí; a kò gbé àfojúsùn pípín áàpù àtijọ́ wá",
-	"server.library.deleted-files-of": "A ti pa fáìlì {held} ti {name} rẹ́"
+	"server.library.deleted-files-of": "A ti pa fáìlì {held} ti {name} rẹ́",
+	"server.migrate.only-the-owner-can-make-admins": "onínǹkan nìkan ló lè sọni di alábòójútó",
+	"server.migrate.you-don-t-have-this-permission": "ìwọ fúnra rẹ kò ní ìyọ̀nda yìí, nítorí náà a kò fúnni"
 }

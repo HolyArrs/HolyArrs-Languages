@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "neatbild",
 	"server.health.does-not-answer-2": "neatbild: {d}",
 	"server.health.turned-down-the-sign-in": "noraidīja pierakstīšanos",
-	"server.health.turned-down-the-sign-in-2": "noraidīja pierakstīšanos: {d}"
+	"server.health.turned-down-the-sign-in-2": "noraidīja pierakstīšanos: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "adminus var izveidot tikai īpašnieks",
+	"server.migrate.you-don-t-have-this-permission": "tev pašam nav šīs atļaujas, tāpēc tā netiek piešķirta"
 }

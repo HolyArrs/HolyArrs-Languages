@@ -3099,5 +3099,7 @@
 	"server.migrate.left-out-another-app-seeds-longer": "дохил карда нашуд: барномаи дигар дар ин сомона муддати дарозтар паҳн мекунад ва ин метавонист онро хеле барвақт қатъ кунад",
 	"server.migrate.brought-over-cut-to-the-most": "интиқол дода шуд, то ҳадди аксаре, ки HolyArrs қабул мекунад, кам карда шуд",
 	"server.migrate.the-same-as-a-source-that-2": "ҳамон манбаи {name}, ки аллакай дар ин ҷо ҳаст; ҳадафи паҳнкунии барномаи кӯҳна интиқол дода намешавад",
-	"server.library.deleted-files-of": "{held} файли {name} нест карда шуд"
+	"server.library.deleted-files-of": "{held} файли {name} нест карда шуд",
+	"server.migrate.only-the-owner-can-make-admins": "администраторҳоро танҳо соҳиб сохта метавонад",
+	"server.migrate.you-don-t-have-this-permission": "шумо худатон ин иҷозатро надоред, аз ин рӯ он дода намешавад"
 }

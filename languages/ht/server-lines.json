@@ -3099,5 +3099,7 @@
 	"server.migrate.left-out-another-app-seeds-longer": "pa ladan: yon lòt aplikasyon pataje pi lontan sou sit sa a, epi sa a ta ka fini li twò bonè",
 	"server.migrate.brought-over-cut-to-the-most": "li vini, koupe jiska maksimòm HolyArrs aksepte",
 	"server.migrate.the-same-as-a-source-that-2": "menm bagay ak {name}, yon sous ki deja isit la; objektif pataj ansyen aplikasyon an pa vini",
-	"server.library.deleted-files-of": "Fin efase {held} fichye ki te pou {name}"
+	"server.library.deleted-files-of": "Fin efase {held} fichye ki te pou {name}",
+	"server.migrate.only-the-owner-can-make-admins": "se pwopriyetè a sèlman ki ka kreye administratè",
+	"server.migrate.you-don-t-have-this-permission": "ou menm ou pa gen pèmisyon sa a, kidonk yo pa bay li"
 }

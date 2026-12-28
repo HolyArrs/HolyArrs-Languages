@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "не отговаря",
 	"server.health.does-not-answer-2": "не отговаря: {d}",
 	"server.health.turned-down-the-sign-in": "отхвърли входа",
-	"server.health.turned-down-the-sign-in-2": "отхвърли входа: {d}"
+	"server.health.turned-down-the-sign-in-2": "отхвърли входа: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "само собственикът може да създава администратори",
+	"server.migrate.you-don-t-have-this-permission": "вие самите нямате това право, затова то не се дава"
 }

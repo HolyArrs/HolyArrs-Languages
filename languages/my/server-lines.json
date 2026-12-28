@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "မဖြေပါ",
 	"server.health.does-not-answer-2": "မဖြေပါ: {d}",
 	"server.health.turned-down-the-sign-in": "အကောင့်ဝင်ခြင်းကို ငြင်းသည်",
-	"server.health.turned-down-the-sign-in-2": "အကောင့်ဝင်ခြင်းကို ငြင်းသည်: {d}"
+	"server.health.turned-down-the-sign-in-2": "အကောင့်ဝင်ခြင်းကို ငြင်းသည်: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "ပိုင်ရှင်သာ အက်ဒမင် ဖန်တီးနိုင်သည်",
+	"server.migrate.you-don-t-have-this-permission": "သင်ကိုယ်တိုင်တွင် ဤခွင့်ပြုချက် မရှိသဖြင့် ၎င်းကို မပေးပါ"
 }

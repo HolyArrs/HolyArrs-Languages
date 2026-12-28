@@ -3099,5 +3099,7 @@
 	"server.migrate.left-out-another-app-seeds-longer": "tħalla barra: app oħra tagħmel seed għal aktar żmien fuq dan is-sit, u dan jista' jtemm is-seeding kmieni wisq",
 	"server.migrate.brought-over-cut-to-the-most": "inġieb, imnaqqas għall-ogħla valur li jieħu HolyArrs",
 	"server.migrate.the-same-as-a-source-that-2": "l-istess bħal {name}, sors li diġà hawn; il-mira tas-seeding tal-app il-qadima ma tinġabx",
-	"server.library.deleted-files-of": "Fajls ta' {name} imħassra: {held}"
+	"server.library.deleted-files-of": "Fajls ta' {name} imħassra: {held}",
+	"server.migrate.only-the-owner-can-make-admins": "is-sid biss jista' joħloq amministraturi",
+	"server.migrate.you-don-t-have-this-permission": "int stess m'għandekx dan il-permess, għalhekk ma jingħatax"
 }

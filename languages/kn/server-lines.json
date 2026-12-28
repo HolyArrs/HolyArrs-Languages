@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "ಉತ್ತರಿಸುತ್ತಿಲ್ಲ",
 	"server.health.does-not-answer-2": "ಉತ್ತರಿಸುತ್ತಿಲ್ಲ: {d}",
 	"server.health.turned-down-the-sign-in": "ಸೈನ್-ಇನ್ ತಿರಸ್ಕರಿಸಿದೆ",
-	"server.health.turned-down-the-sign-in-2": "ಸೈನ್-ಇನ್ ತಿರಸ್ಕರಿಸಿದೆ: {d}"
+	"server.health.turned-down-the-sign-in-2": "ಸೈನ್-ಇನ್ ತಿರಸ್ಕರಿಸಿದೆ: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "ಮಾಲೀಕರು ಮಾತ್ರ ನಿರ್ವಾಹಕರನ್ನು ಮಾಡಬಹುದು",
+	"server.migrate.you-don-t-have-this-permission": "ನಿಮ್ಮಲ್ಲೇ ಈ ಅನುಮತಿ ಇಲ್ಲ, ಆದ್ದರಿಂದ ಅದನ್ನು ನೀಡಲಾಗಿಲ್ಲ"
 }

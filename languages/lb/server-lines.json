@@ -3099,5 +3099,7 @@
 	"server.migrate.left-out-another-app-seeds-longer": "ausgelooss: eng aner App deelt op dësem Site méi laang, an dat hei kéint d'Deelen ze fréi ophale loossen",
 	"server.migrate.brought-over-cut-to-the-most": "iwwerholl, op dat Héchst gekierzt, wat HolyArrs unhëlt",
 	"server.migrate.the-same-as-a-source-that-2": "dat selwecht wéi {name}, eng Quell, déi schonn hei ass; d'Zil fir d'Deelen aus der aler App gëtt net iwwerholl",
-	"server.library.deleted-files-of": "Fichiere vun {name} geläscht: {held}"
+	"server.library.deleted-files-of": "Fichiere vun {name} geläscht: {held}",
+	"server.migrate.only-the-owner-can-make-admins": "nëmmen de Proprietär kann Admins maachen",
+	"server.migrate.you-don-t-have-this-permission": "du hues dëst Recht selwer net, dofir gëtt et net ginn"
 }

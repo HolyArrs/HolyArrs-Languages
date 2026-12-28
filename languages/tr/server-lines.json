@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "yanıt vermiyor",
 	"server.health.does-not-answer-2": "yanıt vermiyor: {d}",
 	"server.health.turned-down-the-sign-in": "girişi reddetti",
-	"server.health.turned-down-the-sign-in-2": "girişi reddetti: {d}"
+	"server.health.turned-down-the-sign-in-2": "girişi reddetti: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "yalnızca sahip yönetici oluşturabilir",
+	"server.migrate.you-don-t-have-this-permission": "bu izin sende de yok, bu yüzden verilmez"
 }

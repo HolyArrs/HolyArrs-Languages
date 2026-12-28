@@ -3099,5 +3099,7 @@
 	"server.migrate.left-out-another-app-seeds-longer": "ekskludita: alia aplikaĵo fontsendas pli longe ĉe ĉi tiu retejo, kaj ĉi tio povus tro frue fini la fontsendadon",
 	"server.migrate.brought-over-cut-to-the-most": "transportita, mallongigita al la maksimumo, kiun HolyArrs akceptas",
 	"server.migrate.the-same-as-a-source-that-2": "la sama kiel {name}, fonto, kiu jam estas ĉi tie; la celo de fontsendado de la malnova aplikaĵo ne estas transportata",
-	"server.library.deleted-files-of": "Forviŝitaj dosieroj de {name}: {held}"
+	"server.library.deleted-files-of": "Forviŝitaj dosieroj de {name}: {held}",
+	"server.migrate.only-the-owner-can-make-admins": "nur la posedanto povas krei administrantojn",
+	"server.migrate.you-don-t-have-this-permission": "vi mem ne havas ĉi tiun permeson, do ĝi ne estas donita"
 }

@@ -3099,5 +3099,7 @@
 	"server.migrate.the-same-as-a-source-that-2": "parehas sa {name}, usa ka Tinubdan nga naa dinhi; ang tumong sa pag-seed sa daang app wala gidala",
 	"server.library.deleted-files-of": "Gi-delete ang {held} ka file sa {name}",
 	"server.importer.it-is-empty-or-holds-other": "walay sulod ang folder o naay lain nga mga file, busa morag dili kini ang drive nga gigamit sa HolyArrs kaniadto",
-	"server.health.library-folder-is-another-drive": "Walay sulod ang folder sa Library nga {name} o morag dili kini ang drive nga gigamit kaniadto, busa walay ibutang didto. Siguroha nga naka-mount ang disk o share (sa Docker, i-restart ang container pagkahuman niana). Kon kini ang husto nga drive, kumpirmaha kana sa Mga setting › Mga library"
+	"server.health.library-folder-is-another-drive": "Walay sulod ang folder sa Library nga {name} o morag dili kini ang drive nga gigamit kaniadto, busa walay ibutang didto. Siguroha nga naka-mount ang disk o share (sa Docker, i-restart ang container pagkahuman niana). Kon kini ang husto nga drive, kumpirmaha kana sa Mga setting › Mga library",
+	"server.migrate.only-the-owner-can-make-admins": "ang tag-iya lang ang makahimo ug mga admin",
+	"server.migrate.you-don-t-have-this-permission": "ikaw mismo walay niini nga permiso, busa wala kini gihatag"
 }

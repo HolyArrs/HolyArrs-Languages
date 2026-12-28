@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "ei vasta",
 	"server.health.does-not-answer-2": "ei vasta: {d}",
 	"server.health.turned-down-the-sign-in": "lükkas sisselogimise tagasi",
-	"server.health.turned-down-the-sign-in-2": "lükkas sisselogimise tagasi: {d}"
+	"server.health.turned-down-the-sign-in-2": "lükkas sisselogimise tagasi: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "administraatoreid saab teha ainult omanik",
+	"server.migrate.you-don-t-have-this-permission": "sul endal seda õigust pole, seega seda ei anta"
 }

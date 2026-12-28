@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "जवाफ दिँदैन",
 	"server.health.does-not-answer-2": "जवाफ दिँदैन: {d}",
 	"server.health.turned-down-the-sign-in": "साइन इन अस्वीकार गर्‍यो",
-	"server.health.turned-down-the-sign-in-2": "साइन इन अस्वीकार गर्‍यो: {d}"
+	"server.health.turned-down-the-sign-in-2": "साइन इन अस्वीकार गर्‍यो: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "एडमिन मालिकले मात्र बनाउन सक्छ",
+	"server.migrate.you-don-t-have-this-permission": "तपाईंसँग आफैं यो अनुमति छैन, त्यसैले यो दिइँदैन"
 }

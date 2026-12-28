@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "応答しません",
 	"server.health.does-not-answer-2": "応答しません: {d}",
 	"server.health.turned-down-the-sign-in": "サインインを拒否しました",
-	"server.health.turned-down-the-sign-in-2": "サインインを拒否しました: {d}"
+	"server.health.turned-down-the-sign-in-2": "サインインを拒否しました: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "管理者を作れるのは、オーナーだけです",
+	"server.migrate.you-don-t-have-this-permission": "あなた自身にこの権限がないため、付与されません"
 }

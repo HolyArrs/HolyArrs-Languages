@@ -3099,5 +3099,7 @@
 	"server.migrate.left-out-another-app-seeds-longer": "laga reebay: ab kale ayaa boggan wax ka wadaaga muddo dheer, tanina waxay si aad u degdeg ah u joojin kartay",
 	"server.migrate.brought-over-cut-to-the-most": "waa la soo wareejiyay, waxaana loo dhimay inta ugu badan ee HolyArrs aqbalo",
 	"server.migrate.the-same-as-a-source-that-2": "waa isla {name}, oo ah il halkan hore ugu jirtay; yoolka wadaagidda ee abka hore lama soo wareejiyo",
-	"server.library.deleted-files-of": "Waa la tirtiray faylasha {name}: {held}"
+	"server.library.deleted-files-of": "Waa la tirtiray faylasha {name}: {held}",
+	"server.migrate.only-the-owner-can-make-admins": "milkiilaha oo keliya ayaa samayn kara maamulayaal",
+	"server.migrate.you-don-t-have-this-permission": "adiga laftaadu ma haysatid oggolaanshahan, markaa lama bixiyo"
 }

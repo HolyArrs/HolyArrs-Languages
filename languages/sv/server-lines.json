@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "svarar inte",
 	"server.health.does-not-answer-2": "svarar inte: {d}",
 	"server.health.turned-down-the-sign-in": "nekade inloggningen",
-	"server.health.turned-down-the-sign-in-2": "nekade inloggningen: {d}"
+	"server.health.turned-down-the-sign-in-2": "nekade inloggningen: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "bara ägaren kan skapa admins",
+	"server.migrate.you-don-t-have-this-permission": "du har inte själv den här behörigheten, så den ges inte"
 }

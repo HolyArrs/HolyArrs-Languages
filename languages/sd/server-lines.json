@@ -3099,5 +3099,7 @@
 	"server.migrate.left-out-another-app-seeds-longer": "ڇڏيل: هڪ ٻي ايپ هن سائيٽ تي وڌيڪ وقت سيڊ ڪري ٿي، ۽ هي ان کي تمام جلدي ختم ڪري سگهي پيو",
 	"server.migrate.brought-over-cut-to-the-most": "آندو ويو، وڌ ۾ وڌ ان حد تائين گھٽايو ويو جيڪا HolyArrs قبول ڪري ٿو",
 	"server.migrate.the-same-as-a-source-that-2": "{name} وارو ئي ذريعو، جيڪو هتي اڳي ئي آهي؛ پراڻي ايپ جو سيڊنگ جو هدف نه ٿو آندو وڃي",
-	"server.library.deleted-files-of": "{name} جون {held} فائيلون ڊليٽ ڪيون ويون"
+	"server.library.deleted-files-of": "{name} جون {held} فائيلون ڊليٽ ڪيون ويون",
+	"server.migrate.only-the-owner-can-make-admins": "ايڊمن رڳو مالڪ ئي بڻائي سگھي ٿو",
+	"server.migrate.you-don-t-have-this-permission": "توهان وٽ پاڻ اها اجازت ناهي، تنهنڪري اها نٿي ڏني وڃي"
 }

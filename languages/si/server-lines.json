@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "පිළිතුරු නොදෙයි",
 	"server.health.does-not-answer-2": "පිළිතුරු නොදෙයි: {d}",
 	"server.health.turned-down-the-sign-in": "පුරනය වීම ප්‍රතික්ෂේප කළා",
-	"server.health.turned-down-the-sign-in-2": "පුරනය වීම ප්‍රතික්ෂේප කළා: {d}"
+	"server.health.turned-down-the-sign-in-2": "පුරනය වීම ප්‍රතික්ෂේප කළා: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "පරිපාලකයින් සෑදිය හැක්කේ හිමිකරුට පමණි",
+	"server.migrate.you-don-t-have-this-permission": "ඔබටම මෙම අවසරය නැති නිසා එය ලබා නොදේ"
 }

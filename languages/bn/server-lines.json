@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "সাড়া দিচ্ছে না",
 	"server.health.does-not-answer-2": "সাড়া দিচ্ছে না: {d}",
 	"server.health.turned-down-the-sign-in": "সাইন-ইন প্রত্যাখ্যান করেছে",
-	"server.health.turned-down-the-sign-in-2": "সাইন-ইন প্রত্যাখ্যান করেছে: {d}"
+	"server.health.turned-down-the-sign-in-2": "সাইন-ইন প্রত্যাখ্যান করেছে: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "শুধু ওনার অ্যাডমিন বানাতে পারেন",
+	"server.migrate.you-don-t-have-this-permission": "আপনার নিজের এই অনুমতি নেই, তাই এটি দেওয়া হয়নি"
 }

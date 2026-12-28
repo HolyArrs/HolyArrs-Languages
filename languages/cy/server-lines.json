@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "nid yw'n ateb",
 	"server.health.does-not-answer-2": "nid yw'n ateb: {d}",
 	"server.health.turned-down-the-sign-in": "gwrthododd y mewngofnodi",
-	"server.health.turned-down-the-sign-in-2": "gwrthododd y mewngofnodi: {d}"
+	"server.health.turned-down-the-sign-in-2": "gwrthododd y mewngofnodi: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "dim ond y perchennog all wneud gweinyddwyr",
+	"server.migrate.you-don-t-have-this-permission": "nid oes gennych y caniatâd hwn eich hun, felly ni chaiff ei roi"
 }

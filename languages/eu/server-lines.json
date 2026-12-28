@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "ez du erantzuten",
 	"server.health.does-not-answer-2": "ez du erantzuten: {d}",
 	"server.health.turned-down-the-sign-in": "saio-hasiera ukatu du",
-	"server.health.turned-down-the-sign-in-2": "saio-hasiera ukatu du: {d}"
+	"server.health.turned-down-the-sign-in-2": "saio-hasiera ukatu du: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "jabeak bakarrik sor ditzake administratzaileak",
+	"server.migrate.you-don-t-have-this-permission": "zuk zeuk ez duzu baimen hau, beraz ez da ematen"
 }

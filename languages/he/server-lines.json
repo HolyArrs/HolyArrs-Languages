@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "לא עונה",
 	"server.health.does-not-answer-2": "לא עונה: {d}",
 	"server.health.turned-down-the-sign-in": "דחה את ההתחברות",
-	"server.health.turned-down-the-sign-in-2": "דחה את ההתחברות: {d}"
+	"server.health.turned-down-the-sign-in-2": "דחה את ההתחברות: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "רק הבעלים יכול ליצור מנהלים",
+	"server.migrate.you-don-t-have-this-permission": "ההרשאה הזו לא קיימת אצלך, ולכן היא לא ניתנת"
 }

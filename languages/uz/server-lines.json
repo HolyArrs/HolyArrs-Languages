@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "javob bermayapti",
 	"server.health.does-not-answer-2": "javob bermayapti: {d}",
 	"server.health.turned-down-the-sign-in": "kirishni rad etdi",
-	"server.health.turned-down-the-sign-in-2": "kirishni rad etdi: {d}"
+	"server.health.turned-down-the-sign-in-2": "kirishni rad etdi: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "adminlarni faqat egasi yarata oladi",
+	"server.migrate.you-don-t-have-this-permission": "bu ruxsat o‘zingizda yo‘q, shuning uchun berilmaydi"
 }

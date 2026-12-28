@@ -3099,5 +3099,7 @@
 	"server.migrate.left-out-another-app-seeds-longer": "fágtha ar lár: síolaíonn aip eile níos faide ar an suíomh seo, agus d'fhéadfadh sé seo deireadh a chur leis róluath",
 	"server.migrate.brought-over-cut-to-the-most": "tugtha anall, gearrtha go dtí an méid is mó a ghlacann HolyArrs",
 	"server.migrate.the-same-as-a-source-that-2": "mar an gcéanna le {name}, foinse atá anseo; ní thugtar sprioc síolaithe na seanaipe anall",
-	"server.library.deleted-files-of": "Scriosadh comhaid de chuid {name}: {held}"
+	"server.library.deleted-files-of": "Scriosadh comhaid de chuid {name}: {held}",
+	"server.migrate.only-the-owner-can-make-admins": "is é an t-úinéir amháin atá in ann riarthóirí a dhéanamh",
+	"server.migrate.you-don-t-have-this-permission": "níl an cead seo agat féin, mar sin ní thugtar é"
 }

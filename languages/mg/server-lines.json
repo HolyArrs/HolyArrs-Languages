@@ -3099,5 +3099,7 @@
 	"server.migrate.left-out-another-app-seeds-longer": "tsy tafiditra: misy rindranasa hafa mizara ela kokoa amin'ity tranonkala ity, ka mety hampitsahatra izany aloha loatra ity",
 	"server.migrate.brought-over-cut-to-the-most": "nentina, nahena ho amin'ny ambony indrindra raisin'ny HolyArrs",
 	"server.migrate.the-same-as-a-source-that-2": "mitovy amin'ny {name}, loharano efa eto; tsy entina ny tanjona hizarana tao amin'ny rindranasa taloha",
-	"server.library.deleted-files-of": "Voafafa ny rakitra {held} an'ny {name}"
+	"server.library.deleted-files-of": "Voafafa ny rakitra {held} an'ny {name}",
+	"server.migrate.only-the-owner-can-make-admins": "ny tompony ihany no afaka mamorona mpitantana",
+	"server.migrate.you-don-t-have-this-permission": "ianao tenanao tsy manana io alalana io, ka tsy omena izany"
 }

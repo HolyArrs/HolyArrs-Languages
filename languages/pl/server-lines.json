@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "nie odpowiada",
 	"server.health.does-not-answer-2": "nie odpowiada: {d}",
 	"server.health.turned-down-the-sign-in": "odrzucił logowanie",
-	"server.health.turned-down-the-sign-in-2": "odrzucił logowanie: {d}"
+	"server.health.turned-down-the-sign-in-2": "odrzucił logowanie: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "administratorów może tworzyć tylko właściciel",
+	"server.migrate.you-don-t-have-this-permission": "nie masz tego uprawnienia, więc nie zostaje nadane"
 }

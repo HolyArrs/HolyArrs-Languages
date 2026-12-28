@@ -3099,5 +3099,7 @@
 	"server.migrate.left-out-another-app-seeds-longer": "li derve hat hiştin: sepaneke din li vê malperê demeke dirêjtir parve dike, û ev dikare parvekirinê zû biqedîne",
 	"server.migrate.brought-over-cut-to-the-most": "hat anîn, heta herî zêde ya ku HolyArrs qebûl dike hat kêmkirin",
 	"server.migrate.the-same-as-a-source-that-2": "heman wek {name}, çavkaniyeke ku li vir e; armanca parvekirinê ya sepana kevn nayê anîn",
-	"server.library.deleted-files-of": "{name}: dosyeyên jêbirî: {held}"
+	"server.library.deleted-files-of": "{name}: dosyeyên jêbirî: {held}",
+	"server.migrate.only-the-owner-can-make-admins": "tenê xwedî dikare rêvebiran çêbike",
+	"server.migrate.you-don-t-have-this-permission": "ev destûr bi te bi xwe re tune, lewma nayê dayîn"
 }

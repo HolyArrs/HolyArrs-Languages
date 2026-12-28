@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "хариулахгүй байна",
 	"server.health.does-not-answer-2": "хариулахгүй байна: {d}",
 	"server.health.turned-down-the-sign-in": "нэвтрэлтээс татгалзсан",
-	"server.health.turned-down-the-sign-in-2": "нэвтрэлтээс татгалзсан: {d}"
+	"server.health.turned-down-the-sign-in-2": "нэвтрэлтээс татгалзсан: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "зөвхөн эзэн админ үүсгэж чадна",
+	"server.migrate.you-don-t-have-this-permission": "танд өөрт тань энэ эрх байхгүй тул олгохгүй"
 }

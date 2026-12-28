@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "无响应",
 	"server.health.does-not-answer-2": "无响应：{d}",
 	"server.health.turned-down-the-sign-in": "拒绝了登录",
-	"server.health.turned-down-the-sign-in-2": "拒绝了登录：{d}"
+	"server.health.turned-down-the-sign-in-2": "拒绝了登录：{d}",
+	"server.migrate.only-the-owner-can-make-admins": "只有所有者可以创建管理员",
+	"server.migrate.you-don-t-have-this-permission": "你自己没有此权限，因此不会授予"
 }

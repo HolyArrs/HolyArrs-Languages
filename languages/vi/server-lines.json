@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "không phản hồi",
 	"server.health.does-not-answer-2": "không phản hồi: {d}",
 	"server.health.turned-down-the-sign-in": "đã từ chối đăng nhập",
-	"server.health.turned-down-the-sign-in-2": "đã từ chối đăng nhập: {d}"
+	"server.health.turned-down-the-sign-in-2": "đã từ chối đăng nhập: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "chỉ chủ sở hữu mới tạo được quản trị viên",
+	"server.migrate.you-don-t-have-this-permission": "chính bạn không có quyền này, nên quyền này không được cấp"
 }

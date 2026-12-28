@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "जवाब नहीं दे रहा",
 	"server.health.does-not-answer-2": "जवाब नहीं दे रहा: {d}",
 	"server.health.turned-down-the-sign-in": "साइन-इन ठुकरा दिया",
-	"server.health.turned-down-the-sign-in-2": "साइन-इन ठुकरा दिया: {d}"
+	"server.health.turned-down-the-sign-in-2": "साइन-इन ठुकरा दिया: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "एडमिन सिर्फ़ ओनर बना सकता है",
+	"server.migrate.you-don-t-have-this-permission": "आपके पास खुद यह अनुमति नहीं है, इसलिए यह नहीं दी गई"
 }

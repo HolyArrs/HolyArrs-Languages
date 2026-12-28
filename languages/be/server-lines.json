@@ -3099,5 +3099,7 @@
 	"server.migrate.left-out-another-app-seeds-longer": "прапушчана: іншая праграма раздае на гэтым сайце даўжэй, і гэта магло б спыніць раздачу занадта рана",
 	"server.migrate.brought-over-cut-to-the-most": "перанесена, паменшана да максімуму, які прымае HolyArrs",
 	"server.migrate.the-same-as-a-source-that-2": "тое самае, што {name}, крыніца, якая ўжо ёсць; мэта раздачы са старой праграмы не пераносіцца",
-	"server.library.deleted-files-of": "Выдалена файлаў: {held}, твор {name}"
+	"server.library.deleted-files-of": "Выдалена файлаў: {held}, твор {name}",
+	"server.migrate.only-the-owner-can-make-admins": "ствараць адміністратараў можа толькі ўладальнік",
+	"server.migrate.you-don-t-have-this-permission": "у вас самога няма гэтага дазволу, таму ён не даецца"
 }

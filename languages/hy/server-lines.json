@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "չի պատասխանում",
 	"server.health.does-not-answer-2": "չի պատասխանում՝ {d}",
 	"server.health.turned-down-the-sign-in": "մերժեց մուտքը",
-	"server.health.turned-down-the-sign-in-2": "մերժեց մուտքը՝ {d}"
+	"server.health.turned-down-the-sign-in-2": "մերժեց մուտքը՝ {d}",
+	"server.migrate.only-the-owner-can-make-admins": "միայն տերը կարող է ադմիններ ստեղծել",
+	"server.migrate.you-don-t-have-this-permission": "դուք ինքներդ չունեք այս թույլտվությունը, ուստի այն չի տրվում"
 }

@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "ayiphenduli",
 	"server.health.does-not-answer-2": "ayiphenduli: {d}",
 	"server.health.turned-down-the-sign-in": "yenqabile ukungena",
-	"server.health.turned-down-the-sign-in-2": "yenqabile ukungena: {d}"
+	"server.health.turned-down-the-sign-in-2": "yenqabile ukungena: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "umnikazi kuphela ongenza abaphathi",
+	"server.migrate.you-don-t-have-this-permission": "wena ngokwakho awunayo le mvume, ngakho ayinikezwa"
 }

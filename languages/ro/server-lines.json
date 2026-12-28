@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "nu răspunde",
 	"server.health.does-not-answer-2": "nu răspunde: {d}",
 	"server.health.turned-down-the-sign-in": "a respins autentificarea",
-	"server.health.turned-down-the-sign-in-2": "a respins autentificarea: {d}"
+	"server.health.turned-down-the-sign-in-2": "a respins autentificarea: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "doar proprietarul poate crea administratori",
+	"server.migrate.you-don-t-have-this-permission": "nici tu nu ai această permisiune, așa că nu este acordată"
 }

@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "nuk përgjigjet",
 	"server.health.does-not-answer-2": "nuk përgjigjet: {d}",
 	"server.health.turned-down-the-sign-in": "e refuzoi hyrjen",
-	"server.health.turned-down-the-sign-in-2": "e refuzoi hyrjen: {d}"
+	"server.health.turned-down-the-sign-in-2": "e refuzoi hyrjen: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "vetëm pronari mund të krijojë administratorë",
+	"server.migrate.you-don-t-have-this-permission": "ti vetë nuk e ke këtë leje, prandaj nuk jepet"
 }

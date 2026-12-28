@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "స్పందించడం లేదు",
 	"server.health.does-not-answer-2": "స్పందించడం లేదు: {d}",
 	"server.health.turned-down-the-sign-in": "సైన్-ఇన్‌ను తిరస్కరించింది",
-	"server.health.turned-down-the-sign-in-2": "సైన్-ఇన్‌ను తిరస్కరించింది: {d}"
+	"server.health.turned-down-the-sign-in-2": "సైన్-ఇన్‌ను తిరస్కరించింది: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "యజమాని మాత్రమే అడ్మిన్‌లను చేయగలరు",
+	"server.migrate.you-don-t-have-this-permission": "ఈ అనుమతి మీకే లేదు, కాబట్టి ఇది ఇవ్వబడదు"
 }

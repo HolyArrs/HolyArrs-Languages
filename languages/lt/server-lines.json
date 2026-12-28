@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "neatsako",
 	"server.health.does-not-answer-2": "neatsako: {d}",
 	"server.health.turned-down-the-sign-in": "atmetė prisijungimą",
-	"server.health.turned-down-the-sign-in-2": "atmetė prisijungimą: {d}"
+	"server.health.turned-down-the-sign-in-2": "atmetė prisijungimą: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "administratorius gali kurti tik savininkas",
+	"server.migrate.you-don-t-have-this-permission": "jūs patys neturite šios teisės, todėl ji nesuteikiama"
 }

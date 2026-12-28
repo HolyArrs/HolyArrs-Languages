@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "جواب نہیں دیتا",
 	"server.health.does-not-answer-2": "جواب نہیں دیتا: {d}",
 	"server.health.turned-down-the-sign-in": "سائن ان رد کر دیا",
-	"server.health.turned-down-the-sign-in-2": "سائن ان رد کر دیا: {d}"
+	"server.health.turned-down-the-sign-in-2": "سائن ان رد کر دیا: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "صرف مالک ہی ایڈمن بنا سکتا ہے",
+	"server.migrate.you-don-t-have-this-permission": "آپ کے پاس خود یہ اجازت نہیں ہے، اس لیے یہ نہیں دی جاتی"
 }

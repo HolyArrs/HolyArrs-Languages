@@ -3099,5 +3099,7 @@
 	"server.health.does-not-answer": "tidak menjawab",
 	"server.health.does-not-answer-2": "tidak menjawab: {d}",
 	"server.health.turned-down-the-sign-in": "menolak login",
-	"server.health.turned-down-the-sign-in-2": "menolak login: {d}"
+	"server.health.turned-down-the-sign-in-2": "menolak login: {d}",
+	"server.migrate.only-the-owner-can-make-admins": "hanya pemilik yang bisa membuat admin",
+	"server.migrate.you-don-t-have-this-permission": "kamu sendiri tidak punya izin ini, jadi tidak diberikan"
 }
