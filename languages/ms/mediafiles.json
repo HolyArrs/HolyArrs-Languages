@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Keluaran yang anda tolak dan muat turun yang salah berakhir di sini.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "dihantar {date}",
+	"mediafiles.releaseList.triedAgain": "dicuba semula {date}",
 	"mediafiles.releaseList.since": "sejak {date}",
 	"mediafiles.releaseList.pages": "Halaman",
 	"mediafiles.releaseList.back": "Kembali",

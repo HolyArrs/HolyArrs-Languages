@@ -118,6 +118,7 @@
 	"sources.groups.download": "Budata",
 	"sources.groups.sent": "Ezigara",
 	"sources.groups.sentTo": "E zigara ya na {name}",
+	"sources.groups.waits": "Na-eche njedebe nhọrọ nke indeksa, a ga-anwa ọzọ {date}",
 	"sources.sites.category": "Ngalaba",
 	"sources.sites.languages": "Asụsụ",
 	"sources.sites.language": "Asụsụ",

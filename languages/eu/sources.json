@@ -118,6 +118,7 @@
 	"sources.groups.download": "Deskargatu",
 	"sources.groups.sent": "Bidalita",
 	"sources.groups.sentTo": "{name}-ra bidalita",
+	"sources.groups.waits": "Indexatzailearen aukeraketa-mugaren zain, berriro saiatuko da: {date}",
 	"sources.sites.category": "Kategoria",
 	"sources.sites.languages": "Hizkuntzak",
 	"sources.sites.language": "Hizkuntza",

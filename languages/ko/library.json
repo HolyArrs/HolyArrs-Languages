@@ -498,7 +498,7 @@
 	"library.tidy.failed": "옮기지 못한 파일: {n}개",
 	"library.tidy.undo": "마지막 정리 되돌리기",
 	"library.tidy.undone": "되돌린 파일: {n}개",
-	"library.tidy.undoNote": "마지막 정리로 옮긴 파일: {n}개. 되돌리면 원래 자리로 돌아갑니다.",
+	"library.tidy.undoNote": "실행 취소로 원래 위치에 되돌릴 수 있는 파일: {n}개.",
 	"library.tidy.changed": "이 목록을 만든 뒤 폴더가 바뀌었습니다. 새 목록입니다.",
 	"library.report.audio.one": "작품 {n}개에 오디오 언어를 설정했습니다",
 	"library.report.audio.many": "작품 {n}개에 오디오 언어를 설정했습니다",

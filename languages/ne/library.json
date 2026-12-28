@@ -498,7 +498,7 @@
 	"library.tidy.failed": "नसरेका फाइलहरू: {n}",
 	"library.tidy.undo": "पछिल्लो मिलाइ उल्टाउनुहोस्",
 	"library.tidy.undone": "फर्काइएका फाइलहरू: {n}",
-	"library.tidy.undoNote": "पछिल्लो मिलाइले सारेका फाइलहरू: {n}। उल्टाउँदा तिनलाई पहिलेकै ठाउँमा फर्काइन्छ।",
+	"library.tidy.undoNote": "उल्टाउनुहोस् ले पहिलेकै ठाउँमा फर्काउन सक्ने फाइलहरू: {n}।",
 	"library.tidy.changed": "यो सूची बनेपछि फोल्डर बदलियो। यहाँ नयाँ सूची छ।",
 	"library.report.audio.one": "{n} शीर्षकमा अडियो भाषा राखियो",
 	"library.report.audio.many": "{n} शीर्षकमा अडियो भाषा राखियो",

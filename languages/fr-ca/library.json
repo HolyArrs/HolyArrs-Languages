@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Fichiers non déplacés : {n}",
 	"library.tidy.undo": "Annuler le dernier rangement",
 	"library.tidy.undone": "Fichiers remis en place : {n}",
-	"library.tidy.undoNote": "Fichiers déplacés par le dernier rangement : {n}. Annuler les remet où ils étaient.",
+	"library.tidy.undoNote": "Fichiers qu'Annuler peut remettre à leur place : {n}.",
 	"library.tidy.changed": "Le dossier a changé depuis que cette liste a été faite. Voici la nouvelle liste.",
 	"library.report.audio.one": "Langues audio réglées sur {n} titre",
 	"library.report.audio.many": "Langues audio réglées sur {n} titres",

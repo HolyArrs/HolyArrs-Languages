@@ -118,6 +118,7 @@
 	"sources.groups.download": "Sækja",
 	"sources.groups.sent": "Sent",
 	"sources.groups.sentTo": "Sent til {name}",
+	"sources.groups.waits": "Bíður eftir valmörkum indexersins, reynt aftur {date}",
 	"sources.sites.category": "Flokkur",
 	"sources.sites.languages": "Tungumál",
 	"sources.sites.language": "Tungumál",

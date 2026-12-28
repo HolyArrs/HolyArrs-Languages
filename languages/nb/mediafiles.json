@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Utgivelser du avviser og feil nedlastinger havner her.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "sendt {date}",
+	"mediafiles.releaseList.triedAgain": "prøves igjen {date}",
 	"mediafiles.releaseList.since": "siden {date}",
 	"mediafiles.releaseList.pages": "Sider",
 	"mediafiles.releaseList.back": "Tilbake",

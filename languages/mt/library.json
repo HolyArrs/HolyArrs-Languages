@@ -504,7 +504,7 @@
 	"library.tidy.failed": "Fajls li ma tmexxewx: {n}",
 	"library.tidy.undo": "Reġġa' lura l-aħħar trasferiment",
 	"library.tidy.undone": "Fajls imqiegħda lura: {n}",
-	"library.tidy.undoNote": "Fajls li tmexxew fl-aħħar trasferiment: {n}. Jekk treġġgħu lura, jerġgħu jmorru fejn kienu.",
+	"library.tidy.undoNote": "Fajls li Reġġa' lura jista' jqiegħed lura fejn kienu: {n}.",
 	"library.tidy.changed": "Il-fowlder inbidel minn meta saret din il-lista. Din hi l-lista l-ġdida.",
 	"library.report.audio.one": "Lingwi tal-awdjo ssettjati għal {n} titlu",
 	"library.report.audio.many": "Lingwi tal-awdjo ssettjati. Titli: {n}",

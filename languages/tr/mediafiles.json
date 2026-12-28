@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Reddettiğin sürüm adayları ve yanlış indirmeler buraya düşer.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "gönderildi {date}",
+	"mediafiles.releaseList.triedAgain": "tekrar denendi {date}",
 	"mediafiles.releaseList.since": "{date} tarihinden beri",
 	"mediafiles.releaseList.pages": "Sayfalar",
 	"mediafiles.releaseList.back": "Geri",

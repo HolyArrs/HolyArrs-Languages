@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "ئەو ڕیلیزانەی قبووڵیان ناکەیت و داگرتنە هەڵەکان لێرە کۆ دەبنەوە.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "دەنێردرێت لە {date}",
+	"mediafiles.releaseList.triedAgain": "{date} دووبارە هەوڵ دەدرێتەوە",
 	"mediafiles.releaseList.since": "لە {date} بەدواوە",
 	"mediafiles.releaseList.pages": "پەڕەکان",
 	"mediafiles.releaseList.back": "گەڕانەوە",

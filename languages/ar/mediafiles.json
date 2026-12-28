@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "الإصدارات التي تستبعدها والتنزيلات الخاطئة تصل إلى هنا.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "أُرسل {date}",
+	"mediafiles.releaseList.triedAgain": "ستعاد المحاولة {date}",
 	"mediafiles.releaseList.since": "منذ {date}",
 	"mediafiles.releaseList.pages": "الصفحات",
 	"mediafiles.releaseList.back": "رجوع",

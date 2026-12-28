@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Filer som inte flyttades: {n}",
 	"library.tidy.undo": "Ångra senaste städningen",
 	"library.tidy.undone": "Filer tillbakalagda: {n}",
-	"library.tidy.undoNote": "Filer som flyttades vid senaste städningen: {n}. Ångra lägger tillbaka dem där de var.",
+	"library.tidy.undoNote": "Filer som Ångra kan lägga tillbaka där de låg: {n}.",
 	"library.tidy.changed": "Mappen har ändrats sedan listan gjordes. Här är den nya listan.",
 	"library.report.audio.one": "Ljudspråk angivna för {n} titel",
 	"library.report.audio.many": "Ljudspråk angivna för {n} titlar",

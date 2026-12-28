@@ -118,6 +118,7 @@
 	"sources.groups.download": "ডাউনল’ড কৰক",
 	"sources.groups.sent": "পঠিওৱা হ’ল",
 	"sources.groups.sentTo": "{name} এপলৈ পঠিওৱা হ’ল",
+	"sources.groups.waits": "ইনডেক্সাৰৰ বাছনিৰ সীমাৰ বাবে অপেক্ষাৰত, {date} তাৰিখে আকৌ চেষ্টা কৰা হ’ব",
 	"sources.sites.category": "শ্ৰেণী",
 	"sources.sites.languages": "ভাষা",
 	"sources.sites.language": "ভাষা",

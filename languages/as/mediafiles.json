@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "আপুনি নাকচ কৰা ৰিলিজ আৰু ভুল ডাউনল’ড ইয়ালৈ আহে।",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "{date} তাৰিখে পঠিওৱা হ’ব",
+	"mediafiles.releaseList.triedAgain": "{date} তাৰিখে আকৌ চেষ্টা কৰা হ’ব",
 	"mediafiles.releaseList.since": "{date} তাৰিখৰ পৰা",
 	"mediafiles.releaseList.pages": "পৃষ্ঠা",
 	"mediafiles.releaseList.back": "উভতি যাওক",

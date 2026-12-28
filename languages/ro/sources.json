@@ -118,6 +118,7 @@
 	"sources.groups.download": "Descarcă",
 	"sources.groups.sent": "Trimis",
 	"sources.groups.sentTo": "Trimis la {name}",
+	"sources.groups.waits": "Se așteaptă limita de alegeri a indexatorului, reîncercare {date}",
 	"sources.sites.category": "Categorie",
 	"sources.sites.languages": "Limbi",
 	"sources.sites.language": "Limbă",

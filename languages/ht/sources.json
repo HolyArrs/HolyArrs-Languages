@@ -118,6 +118,7 @@
 	"sources.groups.download": "Telechaje",
 	"sources.groups.sent": "Fin voye",
 	"sources.groups.sentTo": "Fin voye bay {name}",
+	"sources.groups.waits": "Ap tann limit chwa endeksè a, ap eseye ankò {date}",
 	"sources.sites.category": "Kategori",
 	"sources.sites.languages": "Lang",
 	"sources.sites.language": "Lang",

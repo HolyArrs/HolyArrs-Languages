@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Fitxers que no s'han mogut: {n}",
 	"library.tidy.undo": "Desfés l'últim endreçament",
 	"library.tidy.undone": "Fitxers retornats: {n}",
-	"library.tidy.undoNote": "Fitxers moguts en l'últim endreçament: {n}. Desfer-ho els torna on eren.",
+	"library.tidy.undoNote": "Fitxers que Desfés pot retornar on eren: {n}.",
 	"library.tidy.changed": "La carpeta ha canviat des que es va fer aquesta llista. Aquí tens la llista nova.",
 	"library.report.audio.one": "Idiomes d'àudio fixats a {n} títol",
 	"library.report.audio.many": "Idiomes d'àudio fixats a {n} títols",

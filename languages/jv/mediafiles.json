@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "Rilisan sing sampéyan tampik lan undhuhan sing kliru mlebu ing kéné.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "bakal dikirim {date}",
+	"mediafiles.releaseList.triedAgain": "dicoba manèh {date}",
 	"mediafiles.releaseList.since": "wiwit {date}",
 	"mediafiles.releaseList.pages": "Kaca",
 	"mediafiles.releaseList.back": "Mbalik",

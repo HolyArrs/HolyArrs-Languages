@@ -118,6 +118,7 @@
 	"sources.groups.download": "Unduh",
 	"sources.groups.sent": "Terkirim",
 	"sources.groups.sentTo": "Terkirim ke {name}",
+	"sources.groups.waits": "Menunggu batas pilihan indexer, dicoba lagi {date}",
 	"sources.sites.category": "Kategori",
 	"sources.sites.languages": "Bahasa",
 	"sources.sites.language": "Bahasa",

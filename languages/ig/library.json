@@ -504,7 +504,7 @@
 	"library.tidy.failed": "Faịlụ e bugharịghị: {n}",
 	"library.tidy.undo": "Kagbuo nhazi folda ikpeazụ",
 	"library.tidy.undone": "Faịlụ e weghachiri: {n}",
-	"library.tidy.undoNote": "Faịlụ nhazi ikpeazụ bugharịrị: {n}. Ịkagbu ya ga-eweghachi ha ebe ha dịbu.",
+	"library.tidy.undoNote": "Faịlụ Kagbuo ihe e mere nwere ike iweghachi ebe ha dịbu: {n}.",
 	"library.tidy.changed": "Folda ahụ gbanwere kemgbe e mere ndepụta a. Lee ndepụta ọhụrụ.",
 	"library.report.audio.one": "A tọrọ asụsụ ụda maka taịtụl {n}",
 	"library.report.audio.many": "A tọrọ asụsụ ụda maka taịtụl {n}",

@@ -118,6 +118,7 @@
 	"sources.groups.download": "Stáhnout",
 	"sources.groups.sent": "Odesláno",
 	"sources.groups.sentTo": "Odesláno do {name}",
+	"sources.groups.waits": "Čeká se na limit výběrů indexeru, další pokus {date}",
 	"sources.sites.category": "Kategorie",
 	"sources.sites.languages": "Jazyky",
 	"sources.sites.language": "Jazyk",

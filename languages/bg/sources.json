@@ -118,6 +118,7 @@
 	"sources.groups.download": "Свали",
 	"sources.groups.sent": "Изпратено",
 	"sources.groups.sentTo": "Изпратено към {name}",
+	"sources.groups.waits": "Изчакване на лимита за избор на индексатора, нов опит {date}",
 	"sources.sites.category": "Категория",
 	"sources.sites.languages": "Езици",
 	"sources.sites.language": "Език",

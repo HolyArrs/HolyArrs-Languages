@@ -118,6 +118,7 @@
 	"sources.groups.download": "Niżżel",
 	"sources.groups.sent": "Mibgħut",
 	"sources.groups.sentTo": "Mibgħut lil {name}",
+	"sources.groups.waits": "Qed jistenna l-limitu tal-għażliet tal-indexer, jerġa' jipprova {date}",
 	"sources.sites.category": "Kategorija",
 	"sources.sites.languages": "Lingwi",
 	"sources.sites.language": "Lingwa",

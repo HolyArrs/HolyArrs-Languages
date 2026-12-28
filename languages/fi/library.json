@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Tiedostot, jotka eivät siirtyneet: {n}",
 	"library.tidy.undo": "Kumoa viimeisin siivous",
 	"library.tidy.undone": "Palautetut tiedostot: {n}",
-	"library.tidy.undoNote": "Viimeisimmän siivouksen siirtämät tiedostot: {n}. Kumoaminen palauttaa ne paikoilleen.",
+	"library.tidy.undoNote": "Tiedostot, jotka Kumoa voi palauttaa paikoilleen: {n}.",
 	"library.tidy.changed": "Kansio on muuttunut tämän luettelon tekemisen jälkeen. Tässä uusi luettelo.",
 	"library.report.audio.one": "Äänikielet asetettu {n} nimikkeelle",
 	"library.report.audio.many": "Äänikielet asetettu {n} nimikkeelle",

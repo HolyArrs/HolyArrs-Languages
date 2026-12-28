@@ -118,6 +118,7 @@
 	"sources.groups.download": "Скачать",
 	"sources.groups.sent": "Отправлено",
 	"sources.groups.sentTo": "Отправлено в {name}",
+	"sources.groups.waits": "Ожидание лимита выборов индексатора, повторим {date}",
 	"sources.sites.category": "Категория",
 	"sources.sites.languages": "Языки",
 	"sources.sites.language": "Язык",

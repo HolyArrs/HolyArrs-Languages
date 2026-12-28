@@ -118,6 +118,7 @@
 	"sources.groups.download": "Muat turun",
 	"sources.groups.sent": "Dihantar",
 	"sources.groups.sentTo": "Dihantar ke {name}",
+	"sources.groups.waits": "Menunggu had pilihan pengindeks, dicuba semula {date}",
 	"sources.sites.category": "Kategori",
 	"sources.sites.languages": "Bahasa",
 	"sources.sites.language": "Bahasa",

@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Taşınmayan dosyalar: {n}",
 	"library.tidy.undo": "Son düzenlemeyi geri al",
 	"library.tidy.undone": "Geri konan dosyalar: {n}",
-	"library.tidy.undoNote": "Son düzenlemenin taşıdığı dosyalar: {n}. Geri alma onları eski yerlerine koyar.",
+	"library.tidy.undoNote": "Geri al'ın eski yerine koyabileceği dosyalar: {n}.",
 	"library.tidy.changed": "Bu liste yapıldığından beri klasör değişti. İşte yeni liste.",
 	"library.report.audio.one": "{n} başlıkta ses dilleri ayarlandı",
 	"library.report.audio.many": "{n} başlıkta ses dilleri ayarlandı",

@@ -118,6 +118,7 @@
 	"sources.groups.download": "Soo deji",
 	"sources.groups.sent": "La diray",
 	"sources.groups.sentTo": "Loo diray {name}",
+	"sources.groups.waits": "Waxaa la sugayaa xadka doorashada ee indexer-ka, mar kale ayaa la isku dayayaa {date}",
 	"sources.sites.category": "Qayb",
 	"sources.sites.languages": "Luqadaha",
 	"sources.sites.language": "Luqadda",

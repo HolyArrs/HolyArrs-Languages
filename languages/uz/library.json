@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Ko‘chmagan fayllar: {n}",
 	"library.tidy.undo": "Oxirgi tartiblashni bekor qilish",
 	"library.tidy.undone": "Qaytarilgan fayllar: {n}",
-	"library.tidy.undoNote": "Oxirgi tartiblash ko‘chirgan fayllar: {n}. Bekor qilish ularni avvalgi joyiga qaytaradi.",
+	"library.tidy.undoNote": "Bekor qilish eski joyiga qaytara oladigan fayllar: {n}.",
 	"library.tidy.changed": "Bu ro‘yxat tuzilgandan beri jild o‘zgardi. Mana yangi ro‘yxat.",
 	"library.report.audio.one": "{n} ta nomga audio tillari o‘rnatildi",
 	"library.report.audio.many": "{n} ta nomga audio tillari o‘rnatildi",

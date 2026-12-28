@@ -504,7 +504,7 @@
 	"library.tidy.failed": "Mga file nga wala mabalhin: {n}",
 	"library.tidy.undo": "I-undo ang katapusang paghipos",
 	"library.tidy.undone": "Mga file nga gibalik: {n}",
-	"library.tidy.undoNote": "Mga file nga gibalhin sa katapusang paghipos: {n}. Sa I-undo, ibalik sila sa kanhi nilang nahimutangan.",
+	"library.tidy.undoNote": "Mga file nga mabalik sa I-undo sa ilang daang nahimutangan: {n}.",
 	"library.tidy.changed": "Nausab ang folder sukad gihimo kini nga listahan. Ania ang bag-ong listahan.",
 	"library.report.audio.one": "Na-set ang mga pinulongan sa audio sa {n} ka title",
 	"library.report.audio.many": "Na-set ang mga pinulongan sa audio sa {n} ka title",

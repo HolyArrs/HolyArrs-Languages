@@ -498,7 +498,7 @@
 	"library.tidy.failed": "الملفات التي لم تُنقل: {n}",
 	"library.tidy.undo": "تراجع عن آخر ترتيب",
 	"library.tidy.undone": "الملفات المعادة: {n}",
-	"library.tidy.undoNote": "الملفات التي نقلها آخر ترتيب: {n}. التراجع يعيدها إلى أماكنها.",
+	"library.tidy.undoNote": "الملفات التي يمكن للتراجع إعادتها إلى مكانها السابق: {n}.",
 	"library.tidy.changed": "تغيّر المجلد منذ إعداد هذه القائمة. هذه هي القائمة الجديدة.",
 	"library.report.audio.one": "عُيّنت لغات الصوت على {n} عنوان",
 	"library.report.audio.many": "عُيّنت لغات الصوت على {n} عناوين",

@@ -118,6 +118,7 @@
 	"sources.groups.download": "Letöltés",
 	"sources.groups.sent": "Elküldve",
 	"sources.groups.sentTo": "Elküldve ide: {name}",
+	"sources.groups.waits": "Az indexelő választási korlátjára vár, újrapróbálja: {date}",
 	"sources.sites.category": "Kategória",
 	"sources.sites.languages": "Nyelvek",
 	"sources.sites.language": "Nyelv",

@@ -118,6 +118,7 @@
 	"sources.groups.download": "Transferir",
 	"sources.groups.sent": "Enviado",
 	"sources.groups.sentTo": "Enviado para {name}",
+	"sources.groups.waits": "A aguardar o limite de escolhas do indexador, nova tentativa {date}",
 	"sources.sites.category": "Categoria",
 	"sources.sites.languages": "Idiomas",
 	"sources.sites.language": "Idioma",

@@ -504,7 +504,7 @@
 	"library.tidy.failed": "Fichye ki pa t deplase: {n}",
 	"library.tidy.undo": "Defè dènye deplasman an",
 	"library.tidy.undone": "Fichye ki tounen nan plas yo: {n}",
-	"library.tidy.undoNote": "Fichye dènye deplasman an te deplase: {n}. Defè ap remete yo kote yo te ye a.",
+	"library.tidy.undoNote": "Fichye Defè ka remete kote yo te ye a: {n}.",
 	"library.tidy.changed": "Dosye a chanje depi lis sa a te fèt. Men nouvo lis la.",
 	"library.report.audio.one": "Fin chwazi lang odyo pou {n} tit",
 	"library.report.audio.many": "Fin chwazi lang odyo pou {n} tit",

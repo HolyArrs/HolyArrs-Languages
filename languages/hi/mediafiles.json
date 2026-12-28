@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "आपकी ठुकराई रिलीज़ और गलत डाउनलोड यहां आते हैं।",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "भेजा गया {date}",
+	"mediafiles.releaseList.triedAgain": "फिर कोशिश होगी {date}",
 	"mediafiles.releaseList.since": "{date} से",
 	"mediafiles.releaseList.pages": "पेज",
 	"mediafiles.releaseList.back": "पिछला",

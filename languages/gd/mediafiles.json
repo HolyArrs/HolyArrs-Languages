@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "Thig sgaoilidhean ris nach gabh thu is luchdaidhean a-nuas ceàrra an seo.",
 	"mediafiles.releaseList.undoOf": "{word}: {name}",
 	"mediafiles.releaseList.sent": "thèid a chur {date}",
+	"mediafiles.releaseList.triedAgain": "thèid feuchainn a-rithist {date}",
 	"mediafiles.releaseList.since": "o {date}",
 	"mediafiles.releaseList.pages": "Duilleagan",
 	"mediafiles.releaseList.back": "Air ais",

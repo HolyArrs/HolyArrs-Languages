@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Mga file na hindi nailipat: {n}",
 	"library.tidy.undo": "I-undo ang huling pag-aayos",
 	"library.tidy.undone": "Mga file na naibalik: {n}",
-	"library.tidy.undoNote": "Mga file na inilipat ng huling pag-aayos: {n}. Ibabalik sila ng undo sa dati nilang lugar.",
+	"library.tidy.undoNote": "Mga file na maibabalik ng Undo sa dating kinalalagyan: {n}.",
 	"library.tidy.changed": "Nagbago ang folder mula nang gawin ang listahang ito. Narito ang bagong listahan.",
 	"library.report.audio.one": "Naitakda ang mga wika ng audio sa {n} title",
 	"library.report.audio.many": "Naitakda ang mga wika ng audio sa {n} title",

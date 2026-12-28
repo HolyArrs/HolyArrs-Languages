@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "আপনার বাতিল করা রিলিজ ও ভুল ডাউনলোড এখানে আসে।",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "পাঠানো হয়েছে {date}",
+	"mediafiles.releaseList.triedAgain": "{date} আবার চেষ্টা হবে",
 	"mediafiles.releaseList.since": "{date} থেকে",
 	"mediafiles.releaseList.pages": "পেজ",
 	"mediafiles.releaseList.back": "পেছনে",

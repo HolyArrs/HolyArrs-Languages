@@ -504,7 +504,7 @@
 	"library.tidy.failed": "Fayilolin da ba a iya matsarwa ba: {n}",
 	"library.tidy.undo": "Warware tsarawa ta ƙarshe",
 	"library.tidy.undone": "Fayilolin da aka mayar: {n}",
-	"library.tidy.undoNote": "Fayilolin da tsarawa ta ƙarshe ta matsar: {n}. Warwarewa za ta mayar da su inda suke a da.",
+	"library.tidy.undoNote": "Fayilolin da Warware zai iya mayarwa inda suke: {n}.",
 	"library.tidy.changed": "Babban fayil ɗin ya canza tun lokacin da aka yi wannan jerin. Ga sabon jerin.",
 	"library.report.audio.one": "An saita harsunan sauti ga take {n}",
 	"library.report.audio.many": "An saita harsunan sauti ga take {n}",

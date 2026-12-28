@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "Àwọn ìtẹ̀jáde tí o bá ta nù àti àwọn ìgbàsílẹ̀ tí kò tọ́ máa wà níbí.",
 	"mediafiles.releaseList.undoOf": "{word}: {name}",
 	"mediafiles.releaseList.sent": "a máa fi ránṣẹ́ ní {date}",
+	"mediafiles.releaseList.triedAgain": "a tún gbìyànjú ní {date}",
 	"mediafiles.releaseList.since": "láti {date}",
 	"mediafiles.releaseList.pages": "Àwọn ojú ewé",
 	"mediafiles.releaseList.back": "Padà",

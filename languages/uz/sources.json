@@ -118,6 +118,7 @@
 	"sources.groups.download": "Yuklab olish",
 	"sources.groups.sent": "Yuborildi",
 	"sources.groups.sentTo": "{name} ga yuborildi",
+	"sources.groups.waits": "Indekserning tanlov limiti kutilmoqda, qayta urinildi {date}",
 	"sources.sites.category": "Toifa",
 	"sources.sites.languages": "Tillar",
 	"sources.sites.language": "Til",

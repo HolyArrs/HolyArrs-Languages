@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Ficheiros que não foram movidos: {n}",
 	"library.tidy.undo": "Anular a última arrumação",
 	"library.tidy.undone": "Ficheiros repostos: {n}",
-	"library.tidy.undoNote": "Ficheiros movidos na última arrumação: {n}. Anular repõe-nos onde estavam.",
+	"library.tidy.undoNote": "Ficheiros que Anular pode repor onde estavam: {n}.",
 	"library.tidy.changed": "A pasta mudou desde que esta lista foi feita. Eis a lista nova.",
 	"library.report.audio.one": "Idiomas de áudio definidos em {n} título",
 	"library.report.audio.many": "Idiomas de áudio definidos em {n} títulos",

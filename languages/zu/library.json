@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Amafayela angahambanga: {n}",
 	"library.tidy.undo": "Hlehlisa ukuhlela kokugcina",
 	"library.tidy.undone": "Amafayela abuyiselwe: {n}",
-	"library.tidy.undoNote": "Amafayela ukuhlela kokugcina okuwahambisile: {n}. Ukuhlehlisa kuwabuyisela lapho ayekhona.",
+	"library.tidy.undoNote": "Amafayela u-Hlehlisa angawabuyisela lapho abekhona: {n}.",
 	"library.tidy.changed": "Ifolda ishintshile kusukela lolu hlu lwenziwa. Nalu uhlu olusha.",
 	"library.report.audio.one": "Izilimi zomsindo zisethwe esihlokweni esingu-{n}",
 	"library.report.audio.many": "Izilimi zomsindo zisethwe ezihlokweni ezingu-{n}",

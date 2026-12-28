@@ -118,6 +118,7 @@
 	"sources.groups.download": "دانلود",
 	"sources.groups.sent": "فرستاده شد",
 	"sources.groups.sentTo": "به {name} فرستاده شد",
+	"sources.groups.waits": "در انتظار سقف انتخاب ایندکسر، تلاش دوباره {date}",
 	"sources.sites.category": "دسته",
 	"sources.sites.languages": "زبان‌ها",
 	"sources.sites.language": "زبان",

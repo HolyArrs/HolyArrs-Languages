@@ -118,6 +118,7 @@
 	"sources.groups.download": "Laden",
 	"sources.groups.sent": "Gesendet",
 	"sources.groups.sentTo": "An {name} gesendet",
+	"sources.groups.waits": "Wartet auf das Auswahllimit des Indexers, neuer Versuch {date}",
 	"sources.sites.category": "Kategorie",
 	"sources.sites.languages": "Sprachen",
 	"sources.sites.language": "Sprache",

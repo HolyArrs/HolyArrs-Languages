@@ -118,6 +118,7 @@
 	"sources.groups.download": "Atsisiųsti",
 	"sources.groups.sent": "Išsiųsta",
 	"sources.groups.sentTo": "Išsiųsta į {name}",
+	"sources.groups.waits": "Laukiama indeksuotojo pasirinkimų limito, bus bandoma dar kartą {date}",
 	"sources.sites.category": "Kategorija",
 	"sources.sites.languages": "Kalbos",
 	"sources.sites.language": "Kalba",

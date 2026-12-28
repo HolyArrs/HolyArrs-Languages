@@ -118,6 +118,7 @@
 	"sources.groups.download": "Hent",
 	"sources.groups.sent": "Sendt",
 	"sources.groups.sentTo": "Sendt til {name}",
+	"sources.groups.waits": "Venter på indeksererens valggrænse, prøves igen {date}",
 	"sources.sites.category": "Kategori",
 	"sources.sites.languages": "Sprog",
 	"sources.sites.language": "Sprog",

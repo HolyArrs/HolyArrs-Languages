@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Fișiere care nu s-au mutat: {n}",
 	"library.tidy.undo": "Anulează ultima ordonare",
 	"library.tidy.undone": "Fișiere puse înapoi: {n}",
-	"library.tidy.undoNote": "Fișiere mutate la ultima ordonare: {n}. Anularea le pune înapoi unde erau.",
+	"library.tidy.undoNote": "Fișiere pe care Anulează le poate pune înapoi unde erau: {n}.",
 	"library.tidy.changed": "Folderul s-a schimbat de când a fost făcută lista. Iată lista nouă.",
 	"library.report.audio.one": "Limbi audio setate pe {n} titlu",
 	"library.report.audio.many": "Limbi audio setate pe {n} titluri",

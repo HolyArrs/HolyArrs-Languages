@@ -504,7 +504,7 @@
 	"library.tidy.failed": "Rakitra tsy nafindra: {n}",
 	"library.tidy.undo": "Foano ny fandaminana farany",
 	"library.tidy.undone": "Rakitra naverina tamin'ny toerany: {n}",
-	"library.tidy.undoNote": "Rakitra nafindran'ny fandaminana farany: {n}. Raha foanana izany, dia miverina amin'ny toerany teo aloha izy ireo.",
+	"library.tidy.undoNote": "Rakitra azon'ny Foano ny natao haverina amin'ny toerany teo aloha: {n}.",
 	"library.tidy.changed": "Niova ny lahatahiry taorian'ny nanaovana ity lisitra ity. Ity ny lisitra vaovao.",
 	"library.report.audio.one": "Voafaritra ny fitenin'ny feo ho an'ny lohateny {n}",
 	"library.report.audio.many": "Voafaritra ny fitenin'ny feo ho an'ny lohateny {n}",

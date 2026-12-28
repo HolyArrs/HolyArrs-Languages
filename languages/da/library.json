@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Filer der ikke blev flyttet: {n}",
 	"library.tidy.undo": "Fortryd seneste oprydning",
 	"library.tidy.undone": "Filer lagt tilbage: {n}",
-	"library.tidy.undoNote": "Filer flyttet ved seneste oprydning: {n}. Fortryd lægger dem tilbage, hvor de var.",
+	"library.tidy.undoNote": "Filer, som Fortryd kan lægge tilbage, hvor de var: {n}.",
 	"library.tidy.changed": "Mappen er ændret, siden listen blev lavet. Her er den nye liste.",
 	"library.report.audio.one": "Lydsprog angivet for {n} titel",
 	"library.report.audio.many": "Lydsprog angivet for {n} titler",

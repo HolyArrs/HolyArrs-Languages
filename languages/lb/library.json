@@ -504,7 +504,7 @@
 	"library.tidy.failed": "Net geréckelt Fichieren: {n}",
 	"library.tidy.undo": "Lescht Opraume réckgängeg maachen",
 	"library.tidy.undone": "Zeréckgesat Fichieren: {n}",
-	"library.tidy.undoNote": "Fichieren, déi beim leschten Opraume geréckelt goufen: {n}. „Réckgängeg“ setzt se erëm dohin, wou se waren.",
+	"library.tidy.undoNote": "Fichieren, déi Réckgängeg erëm dohi setze kann, wou se waren: {n}.",
 	"library.tidy.changed": "Den Dossier huet sech geännert, zënter dës Lëscht gemaach gouf. Hei ass déi nei Lëscht.",
 	"library.report.audio.one": "Audiosprooche fir {n} Titel festgeluecht",
 	"library.report.audio.many": "Audiosprooche fir {n} Titele festgeluecht",

@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "აქ ხვდება თქვენ მიერ უარყოფილი გამოშვებები და არასწორი ჩამოტვირთვები.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "გაიგზავნა {date}",
+	"mediafiles.releaseList.triedAgain": "ხელახლა ცდა {date}",
 	"mediafiles.releaseList.since": "{date}-დან",
 	"mediafiles.releaseList.pages": "გვერდები",
 	"mediafiles.releaseList.back": "უკან",

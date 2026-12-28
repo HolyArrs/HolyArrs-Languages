@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "သင်ငြင်းပယ်သော Release များနှင့် မှားယွင်းသော ဒေါင်းလုဒ်များ ဤနေရာသို့ ရောက်လာမည်။",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "{date} ပို့ခဲ့သည်",
+	"mediafiles.releaseList.triedAgain": "{date} တွင် ထပ်ကြိုးစားမည်",
 	"mediafiles.releaseList.since": "{date} မှစ၍",
 	"mediafiles.releaseList.pages": "စာမျက်နှာများ",
 	"mediafiles.releaseList.back": "နောက်သို့",

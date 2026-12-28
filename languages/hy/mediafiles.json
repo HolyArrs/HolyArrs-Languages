@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Ձեր մերժած Թողարկումները և սխալ ներբեռնումները հայտնվում են այստեղ։",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "ուղարկվել է {date}",
+	"mediafiles.releaseList.triedAgain": "կրկին կփորձվի {date}",
 	"mediafiles.releaseList.since": "{date}-ից",
 	"mediafiles.releaseList.pages": "Էջեր",
 	"mediafiles.releaseList.back": "Հետ",

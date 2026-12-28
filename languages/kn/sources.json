@@ -118,6 +118,7 @@
 	"sources.groups.download": "ಡೌನ್‌ಲೋಡ್",
 	"sources.groups.sent": "ಕಳುಹಿಸಲಾಗಿದೆ",
 	"sources.groups.sentTo": "{name} ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ",
+	"sources.groups.waits": "ಇಂಡೆಕ್ಸರ್‌ನ ಆಯ್ಕೆ ಮಿತಿಗಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ, ಮತ್ತೆ ಪ್ರಯತ್ನ {date}",
 	"sources.sites.category": "ವರ್ಗ",
 	"sources.sites.languages": "ಭಾಷೆಗಳು",
 	"sources.sites.language": "ಭಾಷೆ",

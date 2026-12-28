@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Köçməyən fayllar: {n}",
 	"library.tidy.undo": "Son səliqəni geri al",
 	"library.tidy.undone": "Geri qaytarılan fayllar: {n}",
-	"library.tidy.undoNote": "Son səliqənin köçürdüyü fayllar: {n}. Geri al onları əvvəlki yerinə qaytarır.",
+	"library.tidy.undoNote": "Geri al əvvəlki yerinə qaytara biləcəyi fayllar: {n}.",
 	"library.tidy.changed": "Bu siyahı yaradılandan bəri qovluq dəyişib. Budur yeni siyahı.",
 	"library.report.audio.one": "{n} başlıqda səs dilləri təyin edildi",
 	"library.report.audio.many": "{n} başlıqda səs dilləri təyin edildi",

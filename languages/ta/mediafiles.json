@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "நீங்கள் நிராகரிக்கும் வெளியீடுகளும் தவறான பதிவிறக்கங்களும் இங்கே வரும்.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "அனுப்பியது {date}",
+	"mediafiles.releaseList.triedAgain": "{date} அன்று மீண்டும் முயன்றது",
 	"mediafiles.releaseList.since": "{date} முதல்",
 	"mediafiles.releaseList.pages": "பக்கங்கள்",
 	"mediafiles.releaseList.back": "பின்",

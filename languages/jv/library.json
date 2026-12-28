@@ -504,7 +504,7 @@
 	"library.tidy.failed": "File sing ora kasil dipindhahaké: {n}",
 	"library.tidy.undo": "Wurungna rapi-rapi pungkasan",
 	"library.tidy.undone": "File sing dibalèkaké: {n}",
-	"library.tidy.undoNote": "File sing dipindhahaké nalika rapi-rapi pungkasan: {n}. “Wurungna” mbalèkaké file iku menyang panggonané sadurungé.",
+	"library.tidy.undoNote": "File sing bisa dibalèkaké Wurungna menyang panggonané asal: {n}.",
 	"library.tidy.changed": "Folderé owah sawisé dhaptar iki digawé. Iki dhaptar sing anyar.",
 	"library.report.audio.one": "Basa audio disetèl kanggo {n} judhul",
 	"library.report.audio.many": "Basa audio disetèl kanggo {n} judhul",

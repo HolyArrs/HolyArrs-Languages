@@ -118,6 +118,7 @@
 	"sources.groups.download": "Боргирӣ кардан",
 	"sources.groups.sent": "Фиристода шуд",
 	"sources.groups.sentTo": "Ба {name} фиристода шуд",
+	"sources.groups.waits": "Дар интизори маҳдудияти интихоби индексатор, аз нав кӯшиш шуд {date}",
 	"sources.sites.category": "Категория",
 	"sources.sites.languages": "Забонҳо",
 	"sources.sites.language": "Забон",

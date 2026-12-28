@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Ficheiros que non se moveron: {n}",
 	"library.tidy.undo": "Desfacer a última ordenación",
 	"library.tidy.undone": "Ficheiros devoltos: {n}",
-	"library.tidy.undoNote": "Ficheiros que moveu a última ordenación: {n}. Desfacer devólveos a onde estaban.",
+	"library.tidy.undoNote": "Ficheiros que Desfacer pode devolver onde estaban: {n}.",
 	"library.tidy.changed": "O cartafol cambiou desde que se fixo esta lista. Aquí está a lista nova.",
 	"library.report.audio.one": "Idiomas de audio definidos en {n} título",
 	"library.report.audio.many": "Idiomas de audio definidos en {n} títulos",

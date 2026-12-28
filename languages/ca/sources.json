@@ -118,6 +118,7 @@
 	"sources.groups.download": "Baixa",
 	"sources.groups.sent": "Enviat",
 	"sources.groups.sentTo": "Enviat a {name}",
+	"sources.groups.waits": "Esperant el límit de tria de l'indexador, es tornarà a provar {date}",
 	"sources.sites.category": "Categoria",
 	"sources.sites.languages": "Idiomes",
 	"sources.sites.language": "Idioma",

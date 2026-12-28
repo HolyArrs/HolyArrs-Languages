@@ -118,6 +118,7 @@
 	"sources.groups.download": "ダウンロード",
 	"sources.groups.sent": "送信済み",
 	"sources.groups.sentTo": "{name} に送信しました",
+	"sources.groups.waits": "インデクサーの選定上限を待っています。再試行 {date}",
 	"sources.sites.category": "カテゴリ",
 	"sources.sites.languages": "言語",
 	"sources.sites.language": "言語",

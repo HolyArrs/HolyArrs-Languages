@@ -504,7 +504,7 @@
 	"library.tidy.failed": "Filer som ikkje blei flytta: {n}",
 	"library.tidy.undo": "Angre siste rydding",
 	"library.tidy.undone": "Filer lagde tilbake: {n}",
-	"library.tidy.undoNote": "Filer som blei flytta i den siste ryddinga: {n}. «Angre» legg dei tilbake der dei var.",
+	"library.tidy.undoNote": "Filer som Angre kan leggje tilbake der dei var: {n}.",
 	"library.tidy.changed": "Mappa er endra sidan denne lista blei laga. Her er den nye lista.",
 	"library.report.audio.one": "Lydspråk valde for {n} tittel",
 	"library.report.audio.many": "Lydspråk valde for {n} titlar",

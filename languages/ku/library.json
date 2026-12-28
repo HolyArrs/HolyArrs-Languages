@@ -504,7 +504,7 @@
 	"library.tidy.failed": "Dosyeyên ku nehatin veguhastin: {n}",
 	"library.tidy.undo": "Rêkxistina dawî vegerîne",
 	"library.tidy.undone": "Dosyeyên ku vegeriyan cihê xwe: {n}",
-	"library.tidy.undoNote": "Dosyeyên ku rêkxistina dawî veguhastine: {n}. Vegerandin wan dibe cihê wan ê berê.",
+	"library.tidy.undoNote": "Dosyeyên ku Vegerîne dikare vegerîne cihê wan: {n}.",
 	"library.tidy.changed": "Ji dema ku ev lîste hatiye çêkirin ve peldank guheriye. Lîsteya nû ev e.",
 	"library.report.audio.one": "Zimanên dengî ji bo {n} berhemê hatin danîn",
 	"library.report.audio.many": "Zimanên dengî ji bo {n} berheman hatin danîn",

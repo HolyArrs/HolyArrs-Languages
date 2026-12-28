@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "İmtina etdiyiniz Buraxılışlar və səhv yükləmələr bura düşür.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "göndərildi {date}",
+	"mediafiles.releaseList.triedAgain": "{date} yenidən cəhd ediləcək",
 	"mediafiles.releaseList.since": "{date} tarixindən",
 	"mediafiles.releaseList.pages": "Səhifələr",
 	"mediafiles.releaseList.back": "Geri",

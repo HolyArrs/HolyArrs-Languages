@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "Dinhi moadto ang mga release nga imong gisalikway ug ang mga sayop nga download.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "ipadala sa {date}",
+	"mediafiles.releaseList.triedAgain": "sulayan pag-usab {date}",
 	"mediafiles.releaseList.since": "sukad sa {date}",
 	"mediafiles.releaseList.pages": "Mga page",
 	"mediafiles.releaseList.back": "Balik",

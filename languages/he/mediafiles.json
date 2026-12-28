@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "ריליזים שאתה פוסל והורדות שגויות מגיעים לכאן.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "נשלח {date}",
+	"mediafiles.releaseList.triedAgain": "ינסה שוב {date}",
 	"mediafiles.releaseList.since": "מאז {date}",
 	"mediafiles.releaseList.pages": "עמודים",
 	"mediafiles.releaseList.back": "חזרה",

@@ -118,6 +118,7 @@
 	"sources.groups.download": "Жүктөп алуу",
 	"sources.groups.sent": "Жөнөтүлдү",
 	"sources.groups.sentTo": "{name} жүктөгүчүнө жөнөтүлдү",
+	"sources.groups.waits": "Индексатордун тандоо чеги күтүлүүдө, кайра аракет {date}",
 	"sources.sites.category": "Категория",
 	"sources.sites.languages": "Тилдер",
 	"sources.sites.language": "Тил",

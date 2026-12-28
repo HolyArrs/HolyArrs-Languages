@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Ama-Release owenqabayo nokulanda okungalungile kufika lapha.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "kuthunyelwe {date}",
+	"mediafiles.releaseList.triedAgain": "kuzanywe futhi {date}",
 	"mediafiles.releaseList.since": "kusukela {date}",
 	"mediafiles.releaseList.pages": "Amakhasi",
 	"mediafiles.releaseList.back": "Emuva",

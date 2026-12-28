@@ -118,6 +118,7 @@
 	"sources.groups.download": "Преземи",
 	"sources.groups.sent": "Испратено",
 	"sources.groups.sentTo": "Испратено до {name}",
+	"sources.groups.waits": "Се чека ограничувањето за избор на индексаторот, нов обид {date}",
 	"sources.sites.category": "Категорија",
 	"sources.sites.languages": "Јазици",
 	"sources.sites.language": "Јазик",

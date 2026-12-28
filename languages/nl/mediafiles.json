@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Releases die je afkeurt en verkeerde downloads komen hier terecht.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "verstuurd {date}",
+	"mediafiles.releaseList.triedAgain": "nieuwe poging {date}",
 	"mediafiles.releaseList.since": "sinds {date}",
 	"mediafiles.releaseList.pages": "Pagina's",
 	"mediafiles.releaseList.back": "Terug",

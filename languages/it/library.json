@@ -498,7 +498,7 @@
 	"library.tidy.failed": "File non spostati: {n}",
 	"library.tidy.undo": "Annulla l'ultimo riordino",
 	"library.tidy.undone": "File rimessi a posto: {n}",
-	"library.tidy.undoNote": "File spostati dall'ultimo riordino: {n}. Annullare li rimette dove erano.",
+	"library.tidy.undoNote": "File che Annulla può rimettere dov'erano: {n}.",
 	"library.tidy.changed": "La cartella è cambiata da quando è stato fatto questo elenco. Ecco l'elenco nuovo.",
 	"library.report.audio.one": "Lingue audio impostate su {n} titolo",
 	"library.report.audio.many": "Lingue audio impostate su {n} titoli",

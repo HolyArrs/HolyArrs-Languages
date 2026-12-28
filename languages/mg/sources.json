@@ -118,6 +118,7 @@
 	"sources.groups.download": "Sintony",
 	"sources.groups.sent": "Nalefa",
 	"sources.groups.sentTo": "Nalefa tany amin'ny {name}",
+	"sources.groups.waits": "Miandry ny fetran'ny safidin'ny mpanondro, handramana indray {date}",
 	"sources.sites.category": "Sokajy",
 	"sources.sites.languages": "Fiteny",
 	"sources.sites.language": "Fiteny",

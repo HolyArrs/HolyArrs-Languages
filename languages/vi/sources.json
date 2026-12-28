@@ -118,6 +118,7 @@
 	"sources.groups.download": "Tải xuống",
 	"sources.groups.sent": "Đã gửi",
 	"sources.groups.sentTo": "Đã gửi tới {name}",
+	"sources.groups.waits": "Đang chờ giới hạn chọn của trình chỉ mục, đã thử lại {date}",
 	"sources.sites.category": "Danh mục",
 	"sources.sites.languages": "Ngôn ngữ",
 	"sources.sites.language": "Ngôn ngữ",

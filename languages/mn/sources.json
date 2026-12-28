@@ -118,6 +118,7 @@
 	"sources.groups.download": "Татах",
 	"sources.groups.sent": "Илгээсэн",
 	"sources.groups.sentTo": "{name} руу илгээсэн",
+	"sources.groups.waits": "Индексерийн сонголтын хязгаарыг хүлээж байна, дахин оролдох {date}",
 	"sources.sites.category": "Ангилал",
 	"sources.sites.languages": "Хэлүүд",
 	"sources.sites.language": "Хэл",

@@ -118,6 +118,7 @@
 	"sources.groups.download": "Λήψη",
 	"sources.groups.sent": "Στάλθηκε",
 	"sources.groups.sentTo": "Στάλθηκε στο {name}",
+	"sources.groups.waits": "Αναμονή για το όριο επιλογών του indexer, νέα προσπάθεια {date}",
 	"sources.sites.category": "Κατηγορία",
 	"sources.sites.languages": "Γλώσσες",
 	"sources.sites.language": "Γλώσσα",

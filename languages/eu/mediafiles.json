@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Zuk onartzen ez dituzun argitalpenak eta deskarga okerrak hona iristen dira.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "bidalia: {date}",
+	"mediafiles.releaseList.triedAgain": "berriro saiatuko da: {date}",
 	"mediafiles.releaseList.since": "noiztik: {date}",
 	"mediafiles.releaseList.pages": "Orriak",
 	"mediafiles.releaseList.back": "Atzera",

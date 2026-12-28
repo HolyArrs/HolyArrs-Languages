@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Siia satuvad väljalasked, mille tagasi lükkad, ja valed allalaadimised.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "saadetud {date}",
+	"mediafiles.releaseList.triedAgain": "proovitakse uuesti {date}",
 	"mediafiles.releaseList.since": "alates {date}",
 	"mediafiles.releaseList.pages": "Lehed",
 	"mediafiles.releaseList.back": "Tagasi",

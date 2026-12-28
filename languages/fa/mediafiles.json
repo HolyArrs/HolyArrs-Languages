@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "ریلیزهایی که رد می‌کنی و دانلودهای اشتباه اینجا می‌آیند.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "فرستاده شد {date}",
+	"mediafiles.releaseList.triedAgain": "تلاش دوباره {date}",
 	"mediafiles.releaseList.since": "از {date}",
 	"mediafiles.releaseList.pages": "صفحه‌ها",
 	"mediafiles.releaseList.back": "بازگشت",

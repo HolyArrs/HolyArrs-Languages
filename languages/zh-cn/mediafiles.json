@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "你排除的资源和下错的下载会出现在这里。",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "发送于 {date}",
+	"mediafiles.releaseList.triedAgain": "已于 {date} 重试",
 	"mediafiles.releaseList.since": "自 {date} 起",
 	"mediafiles.releaseList.pages": "分页",
 	"mediafiles.releaseList.back": "返回",

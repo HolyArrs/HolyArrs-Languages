@@ -118,6 +118,7 @@
 	"sources.groups.download": "Endir",
 	"sources.groups.sent": "Göndərildi",
 	"sources.groups.sentTo": "{name} tətbiqinə göndərildi",
+	"sources.groups.waits": "İndeksatorun seçim limiti gözlənilir, {date} yenidən cəhd ediləcək",
 	"sources.sites.category": "Kateqoriya",
 	"sources.sites.languages": "Dillər",
 	"sources.sites.language": "Dil",

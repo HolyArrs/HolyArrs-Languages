@@ -118,6 +118,7 @@
 	"sources.groups.download": "ଡାଉନଲୋଡ",
 	"sources.groups.sent": "ପଠାଯାଇଛି",
 	"sources.groups.sentTo": "{name} ଆପକୁ ପଠାଗଲା",
+	"sources.groups.waits": "ଇଣ୍ଡେକ୍ସରର ଚୟନ ସୀମା ପାଇଁ ଅପେକ୍ଷା, {date} ରେ ପୁଣି ଚେଷ୍ଟା ହେବ",
 	"sources.sites.category": "ବର୍ଗ",
 	"sources.sites.languages": "ଭାଷା",
 	"sources.sites.language": "ଭାଷା",

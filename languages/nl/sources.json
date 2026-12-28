@@ -118,6 +118,7 @@
 	"sources.groups.download": "Downloaden",
 	"sources.groups.sent": "Verstuurd",
 	"sources.groups.sentTo": "Verstuurd naar {name}",
+	"sources.groups.waits": "Wachten op de kieslimiet van de indexer, nieuwe poging {date}",
 	"sources.sites.category": "Categorie",
 	"sources.sites.languages": "Talen",
 	"sources.sites.language": "Taal",

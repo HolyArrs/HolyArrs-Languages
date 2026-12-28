@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "ຣີລີສທີ່ທ່ານຄັດອອກ ແລະ ດາວໂຫຼດທີ່ຜິດຈະຢູ່ບ່ອນນີ້.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "ຈະສົ່ງ {date}",
+	"mediafiles.releaseList.triedAgain": "ລອງໃໝ່ {date}",
 	"mediafiles.releaseList.since": "ຕັ້ງແຕ່ {date}",
 	"mediafiles.releaseList.pages": "ໜ້າ",
 	"mediafiles.releaseList.back": "ກັບຄືນ",

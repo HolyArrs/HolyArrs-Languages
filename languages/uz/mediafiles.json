@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Siz rad etgan Relizlar va noto'g'ri yuklamalar shu yerga tushadi.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "{date} yuborilgan",
+	"mediafiles.releaseList.triedAgain": "qayta urinildi {date}",
 	"mediafiles.releaseList.since": "{date} dan beri",
 	"mediafiles.releaseList.pages": "Sahifalar",
 	"mediafiles.releaseList.back": "Orqaga",

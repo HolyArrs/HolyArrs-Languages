@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Arquivos que não foram movidos: {n}",
 	"library.tidy.undo": "Desfazer a última organização",
 	"library.tidy.undone": "Arquivos devolvidos: {n}",
-	"library.tidy.undoNote": "Arquivos movidos na última organização: {n}. Desfazer os devolve para onde estavam.",
+	"library.tidy.undoNote": "Arquivos que Desfazer pode devolver ao lugar onde estavam: {n}.",
 	"library.tidy.changed": "A pasta mudou desde que esta lista foi feita. Aqui está a lista nova.",
 	"library.report.audio.one": "Idiomas de áudio definidos em {n} título",
 	"library.report.audio.many": "Idiomas de áudio definidos em {n} títulos",

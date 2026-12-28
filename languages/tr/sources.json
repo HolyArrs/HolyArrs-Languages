@@ -118,6 +118,7 @@
 	"sources.groups.download": "İndir",
 	"sources.groups.sent": "Gönderildi",
 	"sources.groups.sentTo": "{name} uygulamasına gönderildi",
+	"sources.groups.waits": "İndeksleyicinin seçim sınırı bekleniyor, tekrar denendi {date}",
 	"sources.sites.category": "Kategori",
 	"sources.sites.languages": "Diller",
 	"sources.sites.language": "Dil",

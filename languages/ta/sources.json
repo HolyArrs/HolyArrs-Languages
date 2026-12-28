@@ -118,6 +118,7 @@
 	"sources.groups.download": "பதிவிறக்கு",
 	"sources.groups.sent": "அனுப்பப்பட்டது",
 	"sources.groups.sentTo": "{name}-க்கு அனுப்பப்பட்டது",
+	"sources.groups.waits": "இண்டெக்சரின் தேர்வு வரம்புக்காகக் காத்திருக்கிறது, {date} அன்று மீண்டும் முயன்றது",
 	"sources.sites.category": "வகை",
 	"sources.sites.languages": "மொழிகள்",
 	"sources.sites.language": "மொழி",

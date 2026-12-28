@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "Релизҳое, ки шумо қабул намекунед, ва боргириҳои нодуруст ба ин ҷо меафтанд.",
 	"mediafiles.releaseList.undoOf": "{word}: {name}",
 	"mediafiles.releaseList.sent": "фиристода мешавад: {date}",
+	"mediafiles.releaseList.triedAgain": "аз нав кӯшиш шуд {date}",
 	"mediafiles.releaseList.since": "аз {date}",
 	"mediafiles.releaseList.pages": "Саҳифаҳо",
 	"mediafiles.releaseList.back": "Бозгашт",

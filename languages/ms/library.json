@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Fail yang tidak dialih: {n}",
 	"library.tidy.undo": "Buat asal kemasan terakhir",
 	"library.tidy.undone": "Fail dikembalikan: {n}",
-	"library.tidy.undoNote": "Fail yang dialih oleh kemasan terakhir: {n}. Buat asal mengembalikannya ke tempat asal.",
+	"library.tidy.undoNote": "Fail yang Buat asal boleh kembalikan ke tempat asalnya: {n}.",
 	"library.tidy.changed": "Folder telah berubah sejak senarai ini dibuat. Ini senarai baharu.",
 	"library.report.audio.one": "Bahasa audio ditetapkan pada {n} tajuk",
 	"library.report.audio.many": "Bahasa audio ditetapkan pada {n} tajuk",

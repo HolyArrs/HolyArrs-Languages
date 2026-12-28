@@ -118,6 +118,7 @@
 	"sources.groups.download": "Scarica",
 	"sources.groups.sent": "Inviato",
 	"sources.groups.sentTo": "Inviato a {name}",
+	"sources.groups.waits": "In attesa del limite di scelte dell'Indexer, nuovo tentativo {date}",
 	"sources.sites.category": "Categoria",
 	"sources.sites.languages": "Lingue",
 	"sources.sites.language": "Lingua",

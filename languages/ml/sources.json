@@ -118,6 +118,7 @@
 	"sources.groups.download": "ഡൗൺലോഡ്",
 	"sources.groups.sent": "അയച്ചു",
 	"sources.groups.sentTo": "{name}-ലേക്ക് അയച്ചു",
+	"sources.groups.waits": "ഇൻഡെക്സറിന്റെ തിരഞ്ഞെടുപ്പ് പരിധിക്കായി കാത്തിരിക്കുന്നു, വീണ്ടും ശ്രമം {date}",
 	"sources.sites.category": "വിഭാഗം",
 	"sources.sites.languages": "ഭാഷകൾ",
 	"sources.sites.language": "ഭാഷ",

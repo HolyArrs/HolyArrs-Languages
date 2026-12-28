@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Сюда попадают релизы, которые вы отбросили, и неверные загрузки.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "отправлено {date}",
+	"mediafiles.releaseList.triedAgain": "повторим {date}",
 	"mediafiles.releaseList.since": "с {date}",
 	"mediafiles.releaseList.pages": "Страницы",
 	"mediafiles.releaseList.back": "Назад",

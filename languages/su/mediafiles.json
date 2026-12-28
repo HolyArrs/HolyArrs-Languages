@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "Rilisan nu ditampik ku anjeun jeung undeuran nu salah asup ka dieu.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "bakal dikirim {date}",
+	"mediafiles.releaseList.triedAgain": "dicoba deui {date}",
 	"mediafiles.releaseList.since": "saprak {date}",
 	"mediafiles.releaseList.pages": "Kaca",
 	"mediafiles.releaseList.back": "Balik",

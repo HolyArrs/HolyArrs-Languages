@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Dito napupunta ang mga Release na tinanggihan mo at mga maling download.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "ipinadala {date}",
+	"mediafiles.releaseList.triedAgain": "susubukan ulit {date}",
 	"mediafiles.releaseList.since": "mula {date}",
 	"mediafiles.releaseList.pages": "Mga pahina",
 	"mediafiles.releaseList.back": "Bumalik",

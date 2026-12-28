@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "Οι κυκλοφορίες που απορρίπτετε και οι λάθος λήψεις καταλήγουν εδώ.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "στάλθηκε {date}",
+	"mediafiles.releaseList.triedAgain": "νέα προσπάθεια {date}",
 	"mediafiles.releaseList.since": "από {date}",
 	"mediafiles.releaseList.pages": "Σελίδες",
 	"mediafiles.releaseList.back": "Πίσω",

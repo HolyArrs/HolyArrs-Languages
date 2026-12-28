@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "توهان جون رد ڪيل رليزون ۽ غلط ڊائون لوڊ هتي اچن ٿا.",
 	"mediafiles.releaseList.undoOf": "{word}: {name}",
 	"mediafiles.releaseList.sent": "{date} تي موڪلي ويندي",
+	"mediafiles.releaseList.triedAgain": "{date} تي ٻيهر ڪوشش ٿيندي",
 	"mediafiles.releaseList.since": "{date} کان",
 	"mediafiles.releaseList.pages": "صفحا",
 	"mediafiles.releaseList.back": "پوئتي",

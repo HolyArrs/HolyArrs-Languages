@@ -118,6 +118,7 @@
 	"sources.groups.download": "ڊائون لوڊ",
 	"sources.groups.sent": "موڪليل",
 	"sources.groups.sentTo": "{name} ڏانهن موڪليو ويو",
+	"sources.groups.waits": "انڊيڪسر جي چونڊ جي حد جو انتظار، {date} تي ٻيهر ڪوشش ٿيندي",
 	"sources.sites.category": "زمرو",
 	"sources.sites.languages": "ٻوليون",
 	"sources.sites.language": "ٻولي",

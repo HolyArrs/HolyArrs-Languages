@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "ඔබ ප්‍රතික්ෂේප කරන Releases සහ වැරදි බාගැනීම් මෙහි පැමිණේ.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "යැව්වේ {date}",
+	"mediafiles.releaseList.triedAgain": "{date} නැවත උත්සාහ කරයි",
 	"mediafiles.releaseList.since": "{date} සිට",
 	"mediafiles.releaseList.pages": "පිටු",
 	"mediafiles.releaseList.back": "ආපසු",

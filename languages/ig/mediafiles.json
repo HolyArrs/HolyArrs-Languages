@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "Rilisi i wezugara na mbudata na-ezighị ezi na-abịa ebe a.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "a ga-eziga ya na {date}",
+	"mediafiles.releaseList.triedAgain": "a ga-anwa ọzọ {date}",
 	"mediafiles.releaseList.since": "kemgbe {date}",
 	"mediafiles.releaseList.pages": "Peeji",
 	"mediafiles.releaseList.back": "Laghachi",

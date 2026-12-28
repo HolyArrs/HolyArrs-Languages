@@ -118,6 +118,7 @@
 	"sources.groups.download": "Stiahnuť",
 	"sources.groups.sent": "Odoslané",
 	"sources.groups.sentTo": "Odoslané do {name}",
+	"sources.groups.waits": "Čaká sa na limit výberov indexera, ďalší pokus {date}",
 	"sources.sites.category": "Kategória",
 	"sources.sites.languages": "Jazyky",
 	"sources.sites.language": "Jazyk",

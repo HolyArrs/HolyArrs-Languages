@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "ការចេញដែលអ្នកបដិសេធ និងការទាញយកខុសមកនៅទីនេះ។",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "បានផ្ញើ {date}",
+	"mediafiles.releaseList.triedAgain": "ព្យាយាមម្ដងទៀត {date}",
 	"mediafiles.releaseList.since": "តាំងពី {date}",
 	"mediafiles.releaseList.pages": "ទំព័រ",
 	"mediafiles.releaseList.back": "ថយក្រោយ",

@@ -118,6 +118,7 @@
 	"sources.groups.download": "Landa",
 	"sources.groups.sent": "Kuthunyelwe",
 	"sources.groups.sentTo": "Kuthunyelwe ku-{name}",
+	"sources.groups.waits": "Kulindwe umkhawulo wokukhetha we-indexer, kuzanywe futhi {date}",
 	"sources.sites.category": "Isigaba",
 	"sources.sites.languages": "Izilimi",
 	"sources.sites.language": "Ulimi",

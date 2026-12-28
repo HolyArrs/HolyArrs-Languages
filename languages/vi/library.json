@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Tệp không di chuyển được: {n}",
 	"library.tidy.undo": "Hoàn tác lần dọn gần nhất",
 	"library.tidy.undone": "Tệp đã trả lại: {n}",
-	"library.tidy.undoNote": "Tệp mà lần dọn gần nhất đã di chuyển: {n}. Hoàn tác sẽ đưa chúng về chỗ cũ.",
+	"library.tidy.undoNote": "Số tệp mà Hoàn tác có thể trả về chỗ cũ: {n}.",
 	"library.tidy.changed": "Thư mục đã thay đổi kể từ khi lập danh sách này. Đây là danh sách mới.",
 	"library.report.audio.one": "Đã đặt ngôn ngữ âm thanh cho {n} tựa",
 	"library.report.audio.many": "Đã đặt ngôn ngữ âm thanh cho {n} tựa",

@@ -118,6 +118,7 @@
 	"sources.groups.download": "Shkarko",
 	"sources.groups.sent": "U dërgua",
 	"sources.groups.sentTo": "U dërgua te {name}",
+	"sources.groups.waits": "Po pritet kufiri i zgjedhjeve të indeksuesit, u provua sërish {date}",
 	"sources.sites.category": "Kategoria",
 	"sources.sites.languages": "Gjuhët",
 	"sources.sites.language": "Gjuha",

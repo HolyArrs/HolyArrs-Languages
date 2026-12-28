@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "Utgivingar du avviser, og feil nedlastingar hamnar her.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "sendt {date}",
+	"mediafiles.releaseList.triedAgain": "prøver igjen {date}",
 	"mediafiles.releaseList.since": "sidan {date}",
 	"mediafiles.releaseList.pages": "Sider",
 	"mediafiles.releaseList.back": "Tilbake",

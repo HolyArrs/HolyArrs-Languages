@@ -447,6 +447,7 @@
 	"mediafiles.releaseList.turnedHint": "ਤੁਹਾਡੇ ਠੁਕਰਾਏ Releases ਅਤੇ ਗ਼ਲਤ ਡਾਊਨਲੋਡ ਇੱਥੇ ਆਉਂਦੇ ਹਨ।",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "ਭੇਜਿਆ {date}",
+	"mediafiles.releaseList.triedAgain": "{date} ਨੂੰ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼",
 	"mediafiles.releaseList.since": "{date} ਤੋਂ",
 	"mediafiles.releaseList.pages": "ਪੰਨੇ",
 	"mediafiles.releaseList.back": "ਪਿੱਛੇ",

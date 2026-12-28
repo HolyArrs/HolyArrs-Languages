@@ -498,7 +498,7 @@
 	"library.tidy.failed": "未移動的檔案：{n}",
 	"library.tidy.undo": "復原上次整理",
 	"library.tidy.undone": "已放回的檔案：{n}",
-	"library.tidy.undoNote": "上次整理移動的檔案：{n}。復原會把它們放回原處。",
+	"library.tidy.undoNote": "復原可以放回原位的檔案：{n}。",
 	"library.tidy.changed": "產生此清單後資料夾已有變化。這是新的清單。",
 	"library.report.audio.one": "已為 {n} 部作品設定音軌語言",
 	"library.report.audio.many": "已為 {n} 部作品設定音軌語言",

@@ -459,6 +459,7 @@
 	"mediafiles.releaseList.turnedHint": "Ii-release ozikhabayo needawunlowudi ezingalunganga ziza apha.",
 	"mediafiles.releaseList.undoOf": "{word} {name}",
 	"mediafiles.releaseList.sent": "iza kuthunyelwa ngomhla {date}",
+	"mediafiles.releaseList.triedAgain": "kuzanywe kwakhona {date}",
 	"mediafiles.releaseList.since": "ukususela ngomhla {date}",
 	"mediafiles.releaseList.pages": "Amaphepha",
 	"mediafiles.releaseList.back": "Emva",

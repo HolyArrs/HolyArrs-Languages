@@ -498,7 +498,7 @@
 	"library.tidy.failed": "Archivos que no se movieron: {n}",
 	"library.tidy.undo": "Deshacer el último orden",
 	"library.tidy.undone": "Archivos devueltos: {n}",
-	"library.tidy.undoNote": "Archivos que movió el último orden: {n}. Deshacer los devuelve a donde estaban.",
+	"library.tidy.undoNote": "Archivos que Deshacer puede devolver a donde estaban: {n}.",
 	"library.tidy.changed": "La carpeta cambió desde que se hizo esta lista. Aquí está la lista nueva.",
 	"library.report.audio.one": "Idiomas de audio fijados en {n} título",
 	"library.report.audio.many": "Idiomas de audio fijados en {n} títulos",

@@ -118,6 +118,7 @@
 	"sources.groups.download": "ດາວໂຫຼດ",
 	"sources.groups.sent": "ສົ່ງແລ້ວ",
 	"sources.groups.sentTo": "ສົ່ງໄປ {name} ແລ້ວ",
+	"sources.groups.waits": "ກຳລັງລໍຖ້າຂີດຈຳກັດການເລືອກຂອງອິນເດັກເຊີ, ລອງໃໝ່ {date}",
 	"sources.sites.category": "ໝວດ",
 	"sources.sites.languages": "ພາສາ",
 	"sources.sites.language": "ພາສາ",

@@ -118,6 +118,7 @@
 	"sources.groups.download": "Last ned",
 	"sources.groups.sent": "Sendt",
 	"sources.groups.sentTo": "Sendt til {name}",
+	"sources.groups.waits": "Ventar på valgrensa til indekseraren, prøver igjen {date}",
 	"sources.sites.category": "Kategori",
 	"sources.sites.languages": "Språk",
 	"sources.sites.language": "Språk",

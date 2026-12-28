@@ -498,7 +498,7 @@
 	"library.tidy.failed": "ન ખસેલી ફાઇલો: {n}",
 	"library.tidy.undo": "છેલ્લી ગોઠવણ પાછી ફેરવો",
 	"library.tidy.undone": "પાછી મૂકેલી ફાઇલો: {n}",
-	"library.tidy.undoNote": "છેલ્લી ગોઠવણે ખસેડેલી ફાઇલો: {n}. પાછું ફેરવવાથી તે મૂળ જગ્યાએ પાછી જાય છે.",
+	"library.tidy.undoNote": "પાછું કરો જે ફાઇલોને તેમની જગ્યાએ પાછી મૂકી શકે: {n}.",
 	"library.tidy.changed": "આ યાદી બન્યા પછી ફોલ્ડર બદલાયું. આ નવી યાદી છે.",
 	"library.report.audio.one": "{n} ટાઇટલ પર ઑડિયો ભાષાઓ સેટ",
 	"library.report.audio.many": "{n} ટાઇટલ પર ઑડિયો ભાષાઓ સેટ",

@@ -118,6 +118,7 @@
 	"sources.groups.download": "Pakua",
 	"sources.groups.sent": "Imetumwa",
 	"sources.groups.sentTo": "Imetumwa kwa {name}",
+	"sources.groups.waits": "Inasubiri kikomo cha uchaguzi cha indexer, ilijaribiwa tena {date}",
 	"sources.sites.category": "Aina",
 	"sources.sites.languages": "Lugha",
 	"sources.sites.language": "Lugha",

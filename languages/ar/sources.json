@@ -118,6 +118,7 @@
 	"sources.groups.download": "تنزيل",
 	"sources.groups.sent": "أُرسل",
 	"sources.groups.sentTo": "أُرسل إلى {name}",
+	"sources.groups.waits": "في انتظار حد الاختيار لدى المفهرس، ستعاد المحاولة {date}",
 	"sources.sites.category": "الفئة",
 	"sources.sites.languages": "اللغات",
 	"sources.sites.language": "اللغة",

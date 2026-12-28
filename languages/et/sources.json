@@ -118,6 +118,7 @@
 	"sources.groups.download": "Laadi alla",
 	"sources.groups.sent": "Saadetud",
 	"sources.groups.sentTo": "Saadetud: {name}",
+	"sources.groups.waits": "Ootab indekseerija valikupiirangu taga, proovitakse uuesti {date}",
 	"sources.sites.category": "Kategooria",
 	"sources.sites.languages": "Keeled",
 	"sources.sites.language": "Keel",

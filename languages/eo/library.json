@@ -504,7 +504,7 @@
 	"library.tidy.failed": "Dosieroj, kiuj ne moviĝis: {n}",
 	"library.tidy.undo": "Malfari la lastan bonordigon",
 	"library.tidy.undone": "Remetitaj dosieroj: {n}",
-	"library.tidy.undoNote": "Dosieroj movitaj de la lasta bonordigo: {n}. “Malfari” remetas ilin tien, kie ili estis.",
+	"library.tidy.undoNote": "Dosieroj, kiujn Malfari povas remeti tien, kie ili estis: {n}.",
 	"library.tidy.changed": "La dosierujo ŝanĝiĝis, post kiam ĉi tiu listo estis farita. Jen la nova listo.",
 	"library.report.audio.one": "Lingvoj de la sono agorditaj por {n} titolo",
 	"library.report.audio.many": "Lingvoj de la sono agorditaj por {n} titoloj",

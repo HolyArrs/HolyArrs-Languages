@@ -498,7 +498,7 @@
 	"library.tidy.failed": "קבצים שלא הועברו: {n}",
 	"library.tidy.undo": "בטל את הסידור האחרון",
 	"library.tidy.undone": "קבצים שהוחזרו: {n}",
-	"library.tidy.undoNote": "קבצים שהסידור האחרון העביר: {n}. ביטול מחזיר אותם למקומם.",
+	"library.tidy.undoNote": "קבצים ש\"ביטול\" יכול להחזיר למקומם: {n}.",
 	"library.tidy.changed": "התיקייה השתנתה מאז שהרשימה נוצרה. הנה הרשימה החדשה.",
 	"library.report.audio.one": "שפות השמע הוגדרו ל־{n} כותר",
 	"library.report.audio.many": "שפות השמע הוגדרו ל־{n} כותרים",
