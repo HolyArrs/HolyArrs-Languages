@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "ba a saita plugins a wannan sigar ba",
 	"server.accounts.finish-setup-on-the-home-network": "Ku fara kammala saitin farko a hanyar sadarwar gida.",
 	"server.accounts.api-key-changed": "An canza mabuɗin API {label}",
-	"server.accounts.only-the-owner-and-admins-may-2": "mai shi da admins da suka shiga ne kawai za su iya canza mabuɗi",
 	"server.metadata.your-router-or-vpn-is-sending": "Router ko VPN ɗinku na tura HolyArrs zuwa adireshin ƙarya (198.18.x.x). Wannan yawanci daga Clash ko Surge ne. Ku ƙara {host} a jerin direct nasa.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Router ko VPN ɗinku na tura HolyArrs zuwa adireshin ƙarya (198.18.x.x). Wannan yawanci daga Clash ko Surge ne. Ku ƙara {host} a jerin direct nasa. Idan hakan bai taimaka ba, ku saita HOLYARRS_ALLOW_FAKEIP=1 ku sake kunna HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "ku aika {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "ku liƙa mabuɗin kansa kawai, ba cikakken mahaɗi ko cookie ba",
 	"server.sources.needs-your-browser-cookie": "{name} na buƙatar cookie na burauzarku",
 	"server.sources.needs-your-user-id-and-your": "{name} na buƙatar id na mai amfaninku da passkey ɗinku",
-	"server.sources.couldn-t-get-the-list-of": "an kasa samo jerin shafuka; ku duba ko HolyArrs na iya isa ga intanet"
+	"server.sources.couldn-t-get-the-list-of": "an kasa samo jerin shafuka; ku duba ko HolyArrs na iya isa ga intanet",
+	"server.accounts.sign-in-to-change-a-key-line": "ku shiga don canza mabuɗi; mabuɗi ba zai iya canza wani ba",
+	"server.accounts.sign-in-to-make-an-api": "ku shiga don yin mabuɗin API; mabuɗi ba zai iya yin wani ba",
+	"server.accounts.an-ai-key-needs-the-settings": "mabuɗin AI yana buƙatar izinin saituna, kamar yadda haɗa manhajar AI ke buƙata",
+	"server.accounts.you-hold-as-many-api-keys": "kuna da iyakar mabuɗan API da mutum zai iya riƙewa; ku fara janye ɗaya",
+	"server.accounts.sign-in-to-revoke-an-api": "ku shiga don janye mabuɗin API; mabuɗi ba zai iya janye wani ba",
+	"server.accounts.that-label-is-kept-for-the": "an keɓe wannan lakabin don mahaɗin kalanda",
+	"server.accounts.sign-in-to-remove-an-app": "ku shiga don cire shigar manhaja; mabuɗi ba zai iya cire ta ba",
+	"server.accounts.manage-your-api-keys-on-the": "ku sarrafa mabuɗanku na API a babban adireshin HolyArrs; a wannan abin da za ku iya yi ya ragu",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "ayyukan da suka ƙare ko suka kasa kawai ake iya ɓoyewa; waɗannan har yanzu suna gudana",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; ba a matsar ko sake sunan wani fayil",
+	"server.migrate.its-library-folder-is-not-on-2": "babban fayil ɗinsa na Laburare {library} ba ya kan wannan sabar, kuma babu babban fayil na Laburare na {folderkind} a nan da za a ƙara shi a ciki; ku ƙara ɗaya ku sake shigo da shi"
 }

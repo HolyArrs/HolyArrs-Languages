@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "Uživatelé a přístup › Požadavky",
 	"settings.requestApps.howTitle": "Jak jednu připojit",
 	"settings.requestApps.how": "V aplikaci pro požadavky přidejte HolyArrs jako server Sonarr nebo Radarr s adresou tohoto serveru a klíčem API. Její požadavky pak přicházejí do HolyArrs jako všechny ostatní.",
-	"settings.requestApps.keyLink": "Získejte klíč API v Klíče API ›",
+	"settings.requestApps.keyLink": "Klíč pro Sonarr nebo Radarr získáte v Nastavení › API",
 	"settings.downloadApps.intro": "Aplikace pro stahování a indexery se nastavují jednou, ve Stahování.",
 	"settings.downloadApps.downloaders": "Stahovače",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd a další aplikace pro stahování",

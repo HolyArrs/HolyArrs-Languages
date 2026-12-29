@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "ປິດ",
 	"arrapi.seerr.deleteFiles": "ໃຫ້ແອັບເຫຼົ່ານີ້ລຶບໄຟລ໌ໄດ້",
 	"arrapi.seerr.deleteFilesHint": "Seerr ເກັບກະແຈເປັນຂໍ້ຄວາມທຳມະດາ. ປິດໄວ້ຖ້າບໍ່ຈຳເປັນ.",
-	"arrapi.keys.signIn": "ເຂົ້າສູ່ລະບົບດ້ວຍລະຫັດຜ່ານຂອງທ່ານ ເພື່ອຈັດການກະແຈ API.",
 	"arrapi.keys.makeFail": "ສ້າງກະແຈບໍ່ສຳເລັດ",
 	"arrapi.keys.revokeConfirm": "ຖອນຄືນກະແຈ API “{label}” ບໍ? ທຸກຢ່າງທີ່ໃຊ້ກະແຈນີ້ຈະໃຊ້ບໍ່ໄດ້ອີກ.",
 	"arrapi.keys.revoked": "ຖອນຄືນກະແຈ API ແລ້ວ",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "ອະນຸມັດ",
 	"arrapi.aiApprove.deny": "ປະຕິເສດ",
 	"arrapi.aiApprove.approved": "ອະນຸມັດແລ້ວ. ບອກແອັບ AI ໃຫ້ເຮັດຕໍ່ໄດ້.",
-	"arrapi.aiApprove.denied": "ປະຕິເສດແລ້ວ. ແອັບ AI ເຮັດສິ່ງນີ້ບໍ່ໄດ້."
+	"arrapi.aiApprove.denied": "ປະຕິເສດແລ້ວ. ແອັບ AI ເຮັດສິ່ງນີ້ບໍ່ໄດ້.",
+	"arrapi.keys.browserSignIn": "ເຂົ້າສູ່ລະບົບຜ່ານໂປຣແກຣມທ່ອງເວັບໂດຍບໍ່ໃຊ້ກະແຈ API ເພື່ອຈັດການກະແຈຂອງທ່ານ.",
+	"arrapi.keys.signInAgain": "ເຂົ້າສູ່ລະບົບອີກຄັ້ງເພື່ອຈັດການກະແຈ API.",
+	"arrapi.keys.revokeName": "ຖອນຄືນ {label}",
+	"arrapi.keys.everyone": "ກະແຈຂອງທຸກຄົນ",
+	"arrapi.keys.desc": "ໃຫ້ແອັບອື່ນດຳເນີນການແທນທ່ານ. ກະແຈຈະບໍ່ເຮັດເກີນກວ່າສິ່ງທີ່ທ່ານມີສິດເຮັດ.",
+	"arrapi.keys.scope": "ສິ່ງທີ່ເຮັດໄດ້",
+	"arrapi.keys.scopeReadWrite": "ເບິ່ງ ແລະ ປ່ຽນແປງ",
+	"arrapi.keys.scopeRead": "ເບິ່ງເທົ່ານັ້ນ",
+	"arrapi.keys.scopeAll": "ທຸກຢ່າງທີ່ທ່ານເຮັດໄດ້",
+	"arrapi.keys.of": "ກະແຈຂອງ {owner}",
+	"arrapi.keys.setPassword": "<a>ຕັ້ງລະຫັດຜ່ານ</a> ໃນບັນຊີຂອງຂ້ອຍ ເພື່ອສ້າງ ຫຼື ຖອນຄືນກະແຈ API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "ການເຂົ້າສູ່ລະບົບຜ່ານພຣັອກຊີທີ່ເຊື່ອຖື ບໍ່ສາມາດຢືນຢັນວ່າແມ່ນທ່ານ. ເພື່ອສ້າງ ຫຼື ຖອນຄືນກະແຈ API ໃຫ້ຂໍລະຫັດຜ່ານຈາກເຈົ້າຂອງໃນ ການຕັ້ງຄ່າ › ຜູ້ໃຊ້."
 }

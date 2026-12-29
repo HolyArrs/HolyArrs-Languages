@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "պլագինները այս build-ում կարգավորված չեն",
 	"server.accounts.finish-setup-on-the-home-network": "Նախ ավարտեք կարգավորումը տնային ցանցում։",
 	"server.accounts.api-key-changed": "API բանալի {label}-ը փոխվեց",
-	"server.accounts.only-the-owner-and-admins-may-2": "միայն սեփականատերը և ադմինները կարող են փոխել բանալին՝ մուտք գործած",
 	"server.metadata.your-router-or-vpn-is-sending": "Ձեր երթուղիչը կամ VPN-ը HolyArrs-ին ուղարկում է կեղծ հասցե (198.18.x.x)։ Սա սովորաբար գալիս է Clash-ից կամ Surge-ից։ Ավելացրեք {host}-ը դրա ուղիղ ցուցակում։",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Ձեր երթուղիչը կամ VPN-ը HolyArrs-ին ուղարկում է կեղծ հասցե (198.18.x.x)։ Սա սովորաբար գալիս է Clash-ից կամ Surge-ից։ Ավելացրեք {host}-ը դրա ուղիղ ցուցակում։ Եթե դա չօգնի, սահմանեք HOLYARRS_ALLOW_FAKEIP=1 և վերագործարկեք HolyArrs-ը։",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "ուղարկեք {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "տեղադրեք միայն բանալին, ոչ թե ամբողջ հղումը կամ cookie-ն",
 	"server.sources.needs-your-browser-cookie": "{name}-ին պետք է ձեր զննարկչի cookie-ն",
 	"server.sources.needs-your-user-id-and-your": "{name}-ին պետք են ձեր օգտատիրոջ ID-ն և ձեր passkey-ն",
-	"server.sources.couldn-t-get-the-list-of": "չհաջողվեց ստանալ կայքերի ցանկը. ստուգեք, որ HolyArrs-ը կարողանում է կապվել ինտերնետին"
+	"server.sources.couldn-t-get-the-list-of": "չհաջողվեց ստանալ կայքերի ցանկը. ստուգեք, որ HolyArrs-ը կարողանում է կապվել ինտերնետին",
+	"server.accounts.sign-in-to-change-a-key-line": "բանալին փոխելու համար մուտք գործեք. բանալին չի կարող բանալի փոխել",
+	"server.accounts.sign-in-to-make-an-api": "API բանալի ստեղծելու համար մուտք գործեք. բանալին չի կարող բանալի ստեղծել",
+	"server.accounts.an-ai-key-needs-the-settings": "AI բանալուն պետք է կարգավորումների թույլտվություն, ինչպես AI հավելված միացնելիս",
+	"server.accounts.you-hold-as-many-api-keys": "դուք ունեք այնքան API բանալի, որքան կարող է ունենալ մեկ անձը. նախ չեղարկեք մեկը",
+	"server.accounts.sign-in-to-revoke-an-api": "API բանալի չեղարկելու համար մուտք գործեք. բանալին չի կարող բանալի չեղարկել",
+	"server.accounts.that-label-is-kept-for-the": "այդ պիտակը պահված է օրացույցի հղման համար",
+	"server.accounts.sign-in-to-remove-an-app": "հավելվածի մուտքը հեռացնելու համար մուտք գործեք. բանալին չի կարող այն հեռացնել",
+	"server.accounts.manage-your-api-keys-on-the": "կառավարեք ձեր API բանալիները HolyArrs-ի հիմնական հասցեով. այս հասցեով ձեզ ավելի քիչ բան է թույլատրված",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "թաքցնել կարելի է միայն ավարտված կամ ձախողված առաջադրանքները. սրանք դեռ ընթացքում են",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}. ոչ մի ֆայլ չի տեղափոխվում կամ վերանվանվում",
+	"server.migrate.its-library-folder-is-not-on-2": "դրա Գրադարանի {library} թղթապանակը այս սերվերում չէ, և այստեղ չկա {folderkind} Գրադարանի թղթապանակ, որին այն ավելացվի. ավելացրեք մեկը և նորից ներմուծեք"
 }

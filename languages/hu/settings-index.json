@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr figyelőlisták",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr figyelőlista kérések client id alkalmazáskulcs",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Saját WeTrakr figyelőlistám",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr figyelőlista kérések bejelentkezés saját fiók"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr figyelőlista kérések bejelentkezés saját fiók",
+	"settings.index.account.keys-me.my-api-keys.label": "Saját API-kulcsok",
+	"settings.index.account.keys-me.my-api-keys.words": "api kulcs token létrehozás visszavonás alaphelyzet saját fiók api key token make revoke reset my account"
 }

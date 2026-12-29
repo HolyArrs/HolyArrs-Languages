@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Listy do obejrzenia WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr lista do obejrzenia prośby client id klucz aplikacji",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Moja lista do obejrzenia WeTrakr",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr lista do obejrzenia prośby zaloguj moje konto"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr lista do obejrzenia prośby zaloguj moje konto",
+	"settings.index.account.keys-me.my-api-keys.label": "Moje klucze API",
+	"settings.index.account.keys-me.my-api-keys.words": "api klucz token utwórz unieważnij zresetuj moje konto"
 }

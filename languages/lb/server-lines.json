@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "Plugins sinn an dësem Build net ageriicht",
 	"server.accounts.finish-setup-on-the-home-network": "Schléiss d'Ariichtung fir d'éischt am Netzwierk doheem of.",
 	"server.accounts.api-key-changed": "API-Schlëssel {label} geännert",
-	"server.accounts.only-the-owner-and-admins-may-2": "nëmmen de Proprietär an d'Adminen däerfen e Schlëssel änneren, a si mussen ageloggt sinn",
 	"server.metadata.your-router-or-vpn-is-sending": "Däi Router oder VPN schéckt HolyArrs op eng falsch Adress (198.18.x.x). Dat kënnt meeschtens vu Clash oder Surge. Setz {host} do op d'Lëscht vun den direkte Verbindungen.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Däi Router oder VPN schéckt HolyArrs op eng falsch Adress (198.18.x.x). Dat kënnt meeschtens vu Clash oder Surge. Setz {host} do op d'Lëscht vun den direkte Verbindungen. Wann dat net hëlleft, setz HOLYARRS_ALLOW_FAKEIP=1 a start HolyArrs nei.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "schéck {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "pech nëmmen de Schlëssel selwer an, kee ganze Link oder Cookie",
 	"server.sources.needs-your-browser-cookie": "{name} brauch däi Browser-Cookie",
 	"server.sources.needs-your-user-id-and-your": "{name} brauch deng Benotzer-ID an däi Passkey",
-	"server.sources.couldn-t-get-the-list-of": "konnt d'Lëscht vun de Sitten net eroflueden; kuck no, ob HolyArrs un den Internet kënnt"
+	"server.sources.couldn-t-get-the-list-of": "konnt d'Lëscht vun de Sitten net eroflueden; kuck no, ob HolyArrs un den Internet kënnt",
+	"server.accounts.sign-in-to-change-a-key-line": "logg dech an, fir e Schlëssel z'änneren; e Schlëssel kann keen änneren",
+	"server.accounts.sign-in-to-make-an-api": "logg dech an, fir en API-Schlëssel unzeleeën; e Schlëssel kann keen uleeën",
+	"server.accounts.an-ai-key-needs-the-settings": "en AI-Schlëssel brauch d'Recht op d'Astellungen, grad wéi d'Verbanne vun enger AI-App",
+	"server.accounts.you-hold-as-many-api-keys": "du hues esou vill API-Schlësselen, wéi eng Persoun däerf; zéi als éischt een zeréck",
+	"server.accounts.sign-in-to-revoke-an-api": "logg dech an, fir en API-Schlëssel zeréckzezéien; e Schlëssel kann keen zeréckzéien",
+	"server.accounts.that-label-is-kept-for-the": "dësen Numm ass fir de Kalennerlink reservéiert",
+	"server.accounts.sign-in-to-remove-an-app": "logg dech an, fir d'Umeldung vun enger App ewechzehuelen; e Schlëssel kann dat net",
+	"server.accounts.manage-your-api-keys-on-the": "geréier deng API-Schlësselen op der Haaptadress vun HolyArrs; op dëser däerfs du vläicht manner",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "nëmme fäerdeg oder feelgeschloen Downloade kënne verstoppt ginn; dës lafen nach",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; kee Fichier gëtt verréckelt oder ëmbenannt",
+	"server.migrate.its-library-folder-is-not-on-2": "säi Bibliothéiksdossier {library} ass net op dësem Server, an et gëtt hei kee Bibliothéiksdossier fir {folderkind}, fir en derbäizesetzen; setz een derbäi an importéier nach eng Kéier"
 }

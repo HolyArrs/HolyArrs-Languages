@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "هره غوښتنه له دې ځایه پیلېږي",
 	"settings.api.openapiHint": "ټوله API په یوه فایل کې، د کوډ وسیلو لپاره",
 	"settings.api.openFile": "فایل پرانیزئ",
-	"settings.api.exampleHint": "لومړی په خپل shell کې HOLYARRS_KEY خپلې کیلي ته وټاکئ."
+	"settings.api.exampleHint": "لومړی په خپل shell کې HOLYARRS_KEY خپلې کیلي ته وټاکئ.",
+	"settings.api.keysMine": "خپلې کیلي په <a>زما حساب</a> کې جوړې او لغوه کړئ."
 }

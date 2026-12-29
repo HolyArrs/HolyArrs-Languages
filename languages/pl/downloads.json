@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Dodane do Biblioteki przez ciebie",
 	"downloads.hl.addedAskYou": "Dodane po twojej prośbie",
 	"downloads.hpage.view": "Widok historii",
-	"downloads.hpage.groups": "Od grup, które obserwujesz"
+	"downloads.hpage.groups": "Od grup, które obserwujesz",
+	"downloads.rm.hideNotImported": "To, czego nie ma jeszcze w Bibliotece, nie zostanie stąd zaimportowane, a HolyArrs może pobrać to ponownie.",
+	"downloads.ot.kindIndexerFlag": "flaga indeksera",
+	"downloads.ot.k.indexer_flag": "Flaga indeksera",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "Freeleech 75%",
+	"downloads.ot.flag.halfleech": "Połowa freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "Freeleech 25%",
+	"downloads.ot.flag.double_upload": "Podwójny upload",
+	"downloads.ot.flag.internal": "Wewnętrzne",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Ma napisy",
+	"downloads.ot.flag.golden": "Golden (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Zatwierdzone (PassThePopcorn)"
 }

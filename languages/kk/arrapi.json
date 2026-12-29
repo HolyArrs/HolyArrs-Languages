@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Жабу",
 	"arrapi.seerr.deleteFiles": "Бұл қолданбаларға файлдарды жоюға рұқсат беру",
 	"arrapi.seerr.deleteFilesHint": "Seerr кілттерді ашық мәтінмен сақтайды. Қажет болмаса, өшірулі қалдырыңыз.",
-	"arrapi.keys.signIn": "API кілттерін басқару үшін құпиясөзіңізбен кіріңіз.",
 	"arrapi.keys.makeFail": "Кілт жасау мүмкін болмады",
 	"arrapi.keys.revokeConfirm": "\"{label}\" API кілтін кері қайтарасыз ба? Оны қолданатын барлығы жұмыс істемей қалады.",
 	"arrapi.keys.revoked": "API кілті кері қайтарылды",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "Мақұлдау",
 	"arrapi.aiApprove.deny": "Қабылдамау",
 	"arrapi.aiApprove.approved": "Мақұлданды. AI қолданбасына жалғастыруды айтыңыз.",
-	"arrapi.aiApprove.denied": "Қабылданбады. AI қолданбасы мұны жасай алмайды."
+	"arrapi.aiApprove.denied": "Қабылданбады. AI қолданбасы мұны жасай алмайды.",
+	"arrapi.keys.browserSignIn": "Кілттеріңізді басқару үшін браузер арқылы API кілтінсіз кіріңіз.",
+	"arrapi.keys.signInAgain": "API кілттерін басқару үшін қайта кіріңіз.",
+	"arrapi.keys.revokeName": "{label} кілтін кері қайтару",
+	"arrapi.keys.everyone": "Барлығының кілттері",
+	"arrapi.keys.desc": "Басқа қолданбаларға сіздің атыңыздан әрекет етуге мүмкіндік беріңіз. Кілт ешқашан сізге рұқсат етілгеннен артық істей алмайды.",
+	"arrapi.keys.scope": "Не істей алады",
+	"arrapi.keys.scopeReadWrite": "Қарау және өзгерту",
+	"arrapi.keys.scopeRead": "Тек қарау",
+	"arrapi.keys.scopeAll": "Сізге рұқсат етілгеннің бәрі",
+	"arrapi.keys.of": "{owner} кілті",
+	"arrapi.keys.setPassword": "API кілттерін жасау немесе кері қайтару үшін Менің аккаунтым бөлімінде <a>құпия сөз орнатыңыз</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Сенімді прокси арқылы кіру бұл сіз екеніңізді растай алмайды. API кілттерін жасау немесе кері қайтару үшін иесінен Баптаулар › Адамдар бөлімінде құпия сөз сұраңыз."
 }

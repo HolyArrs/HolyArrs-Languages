@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "vtičniki v tej različici niso nastavljeni",
 	"server.accounts.finish-setup-on-the-home-network": "Najprej dokončaj nastavitev v domačem omrežju.",
 	"server.accounts.api-key-changed": "Ključ API {label} spremenjen",
-	"server.accounts.only-the-owner-and-admins-may-2": "ključ lahko spremenijo samo prijavljeni lastnik in skrbniki",
 	"server.metadata.your-router-or-vpn-is-sending": "Tvoj usmerjevalnik ali VPN pošilja HolyArrs na lažen naslov (198.18.x.x). To običajno povzroča Clash ali Surge. Dodaj {host} na njegov seznam za neposredno povezavo.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Tvoj usmerjevalnik ali VPN pošilja HolyArrs na lažen naslov (198.18.x.x). To običajno povzroča Clash ali Surge. Dodaj {host} na njegov seznam za neposredno povezavo. Če to ne pomaga, nastavi HOLYARRS_ALLOW_FAKEIP=1 in znova zaženi HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "pošlji {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "prilepi samo ključ, ne celotne povezave ali piškotka",
 	"server.sources.needs-your-browser-cookie": "{name} potrebuje piškotek tvojega brskalnika",
 	"server.sources.needs-your-user-id-and-your": "{name} potrebuje tvoj ID uporabnika in tvoj passkey",
-	"server.sources.couldn-t-get-the-list-of": "seznama strani ni bilo mogoče prenesti; preveri, ali HolyArrs lahko doseže internet"
+	"server.sources.couldn-t-get-the-list-of": "seznama strani ni bilo mogoče prenesti; preveri, ali HolyArrs lahko doseže internet",
+	"server.accounts.sign-in-to-change-a-key-line": "za spremembo ključa se prijavite; ključ ne more spreminjati ključev",
+	"server.accounts.sign-in-to-make-an-api": "za ustvarjanje ključa API se prijavite; ključ ga ne more ustvariti",
+	"server.accounts.an-ai-key-needs-the-settings": "ključ AI potrebuje dovoljenje za nastavitve, tako kot povezava aplikacije AI",
+	"server.accounts.you-hold-as-many-api-keys": "imate že največje dovoljeno število ključev API na osebo; najprej enega prekličite",
+	"server.accounts.sign-in-to-revoke-an-api": "za preklic ključa API se prijavite; ključ ga ne more preklicati",
+	"server.accounts.that-label-is-kept-for-the": "to ime je pridržano za povezavo koledarja",
+	"server.accounts.sign-in-to-remove-an-app": "za odstranitev prijave aplikacije se prijavite; ključ je ne more odstraniti",
+	"server.accounts.manage-your-api-keys-on-the": "ključe API upravljajte na glavnem naslovu HolyArrs; na tem smete manj",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "skriti je mogoče samo dokončana ali neuspela opravila; ta še tečejo",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; nobena datoteka se ne premakne ali preimenuje",
+	"server.migrate.its-library-folder-is-not-on-2": "njegove mape Knjižnice {library} ni na tem strežniku in tu ni mape Knjižnice vrste {folderkind}, kamor bi ga dodali; dodajte jo in znova uvozite"
 }

@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Ou te ajoute li nan Bibliyotèk la",
 	"downloads.hl.addedAskYou": "Ajoute apre yon demann ou te fè",
 	"downloads.hpage.view": "Afichaj istorik la",
-	"downloads.hpage.groups": "Soti nan gwoup ou swiv"
+	"downloads.hpage.groups": "Soti nan gwoup ou swiv",
+	"downloads.rm.hideNotImported": "Sa ki poko nan Bibliyotèk ou p ap enpòte apati isit la, epi HolyArrs ka telechaje li ankò.",
+	"downloads.ot.kindIndexerFlag": "drapo endeksè",
+	"downloads.ot.k.indexer_flag": "Drapo endeksè",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Mwatye freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "Upload doub",
+	"downloads.ot.flag.internal": "Entèn",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Gen soutit",
+	"downloads.ot.flag.golden": "Lò (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Apwouve (PassThePopcorn)"
 }

@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "બંધ કરો",
 	"arrapi.seerr.deleteFiles": "આ એપને ફાઇલો કાઢી નાખવા દો",
 	"arrapi.seerr.deleteFilesHint": "Seerr keys સાદા લખાણમાં રાખે છે. જરૂર ન હોય તો બંધ રાખો.",
-	"arrapi.keys.signIn": "API keys સંભાળવા તમારા પાસવર્ડથી સાઇન ઇન કરો.",
 	"arrapi.keys.makeFail": "Key બની નહીં",
 	"arrapi.keys.revokeConfirm": "API key \"{label}\" રદ કરવી છે? તેને વાપરતું બધું કામ કરતું બંધ થશે.",
 	"arrapi.keys.revoked": "API key રદ થઈ",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "મંજૂર કરો",
 	"arrapi.aiApprove.deny": "નકારો",
 	"arrapi.aiApprove.approved": "મંજૂર. AI એપને આગળ વધવા કહો.",
-	"arrapi.aiApprove.denied": "નકાર્યું. AI એપ આ કરી શકતી નથી."
+	"arrapi.aiApprove.denied": "નકાર્યું. AI એપ આ કરી શકતી નથી.",
+	"arrapi.keys.browserSignIn": "તમારી કી મેનેજ કરવા API key વગર બ્રાઉઝરમાંથી સાઇન ઇન કરો.",
+	"arrapi.keys.signInAgain": "API keys મેનેજ કરવા ફરી સાઇન ઇન કરો.",
+	"arrapi.keys.revokeName": "{label} રદ કરો",
+	"arrapi.keys.everyone": "બધાની કી",
+	"arrapi.keys.desc": "બીજી ઍપ્સને તમારા વતી કામ કરવા દો. કી ક્યારેય તમારી પરવાનગીથી વધારે કરતી નથી.",
+	"arrapi.keys.scope": "તે શું કરી શકે",
+	"arrapi.keys.scopeReadWrite": "જોવું અને બદલવું",
+	"arrapi.keys.scopeRead": "માત્ર જોવું",
+	"arrapi.keys.scopeAll": "તમે કરી શકો તે બધું",
+	"arrapi.keys.of": "{owner}ની કી",
+	"arrapi.keys.setPassword": "API keys બનાવવા કે રદ કરવા મારું એકાઉન્ટમાં <a>પાસવર્ડ સેટ કરો</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "વિશ્વાસુ પ્રૉક્સી સાઇન-ઇનથી ખાતરી થઈ શકતી નથી કે તે તમે જ છો. API keys બનાવવા કે રદ કરવા, સેટિંગ્સ › લોકો માં માલિક પાસે પાસવર્ડ માંગો."
 }

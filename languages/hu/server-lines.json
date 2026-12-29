@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "a bővítmények nincsenek beállítva ebben a verzióban",
 	"server.accounts.finish-setup-on-the-home-network": "Előbb fejezd be a beállítást az otthoni hálózaton.",
 	"server.accounts.api-key-changed": "A(z) {label} API-kulcs módosítva",
-	"server.accounts.only-the-owner-and-admins-may-2": "kulcsot csak a bejelentkezett tulajdonos és az adminok módosíthatnak",
 	"server.metadata.your-router-or-vpn-is-sending": "A routered vagy a VPN hamis címre (198.18.x.x) küldi a HolyArrst. Ez általában a Clash vagy a Surge miatt van. Add hozzá a(z) {host} címet a közvetlen listájához.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "A routered vagy a VPN hamis címre (198.18.x.x) küldi a HolyArrst. Ez általában a Clash vagy a Surge miatt van. Add hozzá a(z) {host} címet a közvetlen listájához. Ha ez nem segít, állítsd be a HOLYARRS_ALLOW_FAKEIP=1 értéket, és indítsd újra a HolyArrs-t.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "küldd ezt: {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "csak magát a kulcsot illeszd be, ne teljes hivatkozást vagy sütit",
 	"server.sources.needs-your-browser-cookie": "{name}: kell a böngészősütid",
 	"server.sources.needs-your-user-id-and-your": "{name}: kell a felhasználói azonosítód és a passkey-ed",
-	"server.sources.couldn-t-get-the-list-of": "nem sikerült letölteni az oldalak listáját; ellenőrizd, hogy a HolyArrs eléri-e az internetet"
+	"server.sources.couldn-t-get-the-list-of": "nem sikerült letölteni az oldalak listáját; ellenőrizd, hogy a HolyArrs eléri-e az internetet",
+	"server.accounts.sign-in-to-change-a-key-line": "a kulcs módosításához jelentkezzen be; kulcs nem módosíthat kulcsot",
+	"server.accounts.sign-in-to-make-an-api": "API-kulcs létrehozásához jelentkezzen be; kulcs nem hozhat létre kulcsot",
+	"server.accounts.an-ai-key-needs-the-settings": "az AI-kulcshoz beállítási engedély kell, ahogy egy AI-alkalmazás csatlakoztatásához is",
+	"server.accounts.you-hold-as-many-api-keys": "elérte az egy személy által tartható API-kulcsok számát; előbb vonjon vissza egyet",
+	"server.accounts.sign-in-to-revoke-an-api": "API-kulcs visszavonásához jelentkezzen be; kulcs nem vonhat vissza kulcsot",
+	"server.accounts.that-label-is-kept-for-the": "ez a címke a naptárlinknek van fenntartva",
+	"server.accounts.sign-in-to-remove-an-app": "egy alkalmazás bejelentkezésének eltávolításához jelentkezzen be; kulcs nem távolíthatja el",
+	"server.accounts.manage-your-api-keys-on-the": "az API-kulcsait a HolyArrs fő címén kezelje; ezen a címen kevesebbet tehet",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "csak a befejezett vagy sikertelen feladatok rejthetők el; ezek még futnak",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; egyetlen fájl sem lesz áthelyezve vagy átnevezve",
+	"server.migrate.its-library-folder-is-not-on-2": "a Médiatár-mappája ({library}) nincs ezen a szerveren, és nincs itt {folderkind} Médiatár-mappa, amelyhez hozzáadható lenne; adjon hozzá egyet, és importálja újra"
 }

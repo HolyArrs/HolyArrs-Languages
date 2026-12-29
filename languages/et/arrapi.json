@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Sulge",
 	"arrapi.seerr.deleteFiles": "Luba neil rakendustel faile kustutada",
 	"arrapi.seerr.deleteFilesHint": "Seerr hoiab võtmeid lihttekstina. Jäta välja, kui pole vaja.",
-	"arrapi.keys.signIn": "API võtmete haldamiseks logi sisse oma parooliga.",
 	"arrapi.keys.makeFail": "Võtme loomine ebaõnnestus",
 	"arrapi.keys.revokeConfirm": "Kas tühistada API võti \"{label}\"? Kõik, mis seda kasutab, lakkab töötamast.",
 	"arrapi.keys.revoked": "API võti tühistatud",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "Kinnita",
 	"arrapi.aiApprove.deny": "Keeldu",
 	"arrapi.aiApprove.approved": "Kinnitatud. Ütle tehisaru rakendusele, et see jätkaks.",
-	"arrapi.aiApprove.denied": "Keelatud. Tehisaru rakendus ei saa seda teha."
+	"arrapi.aiApprove.denied": "Keelatud. Tehisaru rakendus ei saa seda teha.",
+	"arrapi.keys.browserSignIn": "Võtmete haldamiseks logi sisse brauseri kaudu ilma API võtmeta.",
+	"arrapi.keys.signInAgain": "API võtmete haldamiseks logi uuesti sisse.",
+	"arrapi.keys.revokeName": "Tühista {label}",
+	"arrapi.keys.everyone": "Kõigi võtmed",
+	"arrapi.keys.desc": "Luba teistel rakendustel sinu nimel tegutseda. Võti ei tee kunagi rohkem, kui sina tohid.",
+	"arrapi.keys.scope": "Mida see tohib",
+	"arrapi.keys.scopeReadWrite": "Vaatamine ja muutmine",
+	"arrapi.keys.scopeRead": "Ainult vaatamine",
+	"arrapi.keys.scopeAll": "Kõik, mida sina tohid",
+	"arrapi.keys.of": "Kasutaja {owner} võti",
+	"arrapi.keys.setPassword": "API võtmete loomiseks või tühistamiseks <a>määra parool</a> jaotises Minu konto.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Usaldatud puhverserveri kaudu sisselogimine ei saa kinnitada, et see oled sina. API võtmete loomiseks või tühistamiseks küsi omanikult parooli jaotises Seaded › Inimesed."
 }

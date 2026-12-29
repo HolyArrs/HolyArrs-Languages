@@ -1393,7 +1393,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "plugin ora disiapaké ing build iki",
 	"server.accounts.finish-setup-on-the-home-network": "Rampungna setèlan wiwitan ing jaringan omah dhisik.",
 	"server.accounts.api-key-changed": "Kunci API {label} wis diowahi",
-	"server.accounts.only-the-owner-and-admins-may-2": "mung pamilik lan admin sing olèh ngowahi kunci, kanthi mlebu dhisik",
 	"server.metadata.your-router-or-vpn-is-sending": "Router utawa VPN sampéyan ngarahaké HolyArrs menyang alamat palsu (198.18.x.x). Biyasané iki saka Clash utawa Surge. Tambahna {host} menyang dhaptar direct-é.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Router utawa VPN sampéyan ngarahaké HolyArrs menyang alamat palsu (198.18.x.x). Biyasané iki saka Clash utawa Surge. Tambahna {host} menyang dhaptar direct-é. Yèn ora mbiyantu, setèlen HOLYARRS_ALLOW_FAKEIP=1 banjur wiwiti manèh HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "kirim {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "tèmpèlna kunciné waé, dudu kabèh link utawa cookie",
 	"server.sources.needs-your-browser-cookie": "{name} butuh cookie browser sampéyan",
 	"server.sources.needs-your-user-id-and-your": "{name} butuh ID panganggo lan passkey sampéyan",
-	"server.sources.couldn-t-get-the-list-of": "ora bisa njupuk dhaptar situs; priksa apa HolyArrs bisa nyambung menyang internet"
+	"server.sources.couldn-t-get-the-list-of": "ora bisa njupuk dhaptar situs; priksa apa HolyArrs bisa nyambung menyang internet",
+	"server.accounts.sign-in-to-change-a-key-line": "mlebu dhisik kanggo ngowahi kunci; kunci ora bisa ngowahi kunci",
+	"server.accounts.sign-in-to-make-an-api": "mlebu dhisik kanggo gawé kunci API; kunci ora bisa gawé kunci",
+	"server.accounts.an-ai-key-needs-the-settings": "kunci AI mbutuhaké idin setèlan, padha kaya nyambungaké aplikasi AI",
+	"server.accounts.you-hold-as-many-api-keys": "cacahé kunci API sampéyan wis tekan wates saben wong; cabut siji dhisik",
+	"server.accounts.sign-in-to-revoke-an-api": "mlebu dhisik kanggo nyabut kunci API; kunci ora bisa nyabut kunci",
+	"server.accounts.that-label-is-kept-for-the": "label kuwi disimpen kanggo tautan kalèndher",
+	"server.accounts.sign-in-to-remove-an-app": "mlebu dhisik kanggo mbusak mlebuné aplikasi; kunci ora bisa mbusak",
+	"server.accounts.manage-your-api-keys-on-the": "kelola kunci API sampéyan ing alamat utama HolyArrs; ing alamat iki sing olèh ditindakaké bisa luwih sithik",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "mung tugas sing wis rampung utawa gagal sing bisa didhelikaké; iki isih mlaku",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; ora ana file sing dipindhah utawa diganti jenengé",
+	"server.migrate.its-library-folder-is-not-on-2": "folder Pustakané {library} ora ana ing server iki, lan ora ana folder Pustaka {folderkind} ing kéné kanggo nambahaké; tambahna siji lan impor manèh"
 }

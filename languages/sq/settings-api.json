@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Çdo thirrje fillon këtu",
 	"settings.api.openapiHint": "I gjithë API në një skedar, për mjetet e kodit",
 	"settings.api.openFile": "Hap skedarin",
-	"settings.api.exampleHint": "Fillimisht vendos HOLYARRS_KEY te çelësi yt në shell."
+	"settings.api.exampleHint": "Fillimisht vendos HOLYARRS_KEY te çelësi yt në shell.",
+	"settings.api.keysMine": "Krijoni dhe revokoni çelësat tuaj te <a>Llogaria ime</a>."
 }

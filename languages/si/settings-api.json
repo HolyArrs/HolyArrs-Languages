@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "සෑම ඇමතුමක්ම මෙතැනින් ආරම්භ වේ",
 	"settings.api.openapiHint": "කේත මෙවලම් සඳහා, සම්පූර්ණ API එක එක් ගොනුවක",
 	"settings.api.openFile": "ගොනුව විවෘත කරන්න",
-	"settings.api.exampleHint": "පළමුව ඔබේ ෂෙල් එකේ HOLYARRS_KEY ඔබේ යතුරට සකසන්න."
+	"settings.api.exampleHint": "පළමුව ඔබේ ෂෙල් එකේ HOLYARRS_KEY ඔබේ යතුරට සකසන්න.",
+	"settings.api.keysMine": "ඔබේම යතුරු <a>මගේ ගිණුම</a> තුළ සාදන්න, අවලංගු කරන්න."
 }

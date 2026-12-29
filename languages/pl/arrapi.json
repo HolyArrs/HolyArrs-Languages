@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Zamknij",
 	"arrapi.seerr.deleteFiles": "Pozwól tym aplikacjom usuwać pliki",
 	"arrapi.seerr.deleteFilesHint": "Seerr przechowuje klucze jawnym tekstem. Zostaw wyłączone, chyba że to konieczne.",
-	"arrapi.keys.signIn": "Zaloguj się hasłem, aby zarządzać kluczami API.",
 	"arrapi.keys.makeFail": "Nie udało się utworzyć klucza",
 	"arrapi.keys.revokeConfirm": "Unieważnić klucz API „{label}”? Wszystko, co go używa, przestanie działać.",
 	"arrapi.keys.revoked": "Klucz API unieważniony",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "Zatwierdź",
 	"arrapi.aiApprove.deny": "Odrzuć",
 	"arrapi.aiApprove.approved": "Zatwierdzono. Powiedz aplikacji AI, by kontynuowała.",
-	"arrapi.aiApprove.denied": "Odrzucono. Aplikacja AI nie może tego zrobić."
+	"arrapi.aiApprove.denied": "Odrzucono. Aplikacja AI nie może tego zrobić.",
+	"arrapi.keys.browserSignIn": "Zaloguj się przez przeglądarkę bez klucza API, aby zarządzać swoimi kluczami.",
+	"arrapi.keys.signInAgain": "Zaloguj się ponownie, aby zarządzać kluczami API.",
+	"arrapi.keys.revokeName": "Unieważnij {label}",
+	"arrapi.keys.everyone": "Klucze wszystkich",
+	"arrapi.keys.desc": "Pozwól innym aplikacjom działać w twoim imieniu. Klucz nigdy nie może więcej niż ty.",
+	"arrapi.keys.scope": "Co może robić",
+	"arrapi.keys.scopeReadWrite": "Podgląd i zmiany",
+	"arrapi.keys.scopeRead": "Tylko podgląd",
+	"arrapi.keys.scopeAll": "Wszystko, co ty możesz",
+	"arrapi.keys.of": "Klucz użytkownika {owner}",
+	"arrapi.keys.setPassword": "<a>Ustaw hasło</a> w Moim koncie, aby tworzyć i unieważniać klucze API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Logowanie przez zaufane proxy nie potwierdza, że to ty. Aby tworzyć lub unieważniać klucze API, poproś właściciela o hasło w Ustawienia › Osoby."
 }

@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Schließen",
 	"arrapi.seerr.deleteFiles": "Diesen Apps das Löschen von Dateien erlauben",
 	"arrapi.seerr.deleteFilesHint": "Seerr speichert Schlüssel im Klartext. Lass es aus, wenn du es nicht brauchst.",
-	"arrapi.keys.signIn": "Melde dich mit deinem Passwort an, um API-Schlüssel zu verwalten.",
 	"arrapi.keys.makeFail": "Schlüssel konnte nicht erstellt werden",
 	"arrapi.keys.revokeConfirm": "Den API-Schlüssel „{label}“ widerrufen? Alles, was ihn nutzt, funktioniert dann nicht mehr.",
 	"arrapi.keys.revoked": "API-Schlüssel widerrufen",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "Freigeben",
 	"arrapi.aiApprove.deny": "Ablehnen",
 	"arrapi.aiApprove.approved": "Freigegeben. Sag der KI-App, dass sie weitermachen kann.",
-	"arrapi.aiApprove.denied": "Abgelehnt. Die KI-App kann das nicht tun."
+	"arrapi.aiApprove.denied": "Abgelehnt. Die KI-App kann das nicht tun.",
+	"arrapi.keys.browserSignIn": "Melde dich im Browser ohne API-Schlüssel an, um deine Schlüssel zu verwalten.",
+	"arrapi.keys.signInAgain": "Melde dich erneut an, um API-Schlüssel zu verwalten.",
+	"arrapi.keys.revokeName": "{label} widerrufen",
+	"arrapi.keys.everyone": "Schlüssel aller Personen",
+	"arrapi.keys.desc": "Lass andere Apps in deinem Namen handeln. Ein Schlüssel darf nie mehr als du.",
+	"arrapi.keys.scope": "Was er darf",
+	"arrapi.keys.scopeReadWrite": "Ansehen und ändern",
+	"arrapi.keys.scopeRead": "Nur ansehen",
+	"arrapi.keys.scopeAll": "Alles, was du darfst",
+	"arrapi.keys.of": "Schlüssel von {owner}",
+	"arrapi.keys.setPassword": "<a>Lege ein Passwort fest</a> unter Mein Konto, um API-Schlüssel zu erstellen oder zu widerrufen.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Eine Anmeldung über einen vertrauenswürdigen Proxy kann nicht bestätigen, dass du es bist. Um API-Schlüssel zu erstellen oder zu widerrufen, bitte den Besitzer unter Einstellungen › Personen um ein Passwort."
 }

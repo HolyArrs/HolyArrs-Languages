@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "साइन-इन पानावर पासवर्ड विसरलात? दाखवा",
 	"settings.signIn.forgotNote": "मालकाला सर्व्हर लॉगमधून एकदाच वापरायचा कोड मिळतो. लोक सिंगल साइन-ऑनने साइन इन करत असतील तर हे बंद करा. reset-owner कमांड तरीही चालते.",
 	"settings.signIn.forgotShown": "पासवर्ड विसरलात? चालू आहे",
-	"settings.signIn.forgotHidden": "पासवर्ड विसरलात? बंद आहे"
+	"settings.signIn.forgotHidden": "पासवर्ड विसरलात? बंद आहे",
+	"settings.signIn.apiKeysNoteMine": "तुमच्या स्वतःच्या माझे खाते मध्ये बनवा आणि रद्द करा"
 }

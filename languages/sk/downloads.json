@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Pridané do Knižnice vami",
 	"downloads.hl.addedAskYou": "Pridané na vašu žiadosť",
 	"downloads.hpage.view": "Zobrazenie histórie",
-	"downloads.hpage.groups": "Od skupín, ktoré sledujete"
+	"downloads.hpage.groups": "Od skupín, ktoré sledujete",
+	"downloads.rm.hideNotImported": "Čo ešte nie je vo vašej Knižnici, sa odtiaľto neimportuje a HolyArrs to môže stiahnuť znova.",
+	"downloads.ot.kindIndexerFlag": "príznak indexera",
+	"downloads.ot.k.indexer_flag": "Príznak indexera",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Polovičný freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "Dvojnásobný upload",
+	"downloads.ot.flag.internal": "Interné",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Má titulky",
+	"downloads.ot.flag.golden": "Zlaté (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Schválené (PassThePopcorn)"
 }

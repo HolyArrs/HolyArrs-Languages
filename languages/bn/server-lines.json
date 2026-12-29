@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "এই বিল্ডে প্লাগইন সেট আপ করা নেই",
 	"server.accounts.finish-setup-on-the-home-network": "আগে হোম নেটওয়ার্কে সেটআপ শেষ করুন।",
 	"server.accounts.api-key-changed": "API কী {label} বদলানো হয়েছে",
-	"server.accounts.only-the-owner-and-admins-may-2": "শুধু ওনার ও অ্যাডমিনরা সাইন ইন করে কী বদলাতে পারেন",
 	"server.metadata.your-router-or-vpn-is-sending": "আপনার রাউটার বা VPN HolyArrs-কে একটি ভুয়া ঠিকানায় (198.18.x.x) পাঠাচ্ছে। এটি সাধারণত Clash বা Surge থেকে হয়। {host} এর সরাসরি (direct) তালিকায় যোগ করুন।",
 	"server.metadata.your-router-or-vpn-is-sending-2": "আপনার রাউটার বা VPN HolyArrs-কে একটি ভুয়া ঠিকানায় (198.18.x.x) পাঠাচ্ছে। এটি সাধারণত Clash বা Surge থেকে হয়। {host} এর সরাসরি (direct) তালিকায় যোগ করুন। তাতে কাজ না হলে HOLYARRS_ALLOW_FAKEIP=1 সেট করে HolyArrs আবার চালু করুন।",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "{\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false} পাঠান",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "শুধু কী-টি পেস্ট করুন, পুরো লিংক বা কুকি নয়",
 	"server.sources.needs-your-browser-cookie": "{name}-এর জন্য আপনার ব্রাউজার কুকি লাগে",
 	"server.sources.needs-your-user-id-and-your": "{name}-এর জন্য আপনার ব্যবহারকারী id ও passkey লাগে",
-	"server.sources.couldn-t-get-the-list-of": "সাইটের তালিকা আনা যায়নি; দেখুন HolyArrs ইন্টারনেটে পৌঁছাতে পারে কি না"
+	"server.sources.couldn-t-get-the-list-of": "সাইটের তালিকা আনা যায়নি; দেখুন HolyArrs ইন্টারনেটে পৌঁছাতে পারে কি না",
+	"server.accounts.sign-in-to-change-a-key-line": "কী বদলাতে সাইন ইন করুন; কোনো কী দিয়ে কী বদলানো যায় না",
+	"server.accounts.sign-in-to-make-an-api": "API কী বানাতে সাইন ইন করুন; কোনো কী দিয়ে কী বানানো যায় না",
+	"server.accounts.an-ai-key-needs-the-settings": "AI কী-এর জন্য সেটিংসের অনুমতি লাগে, যেমন AI অ্যাপ যুক্ত করতে লাগে",
+	"server.accounts.you-hold-as-many-api-keys": "একজন যতগুলো API কী রাখতে পারে আপনার ততগুলোই আছে; আগে একটি বাতিল করুন",
+	"server.accounts.sign-in-to-revoke-an-api": "API কী বাতিল করতে সাইন ইন করুন; কোনো কী দিয়ে কী বাতিল করা যায় না",
+	"server.accounts.that-label-is-kept-for-the": "ওই লেবেলটি ক্যালেন্ডার লিংকের জন্য রাখা আছে",
+	"server.accounts.sign-in-to-remove-an-app": "অ্যাপের সাইন ইন সরাতে সাইন ইন করুন; কোনো কী দিয়ে তা সরানো যায় না",
+	"server.accounts.manage-your-api-keys-on-the": "আপনার API কী HolyArrs-এর মূল ঠিকানায় পরিচালনা করুন; এই ঠিকানায় আপনার অনুমতি কম",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "শুধু শেষ হওয়া বা ব্যর্থ কাজ লুকানো যায়; এগুলো এখনও চলছে",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; কোনো ফাইল সরানো বা নাম বদলানো হয় না",
+	"server.migrate.its-library-folder-is-not-on-2": "এর লাইব্রেরি ফোল্ডার {library} এই সার্ভারে নেই, আর এটিকে যোগ করার মতো কোনো {folderkind} লাইব্রেরি ফোল্ডারও এখানে নেই; একটি যোগ করে আবার ইমপোর্ট করুন"
 }

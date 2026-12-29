@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "ಸೈನ್ ಇನ್ ಪುಟದಲ್ಲಿ ಪಾಸ್‌ವರ್ಡ್ ಮರೆತಿರಾ? ತೋರಿಸಿ",
 	"settings.signIn.forgotNote": "ಮಾಲೀಕರಿಗೆ ಸರ್ವರ್ ಲಾಗ್‌ನಿಂದ ಒಂದು ಬಾರಿಯ ಕೋಡ್ ಸಿಗುತ್ತದೆ. ಜನರು ಸಿಂಗಲ್ ಸೈನ್-ಆನ್ ಮೂಲಕ ಸೈನ್ ಇನ್ ಮಾಡಿದರೆ ಇದನ್ನು ಆಫ್ ಮಾಡಿ. reset-owner ಆಜ್ಞೆ ಇನ್ನೂ ಕೆಲಸ ಮಾಡುತ್ತದೆ.",
 	"settings.signIn.forgotShown": "ಪಾಸ್‌ವರ್ಡ್ ಮರೆತಿರಾ? ಆನ್ ಆಗಿದೆ",
-	"settings.signIn.forgotHidden": "ಪಾಸ್‌ವರ್ಡ್ ಮರೆತಿರಾ? ಆಫ್ ಆಗಿದೆ"
+	"settings.signIn.forgotHidden": "ಪಾಸ್‌ವರ್ಡ್ ಮರೆತಿರಾ? ಆಫ್ ಆಗಿದೆ",
+	"settings.signIn.apiKeysNoteMine": "ನಿಮ್ಮದನ್ನು ನನ್ನ ಖಾತೆಯಲ್ಲಿ ಮಾಡಿ ಮತ್ತು ಹಿಂಪಡೆಯಿರಿ"
 }

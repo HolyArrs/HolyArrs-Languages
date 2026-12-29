@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "모든 호출은 여기서 시작합니다",
 	"settings.api.openapiHint": "코드 도구용으로 전체 API를 하나의 파일에",
 	"settings.api.openFile": "파일 열기",
-	"settings.api.exampleHint": "먼저 셸에서 HOLYARRS_KEY를 내 키로 설정하세요."
+	"settings.api.exampleHint": "먼저 셸에서 HOLYARRS_KEY를 내 키로 설정하세요.",
+	"settings.api.keysMine": "내 키는 <a>내 계정</a>에서 만들고 폐기하세요."
 }

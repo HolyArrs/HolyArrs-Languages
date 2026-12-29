@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr ୱାଚଲିଷ୍ଟ",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr ୱାଚଲିଷ୍ଟ ଅନୁରୋଧ client id ଆପ କୀ watchlist",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "ମୋ WeTrakr ୱାଚଲିଷ୍ଟ",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr ୱାଚଲିଷ୍ଟ ଅନୁରୋଧ ସାଇନ-ଇନ ମୋ ଆକାଉଣ୍ଟ watchlist"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr ୱାଚଲିଷ୍ଟ ଅନୁରୋଧ ସାଇନ-ଇନ ମୋ ଆକାଉଣ୍ଟ watchlist",
+	"settings.index.account.keys-me.my-api-keys.label": "ମୋର API କୀ",
+	"settings.index.account.keys-me.my-api-keys.words": "api କୀ ଟୋକେନ ତିଆରି ପ୍ରତ୍ୟାହାର ରିସେଟ ମୋ ଆକାଉଣ୍ଟ"
 }

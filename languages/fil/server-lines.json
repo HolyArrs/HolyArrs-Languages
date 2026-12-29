@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "hindi naka-set up ang mga plugin sa build na ito",
 	"server.accounts.finish-setup-on-the-home-network": "Tapusin muna ang setup sa home network.",
 	"server.accounts.api-key-changed": "Nabago ang API key na {label}",
-	"server.accounts.only-the-owner-and-admins-may-2": "ang owner at mga admin lang na naka-sign in ang puwedeng magbago ng key",
 	"server.metadata.your-router-or-vpn-is-sending": "Ipinapadala ng router o VPN mo ang HolyArrs sa isang pekeng address (198.18.x.x). Kadalasan galing ito sa Clash o Surge. Idagdag ang {host} sa direct list nito.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Ipinapadala ng router o VPN mo ang HolyArrs sa isang pekeng address (198.18.x.x). Kadalasan galing ito sa Clash o Surge. Idagdag ang {host} sa direct list nito. Kung hindi ito umubra, itakda ang HOLYARRS_ALLOW_FAKEIP=1 at i-restart ang HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "ipadala ang {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "ang key lang mismo ang i-paste, hindi buong link o cookie",
 	"server.sources.needs-your-browser-cookie": "Kailangan ng {name} ang cookie ng browser mo",
 	"server.sources.needs-your-user-id-and-your": "Kailangan ng {name} ang user id at passkey mo",
-	"server.sources.couldn-t-get-the-list-of": "hindi nakuha ang listahan ng mga site; tingnan kung naaabot ng HolyArrs ang internet"
+	"server.sources.couldn-t-get-the-list-of": "hindi nakuha ang listahan ng mga site; tingnan kung naaabot ng HolyArrs ang internet",
+	"server.accounts.sign-in-to-change-a-key-line": "mag-sign in para baguhin ang key; hindi ito magagawa ng isang key",
+	"server.accounts.sign-in-to-make-an-api": "mag-sign in para gumawa ng API key; hindi ito magagawa ng isang key",
+	"server.accounts.an-ai-key-needs-the-settings": "kailangan ng AI key ang pahintulot sa mga setting, gaya ng pagkonekta ng AI app",
+	"server.accounts.you-hold-as-many-api-keys": "hawak mo na ang pinakamaraming API key na puwede sa isang tao; mag-revoke muna ng isa",
+	"server.accounts.sign-in-to-revoke-an-api": "mag-sign in para mag-revoke ng API key; hindi ito magagawa ng isang key",
+	"server.accounts.that-label-is-kept-for-the": "nakalaan ang label na iyan para sa link ng kalendaryo",
+	"server.accounts.sign-in-to-remove-an-app": "mag-sign in para mag-alis ng app sign-in; hindi ito magagawa ng isang key",
+	"server.accounts.manage-your-api-keys-on-the": "pamahalaan ang mga API key mo sa pangunahing address ng HolyArrs; mas kaunti ang puwede mong gawin dito",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "mga natapos o pumalyang job lang ang maitatago; tumatakbo pa ang mga ito",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; walang file na inililipat o pinapalitan ng pangalan",
+	"server.migrate.its-library-folder-is-not-on-2": "wala sa server na ito ang Library folder na {library}, at walang Library folder para sa {folderkind} dito na mapagdadagdagan nito; magdagdag ng isa at mag-import muli"
 }

@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Kila ombi huanzia hapa",
 	"settings.api.openapiHint": "API yote katika faili moja, kwa zana za msimbo",
 	"settings.api.openFile": "Fungua faili",
-	"settings.api.exampleHint": "Kwanza weka HOLYARRS_KEY kwenye ufunguo wako ndani ya shell yako."
+	"settings.api.exampleHint": "Kwanza weka HOLYARRS_KEY kwenye ufunguo wako ndani ya shell yako.",
+	"settings.api.keysMine": "Tengeneza na ubatilishe funguo zako mwenyewe katika <a>Akaunti yangu</a>."
 }

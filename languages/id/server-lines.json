@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "plugin belum disiapkan di build ini",
 	"server.accounts.finish-setup-on-the-home-network": "Selesaikan penyiapan di jaringan rumah dulu.",
 	"server.accounts.api-key-changed": "Kunci API {label} diubah",
-	"server.accounts.only-the-owner-and-admins-may-2": "hanya pemilik dan admin yang sudah masuk yang boleh mengubah kunci",
 	"server.metadata.your-router-or-vpn-is-sending": "Router atau VPN kamu mengirim HolyArrs ke alamat palsu (198.18.x.x). Biasanya ini dari Clash atau Surge. Tambahkan {host} ke daftar direct-nya.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Router atau VPN kamu mengirim HolyArrs ke alamat palsu (198.18.x.x). Biasanya ini dari Clash atau Surge. Tambahkan {host} ke daftar direct-nya. Jika itu tidak membantu, atur HOLYARRS_ALLOW_FAKEIP=1 lalu mulai ulang HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "kirim {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "tempel kuncinya saja, bukan seluruh tautan atau cookie",
 	"server.sources.needs-your-browser-cookie": "{name} butuh cookie browsermu",
 	"server.sources.needs-your-user-id-and-your": "{name} butuh ID penggunamu dan passkey-mu",
-	"server.sources.couldn-t-get-the-list-of": "tidak bisa mengambil daftar situs; pastikan HolyArrs bisa menjangkau internet"
+	"server.sources.couldn-t-get-the-list-of": "tidak bisa mengambil daftar situs; pastikan HolyArrs bisa menjangkau internet",
+	"server.accounts.sign-in-to-change-a-key-line": "masuk untuk mengubah kunci; kunci tidak bisa mengubah kunci",
+	"server.accounts.sign-in-to-make-an-api": "masuk untuk membuat kunci API; kunci tidak bisa membuatnya",
+	"server.accounts.an-ai-key-needs-the-settings": "kunci AI memerlukan izin pengaturan, sama seperti menghubungkan aplikasi AI",
+	"server.accounts.you-hold-as-many-api-keys": "kunci API-mu sudah sebanyak batas per orang; cabut satu dulu",
+	"server.accounts.sign-in-to-revoke-an-api": "masuk untuk mencabut kunci API; kunci tidak bisa mencabutnya",
+	"server.accounts.that-label-is-kept-for-the": "label itu disimpan untuk tautan kalender",
+	"server.accounts.sign-in-to-remove-an-app": "masuk untuk menghapus akses masuk aplikasi; kunci tidak bisa menghapusnya",
+	"server.accounts.manage-your-api-keys-on-the": "kelola kunci API-mu di alamat utama HolyArrs; di alamat ini yang boleh kamu lakukan lebih sedikit",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "hanya tugas yang selesai atau gagal yang bisa disembunyikan; yang ini masih berjalan",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; tidak ada file yang dipindah atau diganti namanya",
+	"server.migrate.its-library-folder-is-not-on-2": "folder pustakanya {library} tidak ada di server ini, dan tidak ada folder pustaka {folderkind} di sini untuk menampungnya; tambahkan satu lalu impor lagi"
 }

@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Iga päring algab siit",
 	"settings.api.openapiHint": "Kogu API ühes failis, koodi tööriistade jaoks",
 	"settings.api.openFile": "Ava fail",
-	"settings.api.exampleHint": "Määra esmalt oma kestas HOLYARRS_KEY oma võtmeks."
+	"settings.api.exampleHint": "Määra esmalt oma kestas HOLYARRS_KEY oma võtmeks.",
+	"settings.api.keysMine": "Loo ja tühista oma võtmeid jaotises <a>Minu konto</a>."
 }

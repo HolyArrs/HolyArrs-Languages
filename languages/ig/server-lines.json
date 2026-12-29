@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "a hazighị plọgịn n'ụdị a nke HolyArrs",
 	"server.accounts.finish-setup-on-the-home-network": "Buru ụzọ mechaa nhazi mbụ na netwọk ụlọ.",
 	"server.accounts.api-key-changed": "A gbanwere igodo API {label}",
-	"server.accounts.only-the-owner-and-admins-may-2": "naanị onye nwe ya na ndị nchịkwa nwere ike ịgbanwe igodo, mgbe ha banyere",
 	"server.metadata.your-router-or-vpn-is-sending": "Rawụta ma ọ bụ VPN gị na-eduga HolyArrs n'adreesị adịgboroja (198.18.x.x). Nke a na-esikarị na Clash ma ọ bụ Surge. Tinye {host} na ndepụta njikọ ozugbo ya.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Rawụta ma ọ bụ VPN gị na-eduga HolyArrs n'adreesị adịgboroja (198.18.x.x). Nke a na-esikarị na Clash ma ọ bụ Surge. Tinye {host} na ndepụta njikọ ozugbo ya. Ọ bụrụ na nke ahụ enyereghị aka, tọọ HOLYARRS_ALLOW_FAKEIP=1 ma malitegharịa HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "ziga {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "mado naanị igodo ahụ, ọ bụghị njikọ ma ọ bụ cookie dum",
 	"server.sources.needs-your-browser-cookie": "{name} chọrọ cookie brauza gị",
 	"server.sources.needs-your-user-id-and-your": "{name} chọrọ ID onye ọrụ gị na passkey gị",
-	"server.sources.couldn-t-get-the-list-of": "e nweghị ike inweta ndepụta saịtị; nyochaa ma HolyArrs ọ nwere ike iru ịntanetị"
+	"server.sources.couldn-t-get-the-list-of": "e nweghị ike inweta ndepụta saịtị; nyochaa ma HolyArrs ọ nwere ike iru ịntanetị",
+	"server.accounts.sign-in-to-change-a-key-line": "banye ka ị gbanwee igodo; igodo enweghị ike ịgbanwe igodo",
+	"server.accounts.sign-in-to-make-an-api": "banye ka ị mepụta igodo API; igodo enweghị ike imepụta ya",
+	"server.accounts.an-ai-key-needs-the-settings": "igodo AI chọrọ ikike Ntọala, dị ka ijikọ ngwa AI si chọọ",
+	"server.accounts.you-hold-as-many-api-keys": "ị nwere igodo API ruru ole otu onye nwere ike inwe; buru ụzọ kagbuo otu",
+	"server.accounts.sign-in-to-revoke-an-api": "banye ka ị kagbuo igodo API; igodo enweghị ike ịkagbu ya",
+	"server.accounts.that-label-is-kept-for-the": "edebere aha ahụ maka njikọ kalenda",
+	"server.accounts.sign-in-to-remove-an-app": "banye ka ị wepụ mbanye ngwa; igodo enweghị ike iwepụ ya",
+	"server.accounts.manage-your-api-keys-on-the": "jikwaa igodo API gị n'adreesị bụ isi nke HolyArrs; ihe ị nwere ike ime na nke a dị ntakịrị",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "naanị ọrụ ndị gwụchara ma ọ bụ dara ada ka a ga-ezonwu; ndị a ka na-aga",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; ọ dịghị faịlụ a na-ebugharị ma ọ bụ gbanwee aha ya",
+	"server.migrate.its-library-folder-is-not-on-2": "folda Ọba ya {library} anọghị na sava a, ọ dịghịkwa folda Ọba {folderkind} dị ebe a a ga-etinye ya; tinye otu ma webata ọzọ"
 }

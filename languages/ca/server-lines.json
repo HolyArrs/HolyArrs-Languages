@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "els connectors no estan configurats en aquesta versió",
 	"server.accounts.finish-setup-on-the-home-network": "Acaba primer la configuració a la xarxa de casa.",
 	"server.accounts.api-key-changed": "Clau d'API {label} canviada",
-	"server.accounts.only-the-owner-and-admins-may-2": "només el propietari i els administradors poden canviar una clau, amb la sessió iniciada",
 	"server.metadata.your-router-or-vpn-is-sending": "El teu router o VPN està enviant HolyArrs a una adreça falsa (198.18.x.x). Normalment ve de Clash o Surge. Afegeix {host} a la seva llista directa.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "El teu router o VPN està enviant HolyArrs a una adreça falsa (198.18.x.x). Normalment ve de Clash o Surge. Afegeix {host} a la seva llista directa. Si això no ajuda, defineix HOLYARRS_ALLOW_FAKEIP=1 i reinicia HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "envia {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "enganxa només la clau, no un enllaç sencer ni una galeta",
 	"server.sources.needs-your-browser-cookie": "{name} necessita la galeta del teu navegador",
 	"server.sources.needs-your-user-id-and-your": "{name} necessita el teu identificador d'usuari i el teu passkey",
-	"server.sources.couldn-t-get-the-list-of": "no s'ha pogut obtenir la llista de llocs; comprova que HolyArrs pot accedir a internet"
+	"server.sources.couldn-t-get-the-list-of": "no s'ha pogut obtenir la llista de llocs; comprova que HolyArrs pot accedir a internet",
+	"server.accounts.sign-in-to-change-a-key-line": "inicia la sessió per canviar una clau; una clau no en pot canviar cap",
+	"server.accounts.sign-in-to-make-an-api": "inicia la sessió per crear una clau d'API; una clau no en pot crear cap",
+	"server.accounts.an-ai-key-needs-the-settings": "una clau d'AI necessita el permís de configuració, igual que connectar una aplicació d'AI",
+	"server.accounts.you-hold-as-many-api-keys": "tens el màxim de claus d'API per persona; primer revoca'n una",
+	"server.accounts.sign-in-to-revoke-an-api": "inicia la sessió per revocar una clau d'API; una clau no en pot revocar cap",
+	"server.accounts.that-label-is-kept-for-the": "aquesta etiqueta està reservada per a l'enllaç del calendari",
+	"server.accounts.sign-in-to-remove-an-app": "inicia la sessió per treure l'inici de sessió d'una aplicació; una clau no el pot treure",
+	"server.accounts.manage-your-api-keys-on-the": "gestiona les claus d'API a l'adreça principal de HolyArrs; en aquesta pots fer menys coses",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "només es poden amagar les tasques acabades o fallides; aquestes encara s'executen",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; no es mou ni es reanomena cap fitxer",
+	"server.migrate.its-library-folder-is-not-on-2": "la seva carpeta de Biblioteca {library} no és en aquest servidor, i aquí no hi ha cap carpeta de Biblioteca de {folderkind} on afegir-lo; afegeix-ne una i torna a importar"
 }

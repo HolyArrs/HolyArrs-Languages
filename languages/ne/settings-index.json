@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr वाचलिस्टहरू",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr वाचलिस्ट अनुरोध क्लाइन्ट id एप की",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "मेरो WeTrakr वाचलिस्ट",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr वाचलिस्ट अनुरोध साइन इन मेरो खाता"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr वाचलिस्ट अनुरोध साइन इन मेरो खाता",
+	"settings.index.account.keys-me.my-api-keys.label": "मेरा API कुञ्जीहरू",
+	"settings.index.account.keys-me.my-api-keys.words": "api कुञ्जी टोकन बनाउने रद्द रिसेट मेरो खाता"
 }

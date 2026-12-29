@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "내가 라이브러리에 추가함",
 	"downloads.hl.addedAskYou": "내 요청으로 추가됨",
 	"downloads.hpage.view": "기록 보기",
-	"downloads.hpage.groups": "팔로우 중인 그룹"
+	"downloads.hpage.groups": "팔로우 중인 그룹",
+	"downloads.rm.hideNotImported": "아직 라이브러리에 없는 항목은 여기에서 가져오지 않으며, HolyArrs가 다시 다운로드할 수 있습니다.",
+	"downloads.ot.kindIndexerFlag": "인덱서 플래그",
+	"downloads.ot.k.indexer_flag": "인덱서 플래그",
+	"downloads.ot.flag.freeleech": "프리리치",
+	"downloads.ot.flag.freeleech_75": "75% 프리리치",
+	"downloads.ot.flag.halfleech": "하프 프리리치 (50%)",
+	"downloads.ot.flag.freeleech_25": "25% 프리리치",
+	"downloads.ot.flag.double_upload": "업로드 2배",
+	"downloads.ot.flag.internal": "내부 릴리스",
+	"downloads.ot.flag.scene": "씬",
+	"downloads.ot.flag.nuked": "Nuke 처리됨",
+	"downloads.ot.flag.subtitles": "자막 있음",
+	"downloads.ot.flag.golden": "골든 (PassThePopcorn)",
+	"downloads.ot.flag.approved": "승인됨 (PassThePopcorn)"
 }

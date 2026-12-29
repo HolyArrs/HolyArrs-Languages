@@ -406,7 +406,6 @@
 	"mediafiles.poster.notKept": "Pas tenu à jour",
 	"mediafiles.poster.open": "Ouvrir",
 	"mediafiles.toolbar.label": "Affichage de la bibliothèque",
-	"mediafiles.toolbar.shelf": "Afficher Films, Séries ou Musique. Actuellement : {now}",
 	"mediafiles.toolbar.rows": "Lignes",
 	"mediafiles.toolbar.banners": "Bannières",
 	"mediafiles.toolbar.posters": "Affiches",

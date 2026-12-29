@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "Kullanıcılar ve Erişim › İstekler",
 	"settings.requestApps.howTitle": "Nasıl bağlanır",
 	"settings.requestApps.how": "İstek uygulamasında HolyArrs'ı bu sunucunun adresi ve bir API anahtarıyla Sonarr veya Radarr sunucusu olarak ekleyin. İstekleri sonra diğerleri gibi HolyArrs'a düşer.",
-	"settings.requestApps.keyLink": "API Anahtarları'ndan bir API anahtarı alın ›",
+	"settings.requestApps.keyLink": "Ayarlar › API'den bir Sonarr veya Radarr anahtarı al",
 	"settings.downloadApps.intro": "İndirme ve indeksleyici uygulamaları bir kez, İndirmeler'de kurulur.",
 	"settings.downloadApps.downloaders": "İndiriciler",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd ve diğer indirme uygulamaları",

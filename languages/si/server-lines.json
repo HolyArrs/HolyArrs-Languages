@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "මෙම නිමැවුමේ ප්ලගින සකසා නැත",
 	"server.accounts.finish-setup-on-the-home-network": "පළමුව නිවසේ ජාලයේදී පිහිටුවීම අවසන් කරන්න.",
 	"server.accounts.api-key-changed": "API යතුර {label} වෙනස් කළා",
-	"server.accounts.only-the-owner-and-admins-may-2": "යතුරක් වෙනස් කළ හැක්කේ පිවිසි හිමිකරුට සහ පරිපාලකයන්ට පමණි",
 	"server.metadata.your-router-or-vpn-is-sending": "ඔබේ router හෝ VPN එක HolyArrs ව ව්‍යාජ ලිපිනයකට (198.18.x.x) යවයි. මෙය සාමාන්‍යයෙන් Clash හෝ Surge වෙතින් එයි. එහි direct ලැයිස්තුවට {host} එක් කරන්න.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "ඔබේ router හෝ VPN එක HolyArrs ව ව්‍යාජ ලිපිනයකට (198.18.x.x) යවයි. මෙය සාමාන්‍යයෙන් Clash හෝ Surge වෙතින් එයි. එහි direct ලැයිස්තුවට {host} එක් කරන්න. එයින් උදව් නොවේ නම්, HOLYARRS_ALLOW_FAKEIP=1 සකසා HolyArrs යළි ආරම්භ කරන්න.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "යවන්න {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "යතුර පමණක් අලවන්න, සම්පූර්ණ සබැඳියක් හෝ කුකියක් නොවේ",
 	"server.sources.needs-your-browser-cookie": "{name} වෙත ඔබේ බ්‍රවුසර කුකිය අවශ්‍යයි",
 	"server.sources.needs-your-user-id-and-your": "{name} වෙත ඔබේ පරිශීලක ID සහ passkey අවශ්‍යයි",
-	"server.sources.couldn-t-get-the-list-of": "අඩවි ලැයිස්තුව ලබා ගත නොහැකි විය; HolyArrs ට අන්තර්ජාලයට පිවිසිය හැකිදැයි පරීක්ෂා කරන්න"
+	"server.sources.couldn-t-get-the-list-of": "අඩවි ලැයිස්තුව ලබා ගත නොහැකි විය; HolyArrs ට අන්තර්ජාලයට පිවිසිය හැකිදැයි පරීක්ෂා කරන්න",
+	"server.accounts.sign-in-to-change-a-key-line": "යතුරක් වෙනස් කිරීමට පුරන්න; යතුරකට යතුරක් වෙනස් කළ නොහැක",
+	"server.accounts.sign-in-to-make-an-api": "API යතුරක් සෑදීමට පුරන්න; යතුරකට එකක් සෑදිය නොහැක",
+	"server.accounts.an-ai-key-needs-the-settings": "AI යෙදුමක් සම්බන්ධ කිරීමට මෙන්ම, AI යතුරකටද සැකසුම් අවසරය අවශ්‍යයි",
+	"server.accounts.you-hold-as-many-api-keys": "පුද්ගලයෙකුට තබාගත හැකි උපරිම API යතුරු ගණන ඔබ සතුව ඇත; පළමුව එකක් අවලංගු කරන්න",
+	"server.accounts.sign-in-to-revoke-an-api": "API යතුරක් අවලංගු කිරීමට පුරන්න; යතුරකට එකක් අවලංගු කළ නොහැක",
+	"server.accounts.that-label-is-kept-for-the": "එම නම දින දර්ශන සබැඳිය සඳහා වෙන් කර ඇත",
+	"server.accounts.sign-in-to-remove-an-app": "යෙදුම් පුරනයක් ඉවත් කිරීමට පුරන්න; යතුරකට එකක් ඉවත් කළ නොහැක",
+	"server.accounts.manage-your-api-keys-on-the": "ඔබේ API යතුරු ප්‍රධාන HolyArrs ලිපිනයෙන් කළමනාකරණය කරන්න; මෙම ලිපිනයෙන් ඔබට කළ හැක්කේ අඩු දේවල්ය",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "සැඟවිය හැක්කේ අවසන් වූ හෝ අසාර්ථක වූ කාර්යයන් පමණි; මේවා තවම ක්‍රියාත්මකයි",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; කිසිදු ගොනුවක් ගෙන යාමක් හෝ නම් වෙනස් කිරීමක් නොකෙරේ",
+	"server.migrate.its-library-folder-is-not-on-2": "එහි පුස්තකාල ෆෝල්ඩරය {library} මෙම සේවාදායකයේ නැත, සහ එය එක් කිරීමට මෙහි {folderkind} පුස්තකාල ෆෝල්ඩරයක් නැත; එකක් එක් කර නැවත ආයාත කරන්න"
 }

@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr көру тізімдері",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr көру тізімі сұраныстар client id қолданба кілті",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Менің WeTrakr көру тізімім",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr көру тізімі сұраныстар кіру менің тіркелгім"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr көру тізімі сұраныстар кіру менің тіркелгім",
+	"settings.index.account.keys-me.my-api-keys.label": "Менің API кілттерім",
+	"settings.index.account.keys-me.my-api-keys.words": "api key token кілт токен жасау кері қайтару ысыру менің аккаунтым"
 }

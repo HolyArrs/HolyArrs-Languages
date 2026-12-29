@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Каждый вызов начинается отсюда",
 	"settings.api.openapiHint": "Весь API в одном файле, для инструментов кода",
 	"settings.api.openFile": "Открыть файл",
-	"settings.api.exampleHint": "Сначала задайте в своей оболочке HOLYARRS_KEY равным вашему ключу."
+	"settings.api.exampleHint": "Сначала задайте в своей оболочке HOLYARRS_KEY равным вашему ключу.",
+	"settings.api.keysMine": "Создавайте и отзывайте свои ключи в разделе <a>Моя учётная запись</a>."
 }

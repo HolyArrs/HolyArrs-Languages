@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "වසන්න",
 	"arrapi.seerr.deleteFiles": "මෙම යෙදුම්වලට ගොනු මකා දැමීමට ඉඩ දෙන්න",
 	"arrapi.seerr.deleteFilesHint": "Seerr යතුරු සරල පෙළින් ගබඩා කරයි. අවශ්‍ය නොවේ නම් අක්‍රියව තබන්න.",
-	"arrapi.keys.signIn": "API යතුරු කළමනාකරණයට ඔබේ මුරපදයෙන් පුරනය වන්න.",
 	"arrapi.keys.makeFail": "යතුර සෑදිය නොහැකි විය",
 	"arrapi.keys.revokeConfirm": "\"{label}\" API යතුර අවලංගු කරන්නද? එය භාවිත කරන ඕනෑම දෙයක් ක්‍රියා කිරීම නවතී.",
 	"arrapi.keys.revoked": "API යතුර අවලංගු කළා",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "අනුමත කරන්න",
 	"arrapi.aiApprove.deny": "ප්‍රතික්ෂේප කරන්න",
 	"arrapi.aiApprove.approved": "අනුමතයි. ඉදිරියට යාමට AI යෙදුමට කියන්න.",
-	"arrapi.aiApprove.denied": "ප්‍රතික්ෂේපයි. AI යෙදුමට මෙය කළ නොහැක."
+	"arrapi.aiApprove.denied": "ප්‍රතික්ෂේපයි. AI යෙදුමට මෙය කළ නොහැක.",
+	"arrapi.keys.browserSignIn": "ඔබේ යතුරු කළමනාකරණයට API යතුරක් නොමැතිව බ්‍රව්සරයෙන් පුරන්න.",
+	"arrapi.keys.signInAgain": "API යතුරු කළමනාකරණයට නැවත පුරන්න.",
+	"arrapi.keys.revokeName": "{label} අවලංගු කරන්න",
+	"arrapi.keys.everyone": "සැමගේ යතුරු",
+	"arrapi.keys.desc": "වෙනත් යෙදුම්වලට ඔබ ලෙස ක්‍රියා කිරීමට ඉඩ දෙන්න. යතුරක් කිසිවිටෙක ඔබට කළ හැකි දේට වඩා නොකරයි.",
+	"arrapi.keys.scope": "එයට කළ හැකි දේ",
+	"arrapi.keys.scopeReadWrite": "බැලීම සහ වෙනස් කිරීම",
+	"arrapi.keys.scopeRead": "බැලීම පමණි",
+	"arrapi.keys.scopeAll": "ඔබට කළ හැකි සියල්ල",
+	"arrapi.keys.of": "{owner}ගේ යතුර",
+	"arrapi.keys.setPassword": "API යතුරු සෑදීමට හෝ අවලංගු කිරීමට මගේ ගිණුම තුළ <a>මුරපදයක් සකසන්න</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "විශ්වාසවන්ත ප්‍රොක්සි පුරනයකට එය ඔබ බව තහවුරු කළ නොහැක. API යතුරු සෑදීමට හෝ අවලංගු කිරීමට, සැකසුම් › පුද්ගලයින් හි හිමිකරුගෙන් මුරපදයක් ඉල්ලන්න."
 }

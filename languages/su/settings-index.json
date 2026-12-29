@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Daptar lalajo WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr daptar lalajo paménta client id konci aplikasi watchlist requests app key",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Daptar lalajo WeTrakr anjeun",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr daptar lalajo paménta asup akun watchlist requests sign in my account"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr daptar lalajo paménta asup akun watchlist requests sign in my account",
+	"settings.index.account.keys-me.my-api-keys.label": "Konci API kuring",
+	"settings.index.account.keys-me.my-api-keys.words": "api konci token jieun cabut reset akun kuring"
 }

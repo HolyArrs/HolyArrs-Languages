@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "ዝጋ",
 	"arrapi.seerr.deleteFiles": "እነዚህ መተግበሪያዎች ፋይሎችን እንዲሰርዙ ፍቀድ",
 	"arrapi.seerr.deleteFilesHint": "Seerr ቁልፎችን በግልጽ ጽሑፍ ያስቀምጣል። ካላስፈለገ ጠፍቶ ይቆይ።",
-	"arrapi.keys.signIn": "API ቁልፎችን ለማስተዳደር በይለፍ ቃልዎ ይግቡ።",
 	"arrapi.keys.makeFail": "ቁልፍ መፍጠር አልተቻለም",
 	"arrapi.keys.revokeConfirm": "የAPI ቁልፉን \"{label}\" ይሰርዙ? የሚጠቀመው ሁሉ መሥራት ያቆማል።",
 	"arrapi.keys.revoked": "የAPI ቁልፉ ተሰርዟል",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "አጽድቅ",
 	"arrapi.aiApprove.deny": "ከልክል",
 	"arrapi.aiApprove.approved": "ጸድቋል። AI መተግበሪያው እንዲቀጥል ይንገሩት።",
-	"arrapi.aiApprove.denied": "ተከልክሏል። AI መተግበሪያው ይህን ማድረግ አይችልም።"
+	"arrapi.aiApprove.denied": "ተከልክሏል። AI መተግበሪያው ይህን ማድረግ አይችልም።",
+	"arrapi.keys.browserSignIn": "ቁልፎችዎን ለማስተዳደር ያለ API ቁልፍ በአሳሹ በኩል ይግቡ።",
+	"arrapi.keys.signInAgain": "API ቁልፎችን ለማስተዳደር እንደገና ይግቡ።",
+	"arrapi.keys.revokeName": "{label} ይሰርዙ",
+	"arrapi.keys.everyone": "የሁሉም ቁልፎች",
+	"arrapi.keys.desc": "ሌሎች መተግበሪያዎች እርስዎን ወክለው እንዲሠሩ ይፍቀዱ። ቁልፍ እርስዎ ከተፈቀደልዎ በላይ በፍጹም አያደርግም።",
+	"arrapi.keys.scope": "ምን ማድረግ ይችላል",
+	"arrapi.keys.scopeReadWrite": "ማየትና መቀየር",
+	"arrapi.keys.scopeRead": "ማየት ብቻ",
+	"arrapi.keys.scopeAll": "እርስዎ ማድረግ የሚችሉት ሁሉ",
+	"arrapi.keys.of": "የ{owner} ቁልፍ",
+	"arrapi.keys.setPassword": "API ቁልፎችን ለመፍጠር ወይም ለመሰረዝ በመለያዬ ውስጥ <a>የይለፍ ቃል ያዘጋጁ</a>።",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "በታመነ ፕሮክሲ መግባት እርስዎ መሆንዎን ማረጋገጥ አይችልም። API ቁልፎችን ለመፍጠር ወይም ለመሰረዝ በቅንብሮች › ሰዎች ውስጥ ባለቤቱን የይለፍ ቃል ይጠይቁ።"
 }

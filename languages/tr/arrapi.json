@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Kapat",
 	"arrapi.seerr.deleteFiles": "Bu uygulamalar dosya silebilsin",
 	"arrapi.seerr.deleteFilesHint": "Seerr anahtarları düz metin olarak saklar. Gerekmedikçe kapalı bırak.",
-	"arrapi.keys.signIn": "API anahtarlarını yönetmek için parolanla giriş yap.",
 	"arrapi.keys.makeFail": "Anahtar oluşturulamadı",
 	"arrapi.keys.revokeConfirm": "\"{label}\" API anahtarı iptal edilsin mi? Onu kullanan her şey çalışmaz hale gelir.",
 	"arrapi.keys.revoked": "API anahtarı iptal edildi",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "Onayla",
 	"arrapi.aiApprove.deny": "Reddet",
 	"arrapi.aiApprove.approved": "Onaylandı. Yapay zekâ uygulamasına devam etmesini söyle.",
-	"arrapi.aiApprove.denied": "Reddedildi. Yapay zekâ uygulaması bunu yapamaz."
+	"arrapi.aiApprove.denied": "Reddedildi. Yapay zekâ uygulaması bunu yapamaz.",
+	"arrapi.keys.browserSignIn": "Anahtarlarını yönetmek için API anahtarı olmadan tarayıcıdan giriş yap.",
+	"arrapi.keys.signInAgain": "API anahtarlarını yönetmek için yeniden giriş yap.",
+	"arrapi.keys.revokeName": "{label} iptal et",
+	"arrapi.keys.everyone": "Herkesin anahtarları",
+	"arrapi.keys.desc": "Diğer uygulamalar senin adına işlem yapsın. Bir anahtar asla senin yetkinden fazlasını yapamaz.",
+	"arrapi.keys.scope": "Neler yapabilir",
+	"arrapi.keys.scopeReadWrite": "Görüntüle ve değiştir",
+	"arrapi.keys.scopeRead": "Yalnızca görüntüle",
+	"arrapi.keys.scopeAll": "Yapabildiğin her şey",
+	"arrapi.keys.of": "{owner} anahtarı",
+	"arrapi.keys.setPassword": "API anahtarı oluşturmak veya iptal etmek için Hesabım'da <a>bir parola belirle</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Güvenilen proxy ile giriş, sen olduğunu doğrulayamaz. API anahtarı oluşturmak veya iptal etmek için Ayarlar › Kişiler'de sahibinden bir parola iste."
 }

@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "laajennuksia ei ole otettu käyttöön tässä versiossa",
 	"server.accounts.finish-setup-on-the-home-network": "Viimeistele käyttöönotto ensin kotiverkossa.",
 	"server.accounts.api-key-changed": "API-avain {label} muutettu",
-	"server.accounts.only-the-owner-and-admins-may-2": "vain sisäänkirjautunut omistaja ja ylläpitäjät voivat muuttaa avainta",
 	"server.metadata.your-router-or-vpn-is-sending": "Reitittimesi tai VPN ohjaa HolyArrsin väärennettyyn osoitteeseen (198.18.x.x). Syy on yleensä Clash tai Surge. Lisää {host} sen suorien yhteyksien listaan.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Reitittimesi tai VPN ohjaa HolyArrsin väärennettyyn osoitteeseen (198.18.x.x). Syy on yleensä Clash tai Surge. Lisää {host} sen suorien yhteyksien listaan. Jos se ei auta, aseta HOLYARRS_ALLOW_FAKEIP=1 ja käynnistä HolyArrs uudelleen.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "lähetä {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "liitä vain itse avain, ei koko linkkiä tai evästettä",
 	"server.sources.needs-your-browser-cookie": "{name} tarvitsee selaimesi evästeen",
 	"server.sources.needs-your-user-id-and-your": "{name} tarvitsee käyttäjätunnisteesi ja passkey-avaimesi",
-	"server.sources.couldn-t-get-the-list-of": "sivustoluetteloa ei voitu hakea; tarkista, että HolyArrs saa yhteyden internetiin"
+	"server.sources.couldn-t-get-the-list-of": "sivustoluetteloa ei voitu hakea; tarkista, että HolyArrs saa yhteyden internetiin",
+	"server.accounts.sign-in-to-change-a-key-line": "kirjaudu muuttaaksesi avainta; avaimella ei voi muuttaa avainta",
+	"server.accounts.sign-in-to-make-an-api": "kirjaudu luodaksesi API-avaimen; avaimella ei voi luoda sellaista",
+	"server.accounts.an-ai-key-needs-the-settings": "AI-avain vaatii asetusten käyttöoikeuden, kuten AI-sovelluksen yhdistäminenkin",
+	"server.accounts.you-hold-as-many-api-keys": "sinulla on jo niin monta API-avainta kuin yhdellä henkilöllä voi olla; peru ensin yksi",
+	"server.accounts.sign-in-to-revoke-an-api": "kirjaudu peruaksesi API-avaimen; avaimella ei voi perua sellaista",
+	"server.accounts.that-label-is-kept-for-the": "se nimi on varattu kalenterilinkille",
+	"server.accounts.sign-in-to-remove-an-app": "kirjaudu poistaaksesi sovelluskirjautumisen; avaimella ei voi poistaa sitä",
+	"server.accounts.manage-your-api-keys-on-the": "hallitse API-avaimiasi HolyArrsin pääosoitteessa; tässä osoitteessa saat tehdä vähemmän",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "vain päättyneet tai epäonnistuneet työt voi piilottaa; nämä ovat vielä käynnissä",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; mitään tiedostoa ei siirretä tai nimetä uudelleen",
+	"server.migrate.its-library-folder-is-not-on-2": "kirjastokansiota {library} ei ole tällä palvelimella, eikä täällä ole kirjastokansiota tyypille {folderkind}, johon sen voisi lisätä; lisää sellainen ja tuo uudelleen"
 }

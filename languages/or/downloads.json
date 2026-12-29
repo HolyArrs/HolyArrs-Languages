@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "ଆପଣ ଲାଇବ୍ରେରୀରେ ଯୋଗ କଲେ",
 	"downloads.hl.addedAskYou": "ଆପଣ ଅନୁରୋଧ କରିବା ପରେ ଯୋଗ ହେଲା",
 	"downloads.hpage.view": "ଇତିହାସ ଦୃଶ୍ୟ",
-	"downloads.hpage.groups": "ଆପଣ ଫଲୋ କରୁଥିବା ଗ୍ରୁପରୁ"
+	"downloads.hpage.groups": "ଆପଣ ଫଲୋ କରୁଥିବା ଗ୍ରୁପରୁ",
+	"downloads.rm.hideNotImported": "ଯାହା ଏପର୍ଯ୍ୟନ୍ତ ଆପଣଙ୍କ ଲାଇବ୍ରେରୀରେ ନାହିଁ, ତାହା ଏଠାରୁ ଇମ୍ପୋର୍ଟ ହେବ ନାହିଁ, ଏବଂ HolyArrs ଏହାକୁ ପୁଣି ଡାଉନଲୋଡ କରିପାରେ।",
+	"downloads.ot.kindIndexerFlag": "ଇଣ୍ଡେକ୍ସର ଫ୍ଲାଗ",
+	"downloads.ot.k.indexer_flag": "ଇଣ୍ଡେକ୍ସର ଫ୍ଲାଗ",
+	"downloads.ot.flag.freeleech": "ଫ୍ରିଲିଚ",
+	"downloads.ot.flag.freeleech_75": "75% ଫ୍ରିଲିଚ",
+	"downloads.ot.flag.halfleech": "ଅଧା ଫ୍ରିଲିଚ (50%)",
+	"downloads.ot.flag.freeleech_25": "25% ଫ୍ରିଲିଚ",
+	"downloads.ot.flag.double_upload": "ଦୁଇଗୁଣ ଅପଲୋଡ",
+	"downloads.ot.flag.internal": "ଆଭ୍ୟନ୍ତରୀଣ",
+	"downloads.ot.flag.scene": "ସିନ",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "ସବଟାଇଟଲ ଅଛି",
+	"downloads.ot.flag.golden": "ଗୋଲ୍ଡେନ (PassThePopcorn)",
+	"downloads.ot.flag.approved": "ମଞ୍ଜୁର (PassThePopcorn)"
 }

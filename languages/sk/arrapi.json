@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Zavrieť",
 	"arrapi.seerr.deleteFiles": "Povoliť týmto aplikáciám mazať súbory",
 	"arrapi.seerr.deleteFilesHint": "Seerr ukladá kľúče v čistom texte. Nechajte vypnuté, ak to nepotrebujete.",
-	"arrapi.keys.signIn": "Na správu kľúčov API sa prihláste heslom.",
 	"arrapi.keys.makeFail": "Kľúč sa nepodarilo vytvoriť",
 	"arrapi.keys.revokeConfirm": "Odvolať kľúč API „{label}“? Všetko, čo ho používa, prestane fungovať.",
 	"arrapi.keys.revoked": "Kľúč API odvolaný",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "Schváliť",
 	"arrapi.aiApprove.deny": "Zamietnuť",
 	"arrapi.aiApprove.approved": "Schválené. Povedzte aplikácii AI, nech pokračuje.",
-	"arrapi.aiApprove.denied": "Zamietnuté. Aplikácia AI to nemôže urobiť."
+	"arrapi.aiApprove.denied": "Zamietnuté. Aplikácia AI to nemôže urobiť.",
+	"arrapi.keys.browserSignIn": "Ak chcete spravovať svoje kľúče, prihláste sa cez prehliadač bez kľúča API.",
+	"arrapi.keys.signInAgain": "Ak chcete spravovať kľúče API, prihláste sa znova.",
+	"arrapi.keys.revokeName": "Zrušiť {label}",
+	"arrapi.keys.everyone": "Kľúče všetkých",
+	"arrapi.keys.desc": "Umožnite iným aplikáciám konať za vás. Kľúč nikdy nezmôže viac ako vy.",
+	"arrapi.keys.scope": "Čo smie robiť",
+	"arrapi.keys.scopeReadWrite": "Prezerať a meniť",
+	"arrapi.keys.scopeRead": "Iba prezerať",
+	"arrapi.keys.scopeAll": "Všetko, čo smiete vy",
+	"arrapi.keys.of": "Kľúč používateľa {owner}",
+	"arrapi.keys.setPassword": "Na vytváranie a rušenie kľúčov API si v časti Môj účet <a>nastavte heslo</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Prihlásenie cez dôveryhodný proxy nepotvrdí, že ste to vy. Na vytváranie a rušenie kľúčov API požiadajte vlastníka o heslo v časti Nastavenia › Ľudia."
 }

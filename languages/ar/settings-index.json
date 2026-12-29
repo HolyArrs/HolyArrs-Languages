@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "قوائم مشاهدة WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr قائمة مشاهدة طلبات معرّف العميل مفتاح التطبيق",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "قائمة مشاهدتي على WeTrakr",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr قائمة مشاهدة طلبات تسجيل الدخول حسابي"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr قائمة مشاهدة طلبات تسجيل الدخول حسابي",
+	"settings.index.account.keys-me.my-api-keys.label": "مفاتيح API الخاصة بي",
+	"settings.index.account.keys-me.my-api-keys.words": "api مفتاح رمز إنشاء إلغاء إعادة تعيين حسابي"
 }

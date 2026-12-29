@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Senarai tontonan WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr senarai tontonan permintaan client id kunci apl",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Senarai tontonan WeTrakr saya",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr senarai tontonan permintaan log masuk akaun saya"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr senarai tontonan permintaan log masuk akaun saya",
+	"settings.index.account.keys-me.my-api-keys.label": "Kunci API saya",
+	"settings.index.account.keys-me.my-api-keys.words": "api kunci token buat batalkan tetap semula akaun saya"
 }

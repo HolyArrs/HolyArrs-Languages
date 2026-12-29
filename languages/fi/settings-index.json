@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr-katselulistat",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr katselulista pyynnöt client id sovellusavain",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Oma WeTrakr-katselulistani",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr katselulista pyynnöt kirjaudu oma tili"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr katselulista pyynnöt kirjaudu oma tili",
+	"settings.index.account.keys-me.my-api-keys.label": "Omat API-avaimet",
+	"settings.index.account.keys-me.my-api-keys.words": "api avain key token tunniste luo peru kumoa nollaa oma tili"
 }

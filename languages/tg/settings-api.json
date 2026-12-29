@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Ҳар муроҷиат аз ин ҷо оғоз мешавад",
 	"settings.api.openapiHint": "Тамоми API дар як файл, барои абзорҳои барномасозӣ",
 	"settings.api.openFile": "Кушодани файл",
-	"settings.api.exampleHint": "Аввал дар терминали худ калидатонро ба HOLYARRS_KEY нависед."
+	"settings.api.exampleHint": "Аввал дар терминали худ калидатонро ба HOLYARRS_KEY нависед.",
+	"settings.api.keysMine": "Калидҳои худро дар <a>Ҳисоби ман</a> созед ва бозпас гиред."
 }

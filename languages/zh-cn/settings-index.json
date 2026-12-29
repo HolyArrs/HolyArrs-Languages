@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr 观看清单",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr 观看清单 请求 client id 应用密钥",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "我的 WeTrakr 观看清单",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr 观看清单 请求 登录 我的账户"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr 观看清单 请求 登录 我的账户",
+	"settings.index.account.keys-me.my-api-keys.label": "我的 API 密钥",
+	"settings.index.account.keys-me.my-api-keys.words": "api 密钥 key token 令牌 创建 吊销 重置 我的账户"
 }

@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "Người dùng & Quyền truy cập › Yêu cầu",
 	"settings.requestApps.howTitle": "Cách kết nối",
 	"settings.requestApps.how": "Trong ứng dụng yêu cầu, thêm HolyArrs làm máy chủ Sonarr hoặc Radarr với địa chỉ của máy chủ này và một khóa API. Sau đó yêu cầu của nó sẽ vào HolyArrs như mọi yêu cầu khác.",
-	"settings.requestApps.keyLink": "Lấy khóa API trong Khóa API ›",
+	"settings.requestApps.keyLink": "Lấy khóa Sonarr hoặc Radarr trong Cài đặt › API",
 	"settings.downloadApps.intro": "Ứng dụng tải xuống và indexer được thiết lập một lần, trong Tải xuống.",
 	"settings.downloadApps.downloaders": "Trình tải",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd và các ứng dụng tải xuống khác",

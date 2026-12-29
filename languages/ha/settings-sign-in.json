@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Nuna “Kun manta kalmar sirri?” a shafin shiga",
 	"settings.signIn.forgotNote": "Mai shi na samun lambar amfani sau ɗaya daga rajistar sabar. Ku kashe wannan idan mutane na shiga ta hanyar shiga sau ɗaya. Umarnin reset-owner na aiki har yanzu.",
 	"settings.signIn.forgotShown": "“Kun manta kalmar sirri?” a kunne yake",
-	"settings.signIn.forgotHidden": "“Kun manta kalmar sirri?” a kashe yake"
+	"settings.signIn.forgotHidden": "“Kun manta kalmar sirri?” a kashe yake",
+	"settings.signIn.apiKeysNoteMine": "Ku yi kuma ku janye naku a Asusuna"
 }

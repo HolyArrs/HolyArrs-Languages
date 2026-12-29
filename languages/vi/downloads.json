@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Bạn đã thêm vào Thư viện",
 	"downloads.hl.addedAskYou": "Được thêm theo yêu cầu của bạn",
 	"downloads.hpage.view": "Kiểu xem lịch sử",
-	"downloads.hpage.groups": "Từ các nhóm bạn theo dõi"
+	"downloads.hpage.groups": "Từ các nhóm bạn theo dõi",
+	"downloads.rm.hideNotImported": "Những gì chưa có trong Thư viện của bạn sẽ không được nhập từ đây, và HolyArrs có thể tải lại.",
+	"downloads.ot.kindIndexerFlag": "cờ indexer",
+	"downloads.ot.k.indexer_flag": "Cờ indexer",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "Freeleech 75%",
+	"downloads.ot.flag.halfleech": "Freeleech một nửa (50%)",
+	"downloads.ot.flag.freeleech_25": "Freeleech 25%",
+	"downloads.ot.flag.double_upload": "Tính gấp đôi tải lên",
+	"downloads.ot.flag.internal": "Nội bộ",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Bị loại (nuked)",
+	"downloads.ot.flag.subtitles": "Có phụ đề",
+	"downloads.ot.flag.golden": "Vàng (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Đã duyệt (PassThePopcorn)"
 }

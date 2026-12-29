@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "在登录页显示“忘记密码?”",
 	"settings.signIn.forgotNote": "所有者从服务器日志获取一次性代码。如果大家都通过单点登录登录,请关闭。reset-owner 命令仍然可用。",
 	"settings.signIn.forgotShown": "“忘记密码?”已开启",
-	"settings.signIn.forgotHidden": "“忘记密码?”已关闭"
+	"settings.signIn.forgotHidden": "“忘记密码?”已关闭",
+	"settings.signIn.apiKeysNoteMine": "在“我的账户”中创建和吊销你自己的密钥"
 }

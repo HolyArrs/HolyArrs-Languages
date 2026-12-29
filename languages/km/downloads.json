@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "អ្នកបានបន្ថែមទៅបណ្ណាល័យ",
 	"downloads.hl.addedAskYou": "បានបន្ថែមតាមសំណើរបស់អ្នក",
 	"downloads.hpage.view": "ទិដ្ឋភាពប្រវត្តិ",
-	"downloads.hpage.groups": "ពីក្រុមដែលអ្នកតាមដាន"
+	"downloads.hpage.groups": "ពីក្រុមដែលអ្នកតាមដាន",
+	"downloads.rm.hideNotImported": "អ្វីដែលមិនទាន់មានក្នុងបណ្ណាល័យ នឹងមិនត្រូវបាននាំចូលពីទីនេះទេ ហើយ HolyArrs អាចទាញយកវាម្ដងទៀត។",
+	"downloads.ot.kindIndexerFlag": "ស្លាកអ៊ីនដិចស័រ",
+	"downloads.ot.k.indexer_flag": "ស្លាកអ៊ីនដិចស័រ",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "Freeleech 75%",
+	"downloads.ot.flag.halfleech": "Freeleech ពាក់កណ្ដាល (50%)",
+	"downloads.ot.flag.freeleech_25": "Freeleech 25%",
+	"downloads.ot.flag.double_upload": "ផ្ទុកឡើងទ្វេដង",
+	"downloads.ot.flag.internal": "ផ្ទៃក្នុង",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "មានអក្សររត់",
+	"downloads.ot.flag.golden": "មាស (PassThePopcorn)",
+	"downloads.ot.flag.approved": "បានយល់ព្រម (PassThePopcorn)"
 }

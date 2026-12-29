@@ -406,7 +406,6 @@
 	"mediafiles.poster.notKept": "Kuzatilmaydi",
 	"mediafiles.poster.open": "Ochish",
 	"mediafiles.toolbar.label": "Kutubxona ko'rinishi",
-	"mediafiles.toolbar.shelf": "Filmlar, Seriallar yoki Musiqani ko'rsatish. Hozir: {now}",
 	"mediafiles.toolbar.rows": "Qatorlar",
 	"mediafiles.toolbar.banners": "Bannerlar",
 	"mediafiles.toolbar.posters": "Posterlar",

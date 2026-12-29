@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "Masu amfani da izini › Buƙatu",
 	"settings.requestApps.howTitle": "Yadda ake haɗa ɗaya",
 	"settings.requestApps.how": "A manhajar buƙatu, ku ƙara HolyArrs a matsayin sabar Sonarr ko Radarr da adireshin wannan sabar da mabuɗin API. Daga nan buƙatunta na shigowa HolyArrs kamar sauran.",
-	"settings.requestApps.keyLink": "Samo mabuɗin API a Mabuɗan API ›",
+	"settings.requestApps.keyLink": "Ku samo mabuɗin Sonarr ko Radarr a Saituna › API",
 	"settings.downloadApps.intro": "Ana saita manhajojin saukewa da na indexer sau ɗaya, a Saukewa.",
 	"settings.downloadApps.downloaders": "Manhajojin saukewa",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd da sauran manhajojin saukewa",

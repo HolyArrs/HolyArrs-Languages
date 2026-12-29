@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "bu buildda plaginlar sozlanmagan",
 	"server.accounts.finish-setup-on-the-home-network": "Avval sozlashni uy tarmog‘ida yakunlang.",
 	"server.accounts.api-key-changed": "{label} API kaliti o‘zgartirildi",
-	"server.accounts.only-the-owner-and-admins-may-2": "kalitni faqat ega va adminlar tizimga kirgan holda o‘zgartira oladi",
 	"server.metadata.your-router-or-vpn-is-sending": "Routeringiz yoki VPN HolyArrs ni soxta manzilga (198.18.x.x) yo‘naltirmoqda. Bu odatda Clash yoki Surge dan bo‘ladi. {host} ni uning to‘g‘ridan-to‘g‘ri ro‘yxatiga qo‘shing.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Routeringiz yoki VPN HolyArrs ni soxta manzilga (198.18.x.x) yo‘naltirmoqda. Bu odatda Clash yoki Surge dan bo‘ladi. {host} ni uning to‘g‘ridan-to‘g‘ri ro‘yxatiga qo‘shing. Yordam bermasa, HOLYARRS_ALLOW_FAKEIP=1 ni o‘rnating va HolyArrs ni qayta ishga tushiring.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "{\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false} yuboring",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "faqat kalitning o‘zini qo‘ying, butun havola yoki cookie ni emas",
 	"server.sources.needs-your-browser-cookie": "{name} ga brauzer cookie faylingiz kerak",
 	"server.sources.needs-your-user-id-and-your": "{name} ga user id va passkey kalitingiz kerak",
-	"server.sources.couldn-t-get-the-list-of": "saytlar ro‘yxatini olib bo‘lmadi; HolyArrs internetga ulana olishini tekshiring"
+	"server.sources.couldn-t-get-the-list-of": "saytlar ro‘yxatini olib bo‘lmadi; HolyArrs internetga ulana olishini tekshiring",
+	"server.accounts.sign-in-to-change-a-key-line": "kalitni o‘zgartirish uchun kiring; kalit kalitni o‘zgartira olmaydi",
+	"server.accounts.sign-in-to-make-an-api": "API kaliti yaratish uchun kiring; kalit kalit yarata olmaydi",
+	"server.accounts.an-ai-key-needs-the-settings": "AI kalitiga, AI ilovasini ulash kabi, sozlamalar ruxsati kerak",
+	"server.accounts.you-hold-as-many-api-keys": "sizda bir kishiga ruxsat etilgan eng ko‘p API kaliti bor; avval bittasini bekor qiling",
+	"server.accounts.sign-in-to-revoke-an-api": "API kalitini bekor qilish uchun kiring; kalit kalitni bekor qila olmaydi",
+	"server.accounts.that-label-is-kept-for-the": "bu nom taqvim havolasi uchun ajratilgan",
+	"server.accounts.sign-in-to-remove-an-app": "ilova kirishini olib tashlash uchun kiring; kalit buni qila olmaydi",
+	"server.accounts.manage-your-api-keys-on-the": "API kalitlaringizni HolyArrsning asosiy manzilida boshqaring; bu manzilda ruxsatlaringiz kamroq bo‘lishi mumkin",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "faqat tugagan yoki muvaffaqiyatsiz ishlarni yashirish mumkin; bular hali ishlayapti",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; hech bir fayl ko‘chirilmaydi va nomi o‘zgartirilmaydi",
+	"server.migrate.its-library-folder-is-not-on-2": "uning {library} Kutubxona papkasi bu serverda yo‘q va bu yerda uni qo‘shish uchun {folderkind} Kutubxona papkasi ham yo‘q; bittasini qo‘shib, qayta import qiling"
 }

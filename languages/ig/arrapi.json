@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Mechie",
 	"arrapi.seerr.deleteFiles": "Kwe ka ngwa ndị a hichapụ faịlụ",
 	"arrapi.seerr.deleteFilesHint": "Seerr na-echekwa igodo n'ederede nkịtị. Hapụ ya agbanyụrụ belụsọ ma ọ dị mkpa.",
-	"arrapi.keys.signIn": "Jiri paswọọdụ gị banye ka i jikwaa igodo API.",
 	"arrapi.keys.makeFail": "E nweghị ike imepụta igodo",
 	"arrapi.keys.revokeConfirm": "Ị chọrọ ịkagbu ikike igodo API “{label}”? Ihe ọ bụla na-eji ya ga-akwụsị ịrụ ọrụ.",
 	"arrapi.keys.revoked": "A kagburu ikike igodo API",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "Kwado",
 	"arrapi.aiApprove.deny": "Jụ",
 	"arrapi.aiApprove.approved": "Akwadoro. Gwa ngwa AI ka ọ gaa n'ihu.",
-	"arrapi.aiApprove.denied": "Ajụrụ. Ngwa AI enweghị ike ime nke a."
+	"arrapi.aiApprove.denied": "Ajụrụ. Ngwa AI enweghị ike ime nke a.",
+	"arrapi.keys.browserSignIn": "Jiri brauza banye na-ejighị igodo API ka ị jikwaa igodo gị.",
+	"arrapi.keys.signInAgain": "Banye ọzọ ka ị jikwaa igodo API.",
+	"arrapi.keys.revokeName": "Kagbuo ikike {label}",
+	"arrapi.keys.everyone": "Igodo mmadụ niile",
+	"arrapi.keys.desc": "Kwe ka ngwa ndị ọzọ rụọ ọrụ n'aha gị. Igodo anaghị eme karịa ihe ị nwere ikike ime.",
+	"arrapi.keys.scope": "Ihe ọ nwere ike ime",
+	"arrapi.keys.scopeReadWrite": "Lee ma gbanwee",
+	"arrapi.keys.scopeRead": "Lee naanị",
+	"arrapi.keys.scopeAll": "Ihe niile ị nwere ike ime",
+	"arrapi.keys.of": "Igodo {owner}",
+	"arrapi.keys.setPassword": "<a>Tọọ paswọọdụ</a> n'Akaụntụ m ka ị mepụta ma ọ bụ kagbuo igodo API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Ịbanye site na proxy a tụkwasịrị obi enweghị ike igosi na ọ bụ gị. Iji mepụta ma ọ bụ kagbuo igodo API, rịọ onye nwe ya paswọọdụ na Ntọala › Ndị mmadụ."
 }

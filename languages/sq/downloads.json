@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Shtuar në Bibliotekë nga ti",
 	"downloads.hl.addedAskYou": "Shtuar pas një kërkese nga ti",
 	"downloads.hpage.view": "Pamja e historikut",
-	"downloads.hpage.groups": "Nga grupet që ndjek"
+	"downloads.hpage.groups": "Nga grupet që ndjek",
+	"downloads.rm.hideNotImported": "Ajo që s'është ende në Bibliotekën tuaj nuk do të importohet nga këtu dhe HolyArrs mund ta shkarkojë përsëri.",
+	"downloads.ot.kindIndexerFlag": "shenjë e indeksuesit",
+	"downloads.ot.k.indexer_flag": "Shenja e indeksuesit",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Gjysmë freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "Ngarkim i dyfishtë",
+	"downloads.ot.flag.internal": "I brendshëm",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Ka titra",
+	"downloads.ot.flag.golden": "I artë (PassThePopcorn)",
+	"downloads.ot.flag.approved": "I miratuar (PassThePopcorn)"
 }

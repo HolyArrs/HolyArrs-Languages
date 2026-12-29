@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Прикажи Заборавена лозинка? на страницата за најава",
 	"settings.signIn.forgotNote": "Сопственикот добива еднократен код од логот на серверот. Исклучи го ако луѓето се најавуваат преку единствена најава (SSO). Командата reset-owner сè уште работи.",
 	"settings.signIn.forgotShown": "Заборавена лозинка? е вклучено",
-	"settings.signIn.forgotHidden": "Заборавена лозинка? е исклучено"
+	"settings.signIn.forgotHidden": "Заборавена лозинка? е исклучено",
+	"settings.signIn.apiKeysNoteMine": "Правете и поништувајте свои во Моја сметка"
 }

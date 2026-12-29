@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Liisaska daawashada WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "liiska daawashada wetrakr codsiyo furaha abka wetrakr watchlist requests client id app key",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Liiskayga daawashada WeTrakr",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "liiska daawashada wetrakr codsiyo soo gal akoonkayga wetrakr watchlist requests sign in my account"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "liiska daawashada wetrakr codsiyo soo gal akoonkayga wetrakr watchlist requests sign in my account",
+	"settings.index.account.keys-me.my-api-keys.label": "Furayaashayda API",
+	"settings.index.account.keys-me.my-api-keys.words": "api furaha token samee ka noqo dib u deji akoonkayga"
 }

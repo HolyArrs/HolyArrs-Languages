@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "このビルドではプラグインが設定されていません",
 	"server.accounts.finish-setup-on-the-home-network": "まず自宅のネットワークでセットアップを完了してください。",
 	"server.accounts.api-key-changed": "API キー {label} を変更しました",
-	"server.accounts.only-the-owner-and-admins-may-2": "キーを変更できるのは、サインイン中のオーナーと管理者だけです",
 	"server.metadata.your-router-or-vpn-is-sending": "ルーターまたは VPN が HolyArrs を偽のアドレス (198.18.x.x) に送っています。通常は Clash か Surge が原因です。{host} をその直接接続リストに追加してください。",
 	"server.metadata.your-router-or-vpn-is-sending-2": "ルーターまたは VPN が HolyArrs を偽のアドレス (198.18.x.x) に送っています。通常は Clash か Surge が原因です。{host} をその直接接続リストに追加してください。それで解決しない場合は、HOLYARRS_ALLOW_FAKEIP=1 を設定して HolyArrs を再起動してください。",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "{\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false} を送信してください",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "リンク全体や cookie ではなく、キーだけを貼り付けてください",
 	"server.sources.needs-your-browser-cookie": "{name} にはブラウザーの cookie が必要です",
 	"server.sources.needs-your-user-id-and-your": "{name} にはユーザー ID と passkey が必要です",
-	"server.sources.couldn-t-get-the-list-of": "サイト一覧を取得できませんでした。HolyArrs がインターネットに接続できるか確認してください"
+	"server.sources.couldn-t-get-the-list-of": "サイト一覧を取得できませんでした。HolyArrs がインターネットに接続できるか確認してください",
+	"server.accounts.sign-in-to-change-a-key-line": "キーを変更するにはサインインしてください。キーでキーは変更できません",
+	"server.accounts.sign-in-to-make-an-api": "API キーを作成するにはサインインしてください。キーでキーは作成できません",
+	"server.accounts.an-ai-key-needs-the-settings": "AI アプリの接続と同じく、AI キーには設定の権限が必要です",
+	"server.accounts.you-hold-as-many-api-keys": "1 人が持てる API キーの上限に達しています。先にどれかを無効にしてください",
+	"server.accounts.sign-in-to-revoke-an-api": "API キーを無効にするにはサインインしてください。キーでキーは無効にできません",
+	"server.accounts.that-label-is-kept-for-the": "そのラベルはカレンダーリンク用に予約されています",
+	"server.accounts.sign-in-to-remove-an-app": "アプリのサインインを削除するにはサインインしてください。キーでは削除できません",
+	"server.accounts.manage-your-api-keys-on-the": "API キーは HolyArrs のメインアドレスで管理してください。このアドレスではできることが制限される場合があります",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "非表示にできるのは完了または失敗したジョブだけです。これらはまだ実行中です",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}。ファイルの移動や名前の変更は行いません",
+	"server.migrate.its-library-folder-is-not-on-2": "そのライブラリフォルダー {library} はこのサーバーになく、追加先となる{folderkind}のライブラリフォルダーもありません。追加してからもう一度インポートしてください"
 }

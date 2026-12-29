@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "أضفته أنت إلى المكتبة",
 	"downloads.hl.addedAskYou": "أُضيف بعد طلب منك",
 	"downloads.hpage.view": "عرض السجل",
-	"downloads.hpage.groups": "من مجموعات تتابعها"
+	"downloads.hpage.groups": "من مجموعات تتابعها",
+	"downloads.rm.hideNotImported": "ما ليس في مكتبتك بعد لن يُستورد من هنا، وقد ينزّله HolyArrs مرة أخرى.",
+	"downloads.ot.kindIndexerFlag": "علامة المفهرس",
+	"downloads.ot.k.indexer_flag": "علامة المفهرس",
+	"downloads.ot.flag.freeleech": "فريليتش",
+	"downloads.ot.flag.freeleech_75": "فريليتش 75%",
+	"downloads.ot.flag.halfleech": "نصف فريليتش (50%)",
+	"downloads.ot.flag.freeleech_25": "فريليتش 25%",
+	"downloads.ot.flag.double_upload": "رفع مضاعف",
+	"downloads.ot.flag.internal": "داخلي",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "يتضمن ترجمات",
+	"downloads.ot.flag.golden": "ذهبي (PassThePopcorn)",
+	"downloads.ot.flag.approved": "معتمد (PassThePopcorn)"
 }

@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Kull sejħa tibda minn hawn",
 	"settings.api.openapiHint": "L-API kollha f'fajl wieħed, għal għodod tal-kodiċi",
 	"settings.api.openFile": "Iftaħ il-fajl",
-	"settings.api.exampleHint": "L-ewwel issettja HOLYARRS_KEY biċ-ċavetta tiegħek fix-shell."
+	"settings.api.exampleHint": "L-ewwel issettja HOLYARRS_KEY biċ-ċavetta tiegħek fix-shell.",
+	"settings.api.keysMine": "Oħloq u rrevoka ċ-ċwievet tiegħek f'<a>Il-kont tiegħi</a>."
 }

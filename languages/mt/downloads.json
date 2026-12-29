@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Miżjud fil-Librerija minnek",
 	"downloads.hl.addedAskYou": "Miżjud wara talba tiegħek",
 	"downloads.hpage.view": "Dehra tal-kronoloġija",
-	"downloads.hpage.groups": "Minn gruppi li ssegwi"
+	"downloads.hpage.groups": "Minn gruppi li ssegwi",
+	"downloads.rm.hideNotImported": "Dak li għadu mhux fil-Librerija tiegħek mhux se jiġi impurtat minn hawn, u HolyArrs jista' jerġa' jniżżlu.",
+	"downloads.ot.kindIndexerFlag": "bandiera tal-indexer",
+	"downloads.ot.k.indexer_flag": "Bandiera tal-indexer",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "Freeleech 75%",
+	"downloads.ot.flag.halfleech": "Nofs freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "Freeleech 25%",
+	"downloads.ot.flag.double_upload": "Upload doppju",
+	"downloads.ot.flag.internal": "Intern",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Għandu sottotitoli",
+	"downloads.ot.flag.golden": "Tad-deheb (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Approvat (PassThePopcorn)"
 }

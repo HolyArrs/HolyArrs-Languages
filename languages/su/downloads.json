@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Ditambahkeun kana Pustaka ku anjeun",
 	"downloads.hl.addedAskYou": "Ditambahkeun sanggeus dipénta ku anjeun",
 	"downloads.hpage.view": "Pidangan riwayat",
-	"downloads.hpage.groups": "Ti grup nu dituturkeun ku anjeun"
+	"downloads.hpage.groups": "Ti grup nu dituturkeun ku anjeun",
+	"downloads.rm.hideNotImported": "Anu can aya di Pustaka anjeun moal diimpor ti dieu, sarta HolyArrs bisa waé ngundeurna deui.",
+	"downloads.ot.kindIndexerFlag": "tanda indexer",
+	"downloads.ot.k.indexer_flag": "Tanda indexer",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Satengah freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "Unggahan ganda",
+	"downloads.ot.flag.internal": "Internal",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Aya subtitel",
+	"downloads.ot.flag.golden": "Emas (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Disatujuan (PassThePopcorn)"
 }

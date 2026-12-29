@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "תוספים אינם מוגדרים בגרסה הזו",
 	"server.accounts.finish-setup-on-the-home-network": "סיימו קודם את ההגדרה ברשת הביתית.",
 	"server.accounts.api-key-changed": "מפתח ה־API {label} שונה",
-	"server.accounts.only-the-owner-and-admins-may-2": "רק הבעלים והמנהלים, לאחר התחברות, יכולים לשנות מפתח",
 	"server.metadata.your-router-or-vpn-is-sending": "הנתב או ה-VPN שלך שולחים את HolyArrs לכתובת מזויפת (198.18.x.x). זה בדרך כלל מגיע מ-Clash או מ-Surge. הוסף את {host} לרשימת החיבור הישיר שלו.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "הנתב או ה-VPN שלך שולחים את HolyArrs לכתובת מזויפת (198.18.x.x). זה בדרך כלל מגיע מ-Clash או מ-Surge. הוסף את {host} לרשימת החיבור הישיר שלו. אם זה לא עוזר, הגדר HOLYARRS_ALLOW_FAKEIP=1 והפעל מחדש את HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "שלחו {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "הדבק רק את המפתח עצמו, לא קישור שלם או עוגייה",
 	"server.sources.needs-your-browser-cookie": "{name} צריך את עוגיית הדפדפן שלך",
 	"server.sources.needs-your-user-id-and-your": "{name} צריך את מזהה המשתמש ואת ה-passkey שלך",
-	"server.sources.couldn-t-get-the-list-of": "לא ניתן היה לקבל את רשימת האתרים; בדוק ש-HolyArrs יכול להגיע לאינטרנט"
+	"server.sources.couldn-t-get-the-list-of": "לא ניתן היה לקבל את רשימת האתרים; בדוק ש-HolyArrs יכול להגיע לאינטרנט",
+	"server.accounts.sign-in-to-change-a-key-line": "התחבר כדי לשנות מפתח; מפתח לא יכול לשנות מפתח",
+	"server.accounts.sign-in-to-make-an-api": "התחבר כדי ליצור מפתח API; מפתח לא יכול ליצור מפתח",
+	"server.accounts.an-ai-key-needs-the-settings": "מפתח AI דורש את הרשאת ההגדרות, כמו חיבור אפליקציית AI",
+	"server.accounts.you-hold-as-many-api-keys": "יש לך את מספר מפתחות ה־API המרבי לאדם; בטל אחד קודם",
+	"server.accounts.sign-in-to-revoke-an-api": "התחבר כדי לבטל מפתח API; מפתח לא יכול לבטל מפתח",
+	"server.accounts.that-label-is-kept-for-the": "התווית הזו שמורה לקישור ליומן",
+	"server.accounts.sign-in-to-remove-an-app": "התחבר כדי להסיר התחברות של אפליקציה; מפתח לא יכול להסיר אותה",
+	"server.accounts.manage-your-api-keys-on-the": "נהל את מפתחות ה־API שלך בכתובת הראשית של HolyArrs; בכתובת הזו מותר לך פחות",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "אפשר להסתיר רק משימות שהסתיימו או נכשלו; אלה עדיין פועלות",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; אף קובץ לא מועבר ושמו לא משתנה",
+	"server.migrate.its-library-folder-is-not-on-2": "תיקיית הספרייה שלו {library} לא נמצאת בשרת הזה, ואין כאן תיקיית ספרייה של {folderkind} להוסיף אותו אליה; הוסף אחת וייבא שוב"
 }

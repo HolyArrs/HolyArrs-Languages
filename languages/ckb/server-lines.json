@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "پێوەکراوەکان لەم وەشانەی ئەپەکەدا ڕێک نەخراون",
 	"server.accounts.finish-setup-on-the-home-network": "سەرەتا ڕێکخستنی سەرەتایی لە تۆڕی ماڵەوە تەواو بکە.",
 	"server.accounts.api-key-changed": "کلیلی API گۆڕدرا: {label}",
-	"server.accounts.only-the-owner-and-admins-may-2": "تەنیا خاوەن و بەڕێوەبەران دەتوانن کلیلێک بگۆڕن، دوای چوونەژوورەوە",
 	"server.metadata.your-router-or-vpn-is-sending": "ڕاوتەرەکەت یان VPN، HolyArrs بۆ ناونیشانێکی ساختە (198.18.x.x) دەنێرێت. زۆرجار ئەمە لە Clash یان Surge دێت. {host} بۆ لیستی ڕاستەوخۆی (direct) زیاد بکە.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "ڕاوتەرەکەت یان VPN، HolyArrs بۆ ناونیشانێکی ساختە (198.18.x.x) دەنێرێت. زۆرجار ئەمە لە Clash یان Surge دێت. {host} بۆ لیستی ڕاستەوخۆی (direct) زیاد بکە. ئەگەر سوودی نەبوو، HOLYARRS_ALLOW_FAKEIP=1 دابنێ و دووبارە HolyArrs دەست پێ بکەرەوە.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "ئەمە بنێرە: {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "تەنیا خودی کلیلەکە بلکێنە، نەک تەواوی بەستەرێک یان کوکی",
 	"server.sources.needs-your-browser-cookie": "{name} کوکیی وێبگەڕەکەتی دەوێت",
 	"server.sources.needs-your-user-id-and-your": "{name} ناسنامەی بەکارهێنەر و passkey ـی تۆی دەوێت",
-	"server.sources.couldn-t-get-the-list-of": "لیستی ماڵپەڕەکان وەرنەگیرا؛ دڵنیا بە کە HolyArrs دەتوانێت بگاتە ئینتەرنێت"
+	"server.sources.couldn-t-get-the-list-of": "لیستی ماڵپەڕەکان وەرنەگیرا؛ دڵنیا بە کە HolyArrs دەتوانێت بگاتە ئینتەرنێت",
+	"server.accounts.sign-in-to-change-a-key-line": "بۆ گۆڕینی کلیل بچۆ ژوورەوە؛ کلیل ناتوانێت کلیل بگۆڕێت",
+	"server.accounts.sign-in-to-make-an-api": "بۆ دروستکردنی کلیلی API بچۆ ژوورەوە؛ کلیل ناتوانێت کلیل دروست بکات",
+	"server.accounts.an-ai-key-needs-the-settings": "کلیلی AI پێویستی بە مۆڵەتی ڕێکخستنەکانە، هەروەک بەستنەوەی ئەپێکی AI",
+	"server.accounts.you-hold-as-many-api-keys": "زۆرترین ژمارەی کلیلی API کە بۆ کەسێک ڕێگەپێدراوە هەتە؛ سەرەتا دانەیەک پووچەڵ بکەرەوە",
+	"server.accounts.sign-in-to-revoke-an-api": "بۆ پووچەڵکردنەوەی کلیلی API بچۆ ژوورەوە؛ کلیل ناتوانێت کلیل پووچەڵ بکاتەوە",
+	"server.accounts.that-label-is-kept-for-the": "ئەو ناونیشانە بۆ بەستەری ساڵنامە تەرخان کراوە",
+	"server.accounts.sign-in-to-remove-an-app": "بۆ لابردنی چوونەژوورەوەی ئەپێک بچۆ ژوورەوە؛ کلیل ناتوانێت لای ببات",
+	"server.accounts.manage-your-api-keys-on-the": "کلیلەکانی API لە ناونیشانی سەرەکی HolyArrs بەڕێوە ببە؛ لەم ناونیشانەدا دەسەڵاتت کەمترە",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "تەنیا کارە تەواوبوو یان سەرنەکەوتووەکان دەشاردرێنەوە؛ ئەمانە هێشتا کار دەکەن",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}؛ هیچ پەڕگەیەک ناگوازرێتەوە و ناوی ناگۆڕدرێت",
+	"server.migrate.its-library-folder-is-not-on-2": "بوخچەی کتێبخانەکەی {library} لەم سێرڤەرەدا نییە، و لێرە بوخچەی کتێبخانەی {folderkind} نییە تا بۆی زیاد بکرێت؛ دانەیەک زیاد بکە و دووبارە هاوردە بکە"
 }

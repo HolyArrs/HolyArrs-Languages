@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Դուք եք ավելացրել Գրադարան",
 	"downloads.hl.addedAskYou": "Ավելացվել է ձեր հարցումից հետո",
 	"downloads.hpage.view": "Պատմության տեսք",
-	"downloads.hpage.groups": "Ձեր հետևած խմբերից"
+	"downloads.hpage.groups": "Ձեր հետևած խմբերից",
+	"downloads.rm.hideNotImported": "Այն, ինչ դեռ ձեր Գրադարանում չէ, այստեղից չի ներմուծվի, և HolyArrs-ը կարող է այն նորից ներբեռնել։",
+	"downloads.ot.kindIndexerFlag": "ինդեքսավորիչի նշիչ",
+	"downloads.ot.k.indexer_flag": "Ինդեքսավորիչի նշիչ",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Կես freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "Կրկնակի վերբեռնում",
+	"downloads.ot.flag.internal": "Ներքին",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Ունի ենթագրեր",
+	"downloads.ot.flag.golden": "Ոսկե (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Հաստատված (PassThePopcorn)"
 }

@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Katrs izsaukums sākas šeit",
 	"settings.api.openapiHint": "Viss API vienā failā, koda rīkiem",
 	"settings.api.openFile": "Atvērt failu",
-	"settings.api.exampleHint": "Vispirms savā čaulā iestatiet HOLYARRS_KEY uz savu atslēgu."
+	"settings.api.exampleHint": "Vispirms savā čaulā iestatiet HOLYARRS_KEY uz savu atslēgu.",
+	"settings.api.keysMine": "Izveido un atsauc savas atslēgas sadaļā <a>Mans konts</a>."
 }

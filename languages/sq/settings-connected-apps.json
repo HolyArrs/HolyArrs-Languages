@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "Përdoruesit dhe qasja › Kërkesat",
 	"settings.requestApps.howTitle": "Si të lidhësh një",
 	"settings.requestApps.how": "Në aplikacionin e kërkesave, shto HolyArrs si server Sonarr ose Radarr me adresën e këtij serveri dhe një çelës API. Kërkesat e tij mbërrijnë pastaj në HolyArrs si çdo tjetër.",
-	"settings.requestApps.keyLink": "Merr një çelës API te Çelësat API ›",
+	"settings.requestApps.keyLink": "Merrni një çelës Sonarr ose Radarr te Cilësimet › API",
 	"settings.downloadApps.intro": "Aplikacionet e shkarkimit dhe indeksuesit konfigurohen një herë, te Shkarkimet.",
 	"settings.downloadApps.downloaders": "Shkarkuesit",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd dhe aplikacione të tjera shkarkimi",

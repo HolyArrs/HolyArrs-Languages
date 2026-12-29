@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Imong gidugang sa Library",
 	"downloads.hl.addedAskYou": "Gidugang human sa imong request",
 	"downloads.hpage.view": "View sa history",
-	"downloads.hpage.groups": "Gikan sa mga grupo nga imong gina-follow"
+	"downloads.hpage.groups": "Gikan sa mga grupo nga imong gina-follow",
+	"downloads.rm.hideNotImported": "Ang wala pa sa imong Library dili ma-import gikan dinhi, ug mahimong i-download kini pag-usab sa HolyArrs.",
+	"downloads.ot.kindIndexerFlag": "marka sa indexer",
+	"downloads.ot.k.indexer_flag": "Marka sa indexer",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Katunga nga freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "Doble nga upload",
+	"downloads.ot.flag.internal": "Internal",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Adunay subtitle",
+	"downloads.ot.flag.golden": "Bulawan (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Giaprobahan (PassThePopcorn)"
 }

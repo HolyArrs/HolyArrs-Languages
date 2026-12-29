@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "pluginy nie sú v tejto verzii nastavené",
 	"server.accounts.finish-setup-on-the-home-network": "Najprv dokončite nastavenie v domácej sieti.",
 	"server.accounts.api-key-changed": "Kľúč API {label} zmenený",
-	"server.accounts.only-the-owner-and-admins-may-2": "kľúč môžu zmeniť iba prihlásený vlastník a správcovia",
 	"server.metadata.your-router-or-vpn-is-sending": "Váš smerovač alebo VPN posiela HolyArrs na falošnú adresu (198.18.x.x). Zvyčajne to spôsobuje Clash alebo Surge. Pridajte {host} do jeho zoznamu priamych pripojení.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Váš smerovač alebo VPN posiela HolyArrs na falošnú adresu (198.18.x.x). Zvyčajne to spôsobuje Clash alebo Surge. Pridajte {host} do jeho zoznamu priamych pripojení. Ak to nepomôže, nastavte HOLYARRS_ALLOW_FAKEIP=1 a reštartujte HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "pošlite {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "vložte len samotný kľúč, nie celý odkaz ani cookie",
 	"server.sources.needs-your-browser-cookie": "{name} potrebuje cookie vášho prehliadača",
 	"server.sources.needs-your-user-id-and-your": "{name} potrebuje vaše ID používateľa a váš passkey",
-	"server.sources.couldn-t-get-the-list-of": "zoznam stránok sa nepodarilo stiahnuť; skontrolujte, či sa HolyArrs dostane na internet"
+	"server.sources.couldn-t-get-the-list-of": "zoznam stránok sa nepodarilo stiahnuť; skontrolujte, či sa HolyArrs dostane na internet",
+	"server.accounts.sign-in-to-change-a-key-line": "na zmenu kľúča sa prihláste; kľúč nemôže meniť kľúče",
+	"server.accounts.sign-in-to-make-an-api": "na vytvorenie kľúča API sa prihláste; kľúč ho vytvoriť nemôže",
+	"server.accounts.an-ai-key-needs-the-settings": "kľúč AI vyžaduje oprávnenie na nastavenia, rovnako ako pripojenie aplikácie AI",
+	"server.accounts.you-hold-as-many-api-keys": "máte už najvyšší počet kľúčov API na osobu; najprv niektorý zrušte",
+	"server.accounts.sign-in-to-revoke-an-api": "na zrušenie kľúča API sa prihláste; kľúč ho zrušiť nemôže",
+	"server.accounts.that-label-is-kept-for-the": "tento názov je vyhradený pre odkaz na kalendár",
+	"server.accounts.sign-in-to-remove-an-app": "na odstránenie prihlásenia aplikácie sa prihláste; kľúč ho odstrániť nemôže",
+	"server.accounts.manage-your-api-keys-on-the": "kľúče API spravujte na hlavnej adrese HolyArrs; na tejto smiete menej",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "skryť možno len dokončené alebo neúspešné úlohy; tieto ešte bežia",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; žiadny súbor sa nepresunie ani nepremenuje",
+	"server.migrate.its-library-folder-is-not-on-2": "jeho priečinok Knižnice {library} na tomto serveri nie je a nie je tu žiadny priečinok Knižnice typu {folderkind}, kam ho pridať; pridajte ho a importujte znova"
 }

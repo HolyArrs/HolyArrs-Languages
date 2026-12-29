@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "پیشاندانی «وشەی تێپەڕت لەبیر چووە؟» لە پەڕەی چوونەژوورەوە",
 	"settings.signIn.forgotNote": "خاوەن لە لۆگی سێرڤەرەوە کۆدێکی یەکجارە وەردەگرێت. ئەگەر خەڵک بە چوونەژوورەوەی یەکگرتوو دەچنە ژوورەوە، ناچالاکی بکە. فەرمانی reset-owner هێشتا کار دەکات.",
 	"settings.signIn.forgotShown": "«وشەی تێپەڕت لەبیر چووە؟» چالاکە",
-	"settings.signIn.forgotHidden": "«وشەی تێپەڕت لەبیر چووە؟» ناچالاکە"
+	"settings.signIn.forgotHidden": "«وشەی تێپەڕت لەبیر چووە؟» ناچالاکە",
+	"settings.signIn.apiKeysNoteMine": "هی خۆت لە «هەژمارەکەم» دروست بکە و پووچەڵیان بکەرەوە"
 }

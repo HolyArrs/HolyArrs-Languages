@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Każde wywołanie zaczyna się tutaj",
 	"settings.api.openapiHint": "Całe API w jednym pliku, dla narzędzi programistycznych",
 	"settings.api.openFile": "Otwórz plik",
-	"settings.api.exampleHint": "Najpierw ustaw w powłoce HOLYARRS_KEY na swój klucz."
+	"settings.api.exampleHint": "Najpierw ustaw w powłoce HOLYARRS_KEY na swój klucz.",
+	"settings.api.keysMine": "Twórz i unieważniaj własne klucze w <a>Moim koncie</a>."
 }

@@ -406,7 +406,6 @@
 	"mediafiles.poster.notKept": "Δεν διατηρείται ενημερωμένο",
 	"mediafiles.poster.open": "Άνοιγμα",
 	"mediafiles.toolbar.label": "Προβολή βιβλιοθήκης",
-	"mediafiles.toolbar.shelf": "Εμφάνιση Ταινιών, Σειρών ή Μουσικής. Τώρα: {now}",
 	"mediafiles.toolbar.rows": "Γραμμές",
 	"mediafiles.toolbar.banners": "Banner",
 	"mediafiles.toolbar.posters": "Αφίσες",

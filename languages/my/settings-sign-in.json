@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "ဝင်ရောက်ရန် စာမျက်နှာတွင် စကားဝှက် မေ့သွားသလား? ကို ပြရန်",
 	"settings.signIn.forgotNote": "ပိုင်ရှင်သည် server log မှ တစ်ကြိမ်သုံး code ရသည်။ လူများ single sign-on ဖြင့် ဝင်ပါက ပိတ်ပါ။ reset-owner command ဆက်အလုပ်လုပ်သည်။",
 	"settings.signIn.forgotShown": "စကားဝှက် မေ့သွားသလား? ဖွင့်ထားသည်",
-	"settings.signIn.forgotHidden": "စကားဝှက် မေ့သွားသလား? ပိတ်ထားသည်"
+	"settings.signIn.forgotHidden": "စကားဝှက် မေ့သွားသလား? ပိတ်ထားသည်",
+	"settings.signIn.apiKeysNoteMine": "သင့်ကိုယ်ပိုင်ကို ကျွန်ုပ်၏ အကောင့် တွင် လုပ်ပြီး ရုပ်သိမ်းပါ"
 }

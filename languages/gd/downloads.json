@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Air a chur ris an Leabharlann leatsa",
 	"downloads.hl.addedAskYou": "Air a chur ris an dèidh iarrtais bhuat",
 	"downloads.hpage.view": "Sealladh na h-eachdraidh",
-	"downloads.hpage.groups": "O bhuidhnean a leanas tu"
+	"downloads.hpage.groups": "O bhuidhnean a leanas tu",
+	"downloads.rm.hideNotImported": "Cha tèid na nach eil san Leabharlann agad fhathast ion-phortadh às an seo, agus dh’fhaodadh HolyArrs a luchdadh a-nuas a-rithist.",
+	"downloads.ot.kindIndexerFlag": "bratach inneacsair",
+	"downloads.ot.k.indexer_flag": "Bratach inneacsair",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Leth-freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "Luchdadh suas dùbailte",
+	"downloads.ot.flag.internal": "Taobh a-staigh",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Tha fo-thiotalan ann",
+	"downloads.ot.flag.golden": "Òrail (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Aontaichte (PassThePopcorn)"
 }

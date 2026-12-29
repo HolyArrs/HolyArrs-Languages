@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "Пользователи и доступ › Запросы",
 	"settings.requestApps.howTitle": "Как подключить",
 	"settings.requestApps.how": "В приложении запросов добавьте HolyArrs как сервер Sonarr или Radarr с адресом этого сервера и API-ключом. Его запросы будут попадать в HolyArrs как любые другие.",
-	"settings.requestApps.keyLink": "Получите API-ключ в разделе API-ключи ›",
+	"settings.requestApps.keyLink": "Получите ключ Sonarr или Radarr в разделе «Настройки › API»",
 	"settings.downloadApps.intro": "Приложения для загрузок и индексаторов настраиваются один раз, в разделе Загрузки.",
 	"settings.downloadApps.downloaders": "Загрузчики",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd и другие приложения для загрузок",

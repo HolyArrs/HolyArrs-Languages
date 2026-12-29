@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "плагины не настроены в этой сборке",
 	"server.accounts.finish-setup-on-the-home-network": "Сначала завершите настройку в домашней сети.",
 	"server.accounts.api-key-changed": "Ключ API {label} изменён",
-	"server.accounts.only-the-owner-and-admins-may-2": "изменять ключ могут только владелец и администраторы после входа",
 	"server.metadata.your-router-or-vpn-is-sending": "Ваш роутер или VPN направляет HolyArrs на поддельный адрес (198.18.x.x). Обычно это делает Clash или Surge. Добавьте {host} в его список прямых подключений.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Ваш роутер или VPN направляет HolyArrs на поддельный адрес (198.18.x.x). Обычно это делает Clash или Surge. Добавьте {host} в его список прямых подключений. Если это не помогает, задайте HOLYARRS_ALLOW_FAKEIP=1 и перезапустите HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "отправьте {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "вставьте только сам ключ, а не ссылку или cookie целиком",
 	"server.sources.needs-your-browser-cookie": "{name}: нужен cookie вашего браузера",
 	"server.sources.needs-your-user-id-and-your": "{name}: нужны ваш ID пользователя и passkey",
-	"server.sources.couldn-t-get-the-list-of": "не удалось получить список сайтов; проверьте, есть ли у HolyArrs доступ в интернет"
+	"server.sources.couldn-t-get-the-list-of": "не удалось получить список сайтов; проверьте, есть ли у HolyArrs доступ в интернет",
+	"server.accounts.sign-in-to-change-a-key-line": "войдите, чтобы изменить ключ; ключ не может менять ключи",
+	"server.accounts.sign-in-to-make-an-api": "войдите, чтобы создать ключ API; ключ не может создавать ключи",
+	"server.accounts.an-ai-key-needs-the-settings": "для ключа AI нужно право на настройки, как и для подключения AI-приложения",
+	"server.accounts.you-hold-as-many-api-keys": "у вас уже максимум ключей API на одного человека; сначала отзовите один",
+	"server.accounts.sign-in-to-revoke-an-api": "войдите, чтобы отозвать ключ API; ключ не может отзывать ключи",
+	"server.accounts.that-label-is-kept-for-the": "это название зарезервировано для ссылки календаря",
+	"server.accounts.sign-in-to-remove-an-app": "войдите, чтобы удалить вход приложения; ключ не может его удалить",
+	"server.accounts.manage-your-api-keys-on-the": "управляйте ключами API по основному адресу HolyArrs; по этому адресу вам доступно меньше",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "скрыть можно только завершённые или неудавшиеся задания; эти ещё выполняются",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; ни один файл не перемещается и не переименовывается",
+	"server.migrate.its-library-folder-is-not-on-2": "папки Медиатеки {library} нет на этом сервере, и здесь нет папки Медиатеки типа {folderkind}, куда это добавить; добавьте её и импортируйте снова"
 }

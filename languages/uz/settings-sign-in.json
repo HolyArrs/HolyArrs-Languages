@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Kirish sahifasida Parolni unutdingizmi? ni ko'rsatish",
 	"settings.signIn.forgotNote": "Egasi server jurnalidan bir martalik kod oladi. Odamlar yagona kirish orqali kirsa, uni o'chiring. reset-owner buyrug'i baribir ishlaydi.",
 	"settings.signIn.forgotShown": "Parolni unutdingizmi? yoqilgan",
-	"settings.signIn.forgotHidden": "Parolni unutdingizmi? o'chirilgan"
+	"settings.signIn.forgotHidden": "Parolni unutdingizmi? o'chirilgan",
+	"settings.signIn.apiKeysNoteMine": "O‘zingiznikini Mening hisobimda yarating va bekor qiling"
 }

@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Λίστες παρακολούθησης WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr λίστα παρακολούθησης αιτήματα client id κλειδί εφαρμογής",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Η λίστα παρακολούθησής μου στο WeTrakr",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr λίστα παρακολούθησης αιτήματα σύνδεση ο λογαριασμός μου"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr λίστα παρακολούθησης αιτήματα σύνδεση ο λογαριασμός μου",
+	"settings.index.account.keys-me.my-api-keys.label": "Τα κλειδιά API μου",
+	"settings.index.account.keys-me.my-api-keys.words": "api key κλειδί token διακριτικό δημιουργία ανάκληση επαναφορά λογαριασμός μου"
 }

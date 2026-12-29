@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Sampéyan tambahaké menyang Pustaka",
 	"downloads.hl.addedAskYou": "Ditambahaké sawisé sampéyan jaluk",
 	"downloads.hpage.view": "Tampilan riwayat",
-	"downloads.hpage.groups": "Saka grup sing sampéyan etutaké"
+	"downloads.hpage.groups": "Saka grup sing sampéyan etutaké",
+	"downloads.rm.hideNotImported": "Sing durung ana ing Pustaka ora bakal diimpor saka kéné, lan HolyArrs bisa ngundhuh manèh.",
+	"downloads.ot.kindIndexerFlag": "tandha indexer",
+	"downloads.ot.k.indexer_flag": "Tandha indexer",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "Freeleech 75%",
+	"downloads.ot.flag.halfleech": "Freeleech separo (50%)",
+	"downloads.ot.flag.freeleech_25": "Freeleech 25%",
+	"downloads.ot.flag.double_upload": "Unggahan dobel",
+	"downloads.ot.flag.internal": "Internal",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Di-nuke",
+	"downloads.ot.flag.subtitles": "Ana subtitelé",
+	"downloads.ot.flag.golden": "Golden (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Disetujoni (PassThePopcorn)"
 }

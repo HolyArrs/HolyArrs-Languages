@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "All Requête fänkt hei un",
 	"settings.api.openapiHint": "Déi ganz API an engem Fichier, fir Programméiertools",
 	"settings.api.openFile": "Fichier opmaachen",
-	"settings.api.exampleHint": "Setz an denger Shell fir d'éischt HOLYARRS_KEY op däi Schlëssel."
+	"settings.api.exampleHint": "Setz an denger Shell fir d'éischt HOLYARRS_KEY op däi Schlëssel.",
+	"settings.api.keysMine": "Deng eege Schlëssele leess du a <a>Mäi Kont</a> un a zitts se do zeréck."
 }

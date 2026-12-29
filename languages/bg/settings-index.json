@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Списъци за гледане в WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr списък за гледане заявки client id ключ на приложението",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Моят списък за гледане в WeTrakr",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr списък за гледане заявки вход моят профил"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr списък за гледане заявки вход моят профил",
+	"settings.index.account.keys-me.my-api-keys.label": "Моите API ключове",
+	"settings.index.account.keys-me.my-api-keys.words": "api ключ токен създаване отмяна нулиране моят акаунт"
 }

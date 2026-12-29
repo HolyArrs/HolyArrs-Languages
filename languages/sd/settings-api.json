@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "هر ڪال هتان شروع ٿئي ٿي",
 	"settings.api.openapiHint": "سڄي API هڪ فائيل ۾، ڪوڊ جي اوزارن لاءِ",
 	"settings.api.openFile": "فائيل کوليو",
-	"settings.api.exampleHint": "پهرين پنهنجي شيل ۾ HOLYARRS_KEY کي پنهنجي چاٻيءَ تي سيٽ ڪريو."
+	"settings.api.exampleHint": "پهرين پنهنجي شيل ۾ HOLYARRS_KEY کي پنهنجي چاٻيءَ تي سيٽ ڪريو.",
+	"settings.api.keysMine": "پنهنجون چاٻيون <a>منهنجو اڪائونٽ</a> ۾ ٺاهيو ۽ منسوخ ڪريو."
 }

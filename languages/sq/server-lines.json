@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "shtojcat nuk janë vendosur në këtë version",
 	"server.accounts.finish-setup-on-the-home-network": "Përfundoni konfigurimin së pari në rrjetin e shtëpisë.",
 	"server.accounts.api-key-changed": "Çelësi API {label} u ndryshua",
-	"server.accounts.only-the-owner-and-admins-may-2": "vetëm pronari dhe administratorët mund ta ndryshojnë një çelës, të hyrë",
 	"server.metadata.your-router-or-vpn-is-sending": "Router-i ose VPN-ja juaj po e dërgon HolyArrs në një adresë të rreme (198.18.x.x). Kjo vjen zakonisht nga Clash ose Surge. Shtoni {host} në listën e tij direkte.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Router-i ose VPN-ja juaj po e dërgon HolyArrs në një adresë të rreme (198.18.x.x). Kjo vjen zakonisht nga Clash ose Surge. Shtoni {host} në listën e tij direkte. Nëse s'ndihmon, vendosni HOLYARRS_ALLOW_FAKEIP=1 dhe rinisni HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "dërgoni {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "ngjit vetëm vetë çelësin, jo një lidhje të tërë apo cookie",
 	"server.sources.needs-your-browser-cookie": "{name} kërkon cookie të shfletuesit tënd",
 	"server.sources.needs-your-user-id-and-your": "{name} kërkon ID-në tënde të përdoruesit dhe passkey-n tënd",
-	"server.sources.couldn-t-get-the-list-of": "lista e faqeve nuk u mor dot; kontrollo që HolyArrs mund të lidhet me internetin"
+	"server.sources.couldn-t-get-the-list-of": "lista e faqeve nuk u mor dot; kontrollo që HolyArrs mund të lidhet me internetin",
+	"server.accounts.sign-in-to-change-a-key-line": "hyni për të ndryshuar një çelës; një çelës nuk mund të ndryshojë tjetrin",
+	"server.accounts.sign-in-to-make-an-api": "hyni për të krijuar një çelës API; një çelës nuk mund ta krijojë",
+	"server.accounts.an-ai-key-needs-the-settings": "një çelës AI kërkon lejen e cilësimeve, ashtu si lidhja e një aplikacioni AI",
+	"server.accounts.you-hold-as-many-api-keys": "keni aq çelësa API sa lejohet për një person; revokoni një më parë",
+	"server.accounts.sign-in-to-revoke-an-api": "hyni për të revokuar një çelës API; një çelës nuk mund ta revokojë",
+	"server.accounts.that-label-is-kept-for-the": "ky emër është i rezervuar për lidhjen e kalendarit",
+	"server.accounts.sign-in-to-remove-an-app": "hyni për të hequr hyrjen e një aplikacioni; një çelës nuk mund ta heqë",
+	"server.accounts.manage-your-api-keys-on-the": "menaxhoni çelësat API në adresën kryesore të HolyArrs; në këtë mund të bëni më pak",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "mund të fshihen vetëm punët e përfunduara ose të dështuara; këto janë ende në punë",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; asnjë skedar nuk zhvendoset as riemërtohet",
+	"server.migrate.its-library-folder-is-not-on-2": "dosja e tij e Bibliotekës {library} nuk është në këtë server dhe këtu s'ka dosje Biblioteke për {folderkind} ku të shtohet; shtoni një dhe importoni përsëri"
 }

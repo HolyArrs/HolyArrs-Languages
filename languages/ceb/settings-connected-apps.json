@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "Mga user ug access › Mga request",
 	"settings.requestApps.howTitle": "Unsaon pag-connect ug usa",
 	"settings.requestApps.how": "Sa request app, idugang ang HolyArrs isip Sonarr o Radarr server gamit ang address niini nga server ug usa ka API key. Unya mosulod sa HolyArrs ang mga request niini sama sa uban.",
-	"settings.requestApps.keyLink": "Pagkuha ug API key sa Mga API key ›",
+	"settings.requestApps.keyLink": "Pagkuha ug Sonarr o Radarr key sa Mga setting › API",
 	"settings.downloadApps.intro": "Kausa ra i-set up ang mga download ug indexer app, sa Mga download.",
 	"settings.downloadApps.downloaders": "Mga downloader",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd ug ubang download app",

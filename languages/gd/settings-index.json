@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Liostaichean-coimhid WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "liosta-choimhid iarrtasan iuchair aplacaid wetrakr watchlist requests client id app key",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "An liosta-choimhid WeTrakr agam",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "liosta-choimhid iarrtasan clàraich a-steach an cunntas agam wetrakr watchlist requests sign in my account"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "liosta-choimhid iarrtasan clàraich a-steach an cunntas agam wetrakr watchlist requests sign in my account",
+	"settings.index.account.keys-me.my-api-keys.label": "Na h-iuchraichean API agam",
+	"settings.index.account.keys-me.my-api-keys.words": "iuchair api tòcan cruthaich cùl-ghairm ath-shuidhich an cunntas agam api key token make revoke reset my account"
 }

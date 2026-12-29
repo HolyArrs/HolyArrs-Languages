@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Adigaa ku daray Maktabadda",
 	"downloads.hl.addedAskYou": "Lagu daray codsigaaga ka dib",
 	"downloads.hpage.view": "Muuqaalka taariikhda",
-	"downloads.hpage.groups": "Laga keenay kooxaha aad raacdo"
+	"downloads.hpage.groups": "Laga keenay kooxaha aad raacdo",
+	"downloads.rm.hideNotImported": "Wixii aan weli ku jirin Maktabaddaada halkan lagama soo gelin doono, HolyArrs-na mar kale ayuu soo dejin karaa.",
+	"downloads.ot.kindIndexerFlag": "calaamadda indexer",
+	"downloads.ot.k.indexer_flag": "Calaamadda indexer",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Nus freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "Soo gelin labanlaab",
+	"downloads.ot.flag.internal": "Gudaha",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Wuxuu leeyahay qoraal-hoosaadyo",
+	"downloads.ot.flag.golden": "Dahabi (PassThePopcorn)",
+	"downloads.ot.flag.approved": "La ansixiyay (PassThePopcorn)"
 }

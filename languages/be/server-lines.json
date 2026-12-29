@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "у гэтай зборцы плагіны не наладжаны",
 	"server.accounts.finish-setup-on-the-home-network": "Спачатку скончыце наладку ў хатняй сетцы.",
 	"server.accounts.api-key-changed": "Зменены ключ API {label}",
-	"server.accounts.only-the-owner-and-admins-may-2": "змяняць ключ могуць толькі ўладальнік і адміністратары пасля ўваходу",
 	"server.metadata.your-router-or-vpn-is-sending": "Ваш маршрутызатар або VPN накіроўвае HolyArrs на падроблены адрас (198.18.x.x). Звычайна гэта робіць Clash або Surge. Дадайце {host} у спіс прамых злучэнняў гэтай праграмы.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Ваш маршрутызатар або VPN накіроўвае HolyArrs на падроблены адрас (198.18.x.x). Звычайна гэта робіць Clash або Surge. Дадайце {host} у спіс прамых злучэнняў гэтай праграмы. Калі гэта не дапаможа, задайце HOLYARRS_ALLOW_FAKEIP=1 і перазапусціце HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "адпраўце {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "устаўце толькі сам ключ, а не ўсю спасылку ці cookie",
 	"server.sources.needs-your-browser-cookie": "{name} патрабуе cookie вашага браўзера",
 	"server.sources.needs-your-user-id-and-your": "{name} патрабуе ваш id карыстальніка і passkey",
-	"server.sources.couldn-t-get-the-list-of": "не ўдалося атрымаць спіс сайтаў; праверце, што HolyArrs мае доступ да інтэрнэту"
+	"server.sources.couldn-t-get-the-list-of": "не ўдалося атрымаць спіс сайтаў; праверце, што HolyArrs мае доступ да інтэрнэту",
+	"server.accounts.sign-in-to-change-a-key-line": "увайдзіце, каб змяніць ключ; ключ не можа змяняць ключы",
+	"server.accounts.sign-in-to-make-an-api": "увайдзіце, каб стварыць ключ API; ключ не можа ствараць ключы",
+	"server.accounts.an-ai-key-needs-the-settings": "для ключа AI патрэбны дазвол на налады, як і для падключэння праграмы AI",
+	"server.accounts.you-hold-as-many-api-keys": "у вас ужо максімальная колькасць ключоў API на аднаго чалавека; спачатку адклічце адзін",
+	"server.accounts.sign-in-to-revoke-an-api": "увайдзіце, каб адклікаць ключ API; ключ не можа адклікаць ключы",
+	"server.accounts.that-label-is-kept-for-the": "гэтая назва зарэзервавана для спасылкі на каляндар",
+	"server.accounts.sign-in-to-remove-an-app": "увайдзіце, каб выдаліць уваход праграмы; ключ не можа яго выдаліць",
+	"server.accounts.manage-your-api-keys-on-the": "кіруйце ключамі API на асноўным адрасе HolyArrs; на гэтым вам дазволена менш",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "схаваць можна толькі завершаныя або няўдалыя заданні; гэтыя яшчэ выконваюцца",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; ніводзін файл не перамяшчаецца і не перайменоўваецца",
+	"server.migrate.its-library-folder-is-not-on-2": "яго папкі бібліятэкі {library} няма на гэтым серверы, і тут няма папкі бібліятэкі тыпу {folderkind}, каб дадаць яго туды; дадайце яе і імпартуйце зноў"
 }

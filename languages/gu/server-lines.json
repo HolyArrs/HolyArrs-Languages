@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "આ બિલ્ડમાં પ્લગઇન સેટ નથી",
 	"server.accounts.finish-setup-on-the-home-network": "પહેલા ઘરના નેટવર્ક પર સેટઅપ પૂરું કરો.",
 	"server.accounts.api-key-changed": "API કી {label} બદલી",
-	"server.accounts.only-the-owner-and-admins-may-2": "ફક્ત માલિક અને એડમિન, સાઇન ઇન કરીને, કી બદલી શકે",
 	"server.metadata.your-router-or-vpn-is-sending": "તમારું રાઉટર કે VPN HolyArrs ને નકલી સરનામે (198.18.x.x) મોકલે છે. આ સામાન્ય રીતે Clash કે Surge થી આવે છે. {host} ને તેની direct યાદીમાં ઉમેરો.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "તમારું રાઉટર કે VPN HolyArrs ને નકલી સરનામે (198.18.x.x) મોકલે છે. આ સામાન્ય રીતે Clash કે Surge થી આવે છે. {host} ને તેની direct યાદીમાં ઉમેરો. જો તેનાથી મદદ ન મળે, તો HOLYARRS_ALLOW_FAKEIP=1 સેટ કરો અને HolyArrs રીસ્ટાર્ટ કરો.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "{\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false} મોકલો",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "ફક્ત કી પોતે પેસ્ટ કરો, આખી લિંક કે કૂકી નહીં",
 	"server.sources.needs-your-browser-cookie": "{name} ને તમારી બ્રાઉઝર કૂકી જોઈએ",
 	"server.sources.needs-your-user-id-and-your": "{name} ને તમારું યુઝર id અને તમારી passkey જોઈએ",
-	"server.sources.couldn-t-get-the-list-of": "સાઇટ્સની યાદી મળી શકી નહીં; HolyArrs ઇન્ટરનેટ સુધી પહોંચી શકે છે તે તપાસો"
+	"server.sources.couldn-t-get-the-list-of": "સાઇટ્સની યાદી મળી શકી નહીં; HolyArrs ઇન્ટરનેટ સુધી પહોંચી શકે છે તે તપાસો",
+	"server.accounts.sign-in-to-change-a-key-line": "કી બદલવા સાઇન ઇન કરો; કી બીજી કી બદલી શકતી નથી",
+	"server.accounts.sign-in-to-make-an-api": "API key બનાવવા સાઇન ઇન કરો; કી નવી કી બનાવી શકતી નથી",
+	"server.accounts.an-ai-key-needs-the-settings": "AI કી માટે સેટિંગ્સની પરવાનગી જોઈએ, જેમ AI ઍપ જોડવા માટે જોઈએ છે",
+	"server.accounts.you-hold-as-many-api-keys": "એક વ્યક્તિ રાખી શકે એટલી API keys તમારી પાસે છે; પહેલાં એક રદ કરો",
+	"server.accounts.sign-in-to-revoke-an-api": "API key રદ કરવા સાઇન ઇન કરો; કી બીજી કી રદ કરી શકતી નથી",
+	"server.accounts.that-label-is-kept-for-the": "તે લેબલ કેલેન્ડર લિંક માટે રાખેલું છે",
+	"server.accounts.sign-in-to-remove-an-app": "ઍપનું સાઇન-ઇન દૂર કરવા સાઇન ઇન કરો; કી તેને દૂર કરી શકતી નથી",
+	"server.accounts.manage-your-api-keys-on-the": "તમારી API keys HolyArrsના મુખ્ય સરનામે મેનેજ કરો; આ સરનામે તમે ઓછું કરી શકો છો",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "માત્ર પૂરાં થયેલાં કે નિષ્ફળ કામ જ છુપાવી શકાય; આ હજી ચાલુ છે",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; કોઈ ફાઇલ ખસેડાતી નથી કે તેનું નામ બદલાતું નથી",
+	"server.migrate.its-library-folder-is-not-on-2": "તેનું લાઇબ્રેરી ફોલ્ડર {library} આ સર્વર પર નથી, અને તેને ઉમેરવા અહીં કોઈ {folderkind} લાઇબ્રેરી ફોલ્ડર નથી; એક ઉમેરો અને ફરી ઇમ્પોર્ટ કરો"
 }

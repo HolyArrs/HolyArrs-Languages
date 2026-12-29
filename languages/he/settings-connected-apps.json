@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "משתמשים וגישה › בקשות",
 	"settings.requestApps.howTitle": "איך לחבר אפליקציה",
 	"settings.requestApps.how": "באפליקציית הבקשות, יש להוסיף את HolyArrs כשרת Sonarr או Radarr עם הכתובת של השרת הזה ומפתח API. הבקשות שלה יגיעו אז ל־HolyArrs כמו כל בקשה אחרת.",
-	"settings.requestApps.keyLink": "קבלת מפתח API במפתחות API ›",
+	"settings.requestApps.keyLink": "קבל מפתח Sonarr או Radarr בהגדרות › API",
 	"settings.downloadApps.intro": "אפליקציות הורדה ואינדקסרים מוגדרים פעם אחת, בהורדות.",
 	"settings.downloadApps.downloaders": "מורידים",
 	"settings.downloadApps.downloadersWhat": "qBittorrent,‏ SABnzbd ואפליקציות הורדה אחרות",

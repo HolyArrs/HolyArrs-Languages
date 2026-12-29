@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Пӯшидан",
 	"arrapi.seerr.deleteFiles": "Ба ин барномаҳо иҷозат додан, ки файлҳоро нест кунанд",
 	"arrapi.seerr.deleteFilesHint": "Seerr калидҳоро бе рамзгузорӣ нигоҳ медорад. Агар лозим набошад, хомӯш гузоред.",
-	"arrapi.keys.signIn": "Барои идораи калидҳои API бо ниҳонвожаи худ ворид шавед.",
 	"arrapi.keys.makeFail": "Калид сохта нашуд",
 	"arrapi.keys.revokeConfirm": "Калиди API «{label}» бозпас гирифта шавад? Ҳар чи онро истифода мебарад, аз кор мемонад.",
 	"arrapi.keys.revoked": "Калиди API бозпас гирифта шуд",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "Тасдиқ кардан",
 	"arrapi.aiApprove.deny": "Рад кардан",
 	"arrapi.aiApprove.approved": "Тасдиқ шуд. Ба барномаи зеҳни сунъӣ бигӯед, ки идома диҳад.",
-	"arrapi.aiApprove.denied": "Рад шуд. Барномаи зеҳни сунъӣ инро иҷро карда наметавонад."
+	"arrapi.aiApprove.denied": "Рад шуд. Барномаи зеҳни сунъӣ инро иҷро карда наметавонад.",
+	"arrapi.keys.browserSignIn": "Барои идораи калидҳои худ тавассути браузер бе калиди API ворид шавед.",
+	"arrapi.keys.signInAgain": "Барои идораи калидҳои API аз нав ворид шавед.",
+	"arrapi.keys.revokeName": "Бозпас гирифтани {label}",
+	"arrapi.keys.everyone": "Калидҳои ҳама",
+	"arrapi.keys.desc": "Ба барномаҳои дигар иҷозат диҳед, ки аз номи шумо амал кунанд. Калид ҳеҷ гоҳ аз он чи ба шумо иҷозат аст, зиёдтар намекунад.",
+	"arrapi.keys.scope": "Чӣ кор карда метавонад",
+	"arrapi.keys.scopeReadWrite": "Дидан ва тағйир додан",
+	"arrapi.keys.scopeRead": "Танҳо дидан",
+	"arrapi.keys.scopeAll": "Ҳар он чи шумо метавонед",
+	"arrapi.keys.of": "Калиди {owner}",
+	"arrapi.keys.setPassword": "Барои сохтан ё бозпас гирифтани калидҳои API дар «Ҳисоби ман» <a>ниҳонвожа гузоред</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Вуруд тавассути прокси боэътимод тасдиқ карда наметавонад, ки ин шумоед. Барои сохтан ё бозпас гирифтани калидҳои API дар Танзимот › Одамон аз соҳиб ниҳонвожа пурсед."
 }

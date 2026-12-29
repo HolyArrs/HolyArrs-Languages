@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Hər çağırış buradan başlayır",
 	"settings.api.openapiHint": "Bütün API bir faylda, kod alətləri üçün",
 	"settings.api.openFile": "Faylı aç",
-	"settings.api.exampleHint": "Əvvəlcə shell-də HOLYARRS_KEY dəyişənini açarınıza bərabər edin."
+	"settings.api.exampleHint": "Əvvəlcə shell-də HOLYARRS_KEY dəyişənini açarınıza bərabər edin.",
+	"settings.api.keysMine": "Öz açarlarınızı <a>Hesabım</a> bölməsində yaradın və ləğv edin."
 }

@@ -406,7 +406,6 @@
 	"mediafiles.poster.notKept": "Не се поддържа актуален",
 	"mediafiles.poster.open": "Отваряне",
 	"mediafiles.toolbar.label": "Изглед на библиотеката",
-	"mediafiles.toolbar.shelf": "Показване на филми, сериали или музика. Сега: {now}",
 	"mediafiles.toolbar.rows": "Редове",
 	"mediafiles.toolbar.banners": "Банери",
 	"mediafiles.toolbar.posters": "Постери",

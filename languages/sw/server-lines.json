@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "programu-jalizi hazijawekwa kwenye toleo hili",
 	"server.accounts.finish-setup-on-the-home-network": "Maliza usanidi kwenye mtandao wa nyumbani kwanza.",
 	"server.accounts.api-key-changed": "Ufunguo wa API {label} umebadilishwa",
-	"server.accounts.only-the-owner-and-admins-may-2": "ni mmiliki na wasimamizi pekee wanaoweza kubadilisha ufunguo, wakiwa wameingia",
 	"server.metadata.your-router-or-vpn-is-sending": "Router au VPN yako inapeleka HolyArrs kwenye anwani bandia (198.18.x.x). Kwa kawaida hii hutoka kwa Clash au Surge. Ongeza {host} kwenye orodha yake ya moja kwa moja.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Router au VPN yako inapeleka HolyArrs kwenye anwani bandia (198.18.x.x). Kwa kawaida hii hutoka kwa Clash au Surge. Ongeza {host} kwenye orodha yake ya moja kwa moja. Ikiwa hilo halisaidii, weka HOLYARRS_ALLOW_FAKEIP=1 na uwashe upya HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "tuma {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "bandika ufunguo wenyewe tu, si kiungo kizima wala kuki",
 	"server.sources.needs-your-browser-cookie": "{name} inahitaji kuki ya kivinjari chako",
 	"server.sources.needs-your-user-id-and-your": "{name} inahitaji kitambulisho chako cha mtumiaji na passkey yako",
-	"server.sources.couldn-t-get-the-list-of": "imeshindwa kupata orodha ya tovuti; kagua kwamba HolyArrs inaweza kufikia intaneti"
+	"server.sources.couldn-t-get-the-list-of": "imeshindwa kupata orodha ya tovuti; kagua kwamba HolyArrs inaweza kufikia intaneti",
+	"server.accounts.sign-in-to-change-a-key-line": "ingia ili kubadilisha ufunguo; ufunguo hauwezi kubadilisha ufunguo",
+	"server.accounts.sign-in-to-make-an-api": "ingia ili kutengeneza ufunguo wa API; ufunguo hauwezi kutengeneza ufunguo",
+	"server.accounts.an-ai-key-needs-the-settings": "ufunguo wa AI unahitaji ruhusa ya mipangilio, kama ilivyo kuunganisha programu ya AI",
+	"server.accounts.you-hold-as-many-api-keys": "una funguo nyingi za API kadiri mtu anavyoruhusiwa; batilisha mmoja kwanza",
+	"server.accounts.sign-in-to-revoke-an-api": "ingia ili kubatilisha ufunguo wa API; ufunguo hauwezi kubatilisha ufunguo",
+	"server.accounts.that-label-is-kept-for-the": "lebo hiyo imehifadhiwa kwa kiungo cha kalenda",
+	"server.accounts.sign-in-to-remove-an-app": "ingia ili kuondoa uingiaji wa programu; ufunguo hauwezi kuuondoa",
+	"server.accounts.manage-your-api-keys-on-the": "simamia funguo zako za API kwenye anwani kuu ya HolyArrs; hapa unaruhusiwa machache",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "kazi zilizokamilika au zilizoshindikana tu ndizo zinaweza kufichwa; hizi bado zinaendelea",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; hakuna faili inayohamishwa wala kubadilishwa jina",
+	"server.migrate.its-library-folder-is-not-on-2": "folda yake ya Maktaba {library} haiko kwenye seva hii, na hakuna folda ya Maktaba ya {folderkind} hapa ya kuiongezea; ongeza moja kisha uingize tena"
 }

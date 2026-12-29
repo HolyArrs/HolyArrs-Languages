@@ -406,7 +406,6 @@
 	"mediafiles.poster.notKept": "Не держится актуальным",
 	"mediafiles.poster.open": "Открыть",
 	"mediafiles.toolbar.label": "Вид Медиатеки",
-	"mediafiles.toolbar.shelf": "Показать фильмы, сериалы или музыку. Сейчас: {now}",
 	"mediafiles.toolbar.rows": "Строки",
 	"mediafiles.toolbar.banners": "Баннеры",
 	"mediafiles.toolbar.posters": "Постеры",

@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Tutup",
 	"arrapi.seerr.deleteFiles": "Idinana aplikasi iki mbusak file",
 	"arrapi.seerr.deleteFilesHint": "Seerr nyimpen kunci minangka tèks biyasa. Jarna nonaktif kajaba yèn butuh.",
-	"arrapi.keys.signIn": "Mlebu nganggo tembung sandi sampéyan kanggo ngelola kunci API.",
 	"arrapi.keys.makeFail": "Ora bisa nggawé kunci",
 	"arrapi.keys.revokeConfirm": "Cabut kunci API “{label}”? Apa waé sing nganggo kunci iki ora bisa mlaku manèh.",
 	"arrapi.keys.revoked": "Kunci API wis dicabut",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "Setujoni",
 	"arrapi.aiApprove.deny": "Tolak",
 	"arrapi.aiApprove.approved": "Disetujoni. Kandhanana aplikasi AI supaya nerusaké.",
-	"arrapi.aiApprove.denied": "Ditolak. Aplikasi AI ora bisa nindakaké iki."
+	"arrapi.aiApprove.denied": "Ditolak. Aplikasi AI ora bisa nindakaké iki.",
+	"arrapi.keys.browserSignIn": "Mlebu liwat browser tanpa kunci API kanggo ngelola kuncimu.",
+	"arrapi.keys.signInAgain": "Mlebu manèh kanggo ngelola kunci API.",
+	"arrapi.keys.revokeName": "Cabut {label}",
+	"arrapi.keys.everyone": "Kunciné kabèh wong",
+	"arrapi.keys.desc": "Olèhna aplikasi liya tumindak minangka sampéyan. Kunci ora tau bisa luwih saka sing olèh sampéyan tindakaké.",
+	"arrapi.keys.scope": "Apa sing olèh ditindakaké",
+	"arrapi.keys.scopeReadWrite": "Ndeleng lan ngowahi",
+	"arrapi.keys.scopeRead": "Mung ndeleng",
+	"arrapi.keys.scopeAll": "Kabèh sing olèh sampéyan tindakaké",
+	"arrapi.keys.of": "Kunci duwèké {owner}",
+	"arrapi.keys.setPassword": "<a>Setèl tembung sandi</a> ing Akunku kanggo gawé utawa nyabut kunci API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Mlebu liwat proxy sing dipercaya ora bisa mesthèkaké yèn iki sampéyan. Kanggo gawé utawa nyabut kunci API, jaluka tembung sandi marang sing duwé ing Setèlan › Wong."
 }

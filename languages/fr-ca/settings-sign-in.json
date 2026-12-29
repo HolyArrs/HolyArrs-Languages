@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Afficher Mot de passe oublié? sur la page de connexion",
 	"settings.signIn.forgotNote": "Le propriétaire reçoit un code à usage unique dans le journal du serveur. Désactivez-le si les gens se connectent par authentification unique. La commande reset-owner marche toujours.",
 	"settings.signIn.forgotShown": "Mot de passe oublié? est activé",
-	"settings.signIn.forgotHidden": "Mot de passe oublié? est désactivé"
+	"settings.signIn.forgotHidden": "Mot de passe oublié? est désactivé",
+	"settings.signIn.apiKeysNoteMine": "Créez et révoquez les vôtres dans Mon compte"
 }

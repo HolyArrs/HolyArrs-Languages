@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Рӯйхатҳои тамошои WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr рӯйхати тамошо дархостҳо client id калиди барнома",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Рӯйхати тамошои ман дар WeTrakr",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr рӯйхати тамошо дархостҳо вуруд ҳисоби ман"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr рӯйхати тамошо дархостҳо вуруд ҳисоби ман",
+	"settings.index.account.keys-me.my-api-keys.label": "Калидҳои API-и ман",
+	"settings.index.account.keys-me.my-api-keys.words": "api калид key token токен сохтан бозпас гирифтан аз нав танзим ҳисоби ман"
 }

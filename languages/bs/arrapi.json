@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Zatvori",
 	"arrapi.seerr.deleteFiles": "Dopusti ovim aplikacijama brisanje datoteka",
 	"arrapi.seerr.deleteFilesHint": "Seerr čuva ključeve kao običan tekst. Ostavi isključeno ako nije potrebno.",
-	"arrapi.keys.signIn": "Prijavi se lozinkom za upravljanje API ključevima.",
 	"arrapi.keys.makeFail": "Ključ se nije mogao napraviti",
 	"arrapi.keys.revokeConfirm": "Opozvati API ključ \"{label}\"? Sve što ga koristi prestaje raditi.",
 	"arrapi.keys.revoked": "API ključ je opozvan",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "Odobri",
 	"arrapi.aiApprove.deny": "Odbij",
 	"arrapi.aiApprove.approved": "Odobreno. Reci AI aplikaciji da nastavi.",
-	"arrapi.aiApprove.denied": "Odbijeno. AI aplikacija to ne može učiniti."
+	"arrapi.aiApprove.denied": "Odbijeno. AI aplikacija to ne može učiniti.",
+	"arrapi.keys.browserSignIn": "Prijavi se kroz preglednik bez API ključa da upravljaš svojim ključevima.",
+	"arrapi.keys.signInAgain": "Prijavi se ponovo da upravljaš API ključevima.",
+	"arrapi.keys.revokeName": "Opozovi {label}",
+	"arrapi.keys.everyone": "Svačiji ključevi",
+	"arrapi.keys.desc": "Dozvoli drugim aplikacijama da rade u tvoje ime. Ključ nikad ne radi više nego što ti smiješ.",
+	"arrapi.keys.scope": "Šta smije raditi",
+	"arrapi.keys.scopeReadWrite": "Gledanje i mijenjanje",
+	"arrapi.keys.scopeRead": "Samo gledanje",
+	"arrapi.keys.scopeAll": "Sve što ti smiješ",
+	"arrapi.keys.of": "Ključ osobe {owner}",
+	"arrapi.keys.setPassword": "<a>Postavi lozinku</a> u Mom računu da praviš ili opozivaš API ključeve.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Prijava putem pouzdanog proxyja ne može potvrditi da si to ti. Da praviš ili opozivaš API ključeve, zatraži lozinku od vlasnika u Postavke › Ljudi."
 }

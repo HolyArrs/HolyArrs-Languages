@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Isara",
 	"arrapi.seerr.deleteFiles": "Hayaang mag-delete ng file ang mga app na ito",
 	"arrapi.seerr.deleteFilesHint": "Nagtatago ang Seerr ng mga key bilang plain text. Iwang naka-off maliban kung kailangan.",
-	"arrapi.keys.signIn": "Mag-sign in gamit ang password mo para mapamahalaan ang mga API key.",
 	"arrapi.keys.makeFail": "Hindi nakagawa ng key",
 	"arrapi.keys.revokeConfirm": "I-revoke ang API key na \"{label}\"? Titigil sa paggana ang anumang gumagamit nito.",
 	"arrapi.keys.revoked": "Na-revoke ang API key",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "Aprubahan",
 	"arrapi.aiApprove.deny": "Tanggihan",
 	"arrapi.aiApprove.approved": "Naaprubahan. Sabihin sa AI app na ituloy.",
-	"arrapi.aiApprove.denied": "Tinanggihan. Hindi ito magagawa ng AI app."
+	"arrapi.aiApprove.denied": "Tinanggihan. Hindi ito magagawa ng AI app.",
+	"arrapi.keys.browserSignIn": "Mag-sign in sa browser nang walang API key para pamahalaan ang mga key mo.",
+	"arrapi.keys.signInAgain": "Mag-sign in ulit para pamahalaan ang mga API key.",
+	"arrapi.keys.revokeName": "I-revoke ang {label}",
+	"arrapi.keys.everyone": "Mga key ng lahat",
+	"arrapi.keys.desc": "Hayaang kumilos ang ibang app bilang ikaw. Hindi kailanman hihigit ang key sa puwede mong gawin.",
+	"arrapi.keys.scope": "Ano ang puwede nitong gawin",
+	"arrapi.keys.scopeReadWrite": "Tumingin at magbago",
+	"arrapi.keys.scopeRead": "Tumingin lang",
+	"arrapi.keys.scopeAll": "Lahat ng puwede mong gawin",
+	"arrapi.keys.of": "Key ni {owner}",
+	"arrapi.keys.setPassword": "<a>Magtakda ng password</a> sa Ang account ko para gumawa o mag-revoke ng mga API key.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Hindi makumpirma ng sign-in sa pinagkakatiwalaang proxy na ikaw ito. Para gumawa o mag-revoke ng mga API key, humingi ng password sa owner sa Mga Setting › Mga Tao."
 }

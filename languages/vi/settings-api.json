@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Mọi lệnh gọi đều bắt đầu từ đây",
 	"settings.api.openapiHint": "Toàn bộ API trong một tệp, dành cho công cụ lập trình",
 	"settings.api.openFile": "Mở tệp",
-	"settings.api.exampleHint": "Trước tiên hãy đặt HOLYARRS_KEY thành khóa của bạn trong shell."
+	"settings.api.exampleHint": "Trước tiên hãy đặt HOLYARRS_KEY thành khóa của bạn trong shell.",
+	"settings.api.keysMine": "Tạo và thu hồi khóa của riêng bạn trong <a>Tài khoản của tôi</a>."
 }

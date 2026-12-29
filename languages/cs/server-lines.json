@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "pluginy nejsou v této verzi nastavené",
 	"server.accounts.finish-setup-on-the-home-network": "Nejprve dokončete nastavení v domácí síti.",
 	"server.accounts.api-key-changed": "Klíč API {label} změněn",
-	"server.accounts.only-the-owner-and-admins-may-2": "klíč smí změnit jen vlastník a správci, po přihlášení",
 	"server.metadata.your-router-or-vpn-is-sending": "Váš router nebo VPN posílá HolyArrs na falešnou adresu (198.18.x.x). Obvykle to způsobuje Clash nebo Surge. Přidejte {host} do jeho seznamu přímých připojení.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Váš router nebo VPN posílá HolyArrs na falešnou adresu (198.18.x.x). Obvykle to způsobuje Clash nebo Surge. Přidejte {host} do jeho seznamu přímých připojení. Pokud to nepomůže, nastavte HOLYARRS_ALLOW_FAKEIP=1 a restartujte HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "pošlete {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "vložte jen samotný klíč, ne celý odkaz ani cookie",
 	"server.sources.needs-your-browser-cookie": "{name} potřebuje cookie z vašeho prohlížeče",
 	"server.sources.needs-your-user-id-and-your": "{name} potřebuje vaše ID uživatele a passkey",
-	"server.sources.couldn-t-get-the-list-of": "seznam webů se nepodařilo stáhnout; zkontrolujte, zda se HolyArrs dostane na internet"
+	"server.sources.couldn-t-get-the-list-of": "seznam webů se nepodařilo stáhnout; zkontrolujte, zda se HolyArrs dostane na internet",
+	"server.accounts.sign-in-to-change-a-key-line": "pro změnu klíče se přihlaste; klíč nemůže měnit klíče",
+	"server.accounts.sign-in-to-make-an-api": "pro vytvoření klíče API se přihlaste; klíč nemůže vytvářet klíče",
+	"server.accounts.an-ai-key-needs-the-settings": "klíč AI vyžaduje oprávnění k nastavení, stejně jako připojení aplikace AI",
+	"server.accounts.you-hold-as-many-api-keys": "máte nejvyšší počet klíčů API na osobu; nejprve některý zrušte",
+	"server.accounts.sign-in-to-revoke-an-api": "pro zrušení klíče API se přihlaste; klíč nemůže rušit klíče",
+	"server.accounts.that-label-is-kept-for-the": "tento název je vyhrazen pro odkaz na kalendář",
+	"server.accounts.sign-in-to-remove-an-app": "pro odebrání přihlášení aplikace se přihlaste; klíč ho odebrat nemůže",
+	"server.accounts.manage-your-api-keys-on-the": "klíče API spravujte na hlavní adrese HolyArrs; na této smíte méně",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "skrýt lze jen dokončené nebo neúspěšné úlohy; tyto stále běží",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; žádný soubor se nepřesune ani nepřejmenuje",
+	"server.migrate.its-library-folder-is-not-on-2": "jeho složka Knihovny {library} na tomto serveru není a není tu žádná složka Knihovny typu {folderkind}, kam ho přidat; nějakou přidejte a importujte znovu"
 }

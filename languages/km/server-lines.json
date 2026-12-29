@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "កម្មវិធីជំនួយមិនត្រូវបានរៀបចំក្នុងកំណែនេះទេ",
 	"server.accounts.finish-setup-on-the-home-network": "បញ្ចប់ការរៀបចំនៅលើបណ្ដាញផ្ទះជាមុនសិន។",
 	"server.accounts.api-key-changed": "បានប្ដូរ API key {label}",
-	"server.accounts.only-the-owner-and-admins-may-2": "មានតែម្ចាស់ និងអ្នកគ្រប់គ្រងប៉ុណ្ណោះអាចប្ដូរ key ដោយបានចូល",
 	"server.metadata.your-router-or-vpn-is-sending": "រ៉ោតទ័រ ឬ VPN របស់អ្នកកំពុងបញ្ជូន HolyArrs ទៅអាសយដ្ឋានក្លែងក្លាយ (198.18.x.x)។ ជាធម្មតាវាមកពី Clash ឬ Surge។ បន្ថែម {host} ទៅបញ្ជីផ្ទាល់របស់វា។",
 	"server.metadata.your-router-or-vpn-is-sending-2": "រ៉ោតទ័រ ឬ VPN របស់អ្នកកំពុងបញ្ជូន HolyArrs ទៅអាសយដ្ឋានក្លែងក្លាយ (198.18.x.x)។ ជាធម្មតាវាមកពី Clash ឬ Surge។ បន្ថែម {host} ទៅបញ្ជីផ្ទាល់របស់វា។ បើមិនជួយទេ កំណត់ HOLYARRS_ALLOW_FAKEIP=1 ហើយចាប់ផ្ដើម HolyArrs ឡើងវិញ។",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "ផ្ញើ {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "បិទភ្ជាប់តែសោខ្លួនវាប៉ុណ្ណោះ មិនមែនតំណទាំងមូល ឬ cookie ទេ",
 	"server.sources.needs-your-browser-cookie": "{name} ត្រូវការ cookie កម្មវិធីរុករករបស់អ្នក",
 	"server.sources.needs-your-user-id-and-your": "{name} ត្រូវការ ID អ្នកប្រើ និង passkey របស់អ្នក",
-	"server.sources.couldn-t-get-the-list-of": "មិនអាចយកបញ្ជីគេហទំព័របានទេ; ពិនិត្យថា HolyArrs អាចភ្ជាប់អ៊ីនធឺណិតបាន"
+	"server.sources.couldn-t-get-the-list-of": "មិនអាចយកបញ្ជីគេហទំព័របានទេ; ពិនិត្យថា HolyArrs អាចភ្ជាប់អ៊ីនធឺណិតបាន",
+	"server.accounts.sign-in-to-change-a-key-line": "ចូលដើម្បីប្តូរ key; key មិនអាចប្តូរ key បានទេ",
+	"server.accounts.sign-in-to-make-an-api": "ចូលដើម្បីបង្កើត API key; key មិនអាចបង្កើត key បានទេ",
+	"server.accounts.an-ai-key-needs-the-settings": "AI key ត្រូវការសិទ្ធិការកំណត់ ដូចការភ្ជាប់កម្មវិធី AI ដែរ",
+	"server.accounts.you-hold-as-many-api-keys": "អ្នកមាន API key ដល់ចំនួនអតិបរមាសម្រាប់ម្នាក់ហើយ; ដកហូតមួយជាមុនសិន",
+	"server.accounts.sign-in-to-revoke-an-api": "ចូលដើម្បីដកហូត API key; key មិនអាចដកហូត key បានទេ",
+	"server.accounts.that-label-is-kept-for-the": "ស្លាកនោះត្រូវបានរក្សាទុកសម្រាប់តំណប្រតិទិន",
+	"server.accounts.sign-in-to-remove-an-app": "ចូលដើម្បីលុបការចូលរបស់កម្មវិធី; key មិនអាចលុបបានទេ",
+	"server.accounts.manage-your-api-keys-on-the": "គ្រប់គ្រង API keys របស់អ្នកនៅអាសយដ្ឋានចម្បងរបស់ HolyArrs; នៅអាសយដ្ឋាននេះ អ្នកអាចធ្វើបានតិចជាង",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "អាចលាក់បានតែការងារដែលបានបញ្ចប់ ឬបរាជ័យ; ការងារទាំងនេះនៅកំពុងដំណើរការ",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; គ្មានឯកសារណាត្រូវបានផ្លាស់ទី ឬប្តូរឈ្មោះទេ",
+	"server.migrate.its-library-folder-is-not-on-2": "ថតបណ្ណាល័យ {library} របស់វាមិននៅលើម៉ាស៊ីនមេនេះទេ ហើយនៅទីនេះគ្មានថតបណ្ណាល័យ {folderkind} សម្រាប់បន្ថែមវាទេ; បន្ថែមមួយ រួចនាំចូលម្ដងទៀត"
 }

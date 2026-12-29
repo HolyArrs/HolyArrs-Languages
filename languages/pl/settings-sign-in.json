@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Pokazuj Nie pamiętasz hasła? na stronie logowania",
 	"settings.signIn.forgotNote": "Właściciel dostaje jednorazowy kod z logu serwera. Wyłącz to, jeśli wszyscy logują się przez logowanie jednokrotne. Polecenie reset-owner nadal działa.",
 	"settings.signIn.forgotShown": "Nie pamiętasz hasła? jest włączone",
-	"settings.signIn.forgotHidden": "Nie pamiętasz hasła? jest wyłączone"
+	"settings.signIn.forgotHidden": "Nie pamiętasz hasła? jest wyłączone",
+	"settings.signIn.apiKeysNoteMine": "Twórz i unieważniaj własne w Moim koncie"
 }

@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "nid yw ategion wedi'u sefydlu yn y fersiwn hon",
 	"server.accounts.finish-setup-on-the-home-network": "Gorffennwch y gosod ar y rhwydwaith cartref yn gyntaf.",
 	"server.accounts.api-key-changed": "Newidiwyd allwedd API {label}",
-	"server.accounts.only-the-owner-and-admins-may-2": "dim ond y perchennog a gweinyddwyr all newid allwedd, wedi mewngofnodi",
 	"server.metadata.your-router-or-vpn-is-sending": "Mae eich llwybrydd neu VPN yn anfon HolyArrs i gyfeiriad ffug (198.18.x.x). Daw hyn fel arfer o Clash neu Surge. Ychwanegwch {host} at ei restr uniongyrchol.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Mae eich llwybrydd neu VPN yn anfon HolyArrs i gyfeiriad ffug (198.18.x.x). Daw hyn fel arfer o Clash neu Surge. Ychwanegwch {host} at ei restr uniongyrchol. Os nad yw hynny'n helpu, gosodwch HOLYARRS_ALLOW_FAKEIP=1 ac ailgychwynnwch HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "anfonwch {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "gludwch yr allwedd ei hun yn unig, nid dolen gyfan na chwci",
 	"server.sources.needs-your-browser-cookie": "Mae {name} angen eich cwci porwr",
 	"server.sources.needs-your-user-id-and-your": "Mae {name} angen eich ID defnyddiwr a'ch passkey",
-	"server.sources.couldn-t-get-the-list-of": "methu cael y rhestr o safleoedd; gwiriwch y gall HolyArrs gyrraedd y rhyngrwyd"
+	"server.sources.couldn-t-get-the-list-of": "methu cael y rhestr o safleoedd; gwiriwch y gall HolyArrs gyrraedd y rhyngrwyd",
+	"server.accounts.sign-in-to-change-a-key-line": "mewngofnodwch i newid allwedd; ni all allwedd newid un",
+	"server.accounts.sign-in-to-make-an-api": "mewngofnodwch i wneud allwedd API; ni all allwedd wneud un",
+	"server.accounts.an-ai-key-needs-the-settings": "mae angen caniatâd y gosodiadau ar allwedd AI, fel wrth gysylltu ap AI",
+	"server.accounts.you-hold-as-many-api-keys": "mae gennych gymaint o allweddi API ag y caiff un person; dirymwch un yn gyntaf",
+	"server.accounts.sign-in-to-revoke-an-api": "mewngofnodwch i ddirymu allwedd API; ni all allwedd ddirymu un",
+	"server.accounts.that-label-is-kept-for-the": "mae'r label hwnnw wedi'i gadw ar gyfer dolen y calendr",
+	"server.accounts.sign-in-to-remove-an-app": "mewngofnodwch i dynnu mewngofnod ap; ni all allwedd dynnu un",
+	"server.accounts.manage-your-api-keys-on-the": "rheolwch eich allweddi API ar brif gyfeiriad HolyArrs; cewch wneud llai ar yr un hwn",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "dim ond tasgau sydd wedi gorffen neu fethu y gellir eu cuddio; mae'r rhain yn dal i redeg",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; ni chaiff unrhyw ffeil ei symud na'i hailenwi",
+	"server.migrate.its-library-folder-is-not-on-2": "nid yw ei ffolder Llyfrgell {library} ar y gweinydd hwn, ac nid oes ffolder Llyfrgell {folderkind} yma i'w ychwanegu ato; ychwanegwch un a mewnforiwch eto"
 }

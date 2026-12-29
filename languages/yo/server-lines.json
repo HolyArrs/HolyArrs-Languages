@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "a kò ṣètò plugin nínú ẹ̀yà HolyArrs yìí",
 	"server.accounts.finish-setup-on-the-home-network": "Kọ́kọ́ parí ìgbékalẹ̀ lórí nẹ́tíwọ́ọ̀kì ilé.",
 	"server.accounts.api-key-changed": "A ti yí kọ́kọ́rọ́ API {label} padà",
-	"server.accounts.only-the-owner-and-admins-may-2": "onínǹkan àti àwọn alábòójútó tó ti wọlé nìkan ló lè yí kọ́kọ́rọ́ padà",
 	"server.metadata.your-router-or-vpn-is-sending": "Router tàbí VPN rẹ ń darí HolyArrs sí àdírẹ́ẹ̀sì ayédèrú (198.18.x.x). Clash tàbí Surge ló sábà máa ń fa èyí. Fi {host} kún àtòkọ direct rẹ̀.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Router tàbí VPN rẹ ń darí HolyArrs sí àdírẹ́ẹ̀sì ayédèrú (198.18.x.x). Clash tàbí Surge ló sábà máa ń fa èyí. Fi {host} kún àtòkọ direct rẹ̀. Tí ìyẹn kò bá ràn ọ́ lọ́wọ́, yan HOLYARRS_ALLOW_FAKEIP=1, kí o sì tún HolyArrs bẹ̀rẹ̀.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "fi {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false} ránṣẹ́",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "lẹ kọ́kọ́rọ́ náà fúnra rẹ̀ nìkan, kì í ṣe gbogbo ìjápọ̀ tàbí cookie",
 	"server.sources.needs-your-browser-cookie": "{name} nílò cookie bíráúsà rẹ",
 	"server.sources.needs-your-user-id-and-your": "{name} nílò user id rẹ àti passkey rẹ",
-	"server.sources.couldn-t-get-the-list-of": "a kò lè gba àtòkọ ìkànnì; yẹ̀ ẹ́ wò pé HolyArrs lè dé íńtánẹ́ẹ̀tì"
+	"server.sources.couldn-t-get-the-list-of": "a kò lè gba àtòkọ ìkànnì; yẹ̀ ẹ́ wò pé HolyArrs lè dé íńtánẹ́ẹ̀tì",
+	"server.accounts.sign-in-to-change-a-key-line": "wọlé láti yí kọ́kọ́rọ́ padà; kọ́kọ́rọ́ kò lè yí kọ́kọ́rọ́ padà",
+	"server.accounts.sign-in-to-make-an-api": "wọlé láti ṣe kọ́kọ́rọ́ API; kọ́kọ́rọ́ kò lè ṣe kọ́kọ́rọ́",
+	"server.accounts.an-ai-key-needs-the-settings": "kọ́kọ́rọ́ AI nílò ìyọ̀nda ìṣètò, gẹ́gẹ́ bí sísopọ̀ áàpù AI ṣe nílò rẹ̀",
+	"server.accounts.you-hold-as-many-api-keys": "o ti ní iye kọ́kọ́rọ́ API tí ẹnì kan lè ní; kọ́kọ́ gba àṣẹ ọ̀kan padà",
+	"server.accounts.sign-in-to-revoke-an-api": "wọlé láti gba àṣẹ kọ́kọ́rọ́ API padà; kọ́kọ́rọ́ kò lè gba àṣẹ kọ́kọ́rọ́ padà",
+	"server.accounts.that-label-is-kept-for-the": "a ti ya orúkọ yẹn sọ́tọ̀ fún ìjápọ̀ kàlẹ́ńdà",
+	"server.accounts.sign-in-to-remove-an-app": "wọlé láti yọ ìwọlé áàpù kúrò; kọ́kọ́rọ́ kò lè yọ ọ́ kúrò",
+	"server.accounts.manage-your-api-keys-on-the": "ṣàkóso àwọn kọ́kọ́rọ́ API rẹ lórí àdírẹ́sì pàtàkì HolyArrs; o lè ní àyè tó kéré síi lórí èyí",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "iṣẹ́ tó parí tàbí tó kùnà nìkan ni a lè bò mọ́lẹ̀; àwọn wọ̀nyí ṣì ń ṣiṣẹ́",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; a kò gbé tàbí tún orúkọ fáìlì kankan sọ",
+	"server.migrate.its-library-folder-is-not-on-2": "fódà Àkójọ rẹ̀ {library} kò sí lórí sáfà yìí, kò sì sí fódà Àkójọ {folderkind} níbí láti fi kún; fi ọ̀kan kún un kí o sì kó wọlé lẹ́ẹ̀kan síi"
 }

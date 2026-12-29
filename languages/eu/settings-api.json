@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Dei guztiak hemen hasten dira",
 	"settings.api.openapiHint": "API osoa fitxategi batean, kode-tresnentzat",
 	"settings.api.openFile": "Ireki fitxategia",
-	"settings.api.exampleHint": "Ezarri lehenik HOLYARRS_KEY zure gakoarekin shellean."
+	"settings.api.exampleHint": "Ezarri lehenik HOLYARRS_KEY zure gakoarekin shellean.",
+	"settings.api.keysMine": "Sortu eta baliogabetu zure gakoak <a>Nire kontua</a> atalean."
 }

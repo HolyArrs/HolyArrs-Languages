@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr वॉचलिस्ट",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr वॉचलिस्ट रिक्वेस्ट client id ऐप कुंजी",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "मेरी WeTrakr वॉचलिस्ट",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr वॉचलिस्ट रिक्वेस्ट साइन इन मेरा खाता"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr वॉचलिस्ट रिक्वेस्ट साइन इन मेरा खाता",
+	"settings.index.account.keys-me.my-api-keys.label": "मेरी API कुंजियां",
+	"settings.index.account.keys-me.my-api-keys.words": "api कुंजी टोकन बनाएं रद्द रीसेट मेरा अकाउंट api key token make revoke reset my account"
 }

@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "ပိတ်ရန်",
 	"arrapi.seerr.deleteFiles": "ဤအက်ပ်များကို ဖိုင်ဖျက်ခွင့်ပြုရန်",
 	"arrapi.seerr.deleteFilesHint": "Seerr သည် key များကို ရိုးရိုးစာသားဖြင့် သိမ်းသည်။ မလိုအပ်လျှင် ပိတ်ထားပါ။",
-	"arrapi.keys.signIn": "API key များ စီမံရန် သင့်စကားဝှက်ဖြင့် ဝင်ပါ။",
 	"arrapi.keys.makeFail": "key လုပ်၍ မရပါ",
 	"arrapi.keys.revokeConfirm": "API key \"{label}\" ကို ရုပ်သိမ်းမလား? ၎င်းကို သုံးသည့်အရာအားလုံး အလုပ်မလုပ်တော့ပါ။",
 	"arrapi.keys.revoked": "API key ရုပ်သိမ်းပြီး",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "အတည်ပြုရန်",
 	"arrapi.aiApprove.deny": "ငြင်းရန်",
 	"arrapi.aiApprove.approved": "အတည်ပြုပြီး။ AI အက်ပ်ကို ဆက်လုပ်ခိုင်းပါ။",
-	"arrapi.aiApprove.denied": "ငြင်းပြီး။ AI အက်ပ် ဤအရာကို မလုပ်နိုင်ပါ။"
+	"arrapi.aiApprove.denied": "ငြင်းပြီး။ AI အက်ပ် ဤအရာကို မလုပ်နိုင်ပါ။",
+	"arrapi.keys.browserSignIn": "သင့်ကီးများကို စီမံရန် API ကီးမပါဘဲ ဘရောက်ဆာမှ ဝင်ပါ။",
+	"arrapi.keys.signInAgain": "API ကီးများကို စီမံရန် ထပ်ဝင်ပါ။",
+	"arrapi.keys.revokeName": "{label} ကို ရုပ်သိမ်းရန်",
+	"arrapi.keys.everyone": "လူတိုင်း၏ ကီးများ",
+	"arrapi.keys.desc": "အခြားအက်ပ်များကို သင့်ကိုယ်စား လုပ်ဆောင်ခွင့်ပေးပါ။ ကီးသည် သင်လုပ်ခွင့်ရှိသည်ထက် ပိုမလုပ်ပါ။",
+	"arrapi.keys.scope": "ဘာလုပ်ခွင့်ရှိသနည်း",
+	"arrapi.keys.scopeReadWrite": "ကြည့်ခြင်းနှင့် ပြောင်းခြင်း",
+	"arrapi.keys.scopeRead": "ကြည့်ရုံသာ",
+	"arrapi.keys.scopeAll": "သင်လုပ်ခွင့်ရှိသမျှ",
+	"arrapi.keys.of": "{owner} ၏ ကီး",
+	"arrapi.keys.setPassword": "API ကီးများ လုပ်ရန် သို့မဟုတ် ရုပ်သိမ်းရန် ကျွန်ုပ်၏ အကောင့် တွင် <a>စကားဝှက် သတ်မှတ်ပါ</a>။",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "ယုံကြည်ရသော proxy ဝင်ရောက်မှုသည် သင်ဖြစ်ကြောင်း အတည်မပြုနိုင်ပါ။ API ကီးများ လုပ်ရန် သို့မဟုတ် ရုပ်သိမ်းရန် ဆက်တင်များ › လူများ တွင် ပိုင်ရှင်ထံ စကားဝှက်တောင်းပါ။"
 }

@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "plugin yo pa konfigire nan vèsyon HolyArrs sa a",
 	"server.accounts.finish-setup-on-the-home-network": "Fini konfigirasyon an sou rezo lakay ou anvan.",
 	"server.accounts.api-key-changed": "Fin chanje kle API {label}",
-	"server.accounts.only-the-owner-and-admins-may-2": "se pwopriyetè a ak administratè yo sèlman ki ka chanje yon kle, lè yo konekte",
 	"server.metadata.your-router-or-vpn-is-sending": "Routè ou oswa VPN ou voye HolyArrs sou yon fo adrès (198.18.x.x). Dabitid, sa soti nan Clash oswa Surge. Ajoute {host} nan lis dirèk li.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Routè ou oswa VPN ou voye HolyArrs sou yon fo adrès (198.18.x.x). Dabitid, sa soti nan Clash oswa Surge. Ajoute {host} nan lis dirèk li. Si sa pa ede, mete HOLYARRS_ALLOW_FAKEIP=1 epi redemare HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "voye {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "kole kle a sèlman, pa yon lyen oswa yon cookie antye",
 	"server.sources.needs-your-browser-cookie": "{name} bezwen cookie navigatè ou",
 	"server.sources.needs-your-user-id-and-your": "{name} bezwen ID itilizatè ou ak passkey ou",
-	"server.sources.couldn-t-get-the-list-of": "pa t ka jwenn lis sit yo; verifye HolyArrs ka rive sou entènèt"
+	"server.sources.couldn-t-get-the-list-of": "pa t ka jwenn lis sit yo; verifye HolyArrs ka rive sou entènèt",
+	"server.accounts.sign-in-to-change-a-key-line": "konekte pou chanje yon kle; yon kle pa ka chanje yon kle",
+	"server.accounts.sign-in-to-make-an-api": "konekte pou kreye yon kle API; yon kle pa ka kreye youn",
+	"server.accounts.an-ai-key-needs-the-settings": "yon kle AI bezwen pèmisyon paramèt yo, menm jan ak konekte yon aplikasyon AI",
+	"server.accounts.you-hold-as-many-api-keys": "ou gen kantite kle API yon moun ka genyen; koupe aksè youn anvan",
+	"server.accounts.sign-in-to-revoke-an-api": "konekte pou koupe aksè yon kle API; yon kle pa ka koupe aksè youn",
+	"server.accounts.that-label-is-kept-for-the": "etikèt sa a rezève pou lyen kalandriye a",
+	"server.accounts.sign-in-to-remove-an-app": "konekte pou retire koneksyon yon aplikasyon; yon kle pa ka retire youn",
+	"server.accounts.manage-your-api-keys-on-the": "jere kle API ou yo sou adrès prensipal HolyArrs la; sou adrès sa a ou ka fè mwens bagay",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "se sèlman travay ki fini oswa ki echwe ou ka kache; sa yo ap mache toujou",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; pa gen fichye ki deplase ni ki chanje non",
+	"server.migrate.its-library-folder-is-not-on-2": "dosye Bibliyotèk li {library} pa sou sèvè sa a, epi pa gen dosye Bibliyotèk {folderkind} isit la pou ajoute li ladan; ajoute youn epi enpòte ankò"
 }

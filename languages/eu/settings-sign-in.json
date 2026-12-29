@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Erakutsi Pasahitza ahaztu duzu? saio-hasierako orrian",
 	"settings.signIn.forgotNote": "Jabeak behin erabiltzeko kode bat jasotzen du zerbitzariaren erregistrotik. Itzali jendeak saio-hasiera bakarraren bidez sartzen bada. reset-owner komandoak funtzionatzen jarraitzen du.",
 	"settings.signIn.forgotShown": "Pasahitza ahaztu duzu? piztuta dago",
-	"settings.signIn.forgotHidden": "Pasahitza ahaztu duzu? itzalita dago"
+	"settings.signIn.forgotHidden": "Pasahitza ahaztu duzu? itzalita dago",
+	"settings.signIn.apiKeysNoteMine": "Sortu eta baliogabetu zureak Nire kontua atalean"
 }

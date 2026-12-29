@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Näita sisselogimislehel Unustasid parooli?",
 	"settings.signIn.forgotNote": "Omanik saab serveri logist ühekordse koodi. Lülita välja, kui kõik logivad sisse ühekordse sisselogimisega. Käsk reset-owner töötab edasi.",
 	"settings.signIn.forgotShown": "Unustasid parooli? on sees",
-	"settings.signIn.forgotHidden": "Unustasid parooli? on väljas"
+	"settings.signIn.forgotHidden": "Unustasid parooli? on väljas",
+	"settings.signIn.apiKeysNoteMine": "Loo ja tühista oma võtmeid jaotises Minu konto"
 }

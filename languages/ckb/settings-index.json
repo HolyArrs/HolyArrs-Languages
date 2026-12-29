@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "لیستەکانی بینینی WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr لیستی بینین داواکاری کلیلی ئەپ watchlist requests client id app key",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "لیستی بینینی من لە WeTrakr",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr لیستی بینین داواکاری چوونەژوورەوە هەژمارەکەم watchlist requests sign in my account"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr لیستی بینین داواکاری چوونەژوورەوە هەژمارەکەم watchlist requests sign in my account",
+	"settings.index.account.keys-me.my-api-keys.label": "کلیلەکانی API ی من",
+	"settings.index.account.keys-me.my-api-keys.words": "api کلیل تۆکن دروستکردن پووچەڵکردنەوە ڕێکخستنەوە هەژمارەکەم"
 }

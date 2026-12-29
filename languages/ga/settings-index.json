@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Liostaí féachana WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "liosta féachana iarratais eochair aipe wetrakr watchlist requests client id app key",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Mo liosta féachana WeTrakr",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "liosta féachana iarratais logáil isteach mo chuntas wetrakr watchlist requests sign in my account"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "liosta féachana iarratais logáil isteach mo chuntas wetrakr watchlist requests sign in my account",
+	"settings.index.account.keys-me.my-api-keys.label": "M’eochracha API",
+	"settings.index.account.keys-me.my-api-keys.words": "api eochair key dearbhán token cruthaigh cúlghair athshocraigh mo chuntas"
 }

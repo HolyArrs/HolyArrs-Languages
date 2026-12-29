@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "فهرست‌های تماشای WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr فهرست تماشا درخواست client id کلید برنامه",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "فهرست تماشای WeTrakr من",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr فهرست تماشا درخواست ورود حساب من"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr فهرست تماشا درخواست ورود حساب من",
+	"settings.index.account.keys-me.my-api-keys.label": "کلیدهای API من",
+	"settings.index.account.keys-me.my-api-keys.words": "api key کلید توکن token ساختن باطل کردن بازنشانی حساب من"
 }

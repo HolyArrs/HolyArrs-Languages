@@ -406,7 +406,6 @@
 	"mediafiles.poster.notKept": "최신 상태로 유지하지 않음",
 	"mediafiles.poster.open": "열기",
 	"mediafiles.toolbar.label": "라이브러리 보기",
-	"mediafiles.toolbar.shelf": "영화, TV 시리즈, 음악 표시. 현재: {now}",
 	"mediafiles.toolbar.rows": "행",
 	"mediafiles.toolbar.banners": "배너",
 	"mediafiles.toolbar.posters": "포스터",

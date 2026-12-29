@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr ওয়াচলিস্ট",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr ওয়াচলিস্ট রিকোয়েস্ট client id অ্যাপ কী",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "আমার WeTrakr ওয়াচলিস্ট",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr ওয়াচলিস্ট রিকোয়েস্ট সাইন ইন আমার অ্যাকাউন্ট"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr ওয়াচলিস্ট রিকোয়েস্ট সাইন ইন আমার অ্যাকাউন্ট",
+	"settings.index.account.keys-me.my-api-keys.label": "আমার API কী",
+	"settings.index.account.keys-me.my-api-keys.words": "api কী টোকেন বানানো বাতিল রিসেট আমার অ্যাকাউন্ট"
 }

@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Rodyti Pamiršote slaptažodį? prisijungimo puslapyje",
 	"settings.signIn.forgotNote": "Savininkas gauna vienkartinį kodą iš serverio žurnalo. Išjunkite, jei visi jungiasi per bendrą prisijungimą. Komanda reset-owner vis tiek veikia.",
 	"settings.signIn.forgotShown": "Pamiršote slaptažodį? įjungta",
-	"settings.signIn.forgotHidden": "Pamiršote slaptažodį? išjungta"
+	"settings.signIn.forgotHidden": "Pamiršote slaptažodį? išjungta",
+	"settings.signIn.apiKeysNoteMine": "Savo raktus kurkite ir atšaukite skiltyje Mano paskyra"
 }

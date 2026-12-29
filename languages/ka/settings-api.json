@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "ყოველი გამოძახება აქედან იწყება",
 	"settings.api.openapiHint": "მთელი API ერთ ფაილში, კოდის ხელსაწყოებისთვის",
 	"settings.api.openFile": "ფაილის გახსნა",
-	"settings.api.exampleHint": "ჯერ თქვენს shell-ში დააყენეთ HOLYARRS_KEY თქვენს გასაღებზე."
+	"settings.api.exampleHint": "ჯერ თქვენს shell-ში დააყენეთ HOLYARRS_KEY თქვენს გასაღებზე.",
+	"settings.api.keysMine": "საკუთარი გასაღებები შექმენით და გააუქმეთ <a>ჩემს ანგარიშში</a>."
 }

@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "ہر کال یہیں سے شروع ہوتی ہے",
 	"settings.api.openapiHint": "پوری API ایک فائل میں، کوڈ ٹولز کے لیے",
 	"settings.api.openFile": "فائل کھولیں",
-	"settings.api.exampleHint": "پہلے اپنے شیل میں HOLYARRS_KEY کو اپنی کی پر سیٹ کریں۔"
+	"settings.api.exampleHint": "پہلے اپنے شیل میں HOLYARRS_KEY کو اپنی کی پر سیٹ کریں۔",
+	"settings.api.keysMine": "اپنی کیز <a>میرا اکاؤنٹ</a> میں بنائیں اور منسوخ کریں۔"
 }

@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "ഈ ബിൽഡിൽ പ്ലഗിനുകൾ സജ്ജമല്ല",
 	"server.accounts.finish-setup-on-the-home-network": "ആദ്യം ഹോം നെറ്റ്‌വർക്കിൽ സെറ്റപ്പ് പൂർത്തിയാക്കുക.",
 	"server.accounts.api-key-changed": "API key {label} മാറ്റി",
-	"server.accounts.only-the-owner-and-admins-may-2": "സൈൻ ഇൻ ചെയ്ത ഉടമയ്ക്കും അഡ്മിനുകൾക്കും മാത്രമേ key മാറ്റാനാകൂ",
 	"server.metadata.your-router-or-vpn-is-sending": "നിങ്ങളുടെ റൂട്ടറോ VPN-ഓ HolyArrs-നെ ഒരു വ്യാജ വിലാസത്തിലേക്ക് (198.18.x.x) അയയ്ക്കുന്നു. ഇത് സാധാരണ Clash അല്ലെങ്കിൽ Surge-ൽ നിന്നാണ്. {host} അതിന്റെ direct ലിസ്റ്റിൽ ചേർക്കുക.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "നിങ്ങളുടെ റൂട്ടറോ VPN-ഓ HolyArrs-നെ ഒരു വ്യാജ വിലാസത്തിലേക്ക് (198.18.x.x) അയയ്ക്കുന്നു. ഇത് സാധാരണ Clash അല്ലെങ്കിൽ Surge-ൽ നിന്നാണ്. {host} അതിന്റെ direct ലിസ്റ്റിൽ ചേർക്കുക. അത് സഹായിച്ചില്ലെങ്കിൽ, HOLYARRS_ALLOW_FAKEIP=1 സജ്ജമാക്കി HolyArrs റീസ്റ്റാർട്ട് ചെയ്യുക.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "{\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false} അയയ്ക്കുക",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "കീ മാത്രം ഒട്ടിക്കുക, മുഴുവൻ ലിങ്കോ കുക്കിയോ അല്ല",
 	"server.sources.needs-your-browser-cookie": "{name}-ന് നിങ്ങളുടെ ബ്രൗസർ കുക്കി വേണം",
 	"server.sources.needs-your-user-id-and-your": "{name}-ന് നിങ്ങളുടെ user id-യും passkey-യും വേണം",
-	"server.sources.couldn-t-get-the-list-of": "സൈറ്റുകളുടെ ലിസ്റ്റ് നേടാനായില്ല; HolyArrs-ന് ഇന്റർനെറ്റിൽ എത്താനാകുന്നുണ്ടോ എന്ന് പരിശോധിക്കുക"
+	"server.sources.couldn-t-get-the-list-of": "സൈറ്റുകളുടെ ലിസ്റ്റ് നേടാനായില്ല; HolyArrs-ന് ഇന്റർനെറ്റിൽ എത്താനാകുന്നുണ്ടോ എന്ന് പരിശോധിക്കുക",
+	"server.accounts.sign-in-to-change-a-key-line": "കീ മാറ്റാൻ സൈൻ ഇൻ ചെയ്യുക; ഒരു കീ ഉപയോഗിച്ച് കീ മാറ്റാനാവില്ല",
+	"server.accounts.sign-in-to-make-an-api": "API കീ ഉണ്ടാക്കാൻ സൈൻ ഇൻ ചെയ്യുക; ഒരു കീ ഉപയോഗിച്ച് കീ ഉണ്ടാക്കാനാവില്ല",
+	"server.accounts.an-ai-key-needs-the-settings": "ഒരു AI ആപ്പ് ബന്ധിപ്പിക്കുന്നതുപോലെ, AI കീയ്ക്കും ക്രമീകരണ അനുമതി വേണം",
+	"server.accounts.you-hold-as-many-api-keys": "ഒരാൾക്ക് പരമാവധി കൈവശം വയ്ക്കാവുന്നത്ര API കീകൾ നിങ്ങൾക്കുണ്ട്; ആദ്യം ഒന്ന് റദ്ദാക്കുക",
+	"server.accounts.sign-in-to-revoke-an-api": "API കീ റദ്ദാക്കാൻ സൈൻ ഇൻ ചെയ്യുക; ഒരു കീ ഉപയോഗിച്ച് കീ റദ്ദാക്കാനാവില്ല",
+	"server.accounts.that-label-is-kept-for-the": "ആ ലേബൽ കലണ്ടർ ലിങ്കിനായി മാറ്റിവച്ചതാണ്",
+	"server.accounts.sign-in-to-remove-an-app": "ആപ്പ് സൈൻ ഇൻ നീക്കം ചെയ്യാൻ സൈൻ ഇൻ ചെയ്യുക; ഒരു കീ ഉപയോഗിച്ച് അത് നീക്കാനാവില്ല",
+	"server.accounts.manage-your-api-keys-on-the": "നിങ്ങളുടെ API കീകൾ HolyArrs-ന്റെ പ്രധാന വിലാസത്തിൽ നിയന്ത്രിക്കുക; ഈ വിലാസത്തിൽ നിങ്ങൾക്ക് ചെയ്യാവുന്നത് കുറവായിരിക്കാം",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "പൂർത്തിയായതോ പരാജയപ്പെട്ടതോ ആയ ജോലികൾ മാത്രമേ മറയ്ക്കാനാവൂ; ഇവ ഇപ്പോഴും പ്രവർത്തിക്കുന്നു",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; ഒരു ഫയലും നീക്കുകയോ പേരുമാറ്റുകയോ ചെയ്യുന്നില്ല",
+	"server.migrate.its-library-folder-is-not-on-2": "അതിന്റെ ലൈബ്രറി ഫോൾഡർ {library} ഈ സെർവറിലില്ല, അത് ചേർക്കാൻ ഇവിടെ {folderkind} ലൈബ്രറി ഫോൾഡറുമില്ല; ഒന്ന് ചേർത്ത് വീണ്ടും ഇമ്പോർട്ട് ചെയ്യുക"
 }

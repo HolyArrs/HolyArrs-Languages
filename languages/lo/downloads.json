@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "ທ່ານເພີ່ມໃສ່ຄັງສື່",
 	"downloads.hl.addedAskYou": "ເພີ່ມຕາມຄຳຂໍຂອງທ່ານ",
 	"downloads.hpage.view": "ມຸມມອງປະຫວັດ",
-	"downloads.hpage.groups": "ຈາກກຸ່ມທີ່ທ່ານຕິດຕາມ"
+	"downloads.hpage.groups": "ຈາກກຸ່ມທີ່ທ່ານຕິດຕາມ",
+	"downloads.rm.hideNotImported": "ສິ່ງທີ່ຍັງບໍ່ຢູ່ໃນຄັງສື່ຂອງທ່ານ ຈະບໍ່ຖືກນຳເຂົ້າຈາກບ່ອນນີ້ ແລະ HolyArrs ອາດດາວໂຫຼດໃໝ່ອີກ.",
+	"downloads.ot.kindIndexerFlag": "ປ້າຍຈາກອິນເດັກເຊີ",
+	"downloads.ot.k.indexer_flag": "ປ້າຍຈາກອິນເດັກເຊີ",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "Freeleech 75%",
+	"downloads.ot.flag.halfleech": "Freeleech ເຄິ່ງໜຶ່ງ (50%)",
+	"downloads.ot.flag.freeleech_25": "Freeleech 25%",
+	"downloads.ot.flag.double_upload": "ອັບໂຫຼດສອງເທົ່າ",
+	"downloads.ot.flag.internal": "ພາຍໃນ",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "ມີຄຳບັນຍາຍ",
+	"downloads.ot.flag.golden": "Golden (PassThePopcorn)",
+	"downloads.ot.flag.approved": "ອະນຸມັດແລ້ວ (PassThePopcorn)"
 }

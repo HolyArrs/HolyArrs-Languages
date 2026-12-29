@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Tu pievienoji Bibliotēkai",
 	"downloads.hl.addedAskYou": "Pievienots pēc tava pieprasījuma",
 	"downloads.hpage.view": "Vēstures skats",
-	"downloads.hpage.groups": "No grupām, kurām seko"
+	"downloads.hpage.groups": "No grupām, kurām seko",
+	"downloads.rm.hideNotImported": "Tas, kā vēl nav Bibliotēkā, no šejienes netiks importēts, un HolyArrs to var lejupielādēt vēlreiz.",
+	"downloads.ot.kindIndexerFlag": "indeksētāja atzīme",
+	"downloads.ot.k.indexer_flag": "Indeksētāja atzīme",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Puse freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "Dubulta augšupielāde",
+	"downloads.ot.flag.internal": "Iekšējs",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Ir subtitri",
+	"downloads.ot.flag.golden": "Zelta (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Apstiprināts (PassThePopcorn)"
 }

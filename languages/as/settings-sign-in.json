@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "ছাইন ইন পৃষ্ঠাত “পাছৱৰ্ড পাহৰিলে নেকি?” দেখুৱাওক",
 	"settings.signIn.forgotNote": "গৰাকীয়ে ছাৰ্ভাৰৰ লগ ফাইলৰ পৰা এবাৰ ব্যৱহাৰযোগ্য ক’ড এটা পায়। লোকে একক ছাইন ইনৰ জৰিয়তে ছাইন ইন কৰিলে ইয়াক অফ কৰক। reset-owner আদেশে তেতিয়াও কাম কৰে।",
 	"settings.signIn.forgotShown": "“পাছৱৰ্ড পাহৰিলে নেকি?” অন আছে",
-	"settings.signIn.forgotHidden": "“পাছৱৰ্ড পাহৰিলে নেকি?” অফ আছে"
+	"settings.signIn.forgotHidden": "“পাছৱৰ্ড পাহৰিলে নেকি?” অফ আছে",
+	"settings.signIn.apiKeysNoteMine": "আপোনাৰ নিজৰ কী মোৰ একাউণ্টত বনাওক আৰু প্ৰত্যাহাৰ কৰক"
 }

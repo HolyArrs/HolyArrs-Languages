@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Eto no manomboka ny antso rehetra",
 	"settings.api.openapiHint": "Ny API manontolo ao anaty rakitra iray, ho an'ny fitaovana fanaovana kaody",
 	"settings.api.openFile": "Sokafy ny rakitra",
-	"settings.api.exampleHint": "Ataovy ao amin'ny HOLYARRS_KEY aloha ny fanalahidinao, ao amin'ny shell."
+	"settings.api.exampleHint": "Ataovy ao amin'ny HOLYARRS_KEY aloha ny fanalahidinao, ao amin'ny shell.",
+	"settings.api.keysMine": "Foronina sy foanana ao amin'ny <a>Kaontiko</a> ny fanalahidinao manokana."
 }

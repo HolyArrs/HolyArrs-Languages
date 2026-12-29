@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Đóng",
 	"arrapi.seerr.deleteFiles": "Cho phép các ứng dụng này xóa tệp",
 	"arrapi.seerr.deleteFilesHint": "Seerr lưu khóa dưới dạng văn bản thường. Hãy để tắt trừ khi cần.",
-	"arrapi.keys.signIn": "Hãy đăng nhập bằng mật khẩu để quản lý khóa API.",
 	"arrapi.keys.makeFail": "Không thể tạo khóa",
 	"arrapi.keys.revokeConfirm": "Thu hồi khóa API \"{label}\"? Mọi thứ đang dùng nó sẽ ngừng hoạt động.",
 	"arrapi.keys.revoked": "Đã thu hồi khóa API",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "Duyệt",
 	"arrapi.aiApprove.deny": "Từ chối",
 	"arrapi.aiApprove.approved": "Đã duyệt. Hãy bảo ứng dụng AI tiếp tục.",
-	"arrapi.aiApprove.denied": "Đã từ chối. Ứng dụng AI không thể làm việc này."
+	"arrapi.aiApprove.denied": "Đã từ chối. Ứng dụng AI không thể làm việc này.",
+	"arrapi.keys.browserSignIn": "Đăng nhập qua trình duyệt mà không dùng khóa API để quản lý khóa của bạn.",
+	"arrapi.keys.signInAgain": "Đăng nhập lại để quản lý khóa API.",
+	"arrapi.keys.revokeName": "Thu hồi {label}",
+	"arrapi.keys.everyone": "Khóa của mọi người",
+	"arrapi.keys.desc": "Cho phép ứng dụng khác thao tác thay bạn. Khóa không bao giờ làm được nhiều hơn bạn.",
+	"arrapi.keys.scope": "Khóa được làm gì",
+	"arrapi.keys.scopeReadWrite": "Xem và thay đổi",
+	"arrapi.keys.scopeRead": "Chỉ xem",
+	"arrapi.keys.scopeAll": "Mọi việc bạn được làm",
+	"arrapi.keys.of": "Khóa của {owner}",
+	"arrapi.keys.setPassword": "<a>Đặt mật khẩu</a> trong Tài khoản của tôi để tạo hoặc thu hồi khóa API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Đăng nhập qua proxy tin cậy không xác nhận được đó là bạn. Để tạo hoặc thu hồi khóa API, hãy xin chủ sở hữu một mật khẩu trong Cài đặt › Mọi người."
 }

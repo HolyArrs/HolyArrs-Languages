@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Mostra Has oblidat la contrasenya? a la pàgina d'inici de sessió",
 	"settings.signIn.forgotNote": "El propietari rep un codi d'un sol ús del registre del servidor. Apaga-ho si tothom entra amb inici de sessió únic. L'ordre reset-owner continua funcionant.",
 	"settings.signIn.forgotShown": "Has oblidat la contrasenya? està activat",
-	"settings.signIn.forgotHidden": "Has oblidat la contrasenya? està desactivat"
+	"settings.signIn.forgotHidden": "Has oblidat la contrasenya? està desactivat",
+	"settings.signIn.apiKeysNoteMine": "Crea i revoca les teves a El meu compte"
 }

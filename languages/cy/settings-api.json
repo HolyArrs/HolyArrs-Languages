@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Mae pob galwad yn dechrau yma",
 	"settings.api.openapiHint": "Yr API cyfan mewn un ffeil, ar gyfer offer cod",
 	"settings.api.openFile": "Agor ffeil",
-	"settings.api.exampleHint": "Gosodwch HOLYARRS_KEY i'ch allwedd yn eich cragen yn gyntaf."
+	"settings.api.exampleHint": "Gosodwch HOLYARRS_KEY i'ch allwedd yn eich cragen yn gyntaf.",
+	"settings.api.keysMine": "Gwnewch a dirymwch eich allweddi eich hun yn <a>Fy nghyfrif</a>."
 }

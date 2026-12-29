@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Ditambah ke Pustaka oleh anda",
 	"downloads.hl.addedAskYou": "Ditambah selepas permintaan daripada anda",
 	"downloads.hpage.view": "Paparan sejarah",
-	"downloads.hpage.groups": "Daripada kumpulan yang anda ikuti"
+	"downloads.hpage.groups": "Daripada kumpulan yang anda ikuti",
+	"downloads.rm.hideNotImported": "Apa yang belum ada dalam Pustaka anda tidak akan diimport dari sini, dan HolyArrs mungkin memuat turunnya semula.",
+	"downloads.ot.kindIndexerFlag": "bendera pengindeks",
+	"downloads.ot.k.indexer_flag": "Bendera pengindeks",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "Freeleech 75%",
+	"downloads.ot.flag.halfleech": "Separuh freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "Freeleech 25%",
+	"downloads.ot.flag.double_upload": "Muat naik berganda",
+	"downloads.ot.flag.internal": "Dalaman",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Ada sari kata",
+	"downloads.ot.flag.golden": "Emas (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Diluluskan (PassThePopcorn)"
 }

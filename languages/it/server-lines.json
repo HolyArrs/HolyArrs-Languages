@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "i plugin non sono configurati in questa build",
 	"server.accounts.finish-setup-on-the-home-network": "Completa prima la configurazione sulla rete di casa.",
 	"server.accounts.api-key-changed": "Chiave API {label} modificata",
-	"server.accounts.only-the-owner-and-admins-may-2": "solo il proprietario e gli amministratori, con accesso eseguito, possono cambiare una chiave",
 	"server.metadata.your-router-or-vpn-is-sending": "Il tuo router o la VPN sta mandando HolyArrs a un indirizzo falso (198.18.x.x). Di solito dipende da Clash o Surge. Aggiungi {host} alla sua lista diretta.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Il tuo router o la VPN sta mandando HolyArrs a un indirizzo falso (198.18.x.x). Di solito dipende da Clash o Surge. Aggiungi {host} alla sua lista diretta. Se non basta, imposta HOLYARRS_ALLOW_FAKEIP=1 e riavvia HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "invia {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "incolla solo la chiave, non un link o un cookie intero",
 	"server.sources.needs-your-browser-cookie": "{name} richiede il cookie del tuo browser",
 	"server.sources.needs-your-user-id-and-your": "{name} richiede il tuo ID utente e la tua passkey",
-	"server.sources.couldn-t-get-the-list-of": "impossibile scaricare l'elenco dei siti; controlla che HolyArrs possa raggiungere internet"
+	"server.sources.couldn-t-get-the-list-of": "impossibile scaricare l'elenco dei siti; controlla che HolyArrs possa raggiungere internet",
+	"server.accounts.sign-in-to-change-a-key-line": "accedi per modificare una chiave; una chiave non può modificarne una",
+	"server.accounts.sign-in-to-make-an-api": "accedi per creare una chiave API; una chiave non può crearne una",
+	"server.accounts.an-ai-key-needs-the-settings": "una chiave AI richiede il permesso sulle impostazioni, come il collegamento di un'app AI",
+	"server.accounts.you-hold-as-many-api-keys": "hai già il numero massimo di chiavi API per persona; prima revocane una",
+	"server.accounts.sign-in-to-revoke-an-api": "accedi per revocare una chiave API; una chiave non può revocarne una",
+	"server.accounts.that-label-is-kept-for-the": "quell'etichetta è riservata al link del calendario",
+	"server.accounts.sign-in-to-remove-an-app": "accedi per rimuovere l'accesso di un'app; una chiave non può rimuoverlo",
+	"server.accounts.manage-your-api-keys-on-the": "gestisci le tue chiavi API dall'indirizzo principale di HolyArrs; da questo puoi fare meno cose",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "si possono nascondere solo le attività completate o fallite; queste sono ancora in corso",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; nessun file viene spostato o rinominato",
+	"server.migrate.its-library-folder-is-not-on-2": "la sua cartella della Libreria {library} non è su questo server, e qui non c'è una cartella della Libreria per {folderkind} a cui aggiungerlo; aggiungine una e importa di nuovo"
 }

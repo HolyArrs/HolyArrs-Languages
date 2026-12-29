@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "ஒவ்வொரு அழைப்பும் இங்கிருந்து தொடங்கும்",
 	"settings.api.openapiHint": "முழு API ஒரே கோப்பில், குறியீட்டுக் கருவிகளுக்காக",
 	"settings.api.openFile": "கோப்பைத் திற",
-	"settings.api.exampleHint": "முதலில் உங்கள் ஷெல்லில் HOLYARRS_KEY ஐ உங்கள் விசைக்கு அமையுங்கள்."
+	"settings.api.exampleHint": "முதலில் உங்கள் ஷெல்லில் HOLYARRS_KEY ஐ உங்கள் விசைக்கு அமையுங்கள்.",
+	"settings.api.keysMine": "உங்கள் சொந்த விசைகளை <a>எனது கணக்கு</a> பகுதியில் உருவாக்கி ரத்துசெய்யுங்கள்."
 }

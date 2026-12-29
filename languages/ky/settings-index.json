@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr көрүү тизмелери",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr көрүү тизмеси сурамдар client id колдонмо ачкычы",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Менин WeTrakr көрүү тизмем",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr көрүү тизмеси сурамдар кирүү менин аккаунтум"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr көрүү тизмеси сурамдар кирүү менин аккаунтум",
+	"settings.index.account.keys-me.my-api-keys.label": "Менин API ачкычтарым",
+	"settings.index.account.keys-me.my-api-keys.words": "api key token ачкыч токен түзүү жокко чыгаруу баштапкы абалга менин аккаунтум"
 }

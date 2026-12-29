@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "คุณเพิ่มเข้าไลบรารี",
 	"downloads.hl.addedAskYou": "เพิ่มตามคำขอของคุณ",
 	"downloads.hpage.view": "มุมมองประวัติ",
-	"downloads.hpage.groups": "จากกลุ่มที่คุณติดตาม"
+	"downloads.hpage.groups": "จากกลุ่มที่คุณติดตาม",
+	"downloads.rm.hideNotImported": "สิ่งที่ยังไม่อยู่ในไลบรารีของคุณจะไม่ถูกนำเข้าจากที่นี่ และ HolyArrs อาจดาวน์โหลดอีกครั้ง",
+	"downloads.ot.kindIndexerFlag": "แฟล็กอินเด็กเซอร์",
+	"downloads.ot.k.indexer_flag": "แฟล็กอินเด็กเซอร์",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "Freeleech 75%",
+	"downloads.ot.flag.halfleech": "Freeleech ครึ่งหนึ่ง (50%)",
+	"downloads.ot.flag.freeleech_25": "Freeleech 25%",
+	"downloads.ot.flag.double_upload": "อัปโหลดสองเท่า",
+	"downloads.ot.flag.internal": "ภายใน",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "ถูกตีตก (nuked)",
+	"downloads.ot.flag.subtitles": "มีคำบรรยาย",
+	"downloads.ot.flag.golden": "Golden (PassThePopcorn)",
+	"downloads.ot.flag.approved": "อนุมัติแล้ว (PassThePopcorn)"
 }

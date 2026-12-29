@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Her çağrı buradan başlar",
 	"settings.api.openapiHint": "Tüm API tek dosyada, kod araçları için",
 	"settings.api.openFile": "Dosyayı aç",
-	"settings.api.exampleHint": "Önce kabuğunda HOLYARRS_KEY değerini anahtarına ayarla."
+	"settings.api.exampleHint": "Önce kabuğunda HOLYARRS_KEY değerini anahtarına ayarla.",
+	"settings.api.keysMine": "Kendi anahtarlarını <a>Hesabım</a>'da oluştur ve iptal et."
 }

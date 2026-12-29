@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "плагіни не налаштовано в цій збірці",
 	"server.accounts.finish-setup-on-the-home-network": "Спершу завершіть налаштування в домашній мережі.",
 	"server.accounts.api-key-changed": "Ключ API {label} змінено",
-	"server.accounts.only-the-owner-and-admins-may-2": "змінювати ключ можуть лише власник і адміни після входу",
 	"server.metadata.your-router-or-vpn-is-sending": "Ваш роутер або VPN спрямовує HolyArrs на підроблену адресу (198.18.x.x). Зазвичай це робить Clash або Surge. Додайте {host} до його списку прямих з'єднань.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Ваш роутер або VPN спрямовує HolyArrs на підроблену адресу (198.18.x.x). Зазвичай це робить Clash або Surge. Додайте {host} до його списку прямих з'єднань. Якщо це не допомагає, задайте HOLYARRS_ALLOW_FAKEIP=1 і перезапустіть HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "надішліть {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "встав лише сам ключ, а не все посилання чи cookie",
 	"server.sources.needs-your-browser-cookie": "{name} потребує cookie твого браузера",
 	"server.sources.needs-your-user-id-and-your": "{name} потребує твій user id і passkey",
-	"server.sources.couldn-t-get-the-list-of": "не вдалося отримати список сайтів; перевір, чи HolyArrs має доступ до інтернету"
+	"server.sources.couldn-t-get-the-list-of": "не вдалося отримати список сайтів; перевір, чи HolyArrs має доступ до інтернету",
+	"server.accounts.sign-in-to-change-a-key-line": "увійдіть, щоб змінити ключ; ключем не можна змінити ключ",
+	"server.accounts.sign-in-to-make-an-api": "увійдіть, щоб створити ключ API; ключем не можна створити ключ",
+	"server.accounts.an-ai-key-needs-the-settings": "ключ AI потребує права на налаштування, як і підключення застосунку AI",
+	"server.accounts.you-hold-as-many-api-keys": "у вас уже максимальна для однієї людини кількість ключів API; спершу відкличте один",
+	"server.accounts.sign-in-to-revoke-an-api": "увійдіть, щоб відкликати ключ API; ключем не можна відкликати ключ",
+	"server.accounts.that-label-is-kept-for-the": "ця назва зарезервована для посилання на календар",
+	"server.accounts.sign-in-to-remove-an-app": "увійдіть, щоб прибрати вхід застосунку; ключем цього зробити не можна",
+	"server.accounts.manage-your-api-keys-on-the": "керуйте своїми ключами API за основною адресою HolyArrs; за цією вам може бути доступно менше",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "приховати можна лише завершені або невдалі завдання; ці ще виконуються",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; жоден файл не переміщується й не перейменовується",
+	"server.migrate.its-library-folder-is-not-on-2": "його теки бібліотеки {library} немає на цьому сервері, і тут немає теки бібліотеки типу {folderkind}, щоб додати його туди; додайте її та імпортуйте ще раз"
 }

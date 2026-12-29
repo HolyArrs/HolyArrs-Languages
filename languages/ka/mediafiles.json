@@ -406,7 +406,6 @@
 	"mediafiles.poster.notKept": "არ განახლდება",
 	"mediafiles.poster.open": "გახსნა",
 	"mediafiles.toolbar.label": "ბიბლიოთეკის ხედი",
-	"mediafiles.toolbar.shelf": "აჩვენე ფილმები, სერიალები ან მუსიკა. ახლა: {now}",
 	"mediafiles.toolbar.rows": "რიგები",
 	"mediafiles.toolbar.banners": "ბანერები",
 	"mediafiles.toolbar.posters": "პოსტერები",

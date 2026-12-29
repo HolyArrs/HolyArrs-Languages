@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Sulje",
 	"arrapi.seerr.deleteFiles": "Salli näiden sovellusten poistaa tiedostoja",
 	"arrapi.seerr.deleteFilesHint": "Seerr tallentaa avaimet selkotekstinä. Jätä pois päältä, ellei tarvita.",
-	"arrapi.keys.signIn": "Kirjaudu salasanallasi hallitaksesi API-avaimia.",
 	"arrapi.keys.makeFail": "Avaimen luonti ei onnistunut",
 	"arrapi.keys.revokeConfirm": "Perutaanko API-avain \"{label}\"? Kaikki sitä käyttävä lakkaa toimimasta.",
 	"arrapi.keys.revoked": "API-avain peruttu",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "Hyväksy",
 	"arrapi.aiApprove.deny": "Hylkää",
 	"arrapi.aiApprove.approved": "Hyväksytty. Kerro tekoälysovellukselle, että se voi jatkaa.",
-	"arrapi.aiApprove.denied": "Hylätty. Tekoälysovellus ei voi tehdä tätä."
+	"arrapi.aiApprove.denied": "Hylätty. Tekoälysovellus ei voi tehdä tätä.",
+	"arrapi.keys.browserSignIn": "Hallitse avaimiasi kirjautumalla selaimella ilman API-avainta.",
+	"arrapi.keys.signInAgain": "Kirjaudu uudelleen hallitaksesi API-avaimia.",
+	"arrapi.keys.revokeName": "Peru {label}",
+	"arrapi.keys.everyone": "Kaikkien avaimet",
+	"arrapi.keys.desc": "Anna muiden sovellusten toimia nimissäsi. Avain ei koskaan tee enempää kuin sinä saat.",
+	"arrapi.keys.scope": "Mitä se saa tehdä",
+	"arrapi.keys.scopeReadWrite": "Katsella ja muuttaa",
+	"arrapi.keys.scopeRead": "Vain katsella",
+	"arrapi.keys.scopeAll": "Kaiken, mitä sinäkin saat",
+	"arrapi.keys.of": "Käyttäjän {owner} avain",
+	"arrapi.keys.setPassword": "<a>Aseta salasana</a> Oma tili -sivulla, niin voit luoda tai perua API-avaimia.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Luotetun välityspalvelimen kautta kirjautuminen ei voi varmistaa, että olet sinä. Jos haluat luoda tai perua API-avaimia, pyydä omistajalta salasana kohdassa Asetukset › Ihmiset."
 }

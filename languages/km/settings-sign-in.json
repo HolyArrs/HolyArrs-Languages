@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "បង្ហាញ ភ្លេចពាក្យសម្ងាត់? នៅលើទំព័រចូល",
 	"settings.signIn.forgotNote": "ម្ចាស់ទទួលបានកូដប្រើម្តងពីកំណត់ហេតុម៉ាស៊ីនមេ។ បិទវា បើមនុស្សចូលតាម single sign-on។ ពាក្យបញ្ជា reset-owner នៅតែដំណើរការ។",
 	"settings.signIn.forgotShown": "ភ្លេចពាក្យសម្ងាត់? បានបើក",
-	"settings.signIn.forgotHidden": "ភ្លេចពាក្យសម្ងាត់? បានបិទ"
+	"settings.signIn.forgotHidden": "ភ្លេចពាក្យសម្ងាត់? បានបិទ",
+	"settings.signIn.apiKeysNoteMine": "បង្កើត និងដកហូតរបស់អ្នកផ្ទាល់ក្នុងគណនីរបស់ខ្ញុំ"
 }

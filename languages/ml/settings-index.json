@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr വാച്ച്‌ലിസ്റ്റുകൾ",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr വാച്ച്‌ലിസ്റ്റ് അഭ്യർത്ഥനകൾ client id ആപ്പ് കീ",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "എന്റെ WeTrakr വാച്ച്‌ലിസ്റ്റ്",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr വാച്ച്‌ലിസ്റ്റ് അഭ്യർത്ഥനകൾ സൈൻ ഇൻ എന്റെ അക്കൗണ്ട്"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr വാച്ച്‌ലിസ്റ്റ് അഭ്യർത്ഥനകൾ സൈൻ ഇൻ എന്റെ അക്കൗണ്ട്",
+	"settings.index.account.keys-me.my-api-keys.label": "എന്റെ API കീകൾ",
+	"settings.index.account.keys-me.my-api-keys.words": "api കീ ടോക്കൺ ഉണ്ടാക്കുക റദ്ദാക്കുക റീസെറ്റ് എന്റെ അക്കൗണ്ട്"
 }

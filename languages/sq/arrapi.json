@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Mbyll",
 	"arrapi.seerr.deleteFiles": "Lejo këto aplikacione të fshijnë skedarë",
 	"arrapi.seerr.deleteFilesHint": "Seerr i ruan çelësat si tekst të thjeshtë. Lëre fikur nëse nuk duhet.",
-	"arrapi.keys.signIn": "Hyr me fjalëkalimin tënd për të menaxhuar çelësat API.",
 	"arrapi.keys.makeFail": "Çelësi nuk u krijua dot",
 	"arrapi.keys.revokeConfirm": "Të anulohet çelësi API \"{label}\"? Çdo gjë që e përdor nuk punon më.",
 	"arrapi.keys.revoked": "Çelësi API u anulua",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "Mirato",
 	"arrapi.aiApprove.deny": "Refuzo",
 	"arrapi.aiApprove.approved": "U miratua. Thuaji aplikacionit AI të vazhdojë.",
-	"arrapi.aiApprove.denied": "U refuzua. Aplikacioni AI nuk mund ta bëjë këtë."
+	"arrapi.aiApprove.denied": "U refuzua. Aplikacioni AI nuk mund ta bëjë këtë.",
+	"arrapi.keys.browserSignIn": "Hyni përmes shfletuesit pa çelës API për të menaxhuar çelësat tuaj.",
+	"arrapi.keys.signInAgain": "Hyni përsëri për të menaxhuar çelësat API.",
+	"arrapi.keys.revokeName": "Revoko {label}",
+	"arrapi.keys.everyone": "Çelësat e të gjithëve",
+	"arrapi.keys.desc": "Lejoni aplikacione të tjera të veprojnë si ju. Një çelës nuk bën kurrë më shumë sesa ju lejohet juve.",
+	"arrapi.keys.scope": "Çfarë mund të bëjë",
+	"arrapi.keys.scopeReadWrite": "Shiko dhe ndrysho",
+	"arrapi.keys.scopeRead": "Vetëm shiko",
+	"arrapi.keys.scopeAll": "Gjithçka që ju lejohet",
+	"arrapi.keys.of": "Çelësi i {owner}",
+	"arrapi.keys.setPassword": "<a>Vendosni një fjalëkalim</a> te Llogaria ime për të krijuar ose revokuar çelësa API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Hyrja me proxy të besuar nuk mund të konfirmojë që jeni ju. Për të krijuar ose revokuar çelësa API, kërkojini pronarit një fjalëkalim te Cilësimet › Njerëz."
 }

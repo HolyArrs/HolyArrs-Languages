@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "papildiniai šioje versijoje nenustatyti",
 	"server.accounts.finish-setup-on-the-home-network": "Pirmiausia baikite sąranką namų tinkle.",
 	"server.accounts.api-key-changed": "API raktas {label} pakeistas",
-	"server.accounts.only-the-owner-and-admins-may-2": "raktą gali keisti tik prisijungę savininkas ir administratoriai",
 	"server.metadata.your-router-or-vpn-is-sending": "Jūsų maršrutizatorius arba VPN siunčia HolyArrs į netikrą adresą (198.18.x.x). Dažniausiai tai daro Clash arba Surge. Įtraukite {host} į jo tiesioginio ryšio sąrašą.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Jūsų maršrutizatorius arba VPN siunčia HolyArrs į netikrą adresą (198.18.x.x). Dažniausiai tai daro Clash arba Surge. Įtraukite {host} į jo tiesioginio ryšio sąrašą. Jei tai nepadeda, nustatykite HOLYARRS_ALLOW_FAKEIP=1 ir paleiskite HolyArrs iš naujo.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "siųskite {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "įklijuokite tik patį raktą, o ne visą nuorodą ar slapuką",
 	"server.sources.needs-your-browser-cookie": "{name} reikia jūsų naršyklės slapuko",
 	"server.sources.needs-your-user-id-and-your": "{name} reikia jūsų naudotojo ID ir passkey",
-	"server.sources.couldn-t-get-the-list-of": "nepavyko gauti svetainių sąrašo; patikrinkite, ar HolyArrs pasiekia internetą"
+	"server.sources.couldn-t-get-the-list-of": "nepavyko gauti svetainių sąrašo; patikrinkite, ar HolyArrs pasiekia internetą",
+	"server.accounts.sign-in-to-change-a-key-line": "prisijunkite, kad pakeistumėte raktą; raktu rakto pakeisti negalima",
+	"server.accounts.sign-in-to-make-an-api": "prisijunkite, kad sukurtumėte API raktą; raktu rakto sukurti negalima",
+	"server.accounts.an-ai-key-needs-the-settings": "AI raktui reikia nustatymų leidimo, kaip ir prijungiant AI programą",
+	"server.accounts.you-hold-as-many-api-keys": "turite tiek API raktų, kiek leidžiama vienam žmogui; pirmiausia atšaukite vieną",
+	"server.accounts.sign-in-to-revoke-an-api": "prisijunkite, kad atšauktumėte API raktą; raktu rakto atšaukti negalima",
+	"server.accounts.that-label-is-kept-for-the": "šis pavadinimas skirtas kalendoriaus nuorodai",
+	"server.accounts.sign-in-to-remove-an-app": "prisijunkite, kad pašalintumėte programos prisijungimą; raktu to padaryti negalima",
+	"server.accounts.manage-your-api-keys-on-the": "API raktus tvarkykite pagrindiniu HolyArrs adresu; šiuo adresu galite mažiau",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "paslėpti galima tik baigtas ar nepavykusias užduotis; šios dar vykdomos",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; joks failas neperkeliamas ir nepervadinamas",
+	"server.migrate.its-library-folder-is-not-on-2": "jo Bibliotekos aplanko {library} šiame serveryje nėra, ir čia nėra {folderkind} Bibliotekos aplanko, į kurį jį pridėti; pridėkite ir importuokite iš naujo"
 }

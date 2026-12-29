@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "පරිශීලකයින් සහ ප්‍රවේශය › ඉල්ලීම්",
 	"settings.requestApps.howTitle": "එකක් සම්බන්ධ කරන ආකාරය",
 	"settings.requestApps.how": "ඉල්ලීම් යෙදුමේ, මෙම සේවාදායකයේ ලිපිනය සහ API යතුරක් සමඟ HolyArrs Sonarr හෝ Radarr සේවාදායකයක් ලෙස එක් කරන්න. එහි ඉල්ලීම් පසුව අනෙක් ඒවා මෙන් HolyArrs වෙත පැමිණේ.",
-	"settings.requestApps.keyLink": "API යතුරු තුළ API යතුරක් ලබා ගන්න ›",
+	"settings.requestApps.keyLink": "සැකසුම් › API හි Sonarr හෝ Radarr යතුරක් ලබාගන්න",
 	"settings.downloadApps.intro": "බාගැනීම් සහ ඉන්ඩෙක්සර් යෙදුම් එක් වරක්, බාගැනීම් තුළ සකසනු ලැබේ.",
 	"settings.downloadApps.downloaders": "බාගන්නන්",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd සහ වෙනත් බාගැනීම් යෙදුම්",

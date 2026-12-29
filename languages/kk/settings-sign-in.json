@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Кіру бетінде «Құпия сөзді ұмыттыңыз ба?» көрсету",
 	"settings.signIn.forgotNote": "Иесі сервер журналынан бір реттік код алады. Адамдар бірыңғай кіру арқылы кірсе, оны өшіріңіз. reset-owner командасы бәрібір жұмыс істейді.",
 	"settings.signIn.forgotShown": "«Құпия сөзді ұмыттыңыз ба?» қосулы",
-	"settings.signIn.forgotHidden": "«Құпия сөзді ұмыттыңыз ба?» өшірулі"
+	"settings.signIn.forgotHidden": "«Құпия сөзді ұмыттыңыз ба?» өшірулі",
+	"settings.signIn.apiKeysNoteMine": "Өзіңіздікін Менің аккаунтым бөлімінде жасап, кері қайтарыңыз"
 }

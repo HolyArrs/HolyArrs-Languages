@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Har bir chaqiruv shu yerdan boshlanadi",
 	"settings.api.openapiHint": "Butun API bitta faylda, kod vositalari uchun",
 	"settings.api.openFile": "Faylni ochish",
-	"settings.api.exampleHint": "Avval shellda HOLYARRS_KEY ni o'z kalitingizga o'rnating."
+	"settings.api.exampleHint": "Avval shellda HOLYARRS_KEY ni o'z kalitingizga o'rnating.",
+	"settings.api.keysMine": "O‘z kalitlaringizni <a>Mening hisobim</a>da yarating va bekor qiling."
 }

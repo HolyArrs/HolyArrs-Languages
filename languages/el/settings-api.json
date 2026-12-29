@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Κάθε κλήση ξεκινά από εδώ",
 	"settings.api.openapiHint": "Ολόκληρο το API σε ένα αρχείο, για εργαλεία κώδικα",
 	"settings.api.openFile": "Άνοιγμα αρχείου",
-	"settings.api.exampleHint": "Όρισε πρώτα το HOLYARRS_KEY στο κλειδί σου στο κέλυφος."
+	"settings.api.exampleHint": "Όρισε πρώτα το HOLYARRS_KEY στο κλειδί σου στο κέλυφος.",
+	"settings.api.keysMine": "Δημιουργήστε και ανακαλέστε τα δικά σας κλειδιά στο <a>Ο λογαριασμός μου</a>."
 }

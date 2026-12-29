@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "로그인 페이지에 비밀번호를 잊으셨나요? 표시",
 	"settings.signIn.forgotNote": "소유자는 서버 로그에서 일회용 코드를 받습니다. 모두 싱글 사인온으로 로그인한다면 끄세요. reset-owner 명령은 계속 작동합니다.",
 	"settings.signIn.forgotShown": "비밀번호를 잊으셨나요? 켜짐",
-	"settings.signIn.forgotHidden": "비밀번호를 잊으셨나요? 꺼짐"
+	"settings.signIn.forgotHidden": "비밀번호를 잊으셨나요? 꺼짐",
+	"settings.signIn.apiKeysNoteMine": "내 키는 내 계정에서 만들고 폐기하세요"
 }

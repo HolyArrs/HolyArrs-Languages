@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Hvert kall byrjar hér",
 	"settings.api.openapiHint": "Allt API í einni skrá, fyrir kóðaverkfæri",
 	"settings.api.openFile": "Opna skrá",
-	"settings.api.exampleHint": "Stilltu fyrst HOLYARRS_KEY á lykilinn þinn í skelinni."
+	"settings.api.exampleHint": "Stilltu fyrst HOLYARRS_KEY á lykilinn þinn í skelinni.",
+	"settings.api.keysMine": "Búðu til og afturkallaðu þína eigin lykla í <a>Mínum aðgangi</a>."
 }

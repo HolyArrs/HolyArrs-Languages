@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "사용자 및 접근 › 요청",
 	"settings.requestApps.howTitle": "연결 방법",
 	"settings.requestApps.how": "요청 앱에서 이 서버의 주소와 API 키로 HolyArrs를 Sonarr 또는 Radarr 서버로 추가하세요. 그러면 그 요청이 다른 요청처럼 HolyArrs로 들어옵니다.",
-	"settings.requestApps.keyLink": "API 키에서 API 키 받기 ›",
+	"settings.requestApps.keyLink": "설정 › API에서 Sonarr 또는 Radarr 키 받기",
 	"settings.downloadApps.intro": "다운로드 앱과 인덱서 앱은 다운로드에서 한 번만 설정합니다.",
 	"settings.downloadApps.downloaders": "다운로더",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd 및 기타 다운로드 앱",

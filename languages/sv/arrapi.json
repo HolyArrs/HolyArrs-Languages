@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Stäng",
 	"arrapi.seerr.deleteFiles": "Låt de här apparna radera filer",
 	"arrapi.seerr.deleteFilesHint": "Seerr lagrar nycklar i klartext. Låt vara av om det inte behövs.",
-	"arrapi.keys.signIn": "Logga in med ditt lösenord för att hantera API-nycklar.",
 	"arrapi.keys.makeFail": "Det gick inte att skapa nyckeln",
 	"arrapi.keys.revokeConfirm": "Återkalla API-nyckeln \"{label}\"? Allt som använder den slutar fungera.",
 	"arrapi.keys.revoked": "API-nyckeln återkallades",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "Godkänn",
 	"arrapi.aiApprove.deny": "Neka",
 	"arrapi.aiApprove.approved": "Godkänt. Be AI-appen fortsätta.",
-	"arrapi.aiApprove.denied": "Nekat. AI-appen kan inte göra detta."
+	"arrapi.aiApprove.denied": "Nekat. AI-appen kan inte göra detta.",
+	"arrapi.keys.browserSignIn": "Logga in via webbläsaren utan API-nyckel för att hantera dina nycklar.",
+	"arrapi.keys.signInAgain": "Logga in igen för att hantera API-nycklar.",
+	"arrapi.keys.revokeName": "Återkalla {label}",
+	"arrapi.keys.everyone": "Allas nycklar",
+	"arrapi.keys.desc": "Låt andra appar agera som du. En nyckel kan aldrig göra mer än du får.",
+	"arrapi.keys.scope": "Vad den får göra",
+	"arrapi.keys.scopeReadWrite": "Se och ändra",
+	"arrapi.keys.scopeRead": "Bara se",
+	"arrapi.keys.scopeAll": "Allt du får göra",
+	"arrapi.keys.of": "Nyckel för {owner}",
+	"arrapi.keys.setPassword": "<a>Ange ett lösenord</a> i Mitt konto för att skapa eller återkalla API-nycklar.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "En inloggning via betrodd proxy kan inte bekräfta att det är du. För att skapa eller återkalla API-nycklar, be ägaren om ett lösenord i Inställningar › Personer."
 }

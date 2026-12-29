@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Itxi",
 	"arrapi.seerr.deleteFiles": "Utzi aplikazio hauei fitxategiak ezabatzen",
 	"arrapi.seerr.deleteFilesHint": "Seerr-ek gakoak testu arruntean gordetzen ditu. Utzi desaktibatuta beharrezkoa ez bada.",
-	"arrapi.keys.signIn": "Hasi saioa pasahitzarekin API gakoak kudeatzeko.",
 	"arrapi.keys.makeFail": "Ezin izan da gakoa sortu",
 	"arrapi.keys.revokeConfirm": "Baliogabetu \"{label}\" API gakoa? Hura erabiltzen duen guztiak funtzionatzeari utziko dio.",
 	"arrapi.keys.revoked": "API gakoa baliogabetu da",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "Onartu",
 	"arrapi.aiApprove.deny": "Ukatu",
 	"arrapi.aiApprove.approved": "Onartuta. Esan AA aplikazioari aurrera egiteko.",
-	"arrapi.aiApprove.denied": "Ukatuta. AA aplikazioak ezin du hau egin."
+	"arrapi.aiApprove.denied": "Ukatuta. AA aplikazioak ezin du hau egin.",
+	"arrapi.keys.browserSignIn": "Hasi saioa nabigatzailetik API gakorik gabe zure gakoak kudeatzeko.",
+	"arrapi.keys.signInAgain": "Hasi saioa berriro API gakoak kudeatzeko.",
+	"arrapi.keys.revokeName": "Baliogabetu {label}",
+	"arrapi.keys.everyone": "Guztien gakoak",
+	"arrapi.keys.desc": "Utzi beste aplikazio batzuei zure izenean jarduten. Gako batek ez du inoiz zuk baino gehiago egiten.",
+	"arrapi.keys.scope": "Zer egin dezakeen",
+	"arrapi.keys.scopeReadWrite": "Ikusi eta aldatu",
+	"arrapi.keys.scopeRead": "Ikusi soilik",
+	"arrapi.keys.scopeAll": "Zuk egin dezakezun guztia",
+	"arrapi.keys.of": "{owner} erabiltzailearen gakoa",
+	"arrapi.keys.setPassword": "<a>Ezarri pasahitz bat</a> Nire kontua atalean API gakoak sortu edo baliogabetzeko.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Proxy fidagarri bidezko saio-hasierak ezin du berretsi zu zarenik. API gakoak sortu edo baliogabetzeko, eskatu jabeari pasahitz bat Ezarpenak › Jendea atalean."
 }

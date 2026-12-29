@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Tuduhna “Lali tembung sandi?” ing kaca mlebu",
 	"settings.signIn.forgotNote": "Pamilik éntuk kode sepisan anggo saka log server. Nonaktifna yèn wong mlebu liwat single sign-on. Prentah reset-owner tetep mlaku.",
 	"settings.signIn.forgotShown": "“Lali tembung sandi?” aktif",
-	"settings.signIn.forgotHidden": "“Lali tembung sandi?” nonaktif"
+	"settings.signIn.forgotHidden": "“Lali tembung sandi?” nonaktif",
+	"settings.signIn.apiKeysNoteMine": "Gawé lan cabut duwèkmu dhéwé ing Akunku"
 }

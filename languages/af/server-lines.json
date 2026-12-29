@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "plugins is nie in hierdie bou opgestel nie",
 	"server.accounts.finish-setup-on-the-home-network": "Voltooi eers die opstelling op die tuisnetwerk.",
 	"server.accounts.api-key-changed": "API-sleutel {label} verander",
-	"server.accounts.only-the-owner-and-admins-may-2": "net die eienaar en admins mag 'n sleutel verander, aangemeld",
 	"server.metadata.your-router-or-vpn-is-sending": "Jou router of VPN stuur HolyArrs na 'n vals adres (198.18.x.x). Dit kom gewoonlik van Clash of Surge. Voeg {host} by sy direkte lys.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Jou router of VPN stuur HolyArrs na 'n vals adres (198.18.x.x). Dit kom gewoonlik van Clash of Surge. Voeg {host} by sy direkte lys. As dit nie help nie, stel HOLYARRS_ALLOW_FAKEIP=1 en herbegin HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "stuur {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "plak net die sleutel self, nie 'n hele skakel of koekie nie",
 	"server.sources.needs-your-browser-cookie": "{name} het jou blaaierkoekie nodig",
 	"server.sources.needs-your-user-id-and-your": "{name} het jou gebruiker-ID en jou passkey nodig",
-	"server.sources.couldn-t-get-the-list-of": "kon nie die lys werwe kry nie; kontroleer dat HolyArrs die internet kan bereik"
+	"server.sources.couldn-t-get-the-list-of": "kon nie die lys werwe kry nie; kontroleer dat HolyArrs die internet kan bereik",
+	"server.accounts.sign-in-to-change-a-key-line": "meld aan om 'n sleutel te verander; 'n sleutel kan nie een verander nie",
+	"server.accounts.sign-in-to-make-an-api": "meld aan om 'n API-sleutel te maak; 'n sleutel kan nie een maak nie",
+	"server.accounts.an-ai-key-needs-the-settings": "'n AI-sleutel benodig die instellingstoestemming, net soos om 'n AI-app te koppel",
+	"server.accounts.you-hold-as-many-api-keys": "jy het soveel API-sleutels as wat 'n persoon mag hê; herroep eers een",
+	"server.accounts.sign-in-to-revoke-an-api": "meld aan om 'n API-sleutel te herroep; 'n sleutel kan nie een herroep nie",
+	"server.accounts.that-label-is-kept-for-the": "daardie etiket is vir die kalenderskakel gereserveer",
+	"server.accounts.sign-in-to-remove-an-app": "meld aan om 'n app-aanmelding te verwyder; 'n sleutel kan nie een verwyder nie",
+	"server.accounts.manage-your-api-keys-on-the": "bestuur jou API-sleutels op die hoofadres van HolyArrs; op hierdie een mag jy minder doen",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "net voltooide of mislukte take kan versteek word; hierdie loop nog",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; geen lêer word geskuif of hernoem nie",
+	"server.migrate.its-library-folder-is-not-on-2": "sy Biblioteekvouer {library} is nie op hierdie bediener nie, en hier is geen {folderkind}-Biblioteekvouer om dit by te voeg nie; voeg een by en voer weer in"
 }

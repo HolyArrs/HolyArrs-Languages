@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Tanca",
 	"arrapi.seerr.deleteFiles": "Deixa que aquestes apps suprimeixin fitxers",
 	"arrapi.seerr.deleteFilesHint": "Seerr desa les claus en text pla. Deixa-ho desactivat si no cal.",
-	"arrapi.keys.signIn": "Inicia la sessió amb la teva contrasenya per gestionar les claus d'API.",
 	"arrapi.keys.makeFail": "No s'ha pogut crear la clau",
 	"arrapi.keys.revokeConfirm": "Revocar la clau d'API “{label}”? Tot el que la faci servir deixarà de funcionar.",
 	"arrapi.keys.revoked": "Clau d'API revocada",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "Aprova",
 	"arrapi.aiApprove.deny": "Denega",
 	"arrapi.aiApprove.approved": "Aprovat. Digues a l'app d'IA que continuï.",
-	"arrapi.aiApprove.denied": "Denegat. L'app d'IA no pot fer-ho."
+	"arrapi.aiApprove.denied": "Denegat. L'app d'IA no pot fer-ho.",
+	"arrapi.keys.browserSignIn": "Inicia la sessió des del navegador sense clau d'API per gestionar les teves claus.",
+	"arrapi.keys.signInAgain": "Torna a iniciar la sessió per gestionar les claus d'API.",
+	"arrapi.keys.revokeName": "Revoca {label}",
+	"arrapi.keys.everyone": "Claus de tothom",
+	"arrapi.keys.desc": "Permet que altres aplicacions actuïn per tu. Una clau mai no fa més del que tu pots fer.",
+	"arrapi.keys.scope": "Què pot fer",
+	"arrapi.keys.scopeReadWrite": "Veure i canviar",
+	"arrapi.keys.scopeRead": "Només veure",
+	"arrapi.keys.scopeAll": "Tot el que tu pots fer",
+	"arrapi.keys.of": "Clau de {owner}",
+	"arrapi.keys.setPassword": "<a>Defineix una contrasenya</a> a El meu compte per crear o revocar claus d'API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Un inici de sessió per un servidor intermediari de confiança no pot confirmar que ets tu. Per crear o revocar claus d'API, demana una contrasenya al propietari a Configuració › Persones."
 }

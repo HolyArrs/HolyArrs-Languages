@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr ko‘rish ro‘yxatlari",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr ko‘rish ro‘yxati so‘rovlar client id ilova kaliti",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Mening WeTrakr ko‘rish ro‘yxatim",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr ko‘rish ro‘yxati so‘rovlar kirish mening hisobim"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr ko‘rish ro‘yxati so‘rovlar kirish mening hisobim",
+	"settings.index.account.keys-me.my-api-keys.label": "Mening API kalitlarim",
+	"settings.index.account.keys-me.my-api-keys.words": "api kalit key token yaratish bekor qilish tiklash mening hisobim"
 }

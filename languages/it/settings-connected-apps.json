@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "Utenti e accesso › Richieste",
 	"settings.requestApps.howTitle": "Come collegarne una",
 	"settings.requestApps.how": "Nell'app di richieste aggiungi HolyArrs come server Sonarr o Radarr con l'indirizzo di questo server e una chiave API. Le sue richieste arrivano poi in HolyArrs come tutte le altre.",
-	"settings.requestApps.keyLink": "Crea una chiave API in Chiavi API ›",
+	"settings.requestApps.keyLink": "Ottieni una chiave Sonarr o Radarr in Impostazioni › API",
 	"settings.downloadApps.intro": "Le app di download e di indicizzazione si configurano una volta sola, in Download.",
 	"settings.downloadApps.downloaders": "Downloader",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd e altre app di download",

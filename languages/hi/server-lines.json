@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "इस बिल्ड में प्लगइन सेट अप नहीं हैं",
 	"server.accounts.finish-setup-on-the-home-network": "पहले घर के नेटवर्क पर सेटअप पूरा करें।",
 	"server.accounts.api-key-changed": "API कुंजी {label} बदली गई",
-	"server.accounts.only-the-owner-and-admins-may-2": "कुंजी सिर्फ़ साइन इन किए ओनर और एडमिन बदल सकते हैं",
 	"server.metadata.your-router-or-vpn-is-sending": "आपका राउटर या VPN HolyArrs को एक नकली पते (198.18.x.x) पर भेज रहा है। यह आमतौर पर Clash या Surge से होता है। {host} को उसकी डायरेक्ट सूची में जोड़ें।",
 	"server.metadata.your-router-or-vpn-is-sending-2": "आपका राउटर या VPN HolyArrs को एक नकली पते (198.18.x.x) पर भेज रहा है। यह आमतौर पर Clash या Surge से होता है। {host} को उसकी डायरेक्ट सूची में जोड़ें। अगर इससे मदद न मिले, तो HOLYARRS_ALLOW_FAKEIP=1 सेट करें और HolyArrs को फिर से शुरू करें।",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "{\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false} भेजें",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "सिर्फ़ कुंजी पेस्ट करें, पूरा लिंक या कुकी नहीं",
 	"server.sources.needs-your-browser-cookie": "{name} को आपकी ब्राउज़र कुकी चाहिए",
 	"server.sources.needs-your-user-id-and-your": "{name} को आपकी यूज़र आईडी और आपका passkey चाहिए",
-	"server.sources.couldn-t-get-the-list-of": "साइटों की सूची नहीं मिल सकी; जांचें कि HolyArrs इंटरनेट तक पहुंच सकता है"
+	"server.sources.couldn-t-get-the-list-of": "साइटों की सूची नहीं मिल सकी; जांचें कि HolyArrs इंटरनेट तक पहुंच सकता है",
+	"server.accounts.sign-in-to-change-a-key-line": "कुंजी बदलने के लिए साइन इन करें; कोई कुंजी दूसरी कुंजी नहीं बदल सकती",
+	"server.accounts.sign-in-to-make-an-api": "API कुंजी बनाने के लिए साइन इन करें; कोई कुंजी नई कुंजी नहीं बना सकती",
+	"server.accounts.an-ai-key-needs-the-settings": "AI कुंजी के लिए सेटिंग की अनुमति चाहिए, जैसे AI ऐप जोड़ने के लिए चाहिए",
+	"server.accounts.you-hold-as-many-api-keys": "आपके पास उतनी API कुंजियां हैं जितनी एक व्यक्ति रख सकता है; पहले एक रद्द करें",
+	"server.accounts.sign-in-to-revoke-an-api": "API कुंजी रद्द करने के लिए साइन इन करें; कोई कुंजी दूसरी कुंजी रद्द नहीं कर सकती",
+	"server.accounts.that-label-is-kept-for-the": "वह लेबल कैलेंडर लिंक के लिए रखा गया है",
+	"server.accounts.sign-in-to-remove-an-app": "किसी ऐप का साइन-इन हटाने के लिए साइन इन करें; कोई कुंजी उसे नहीं हटा सकती",
+	"server.accounts.manage-your-api-keys-on-the": "अपनी API कुंजियां HolyArrs के मुख्य पते पर मैनेज करें; इस पते पर आप कम काम कर सकते हैं",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "सिर्फ़ पूरे हो चुके या विफल काम ही छिपाए जा सकते हैं; ये अभी चल रहे हैं",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; कोई फ़ाइल न हटाई जाती है, न उसका नाम बदलता है",
+	"server.migrate.its-library-folder-is-not-on-2": "इसका लाइब्रेरी फ़ोल्डर {library} इस सर्वर पर नहीं है, और इसे जोड़ने के लिए यहां कोई {folderkind} लाइब्रेरी फ़ोल्डर नहीं है; एक जोड़ें और फिर से इंपोर्ट करें"
 }

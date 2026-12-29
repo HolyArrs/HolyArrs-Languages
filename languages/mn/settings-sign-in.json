@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Нэвтрэх хуудсан дээр Нууц үгээ мартсан уу?-г харуулах",
 	"settings.signIn.forgotNote": "Эзэмшигч серверийн логоос нэг удаагийн код авна. Хүмүүс нэг удаагийн нэвтрэлтээр (SSO) ордог бол унтраана уу. reset-owner команд ажилласаар байна.",
 	"settings.signIn.forgotShown": "Нууц үгээ мартсан уу? асаалттай",
-	"settings.signIn.forgotHidden": "Нууц үгээ мартсан уу? унтраалттай"
+	"settings.signIn.forgotHidden": "Нууц үгээ мартсан уу? унтраалттай",
+	"settings.signIn.apiKeysNoteMine": "Өөрийнхөө түлхүүрийг Миний бүртгэл хэсэгт үүсгэж, цуцална"
 }

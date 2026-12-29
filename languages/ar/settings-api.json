@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "كل طلب يبدأ من هنا",
 	"settings.api.openapiHint": "واجهة API كاملة في ملف واحد، لأدوات البرمجة",
 	"settings.api.openFile": "فتح الملف",
-	"settings.api.exampleHint": "عيّن HOLYARRS_KEY على مفتاحك في الطرفية أولًا."
+	"settings.api.exampleHint": "عيّن HOLYARRS_KEY على مفتاحك في الطرفية أولًا.",
+	"settings.api.keysMine": "أنشئ مفاتيحك وألغِها في <a>حسابي</a>."
 }

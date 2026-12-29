@@ -406,7 +406,6 @@
 	"mediafiles.poster.notKept": "未持續追蹤",
 	"mediafiles.poster.open": "開啟",
 	"mediafiles.toolbar.label": "媒體庫檢視",
-	"mediafiles.toolbar.shelf": "顯示電影、影集或音樂。目前：{now}",
 	"mediafiles.toolbar.rows": "清單",
 	"mediafiles.toolbar.banners": "橫幅",
 	"mediafiles.toolbar.posters": "海報",

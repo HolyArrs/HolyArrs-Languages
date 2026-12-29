@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Дуудлага бүр эндээс эхэлнэ",
 	"settings.api.openapiHint": "Кодын хэрэгслүүдэд зориулсан бүх API нэг файлд",
 	"settings.api.openFile": "Файл нээх",
-	"settings.api.exampleHint": "Эхлээд өөрийн shell дээр HOLYARRS_KEY-г өөрийн түлхүүрээр тохируулна уу."
+	"settings.api.exampleHint": "Эхлээд өөрийн shell дээр HOLYARRS_KEY-г өөрийн түлхүүрээр тохируулна уу.",
+	"settings.api.keysMine": "Өөрийн түлхүүрийг <a>Миний бүртгэл</a> хэсэгт үүсгэж, цуцална уу."
 }

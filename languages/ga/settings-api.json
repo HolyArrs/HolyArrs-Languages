@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Tosaíonn gach glao anseo",
 	"settings.api.openapiHint": "An API ar fad in aon chomhad amháin, d'uirlisí cóid",
 	"settings.api.openFile": "Oscail an comhad",
-	"settings.api.exampleHint": "Cuir d'eochair in HOLYARRS_KEY i do bhlaosc ar dtús."
+	"settings.api.exampleHint": "Cuir d'eochair in HOLYARRS_KEY i do bhlaosc ar dtús.",
+	"settings.api.keysMine": "Cruthaigh agus cúlghair d’eochracha féin i <a>Mo chuntas</a>."
 }

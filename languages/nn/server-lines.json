@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "programtillegg er ikkje sette opp i denne versjonen",
 	"server.accounts.finish-setup-on-the-home-network": "Gjer ferdig oppsettet på heimenettverket først.",
 	"server.accounts.api-key-changed": "API-nøkkelen {label} er endra",
-	"server.accounts.only-the-owner-and-admins-may-2": "berre eigaren og adminane kan endre ein nøkkel, og dei må vere logga inn",
 	"server.metadata.your-router-or-vpn-is-sending": "Ruteren eller VPN-en din sender HolyArrs til ei falsk adresse (198.18.x.x). Det kjem som regel frå Clash eller Surge. Legg til {host} i lista over direkte adresser der.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Ruteren eller VPN-en din sender HolyArrs til ei falsk adresse (198.18.x.x). Det kjem som regel av Clash eller Surge. Legg {host} til i lista over direkte adresser der. Hjelper ikkje det, set HOLYARRS_ALLOW_FAKEIP=1 og start HolyArrs på nytt.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "send {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "lim inn berre sjølve nøkkelen, ikkje ei heil lenkje eller informasjonskapsel",
 	"server.sources.needs-your-browser-cookie": "{name} treng informasjonskapselen frå nettlesaren din",
 	"server.sources.needs-your-user-id-and-your": "{name} treng brukar-ID-en og passkeyen din",
-	"server.sources.couldn-t-get-the-list-of": "kunne ikkje hente lista over sider; sjekk at HolyArrs når internett"
+	"server.sources.couldn-t-get-the-list-of": "kunne ikkje hente lista over sider; sjekk at HolyArrs når internett",
+	"server.accounts.sign-in-to-change-a-key-line": "logg inn for å endre ein nøkkel; ein nøkkel kan ikkje endre ein nøkkel",
+	"server.accounts.sign-in-to-make-an-api": "logg inn for å lage ein API-nøkkel; ein nøkkel kan ikkje lage ein",
+	"server.accounts.an-ai-key-needs-the-settings": "ein AI-nøkkel krev løyvet for innstillingar, slik tilkopling av ein AI-app gjer",
+	"server.accounts.you-hold-as-many-api-keys": "du har så mange API-nøklar som éin person kan ha; trekk tilbake ein først",
+	"server.accounts.sign-in-to-revoke-an-api": "logg inn for å trekkje tilbake ein API-nøkkel; ein nøkkel kan ikkje trekkje tilbake ein",
+	"server.accounts.that-label-is-kept-for-the": "den etiketten er sett av til kalenderlenkja",
+	"server.accounts.sign-in-to-remove-an-app": "logg inn for å fjerne ei app-innlogging; ein nøkkel kan ikkje fjerne henne",
+	"server.accounts.manage-your-api-keys-on-the": "styr API-nøklane dine på hovudadressa til HolyArrs; du kan få gjere mindre på denne",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "berre ferdige eller mislykka jobbar kan gøymast; desse køyrer framleis",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; inga fil blir flytta eller får nytt namn",
+	"server.migrate.its-library-folder-is-not-on-2": "bibliotekmappa {library} finst ikkje på denne tenaren, og det er inga bibliotekmappe for {folderkind} her å leggje henne til i; legg til ei og importer på nytt"
 }

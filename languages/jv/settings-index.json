@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Dhaptar tontonan WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr dhaptar tontonan panjaluk client id kunci aplikasi watchlist requests app key",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Dhaptar tontonanku ing WeTrakr",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr dhaptar tontonan panjaluk mlebu akunku watchlist requests sign in my account"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr dhaptar tontonan panjaluk mlebu akunku watchlist requests sign in my account",
+	"settings.index.account.keys-me.my-api-keys.label": "Kunci API-ku",
+	"settings.index.account.keys-me.my-api-keys.words": "api kunci key token gawé cabut reset akunku"
 }

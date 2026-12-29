@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Pokaži Pozabljeno geslo? na strani za prijavo",
 	"settings.signIn.forgotNote": "Lastnik dobi enkratno kodo iz dnevnika strežnika. Izklopi, če se ljudje prijavljajo z enotno prijavo. Ukaz reset-owner še vedno deluje.",
 	"settings.signIn.forgotShown": "Pozabljeno geslo? je vklopljeno",
-	"settings.signIn.forgotHidden": "Pozabljeno geslo? je izklopljeno"
+	"settings.signIn.forgotHidden": "Pozabljeno geslo? je izklopljeno",
+	"settings.signIn.apiKeysNoteMine": "Svoje ustvarite in prekličite v Moj račun"
 }

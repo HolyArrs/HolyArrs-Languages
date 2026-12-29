@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "добавките не са настроени в тази версия",
 	"server.accounts.finish-setup-on-the-home-network": "Първо завършете настройката в домашната мрежа.",
 	"server.accounts.api-key-changed": "API ключът {label} е променен",
-	"server.accounts.only-the-owner-and-admins-may-2": "само собственикът и администраторите могат да променят ключ, след вход",
 	"server.metadata.your-router-or-vpn-is-sending": "Вашият рутер или VPN праща HolyArrs към фалшив адрес (198.18.x.x). Обикновено това идва от Clash или Surge. Добавете {host} към неговия списък за директна връзка.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Вашият рутер или VPN праща HolyArrs към фалшив адрес (198.18.x.x). Обикновено това идва от Clash или Surge. Добавете {host} към неговия списък за директна връзка. Ако това не помогне, задайте HOLYARRS_ALLOW_FAKEIP=1 и рестартирайте HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "изпратете {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "поставете само самия ключ, а не цяла връзка или бисквитка",
 	"server.sources.needs-your-browser-cookie": "{name} изисква бисквитката от браузъра ви",
 	"server.sources.needs-your-user-id-and-your": "{name} изисква вашето потребителско id и passkey",
-	"server.sources.couldn-t-get-the-list-of": "списъкът със сайтове не можа да се вземе; проверете дали HolyArrs има достъп до интернет"
+	"server.sources.couldn-t-get-the-list-of": "списъкът със сайтове не можа да се вземе; проверете дали HolyArrs има достъп до интернет",
+	"server.accounts.sign-in-to-change-a-key-line": "влезте, за да промените ключ; ключ не може да променя ключове",
+	"server.accounts.sign-in-to-make-an-api": "влезте, за да създадете API ключ; ключ не може да създава ключове",
+	"server.accounts.an-ai-key-needs-the-settings": "AI ключът изисква правото за настройки, както и свързването на AI приложение",
+	"server.accounts.you-hold-as-many-api-keys": "имате максималния брой API ключове за един човек; първо отменете някой",
+	"server.accounts.sign-in-to-revoke-an-api": "влезте, за да отмените API ключ; ключ не може да отменя ключове",
+	"server.accounts.that-label-is-kept-for-the": "този етикет е запазен за връзката към календара",
+	"server.accounts.sign-in-to-remove-an-app": "влезте, за да премахнете вход на приложение; ключ не може да го премахне",
+	"server.accounts.manage-your-api-keys-on-the": "управлявайте API ключовете си на основния адрес на HolyArrs; на този имате по-малко права",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "могат да се скриват само завършени или неуспешни задачи; тези още се изпълняват",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; никой файл не се мести и не се преименува",
+	"server.migrate.its-library-folder-is-not-on-2": "неговата папка в библиотеката {library} не е на този сървър и тук няма папка {folderkind} в библиотеката, към която да се добави; добавете такава и импортирайте отново"
 }

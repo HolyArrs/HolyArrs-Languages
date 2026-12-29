@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr-kyklyste",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr kyklys versoeke kliënt-id app sleutel",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "My WeTrakr-kyklys",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr kyklys versoeke aanmeld my rekening"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr kyklys versoeke aanmeld my rekening",
+	"settings.index.account.keys-me.my-api-keys.label": "My API-sleutels",
+	"settings.index.account.keys-me.my-api-keys.words": "api sleutel token maak herroep terugstel my rekening"
 }

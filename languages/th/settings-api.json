@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "ทุกการเรียกเริ่มที่นี่",
 	"settings.api.openapiHint": "API ทั้งหมดในไฟล์เดียว สำหรับเครื่องมือเขียนโค้ด",
 	"settings.api.openFile": "เปิดไฟล์",
-	"settings.api.exampleHint": "ตั้ง HOLYARRS_KEY เป็นคีย์ของคุณในเชลล์ก่อน"
+	"settings.api.exampleHint": "ตั้ง HOLYARRS_KEY เป็นคีย์ของคุณในเชลล์ก่อน",
+	"settings.api.keysMine": "สร้างและเพิกถอนคีย์ของคุณเองใน <a>บัญชีของฉัน</a>"
 }

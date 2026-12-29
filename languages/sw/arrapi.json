@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Funga",
 	"arrapi.seerr.deleteFiles": "Ruhusu programu hizi zifute faili",
 	"arrapi.seerr.deleteFilesHint": "Seerr huhifadhi funguo kwa maandishi wazi. Acha imezimwa isipohitajika.",
-	"arrapi.keys.signIn": "Ingia kwa nenosiri lako ili kusimamia funguo za API.",
 	"arrapi.keys.makeFail": "Imeshindwa kutengeneza ufunguo",
 	"arrapi.keys.revokeConfirm": "Batilisha ufunguo wa API \"{label}\"? Chochote kinachoutumia kitaacha kufanya kazi.",
 	"arrapi.keys.revoked": "Ufunguo wa API umebatilishwa",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "Idhinisha",
 	"arrapi.aiApprove.deny": "Kataa",
 	"arrapi.aiApprove.approved": "Imeidhinishwa. Iambie programu ya AI iendelee.",
-	"arrapi.aiApprove.denied": "Imekataliwa. Programu ya AI haiwezi kufanya hili."
+	"arrapi.aiApprove.denied": "Imekataliwa. Programu ya AI haiwezi kufanya hili.",
+	"arrapi.keys.browserSignIn": "Ingia kupitia kivinjari bila ufunguo wa API ili kusimamia funguo zako.",
+	"arrapi.keys.signInAgain": "Ingia tena ili kusimamia funguo za API.",
+	"arrapi.keys.revokeName": "Batilisha {label}",
+	"arrapi.keys.everyone": "Funguo za kila mtu",
+	"arrapi.keys.desc": "Ruhusu programu nyingine zitende kwa niaba yako. Ufunguo haufanyi zaidi ya unachoruhusiwa.",
+	"arrapi.keys.scope": "Unachoweza kufanya",
+	"arrapi.keys.scopeReadWrite": "Tazama na ubadilishe",
+	"arrapi.keys.scopeRead": "Tazama tu",
+	"arrapi.keys.scopeAll": "Kila unachoruhusiwa",
+	"arrapi.keys.of": "Ufunguo wa {owner}",
+	"arrapi.keys.setPassword": "<a>Weka nenosiri</a> katika Akaunti yangu ili kutengeneza au kubatilisha funguo za API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Kuingia kupitia proxy inayoaminika hakuwezi kuthibitisha ni wewe. Ili kutengeneza au kubatilisha funguo za API, mwombe mmiliki nenosiri katika Mipangilio › Watu."
 }

@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "বন্ধ করুন",
 	"arrapi.seerr.deleteFiles": "এই অ্যাপগুলোকে ফাইল মুছতে দিন",
 	"arrapi.seerr.deleteFilesHint": "Seerr কী সাধারণ টেক্সটে রাখে। দরকার না হলে বন্ধ রাখুন।",
-	"arrapi.keys.signIn": "API কী পরিচালনা করতে পাসওয়ার্ড দিয়ে সাইন ইন করুন।",
 	"arrapi.keys.makeFail": "কী বানানো যায়নি",
 	"arrapi.keys.revokeConfirm": "API কী “{label}” বাতিল করবেন? যা কিছু এটি ব্যবহার করছে সব কাজ করা বন্ধ করবে।",
 	"arrapi.keys.revoked": "API কী বাতিল হয়েছে",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "অনুমোদন",
 	"arrapi.aiApprove.deny": "প্রত্যাখ্যান",
 	"arrapi.aiApprove.approved": "অনুমোদিত। এআই অ্যাপকে এগোতে বলুন।",
-	"arrapi.aiApprove.denied": "প্রত্যাখ্যাত। এআই অ্যাপ এটি করতে পারবে না।"
+	"arrapi.aiApprove.denied": "প্রত্যাখ্যাত। এআই অ্যাপ এটি করতে পারবে না।",
+	"arrapi.keys.browserSignIn": "আপনার কী পরিচালনা করতে API কী ছাড়া ব্রাউজার দিয়ে সাইন ইন করুন।",
+	"arrapi.keys.signInAgain": "API কী পরিচালনা করতে আবার সাইন ইন করুন।",
+	"arrapi.keys.revokeName": "{label} বাতিল করুন",
+	"arrapi.keys.everyone": "সবার কী",
+	"arrapi.keys.desc": "অন্য অ্যাপকে আপনার হয়ে কাজ করতে দিন। কোনো কী কখনো আপনার অনুমতির বাইরে কিছু করে না।",
+	"arrapi.keys.scope": "এটি কী করতে পারবে",
+	"arrapi.keys.scopeReadWrite": "দেখা ও বদলানো",
+	"arrapi.keys.scopeRead": "শুধু দেখা",
+	"arrapi.keys.scopeAll": "আপনি যা পারেন সবকিছু",
+	"arrapi.keys.of": "{owner}-এর কী",
+	"arrapi.keys.setPassword": "API কী বানাতে বা বাতিল করতে আমার অ্যাকাউন্টে <a>একটি পাসওয়ার্ড সেট করুন</a>।",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "বিশ্বস্ত প্রক্সির সাইন ইন নিশ্চিত করতে পারে না যে এটি আপনিই। API কী বানাতে বা বাতিল করতে, সেটিংস › মানুষ-এ মালিকের কাছে একটি পাসওয়ার্ড চান।"
 }

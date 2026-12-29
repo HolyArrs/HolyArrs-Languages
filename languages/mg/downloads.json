@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Nampidirinao tao amin'ny Tahiry",
 	"downloads.hl.addedAskYou": "Nampiana taorian'ny fangatahanao",
 	"downloads.hpage.view": "Fisehon'ny zava-nitranga",
-	"downloads.hpage.groups": "Avy amin'ny vondrona arahinao"
+	"downloads.hpage.groups": "Avy amin'ny vondrona arahinao",
+	"downloads.rm.hideNotImported": "Izay mbola tsy ao amin'ny Tahirinao dia tsy hampidirina avy eto, ary mety hosintonin'ny HolyArrs indray.",
+	"downloads.ot.kindIndexerFlag": "marikan'ny mpanondro",
+	"downloads.ot.k.indexer_flag": "Marikan'ny mpanondro",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "Freeleech 75%",
+	"downloads.ot.flag.halfleech": "Antsasaky ny freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "Freeleech 25%",
+	"downloads.ot.flag.double_upload": "Upload avo roa heny",
+	"downloads.ot.flag.internal": "Anatiny",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Misy dikanteny",
+	"downloads.ot.flag.golden": "Volamena (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Nankatoavina (PassThePopcorn)"
 }

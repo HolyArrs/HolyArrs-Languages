@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr 워치리스트",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr 워치리스트 요청 client id 앱 키",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "내 WeTrakr 워치리스트",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr 워치리스트 요청 로그인 내 계정"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr 워치리스트 요청 로그인 내 계정",
+	"settings.index.account.keys-me.my-api-keys.label": "내 API 키",
+	"settings.index.account.keys-me.my-api-keys.words": "api 키 토큰 만들기 폐기 재설정 내 계정 api key token make revoke reset my account"
 }

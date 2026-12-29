@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "бул версияда плагиндер жөндөлгөн эмес",
 	"server.accounts.finish-setup-on-the-home-network": "Адегенде баштапкы жөндөөнү үй тармагынан бүтүрүңүз.",
 	"server.accounts.api-key-changed": "{label} API ачкычы өзгөртүлдү",
-	"server.accounts.only-the-owner-and-admins-may-2": "ачкычты ээси жана админдер гана, аккаунтуна кирип туруп өзгөртө алат",
 	"server.metadata.your-router-or-vpn-is-sending": "Роутериңиз же VPN HolyArrs колдонмосун жасалма дарекке (198.18.x.x) жөнөтүп жатат. Көбүнчө муну Clash же Surge кылат. {host} дарегин анын түз туташуулар тизмесине кошуңуз.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Роутериңиз же VPN HolyArrs колдонмосун жасалма дарекке (198.18.x.x) жөнөтүп жатат. Көбүнчө муну Clash же Surge кылат. {host} дарегин анын түз туташуулар тизмесине кошуңуз. Бул жардам бербесе, HOLYARRS_ALLOW_FAKEIP=1 деп коюп, HolyArrs колдонмосун кайра иштетиңиз.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "{\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false} жөнөтүңүз",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "толук шилтемени же cookie файлын эмес, ачкычтын өзүн гана коюңуз",
 	"server.sources.needs-your-browser-cookie": "{name} үчүн браузериңиздин cookie файлы керек",
 	"server.sources.needs-your-user-id-and-your": "{name} үчүн колдонуучу ID жана passkey керек",
-	"server.sources.couldn-t-get-the-list-of": "сайттардын тизмеси алынбай калды; HolyArrs интернетке чыга аларын текшериңиз"
+	"server.sources.couldn-t-get-the-list-of": "сайттардын тизмеси алынбай калды; HolyArrs интернетке чыга аларын текшериңиз",
+	"server.accounts.sign-in-to-change-a-key-line": "ачкычты өзгөртүү үчүн кириңиз; ачкыч менен ачкычты өзгөртүүгө болбойт",
+	"server.accounts.sign-in-to-make-an-api": "API ачкычын түзүү үчүн кириңиз; ачкыч менен ачкыч түзүүгө болбойт",
+	"server.accounts.an-ai-key-needs-the-settings": "AI колдонмосун туташтыргандай эле, AI ачкычына параметрлер уруксаты керек",
+	"server.accounts.you-hold-as-many-api-keys": "сизде бир адамга уруксат берилген API ачкычтарынын эң көп саны бар; адегенде бирөөнү жокко чыгарыңыз",
+	"server.accounts.sign-in-to-revoke-an-api": "API ачкычын жокко чыгаруу үчүн кириңиз; ачкыч менен ачкычты жокко чыгарууга болбойт",
+	"server.accounts.that-label-is-kept-for-the": "бул аталыш календарь шилтемеси үчүн сакталган",
+	"server.accounts.sign-in-to-remove-an-app": "колдонмонун кирүүсүн өчүрүү үчүн кириңиз; ачкыч менен өчүрүүгө болбойт",
+	"server.accounts.manage-your-api-keys-on-the": "API ачкычтарыңызды HolyArrs'тын негизги дарегинде башкарыңыз; бул даректе мүмкүнчүлүгүңүз азыраак болушу мүмкүн",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "бүткөн же ишке ашпаган тапшырмаларды гана жашырууга болот; булар дагы эле иштеп жатат",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; бир дагы файл жылдырылбайт жана аты өзгөртүлбөйт",
+	"server.migrate.its-library-folder-is-not-on-2": "анын {library} Медиатека папкасы бул серверде жок жана аны кошо турган {folderkind} Медиатека папкасы бул жерде жок; бирөөнү кошуп, кайра импорттоңуз"
 }

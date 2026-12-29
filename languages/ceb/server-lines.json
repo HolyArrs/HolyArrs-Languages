@@ -1393,7 +1393,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "wala ma-set up ang mga plugin niini nga build",
 	"server.accounts.finish-setup-on-the-home-network": "Humana una ang setup sa home network.",
 	"server.accounts.api-key-changed": "Giusab ang API key nga {label}",
-	"server.accounts.only-the-owner-and-admins-may-2": "ang tag-iya ug mga admin lang nga naka-sign in ang makausab ug key",
 	"server.metadata.your-router-or-vpn-is-sending": "Gipadala sa imong router o VPN ang HolyArrs sa peke nga address (198.18.x.x). Kasagaran gikan kini sa Clash o Surge. Idugang ang {host} sa direct list niini.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Gipadala sa imong router o VPN ang HolyArrs sa peke nga address (198.18.x.x). Kasagaran gikan kini sa Clash o Surge. Idugang ang {host} sa direct list niini. Kon dili kana makatabang, i-set ang HOLYARRS_ALLOW_FAKEIP=1 ug i-restart ang HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "ipadala ang {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "i-paste ang key lamang, dili tibuok link o cookie",
 	"server.sources.needs-your-browser-cookie": "kinahanglan sa {name} ang imong cookie sa browser",
 	"server.sources.needs-your-user-id-and-your": "kinahanglan sa {name} ang imong user id ug imong passkey",
-	"server.sources.couldn-t-get-the-list-of": "wala makuha ang listahan sa mga site; susiha kon makaabot ba ang HolyArrs sa internet"
+	"server.sources.couldn-t-get-the-list-of": "wala makuha ang listahan sa mga site; susiha kon makaabot ba ang HolyArrs sa internet",
+	"server.accounts.sign-in-to-change-a-key-line": "pag-sign in aron mausab ang key; dili makausab ug key ang usa ka key",
+	"server.accounts.sign-in-to-make-an-api": "pag-sign in aron makahimo ug API key; dili makahimo ug key ang usa ka key",
+	"server.accounts.an-ai-key-needs-the-settings": "ang AI key nagkinahanglan ug permiso sa mga setting, sama sa pagkonektar ug AI app",
+	"server.accounts.you-hold-as-many-api-keys": "naabot na nimo ang kinadaghanang API key alang sa usa ka tawo; bawia una ang usa",
+	"server.accounts.sign-in-to-revoke-an-api": "pag-sign in aron mabawi ang API key; dili makabawi ug key ang usa ka key",
+	"server.accounts.that-label-is-kept-for-the": "kana nga label gitagana alang sa link sa kalendaryo",
+	"server.accounts.sign-in-to-remove-an-app": "pag-sign in aron matangtang ang sign-in sa app; dili kini matangtang sa key",
+	"server.accounts.manage-your-api-keys-on-the": "dumalaa ang imong mga API key sa pangunang address sa HolyArrs; mas gamay ang mahimo nimo niini nga address",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "ang nahuman o napakyas nga buluhaton lang ang matago; nagdagan pa kini",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; walay file nga ibalhin o ilisan ug ngalan",
+	"server.migrate.its-library-folder-is-not-on-2": "ang folder niini sa Library nga {library} wala niini nga server, ug walay {folderkind} nga folder sa Library dinhi nga kadugangan niini; pagdugang ug usa ug i-import pag-usab"
 }

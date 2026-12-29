@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "„Passwuert vergiess?“ op der Login-Säit weisen",
 	"settings.signIn.forgotNote": "De Proprietär kritt en eemolege Code aus dem Log vum Server. Desaktivéier et, wann d'Leit sech iwwer Single Sign-on aloggen. De Befeel reset-owner funktionéiert weider.",
 	"settings.signIn.forgotShown": "„Passwuert vergiess?“ ass un",
-	"settings.signIn.forgotHidden": "„Passwuert vergiess?“ ass aus"
+	"settings.signIn.forgotHidden": "„Passwuert vergiess?“ ass aus",
+	"settings.signIn.apiKeysNoteMine": "Deng eege leess du a Mäi Kont un a zitts se do zeréck"
 }

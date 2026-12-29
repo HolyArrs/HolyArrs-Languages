@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "关闭",
 	"arrapi.seerr.deleteFiles": "允许这些应用删除文件",
 	"arrapi.seerr.deleteFilesHint": "Seerr 以明文保存密钥。非必要请保持关闭。",
-	"arrapi.keys.signIn": "请使用密码登录以管理 API 密钥。",
 	"arrapi.keys.makeFail": "无法创建密钥",
 	"arrapi.keys.revokeConfirm": "吊销 API 密钥“{label}”？使用它的一切都会失效。",
 	"arrapi.keys.revoked": "API 密钥已吊销",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "批准",
 	"arrapi.aiApprove.deny": "拒绝",
 	"arrapi.aiApprove.approved": "已批准。请告诉 AI 应用继续。",
-	"arrapi.aiApprove.denied": "已拒绝。AI 应用无法执行此操作。"
+	"arrapi.aiApprove.denied": "已拒绝。AI 应用无法执行此操作。",
+	"arrapi.keys.browserSignIn": "请在浏览器中登录（不使用 API 密钥）来管理你的密钥。",
+	"arrapi.keys.signInAgain": "请重新登录以管理 API 密钥。",
+	"arrapi.keys.revokeName": "吊销 {label}",
+	"arrapi.keys.everyone": "所有人的密钥",
+	"arrapi.keys.desc": "让其他应用代你操作。密钥的权限永远不会超过你自己。",
+	"arrapi.keys.scope": "可执行的操作",
+	"arrapi.keys.scopeReadWrite": "查看和更改",
+	"arrapi.keys.scopeRead": "仅查看",
+	"arrapi.keys.scopeAll": "你能做的一切",
+	"arrapi.keys.of": "{owner} 的密钥",
+	"arrapi.keys.setPassword": "请在“我的账户”中<a>设置密码</a>，才能创建或吊销 API 密钥。",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "受信任代理登录无法确认是你本人。要创建或吊销 API 密钥，请在 设置 › 成员 中向所有者索取密码。"
 }

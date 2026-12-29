@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Arată Ai uitat parola? pe pagina de conectare",
 	"settings.signIn.forgotNote": "Proprietarul primește un cod de unică folosință din jurnalul serverului. Oprește-l dacă toți se conectează prin autentificare unică. Comanda reset-owner merge în continuare.",
 	"settings.signIn.forgotShown": "Ai uitat parola? e pornit",
-	"settings.signIn.forgotHidden": "Ai uitat parola? e oprit"
+	"settings.signIn.forgotHidden": "Ai uitat parola? e oprit",
+	"settings.signIn.apiKeysNoteMine": "Creează și revocă-le pe ale tale în Contul meu"
 }

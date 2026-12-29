@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Шумо ба Медиатека илова кардед",
 	"downloads.hl.addedAskYou": "Пас аз дархости шумо илова шуд",
 	"downloads.hpage.view": "Намуди таърих",
-	"downloads.hpage.groups": "Аз гурӯҳҳои пайгиришаванда"
+	"downloads.hpage.groups": "Аз гурӯҳҳои пайгиришаванда",
+	"downloads.rm.hideNotImported": "Он чи ҳанӯз дар Медиатекаи шумо нест, аз ин ҷо ворид намешавад ва HolyArrs метавонад онро аз нав боргирӣ кунад.",
+	"downloads.ot.kindIndexerFlag": "нишонаи индексатор",
+	"downloads.ot.k.indexer_flag": "Нишонаи индексатор",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "Freeleech 75%",
+	"downloads.ot.flag.halfleech": "Нимфриличӣ (50%)",
+	"downloads.ot.flag.freeleech_25": "Freeleech 25%",
+	"downloads.ot.flag.double_upload": "Боркунии дучанд",
+	"downloads.ot.flag.internal": "Дохилӣ",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Радшуда (nuked)",
+	"downloads.ot.flag.subtitles": "Субтитр дорад",
+	"downloads.ot.flag.golden": "Тиллоӣ (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Тасдиқшуда (PassThePopcorn)"
 }

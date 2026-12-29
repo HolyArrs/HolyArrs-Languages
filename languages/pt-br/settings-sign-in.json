@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Mostrar Esqueceu a senha? na página de entrada",
 	"settings.signIn.forgotNote": "O dono recebe um código de uso único no log do servidor. Desligue se as pessoas entram por login único. O comando reset-owner continua funcionando.",
 	"settings.signIn.forgotShown": "Esqueceu a senha? está ligado",
-	"settings.signIn.forgotHidden": "Esqueceu a senha? está desligado"
+	"settings.signIn.forgotHidden": "Esqueceu a senha? está desligado",
+	"settings.signIn.apiKeysNoteMine": "Crie e revogue as suas em Minha conta"
 }

@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Zobrazit Zapomenuté heslo? na přihlašovací stránce",
 	"settings.signIn.forgotNote": "Vlastník dostane jednorázový kód z logu serveru. Vypněte to, pokud se všichni přihlašují přes jednotné přihlášení. Příkaz reset-owner funguje dál.",
 	"settings.signIn.forgotShown": "Zapomenuté heslo? je zapnuté",
-	"settings.signIn.forgotHidden": "Zapomenuté heslo? je vypnuté"
+	"settings.signIn.forgotHidden": "Zapomenuté heslo? je vypnuté",
+	"settings.signIn.apiKeysNoteMine": "Vlastní vytvářejte a rušte v Mém účtu"
 }

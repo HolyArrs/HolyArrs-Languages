@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Minden hívás innen indul",
 	"settings.api.openapiHint": "Az egész API egyetlen fájlban, kódoló eszközöknek",
 	"settings.api.openFile": "Fájl megnyitása",
-	"settings.api.exampleHint": "Előbb állítsd be a HOLYARRS_KEY változót a kulcsodra a shellben."
+	"settings.api.exampleHint": "Előbb állítsd be a HOLYARRS_KEY változót a kulcsodra a shellben.",
+	"settings.api.keysMine": "Saját kulcsait a <a>Saját fiók</a> oldalon hozhatja létre és vonhatja vissza."
 }

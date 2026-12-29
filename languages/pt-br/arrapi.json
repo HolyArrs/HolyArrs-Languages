@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Fechar",
 	"arrapi.seerr.deleteFiles": "Deixar estes apps apagarem arquivos",
 	"arrapi.seerr.deleteFilesHint": "O Seerr guarda as chaves em texto simples. Deixe desativado, a menos que precise.",
-	"arrapi.keys.signIn": "Entre com a sua senha para gerenciar as chaves de API.",
 	"arrapi.keys.makeFail": "Não foi possível criar a chave",
 	"arrapi.keys.revokeConfirm": "Revogar a chave de API \"{label}\"? Tudo que a usa para de funcionar.",
 	"arrapi.keys.revoked": "Chave de API revogada",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "Aprovar",
 	"arrapi.aiApprove.deny": "Recusar",
 	"arrapi.aiApprove.approved": "Aprovado. Diga ao app de IA para continuar.",
-	"arrapi.aiApprove.denied": "Recusado. O app de IA não pode fazer isso."
+	"arrapi.aiApprove.denied": "Recusado. O app de IA não pode fazer isso.",
+	"arrapi.keys.browserSignIn": "Entre pelo navegador sem chave de API para gerenciar suas chaves.",
+	"arrapi.keys.signInAgain": "Entre de novo para gerenciar chaves de API.",
+	"arrapi.keys.revokeName": "Revogar {label}",
+	"arrapi.keys.everyone": "Chaves de todos",
+	"arrapi.keys.desc": "Deixe outros apps agirem como você. Uma chave nunca faz mais do que você pode.",
+	"arrapi.keys.scope": "O que pode fazer",
+	"arrapi.keys.scopeReadWrite": "Ver e alterar",
+	"arrapi.keys.scopeRead": "Somente ver",
+	"arrapi.keys.scopeAll": "Tudo o que você pode fazer",
+	"arrapi.keys.of": "Chave de {owner}",
+	"arrapi.keys.setPassword": "<a>Defina uma senha</a> em Minha conta para criar ou revogar chaves de API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Um login por proxy confiável não confirma que é você. Para criar ou revogar chaves de API, peça uma senha ao dono em Configurações › Pessoas."
 }

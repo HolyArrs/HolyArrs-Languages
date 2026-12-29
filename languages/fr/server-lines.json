@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "les plugins ne sont pas configurés dans ce build",
 	"server.accounts.finish-setup-on-the-home-network": "Terminez d'abord la configuration sur le réseau de la maison.",
 	"server.accounts.api-key-changed": "Clé API {label} modifiée",
-	"server.accounts.only-the-owner-and-admins-may-2": "seuls le propriétaire et les administrateurs connectés peuvent modifier une clé",
 	"server.metadata.your-router-or-vpn-is-sending": "Votre routeur ou VPN envoie HolyArrs vers une fausse adresse (198.18.x.x). Cela vient souvent de Clash ou Surge. Ajoutez {host} à sa liste directe.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Votre routeur ou VPN envoie HolyArrs vers une fausse adresse (198.18.x.x). Cela vient souvent de Clash ou Surge. Ajoutez {host} à sa liste directe. Si cela ne suffit pas, définissez HOLYARRS_ALLOW_FAKEIP=1 et redémarrez HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "envoyez {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "collez seulement la clé elle-même, pas un lien entier ni un cookie",
 	"server.sources.needs-your-browser-cookie": "{name} demande le cookie de votre navigateur",
 	"server.sources.needs-your-user-id-and-your": "{name} demande votre identifiant utilisateur et votre passkey",
-	"server.sources.couldn-t-get-the-list-of": "impossible d'obtenir la liste des sites ; vérifiez que HolyArrs peut accéder à Internet"
+	"server.sources.couldn-t-get-the-list-of": "impossible d'obtenir la liste des sites ; vérifiez que HolyArrs peut accéder à Internet",
+	"server.accounts.sign-in-to-change-a-key-line": "connectez-vous pour modifier une clé ; une clé ne peut pas en modifier",
+	"server.accounts.sign-in-to-make-an-api": "connectez-vous pour créer une clé API ; une clé ne peut pas en créer",
+	"server.accounts.an-ai-key-needs-the-settings": "une clé AI exige l'autorisation des paramètres, comme la connexion d'une appli AI",
+	"server.accounts.you-hold-as-many-api-keys": "vous avez autant de clés API qu'une personne peut en avoir ; révoquez-en une d'abord",
+	"server.accounts.sign-in-to-revoke-an-api": "connectez-vous pour révoquer une clé API ; une clé ne peut pas en révoquer",
+	"server.accounts.that-label-is-kept-for-the": "ce libellé est réservé au lien du calendrier",
+	"server.accounts.sign-in-to-remove-an-app": "connectez-vous pour retirer une connexion d'appli ; une clé ne peut pas en retirer",
+	"server.accounts.manage-your-api-keys-on-the": "gérez vos clés API à l'adresse principale de HolyArrs ; à celle-ci, vous pouvez faire moins de choses",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "seules les tâches terminées ou en échec peuvent être masquées ; celles-ci sont encore en cours",
+	"server.migrate.no-file-is-moved-or-renamed": "{d} ; aucun fichier n'est déplacé ni renommé",
+	"server.migrate.its-library-folder-is-not-on-2": "son dossier de bibliothèque {library} n'est pas sur ce serveur et il n'y a ici aucun dossier de bibliothèque {folderkind} où l'ajouter ; ajoutez-en un et importez à nouveau"
 }

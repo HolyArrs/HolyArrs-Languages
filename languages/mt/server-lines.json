@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "il-plugins mhumiex issettjati f'dan il-build",
 	"server.accounts.finish-setup-on-the-home-network": "L-ewwel lesti l-konfigurazzjoni fuq in-netwerk tad-dar.",
 	"server.accounts.api-key-changed": "Ċavetta API mibdula: {label}",
-	"server.accounts.only-the-owner-and-admins-may-2": "is-sid u l-amministraturi biss jistgħu jibdlu ċavetta, wara li jidħlu fil-kont",
 	"server.metadata.your-router-or-vpn-is-sending": "Ir-router jew il-VPN tiegħek qed jibgħat HolyArrs f'indirizz falz (198.18.x.x). Is-soltu dan ġej minn Clash jew Surge. Żid {host} mal-lista diretta tiegħu.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Ir-router jew il-VPN tiegħek qed jibgħat HolyArrs f'indirizz falz (198.18.x.x). Is-soltu dan ġej minn Clash jew Surge. Żid {host} mal-lista diretta tiegħu. Jekk dan ma jgħinx, issettja HOLYARRS_ALLOW_FAKEIP=1 u rristartja HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "ibgħat {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "waħħal biss iċ-ċavetta nnifisha, mhux link jew cookie sħiħ",
 	"server.sources.needs-your-browser-cookie": "{name} jeħtieġ il-cookie tal-brawżer tiegħek",
 	"server.sources.needs-your-user-id-and-your": "{name} jeħtieġ il-user id u l-passkey tiegħek",
-	"server.sources.couldn-t-get-the-list-of": "ma setax iġib il-lista tas-siti; iċċekkja li HolyArrs jista' jilħaq l-internet"
+	"server.sources.couldn-t-get-the-list-of": "ma setax iġib il-lista tas-siti; iċċekkja li HolyArrs jista' jilħaq l-internet",
+	"server.accounts.sign-in-to-change-a-key-line": "idħol biex tibdel ċavetta; ċavetta ma tistax tibdel ċavetta",
+	"server.accounts.sign-in-to-make-an-api": "idħol biex toħloq ċavetta API; ċavetta ma tistax toħloq oħra",
+	"server.accounts.an-ai-key-needs-the-settings": "ċavetta AI teħtieġ il-permess għas-settings, bħalma jeħtieġ il-konnessjoni ta' app AI",
+	"server.accounts.you-hold-as-many-api-keys": "għandek l-akbar numru ta' ċwievet API li persuna jista' jkollha; l-ewwel irrevoka waħda",
+	"server.accounts.sign-in-to-revoke-an-api": "idħol biex tirrevoka ċavetta API; ċavetta ma tistax tirrevoka ċavetta",
+	"server.accounts.that-label-is-kept-for-the": "dik it-tikketta hija riservata għall-link tal-kalendarju",
+	"server.accounts.sign-in-to-remove-an-app": "idħol biex tneħħi d-dħul ta' app; ċavetta ma tistax tneħħih",
+	"server.accounts.manage-your-api-keys-on-the": "immaniġġja ċ-ċwievet API tiegħek fuq l-indirizz ewlieni ta' HolyArrs; fuq dan tista' tagħmel inqas",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "xogħlijiet lesti jew falluti biss jistgħu jinħbew; dawn għadhom għaddejjin",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; ebda fajl ma jiġi mċaqlaq jew imsemmi mill-ġdid",
+	"server.migrate.its-library-folder-is-not-on-2": "il-fowlder tal-Librerija tiegħu {library} mhuwiex fuq dan is-server, u hawn m'hemm ebda fowlder tal-Librerija {folderkind} fejn jiżdied; żid wieħed u erġa' importa"
 }

@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr norimų žiūrėti sąrašai",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr norimų žiūrėti sąrašas užsakymai kliento id programos raktas",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Mano WeTrakr norimų žiūrėti sąrašas",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr norimų žiūrėti sąrašas užsakymai prisijungti mano paskyra"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr norimų žiūrėti sąrašas užsakymai prisijungti mano paskyra",
+	"settings.index.account.keys-me.my-api-keys.label": "Mano API raktai",
+	"settings.index.account.keys-me.my-api-keys.words": "api key token raktas žetonas kurti atšaukti atkurti mano paskyra"
 }

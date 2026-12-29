@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Mga WeTrakr watchlist",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr watchlist mga request client id app key requests",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Akong WeTrakr watchlist",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr watchlist mga request pag-sign in akong account requests sign in my account"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr watchlist mga request pag-sign in akong account requests sign in my account",
+	"settings.index.account.keys-me.my-api-keys.label": "Akong mga API key",
+	"settings.index.account.keys-me.my-api-keys.words": "api key token himo bawi reset akong account"
 }

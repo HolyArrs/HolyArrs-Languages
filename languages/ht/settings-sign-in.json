@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Montre “Ou bliye modpas ou?” sou paj koneksyon an",
 	"settings.signIn.forgotNote": "Pwopriyetè a jwenn yon kòd pou yon sèl fwa nan jounal sèvè a. Dezaktive li si moun yo konekte ak koneksyon inik. Kòmand reset-owner la toujou mache.",
 	"settings.signIn.forgotShown": "“Ou bliye modpas ou?” aktif",
-	"settings.signIn.forgotHidden": "“Ou bliye modpas ou?” pa aktif"
+	"settings.signIn.forgotHidden": "“Ou bliye modpas ou?” pa aktif",
+	"settings.signIn.apiKeysNoteMine": "Kreye pa ou yo epi koupe aksè yo nan Kont mwen"
 }

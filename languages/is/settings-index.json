@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr áhorfslistar",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr áhorfslisti beiðnir client id forritslykill",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "WeTrakr áhorfslistinn minn",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr áhorfslisti beiðnir skrá inn aðgangurinn minn"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr áhorfslisti beiðnir skrá inn aðgangurinn minn",
+	"settings.index.account.keys-me.my-api-keys.label": "API-lyklarnir mínir",
+	"settings.index.account.keys-me.my-api-keys.words": "api lykill tóki búa til afturkalla endurstilla minn aðgangur api key token make revoke reset my account"
 }

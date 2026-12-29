@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Konke ukufona kuqala lapha",
 	"settings.api.openapiHint": "I-API yonke efayelini elilodwa, yamathuluzi ekhodi",
 	"settings.api.openFile": "Vula ifayela",
-	"settings.api.exampleHint": "Qala ngokubeka i-HOLYARRS_KEY kukhiye wakho kusichazamazwi sakho."
+	"settings.api.exampleHint": "Qala ngokubeka i-HOLYARRS_KEY kukhiye wakho kusichazamazwi sakho.",
+	"settings.api.keysMine": "Yenza futhi uhoxise okhiye bakho ku-<a>I-akhawunti yami</a>."
 }

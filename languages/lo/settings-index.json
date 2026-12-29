@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "ລາຍຊື່ຢາກເບິ່ງຂອງ WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr ລາຍຊື່ຢາກເບິ່ງ watchlist ຄຳຂໍ client id ກະແຈແອັບ",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "ລາຍຊື່ຢາກເບິ່ງຂອງຂ້ອຍໃນ WeTrakr",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr ລາຍຊື່ຢາກເບິ່ງ watchlist ຄຳຂໍ ເຂົ້າສູ່ລະບົບ ບັນຊີຂອງຂ້ອຍ"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr ລາຍຊື່ຢາກເບິ່ງ watchlist ຄຳຂໍ ເຂົ້າສູ່ລະບົບ ບັນຊີຂອງຂ້ອຍ",
+	"settings.index.account.keys-me.my-api-keys.label": "ກະແຈ API ຂອງຂ້ອຍ",
+	"settings.index.account.keys-me.my-api-keys.words": "api key token ກະແຈ ໂທເຄັນ ສ້າງ ຖອນຄືນ ຣີເຊັດ ບັນຊີຂອງຂ້ອຍ"
 }

@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Liste de vizionare WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr listă de vizionare cereri client id cheie aplicație",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Lista mea de vizionare WeTrakr",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr listă de vizionare cereri conectare contul meu"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr listă de vizionare cereri conectare contul meu",
+	"settings.index.account.keys-me.my-api-keys.label": "Cheile mele API",
+	"settings.index.account.keys-me.my-api-keys.words": "api cheie token creează revocă resetează contul meu"
 }

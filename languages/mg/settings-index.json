@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Lisitra hojerena ao amin'ny WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr lisitra hojerena fangatahana client id fanalahidy rindranasa watchlist requests app key",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Ny lisitra hojereko ao amin'ny WeTrakr",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr lisitra hojerena fangatahana miditra kaontiko watchlist requests sign in my account"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr lisitra hojerena fangatahana miditra kaontiko watchlist requests sign in my account",
+	"settings.index.account.keys-me.my-api-keys.label": "Ny fanalahidy API-ko",
+	"settings.index.account.keys-me.my-api-keys.words": "api key token fanalahidy mamorona manafoana mamerina kaontiko"
 }

@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Tutup",
 	"arrapi.seerr.deleteFiles": "Idinan aplikasi ieu ngahapus berkas",
 	"arrapi.seerr.deleteFilesHint": "Seerr nyimpen konci dina wangun téks biasa. Ulah dihurungkeun iwal mun perlu.",
-	"arrapi.keys.signIn": "Asup maké kecap sandi anjeun pikeun ngokolakeun konci API.",
 	"arrapi.keys.makeFail": "Gagal nyieun konci",
 	"arrapi.keys.revokeConfirm": "Cabut konci API “{label}”? Nu maké konci ieu moal bisa jalan deui.",
 	"arrapi.keys.revoked": "Konci API geus dicabut",
@@ -96,5 +95,18 @@
 	"arrapi.aiApprove.approve": "Satujuan",
 	"arrapi.aiApprove.deny": "Tolak",
 	"arrapi.aiApprove.approved": "Geus disatujuan. Béjaan aplikasi AI sangkan neruskeun.",
-	"arrapi.aiApprove.denied": "Geus ditolak. Aplikasi AI teu bisa ngalakukeun ieu."
+	"arrapi.aiApprove.denied": "Geus ditolak. Aplikasi AI teu bisa ngalakukeun ieu.",
+	"arrapi.keys.browserSignIn": "Asup ngaliwatan panyungsi tanpa konci API pikeun ngokolakeun konci anjeun.",
+	"arrapi.keys.signInAgain": "Asup deui pikeun ngokolakeun konci API.",
+	"arrapi.keys.revokeName": "Cabut {label}",
+	"arrapi.keys.everyone": "Konci sararea",
+	"arrapi.keys.desc": "Idinan aplikasi séjén ngalakukeun hal salaku anjeun. Konci moal pernah bisa leuwih ti anu diidinan ka anjeun.",
+	"arrapi.keys.scope": "Naon anu bisa dilakukeunana",
+	"arrapi.keys.scopeReadWrite": "Ningali jeung ngarobah",
+	"arrapi.keys.scopeRead": "Ningali wungkul",
+	"arrapi.keys.scopeAll": "Sagala anu diidinan ka anjeun",
+	"arrapi.keys.of": "Konci {owner}",
+	"arrapi.keys.setPassword": "<a>Setél kecap sandi</a> dina Akun anjeun pikeun nyieun atawa nyabut konci API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Asup via proxy anu dipercaya teu bisa mastikeun yén ieu anjeun. Pikeun nyieun atawa nyabut konci API, pénta kecap sandi ka anu boga di Setélan › Jalma."
 }

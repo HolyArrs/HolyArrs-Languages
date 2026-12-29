@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr-ի դիտելու ցանկեր",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr դիտելու ցանկ հարցումներ client id հավելվածի բանալի",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Իմ WeTrakr-ի դիտելու ցանկը",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr դիտելու ցանկ հարցումներ մուտք իմ հաշիվը"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr դիտելու ցանկ հարցումներ մուտք իմ հաշիվը",
+	"settings.index.account.keys-me.my-api-keys.label": "Իմ API բանալիները",
+	"settings.index.account.keys-me.my-api-keys.words": "api բանալի թոքեն ստեղծել չեղարկել վերակայել իմ հաշիվը api key token make revoke reset my account"
 }

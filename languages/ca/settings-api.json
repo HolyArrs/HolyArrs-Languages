@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Cada crida comença aquí",
 	"settings.api.openapiHint": "Tota l'API en un sol fitxer, per a eines de codi",
 	"settings.api.openFile": "Obre el fitxer",
-	"settings.api.exampleHint": "Abans, defineix HOLYARRS_KEY amb la teva clau a l'intèrpret d'ordres."
+	"settings.api.exampleHint": "Abans, defineix HOLYARRS_KEY amb la teva clau a l'intèrpret d'ordres.",
+	"settings.api.keysMine": "Crea i revoca les teves claus a <a>El meu compte</a>."
 }

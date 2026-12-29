@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "እርስዎ ወደ ቤተ-መጻሕፍቱ አከሉት",
 	"downloads.hl.addedAskYou": "ከጥያቄዎ በኋላ ታክሏል",
 	"downloads.hpage.view": "የታሪክ እይታ",
-	"downloads.hpage.groups": "ከሚከታተሏቸው ቡድኖች"
+	"downloads.hpage.groups": "ከሚከታተሏቸው ቡድኖች",
+	"downloads.rm.hideNotImported": "እስካሁን ቤተ-መጽሐፍትዎ ውስጥ የሌለው ከዚህ አይገባም፣ HolyArrsም እንደገና ሊያወርደው ይችላል።",
+	"downloads.ot.kindIndexerFlag": "የኢንዴክሰር ምልክት",
+	"downloads.ot.k.indexer_flag": "የኢንዴክሰር ምልክት",
+	"downloads.ot.flag.freeleech": "ፍሪሊች",
+	"downloads.ot.flag.freeleech_75": "75% ፍሪሊች",
+	"downloads.ot.flag.halfleech": "ግማሽ ፍሪሊች (50%)",
+	"downloads.ot.flag.freeleech_25": "25% ፍሪሊች",
+	"downloads.ot.flag.double_upload": "እጥፍ ሰቀላ",
+	"downloads.ot.flag.internal": "ውስጣዊ",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "የትርጉም ጽሑፍ አለው",
+	"downloads.ot.flag.golden": "ወርቃማ (PassThePopcorn)",
+	"downloads.ot.flag.approved": "የጸደቀ (PassThePopcorn)"
 }

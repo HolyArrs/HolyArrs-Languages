@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "níl forlíontáin socraithe sa leagan seo",
 	"server.accounts.finish-setup-on-the-home-network": "Críochnaigh an socrú tosaigh ar an líonra baile ar dtús.",
 	"server.accounts.api-key-changed": "Athraíodh an eochair API {label}",
-	"server.accounts.only-the-owner-and-admins-may-2": "is iad an t-úinéir agus na riarthóirí amháin atá in ann eochair a athrú, agus iad logáilte isteach",
 	"server.metadata.your-router-or-vpn-is-sending": "Tá do ródaire nó do VPN ag seoladh HolyArrs chuig seoladh bréige (198.18.x.x). Is ó Clash nó Surge a thagann sé seo de ghnáth. Cuir {host} lena liosta díreach.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Tá do ródaire nó VPN ag seoladh HolyArrs chuig seoladh bréige (198.18.x.x). Is ó Clash nó Surge a thagann sé seo de ghnáth. Cuir {host} lena liosta díreach. Mura gcabhraíonn sé sin, socraigh HOLYARRS_ALLOW_FAKEIP=1 agus atosaigh HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "seol {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "ná greamaigh ach an eochair féin, ní nasc iomlán ná fianán",
 	"server.sources.needs-your-browser-cookie": "tá fianán do bhrabhsálaí ag teastáil ó {name}",
 	"server.sources.needs-your-user-id-and-your": "tá d'aitheantas úsáideora agus do passkey ag teastáil ó {name}",
-	"server.sources.couldn-t-get-the-list-of": "níorbh fhéidir liosta na suíomhanna a fháil; seiceáil gur féidir le HolyArrs an t-idirlíon a shroicheadh"
+	"server.sources.couldn-t-get-the-list-of": "níorbh fhéidir liosta na suíomhanna a fháil; seiceáil gur féidir le HolyArrs an t-idirlíon a shroicheadh",
+	"server.accounts.sign-in-to-change-a-key-line": "logáil isteach chun eochair a athrú; ní féidir le heochair ceann a athrú",
+	"server.accounts.sign-in-to-make-an-api": "logáil isteach chun eochair API a chruthú; ní féidir le heochair ceann a chruthú",
+	"server.accounts.an-ai-key-needs-the-settings": "teastaíonn cead na socruithe ó eochair AI, díreach mar a theastaíonn chun aip AI a nascadh",
+	"server.accounts.you-hold-as-many-api-keys": "tá an líon eochracha API is mó is féidir le duine a bheith aige agat; cúlghair ceann ar dtús",
+	"server.accounts.sign-in-to-revoke-an-api": "logáil isteach chun eochair API a chúlghairm; ní féidir le heochair ceann a chúlghairm",
+	"server.accounts.that-label-is-kept-for-the": "tá an lipéad sin curtha in áirithe don nasc féilire",
+	"server.accounts.sign-in-to-remove-an-app": "logáil isteach chun logáil isteach aipe a bhaint; ní féidir le heochair ceann a bhaint",
+	"server.accounts.manage-your-api-keys-on-the": "bainistigh d’eochracha API ag príomhsheoladh HolyArrs; tá níos lú ceada agat ar an gceann seo",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "ní féidir ach tascanna críochnaithe nó teipthe a fholú; tá siad seo ag rith fós",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; ní bhogtar ná ní athainmnítear aon chomhad",
+	"server.migrate.its-library-folder-is-not-on-2": "níl a fhillteán leabharlainne {library} ar an bhfreastalaí seo, agus níl aon fhillteán leabharlainne {folderkind} anseo chun é a chur leis; cuir ceann leis agus iompórtáil arís"
 }

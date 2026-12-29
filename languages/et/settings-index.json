@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakri vaatamisnimekirjad",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr vaatamisnimekiri soovid kliendi id rakenduse võti",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Minu WeTrakri vaatamisnimekiri",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr vaatamisnimekiri soovid logi sisse minu konto"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr vaatamisnimekiri soovid logi sisse minu konto",
+	"settings.index.account.keys-me.my-api-keys.label": "Minu API võtmed",
+	"settings.index.account.keys-me.my-api-keys.words": "api võti key token luba loo tühista lähtesta minu konto"
 }

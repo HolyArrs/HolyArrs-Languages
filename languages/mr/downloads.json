@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "तुम्ही लायब्ररीत जोडले",
 	"downloads.hl.addedAskYou": "तुमच्या विनंतीनंतर जोडले",
 	"downloads.hpage.view": "इतिहासाचे दृश्य",
-	"downloads.hpage.groups": "तुम्ही फॉलो करत असलेल्या ग्रुपकडून"
+	"downloads.hpage.groups": "तुम्ही फॉलो करत असलेल्या ग्रुपकडून",
+	"downloads.rm.hideNotImported": "जे अजून तुमच्या लायब्ररीत नाही ते येथून आयात होणार नाही, आणि HolyArrs ते पुन्हा डाउनलोड करू शकते.",
+	"downloads.ot.kindIndexerFlag": "इंडेक्सर फ्लॅग",
+	"downloads.ot.k.indexer_flag": "इंडेक्सर फ्लॅग",
+	"downloads.ot.flag.freeleech": "फ्रीलीच",
+	"downloads.ot.flag.freeleech_75": "75% फ्रीलीच",
+	"downloads.ot.flag.halfleech": "अर्धा फ्रीलीच (50%)",
+	"downloads.ot.flag.freeleech_25": "25% फ्रीलीच",
+	"downloads.ot.flag.double_upload": "दुप्पट अपलोड",
+	"downloads.ot.flag.internal": "अंतर्गत",
+	"downloads.ot.flag.scene": "सीन",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "सबटायटल आहेत",
+	"downloads.ot.flag.golden": "गोल्डन (PassThePopcorn)",
+	"downloads.ot.flag.approved": "मंजूर (PassThePopcorn)"
 }

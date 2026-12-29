@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "ਇਸ ਬਿਲਡ ਵਿੱਚ ਪਲੱਗਇਨ ਸੈੱਟ ਨਹੀਂ ਹਨ",
 	"server.accounts.finish-setup-on-the-home-network": "ਪਹਿਲਾਂ ਘਰੇਲੂ ਨੈੱਟਵਰਕ 'ਤੇ ਸੈੱਟਅੱਪ ਪੂਰਾ ਕਰੋ।",
 	"server.accounts.api-key-changed": "API ਕੁੰਜੀ {label} ਬਦਲੀ ਗਈ",
-	"server.accounts.only-the-owner-and-admins-may-2": "ਸਿਰਫ਼ ਮਾਲਕ ਅਤੇ ਐਡਮਿਨ ਸਾਈਨ ਇਨ ਕਰਕੇ ਕੁੰਜੀ ਬਦਲ ਸਕਦੇ ਹਨ",
 	"server.metadata.your-router-or-vpn-is-sending": "ਤੁਹਾਡਾ ਰਾਊਟਰ ਜਾਂ VPN HolyArrs ਨੂੰ ਨਕਲੀ ਪਤੇ (198.18.x.x) 'ਤੇ ਭੇਜ ਰਿਹਾ ਹੈ। ਇਹ ਆਮ ਤੌਰ 'ਤੇ Clash ਜਾਂ Surge ਤੋਂ ਆਉਂਦਾ ਹੈ। {host} ਨੂੰ ਇਸ ਦੀ direct ਸੂਚੀ ਵਿੱਚ ਜੋੜੋ।",
 	"server.metadata.your-router-or-vpn-is-sending-2": "ਤੁਹਾਡਾ ਰਾਊਟਰ ਜਾਂ VPN HolyArrs ਨੂੰ ਨਕਲੀ ਪਤੇ (198.18.x.x) 'ਤੇ ਭੇਜ ਰਿਹਾ ਹੈ। ਇਹ ਆਮ ਤੌਰ 'ਤੇ Clash ਜਾਂ Surge ਤੋਂ ਆਉਂਦਾ ਹੈ। {host} ਨੂੰ ਇਸ ਦੀ direct ਸੂਚੀ ਵਿੱਚ ਜੋੜੋ। ਜੇ ਇਸ ਨਾਲ ਫ਼ਰਕ ਨਾ ਪਵੇ, ਤਾਂ HOLYARRS_ALLOW_FAKEIP=1 ਰੱਖੋ ਅਤੇ HolyArrs ਰੀਸਟਾਰਟ ਕਰੋ।",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "ਭੇਜੋ {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "ਸਿਰਫ਼ ਕੁੰਜੀ ਹੀ ਪੇਸਟ ਕਰੋ, ਪੂਰਾ ਲਿੰਕ ਜਾਂ ਕੂਕੀ ਨਹੀਂ",
 	"server.sources.needs-your-browser-cookie": "{name} ਨੂੰ ਤੁਹਾਡੀ ਬ੍ਰਾਊਜ਼ਰ ਕੂਕੀ ਚਾਹੀਦੀ ਹੈ",
 	"server.sources.needs-your-user-id-and-your": "{name} ਨੂੰ ਤੁਹਾਡੀ ਯੂਜ਼ਰ ID ਅਤੇ ਤੁਹਾਡੀ passkey ਚਾਹੀਦੀ ਹੈ",
-	"server.sources.couldn-t-get-the-list-of": "ਸਾਈਟਾਂ ਦੀ ਸੂਚੀ ਨਹੀਂ ਮਿਲ ਸਕੀ; ਜਾਂਚੋ ਕਿ HolyArrs ਇੰਟਰਨੈੱਟ ਤੱਕ ਪਹੁੰਚ ਸਕਦਾ ਹੈ"
+	"server.sources.couldn-t-get-the-list-of": "ਸਾਈਟਾਂ ਦੀ ਸੂਚੀ ਨਹੀਂ ਮਿਲ ਸਕੀ; ਜਾਂਚੋ ਕਿ HolyArrs ਇੰਟਰਨੈੱਟ ਤੱਕ ਪਹੁੰਚ ਸਕਦਾ ਹੈ",
+	"server.accounts.sign-in-to-change-a-key-line": "ਕੁੰਜੀ ਬਦਲਣ ਲਈ ਸਾਈਨ ਇਨ ਕਰੋ; ਕੁੰਜੀ ਨਾਲ ਕੁੰਜੀ ਨਹੀਂ ਬਦਲੀ ਜਾ ਸਕਦੀ",
+	"server.accounts.sign-in-to-make-an-api": "API ਕੁੰਜੀ ਬਣਾਉਣ ਲਈ ਸਾਈਨ ਇਨ ਕਰੋ; ਕੁੰਜੀ ਨਾਲ ਕੁੰਜੀ ਨਹੀਂ ਬਣਾਈ ਜਾ ਸਕਦੀ",
+	"server.accounts.an-ai-key-needs-the-settings": "AI ਐਪ ਜੋੜਨ ਵਾਂਗ, AI ਕੁੰਜੀ ਲਈ ਵੀ ਸੈਟਿੰਗਾਂ ਦੀ ਇਜਾਜ਼ਤ ਚਾਹੀਦੀ ਹੈ",
+	"server.accounts.you-hold-as-many-api-keys": "ਤੁਹਾਡੇ ਕੋਲ ਉਨੀਆਂ API ਕੁੰਜੀਆਂ ਹਨ ਜਿੰਨੀਆਂ ਇੱਕ ਵਿਅਕਤੀ ਰੱਖ ਸਕਦਾ ਹੈ; ਪਹਿਲਾਂ ਇੱਕ ਰੱਦ ਕਰੋ",
+	"server.accounts.sign-in-to-revoke-an-api": "API ਕੁੰਜੀ ਰੱਦ ਕਰਨ ਲਈ ਸਾਈਨ ਇਨ ਕਰੋ; ਕੁੰਜੀ ਨਾਲ ਕੁੰਜੀ ਰੱਦ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕਦੀ",
+	"server.accounts.that-label-is-kept-for-the": "ਉਹ ਲੇਬਲ ਕੈਲੰਡਰ ਲਿੰਕ ਲਈ ਰਾਖਵਾਂ ਹੈ",
+	"server.accounts.sign-in-to-remove-an-app": "ਐਪ ਸਾਈਨ-ਇਨ ਹਟਾਉਣ ਲਈ ਸਾਈਨ ਇਨ ਕਰੋ; ਕੁੰਜੀ ਨਾਲ ਇਸ ਨੂੰ ਨਹੀਂ ਹਟਾਇਆ ਜਾ ਸਕਦਾ",
+	"server.accounts.manage-your-api-keys-on-the": "ਆਪਣੀਆਂ API ਕੁੰਜੀਆਂ HolyArrs ਦੇ ਮੁੱਖ ਪਤੇ 'ਤੇ ਸੰਭਾਲੋ; ਇਸ ਪਤੇ 'ਤੇ ਤੁਹਾਡੀ ਇਜਾਜ਼ਤ ਘੱਟ ਹੋ ਸਕਦੀ ਹੈ",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "ਸਿਰਫ਼ ਪੂਰੇ ਹੋਏ ਜਾਂ ਅਸਫਲ ਕੰਮ ਲੁਕਾਏ ਜਾ ਸਕਦੇ ਹਨ; ਇਹ ਹਾਲੇ ਚੱਲ ਰਹੇ ਹਨ",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; ਕੋਈ ਫ਼ਾਈਲ ਨਾ ਹਿਲਾਈ ਜਾਂਦੀ ਹੈ, ਨਾ ਨਾਂ ਬਦਲਿਆ ਜਾਂਦਾ ਹੈ",
+	"server.migrate.its-library-folder-is-not-on-2": "ਇਸ ਦਾ ਲਾਇਬ੍ਰੇਰੀ ਫੋਲਡਰ {library} ਇਸ ਸਰਵਰ 'ਤੇ ਨਹੀਂ ਹੈ, ਅਤੇ ਇਸ ਨੂੰ ਜੋੜਨ ਲਈ ਇੱਥੇ ਕੋਈ {folderkind} ਲਾਇਬ੍ਰੇਰੀ ਫੋਲਡਰ ਨਹੀਂ; ਇੱਕ ਜੋੜੋ ਅਤੇ ਦੁਬਾਰਾ ਇੰਪੋਰਟ ਕਰੋ"
 }

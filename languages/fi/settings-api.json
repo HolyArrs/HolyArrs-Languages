@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Jokainen kutsu alkaa tästä",
 	"settings.api.openapiHint": "Koko API yhdessä tiedostossa koodityökaluille",
 	"settings.api.openFile": "Avaa tiedosto",
-	"settings.api.exampleHint": "Aseta ensin komentotulkissasi HOLYARRS_KEY arvoksi avaimesi."
+	"settings.api.exampleHint": "Aseta ensin komentotulkissasi HOLYARRS_KEY arvoksi avaimesi.",
+	"settings.api.keysMine": "Luo ja peru omat avaimesi kohdassa <a>Oma tili</a>."
 }

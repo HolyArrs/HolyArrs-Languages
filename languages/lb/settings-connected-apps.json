@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "Benotzer & Zougrëff › Ufroen",
 	"settings.requestApps.howTitle": "Sou verbënns de eng",
 	"settings.requestApps.how": "Setz HolyArrs an der Ufro-App als Sonarr- oder Radarr-Server derbäi, mat der Adress vun dësem Server an engem API-Schlëssel. Hir Ufroe landen dann an HolyArrs wéi all déi aner.",
-	"settings.requestApps.keyLink": "API-Schlëssel ënner „API-Schlësselen“ huelen ›",
+	"settings.requestApps.keyLink": "Huel e Schlëssel fir Sonarr oder Radarr ënner Astellungen › API",
 	"settings.downloadApps.intro": "Download- an Indexer-Appe ginn eemol ageriicht, ënner „Downloads“.",
 	"settings.downloadApps.downloaders": "Downloaderen",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd an aner Download-Appen",

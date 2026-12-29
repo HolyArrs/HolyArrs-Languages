@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Յուրաքանչյուր հարցում սկսվում է այստեղից",
 	"settings.api.openapiHint": "Ամբողջ API-ն մեկ ֆայլով՝ կոդի գործիքների համար",
 	"settings.api.openFile": "Բացել ֆայլը",
-	"settings.api.exampleHint": "Նախ ձեր shell-ում HOLYARRS_KEY-ը դրեք ձեր բանալին։"
+	"settings.api.exampleHint": "Նախ ձեր shell-ում HOLYARRS_KEY-ը դրեք ձեր բանալին։",
+	"settings.api.keysMine": "Ստեղծեք և չեղարկեք ձեր բանալիները <a>Իմ հաշիվը</a> բաժնում։"
 }

@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Danh sách xem WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr danh sách xem yêu cầu client id khóa ứng dụng",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Danh sách xem WeTrakr của tôi",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr danh sách xem yêu cầu đăng nhập tài khoản của tôi"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr danh sách xem yêu cầu đăng nhập tài khoản của tôi",
+	"settings.index.account.keys-me.my-api-keys.label": "Khóa API của tôi",
+	"settings.index.account.keys-me.my-api-keys.words": "api khóa key token mã thông báo tạo thu hồi đặt lại tài khoản của tôi"
 }

@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "энэ хувилбарт залгаас тохируулагдаагүй",
 	"server.accounts.finish-setup-on-the-home-network": "Эхлээд гэрийн сүлжээнд тохиргоогоо дуусгана уу.",
 	"server.accounts.api-key-changed": "API түлхүүр {label} өөрчлөгдсөн",
-	"server.accounts.only-the-owner-and-admins-may-2": "зөвхөн эзэмшигч ба админууд нэвтэрч байж түлхүүр өөрчилнө",
 	"server.metadata.your-router-or-vpn-is-sending": "Таны рутер эсвэл VPN HolyArrs-ийг хуурамч хаяг (198.18.x.x) руу илгээж байна. Энэ ихэвчлэн Clash эсвэл Surge-ээс болдог. {host}-г түүний шууд жагсаалтад нэмнэ үү.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Таны рутер эсвэл VPN HolyArrs-ийг хуурамч хаяг (198.18.x.x) руу илгээж байна. Энэ ихэвчлэн Clash эсвэл Surge-ээс болдог. {host}-г түүний шууд жагсаалтад нэмнэ үү. Тус болохгүй бол HOLYARRS_ALLOW_FAKEIP=1 тохируулаад HolyArrs-ийг дахин ачаална уу.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "{\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false} илгээнэ үү",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "бүтэн холбоос, cookie биш, зөвхөн түлхүүрийг өөрийг нь буулгана уу",
 	"server.sources.needs-your-browser-cookie": "{name}-д таны хөтчийн cookie хэрэгтэй",
 	"server.sources.needs-your-user-id-and-your": "{name}-д таны user id болон passkey хэрэгтэй",
-	"server.sources.couldn-t-get-the-list-of": "сайтуудын жагсаалтыг авч чадсангүй; HolyArrs интернэтэд холбогдож чадаж байгаа эсэхийг шалгана уу"
+	"server.sources.couldn-t-get-the-list-of": "сайтуудын жагсаалтыг авч чадсангүй; HolyArrs интернэтэд холбогдож чадаж байгаа эсэхийг шалгана уу",
+	"server.accounts.sign-in-to-change-a-key-line": "түлхүүр өөрчлөхийн тулд нэвтэрнэ үү; түлхүүрээр түлхүүр өөрчлөх боломжгүй",
+	"server.accounts.sign-in-to-make-an-api": "API түлхүүр үүсгэхийн тулд нэвтэрнэ үү; түлхүүрээр түлхүүр үүсгэх боломжгүй",
+	"server.accounts.an-ai-key-needs-the-settings": "AI апп холбохтой адил AI түлхүүрт тохиргооны эрх хэрэгтэй",
+	"server.accounts.you-hold-as-many-api-keys": "нэг хүний эзэмшиж болох хамгийн олон API түлхүүр танд байна; эхлээд нэгийг нь цуцална уу",
+	"server.accounts.sign-in-to-revoke-an-api": "API түлхүүр цуцлахын тулд нэвтэрнэ үү; түлхүүрээр түлхүүр цуцлах боломжгүй",
+	"server.accounts.that-label-is-kept-for-the": "тэр шошгыг хуанлийн холбоост зориулан үлдээсэн",
+	"server.accounts.sign-in-to-remove-an-app": "аппын нэвтрэлтийг хасахын тулд нэвтэрнэ үү; түлхүүрээр хасах боломжгүй",
+	"server.accounts.manage-your-api-keys-on-the": "API түлхүүрээ HolyArrs-ийн үндсэн хаяг дээр удирдана уу; энэ хаяг дээр таны эрх бага байж магадгүй",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "зөвхөн дууссан эсвэл амжилтгүй болсон ажлыг нууж болно; эдгээр одоо ч ажиллаж байна",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; ямар ч файлыг зөөхгүй, нэрийг өөрчлөхгүй",
+	"server.migrate.its-library-folder-is-not-on-2": "түүний Сангийн хавтас {library} энэ серверт байхгүй бөгөөд нэмэх {folderkind} Сангийн хавтас энд алга; нэгийг нэмээд дахин оруулна уу"
 }

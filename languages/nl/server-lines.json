@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "plug-ins zijn niet ingesteld in deze build",
 	"server.accounts.finish-setup-on-the-home-network": "Rond eerst de installatie af op het thuisnetwerk.",
 	"server.accounts.api-key-changed": "API-sleutel {label} gewijzigd",
-	"server.accounts.only-the-owner-and-admins-may-2": "alleen de eigenaar en beheerders mogen een sleutel wijzigen, ingelogd",
 	"server.metadata.your-router-or-vpn-is-sending": "Je router of VPN stuurt HolyArrs naar een nepadres (198.18.x.x). Dit komt meestal door Clash of Surge. Zet {host} op de directe lijst daarvan.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Je router of VPN stuurt HolyArrs naar een nepadres (198.18.x.x). Dit komt meestal door Clash of Surge. Zet {host} op de directe lijst daarvan. Helpt dat niet, stel dan HOLYARRS_ALLOW_FAKEIP=1 in en herstart HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "stuur {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",
@@ -3173,5 +3172,16 @@
 	"server.sources.paste-only-the-key-itself-not": "plak alleen de sleutel zelf, geen hele link of cookie",
 	"server.sources.needs-your-browser-cookie": "{name} heeft je browsercookie nodig",
 	"server.sources.needs-your-user-id-and-your": "{name} heeft je gebruikers-ID en je passkey nodig",
-	"server.sources.couldn-t-get-the-list-of": "kon de lijst met sites niet ophalen; controleer of HolyArrs het internet kan bereiken"
+	"server.sources.couldn-t-get-the-list-of": "kon de lijst met sites niet ophalen; controleer of HolyArrs het internet kan bereiken",
+	"server.accounts.sign-in-to-change-a-key-line": "meld je aan om een sleutel te wijzigen; een sleutel kan dat niet",
+	"server.accounts.sign-in-to-make-an-api": "meld je aan om een API-sleutel te maken; een sleutel kan er geen maken",
+	"server.accounts.an-ai-key-needs-the-settings": "een AI-sleutel heeft het recht voor instellingen nodig, net als het koppelen van een AI-app",
+	"server.accounts.you-hold-as-many-api-keys": "je hebt al zoveel API-sleutels als één persoon mag; trek er eerst een in",
+	"server.accounts.sign-in-to-revoke-an-api": "meld je aan om een API-sleutel in te trekken; een sleutel kan er geen intrekken",
+	"server.accounts.that-label-is-kept-for-the": "dat label is gereserveerd voor de agendalink",
+	"server.accounts.sign-in-to-remove-an-app": "meld je aan om een app-aanmelding te verwijderen; een sleutel kan dat niet",
+	"server.accounts.manage-your-api-keys-on-the": "beheer je API-sleutels op het hoofdadres van HolyArrs; op dit adres mag je misschien minder",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "alleen voltooide of mislukte taken kunnen worden verborgen; deze lopen nog",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; er wordt geen bestand verplaatst of hernoemd",
+	"server.migrate.its-library-folder-is-not-on-2": "de bibliotheekmap {library} staat niet op deze server, en er is hier geen bibliotheekmap voor {folderkind} om het aan toe te voegen; voeg er een toe en importeer opnieuw"
 }

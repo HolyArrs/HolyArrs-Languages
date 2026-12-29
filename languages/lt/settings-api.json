@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Kiekviena užklausa prasideda čia",
 	"settings.api.openapiHint": "Visa API viename faile, kodo įrankiams",
 	"settings.api.openFile": "Atidaryti failą",
-	"settings.api.exampleHint": "Pirmiausia savo apvalkale nustatykite HOLYARRS_KEY į savo raktą."
+	"settings.api.exampleHint": "Pirmiausia savo apvalkale nustatykite HOLYARRS_KEY į savo raktą.",
+	"settings.api.keysMine": "Savo raktus kurkite ir atšaukite skiltyje <a>Mano paskyra</a>."
 }

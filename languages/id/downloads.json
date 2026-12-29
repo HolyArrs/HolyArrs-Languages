@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Ditambahkan ke Pustaka oleh Anda",
 	"downloads.hl.addedAskYou": "Ditambahkan setelah permintaan dari Anda",
 	"downloads.hpage.view": "Tampilan riwayat",
-	"downloads.hpage.groups": "Dari grup yang Anda ikuti"
+	"downloads.hpage.groups": "Dari grup yang Anda ikuti",
+	"downloads.rm.hideNotImported": "Yang belum ada di Pustaka tidak akan diimpor dari sini, dan HolyArrs mungkin mengunduhnya lagi.",
+	"downloads.ot.kindIndexerFlag": "tanda indexer",
+	"downloads.ot.k.indexer_flag": "Tanda indexer",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "Freeleech 75%",
+	"downloads.ot.flag.halfleech": "Setengah freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "Freeleech 25%",
+	"downloads.ot.flag.double_upload": "Unggahan ganda",
+	"downloads.ot.flag.internal": "Internal",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Ada subtitel",
+	"downloads.ot.flag.golden": "Golden (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Disetujui (PassThePopcorn)"
 }

@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr واچ لسٽون",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "واچ لسٽ درخواستون ايپ چاٻي wetrakr watchlist requests client id app key",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "منهنجي WeTrakr واچ لسٽ",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "واچ لسٽ درخواستون سائن اِن منهنجو اڪائونٽ wetrakr watchlist requests sign in my account"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "واچ لسٽ درخواستون سائن اِن منهنجو اڪائونٽ wetrakr watchlist requests sign in my account",
+	"settings.index.account.keys-me.my-api-keys.label": "منهنجون API چاٻيون",
+	"settings.index.account.keys-me.my-api-keys.words": "api چاٻي ٽوڪن ٺاهيو منسوخ ري سيٽ منهنجو اڪائونٽ"
 }

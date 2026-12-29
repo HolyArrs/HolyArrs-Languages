@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "כל קריאה מתחילה כאן",
 	"settings.api.openapiHint": "כל ה-API בקובץ אחד, לכלי קוד",
 	"settings.api.openFile": "פתיחת קובץ",
-	"settings.api.exampleHint": "קודם יש להגדיר את HOLYARRS_KEY למפתח שלך ב-shell."
+	"settings.api.exampleHint": "קודם יש להגדיר את HOLYARRS_KEY למפתח שלך ב-shell.",
+	"settings.api.keysMine": "צור ובטל את המפתחות שלך ב<a>חשבון שלי</a>."
 }
