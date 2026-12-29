@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "API kalitlaringizni HolyArrsning asosiy manzilida boshqaring; bu manzilda ruxsatlaringiz kamroq bo‘lishi mumkin",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "faqat tugagan yoki muvaffaqiyatsiz ishlarni yashirish mumkin; bular hali ishlayapti",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; hech bir fayl ko‘chirilmaydi va nomi o‘zgartirilmaydi",
-	"server.migrate.its-library-folder-is-not-on-2": "uning {library} Kutubxona papkasi bu serverda yo‘q va bu yerda uni qo‘shish uchun {folderkind} Kutubxona papkasi ham yo‘q; bittasini qo‘shib, qayta import qiling"
+	"server.migrate.its-library-folder-is-not-on-2": "uning {library} Kutubxona papkasi bu serverda yo‘q va bu yerda uni qo‘shish uchun {folderkind} Kutubxona papkasi ham yo‘q; bittasini qo‘shib, qayta import qiling",
+	"server.migrate.nothing-is-added-to-it-looks": "{folder} papkasiga hech narsa qo‘shilmaydi: uning diski yoki tarmoq papkasi ulanmaganga o‘xshaydi. Agar papka shundayligicha to‘g‘ri bo‘lsa, uni qo‘shing yoki Sozlamalar › Kutubxonalar bo‘limida “Shu diskni ishlatish” ni tanlang, so‘ng qayta import qiling",
+	"server.migrate.it-looks-like-the-drive-or": "{library} diski yoki tarmoq papkasi ulanmaganga o‘xshaydi; u ulangach, 4K nusxani nom sahifasida qo‘shing"
 }

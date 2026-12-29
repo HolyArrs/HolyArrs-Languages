@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "gère tes clés d'API à l'adresse principale de HolyArrs; à celle-ci, tu peux faire moins de choses",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "seules les tâches terminées ou en échec peuvent être masquées; celles-ci sont encore en cours",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; aucun fichier n'est déplacé ni renommé",
-	"server.migrate.its-library-folder-is-not-on-2": "son dossier de Bibliothèque {library} n'est pas sur ce serveur, et il n'y a ici aucun dossier de Bibliothèque {folderkind} où l'ajouter; ajoutez-en un et importez de nouveau"
+	"server.migrate.its-library-folder-is-not-on-2": "son dossier de Bibliothèque {library} n'est pas sur ce serveur, et il n'y a ici aucun dossier de Bibliothèque {folderkind} où l'ajouter; ajoutez-en un et importez de nouveau",
+	"server.migrate.nothing-is-added-to-it-looks": "rien n'est ajouté à {folder} : son disque ou partage ne semble pas monté. Si le dossier est correct tel quel, ajoutez-le ou sélectionnez Utiliser ce disque dans Paramètres › Bibliothèques, puis relancez l'importation",
+	"server.migrate.it-looks-like-the-drive-or": "le disque ou partage de {library} ne semble pas monté; une fois monté, ajoutez la copie 4K sur la page du titre"
 }

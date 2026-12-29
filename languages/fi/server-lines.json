@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "hallitse API-avaimiasi HolyArrsin pääosoitteessa; tässä osoitteessa saat tehdä vähemmän",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "vain päättyneet tai epäonnistuneet työt voi piilottaa; nämä ovat vielä käynnissä",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; mitään tiedostoa ei siirretä tai nimetä uudelleen",
-	"server.migrate.its-library-folder-is-not-on-2": "kirjastokansiota {library} ei ole tällä palvelimella, eikä täällä ole kirjastokansiota tyypille {folderkind}, johon sen voisi lisätä; lisää sellainen ja tuo uudelleen"
+	"server.migrate.its-library-folder-is-not-on-2": "kirjastokansiota {library} ei ole tällä palvelimella, eikä täällä ole kirjastokansiota tyypille {folderkind}, johon sen voisi lisätä; lisää sellainen ja tuo uudelleen",
+	"server.migrate.nothing-is-added-to-it-looks": "kansioon {folder} ei lisätä mitään: näyttää siltä, että sen asemaa tai jakoa ei ole liitetty. Jos kansio on oikein sellaisenaan, lisää se tai valitse Käytä tätä asemaa kohdassa Asetukset › Kirjastot ja tuo sitten uudelleen",
+	"server.migrate.it-looks-like-the-drive-or": "näyttää siltä, että kirjaston {library} asemaa tai jakoa ei ole liitetty; kun se on liitetty, lisää 4K-kopio nimikkeen sivulla"
 }

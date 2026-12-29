@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "તમારી API keys HolyArrsના મુખ્ય સરનામે મેનેજ કરો; આ સરનામે તમે ઓછું કરી શકો છો",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "માત્ર પૂરાં થયેલાં કે નિષ્ફળ કામ જ છુપાવી શકાય; આ હજી ચાલુ છે",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; કોઈ ફાઇલ ખસેડાતી નથી કે તેનું નામ બદલાતું નથી",
-	"server.migrate.its-library-folder-is-not-on-2": "તેનું લાઇબ્રેરી ફોલ્ડર {library} આ સર્વર પર નથી, અને તેને ઉમેરવા અહીં કોઈ {folderkind} લાઇબ્રેરી ફોલ્ડર નથી; એક ઉમેરો અને ફરી ઇમ્પોર્ટ કરો"
+	"server.migrate.its-library-folder-is-not-on-2": "તેનું લાઇબ્રેરી ફોલ્ડર {library} આ સર્વર પર નથી, અને તેને ઉમેરવા અહીં કોઈ {folderkind} લાઇબ્રેરી ફોલ્ડર નથી; એક ઉમેરો અને ફરી ઇમ્પોર્ટ કરો",
+	"server.migrate.nothing-is-added-to-it-looks": "{folder} માં કંઈ ઉમેરાતું નથી: લાગે છે કે તેની ડ્રાઇવ કે શેર માઉન્ટ નથી. જો ફોલ્ડર જેમ છે તેમ બરાબર હોય, તો તેને ઉમેરો અથવા સેટિંગ્સ › લાઇબ્રેરીઓ માં આ ડ્રાઇવ વાપરો પસંદ કરો, પછી ફરી આયાત કરો",
+	"server.migrate.it-looks-like-the-drive-or": "લાગે છે કે {library} ની ડ્રાઇવ કે શેર માઉન્ટ નથી; માઉન્ટ થયા પછી, શીર્ષક પૃષ્ઠ પર 4K કૉપિ ઉમેરો"
 }

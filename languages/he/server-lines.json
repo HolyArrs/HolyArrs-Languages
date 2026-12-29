@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "נהל את מפתחות ה־API שלך בכתובת הראשית של HolyArrs; בכתובת הזו מותר לך פחות",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "אפשר להסתיר רק משימות שהסתיימו או נכשלו; אלה עדיין פועלות",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; אף קובץ לא מועבר ושמו לא משתנה",
-	"server.migrate.its-library-folder-is-not-on-2": "תיקיית הספרייה שלו {library} לא נמצאת בשרת הזה, ואין כאן תיקיית ספרייה של {folderkind} להוסיף אותו אליה; הוסף אחת וייבא שוב"
+	"server.migrate.its-library-folder-is-not-on-2": "תיקיית הספרייה שלו {library} לא נמצאת בשרת הזה, ואין כאן תיקיית ספרייה של {folderkind} להוסיף אותו אליה; הוסף אחת וייבא שוב",
+	"server.migrate.nothing-is-added-to-it-looks": "שום דבר לא נוסף אל {folder}: נראה שהכונן או השיתוף שלה לא מחובר. אם התיקייה נכונה כמו שהיא, הוסף אותה או בחר «שימוש בכונן הזה» בהגדרות › ספריות, ואז ייבא שוב",
+	"server.migrate.it-looks-like-the-drive-or": "נראה שהכונן או השיתוף של {library} לא מחובר; אחרי שיחובר, הוסף את עותק 4K בדף הכותר"
 }

@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "administra tus claves de API en la dirección principal de HolyArrs; en esta puedes hacer menos",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "solo se pueden ocultar las tareas terminadas o fallidas; estas siguen en curso",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; no se mueve ni se renombra ningún archivo",
-	"server.migrate.its-library-folder-is-not-on-2": "su carpeta de biblioteca {library} no está en este servidor y aquí no hay ninguna carpeta de biblioteca de {folderkind} donde agregarla; agrega una e importa de nuevo"
+	"server.migrate.its-library-folder-is-not-on-2": "su carpeta de biblioteca {library} no está en este servidor y aquí no hay ninguna carpeta de biblioteca de {folderkind} donde agregarla; agrega una e importa de nuevo",
+	"server.migrate.nothing-is-added-to-it-looks": "no se agrega nada a {folder}: parece que su unidad o recurso compartido no está montado. Si la carpeta es correcta tal como está, agrégala o selecciona Usar esta unidad en Configuración › Bibliotecas y vuelve a importar",
+	"server.migrate.it-looks-like-the-drive-or": "parece que la unidad o el recurso compartido de {library} no está montado; cuando lo esté, agrega la copia 4K en la página del título"
 }

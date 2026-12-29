@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "immaniġġja ċ-ċwievet API tiegħek fuq l-indirizz ewlieni ta' HolyArrs; fuq dan tista' tagħmel inqas",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "xogħlijiet lesti jew falluti biss jistgħu jinħbew; dawn għadhom għaddejjin",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ebda fajl ma jiġi mċaqlaq jew imsemmi mill-ġdid",
-	"server.migrate.its-library-folder-is-not-on-2": "il-fowlder tal-Librerija tiegħu {library} mhuwiex fuq dan is-server, u hawn m'hemm ebda fowlder tal-Librerija {folderkind} fejn jiżdied; żid wieħed u erġa' importa"
+	"server.migrate.its-library-folder-is-not-on-2": "il-fowlder tal-Librerija tiegħu {library} mhuwiex fuq dan is-server, u hawn m'hemm ebda fowlder tal-Librerija {folderkind} fejn jiżdied; żid wieħed u erġa' importa",
+	"server.migrate.nothing-is-added-to-it-looks": "xejn ma jiżdied ma' {folder}: jidher li d-disk jew il-fowlder maqsum tiegħu mhux immuntat. Jekk il-fowlder huwa tajjeb kif inhu, żidu jew agħżel Uża dan id-disk f'Settings › Libreriji, imbagħad erġa' importa",
+	"server.migrate.it-looks-like-the-drive-or": "jidher li d-disk jew il-fowlder maqsum ta' {library} mhux immuntat; ladarba jiġi mmuntat, żid il-kopja 4K fil-paġna tat-titlu"
 }

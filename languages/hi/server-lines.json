@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "अपनी API कुंजियां HolyArrs के मुख्य पते पर मैनेज करें; इस पते पर आप कम काम कर सकते हैं",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "सिर्फ़ पूरे हो चुके या विफल काम ही छिपाए जा सकते हैं; ये अभी चल रहे हैं",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; कोई फ़ाइल न हटाई जाती है, न उसका नाम बदलता है",
-	"server.migrate.its-library-folder-is-not-on-2": "इसका लाइब्रेरी फ़ोल्डर {library} इस सर्वर पर नहीं है, और इसे जोड़ने के लिए यहां कोई {folderkind} लाइब्रेरी फ़ोल्डर नहीं है; एक जोड़ें और फिर से इंपोर्ट करें"
+	"server.migrate.its-library-folder-is-not-on-2": "इसका लाइब्रेरी फ़ोल्डर {library} इस सर्वर पर नहीं है, और इसे जोड़ने के लिए यहां कोई {folderkind} लाइब्रेरी फ़ोल्डर नहीं है; एक जोड़ें और फिर से इंपोर्ट करें",
+	"server.migrate.nothing-is-added-to-it-looks": "{folder} में कुछ नहीं जोड़ा जा रहा: लगता है इसकी ड्राइव या शेयर माउंट नहीं है। अगर फ़ोल्डर जैसा है वैसा ही सही है, तो उसे जोड़ें या सेटिंग › लाइब्रेरी में यह ड्राइव इस्तेमाल करें चुनें, फिर दोबारा इंपोर्ट करें",
+	"server.migrate.it-looks-like-the-drive-or": "लगता है {library} की ड्राइव या शेयर माउंट नहीं है; माउंट होने के बाद, टाइटल पेज पर 4K कॉपी जोड़ें"
 }

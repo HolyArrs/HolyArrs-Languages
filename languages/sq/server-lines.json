@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "menaxhoni çelësat API në adresën kryesore të HolyArrs; në këtë mund të bëni më pak",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "mund të fshihen vetëm punët e përfunduara ose të dështuara; këto janë ende në punë",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; asnjë skedar nuk zhvendoset as riemërtohet",
-	"server.migrate.its-library-folder-is-not-on-2": "dosja e tij e Bibliotekës {library} nuk është në këtë server dhe këtu s'ka dosje Biblioteke për {folderkind} ku të shtohet; shtoni një dhe importoni përsëri"
+	"server.migrate.its-library-folder-is-not-on-2": "dosja e tij e Bibliotekës {library} nuk është në këtë server dhe këtu s'ka dosje Biblioteke për {folderkind} ku të shtohet; shtoni një dhe importoni përsëri",
+	"server.migrate.nothing-is-added-to-it-looks": "asgjë nuk shtohet te {folder}: duket se disku ose ndarja e saj nuk është montuar. Nëse dosja është e saktë ashtu siç është, shtojeni ose zgjidhni Përdor këtë disk te Cilësimet › Bibliotekat, pastaj importoni sërish",
+	"server.migrate.it-looks-like-the-drive-or": "duket se disku ose ndarja e {library} nuk është montuar; pasi të montohet, shtoni kopjen 4K te faqja e titullit"
 }

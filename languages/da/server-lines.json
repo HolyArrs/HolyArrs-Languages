@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "styr dine API-nøgler på HolyArrs' hovedadresse; på denne må du mindre",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "kun færdige eller mislykkede opgaver kan skjules; disse kører stadig",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ingen fil flyttes eller omdøbes",
-	"server.migrate.its-library-folder-is-not-on-2": "biblioteksmappen {library} findes ikke på denne server, og her er ingen biblioteksmappe til {folderkind} at tilføje den til; tilføj en og importér igen"
+	"server.migrate.its-library-folder-is-not-on-2": "biblioteksmappen {library} findes ikke på denne server, og her er ingen biblioteksmappe til {folderkind} at tilføje den til; tilføj en og importér igen",
+	"server.migrate.nothing-is-added-to-it-looks": "der tilføjes intet til {folder}: det ser ud til, at dens drev eller deling ikke er monteret. Hvis mappen er rigtig, som den er, så tilføj den, eller vælg Brug dette drev under Indstillinger › Biblioteker, og importér derefter igen",
+	"server.migrate.it-looks-like-the-drive-or": "det ser ud til, at drevet eller delingen for {library} ikke er monteret; når det er, kan du tilføje 4K-kopien på titelsiden"
 }

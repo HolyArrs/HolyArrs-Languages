@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "သင့် API ကီးများကို HolyArrs ပင်မလိပ်စာတွင် စီမံပါ၊ ဤလိပ်စာတွင် သင်လုပ်ခွင့် ပိုနည်းနိုင်သည်",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "ပြီးသွားသော သို့မဟုတ် မအောင်မြင်သော အလုပ်များကိုသာ ဖျောက်နိုင်သည်၊ ဤအရာများ လုပ်ဆောင်နေဆဲ ဖြစ်သည်",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}၊ မည်သည့်ဖိုင်ကိုမျှ မရွှေ့ဘဲ အမည်မပြောင်းပါ",
-	"server.migrate.its-library-folder-is-not-on-2": "၎င်း၏ Library ဖိုင်တွဲ {library} သည် ဤဆာဗာတွင် မရှိပါ၊ ထည့်ရန် {folderkind} Library ဖိုင်တွဲလည်း ဤနေရာတွင် မရှိပါ၊ တစ်ခုထည့်ပြီး ထပ်သွင်းပါ"
+	"server.migrate.its-library-folder-is-not-on-2": "၎င်း၏ Library ဖိုင်တွဲ {library} သည် ဤဆာဗာတွင် မရှိပါ၊ ထည့်ရန် {folderkind} Library ဖိုင်တွဲလည်း ဤနေရာတွင် မရှိပါ၊ တစ်ခုထည့်ပြီး ထပ်သွင်းပါ",
+	"server.migrate.nothing-is-added-to-it-looks": "{folder} ထဲသို့ ဘာမျှ မထည့်ပါ: ၎င်း၏ drive သို့မဟုတ် share ကို mount မထားပုံရသည်။ ဖိုင်တွဲသည် ယခုအတိုင်း မှန်ကန်ပါက ထည့်ပါ သို့မဟုတ် ဆက်တင်များ › စာကြည့်တိုက်များ တွင် «ဤဒရိုက်ကို သုံးရန်» ကို ရွေးပြီးနောက် ထပ်မံ import လုပ်ပါ",
+	"server.migrate.it-looks-like-the-drive-or": "{library} ၏ drive သို့မဟုတ် share ကို mount မထားပုံရသည်; mount ပြီးသည့်အခါ ခေါင်းစဉ်စာမျက်နှာတွင် 4K မိတ္တူကို ထည့်ပါ"
 }

@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "ṣàkóso àwọn kọ́kọ́rọ́ API rẹ lórí àdírẹ́sì pàtàkì HolyArrs; o lè ní àyè tó kéré síi lórí èyí",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "iṣẹ́ tó parí tàbí tó kùnà nìkan ni a lè bò mọ́lẹ̀; àwọn wọ̀nyí ṣì ń ṣiṣẹ́",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; a kò gbé tàbí tún orúkọ fáìlì kankan sọ",
-	"server.migrate.its-library-folder-is-not-on-2": "fódà Àkójọ rẹ̀ {library} kò sí lórí sáfà yìí, kò sì sí fódà Àkójọ {folderkind} níbí láti fi kún; fi ọ̀kan kún un kí o sì kó wọlé lẹ́ẹ̀kan síi"
+	"server.migrate.its-library-folder-is-not-on-2": "fódà Àkójọ rẹ̀ {library} kò sí lórí sáfà yìí, kò sì sí fódà Àkójọ {folderkind} níbí láti fi kún; fi ọ̀kan kún un kí o sì kó wọlé lẹ́ẹ̀kan síi",
+	"server.migrate.nothing-is-added-to-it-looks": "a kò fi nǹkan kankan kún {folder}: ó jọ pé dísìkì tàbí fódà àjọpín rẹ̀ kò so mọ́ ẹ̀rọ. Tí fódà náà bá tọ́ bó ṣe wà, fi kún un tàbí kí o yan Lo dísìkì yìí nínú Ìṣètò › Àwọn Àkójọ, lẹ́yìn náà tún kó wọlé",
+	"server.migrate.it-looks-like-the-drive-or": "ó jọ pé dísìkì tàbí fódà àjọpín {library} kò so mọ́ ẹ̀rọ; tí ó bá ti so, fi ẹ̀dà 4K kún un lórí ojú-ewé àkọlé"
 }

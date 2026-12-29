@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "أدر مفاتيح API من عنوان HolyArrs الرئيسي؛ صلاحياتك على هذا العنوان أقل",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "يمكن إخفاء المهام المنتهية أو الفاشلة فقط؛ هذه لا تزال تعمل",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}؛ لا يُنقل أي ملف ولا يُعاد تسميته",
-	"server.migrate.its-library-folder-is-not-on-2": "مجلد المكتبة {library} الخاص به غير موجود على هذا الخادم، ولا يوجد هنا مجلد مكتبة من نوع {folderkind} لإضافته إليه؛ أضف واحدًا ثم استورد مرة أخرى"
+	"server.migrate.its-library-folder-is-not-on-2": "مجلد المكتبة {library} الخاص به غير موجود على هذا الخادم، ولا يوجد هنا مجلد مكتبة من نوع {folderkind} لإضافته إليه؛ أضف واحدًا ثم استورد مرة أخرى",
+	"server.migrate.nothing-is-added-to-it-looks": "لا يُضاف شيء إلى {folder}: يبدو أن القرص أو المشاركة الخاصة به غير مركّبة. إذا كان المجلد صحيحًا كما هو، فأضفه أو اختر «استخدم هذا القرص» في الإعدادات › المكتبات، ثم استورد مرة أخرى",
+	"server.migrate.it-looks-like-the-drive-or": "يبدو أن القرص أو المشاركة الخاصة بـ {library} غير مركّبة؛ بعد تركيبها، أضف نسخة 4K من صفحة العنوان"
 }

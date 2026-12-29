@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "simamia funguo zako za API kwenye anwani kuu ya HolyArrs; hapa unaruhusiwa machache",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "kazi zilizokamilika au zilizoshindikana tu ndizo zinaweza kufichwa; hizi bado zinaendelea",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; hakuna faili inayohamishwa wala kubadilishwa jina",
-	"server.migrate.its-library-folder-is-not-on-2": "folda yake ya Maktaba {library} haiko kwenye seva hii, na hakuna folda ya Maktaba ya {folderkind} hapa ya kuiongezea; ongeza moja kisha uingize tena"
+	"server.migrate.its-library-folder-is-not-on-2": "folda yake ya Maktaba {library} haiko kwenye seva hii, na hakuna folda ya Maktaba ya {folderkind} hapa ya kuiongezea; ongeza moja kisha uingize tena",
+	"server.migrate.nothing-is-added-to-it-looks": "hakuna kinachoongezwa kwenye {folder}: inaonekana diski au folda yake ya pamoja haijaunganishwa. Ikiwa folda iko sawa kama ilivyo, iongeze au uchague Tumia diski hii katika Mipangilio › Maktaba, kisha uingize tena",
+	"server.migrate.it-looks-like-the-drive-or": "inaonekana diski au folda ya pamoja ya {library} haijaunganishwa; ikishaunganishwa, ongeza nakala ya 4K kwenye ukurasa wa kichwa"
 }

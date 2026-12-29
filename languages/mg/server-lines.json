@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "tantano ao amin'ny adiresy fototry ny HolyArrs ny fanalahidy API-nao; mety ho vitsy kokoa ny azonao atao amin'ity adiresy ity",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "ny asa vita na tsy nahomby ihany no azo afenina; mbola mandeha ireto",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; tsy misy rakitra afindra na ovana anarana",
-	"server.migrate.its-library-folder-is-not-on-2": "tsy ao amin'ity server ity ny lahatahirin'ny Tahiry {library}, ary tsy misy lahatahirin'ny Tahiry {folderkind} eto hanampiana azy; ampio iray dia ampidiro indray"
+	"server.migrate.its-library-folder-is-not-on-2": "tsy ao amin'ity server ity ny lahatahirin'ny Tahiry {library}, ary tsy misy lahatahirin'ny Tahiry {folderkind} eto hanampiana azy; ampio iray dia ampidiro indray",
+	"server.migrate.nothing-is-added-to-it-looks": "tsy misy ampiana ao amin'ny {folder}: toa tsy mifandray ny kapila na ny lahatahiry zaraina misy azy. Raha marina ny lahatahiry araka ny maha izy azy, ampio izy na safidio Ampiasao ity kapila ity ao amin'ny Fikirana › Tahiry, dia ampidiro indray",
+	"server.migrate.it-looks-like-the-drive-or": "toa tsy mifandray ny kapila na ny lahatahiry zaraina an'ny {library}; rehefa mifandray izy, ampio ny dika 4K eo amin'ny pejin'ny lohateny"
 }

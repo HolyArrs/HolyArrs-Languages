@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "kelola kunci API-mu di alamat utama HolyArrs; di alamat ini yang boleh kamu lakukan lebih sedikit",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "hanya tugas yang selesai atau gagal yang bisa disembunyikan; yang ini masih berjalan",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; tidak ada file yang dipindah atau diganti namanya",
-	"server.migrate.its-library-folder-is-not-on-2": "folder pustakanya {library} tidak ada di server ini, dan tidak ada folder pustaka {folderkind} di sini untuk menampungnya; tambahkan satu lalu impor lagi"
+	"server.migrate.its-library-folder-is-not-on-2": "folder pustakanya {library} tidak ada di server ini, dan tidak ada folder pustaka {folderkind} di sini untuk menampungnya; tambahkan satu lalu impor lagi",
+	"server.migrate.nothing-is-added-to-it-looks": "tidak ada yang ditambahkan ke {folder}: sepertinya drive atau share-nya belum terpasang. Jika folder sudah benar apa adanya, tambahkan atau pilih Pakai drive ini di Pengaturan › Pustaka, lalu impor lagi",
+	"server.migrate.it-looks-like-the-drive-or": "sepertinya drive atau share {library} belum terpasang; setelah terpasang, tambahkan salinan 4K di halaman judul"
 }

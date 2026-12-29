@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "API anahtarlarınızı ana HolyArrs adresinde yönetin; bu adreste yetkiniz daha az olabilir",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "yalnızca biten veya başarısız işler gizlenebilir; bunlar hâlâ çalışıyor",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; hiçbir dosya taşınmaz veya yeniden adlandırılmaz",
-	"server.migrate.its-library-folder-is-not-on-2": "{library} Kütüphane klasörü bu sunucuda yok ve burada ekleneceği bir {folderkind} Kütüphane klasörü de yok; bir tane ekleyip yeniden içe aktarın"
+	"server.migrate.its-library-folder-is-not-on-2": "{library} Kütüphane klasörü bu sunucuda yok ve burada ekleneceği bir {folderkind} Kütüphane klasörü de yok; bir tane ekleyip yeniden içe aktarın",
+	"server.migrate.nothing-is-added-to-it-looks": "{folder} klasörüne hiçbir şey eklenmiyor: sürücüsü ya da paylaşımı bağlanmamış gibi görünüyor. Klasör bu haliyle doğruysa onu ekleyin ya da Ayarlar › Kütüphaneler bölümünde Bu sürücüyü kullan seçeneğini seçin, ardından yeniden içe aktarın",
+	"server.migrate.it-looks-like-the-drive-or": "{library} için sürücü ya da paylaşım bağlanmamış gibi görünüyor; bağlandıktan sonra 4K kopyayı yapım sayfasından ekleyin"
 }

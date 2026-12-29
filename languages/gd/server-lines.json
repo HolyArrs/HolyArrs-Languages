@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "stiùirich na h-iuchraichean API agad air prìomh sheòladh HolyArrs; faodaidh tu nas lugha a dhèanamh air an fhear seo",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "chan fhaodar ach obraichean crìochnaichte no a dh’fhàillig fhalach; tha iad seo a’ ruith fhathast",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; cha tèid faidhle sam bith a ghluasad no ath-ainmeachadh",
-	"server.migrate.its-library-folder-is-not-on-2": "chan eil am pasgan Leabharlainn aige {library} air an fhrithealaiche seo, agus chan eil pasgan Leabharlainn {folderkind} an seo ris an cuirear e; cuir fear ris is ion-phortaich a-rithist"
+	"server.migrate.its-library-folder-is-not-on-2": "chan eil am pasgan Leabharlainn aige {library} air an fhrithealaiche seo, agus chan eil pasgan Leabharlainn {folderkind} an seo ris an cuirear e; cuir fear ris is ion-phortaich a-rithist",
+	"server.migrate.nothing-is-added-to-it-looks": "cha chuirear dad ri {folder}: tha coltas nach eil an draibh no am pasgan co-roinnte aige air a mhunntachadh. Ma tha am pasgan ceart mar a tha e, cuir ris e no tagh Cleachd an draibh seo ann an Roghainnean › Leabharlannan, agus ion-phortaich a-rithist",
+	"server.migrate.it-looks-like-the-drive-or": "tha coltas nach eil draibh no pasgan co-roinnte {library} air a mhunntachadh; nuair a bhios, cuir an leth-bhreac 4K ris air duilleag an tiotail"
 }

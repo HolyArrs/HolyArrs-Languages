@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "پنهنجون API چاٻيون HolyArrs جي مکيه پتي تي سنڀاليو؛ هن پتي تي توهان گهٽ ڪم ڪري سگهو ٿا",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "صرف مڪمل يا ناڪام ڪم لڪائي سگهجن ٿا؛ اهي اڃا هلي رهيا آهن",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}؛ ڪا به فائيل نه منتقل ٿئي ٿي ۽ نه ان جو نالو بدلجي ٿو",
-	"server.migrate.its-library-folder-is-not-on-2": "ان جو لائبريري فولڊر {library} هن سرور تي ناهي، ۽ هتي اهڙو {folderkind} لائبريري فولڊر ناهي جنهن ۾ ان کي شامل ڪجي؛ هڪ شامل ڪريو ۽ ٻيهر امپورٽ ڪريو"
+	"server.migrate.its-library-folder-is-not-on-2": "ان جو لائبريري فولڊر {library} هن سرور تي ناهي، ۽ هتي اهڙو {folderkind} لائبريري فولڊر ناهي جنهن ۾ ان کي شامل ڪجي؛ هڪ شامل ڪريو ۽ ٻيهر امپورٽ ڪريو",
+	"server.migrate.nothing-is-added-to-it-looks": "{folder} ۾ ڪجھ به شامل نه ٿو ڪيو وڃي: لڳي ٿو ته ان جي ڊرائيو يا شيئر مائونٽ ٿيل ناهي. جيڪڏهن فولڊر جيئن آهي تيئن صحيح آهي، ته ان کي شامل ڪريو يا سيٽنگون › لائبريريون ۾ «هيءَ ڊرائيو استعمال ڪريو» چونڊيو، پوءِ ٻيهر امپورٽ ڪريو",
+	"server.migrate.it-looks-like-the-drive-or": "لڳي ٿو ته {library} جي ڊرائيو يا شيئر مائونٽ ٿيل ناهي؛ جڏهن اها مائونٽ ٿي وڃي، ته عنوان واري صفحي تي 4K ڪاپي شامل ڪريو"
 }

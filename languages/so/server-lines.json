@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "furayaashaada API ka maamul ciwaanka weyn ee HolyArrs; kan waxaad ka samayn kartaa wax ka yar",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "kaliya hawlaha dhammaaday ama fashilmay ayaa la qarin karaa; kuwan weli way socdaan",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; fayl lama rarayo magacna lama beddelayo",
-	"server.migrate.its-library-folder-is-not-on-2": "galkiisa Maktabadda {library} kuma jiro server-kan, halkanna ma leh gal Maktabad oo {folderkind} ah oo lagu daro; mid ku dar oo mar kale soo geli"
+	"server.migrate.its-library-folder-is-not-on-2": "galkiisa Maktabadda {library} kuma jiro server-kan, halkanna ma leh gal Maktabad oo {folderkind} ah oo lagu daro; mid ku dar oo mar kale soo geli",
+	"server.migrate.nothing-is-added-to-it-looks": "waxba laguma daro {folder}: waxay u egtahay in diskigeeda ama galka la wadaago aan la xirin. Haddii galku sax u yahay sida uu hadda yahay, ku dar ama ka dooro Isticmaal diskigan Dejimaha › Maktabadaha, ka dibna mar kale soo geli",
+	"server.migrate.it-looks-like-the-drive-or": "waxay u egtahay in diskiga ama galka la wadaago ee {library} aan la xirin; marka la xiro, ku dar nuqulka 4K bogga cinwaanka"
 }

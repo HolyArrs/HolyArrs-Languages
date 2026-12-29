@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "ਆਪਣੀਆਂ API ਕੁੰਜੀਆਂ HolyArrs ਦੇ ਮੁੱਖ ਪਤੇ 'ਤੇ ਸੰਭਾਲੋ; ਇਸ ਪਤੇ 'ਤੇ ਤੁਹਾਡੀ ਇਜਾਜ਼ਤ ਘੱਟ ਹੋ ਸਕਦੀ ਹੈ",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "ਸਿਰਫ਼ ਪੂਰੇ ਹੋਏ ਜਾਂ ਅਸਫਲ ਕੰਮ ਲੁਕਾਏ ਜਾ ਸਕਦੇ ਹਨ; ਇਹ ਹਾਲੇ ਚੱਲ ਰਹੇ ਹਨ",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ਕੋਈ ਫ਼ਾਈਲ ਨਾ ਹਿਲਾਈ ਜਾਂਦੀ ਹੈ, ਨਾ ਨਾਂ ਬਦਲਿਆ ਜਾਂਦਾ ਹੈ",
-	"server.migrate.its-library-folder-is-not-on-2": "ਇਸ ਦਾ ਲਾਇਬ੍ਰੇਰੀ ਫੋਲਡਰ {library} ਇਸ ਸਰਵਰ 'ਤੇ ਨਹੀਂ ਹੈ, ਅਤੇ ਇਸ ਨੂੰ ਜੋੜਨ ਲਈ ਇੱਥੇ ਕੋਈ {folderkind} ਲਾਇਬ੍ਰੇਰੀ ਫੋਲਡਰ ਨਹੀਂ; ਇੱਕ ਜੋੜੋ ਅਤੇ ਦੁਬਾਰਾ ਇੰਪੋਰਟ ਕਰੋ"
+	"server.migrate.its-library-folder-is-not-on-2": "ਇਸ ਦਾ ਲਾਇਬ੍ਰੇਰੀ ਫੋਲਡਰ {library} ਇਸ ਸਰਵਰ 'ਤੇ ਨਹੀਂ ਹੈ, ਅਤੇ ਇਸ ਨੂੰ ਜੋੜਨ ਲਈ ਇੱਥੇ ਕੋਈ {folderkind} ਲਾਇਬ੍ਰੇਰੀ ਫੋਲਡਰ ਨਹੀਂ; ਇੱਕ ਜੋੜੋ ਅਤੇ ਦੁਬਾਰਾ ਇੰਪੋਰਟ ਕਰੋ",
+	"server.migrate.nothing-is-added-to-it-looks": "{folder} ਵਿੱਚ ਕੁਝ ਨਹੀਂ ਜੋੜਿਆ ਜਾਂਦਾ: ਲੱਗਦਾ ਹੈ ਕਿ ਇਸਦੀ ਡਰਾਈਵ ਜਾਂ ਸ਼ੇਅਰ ਮਾਊਂਟ ਨਹੀਂ ਹੈ। ਜੇ ਫੋਲਡਰ ਜਿਵੇਂ ਹੈ ਉਵੇਂ ਹੀ ਠੀਕ ਹੈ, ਤਾਂ ਇਸਨੂੰ ਜੋੜੋ ਜਾਂ ਸੈਟਿੰਗਾਂ › ਲਾਇਬ੍ਰੇਰੀਆਂ ਵਿੱਚ ਇਹ ਡਰਾਈਵ ਵਰਤੋ ਚੁਣੋ, ਫਿਰ ਦੁਬਾਰਾ ਇੰਪੋਰਟ ਕਰੋ",
+	"server.migrate.it-looks-like-the-drive-or": "ਲੱਗਦਾ ਹੈ ਕਿ {library} ਦੀ ਡਰਾਈਵ ਜਾਂ ਸ਼ੇਅਰ ਮਾਊਂਟ ਨਹੀਂ ਹੈ; ਮਾਊਂਟ ਹੋਣ 'ਤੇ ਟਾਈਟਲ ਸਫ਼ੇ 'ਤੇ 4K ਕਾਪੀ ਜੋੜੋ"
 }

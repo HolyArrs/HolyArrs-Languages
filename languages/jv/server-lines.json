@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "kelola kunci API sampéyan ing alamat utama HolyArrs; ing alamat iki sing olèh ditindakaké bisa luwih sithik",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "mung tugas sing wis rampung utawa gagal sing bisa didhelikaké; iki isih mlaku",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ora ana file sing dipindhah utawa diganti jenengé",
-	"server.migrate.its-library-folder-is-not-on-2": "folder Pustakané {library} ora ana ing server iki, lan ora ana folder Pustaka {folderkind} ing kéné kanggo nambahaké; tambahna siji lan impor manèh"
+	"server.migrate.its-library-folder-is-not-on-2": "folder Pustakané {library} ora ana ing server iki, lan ora ana folder Pustaka {folderkind} ing kéné kanggo nambahaké; tambahna siji lan impor manèh",
+	"server.migrate.nothing-is-added-to-it-looks": "ora ana sing ditambahake menyang {folder}: ketoke drive utawa folder jaringane durung di-mount. Yen foldere wis bener kaya ngono, tambahna utawa pilih Anggo disk iki ing Setèlan › Pustaka, banjur impor manèh",
+	"server.migrate.it-looks-like-the-drive-or": "ketoke drive utawa folder jaringan {library} durung di-mount; sawise di-mount, tambahna salinan 4K ing kaca judhul"
 }

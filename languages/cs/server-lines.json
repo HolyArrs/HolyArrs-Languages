@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "klíče API spravujte na hlavní adrese HolyArrs; na této smíte méně",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "skrýt lze jen dokončené nebo neúspěšné úlohy; tyto stále běží",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; žádný soubor se nepřesune ani nepřejmenuje",
-	"server.migrate.its-library-folder-is-not-on-2": "jeho složka Knihovny {library} na tomto serveru není a není tu žádná složka Knihovny typu {folderkind}, kam ho přidat; nějakou přidejte a importujte znovu"
+	"server.migrate.its-library-folder-is-not-on-2": "jeho složka Knihovny {library} na tomto serveru není a není tu žádná složka Knihovny typu {folderkind}, kam ho přidat; nějakou přidejte a importujte znovu",
+	"server.migrate.nothing-is-added-to-it-looks": "do {folder} se nic nepřidává: vypadá to, že její disk nebo sdílená složka nejsou připojené. Pokud je složka správná tak, jak je, přidejte ji nebo v Nastavení › Knihovny zvolte Použít tento disk a pak importujte znovu",
+	"server.migrate.it-looks-like-the-drive-or": "vypadá to, že disk nebo sdílená složka knihovny {library} nejsou připojené; až budou, přidejte 4K kopii na stránce titulu"
 }

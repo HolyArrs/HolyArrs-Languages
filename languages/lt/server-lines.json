@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "API raktus tvarkykite pagrindiniu HolyArrs adresu; šiuo adresu galite mažiau",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "paslėpti galima tik baigtas ar nepavykusias užduotis; šios dar vykdomos",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; joks failas neperkeliamas ir nepervadinamas",
-	"server.migrate.its-library-folder-is-not-on-2": "jo Bibliotekos aplanko {library} šiame serveryje nėra, ir čia nėra {folderkind} Bibliotekos aplanko, į kurį jį pridėti; pridėkite ir importuokite iš naujo"
+	"server.migrate.its-library-folder-is-not-on-2": "jo Bibliotekos aplanko {library} šiame serveryje nėra, ir čia nėra {folderkind} Bibliotekos aplanko, į kurį jį pridėti; pridėkite ir importuokite iš naujo",
+	"server.migrate.nothing-is-added-to-it-looks": "į {folder} nieko nepridedama: panašu, kad jo diskas ar bendrinamas aplankas neprijungtas. Jei aplankas teisingas toks, koks yra, pridėkite jį arba pasirinkite „Naudoti šį diską“ skiltyje Nustatymai › Bibliotekos, tada importuokite dar kartą",
+	"server.migrate.it-looks-like-the-drive-or": "panašu, kad {library} diskas ar bendrinamas aplankas neprijungtas; kai jis bus prijungtas, pridėkite 4K kopiją kūrinio puslapyje"
 }
