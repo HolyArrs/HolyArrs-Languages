@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "تغيّرت الملفات أثناء عمل إضافة عليها",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes هي معرّفات العناصر الخاصة ببرنامج التنزيل",
 	"server.downloads.hashes-needs-1-to-1000-item": "يحتاج hashes إلى ما بين 1 و1000 معرّف عنصر",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "يمكن لـ HolyArrs تغيير برنامج التنزيل هذا: أزل المهام بدلًا من ذلك",
 	"server.downloads.only-finished-or-failed-jobs-can": "لا يمكن إخفاء إلا المهام المنتهية أو الفاشلة؛ {item} ما زالت قيد التشغيل",
 	"server.downloads.the-downloader-does-not-list": "برنامج التنزيل لا يعرض {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "تعذّر إيقاف التورنت القديم مؤقتًا في {name}: {error}",

@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "τα αρχεία άλλαξαν ενώ ένα πρόσθετο τα επεξεργαζόταν",
 	"server.downloads.hashes-are-the-downloader-s-own": "τα hashes είναι τα δικά του αναγνωριστικά στοιχείων του Προγράμματος λήψης",
 	"server.downloads.hashes-needs-1-to-1000-item": "το hashes χρειάζεται 1 έως 1000 αναγνωριστικά στοιχείων",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "το HolyArrs μπορεί να αλλάζει αυτό το Πρόγραμμα λήψης: αφαιρέστε αντί γι' αυτό τις εργασίες",
 	"server.downloads.only-finished-or-failed-jobs-can": "μόνο ολοκληρωμένες ή αποτυχημένες εργασίες μπορούν να αποκρυφθούν· το {item} εκτελείται ακόμη",
 	"server.downloads.the-downloader-does-not-list": "το Πρόγραμμα λήψης δεν αναφέρει το {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Δεν ήταν δυνατή η παύση του παλιού torrent στο {name}: {error}",

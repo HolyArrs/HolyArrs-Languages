@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID uživatele",
 	"settings.sources.siteUserHint": "Otevřete svůj profil na webu. Vaše ID uživatele je číslo v adrese stránky.",
 	"settings.sources.siteLoginLabel": "Přihlásit pomocí",
-	"settings.sources.siteLoginPasskey": "ID uživatele + passkey (RSS, doporučeno)",
 	"settings.sources.siteLoginCookie": "Cookie z prohlížeče (jako Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Uživatelské jméno a heslo",
 	"settings.sources.siteNameLabel": "Uživatelské jméno",

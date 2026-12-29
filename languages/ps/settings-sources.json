@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "د کاروونکي ID",
 	"settings.sources.siteUserHint": "په سایټ کې خپل پروفایل پرانیزه. ستا د کاروونکي ID د پاڼې په پته کې شمېره ده.",
 	"settings.sources.siteLoginLabel": "ننوتل په",
-	"settings.sources.siteLoginPasskey": "د کاروونکي ID + passkey (RSS، سپارښتل شوی)",
 	"settings.sources.siteLoginCookie": "د براوزر کوکي (لکه Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "د کاروونکي نوم او پاسورډ",
 	"settings.sources.siteNameLabel": "د کاروونکي نوم",

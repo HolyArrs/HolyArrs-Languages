@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "පරිශීලක ID",
 	"settings.sources.siteUserHint": "අඩවියේ ඔබේ පැතිකඩ විවෘත කරන්න. ඔබේ පරිශීලක id යනු පිටු ලිපිනයේ ඇති අංකයයි.",
 	"settings.sources.siteLoginLabel": "පුරනය වන්නේ",
-	"settings.sources.siteLoginPasskey": "පරිශීලක ID + passkey (RSS, නිර්දේශිත)",
 	"settings.sources.siteLoginCookie": "බ්‍රවුසර cookie (Prowlarr/Jackett මෙන්)",
 	"settings.sources.siteLoginPassword": "පරිශීලක නාමය සහ මුරපදය",
 	"settings.sources.siteNameLabel": "පරිශීලක නාමය",

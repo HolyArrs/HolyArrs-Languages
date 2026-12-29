@@ -2949,7 +2949,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "niova ny rakitra teo am-pikarakaran'ny plugin azy",
 	"server.downloads.hashes-are-the-downloader-s-own": "ID omen'ny mpisintona ny zavatra ao aminy ny hashes",
 	"server.downloads.hashes-needs-1-to-1000-item": "mila ID zavatra 1 ka hatramin'ny 1000 ny hashes",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "afaka manova ity mpisintona ity ny HolyArrs: esory kosa ny fisintonana",
 	"server.downloads.only-finished-or-failed-jobs-can": "ny fisintonana vita na tsy nahomby ihany no azo afenina; mbola mandeha ny {item}",
 	"server.downloads.the-downloader-does-not-list": "tsy ao amin'ny lisitry ny mpisintona ny {item}",
 	"server.accounts.the-callback-address-must-be-an": "tsy maintsy adiresy https:// ny adiresy fiverenana; sokafy amin'ny https:// ny HolyArrs",

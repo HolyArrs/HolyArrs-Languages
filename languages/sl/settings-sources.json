@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID uporabnika",
 	"settings.sources.siteUserHint": "Odpri svoj profil na strani. Tvoj ID uporabnika je številka v naslovu strani.",
 	"settings.sources.siteLoginLabel": "Prijava z",
-	"settings.sources.siteLoginPasskey": "ID uporabnika + passkey (RSS, priporočeno)",
 	"settings.sources.siteLoginCookie": "Piškotek brskalnika (kot Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Uporabniško ime in geslo",
 	"settings.sources.siteNameLabel": "Uporabniško ime",

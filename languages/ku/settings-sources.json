@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "Nasnameya bikarhêner",
 	"settings.sources.siteUserHint": "Profîla xwe ya li malperê veke. Nasnameya te hejmara di navnîşana rûpelê de ye.",
 	"settings.sources.siteLoginLabel": "Têkeve bi",
-	"settings.sources.siteLoginPasskey": "Nasnameya bikarhêner + passkey (RSS, tê pêşniyarkirin)",
 	"settings.sources.siteLoginCookie": "Cookieya gerokê (wek Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Navê bikarhêner û şîfre",
 	"settings.sources.siteNameLabel": "Navê bikarhêner",

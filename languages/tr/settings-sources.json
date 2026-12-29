@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "Kullanıcı kimliği",
 	"settings.sources.siteUserHint": "Sitede profilinizi açın. Kullanıcı kimliğiniz, sayfanın adresindeki sayıdır.",
 	"settings.sources.siteLoginLabel": "Giriş yöntemi",
-	"settings.sources.siteLoginPasskey": "Kullanıcı ID + passkey (RSS, önerilir)",
 	"settings.sources.siteLoginCookie": "Tarayıcı çerezi (Prowlarr/Jackett gibi)",
 	"settings.sources.siteLoginPassword": "Kullanıcı adı ve parola",
 	"settings.sources.siteNameLabel": "Kullanıcı adı",

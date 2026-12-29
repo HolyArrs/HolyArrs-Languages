@@ -2949,7 +2949,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "faịlụ ndị ahụ gbanwere mgbe plọgịn na-arụ ọrụ na ha",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes bụ ID ihe nke ngwa mbudata n'onwe ya",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes chọrọ ID ihe 1 ruo 1000",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs nwere ike ịgbanwe ngwa mbudata a: wepụ mbudata ndị ahụ kama",
 	"server.downloads.only-finished-or-failed-jobs-can": "e nwere ike izo naanị mbudata gwụrụ ma ọ bụ nke na-emezughị; {item} ka na-aga",
 	"server.downloads.the-downloader-does-not-list": "{item} adịghị na ndepụta ngwa mbudata",
 	"server.accounts.the-callback-address-must-be-an": "adreesị nlaghachi ga-abụrịrị adreesị https://; jiri https:// mepee HolyArrs",

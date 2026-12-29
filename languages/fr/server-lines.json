@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "les fichiers ont changé pendant qu'un plugin travaillait dessus",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes sont les identifiants d'élément propres au client de téléchargement",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes demande de 1 à 1000 identifiants d'élément",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs peut modifier ce client de téléchargement : retirez plutôt les tâches",
 	"server.downloads.only-finished-or-failed-jobs-can": "seules les tâches terminées ou en échec peuvent être masquées ; {item} est encore en cours",
 	"server.downloads.the-downloader-does-not-list": "le client de téléchargement ne liste pas {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Impossible de mettre en pause l'ancien torrent dans {name} : {error}",

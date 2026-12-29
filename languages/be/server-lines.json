@@ -2949,7 +2949,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "файлы змяніліся, пакуль плагін працаваў з імі",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes гэта ўласныя ID элементаў спампоўвальніка",
 	"server.downloads.hashes-needs-1-to-1000-item": "для hashes патрэбна ад 1 да 1000 ID элементаў",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs можа змяняць гэты спампоўвальнік: замест гэтага прыбярыце заданні",
 	"server.downloads.only-finished-or-failed-jobs-can": "схаваць можна толькі скончаныя або няўдалыя заданні; {item} яшчэ выконваецца",
 	"server.downloads.the-downloader-does-not-list": "спампоўвальнік не паказвае {item}",
 	"server.accounts.the-callback-address-must-be-an": "адрас зваротнага выкліку павінен быць адрасам https://; адкрыйце HolyArrs праз https://",

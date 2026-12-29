@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID itilizatè",
 	"settings.sources.siteUserHint": "Ouvri pwofil ou sou sit la. ID itilizatè ou se nimewo ki nan adrès paj la.",
 	"settings.sources.siteLoginLabel": "Konekte ak",
-	"settings.sources.siteLoginPasskey": "ID itilizatè + passkey (RSS, rekòmande)",
 	"settings.sources.siteLoginCookie": "Cookie navigatè (tankou Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Non itilizatè ak modpas",
 	"settings.sources.siteNameLabel": "Non itilizatè",

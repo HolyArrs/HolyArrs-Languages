@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID mpampiasa",
 	"settings.sources.siteUserHint": "Sokafy ny profil anao ao amin'ilay tranonkala. Ny ID mpampiasa anao dia ilay isa ao amin'ny adiresin'ny pejy.",
 	"settings.sources.siteLoginLabel": "Hiditra amin'ny alalan'ny",
-	"settings.sources.siteLoginPasskey": "ID mpampiasa + passkey (RSS, soso-kevitra)",
 	"settings.sources.siteLoginCookie": "Cookie an'ny mpitety tranonkala (toy ny Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Anaran'ny mpampiasa sy tenimiafina",
 	"settings.sources.siteNameLabel": "Anaran'ny mpampiasa",

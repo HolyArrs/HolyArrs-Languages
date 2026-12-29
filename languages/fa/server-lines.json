@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "فایل‌ها هنگام کار یک افزونه روی آن‌ها تغییر کردند",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes شناسه‌های آیتم خود دانلودر هستند",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes به ۱ تا ۱۰۰۰ شناسه آیتم نیاز دارد",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs می‌تواند این دانلودر را تغییر دهد: به‌جای آن کارها را حذف کنید",
 	"server.downloads.only-finished-or-failed-jobs-can": "فقط کارهای تمام‌شده یا ناموفق را می‌شود پنهان کرد؛ {item} هنوز در حال اجراست",
 	"server.downloads.the-downloader-does-not-list": "دانلودر {item} را فهرست نمی‌کند",
 	"server.downloads.could-not-pause-the-old-torrent": "توقف موقت تورنت قدیمی در {name} انجام نشد: {error}",

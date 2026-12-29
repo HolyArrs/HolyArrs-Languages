@@ -2948,7 +2948,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "ଏକ ପ୍ଲଗଇନ କାମ କରୁଥିବା ବେଳେ ଫାଇଲଗୁଡ଼ିକ ବଦଳିଗଲା",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes: ଡାଉନଲୋଡ ଆପର ନିଜ ଆଇଟମ ID",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes: 1 ରୁ 1000 ଟି ଆଇଟମ ID ଦରକାର",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs ଏହି ଡାଉନଲୋଡ ଆପରେ ବଦଳ କରିପାରେ: ତା’ ବଦଳରେ ଡାଉନଲୋଡଗୁଡ଼ିକୁ କାଢ଼ି ଦିଅନ୍ତୁ",
 	"server.downloads.only-finished-or-failed-jobs-can": "କେବଳ ସରିଥିବା କିମ୍ବା ବିଫଳ ଡାଉନଲୋଡ ଲୁଚାଯାଇପାରିବ; {item} ଏବେ ବି ଚାଲିଛି",
 	"server.downloads.the-downloader-does-not-list": "ଡାଉନଲୋଡ ଆପର ତାଲିକାରେ {item} ନାହିଁ",
 	"server.accounts.the-callback-address-must-be-an": "କଲବ୍ୟାକ ଠିକଣା ଏକ https:// ଠିକଣା ହେବା ଦରକାର; HolyArrs ଆପକୁ https:// ଠିକଣାରେ ଖୋଲନ୍ତୁ",

@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "사용자 ID",
 	"settings.sources.siteUserHint": "사이트에서 내 프로필을 여세요. 페이지 주소에 있는 숫자가 사용자 ID입니다.",
 	"settings.sources.siteLoginLabel": "로그인 방법",
-	"settings.sources.siteLoginPasskey": "사용자 ID + passkey(RSS, 권장)",
 	"settings.sources.siteLoginCookie": "브라우저 쿠키(Prowlarr/Jackett 방식)",
 	"settings.sources.siteLoginPassword": "사용자 이름과 비밀번호",
 	"settings.sources.siteNameLabel": "사용자 이름",

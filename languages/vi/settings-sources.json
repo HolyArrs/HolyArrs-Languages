@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID người dùng",
 	"settings.sources.siteUserHint": "Mở hồ sơ của bạn trên trang. ID người dùng của bạn là con số trong địa chỉ của trang đó.",
 	"settings.sources.siteLoginLabel": "Đăng nhập bằng",
-	"settings.sources.siteLoginPasskey": "ID người dùng + passkey (RSS, khuyên dùng)",
 	"settings.sources.siteLoginCookie": "Cookie trình duyệt (như Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Tên người dùng và mật khẩu",
 	"settings.sources.siteNameLabel": "Tên người dùng",

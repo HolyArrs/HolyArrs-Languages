@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "ಪ್ಲಗಿನ್ ಕೆಲಸ ಮಾಡುತ್ತಿರುವಾಗ ಫೈಲ್‌ಗಳು ಬದಲಾದವು",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes ಎಂದರೆ ಡೌನ್‌ಲೋಡರ್‌ನ ಸ್ವಂತ ಐಟಂ ಐಡಿಗಳು",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes ಗೆ 1 ರಿಂದ 1000 ಐಟಂ ಐಡಿಗಳು ಬೇಕು",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs ಈ ಡೌನ್‌ಲೋಡರ್ ಬದಲಾಯಿಸಬಹುದು: ಬದಲಿಗೆ ಜಾಬ್‌ಗಳನ್ನು ತೆಗೆದುಹಾಕಿ",
 	"server.downloads.only-finished-or-failed-jobs-can": "ಮುಗಿದ ಅಥವಾ ವಿಫಲವಾದ ಜಾಬ್‌ಗಳನ್ನು ಮಾತ್ರ ಮರೆಮಾಡಬಹುದು; {item} ಇನ್ನೂ ಚಾಲನೆಯಲ್ಲಿದೆ",
 	"server.downloads.the-downloader-does-not-list": "ಡೌನ್‌ಲೋಡರ್ {item} ಅನ್ನು ಪಟ್ಟಿ ಮಾಡುವುದಿಲ್ಲ",
 	"server.downloads.could-not-pause-the-old-torrent": "{name} ನಲ್ಲಿ ಹಳೆಯ ಟೊರೆಂಟ್ ಅನ್ನು ವಿರಾಮಗೊಳಿಸಲಾಗಲಿಲ್ಲ: {error}",

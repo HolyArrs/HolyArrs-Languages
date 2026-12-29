@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID tal-utent",
 	"settings.sources.siteUserHint": "Iftaħ il-profil tiegħek fuq is-sit. L-ID tal-utent tiegħek hu n-numru fl-indirizz tal-paġna.",
 	"settings.sources.siteLoginLabel": "Kif tidħol",
-	"settings.sources.siteLoginPasskey": "ID tal-utent + passkey (RSS, rakkomandat)",
 	"settings.sources.siteLoginCookie": "Cookie tal-brawżer (bħal Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Isem tal-utent u password",
 	"settings.sources.siteNameLabel": "Isem tal-utent",

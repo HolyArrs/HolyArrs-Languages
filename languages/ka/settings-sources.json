@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "მომხმარებლის ID",
 	"settings.sources.siteUserHint": "გახსენით თქვენი პროფილი საიტზე. თქვენი მომხმარებლის id არის რიცხვი გვერდის მისამართში.",
 	"settings.sources.siteLoginLabel": "შესვლა",
-	"settings.sources.siteLoginPasskey": "მომხმარებლის ID + passkey (RSS, რეკომენდებული)",
 	"settings.sources.siteLoginCookie": "ბრაუზერის cookie (როგორც Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "მომხმარებლის სახელი და პაროლი",
 	"settings.sources.siteNameLabel": "მომხმარებლის სახელი",

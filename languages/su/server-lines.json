@@ -2948,7 +2948,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "berkasna robah waktu keur diolah ku plugin",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes téh id item ti pangundeur sorangan",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes butuh 1 nepi ka 1000 id item",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs bisa ngarobah pangundeur ieu: kaluarkeun waé undeuranana",
 	"server.downloads.only-finished-or-failed-jobs-can": "ngan undeuran nu réngsé atawa gagal nu bisa disumputkeun; {item} keur jalan kénéh",
 	"server.downloads.the-downloader-does-not-list": "{item} teu aya dina daptar pangundeur",
 	"server.accounts.the-callback-address-must-be-an": "alamat callback-na kudu alamat https://; buka HolyArrs ngaliwatan https://",

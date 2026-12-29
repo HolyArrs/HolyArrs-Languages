@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID de uzanto",
 	"settings.sources.siteUserHint": "Malfermu vian profilon en la retejo. Via ID de uzanto estas la numero en la adreso de la paĝo.",
 	"settings.sources.siteLoginLabel": "Ensaluti per",
-	"settings.sources.siteLoginPasskey": "ID de uzanto + pasŝlosilo (RSS, rekomendata)",
 	"settings.sources.siteLoginCookie": "Kuketo de retumilo (kiel ĉe Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Uzantnomo kaj pasvorto",
 	"settings.sources.siteNameLabel": "Uzantnomo",

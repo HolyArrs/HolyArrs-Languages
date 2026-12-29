@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "User ID",
 	"settings.sources.siteUserHint": "site ပေါ်ရှိ သင့် profile ကို ဖွင့်ပါ။ သင့် user id သည် စာမျက်နှာလိပ်စာရှိ နံပါတ်ဖြစ်သည်။",
 	"settings.sources.siteLoginLabel": "ဝင်ရောက်နည်း",
-	"settings.sources.siteLoginPasskey": "User ID + passkey (RSS၊ အကြံပြု)",
 	"settings.sources.siteLoginCookie": "Browser cookie (Prowlarr/Jackett ကဲ့သို့)",
 	"settings.sources.siteLoginPassword": "အသုံးပြုသူအမည်နှင့် စကားဝှက်",
 	"settings.sources.siteNameLabel": "အသုံးပြုသူအမည်",

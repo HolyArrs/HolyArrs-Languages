@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "ឯកសារបានផ្លាស់ប្ដូរ ខណៈដែលកម្មវិធីជំនួយកំពុងដំណើរការលើវា",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes គឺជាលេខសម្គាល់ធាតុផ្ទាល់ខ្លួនរបស់កម្មវិធីទាញយក",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes ត្រូវការលេខសម្គាល់ធាតុពី 1 ដល់ 1000",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs អាចប្ដូរកម្មវិធីទាញយកនេះ៖ ដកការងារចេញជំនួសវិញ",
 	"server.downloads.only-finished-or-failed-jobs-can": "អាចលាក់បានតែការងារដែលបានបញ្ចប់ ឬបរាជ័យប៉ុណ្ណោះ៖ {item} នៅតែកំពុងដំណើរការ",
 	"server.downloads.the-downloader-does-not-list": "កម្មវិធីទាញយកមិនរាយ {item} ទេ",
 	"server.downloads.could-not-pause-the-old-torrent": "មិនអាចផ្អាក torrent ចាស់ក្នុង {name} បានទេ៖ {error}",

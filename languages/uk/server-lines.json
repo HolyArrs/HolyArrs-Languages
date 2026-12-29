@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "файли змінилися, поки з ними працював плагін",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes — це власні ідентифікатори елементів завантажувача",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes потребує від 1 до 1000 ідентифікаторів елементів",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs може змінювати цей завантажувач: замість цього видаліть завдання",
 	"server.downloads.only-finished-or-failed-jobs-can": "сховати можна лише завершені або невдалі завдання; {item} ще виконується",
 	"server.downloads.the-downloader-does-not-list": "завантажувач не показує {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Не вдалося призупинити старий торент у {name}: {error}",

@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "യൂസർ ID",
 	"settings.sources.siteUserHint": "സൈറ്റിൽ നിങ്ങളുടെ പ്രൊഫൈൽ തുറക്കുക. പേജ് വിലാസത്തിലെ നമ്പറാണ് യൂസർ id.",
 	"settings.sources.siteLoginLabel": "സൈൻ ഇൻ രീതി",
-	"settings.sources.siteLoginPasskey": "യൂസർ ID + passkey (RSS, ശുപാർശ ചെയ്യുന്നത്)",
 	"settings.sources.siteLoginCookie": "ബ്രൗസർ കുക്കി (Prowlarr/Jackett പോലെ)",
 	"settings.sources.siteLoginPassword": "ഉപയോക്തൃനാമവും പാസ്‌വേഡും",
 	"settings.sources.siteNameLabel": "ഉപയോക്തൃനാമം",

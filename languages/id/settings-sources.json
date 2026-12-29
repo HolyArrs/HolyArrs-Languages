@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID pengguna",
 	"settings.sources.siteUserHint": "Buka profil Anda di situs. ID pengguna Anda adalah angka pada alamat halaman tersebut.",
 	"settings.sources.siteLoginLabel": "Masuk dengan",
-	"settings.sources.siteLoginPasskey": "ID pengguna + passkey (RSS, disarankan)",
 	"settings.sources.siteLoginCookie": "Cookie browser (seperti Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Nama pengguna dan kata sandi",
 	"settings.sources.siteNameLabel": "Nama pengguna",

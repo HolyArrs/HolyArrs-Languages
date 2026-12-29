@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "用户 ID",
 	"settings.sources.siteUserHint": "在站点上打开你的个人资料页。页面地址中的数字就是你的用户 ID。",
 	"settings.sources.siteLoginLabel": "登录方式",
-	"settings.sources.siteLoginPasskey": "用户 ID + passkey（RSS，推荐）",
 	"settings.sources.siteLoginCookie": "浏览器 Cookie（同 Prowlarr/Jackett）",
 	"settings.sources.siteLoginPassword": "用户名和密码",
 	"settings.sources.siteNameLabel": "用户名",

@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "các tệp đã thay đổi trong lúc một plugin đang xử lý chúng",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes là ID mục riêng của Trình tải",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes cần từ 1 đến 1000 ID mục",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs có thể thay đổi Trình tải này: hãy xóa các tác vụ thay vào đó",
 	"server.downloads.only-finished-or-failed-jobs-can": "chỉ có thể ẩn các tác vụ đã xong hoặc thất bại; {item} vẫn đang chạy",
 	"server.downloads.the-downloader-does-not-list": "Trình tải không liệt kê {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Không thể tạm dừng torrent cũ trong {name}: {error}",

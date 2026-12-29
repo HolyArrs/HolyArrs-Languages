@@ -2949,7 +2949,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "athraíodh na comhaid fad a bhí forlíontán ag obair orthu",
 	"server.downloads.hashes-are-the-downloader-s-own": "is IDanna an íoslódálaí féin iad hashes",
 	"server.downloads.hashes-needs-1-to-1000-item": "tá idir 1 agus 1000 ID de dhíth ar hashes",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "tá cead ag HolyArrs an t-íoslódálaí seo a athrú: bain na tascanna ina ionad sin",
 	"server.downloads.only-finished-or-failed-jobs-can": "ní féidir ach tascanna críochnaithe nó teipthe a fholú; tá {item} ag rith fós",
 	"server.downloads.the-downloader-does-not-list": "níl {item} ar liosta an íoslódálaí",
 	"server.accounts.the-callback-address-must-be-an": "caithfidh an seoladh aisghlaoigh a bheith ina sheoladh https://; oscail HolyArrs thar https://",

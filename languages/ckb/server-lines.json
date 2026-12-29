@@ -2949,7 +2949,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "پەڕگەکان گۆڕان لە کاتێکدا پێوەکراوێک کاری لەسەر دەکردن",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes ناسنامەی دانەکانن لە خودی ئەپی داگرتنەکەدا",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes پێویستی بە 1 تا 1000 ناسنامەی دانە هەیە",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs ڕێگەی گۆڕینی ئەم ئەپی داگرتنەی هەیە: لەبری ئەوە ئەرکەکان لاببە",
 	"server.downloads.only-finished-or-failed-jobs-can": "تەنیا ئەرکی تەواوبوو یان شکستخواردوو دەتوانرێت بشاردرێتەوە؛ {item} هێشتا لە کاردایە",
 	"server.downloads.the-downloader-does-not-list": "{item} لە لیستی ئەپی داگرتنەکەدا نییە",
 	"server.accounts.the-callback-address-must-be-an": "ناونیشانی callback دەبێت ناونیشانێکی https:// بێت؛ HolyArrs بە https:// بکەرەوە",

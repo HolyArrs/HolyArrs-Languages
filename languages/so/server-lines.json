@@ -2949,7 +2949,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "faylashu way isbeddeleen intii plugin ku shaqaynayay",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes waa aqoonsiyada shayada ee soo-dejiyaha laftiisa",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes wuxuu u baahan yahay 1 ilaa 1000 aqoonsi shay",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs wuxuu wax ka beddeli karaa soo-dejiyahan: beddelkeeda soo dejinta ka saar",
 	"server.downloads.only-finished-or-failed-jobs-can": "waxaa la qarin karaa oo keliya soo dejinta dhammaatay ama fashilantay; {item} weli way socotaa",
 	"server.downloads.the-downloader-does-not-list": "liiska soo-dejiyaha kuma jirto {item}",
 	"server.accounts.the-callback-address-must-be-an": "ciwaanka callback-gu waa inuu ahaadaa ciwaan https:// ah; HolyArrs ku fur https://",

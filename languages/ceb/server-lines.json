@@ -2948,7 +2948,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "nausab ang mga file samtang gitrabaho kini sa plugin",
 	"server.downloads.hashes-are-the-downloader-s-own": "ang hashes mao ang kaugalingong mga item id sa downloader",
 	"server.downloads.hashes-needs-1-to-1000-item": "ang hashes nagkinahanglan ug 1 hangtod 1000 ka item id",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "Pwede usbon sa HolyArrs kini nga downloader: tangtanga na lang ang mga download",
 	"server.downloads.only-finished-or-failed-jobs-can": "ang mga nahuman o napakyas nga download lang ang matago; nagdagan pa ang {item}",
 	"server.downloads.the-downloader-does-not-list": "wala sa listahan sa downloader ang {item}",
 	"server.accounts.the-callback-address-must-be-an": "ang callback address kinahanglan https:// nga address; ablihi ang HolyArrs pinaagi sa https://",

@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "newidiodd y ffeiliau tra oedd ategyn yn gweithio arnynt",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes yw ID eitemau'r Lawrlwythwr ei hun",
 	"server.downloads.hashes-needs-1-to-1000-item": "mae hashes angen 1 i 1000 o ID eitemau",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "Gall HolyArrs newid y Lawrlwythwr hwn: tynnwch y tasgau yn lle hynny",
 	"server.downloads.only-finished-or-failed-jobs-can": "dim ond tasgau gorffenedig neu fethedig y gellir eu cuddio; mae {item} yn dal i redeg",
 	"server.downloads.the-downloader-does-not-list": "dydy'r Lawrlwythwr ddim yn rhestru {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Methu oedi'r hen torrent yn {name}: {error}",

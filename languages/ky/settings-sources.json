@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "Колдонуучу ID",
 	"settings.sources.siteUserHint": "Сайттагы профилиңизди ачыңыз. Колдонуучу ID бул барактын дарегиндеги сан.",
 	"settings.sources.siteLoginLabel": "Кирүү ыкмасы",
-	"settings.sources.siteLoginPasskey": "Колдонуучу ID + passkey (RSS, сунушталат)",
 	"settings.sources.siteLoginCookie": "Браузердин cookie файлы (Prowlarr/Jackett сыяктуу)",
 	"settings.sources.siteLoginPassword": "Колдонуучу аты жана сырсөз",
 	"settings.sources.siteNameLabel": "Колдонуучу аты",

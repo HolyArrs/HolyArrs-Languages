@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "பயனர் ஐடி",
 	"settings.sources.siteUserHint": "தளத்தில் உங்கள் சுயவிவரத்தைத் திறக்கவும். பக்கத்தின் முகவரியில் உள்ள எண்ணே உங்கள் பயனர் ஐடி.",
 	"settings.sources.siteLoginLabel": "உள்நுழையும் முறை",
-	"settings.sources.siteLoginPasskey": "பயனர் ID + passkey (RSS, பரிந்துரைக்கப்படுகிறது)",
 	"settings.sources.siteLoginCookie": "உலாவி குக்கீ (Prowlarr/Jackett போல)",
 	"settings.sources.siteLoginPassword": "பயனர் பெயரும் கடவுச்சொல்லும்",
 	"settings.sources.siteNameLabel": "பயனர் பெயர்",

@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "پلگ ان کے کام کرتے ہوئے فائلیں بدل گئیں",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes ڈاؤن لوڈر کی اپنی آئٹم آئی ڈیز ہیں",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes کو 1 سے 1000 آئٹم آئی ڈیز چاہییں",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs یہ ڈاؤن لوڈر بدل سکتا ہے: اس کی جگہ جابز ہٹائیں",
 	"server.downloads.only-finished-or-failed-jobs-can": "صرف مکمل یا ناکام جابز چھپائی جا سکتی ہیں؛ {item} ابھی چل رہا ہے",
 	"server.downloads.the-downloader-does-not-list": "ڈاؤن لوڈر {item} کو فہرست میں نہیں دکھاتا",
 	"server.downloads.could-not-pause-the-old-torrent": "{name} میں پرانا ٹورنٹ روکا نہیں جا سکا: {error}",

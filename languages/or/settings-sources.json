@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ୟୁଜର ID",
 	"settings.sources.siteUserHint": "ସାଇଟରେ ଆପଣଙ୍କ ପ୍ରୋଫାଇଲ ଖୋଲନ୍ତୁ। ପୃଷ୍ଠାର ଠିକଣାରେ ଥିବା ସଂଖ୍ୟା ହିଁ ଆପଣଙ୍କ ୟୁଜର ID।",
 	"settings.sources.siteLoginLabel": "ସାଇନ-ଇନ ଉପାୟ",
-	"settings.sources.siteLoginPasskey": "ୟୁଜର ID + ପାସକୀ (RSS, ପରାମର୍ଶ ଦିଆଯାଏ)",
 	"settings.sources.siteLoginCookie": "ବ୍ରାଉଜର କୁକି (Prowlarr/Jackett ଭଳି)",
 	"settings.sources.siteLoginPassword": "ୟୁଜରନେମ ଓ ପାସୱାର୍ଡ",
 	"settings.sources.siteNameLabel": "ୟୁଜରନେମ",

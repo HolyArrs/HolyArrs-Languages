@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "Хэрэглэгчийн ID",
 	"settings.sources.siteUserHint": "Сайт дээр профайлаа нээнэ үү. Хэрэглэгчийн id нь хуудасны хаяг дахь тоо юм.",
 	"settings.sources.siteLoginLabel": "Нэвтрэх арга",
-	"settings.sources.siteLoginPasskey": "Хэрэглэгчийн ID + passkey (RSS, санал болгох)",
 	"settings.sources.siteLoginCookie": "Хөтчийн cookie (Prowlarr/Jackett шиг)",
 	"settings.sources.siteLoginPassword": "Хэрэглэгчийн нэр, нууц үг",
 	"settings.sources.siteNameLabel": "Хэрэглэгчийн нэр",

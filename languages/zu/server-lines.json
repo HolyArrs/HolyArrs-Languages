@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "amafayela ashintsha ngenkathi i-plugin iwasebenza",
 	"server.downloads.hashes-are-the-downloader-s-own": "i-hashes ziyizikhombi zezinto ze-Downloader uqobo",
 	"server.downloads.hashes-needs-1-to-1000-item": "i-hashes idinga izikhombi zezinto ezingu-1 kuya ku-1000",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "I-HolyArrs ingashintsha le Downloader: susa imisebenzi esikhundleni salokho",
 	"server.downloads.only-finished-or-failed-jobs-can": "yimisebenzi eqedile noma ehlulekile kuphela engafihlwa; i-{item} isaqhubeka",
 	"server.downloads.the-downloader-does-not-list": "i-Downloader ayilandeli i-{item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Ayikwazanga ukumisa i-torrent endala ku-{name}: {error}",

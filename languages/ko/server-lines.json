@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "플러그인이 작업하는 동안 파일이 변경되었습니다",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes는 다운로더 자체의 항목 ID입니다",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes에는 항목 ID가 1개에서 1000개까지 필요합니다",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs가 이 다운로더를 변경할 수 있음: 대신 작업을 제거하세요",
 	"server.downloads.only-finished-or-failed-jobs-can": "완료되었거나 실패한 작업만 숨길 수 있습니다. {item}은(는) 아직 실행 중입니다",
 	"server.downloads.the-downloader-does-not-list": "다운로더에 {item}이(가) 없습니다",
 	"server.downloads.could-not-pause-the-old-torrent": "{name}에서 이전 토렌트를 일시 중지하지 못했습니다: {error}",

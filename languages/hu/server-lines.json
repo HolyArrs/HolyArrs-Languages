@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "a fájlok megváltoztak, miközben egy bővítmény dolgozott rajtuk",
 	"server.downloads.hashes-are-the-downloader-s-own": "a hashes a Letöltő saját elemazonosítói",
 	"server.downloads.hashes-needs-1-to-1000-item": "a hashes 1–1000 elemazonosítót igényel",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "a HolyArrs módosíthatja ezt a Letöltőt: inkább távolítsd el a feladatokat",
 	"server.downloads.only-finished-or-failed-jobs-can": "csak befejezett vagy sikertelen feladatok rejthetők el; {item} még fut",
 	"server.downloads.the-downloader-does-not-list": "a Letöltő nem listázza ezt: {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Nem sikerült szüneteltetni a régi torrentet itt: {name}: {error}",

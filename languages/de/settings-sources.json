@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "Benutzer-ID",
 	"settings.sources.siteUserHint": "Öffne dein Profil auf der Seite. Deine Benutzer-ID ist die Zahl in der Adresse der Profilseite.",
 	"settings.sources.siteLoginLabel": "Anmelden mit",
-	"settings.sources.siteLoginPasskey": "Benutzer-ID + Passkey (RSS, empfohlen)",
 	"settings.sources.siteLoginCookie": "Browser-Cookie (wie Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Benutzername und Passwort",
 	"settings.sources.siteNameLabel": "Benutzername",

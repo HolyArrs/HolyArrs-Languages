@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "filene ble endret mens en plugin jobbet med dem",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes er nedlasterens egne element-ID-er",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes trenger 1 til 1000 element-ID-er",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs kan endre denne nedlasteren: fjern jobbene i stedet",
 	"server.downloads.only-finished-or-failed-jobs-can": "bare ferdige eller mislykkede jobber kan skjules; {item} kjører fortsatt",
 	"server.downloads.the-downloader-does-not-list": "nedlasteren viser ikke {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Kunne ikke sette den gamle torrenten på pause i {name}: {error}",

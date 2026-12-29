@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "плагин ажиллаж байхад файлууд өөрчлөгдсөн",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes нь Татагчийн өөрийн зүйлсийн ID юм",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes нь 1-ээс 1000 хүртэлх зүйлийн ID шаарддаг",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs энэ Татагчийг өөрчилж болно: оронд нь ажлуудыг хасаарай",
 	"server.downloads.only-finished-or-failed-jobs-can": "зөвхөн дууссан эсвэл амжилтгүй болсон ажлыг нууж болно; {item} одоо ч ажиллаж байна",
 	"server.downloads.the-downloader-does-not-list": "Татагч {item}-г жагсаадаггүй",
 	"server.downloads.could-not-pause-the-old-torrent": "{name} дахь хуучин торрентийг түр зогсоож чадсангүй: {error}",

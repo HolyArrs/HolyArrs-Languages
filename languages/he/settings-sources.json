@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "מזהה משתמש",
 	"settings.sources.siteUserHint": "פתחו את הפרופיל שלכם באתר. מזהה המשתמש הוא המספר שמופיע בכתובת הדף.",
 	"settings.sources.siteLoginLabel": "התחברות באמצעות",
-	"settings.sources.siteLoginPasskey": "מזהה משתמש + passkey (RSS, מומלץ)",
 	"settings.sources.siteLoginCookie": "עוגיית דפדפן (כמו Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "שם משתמש וסיסמה",
 	"settings.sources.siteNameLabel": "שם משתמש",

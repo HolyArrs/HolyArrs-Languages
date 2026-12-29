@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "Օգտատիրոջ ID",
 	"settings.sources.siteUserHint": "Բացեք ձեր պրոֆիլը կայքում։ Ձեր օգտատիրոջ id-ն էջի հասցեի թիվն է։",
 	"settings.sources.siteLoginLabel": "Մուտք",
-	"settings.sources.siteLoginPasskey": "Օգտատիրոջ ID + passkey (RSS, խորհուրդ է տրվում)",
 	"settings.sources.siteLoginCookie": "Զննարկչի cookie (ինչպես Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Օգտանուն և գաղտնաբառ",
 	"settings.sources.siteNameLabel": "Օգտանուն",

@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "dosyalar, bir eklenti üzerinde çalışırken değişti",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes, İndiricinin kendi öğe kimlikleridir",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes için 1 ile 1000 arasında öğe kimliği gerekir",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs bu İndiriciyi değiştirebilir: bunun yerine işleri kaldırın",
 	"server.downloads.only-finished-or-failed-jobs-can": "yalnızca biten veya başarısız olan işler gizlenebilir; {item} hâlâ çalışıyor",
 	"server.downloads.the-downloader-does-not-list": "İndirici {item} öğesini listelemiyor",
 	"server.downloads.could-not-pause-the-old-torrent": "{name} içindeki eski torrent duraklatılamadı: {error}",

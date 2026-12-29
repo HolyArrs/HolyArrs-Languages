@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "User ID",
 	"settings.sources.siteUserHint": "سائٹ پر اپنا پروفائل کھولیں۔ آپ کی user id صفحے کے پتے میں موجود نمبر ہے۔",
 	"settings.sources.siteLoginLabel": "اس سے سائن ان",
-	"settings.sources.siteLoginPasskey": "User ID + passkey (RSS، تجویز کردہ)",
 	"settings.sources.siteLoginCookie": "براؤزر کوکی (Prowlarr/Jackett کی طرح)",
 	"settings.sources.siteLoginPassword": "صارف نام اور پاس ورڈ",
 	"settings.sources.siteNameLabel": "صارف نام",

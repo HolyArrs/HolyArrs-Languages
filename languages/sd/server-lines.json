@@ -2949,7 +2949,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "جڏهن پلگ اِن فائيلن تي ڪم ڪري رهيو هو، تڏهن اهي بدلجي ويون",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes ڊائون لوڊر جي شين جا پنهنجا ID آهن",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes ۾ شين جا 1 کان 1000 ID گھرجن",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs هن ڊائون لوڊر ۾ تبديلي ڪري سگھي ٿو: ان بدران ڊائون لوڊ هٽايو",
 	"server.downloads.only-finished-or-failed-jobs-can": "رڳو مڪمل يا ناڪام ڊائون لوڊ لڪائي سگھجن ٿا؛ {item} اڃا هلي رهيو آهي",
 	"server.downloads.the-downloader-does-not-list": "ڊائون لوڊر جي فهرست ۾ {item} ناهي",
 	"server.accounts.the-callback-address-must-be-an": "ڪال بيڪ پتو https:// پتو هجڻ گھرجي؛ HolyArrs کي https:// سان کوليو",

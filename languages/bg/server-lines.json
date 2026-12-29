@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "файловете се промениха, докато приставка работеше с тях",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes са собствените идентификатори на елементите в програмата за изтегляне",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes изисква от 1 до 1000 идентификатора на елементи",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs може да променя тази програма за изтегляне: вместо това премахнете задачите",
 	"server.downloads.only-finished-or-failed-jobs-can": "могат да се скриват само приключили или неуспешни задачи; {item} още се изпълнява",
 	"server.downloads.the-downloader-does-not-list": "програмата за изтегляне не показва {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Старият торент в {name} не можа да бъде поставен на пауза: {error}",

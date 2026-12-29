@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "Användar-ID",
 	"settings.sources.siteUserHint": "Öppna din profil på sajten. Ditt användar-ID är siffran i sidans adress.",
 	"settings.sources.siteLoginLabel": "Logga in med",
-	"settings.sources.siteLoginPasskey": "Användar-ID + passkey (RSS, rekommenderas)",
 	"settings.sources.siteLoginCookie": "Webbläsarcookie (som Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Användarnamn och lösenord",
 	"settings.sources.siteNameLabel": "Användarnamn",

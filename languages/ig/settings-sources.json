@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID onye ọrụ",
 	"settings.sources.siteUserHint": "Mepee profaịlụ gị na saịtị ahụ. ID onye ọrụ gị bụ nọmba dị n'adreesị peeji ahụ.",
 	"settings.sources.siteLoginLabel": "Ihe e ji abanye",
-	"settings.sources.siteLoginPasskey": "ID onye ọrụ + passkey (RSS, nke a na-atụ aro)",
 	"settings.sources.siteLoginCookie": "Cookie brauza (dị ka Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Aha onye ọrụ na paswọọdụ",
 	"settings.sources.siteNameLabel": "Aha onye ọrụ",

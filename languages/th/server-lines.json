@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "ไฟล์เปลี่ยนไปขณะที่ปลั๊กอินกำลังทำงานกับไฟล์เหล่านั้น",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes คือรหัสรายการของตัวดาวน์โหลดเอง",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes ต้องมีรหัสรายการ 1 ถึง 1000 รหัส",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs เปลี่ยนตัวดาวน์โหลดนี้ได้: ให้ลบงานแทน",
 	"server.downloads.only-finished-or-failed-jobs-can": "ซ่อนได้เฉพาะงานที่เสร็จแล้วหรือล้มเหลว; {item} ยังทำงานอยู่",
 	"server.downloads.the-downloader-does-not-list": "ตัวดาวน์โหลดไม่แสดง {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "หยุดทอร์เรนต์เก่าชั่วคราวใน {name} ไม่ได้: {error}",

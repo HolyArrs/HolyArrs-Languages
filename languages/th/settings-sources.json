@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "รหัสผู้ใช้",
 	"settings.sources.siteUserHint": "เปิดโปรไฟล์ของคุณบนเว็บไซต์ รหัสผู้ใช้ของคุณคือตัวเลขในที่อยู่ของหน้านั้น",
 	"settings.sources.siteLoginLabel": "ลงชื่อเข้าใช้ด้วย",
-	"settings.sources.siteLoginPasskey": "User ID + passkey (RSS, แนะนำ)",
 	"settings.sources.siteLoginCookie": "คุกกี้เบราว์เซอร์ (แบบ Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "ชื่อผู้ใช้และรหัสผ่าน",
 	"settings.sources.siteNameLabel": "ชื่อผู้ใช้",

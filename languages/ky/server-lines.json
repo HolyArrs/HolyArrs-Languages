@@ -2949,7 +2949,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "плагин файлдар менен иштеп жатканда алар өзгөрүп кетти",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes бул жүктөгүчтүн өз элементтеринин ID номерлери",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes маанисине элементтердин 1ден 1000ге чейин ID номери керек",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs бул жүктөгүчтү өзгөртө алат: анын ордуна жүктөөлөрдү алып салыңыз",
 	"server.downloads.only-finished-or-failed-jobs-can": "бүткөн же ишке ашпаган жүктөөлөрдү гана жашырууга болот; {item} дагы эле жүрүп жатат",
 	"server.downloads.the-downloader-does-not-list": "жүктөгүчтүн тизмесинде {item} жок",
 	"server.accounts.the-callback-address-must-be-an": "кайтуу дареги https:// дареги болушу керек; HolyArrs колдонмосун https:// аркылуу ачыңыз",

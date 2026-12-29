@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "nagbago ang mga file habang ginagawan ng plugin",
 	"server.downloads.hashes-are-the-downloader-s-own": "ang hashes ay ang sariling item id ng Downloader",
 	"server.downloads.hashes-needs-1-to-1000-item": "kailangan ng hashes ng 1 hanggang 1000 item id",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "Mababago ng HolyArrs ang Downloader na ito: alisin na lang ang mga job",
 	"server.downloads.only-finished-or-failed-jobs-can": "mga natapos o pumalyang job lang ang maitatago; tumatakbo pa ang {item}",
 	"server.downloads.the-downloader-does-not-list": "hindi inililista ng Downloader ang {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Hindi na-pause ang lumang torrent sa {name}: {error}",

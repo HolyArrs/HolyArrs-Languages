@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "Benotzer-ID",
 	"settings.sources.siteUserHint": "Maach däi Profil um Site op. Deng Benotzer-ID ass d'Zuel an der Adress vun der Säit.",
 	"settings.sources.siteLoginLabel": "Alogge mat",
-	"settings.sources.siteLoginPasskey": "Benotzer-ID + Passkey (RSS, recommandéiert)",
 	"settings.sources.siteLoginCookie": "Browser-Cookie (wéi Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Benotzernumm a Passwuert",
 	"settings.sources.siteNameLabel": "Benotzernumm",

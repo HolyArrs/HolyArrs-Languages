@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "Пайдаланушы ID",
 	"settings.sources.siteUserHint": "Сайтта профиліңізді ашыңыз. Пайдаланушы id — бет мекенжайындағы сан.",
 	"settings.sources.siteLoginLabel": "Кіру тәсілі",
-	"settings.sources.siteLoginPasskey": "Пайдаланушы ID + passkey (RSS, ұсынылады)",
 	"settings.sources.siteLoginCookie": "Браузер cookie (Prowlarr/Jackett сияқты)",
 	"settings.sources.siteLoginPassword": "Пайдаланушы аты мен құпиясөз",
 	"settings.sources.siteNameLabel": "Пайдаланушы аты",

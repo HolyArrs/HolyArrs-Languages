@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "ֆայլերը փոխվել են, մինչ հավելումը աշխատում էր դրանց վրա",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes-ը Ներբեռնիչի սեփական տարրերի ID-ներն են",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes-ին պետք է 1-ից 1000 տարրի ID",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs-ը կարող է փոխել այս Ներբեռնիչը․ փոխարենը հեռացրեք առաջադրանքները",
 	"server.downloads.only-finished-or-failed-jobs-can": "թաքցնել կարելի է միայն ավարտված կամ ձախողված առաջադրանքները․ {item}-ը դեռ աշխատում է",
 	"server.downloads.the-downloader-does-not-list": "Ներբեռնիչը չի ցուցակագրում {item}-ը",
 	"server.downloads.could-not-pause-the-old-torrent": "{name}-ում հին թորենթը չհաջողվեց դադարեցնել․ {error}",

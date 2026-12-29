@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "датотеке су се промениле док је додатак радио на њима",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes су сопствени ИД-ови ставки преузимача",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes захтева од 1 до 1000 ИД-ова ставки",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs сме да мења овај преузимач: уместо тога уклони послове",
 	"server.downloads.only-finished-or-failed-jobs-can": "могу се сакрити само завршени или неуспели послови; {item} још ради",
 	"server.downloads.the-downloader-does-not-list": "преузимач не наводи {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Није могуће паузирати стари торент у {name}: {error}",

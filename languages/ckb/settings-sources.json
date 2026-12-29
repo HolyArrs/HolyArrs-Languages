@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ناسنامەی بەکارهێنەر",
 	"settings.sources.siteUserHint": "پرۆفایلەکەت لە ماڵپەڕەکەدا بکەرەوە. ناسنامەی بەکارهێنەرەکەت ئەو ژمارەیەیە کە لە ناونیشانی پەڕەکەدایە.",
 	"settings.sources.siteLoginLabel": "چوونەژوورەوە بە",
-	"settings.sources.siteLoginPasskey": "ناسنامەی بەکارهێنەر + passkey (RSS، پێشنیارکراو)",
 	"settings.sources.siteLoginCookie": "کوکیی وێبگەڕ (وەک Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "ناوی بەکارهێنەر و وشەی تێپەڕ",
 	"settings.sources.siteNameLabel": "ناوی بەکارهێنەر",

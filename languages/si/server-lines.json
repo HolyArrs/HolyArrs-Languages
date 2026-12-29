@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "plugin එකක් ක්‍රියා කරමින් සිටියදී ගොනු වෙනස් විය",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes යනු බාගන්නාගේම අයිතම හැඳුනුම් අංක වේ",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes සඳහා අයිතම හැඳුනුම් අංක 1 සිට 1000 දක්වා අවශ්‍යයි",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs ට මෙම බාගන්නා වෙනස් කළ හැක: ඒ වෙනුවට කාර්ය ඉවත් කරන්න",
 	"server.downloads.only-finished-or-failed-jobs-can": "සඟවිය හැක්කේ අවසන් වූ හෝ අසාර්ථක වූ කාර්ය පමණි; {item} තවමත් ධාවනය වේ",
 	"server.downloads.the-downloader-does-not-list": "බාගන්නා {item} ලැයිස්තුගත නොකරයි",
 	"server.downloads.could-not-pause-the-old-torrent": "{name} හි පරණ torrent එක විරාම කළ නොහැකි විය: {error}",

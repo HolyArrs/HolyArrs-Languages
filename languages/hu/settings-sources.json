@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "Felhasználói azonosító",
 	"settings.sources.siteUserHint": "Nyisd meg a profilodat az oldalon. A felhasználói azonosítód az oldal címében látható szám.",
 	"settings.sources.siteLoginLabel": "Bejelentkezés ezzel",
-	"settings.sources.siteLoginPasskey": "Felhasználói azonosító + passkey (RSS, ajánlott)",
 	"settings.sources.siteLoginCookie": "Böngészősüti (mint a Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Felhasználónév és jelszó",
 	"settings.sources.siteNameLabel": "Felhasználónév",

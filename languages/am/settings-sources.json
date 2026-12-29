@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "የተጠቃሚ ID",
 	"settings.sources.siteUserHint": "በጣቢያው ላይ መገለጫዎን ይክፈቱ። የተጠቃሚ IDዎ በገጹ አድራሻ ውስጥ ያለው ቁጥር ነው።",
 	"settings.sources.siteLoginLabel": "በዚህ ይግቡ",
-	"settings.sources.siteLoginPasskey": "የተጠቃሚ ID + passkey (RSS፣ የሚመከር)",
 	"settings.sources.siteLoginCookie": "የአሳሽ cookie (እንደ Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "የተጠቃሚ ስም እና የይለፍ ቃል",
 	"settings.sources.siteNameLabel": "የተጠቃሚ ስም",

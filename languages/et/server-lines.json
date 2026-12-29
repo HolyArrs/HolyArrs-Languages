@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "failid muutusid, kui plugin nendega töötas",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes on allalaadija enda üksuste ID-d",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes vajab 1 kuni 1000 üksuse ID-d",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs võib seda allalaadijat muuta: eemalda selle asemel tööd",
 	"server.downloads.only-finished-or-failed-jobs-can": "peita saab ainult lõppenud või ebaõnnestunud töid; {item} töötab veel",
 	"server.downloads.the-downloader-does-not-list": "allalaadija ei loetle üksust {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Vana torrenti ei õnnestunud peatada rakenduses {name}: {error}",

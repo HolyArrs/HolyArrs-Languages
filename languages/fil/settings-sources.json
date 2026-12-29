@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "User ID",
 	"settings.sources.siteUserHint": "Buksan ang iyong profile sa site. Ang user ID mo ay ang numero sa address ng page.",
 	"settings.sources.siteLoginLabel": "Mag-sign in gamit ang",
-	"settings.sources.siteLoginPasskey": "User ID + passkey (RSS, inirerekomenda)",
 	"settings.sources.siteLoginCookie": "Browser cookie (tulad ng Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "User name at password",
 	"settings.sources.siteNameLabel": "User name",

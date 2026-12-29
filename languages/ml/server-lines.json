@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "ഒരു പ്ലഗിൻ പ്രവർത്തിക്കുമ്പോൾ ഫയലുകൾ മാറി",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes എന്നത് ഡൗൺലോഡറിന്റെ സ്വന്തം ഇനം ഐഡികളാണ്",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes-ന് 1 മുതൽ 1000 വരെ ഇനം ഐഡികൾ വേണം",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs-ന് ഈ ഡൗൺലോഡർ മാറ്റാം: പകരം ജോലികൾ നീക്കം ചെയ്യുക",
 	"server.downloads.only-finished-or-failed-jobs-can": "പൂർത്തിയായതോ പരാജയപ്പെട്ടതോ ആയ ജോലികൾ മാത്രമേ മറയ്ക്കാനാകൂ; {item} ഇപ്പോഴും പ്രവർത്തിക്കുന്നു",
 	"server.downloads.the-downloader-does-not-list": "ഡൗൺലോഡർ {item} പട്ടികപ്പെടുത്തുന്നില്ല",
 	"server.downloads.could-not-pause-the-old-torrent": "{name}-ൽ പഴയ torrent താൽക്കാലികമായി നിർത്താനായില്ല: {error}",

@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID e përdoruesit",
 	"settings.sources.siteUserHint": "Hap profilin tënd në faqe. ID-ja jote e përdoruesit është numri në adresën e faqes.",
 	"settings.sources.siteLoginLabel": "Hyr me",
-	"settings.sources.siteLoginPasskey": "ID e përdoruesit + passkey (RSS, e rekomanduar)",
 	"settings.sources.siteLoginCookie": "Cookie e shfletuesit (si Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Emri i përdoruesit dhe fjalëkalimi",
 	"settings.sources.siteNameLabel": "Emri i përdoruesit",

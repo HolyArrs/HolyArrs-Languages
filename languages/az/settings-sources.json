@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "İstifadəçi ID",
 	"settings.sources.siteUserHint": "Saytda profilinizi açın. İstifadəçi ID-niz səhifə ünvanındakı rəqəmdir.",
 	"settings.sources.siteLoginLabel": "Bununla daxil ol",
-	"settings.sources.siteLoginPasskey": "İstifadəçi ID + passkey (RSS, tövsiyə olunur)",
 	"settings.sources.siteLoginCookie": "Brauzer cookie-si (Prowlarr/Jackett kimi)",
 	"settings.sources.siteLoginPassword": "İstifadəçi adı və parol",
 	"settings.sources.siteNameLabel": "İstifadəçi adı",

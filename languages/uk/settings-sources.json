@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID користувача",
 	"settings.sources.siteUserHint": "Відкрийте свій профіль на сайті. Ваш ID користувача — це число в адресі сторінки.",
 	"settings.sources.siteLoginLabel": "Вхід через",
-	"settings.sources.siteLoginPasskey": "ID користувача + passkey (RSS, рекомендовано)",
 	"settings.sources.siteLoginCookie": "Cookie браузера (як у Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Ім’я користувача й пароль",
 	"settings.sources.siteNameLabel": "Ім’я користувача",

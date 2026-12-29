@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ব্যৱহাৰকাৰী ID",
 	"settings.sources.siteUserHint": "ছাইটটোত আপোনাৰ প্ৰ’ফাইল খোলক। পৃষ্ঠাটোৰ ঠিকনাত থকা সংখ্যাটোৱেই আপোনাৰ ব্যৱহাৰকাৰী ID।",
 	"settings.sources.siteLoginLabel": "ছাইন ইন কৰাৰ উপায়",
-	"settings.sources.siteLoginPasskey": "ব্যৱহাৰকাৰী ID + পাছকী (RSS, পৰামৰ্শ দিয়া হয়)",
 	"settings.sources.siteLoginCookie": "ব্ৰাউজাৰ কুকি (Prowlarr/Jackett এপৰ দৰে)",
 	"settings.sources.siteLoginPassword": "ব্যৱহাৰকাৰীৰ নাম আৰু পাছৱৰ্ড",
 	"settings.sources.siteNameLabel": "ব্যৱহাৰকাৰীৰ নাম",

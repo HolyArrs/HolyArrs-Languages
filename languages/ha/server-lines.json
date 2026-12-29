@@ -2949,7 +2949,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "fayilolin sun canza yayin da wani plugin ke aiki a kansu",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes su ne ID na abubuwan manhajar saukewa kanta",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes na buƙatar ID na abubuwa 1 zuwa 1000",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs na iya yin canji a wannan manhajar saukewa: ku cire ayyukan a maimakon haka",
 	"server.downloads.only-finished-or-failed-jobs-can": "ayyukan da suka gama ko suka kasa ne kawai za a iya ɓoyewa; {item} na gudana har yanzu",
 	"server.downloads.the-downloader-does-not-list": "{item} ba ya jerin manhajar saukewa",
 	"server.accounts.the-callback-address-must-be-an": "dole adireshin callback ya zama adireshin https://; ku buɗe HolyArrs ta https://",

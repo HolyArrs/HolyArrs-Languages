@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "شناسهٔ کاربر",
 	"settings.sources.siteUserHint": "نمایهٔ خود را در سایت باز کنید. شناسهٔ کاربر شما عددی است که در نشانی صفحه دیده می‌شود.",
 	"settings.sources.siteLoginLabel": "ورود با",
-	"settings.sources.siteLoginPasskey": "شناسه کاربری + passkey (RSS، پیشنهادی)",
 	"settings.sources.siteLoginCookie": "کوکی مرورگر (مثل Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "نام کاربری و رمز عبور",
 	"settings.sources.siteNameLabel": "نام کاربری",

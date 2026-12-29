@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "使用者 ID",
 	"settings.sources.siteUserHint": "在站點上開啟你的個人資料頁。頁面網址中的數字就是你的使用者 ID。",
 	"settings.sources.siteLoginLabel": "登入方式",
-	"settings.sources.siteLoginPasskey": "使用者 ID + passkey（RSS，建議）",
 	"settings.sources.siteLoginCookie": "瀏覽器 Cookie（同 Prowlarr/Jackett）",
 	"settings.sources.siteLoginPassword": "使用者名稱和密碼",
 	"settings.sources.siteNameLabel": "使用者名稱",

@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID olùlò",
 	"settings.sources.siteUserHint": "Ṣí púrófáìlì rẹ lórí ìkànnì náà. ID olùlò rẹ ni nọ́ńbà tó wà nínú àdírẹ́ẹ̀sì ojú ewé náà.",
 	"settings.sources.siteLoginLabel": "Ohun tí a ó fi wọlé",
-	"settings.sources.siteLoginPasskey": "ID olùlò + passkey (RSS, a dábàá rẹ̀)",
 	"settings.sources.siteLoginCookie": "Cookie bíráúsà (bíi Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Orúkọ olùlò àti ọ̀rọ̀ ìgbaniwọlé",
 	"settings.sources.siteNameLabel": "Orúkọ olùlò",

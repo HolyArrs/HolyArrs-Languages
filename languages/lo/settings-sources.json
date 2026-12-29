@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID ຜູ້ໃຊ້",
 	"settings.sources.siteUserHint": "ເປີດໂປຣໄຟລ໌ຂອງທ່ານໃນເວັບໄຊ. ID ຜູ້ໃຊ້ຂອງທ່ານແມ່ນຕົວເລກໃນທີ່ຢູ່ຂອງໜ້ານັ້ນ.",
 	"settings.sources.siteLoginLabel": "ເຂົ້າສູ່ລະບົບດ້ວຍ",
-	"settings.sources.siteLoginPasskey": "ID ຜູ້ໃຊ້ + passkey (RSS, ແນະນຳ)",
 	"settings.sources.siteLoginCookie": "ຄຸກກີ້ຈາກໂປຣແກຣມທ່ອງເວັບ (ຄື Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "ຊື່ຜູ້ໃຊ້ ແລະ ລະຫັດຜ່ານ",
 	"settings.sources.siteNameLabel": "ຊື່ຜູ້ໃຊ້",

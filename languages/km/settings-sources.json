@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID អ្នកប្រើ",
 	"settings.sources.siteUserHint": "បើកប្រវត្តិរូបរបស់អ្នកនៅលើគេហទំព័រ។ ID អ្នកប្រើរបស់អ្នកគឺជាលេខក្នុងអាសយដ្ឋានទំព័រ។",
 	"settings.sources.siteLoginLabel": "ចូលដោយ",
-	"settings.sources.siteLoginPasskey": "ID អ្នកប្រើ + passkey (RSS, ណែនាំ)",
 	"settings.sources.siteLoginCookie": "Cookie កម្មវិធីរុករក (ដូច Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "ឈ្មោះអ្នកប្រើ និងពាក្យសម្ងាត់",
 	"settings.sources.siteNameLabel": "ឈ្មោះអ្នកប្រើ",

@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "הקבצים השתנו בזמן שתוסף עבד עליהם",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes הם מזהי הפריטים של המוריד עצמו",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes דורש בין 1 ל-1000 מזהי פריטים",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs יכול לשנות את המוריד הזה: הסירו את המשימות במקום זאת",
 	"server.downloads.only-finished-or-failed-jobs-can": "אפשר להסתיר רק משימות שהסתיימו או נכשלו; {item} עדיין רץ",
 	"server.downloads.the-downloader-does-not-list": "המוריד לא מציג את {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "לא ניתן להשהות את הטורנט הישן ב-{name}: {error}",
