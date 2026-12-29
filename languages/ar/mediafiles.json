@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "يجري وضع ملفاته في الألبومات الجديدة",
 	"mediafiles.rename.soundMoves": "ملف الصوت {from}: ← {to}",
 	"mediafiles.rename.soundStays": "ملف الصوت {from}: يبقى كما هو، {why}",
-	"mediafiles.rename.soundFollows": "ملف الصوت {from}: يتبع باسم {to}"
+	"mediafiles.rename.soundFollows": "ملف الصوت {from}: يتبع باسم {to}",
+	"mediafiles.save.failed": "تعذّر حفظ الملف",
+	"mediafiles.save.missing": "تعذّر حفظ الملف. ربما تم نقله أو حذفه، أو أن محرك الأقراص الخاص به غير متصل."
 }

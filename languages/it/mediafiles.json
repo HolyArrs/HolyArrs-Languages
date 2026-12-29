@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "I suoi file vengono collocati nei nuovi album",
 	"mediafiles.rename.soundMoves": "File audio {from}: → {to}",
 	"mediafiles.rename.soundStays": "File audio {from}: resta com'è, {why}",
-	"mediafiles.rename.soundFollows": "File audio {from}: segue come {to}"
+	"mediafiles.rename.soundFollows": "File audio {from}: segue come {to}",
+	"mediafiles.save.failed": "Impossibile salvare il file",
+	"mediafiles.save.missing": "Impossibile salvare il file. Potrebbe essere stato spostato o eliminato, oppure la sua unità non è collegata."
 }

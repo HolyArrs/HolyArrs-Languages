@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "داگرتنەکە دەستی پێ نەکرد",
 	"mediafiles.rename.soundMoves": "پەڕگەی دەنگ {from}: ← {to}",
 	"mediafiles.rename.soundStays": "پەڕگەی دەنگ {from}: دەمێنێتەوە، {why}",
-	"mediafiles.rename.soundFollows": "پەڕگەی دەنگ {from}: بە ناوی {to} دوای دەکەوێت"
+	"mediafiles.rename.soundFollows": "پەڕگەی دەنگ {from}: بە ناوی {to} دوای دەکەوێت",
+	"mediafiles.save.failed": "فایلەکە پاشەکەوت نەکرا",
+	"mediafiles.save.missing": "فایلەکە پاشەکەوت نەکرا. لەوانەیە گوازرابێتەوە یان سڕابێتەوە، یان درایڤەکەی نەبەستراوەتەوە."
 }

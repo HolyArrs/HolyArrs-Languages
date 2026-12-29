@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "ፋይሎቹ በአዲሶቹ አልበሞች ላይ እየተቀመጡ ነው",
 	"mediafiles.rename.soundMoves": "የድምጽ ፋይል {from}፦ → {to}",
 	"mediafiles.rename.soundStays": "የድምጽ ፋይል {from}፦ ባለበት ይቆያል፣ {why}",
-	"mediafiles.rename.soundFollows": "የድምጽ ፋይል {from}፦ {to} ሆኖ ይከተላል"
+	"mediafiles.rename.soundFollows": "የድምጽ ፋይል {from}፦ {to} ሆኖ ይከተላል",
+	"mediafiles.save.failed": "ፋይሉን ማስቀመጥ አልተቻለም",
+	"mediafiles.save.missing": "ፋይሉን ማስቀመጥ አልተቻለም። ተዛውሮ ወይም ተሰርዞ ሊሆን ይችላል፣ ወይም ድራይቩ አልተገናኘም።"
 }

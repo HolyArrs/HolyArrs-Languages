@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Müzik",
 	"settings.users.ownerServerChoice": "sahibine sayılır",
 	"settings.users.ownerServerYours": "{servers} tek profile sahip, seçilecek hesap yok. Oynattığı şey zaten size sayılır, bu yüzden bağlantı gerekmez.",
-	"settings.users.ownerServerOthers": "{servers} tek profile sahip ve oynattığı şey sahibine sayılır. Başka kimseyle bağlanamaz."
+	"settings.users.ownerServerOthers": "{servers} tek profile sahip ve oynattığı şey sahibine sayılır. Başka kimseyle bağlanamaz.",
+	"settings.users.email": "E-posta",
+	"settings.users.emailHint": "Yalnızca mesajlar için, örneğin izlemeye hazır. Kişi bunu Hesabım bölümünde görür ve oradan değiştirebilir.",
+	"settings.users.emailNotReady": "Henüz hiçbir şey gönderilmiyor: e-posta Uyarıları ayarlanmadı. Adresi şimdiden ekleyebilirsiniz."
 }

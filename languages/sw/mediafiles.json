@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Faili zake zinawekwa kwenye albamu mpya",
 	"mediafiles.rename.soundMoves": "Faili ya sauti {from}: → {to}",
 	"mediafiles.rename.soundStays": "Faili ya sauti {from}: inabaki, {why}",
-	"mediafiles.rename.soundFollows": "Faili ya sauti {from}: inafuata kama {to}"
+	"mediafiles.rename.soundFollows": "Faili ya sauti {from}: inafuata kama {to}",
+	"mediafiles.save.failed": "Imeshindwa kuhifadhi faili",
+	"mediafiles.save.missing": "Imeshindwa kuhifadhi faili. Huenda imehamishwa au kufutwa, au hifadhi yake haijaunganishwa."
 }

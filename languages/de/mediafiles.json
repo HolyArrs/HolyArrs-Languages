@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Die Dateien werden in die neuen Alben eingeordnet",
 	"mediafiles.rename.soundMoves": "Tondatei {from}: → {to}",
 	"mediafiles.rename.soundStays": "Tondatei {from}: bleibt, {why}",
-	"mediafiles.rename.soundFollows": "Tondatei {from}: zieht als {to} mit"
+	"mediafiles.rename.soundFollows": "Tondatei {from}: zieht als {to} mit",
+	"mediafiles.save.failed": "Datei konnte nicht gespeichert werden",
+	"mediafiles.save.missing": "Die Datei konnte nicht gespeichert werden. Vielleicht wurde sie verschoben oder gelöscht, oder ihr Laufwerk ist nicht verbunden."
 }

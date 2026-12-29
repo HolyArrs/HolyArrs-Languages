@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "הקבצים שלו משובצים כעת באלבומים החדשים",
 	"mediafiles.rename.soundMoves": "קובץ שמע {from}: ← {to}",
 	"mediafiles.rename.soundStays": "קובץ שמע {from}: נשאר במקומו, {why}",
-	"mediafiles.rename.soundFollows": "קובץ שמע {from}: עובר יחד איתו בשם {to}"
+	"mediafiles.rename.soundFollows": "קובץ שמע {from}: עובר יחד איתו בשם {to}",
+	"mediafiles.save.failed": "לא ניתן לשמור את הקובץ",
+	"mediafiles.save.missing": "לא ניתן לשמור את הקובץ. ייתכן שהוא הועבר או נמחק, או שהכונן שלו לא מחובר."
 }

@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Muzika",
 	"settings.users.ownerServerChoice": "vrijedi za vlasnika",
 	"settings.users.ownerServerYours": "{servers} ima jedan profil i nema računa za izbor. Ono što reproducira već vrijedi za tebe, pa ne treba vezu.",
-	"settings.users.ownerServerOthers": "{servers} ima jedan profil, a ono što reproducira vrijedi za vlasnika. Ne može se povezati ni s kim drugim."
+	"settings.users.ownerServerOthers": "{servers} ima jedan profil, a ono što reproducira vrijedi za vlasnika. Ne može se povezati ni s kim drugim.",
+	"settings.users.email": "E-pošta",
+	"settings.users.emailHint": "Samo za poruke, kao što je Spremno za gledanje. Osoba je vidi u Moj račun i tamo je može promijeniti.",
+	"settings.users.emailNotReady": "Još se ništa ne šalje: upozorenja e-poštom nisu podešena. Adresu možeš već sada dodati."
 }

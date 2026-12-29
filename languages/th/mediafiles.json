@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "กำลังจัดไฟล์เข้าอัลบั้มใหม่",
 	"mediafiles.rename.soundMoves": "ไฟล์เสียง {from}: → {to}",
 	"mediafiles.rename.soundStays": "ไฟล์เสียง {from}: อยู่ที่เดิม {why}",
-	"mediafiles.rename.soundFollows": "ไฟล์เสียง {from}: ย้ายตามไปเป็น {to}"
+	"mediafiles.rename.soundFollows": "ไฟล์เสียง {from}: ย้ายตามไปเป็น {to}",
+	"mediafiles.save.failed": "บันทึกไฟล์ไม่สำเร็จ",
+	"mediafiles.save.missing": "บันทึกไฟล์ไม่สำเร็จ ไฟล์อาจถูกย้ายหรือลบไปแล้ว หรือไดรฟ์ที่เก็บไฟล์ไม่ได้เชื่อมต่ออยู่"
 }

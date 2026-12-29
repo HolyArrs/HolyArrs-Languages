@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "Marka la damiyo, qofkani marnaba ma arko, xitaa Sahami, mana codsan karo.",
 	"settings.users.accessMovies": "Filimaan",
 	"settings.users.accessShows": "Taxanayaal",
-	"settings.users.accessMusic": "Muusig"
+	"settings.users.accessMusic": "Muusig",
+	"settings.users.email": "Iimayl",
+	"settings.users.emailHint": "Farriimaha oo keliya, sida diyaar u ah daawasho. Qofku wuxuu ka arkaa Koontadayda halkaasna wuu ka beddeli karaa.",
+	"settings.users.emailNotReady": "Weli waxba lama dirayo: Digniinaha iimaylka lama dejin. Hadda ayaad ku dari kartaa cinwaanka."
 }

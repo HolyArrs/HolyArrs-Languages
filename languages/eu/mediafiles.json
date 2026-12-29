@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Bere fitxategiak album berrietan kokatzen ari dira",
 	"mediafiles.rename.soundMoves": "{from} soinu-fitxategia: → {to}",
 	"mediafiles.rename.soundStays": "{from} soinu-fitxategia: bere horretan geratzen da, {why}",
-	"mediafiles.rename.soundFollows": "{from} soinu-fitxategia: atzetik doa, izen berriarekin: {to}"
+	"mediafiles.rename.soundFollows": "{from} soinu-fitxategia: atzetik doa, izen berriarekin: {to}",
+	"mediafiles.save.failed": "Ezin izan da fitxategia gorde",
+	"mediafiles.save.missing": "Ezin izan da fitxategia gorde. Baliteke lekuz aldatu edo ezabatu izana, edo haren unitatea konektatuta ez egotea."
 }

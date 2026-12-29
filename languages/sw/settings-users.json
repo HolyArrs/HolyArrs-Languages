@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Muziki",
 	"settings.users.ownerServerChoice": "inahesabiwa kwa mmiliki",
 	"settings.users.ownerServerYours": "{servers} ina wasifu mmoja na hakuna akaunti za kuchagua. Inachocheza tayari kinahesabiwa kwako, kwa hivyo hakuna kiungo kinachohitajika.",
-	"settings.users.ownerServerOthers": "{servers} ina wasifu mmoja, na inachocheza kinahesabiwa kwa mmiliki. Haiwezi kuunganishwa na mtu mwingine."
+	"settings.users.ownerServerOthers": "{servers} ina wasifu mmoja, na inachocheza kinahesabiwa kwa mmiliki. Haiwezi kuunganishwa na mtu mwingine.",
+	"settings.users.email": "Barua pepe",
+	"settings.users.emailHint": "Kwa ujumbe tu, kama vile tayari kutazama. Mtu huyo anaiona katika Akaunti yangu na anaweza kuibadilisha hapo.",
+	"settings.users.emailNotReady": "Hakuna kinachotumwa bado: Arifa za barua pepe hazijawekwa. Tayari unaweza kuongeza anwani."
 }

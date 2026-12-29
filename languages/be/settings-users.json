@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "Калі выключана, гэты чалавек ніколі гэтага не бачыць, нават у раздзеле «Агляд», і не можа папрасіць.",
 	"settings.users.accessMovies": "Фільмы",
 	"settings.users.accessShows": "Серыялы",
-	"settings.users.accessMusic": "Музыка"
+	"settings.users.accessMusic": "Музыка",
+	"settings.users.email": "Электронная пошта",
+	"settings.users.emailHint": "Толькі для паведамленняў, напрыклад «гатова да прагляду». Чалавек бачыць адрас у «Мой уліковы запіс» і можа змяніць яго там.",
+	"settings.users.emailNotReady": "Пакуль нічога не адпраўляецца: апавяшчэнні па электроннай пошце не настроены. Адрас можна дадаць ужо цяпер."
 }

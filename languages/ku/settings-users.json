@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "Heke neçalak be, ev kes wê qet nabîne, di “Keşf bike” de jî na, û nikare wê bixwaze.",
 	"settings.users.accessMovies": "Fîlm",
 	"settings.users.accessShows": "Rêzefîlm",
-	"settings.users.accessMusic": "Muzîk"
+	"settings.users.accessMusic": "Muzîk",
+	"settings.users.email": "E-name",
+	"settings.users.emailHint": "Tenê ji bo peyaman, wek amade ye ji bo temaşekirinê. Kes wê di Hesabê min de dibîne û dikare li wir biguherîne.",
+	"settings.users.emailNotReady": "Hîn tiştek nayê şandin: Hişyariyên bi e-nameyê nehatine sazkirin. Tu dikarî navnîşanê ji niha ve lê zêde bikî."
 }

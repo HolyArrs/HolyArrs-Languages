@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Musiek",
 	"settings.users.ownerServerChoice": "tel vir die eienaar",
 	"settings.users.ownerServerYours": "{servers} het een profiel en geen rekeninge om uit te kies nie. Wat dit speel tel reeds vir jou, so dit het geen skakel nodig nie.",
-	"settings.users.ownerServerOthers": "{servers} het een profiel, en wat dit speel tel vir die eienaar. Dit kan nie aan iemand anders gekoppel word nie."
+	"settings.users.ownerServerOthers": "{servers} het een profiel, en wat dit speel tel vir die eienaar. Dit kan nie aan iemand anders gekoppel word nie.",
+	"settings.users.email": "E-pos",
+	"settings.users.emailHint": "Slegs vir boodskappe, soos gereed om te kyk. Die persoon sien dit in My rekening en kan dit daar verander.",
+	"settings.users.emailNotReady": "Niks word nog gestuur nie: e-poswaarskuwings is nie opgestel nie. Jy kan reeds die adres byvoeg."
 }

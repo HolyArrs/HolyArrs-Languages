@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "Er noko slått av, ser personen det aldri, heller ikkje i «Utforsk», og kan ikkje be om det.",
 	"settings.users.accessMovies": "Filmar",
 	"settings.users.accessShows": "TV-seriar",
-	"settings.users.accessMusic": "Musikk"
+	"settings.users.accessMusic": "Musikk",
+	"settings.users.email": "E-post",
+	"settings.users.emailHint": "Berre for meldingar, til dømes klar til å sjå. Personen ser han i Kontoen min og kan endre han der.",
+	"settings.users.emailNotReady": "Ingenting blir sendt enno: Varsel på e-post er ikkje sett opp. Du kan leggje inn adressa allereie no."
 }

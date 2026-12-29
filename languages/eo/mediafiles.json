@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "Ne eblis komenci la elŝuton",
 	"mediafiles.rename.soundMoves": "Sondosiero {from}: → {to}",
 	"mediafiles.rename.soundStays": "Sondosiero {from}: restas, {why}",
-	"mediafiles.rename.soundFollows": "Sondosiero {from}: sekvas kiel {to}"
+	"mediafiles.rename.soundFollows": "Sondosiero {from}: sekvas kiel {to}",
+	"mediafiles.save.failed": "Ne eblis konservi la dosieron",
+	"mediafiles.save.missing": "Ne eblis konservi la dosieron. Eble ĝi estis movita aŭ forigita, aŭ ĝia disko ne estas konektita."
 }

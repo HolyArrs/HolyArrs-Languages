@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Cerddoriaeth",
 	"settings.users.ownerServerChoice": "yn cyfrif i'r perchennog",
 	"settings.users.ownerServerYours": "Mae gan {servers} un proffil a dim cyfrifon i'w dewis. Mae'r hyn y mae'n ei chwarae eisoes yn cyfrif i chi, felly nid oes angen dolen.",
-	"settings.users.ownerServerOthers": "Mae gan {servers} un proffil, ac mae'r hyn y mae'n ei chwarae yn cyfrif i'r perchennog. Ni ellir ei gysylltu ag unrhyw un arall."
+	"settings.users.ownerServerOthers": "Mae gan {servers} un proffil, ac mae'r hyn y mae'n ei chwarae yn cyfrif i'r perchennog. Ni ellir ei gysylltu ag unrhyw un arall.",
+	"settings.users.email": "E-bost",
+	"settings.users.emailHint": "Ar gyfer negeseuon yn unig, fel Yn barod i'w wylio. Mae'r person yn ei weld yn Fy nghyfrif ac yn gallu ei newid yno.",
+	"settings.users.emailNotReady": "Does dim yn cael ei anfon eto: nid yw Rhybuddion e-bost wedi'u gosod. Gallwch ychwanegu'r cyfeiriad yn barod."
 }

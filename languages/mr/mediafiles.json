@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "त्याच्या फाइल्स नवीन अल्बममध्ये ठेवल्या जात आहेत",
 	"mediafiles.rename.soundMoves": "ध्वनी फाइल {from}: → {to}",
 	"mediafiles.rename.soundStays": "ध्वनी फाइल {from}: आहे तिथेच राहते, {why}",
-	"mediafiles.rename.soundFollows": "ध्वनी फाइल {from}: {to} या नावाने सोबत जाते"
+	"mediafiles.rename.soundFollows": "ध्वनी फाइल {from}: {to} या नावाने सोबत जाते",
+	"mediafiles.save.failed": "फाइल जतन करता आली नाही",
+	"mediafiles.save.missing": "फाइल जतन करता आली नाही. ती हलवली किंवा हटवली गेली असावी, किंवा तिचा ड्राइव्ह जोडलेला नाही."
 }

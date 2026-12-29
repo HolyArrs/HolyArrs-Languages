@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "ឯកសាររបស់វាកំពុងត្រូវបានដាក់លើអាល់ប៊ុមថ្មី",
 	"mediafiles.rename.soundMoves": "ឯកសារសំឡេង {from}៖ → {to}",
 	"mediafiles.rename.soundStays": "ឯកសារសំឡេង {from}៖ នៅដដែល, {why}",
-	"mediafiles.rename.soundFollows": "ឯកសារសំឡេង {from}៖ ទៅតាមជា {to}"
+	"mediafiles.rename.soundFollows": "ឯកសារសំឡេង {from}៖ ទៅតាមជា {to}",
+	"mediafiles.save.failed": "មិនអាចរក្សាទុកឯកសារបានទេ",
+	"mediafiles.save.missing": "មិនអាចរក្សាទុកឯកសារបានទេ។ វាប្រហែលជាត្រូវបានផ្លាស់ទី ឬលុប ឬថាសរបស់វាមិនបានភ្ជាប់។"
 }

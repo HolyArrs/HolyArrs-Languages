@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Файловете му се разпределят по новите албуми",
 	"mediafiles.rename.soundMoves": "Звуков файл {from}: → {to}",
 	"mediafiles.rename.soundStays": "Звуков файл {from}: остава, {why}",
-	"mediafiles.rename.soundFollows": "Звуков файл {from}: следва като {to}"
+	"mediafiles.rename.soundFollows": "Звуков файл {from}: следва като {to}",
+	"mediafiles.save.failed": "Файлът не можа да се запази",
+	"mediafiles.save.missing": "Файлът не можа да се запази. Може да е преместен или изтрит, или дискът му не е свързан."
 }

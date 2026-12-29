@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "Nuair a tha seo dheth, chan fhaic an neach seo e gu bràth, fiù ’s air an duilleag “Rùraich”, is chan urrainn dha iarraidh.",
 	"settings.users.accessMovies": "Filmichean",
 	"settings.users.accessShows": "Prògraman TBh",
-	"settings.users.accessMusic": "Ceòl"
+	"settings.users.accessMusic": "Ceòl",
+	"settings.users.email": "Post-d",
+	"settings.users.emailHint": "Airson teachdaireachdan a-mhàin, leithid deiseil airson coimhead. Chì an neach e ann an “An cunntas agam” agus is urrainn dhaibh atharrachadh an sin.",
+	"settings.users.emailNotReady": "Cha tèid dad a chur fhathast: cha deach brathan puist-d a shuidheachadh. Faodaidh tu an seòladh a chur ris mu thràth."
 }

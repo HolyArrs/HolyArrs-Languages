@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Onun faylları yeni albomlara yerləşdirilir",
 	"mediafiles.rename.soundMoves": "Səs faylı {from}: → {to}",
 	"mediafiles.rename.soundStays": "Səs faylı {from}: olduğu kimi qalır, {why}",
-	"mediafiles.rename.soundFollows": "Səs faylı {from}: {to} adı ilə ardınca gedir"
+	"mediafiles.rename.soundFollows": "Səs faylı {from}: {to} adı ilə ardınca gedir",
+	"mediafiles.save.failed": "Faylı yadda saxlamaq olmadı",
+	"mediafiles.save.missing": "Faylı yadda saxlamaq olmadı. Ola bilsin, köçürülüb və ya silinib, yaxud onun diski qoşulu deyil."
 }

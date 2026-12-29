@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "音樂",
 	"settings.users.ownerServerChoice": "計入擁有者",
 	"settings.users.ownerServerYours": "{servers} 只有一個設定檔，沒有帳戶可選。它播放的內容已經計入你的帳戶，所以無需關聯。",
-	"settings.users.ownerServerOthers": "{servers} 只有一個設定檔，它播放的內容計入擁有者。無法關聯給其他人。"
+	"settings.users.ownerServerOthers": "{servers} 只有一個設定檔，它播放的內容計入擁有者。無法關聯給其他人。",
+	"settings.users.email": "電子郵件信箱",
+	"settings.users.emailHint": "僅用於接收訊息，例如「可以觀看」。對方可以在「我的帳號」中看到並修改。",
+	"settings.users.emailNotReady": "目前不會傳送任何內容：電子郵件通知尚未設定。你現在就可以新增地址。"
 }

@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "Malŝaltitan bibliotekon ĉi tiu persono neniam vidas, eĉ ne en Esplori, kaj ne povas peti ion el ĝi.",
 	"settings.users.accessMovies": "Filmoj",
 	"settings.users.accessShows": "Serioj",
-	"settings.users.accessMusic": "Muziko"
+	"settings.users.accessMusic": "Muziko",
+	"settings.users.email": "Retpoŝto",
+	"settings.users.emailHint": "Nur por mesaĝoj, ekzemple preta por spekti. La persono vidas ĝin en Mia konto kaj povas ŝanĝi ĝin tie.",
+	"settings.users.emailNotReady": "Ankoraŭ nenio estas sendata: retpoŝtaj Atentigoj ne estas agorditaj. Vi jam povas aldoni la adreson."
 }

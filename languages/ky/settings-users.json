@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "Өчүк болсо, бул адам аны эч качан, «Табылгалар» барагында да көрбөйт жана сурай албайт.",
 	"settings.users.accessMovies": "Тасмалар",
 	"settings.users.accessShows": "Сериалдар",
-	"settings.users.accessMusic": "Музыка"
+	"settings.users.accessMusic": "Музыка",
+	"settings.users.email": "Email",
+	"settings.users.emailHint": "Билдирүүлөр үчүн гана, мисалы, көрүүгө даяр. Колдонуучу аны «Менин аккаунтум» бөлүмүнөн көрүп, ошол жерден өзгөртө алат.",
+	"settings.users.emailNotReady": "Азырынча эч нерсе жөнөтүлбөйт: email аркылуу Эскертмелер жөндөлгөн эмес. Даректи азыртан кошо аласыз."
 }

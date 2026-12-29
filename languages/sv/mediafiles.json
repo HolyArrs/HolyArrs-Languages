@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Filerna placeras på de nya albumen",
 	"mediafiles.rename.soundMoves": "Ljudfil {from}: → {to}",
 	"mediafiles.rename.soundStays": "Ljudfil {from}: ligger kvar, {why}",
-	"mediafiles.rename.soundFollows": "Ljudfil {from}: följer med som {to}"
+	"mediafiles.rename.soundFollows": "Ljudfil {from}: följer med som {to}",
+	"mediafiles.save.failed": "Det gick inte att spara filen",
+	"mediafiles.save.missing": "Det gick inte att spara filen. Den kan ha flyttats eller tagits bort, eller så är dess enhet inte ansluten."
 }

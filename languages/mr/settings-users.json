@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "संगीत",
 	"settings.users.ownerServerChoice": "मालकासाठी गणले जाते",
 	"settings.users.ownerServerYours": "{servers} वर एकच प्रोफाइल आहे आणि निवडायला खाती नाहीत. ते जे प्ले करते ते आधीच तुमच्यासाठी गणले जाते, म्हणून लिंक नको.",
-	"settings.users.ownerServerOthers": "{servers} वर एकच प्रोफाइल आहे आणि ते जे प्ले करते ते मालकासाठी गणले जाते. ते इतर कोणाशीही लिंक करता येत नाही."
+	"settings.users.ownerServerOthers": "{servers} वर एकच प्रोफाइल आहे आणि ते जे प्ले करते ते मालकासाठी गणले जाते. ते इतर कोणाशीही लिंक करता येत नाही.",
+	"settings.users.email": "ईमेल",
+	"settings.users.emailHint": "फक्त संदेशांसाठी, जसे पाहण्यासाठी तयार. त्या व्यक्तीला तो माझे खाते मध्ये दिसतो आणि तिथे बदलता येतो.",
+	"settings.users.emailNotReady": "अजून काहीही पाठवले जात नाही: ईमेल सूचना सेट केलेल्या नाहीत. तुम्ही पत्ता आत्ताच जोडू शकता."
 }

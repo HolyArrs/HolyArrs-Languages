@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "Gagal ngamimitian undeuran",
 	"mediafiles.rename.soundMoves": "Berkas sora {from}: → {to}",
 	"mediafiles.rename.soundStays": "Berkas sora {from}: tetep, {why}",
-	"mediafiles.rename.soundFollows": "Berkas sora {from}: nuturkeun jadi {to}"
+	"mediafiles.rename.soundFollows": "Berkas sora {from}: nuturkeun jadi {to}",
+	"mediafiles.save.failed": "Gagal nyimpen berkas",
+	"mediafiles.save.missing": "Gagal nyimpen berkas. Meureun geus dipindahkeun atawa dihapus, atawa drive-na teu nyambung."
 }

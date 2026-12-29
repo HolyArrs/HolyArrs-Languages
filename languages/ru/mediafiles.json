@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Его файлы распределяются по новым альбомам",
 	"mediafiles.rename.soundMoves": "Звуковой файл {from}: → {to}",
 	"mediafiles.rename.soundStays": "Звуковой файл {from}: остаётся на месте, {why}",
-	"mediafiles.rename.soundFollows": "Звуковой файл {from}: переносится следом как {to}"
+	"mediafiles.rename.soundFollows": "Звуковой файл {from}: переносится следом как {to}",
+	"mediafiles.save.failed": "Не удалось сохранить файл",
+	"mediafiles.save.missing": "Не удалось сохранить файл. Возможно, его переместили или удалили, либо его диск не подключён."
 }

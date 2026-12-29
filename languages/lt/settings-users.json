@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Muzika",
 	"settings.users.ownerServerChoice": "skaičiuojama savininkui",
 	"settings.users.ownerServerYours": "{servers} turi vieną profilį ir nėra paskyrų, iš kurių rinktis. Tai, ką jis groja, jau skaičiuojama jums, todėl nuorodos nereikia.",
-	"settings.users.ownerServerOthers": "{servers} turi vieną profilį, o tai, ką jis groja, skaičiuojama savininkui. Jo negalima susieti su niekuo kitu."
+	"settings.users.ownerServerOthers": "{servers} turi vieną profilį, o tai, ką jis groja, skaičiuojama savininkui. Jo negalima susieti su niekuo kitu.",
+	"settings.users.email": "El. paštas",
+	"settings.users.emailHint": "Tik pranešimams, pavyzdžiui, kad galima žiūrėti. Žmogus jį mato skiltyje Mano paskyra ir ten gali pakeisti.",
+	"settings.users.emailNotReady": "Kol kas niekas nesiunčiama: el. pašto Pranešimai nenustatyti. Adresą galite pridėti jau dabar."
 }

@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "Idan an kashe, wannan mutum ba zai taɓa ganinsa ba, ko a shafin Gano, kuma ba zai iya buƙatarsa ba.",
 	"settings.users.accessMovies": "Fina-finai",
 	"settings.users.accessShows": "Shirye-shiryen TV",
-	"settings.users.accessMusic": "Kiɗa"
+	"settings.users.accessMusic": "Kiɗa",
+	"settings.users.email": "Imel",
+	"settings.users.emailHint": "Don saƙonni kawai, kamar a shirye don kallo. Mutumin yana ganin sa a Asusuna kuma zai iya canza shi a can.",
+	"settings.users.emailNotReady": "Ba a aika komai tukuna: ba a saita faɗakarwar imel ba. Kuna iya ƙara adireshin tun yanzu."
 }

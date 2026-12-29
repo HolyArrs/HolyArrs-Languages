@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "Konnt den Download net starten",
 	"mediafiles.rename.soundMoves": "Tounfichier {from}: → {to}",
 	"mediafiles.rename.soundStays": "Tounfichier {from}: bleift, {why}",
-	"mediafiles.rename.soundFollows": "Tounfichier {from}: geet mat als {to}"
+	"mediafiles.rename.soundFollows": "Tounfichier {from}: geet mat als {to}",
+	"mediafiles.save.failed": "Konnt de Fichier net späicheren",
+	"mediafiles.save.missing": "Konnt de Fichier net späicheren. Vläicht gouf en verréckelt oder geläscht, oder säi Laafwierk ass net verbonnen."
 }

@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Jeho súbory sa zaraďujú do nových albumov",
 	"mediafiles.rename.soundMoves": "Zvukový súbor {from}: → {to}",
 	"mediafiles.rename.soundStays": "Zvukový súbor {from}: zostáva, {why}",
-	"mediafiles.rename.soundFollows": "Zvukový súbor {from}: presunie sa spolu ako {to}"
+	"mediafiles.rename.soundFollows": "Zvukový súbor {from}: presunie sa spolu ako {to}",
+	"mediafiles.save.failed": "Súbor sa nepodarilo uložiť",
+	"mediafiles.save.missing": "Súbor sa nepodarilo uložiť. Možno bol presunutý alebo odstránený, alebo jeho disk nie je pripojený."
 }

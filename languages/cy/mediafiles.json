@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Mae ei ffeiliau'n cael eu rhoi ar yr albymau newydd",
 	"mediafiles.rename.soundMoves": "Ffeil sain {from}: → {to}",
 	"mediafiles.rename.soundStays": "Ffeil sain {from}: yn aros, {why}",
-	"mediafiles.rename.soundFollows": "Ffeil sain {from}: yn dilyn fel {to}"
+	"mediafiles.rename.soundFollows": "Ffeil sain {from}: yn dilyn fel {to}",
+	"mediafiles.save.failed": "Methu cadw'r ffeil",
+	"mediafiles.save.missing": "Methu cadw'r ffeil. Efallai ei bod wedi'i symud neu ei dileu, neu nad yw ei gyriant wedi'i gysylltu."
 }

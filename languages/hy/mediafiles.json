@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Դրա ֆայլերը տեղադրվում են նոր ալբոմներում",
 	"mediafiles.rename.soundMoves": "Ձայնային ֆայլ {from}՝ → {to}",
 	"mediafiles.rename.soundStays": "Ձայնային ֆայլ {from}՝ մնում է, {why}",
-	"mediafiles.rename.soundFollows": "Ձայնային ֆայլ {from}՝ հետևում է որպես {to}"
+	"mediafiles.rename.soundFollows": "Ձայնային ֆայլ {from}՝ հետևում է որպես {to}",
+	"mediafiles.save.failed": "Չհաջողվեց պահպանել ֆայլը",
+	"mediafiles.save.missing": "Չհաջողվեց պահպանել ֆայլը։ Հնարավոր է՝ այն տեղափոխվել կամ ջնջվել է, կամ դրա սկավառակը միացված չէ։"
 }

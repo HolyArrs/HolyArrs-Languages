@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "Mun dipareuman, jalma ieu moal bisa nempo, di Langlang ogé henteu, jeung teu bisa ménta.",
 	"settings.users.accessMovies": "Pilem",
 	"settings.users.accessShows": "Séri TV",
-	"settings.users.accessMusic": "Musik"
+	"settings.users.accessMusic": "Musik",
+	"settings.users.email": "Surélék",
+	"settings.users.emailHint": "Ngan pikeun talatah, saperti siap ditongton. Jalmana ningali ieu di Akun kuring sarta bisa ngarobahna di dinya.",
+	"settings.users.emailNotReady": "Can aya nu dikirim: Bewara surélék can disetel. Anjeun geus bisa nambahkeun alamatna."
 }

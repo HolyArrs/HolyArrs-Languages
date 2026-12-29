@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "Не ўдалося пачаць спампоўванне",
 	"mediafiles.rename.soundMoves": "Гукавы файл {from}: → {to}",
 	"mediafiles.rename.soundStays": "Гукавы файл {from}: застаецца, {why}",
-	"mediafiles.rename.soundFollows": "Гукавы файл {from}: ідзе следам як {to}"
+	"mediafiles.rename.soundFollows": "Гукавы файл {from}: ідзе следам як {to}",
+	"mediafiles.save.failed": "Не ўдалося захаваць файл",
+	"mediafiles.save.missing": "Не ўдалося захаваць файл. Магчыма, яго перамясцілі ці выдалілі, або яго дыск не падключаны."
 }

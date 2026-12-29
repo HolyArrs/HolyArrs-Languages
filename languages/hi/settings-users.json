@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "संगीत",
 	"settings.users.ownerServerChoice": "ओनर के लिए गिना जाता है",
 	"settings.users.ownerServerYours": "{servers} में एक प्रोफ़ाइल है और चुनने के लिए कोई खाता नहीं। जो वह चलाता है वह पहले से आपके लिए गिना जाता है, इसलिए लिंक की ज़रूरत नहीं।",
-	"settings.users.ownerServerOthers": "{servers} में एक प्रोफ़ाइल है, और जो वह चलाता है वह ओनर के लिए गिना जाता है। इसे किसी और से लिंक नहीं किया जा सकता।"
+	"settings.users.ownerServerOthers": "{servers} में एक प्रोफ़ाइल है, और जो वह चलाता है वह ओनर के लिए गिना जाता है। इसे किसी और से लिंक नहीं किया जा सकता।",
+	"settings.users.email": "ईमेल",
+	"settings.users.emailHint": "सिर्फ़ संदेशों के लिए, जैसे देखने के लिए तैयार। व्यक्ति इसे मेरा अकाउंट में देखता है और वहीं बदल सकता है।",
+	"settings.users.emailNotReady": "अभी कुछ नहीं भेजा जाता: ईमेल अलर्ट सेट नहीं हैं। आप पता अभी से जोड़ सकते हैं।"
 }

@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "ଡାଉନଲୋଡ ଆରମ୍ଭ ହୋଇପାରିଲା ନାହିଁ",
 	"mediafiles.rename.soundMoves": "ସାଉଣ୍ଡ ଫାଇଲ {from}: → {to}",
 	"mediafiles.rename.soundStays": "ସାଉଣ୍ଡ ଫାଇଲ {from}: ଯେଉଁଠି ଅଛି ସେଠି ରହିବ, {why}",
-	"mediafiles.rename.soundFollows": "ସାଉଣ୍ଡ ଫାଇଲ {from}: {to} ଭାବେ ସାଙ୍ଗରେ ଯିବ"
+	"mediafiles.rename.soundFollows": "ସାଉଣ୍ଡ ଫାଇଲ {from}: {to} ଭାବେ ସାଙ୍ଗରେ ଯିବ",
+	"mediafiles.save.failed": "ଫାଇଲ ସେଭ ହୋଇପାରିଲା ନାହିଁ",
+	"mediafiles.save.missing": "ଫାଇଲ ସେଭ ହୋଇପାରିଲା ନାହିଁ। ଏହାକୁ ହୁଏତ ଘୁଞ୍ଚାଯାଇଛି କିମ୍ବା ଡିଲିଟ କରାଯାଇଛି, ନଚେତ ଏହାର ଡ୍ରାଇଭ ସଂଯୁକ୍ତ ନାହିଁ।"
 }

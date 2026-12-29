@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Os ficheiros estão a ser colocados nos novos álbuns",
 	"mediafiles.rename.soundMoves": "Ficheiro de áudio {from}: → {to}",
 	"mediafiles.rename.soundStays": "Ficheiro de áudio {from}: fica onde está, {why}",
-	"mediafiles.rename.soundFollows": "Ficheiro de áudio {from}: acompanha como {to}"
+	"mediafiles.rename.soundFollows": "Ficheiro de áudio {from}: acompanha como {to}",
+	"mediafiles.save.failed": "Não foi possível guardar o ficheiro",
+	"mediafiles.save.missing": "Não foi possível guardar o ficheiro. Pode ter sido movido ou eliminado, ou a respetiva unidade não está ligada."
 }

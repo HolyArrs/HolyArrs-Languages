@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "מוזיקה",
 	"settings.users.ownerServerChoice": "נספר עבור הבעלים",
 	"settings.users.ownerServerYours": "ל-{servers} יש פרופיל אחד ואין חשבונות לבחירה. מה שהוא מנגן כבר נספר עבורכם, ולכן אין צורך בקישור.",
-	"settings.users.ownerServerOthers": "ל-{servers} יש פרופיל אחד, ומה שהוא מנגן נספר עבור הבעלים. אי אפשר לקשר אותו לאף אחד אחר."
+	"settings.users.ownerServerOthers": "ל-{servers} יש פרופיל אחד, ומה שהוא מנגן נספר עבור הבעלים. אי אפשר לקשר אותו לאף אחד אחר.",
+	"settings.users.email": "אימייל",
+	"settings.users.emailHint": "להודעות בלבד, כמו מוכן לצפייה. האדם רואה אותו בחשבון שלי ויכול לשנות אותו שם.",
+	"settings.users.emailNotReady": "עדיין לא נשלח כלום: התראות באימייל לא מוגדרות. כבר אפשר להוסיף את הכתובת."
 }

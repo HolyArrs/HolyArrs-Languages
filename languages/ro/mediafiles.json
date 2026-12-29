@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Fișierele lui sunt puse pe albumele noi",
 	"mediafiles.rename.soundMoves": "Fișier de sunet {from}: → {to}",
 	"mediafiles.rename.soundStays": "Fișier de sunet {from}: rămâne pe loc, {why}",
-	"mediafiles.rename.soundFollows": "Fișier de sunet {from}: merge împreună ca {to}"
+	"mediafiles.rename.soundFollows": "Fișier de sunet {from}: merge împreună ca {to}",
+	"mediafiles.save.failed": "Nu s-a putut salva fișierul",
+	"mediafiles.save.missing": "Nu s-a putut salva fișierul. Poate a fost mutat sau șters ori unitatea lui nu este conectată."
 }

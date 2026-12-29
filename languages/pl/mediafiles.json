@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Jego pliki są przypisywane do nowych albumów",
 	"mediafiles.rename.soundMoves": "Plik dźwiękowy {from}: → {to}",
 	"mediafiles.rename.soundStays": "Plik dźwiękowy {from}: zostaje, {why}",
-	"mediafiles.rename.soundFollows": "Plik dźwiękowy {from}: idzie razem jako {to}"
+	"mediafiles.rename.soundFollows": "Plik dźwiękowy {from}: idzie razem jako {to}",
+	"mediafiles.save.failed": "Nie udało się zapisać pliku",
+	"mediafiles.save.missing": "Nie udało się zapisać pliku. Mógł zostać przeniesiony lub usunięty albo jego dysk nie jest podłączony."
 }

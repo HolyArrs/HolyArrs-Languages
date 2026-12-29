@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "அதன் கோப்புகள் புதிய ஆல்பங்களில் வைக்கப்படுகின்றன",
 	"mediafiles.rename.soundMoves": "ஒலிக் கோப்பு {from}: → {to}",
 	"mediafiles.rename.soundStays": "ஒலிக் கோப்பு {from}: அப்படியே இருக்கும், {why}",
-	"mediafiles.rename.soundFollows": "ஒலிக் கோப்பு {from}: {to} ஆக உடன் செல்லும்"
+	"mediafiles.rename.soundFollows": "ஒலிக் கோப்பு {from}: {to} ஆக உடன் செல்லும்",
+	"mediafiles.save.failed": "கோப்பைச் சேமிக்க முடியவில்லை",
+	"mediafiles.save.missing": "கோப்பைச் சேமிக்க முடியவில்லை. அது நகர்த்தப்பட்டிருக்கலாம் அல்லது நீக்கப்பட்டிருக்கலாம், அல்லது அதன் டிரைவ் இணைக்கப்படவில்லை."
 }

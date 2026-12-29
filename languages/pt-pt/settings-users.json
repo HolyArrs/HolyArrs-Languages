@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Música",
 	"settings.users.ownerServerChoice": "conta para o proprietário",
 	"settings.users.ownerServerYours": "{servers} tem um perfil e nenhuma conta para escolher. O que reproduz já conta para si, por isso não precisa de ligação.",
-	"settings.users.ownerServerOthers": "{servers} tem um perfil, e o que reproduz conta para o proprietário. Não pode ser ligado a mais ninguém."
+	"settings.users.ownerServerOthers": "{servers} tem um perfil, e o que reproduz conta para o proprietário. Não pode ser ligado a mais ninguém.",
+	"settings.users.email": "E-mail",
+	"settings.users.emailHint": "Apenas para mensagens, como Pronto para ver. A pessoa vê o endereço em A minha conta e pode alterá-lo aí.",
+	"settings.users.emailNotReady": "Ainda não é enviado nada: os Alertas por e-mail não estão configurados. Já pode adicionar o endereço."
 }

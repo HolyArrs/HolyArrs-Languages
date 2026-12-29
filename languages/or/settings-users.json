@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "ବନ୍ଦ କଲେ ଏହି ବ୍ୟକ୍ତି ଏହାକୁ କେବେ ବି ଦେଖନ୍ତି ନାହିଁ, ଏକ୍ସପ୍ଲୋର ପୃଷ୍ଠାରେ ମଧ୍ୟ ନୁହେଁ, ଏବଂ ଏହା ପାଇଁ ଅନୁରୋଧ କରିପାରନ୍ତି ନାହିଁ।",
 	"settings.users.accessMovies": "ଫିଲ୍ମ",
 	"settings.users.accessShows": "ଟିଭି ଶୋ",
-	"settings.users.accessMusic": "ସଙ୍ଗୀତ"
+	"settings.users.accessMusic": "ସଙ୍ଗୀତ",
+	"settings.users.email": "ଇମେଲ",
+	"settings.users.emailHint": "କେବଳ ମେସେଜ ପାଇଁ, ଯେପରି ଦେଖିବା ପାଇଁ ପ୍ରସ୍ତୁତ। ବ୍ୟକ୍ତି ଜଣକ ଏହାକୁ ମୋ ଆକାଉଣ୍ଟରେ ଦେଖନ୍ତି ଏବଂ ସେଠାରେ ବଦଳାଇପାରିବେ।",
+	"settings.users.emailNotReady": "ଏପର୍ଯ୍ୟନ୍ତ କିଛି ପଠାଯାଉନାହିଁ: ଇମେଲ ଆଲର୍ଟ ସେଟ ଅପ ହୋଇନାହିଁ। ଆପଣ ଏବେଠାରୁ ଠିକଣା ଯୋଡ଼ିପାରିବେ।"
 }

@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "An kasa fara saukewa",
 	"mediafiles.rename.soundMoves": "Fayil ɗin sauti {from}: → {to}",
 	"mediafiles.rename.soundStays": "Fayil ɗin sauti {from}: yana nan inda yake, {why}",
-	"mediafiles.rename.soundFollows": "Fayil ɗin sauti {from}: zai bi a matsayin {to}"
+	"mediafiles.rename.soundFollows": "Fayil ɗin sauti {from}: zai bi a matsayin {to}",
+	"mediafiles.save.failed": "An kasa ajiye fayil ɗin",
+	"mediafiles.save.missing": "An kasa ajiye fayil ɗin. Wataƙila an matsar da shi ko an goge shi, ko kuma ba a haɗa faifansa ba."
 }

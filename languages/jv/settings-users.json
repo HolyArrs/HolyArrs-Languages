@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "Yèn dinonaktifaké, wong iki ora tau weruh, uga ora ing Jlajah, lan ora bisa njaluk.",
 	"settings.users.accessMovies": "Film",
 	"settings.users.accessShows": "Sérial TV",
-	"settings.users.accessMusic": "Musik"
+	"settings.users.accessMusic": "Musik",
+	"settings.users.email": "Email",
+	"settings.users.emailHint": "Mung kanggo pesen, upamané wis siyap ditonton. Wong kasebut bisa ndeleng ing Akunku lan bisa ngowahi ing kono.",
+	"settings.users.emailNotReady": "Durung ana sing dikirim: Pépéling lewat email durung disetel. Sampéyan wis bisa nambahaké alamaté."
 }

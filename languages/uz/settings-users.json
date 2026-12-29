@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Musiqa",
 	"settings.users.ownerServerChoice": "egasiga hisoblanadi",
 	"settings.users.ownerServerYours": "{servers}da bitta profil bor, tanlash uchun akkaunt yo‘q. U ijro etgan narsa allaqachon sizga hisoblanadi, shuning uchun ulash shart emas.",
-	"settings.users.ownerServerOthers": "{servers}da bitta profil bor, u ijro etgan narsa egasiga hisoblanadi. Uni boshqa hech kimga ulab bo‘lmaydi."
+	"settings.users.ownerServerOthers": "{servers}da bitta profil bor, u ijro etgan narsa egasiga hisoblanadi. Uni boshqa hech kimga ulab bo‘lmaydi.",
+	"settings.users.email": "Email",
+	"settings.users.emailHint": "Faqat xabarlar uchun, masalan, tomosha qilishga tayyor. Foydalanuvchi uni Mening hisobim bo'limida ko'radi va o'sha yerda o'zgartira oladi.",
+	"settings.users.emailNotReady": "Hozircha hech narsa yuborilmaydi: email orqali Ogohlantirishlar sozlanmagan. Manzilni hozirdanoq qo'shishingiz mumkin."
 }

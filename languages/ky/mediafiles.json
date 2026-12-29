@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "Жүктөп алуу башталбай калды",
 	"mediafiles.rename.soundMoves": "Үн файлы {from}: → {to}",
 	"mediafiles.rename.soundStays": "Үн файлы {from}: өз ордунда калат, {why}",
-	"mediafiles.rename.soundFollows": "Үн файлы {from}: {to} аты менен кошо жылат"
+	"mediafiles.rename.soundFollows": "Үн файлы {from}: {to} аты менен кошо жылат",
+	"mediafiles.save.failed": "Файл сакталбай калды",
+	"mediafiles.save.missing": "Файл сакталбай калды. Ал жылдырылган же өчүрүлгөн болушу мүмкүн, же анын диски туташкан эмес."
 }

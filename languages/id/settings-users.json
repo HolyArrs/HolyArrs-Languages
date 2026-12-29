@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Musik",
 	"settings.users.ownerServerChoice": "dihitung untuk pemilik",
 	"settings.users.ownerServerYours": "{servers} punya satu profil dan tidak ada akun untuk dipilih. Apa yang diputarnya sudah dihitung untuk Anda, jadi tidak perlu tautan.",
-	"settings.users.ownerServerOthers": "{servers} punya satu profil, dan apa yang diputarnya dihitung untuk pemilik. Tidak bisa ditautkan ke orang lain."
+	"settings.users.ownerServerOthers": "{servers} punya satu profil, dan apa yang diputarnya dihitung untuk pemilik. Tidak bisa ditautkan ke orang lain.",
+	"settings.users.email": "Email",
+	"settings.users.emailHint": "Hanya untuk pesan, misalnya siap ditonton. Orang tersebut melihatnya di Akunku dan bisa mengubahnya di sana.",
+	"settings.users.emailNotReady": "Belum ada yang dikirim: Peringatan lewat email belum disiapkan. Anda sudah bisa menambahkan alamatnya."
 }

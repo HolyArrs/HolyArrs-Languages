@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Файлуудыг нь шинэ цомгуудад байрлуулж байна",
 	"mediafiles.rename.soundMoves": "Дууны файл {from}: → {to}",
 	"mediafiles.rename.soundStays": "Дууны файл {from}: хэвээр үлдэнэ, {why}",
-	"mediafiles.rename.soundFollows": "Дууны файл {from}: {to} нэртэйгээр дагаж зөөгдөнө"
+	"mediafiles.rename.soundFollows": "Дууны файл {from}: {to} нэртэйгээр дагаж зөөгдөнө",
+	"mediafiles.save.failed": "Файлыг хадгалж чадсангүй",
+	"mediafiles.save.missing": "Файлыг хадгалж чадсангүй. Түүнийг зөөсөн эсвэл устгасан, эсвэл түүний диск холбогдоогүй байж магадгүй."
 }

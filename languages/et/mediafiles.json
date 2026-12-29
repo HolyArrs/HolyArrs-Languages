@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Selle faile paigutatakse uutele albumitele",
 	"mediafiles.rename.soundMoves": "Helifail {from}: → {to}",
 	"mediafiles.rename.soundStays": "Helifail {from}: jääb paigale, {why}",
-	"mediafiles.rename.soundFollows": "Helifail {from}: tuleb kaasa nimega {to}"
+	"mediafiles.rename.soundFollows": "Helifail {from}: tuleb kaasa nimega {to}",
+	"mediafiles.save.failed": "Faili ei saanud salvestada",
+	"mediafiles.save.missing": "Faili ei saanud salvestada. Võib-olla on see teisaldatud või kustutatud või pole selle ketas ühendatud."
 }

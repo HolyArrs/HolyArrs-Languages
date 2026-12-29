@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Ses fichiers sont en cours de placement dans les nouveaux albums",
 	"mediafiles.rename.soundMoves": "Fichier audio {from} : → {to}",
 	"mediafiles.rename.soundStays": "Fichier audio {from} : reste en place, {why}",
-	"mediafiles.rename.soundFollows": "Fichier audio {from} : suit sous le nom {to}"
+	"mediafiles.rename.soundFollows": "Fichier audio {from} : suit sous le nom {to}",
+	"mediafiles.save.failed": "Impossible d'enregistrer le fichier",
+	"mediafiles.save.missing": "Impossible d'enregistrer le fichier. Il a peut-être été déplacé ou supprimé, ou son disque n'est pas connecté."
 }

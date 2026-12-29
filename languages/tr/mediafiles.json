@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Dosyaları yeni albümlere yerleştiriliyor",
 	"mediafiles.rename.soundMoves": "Ses dosyası {from}: → {to}",
 	"mediafiles.rename.soundStays": "Ses dosyası {from}: yerinde kalıyor, {why}",
-	"mediafiles.rename.soundFollows": "Ses dosyası {from}: {to} olarak birlikte taşınıyor"
+	"mediafiles.rename.soundFollows": "Ses dosyası {from}: {to} olarak birlikte taşınıyor",
+	"mediafiles.save.failed": "Dosya kaydedilemedi",
+	"mediafiles.save.missing": "Dosya kaydedilemedi. Taşınmış veya silinmiş olabilir ya da bulunduğu sürücü bağlı değil."
 }

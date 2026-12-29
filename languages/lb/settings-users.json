@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "Wann et aus ass, gesäit dës Persoun et ni, och net ënner „Entdecken“, a kann et net ufroen.",
 	"settings.users.accessMovies": "Filmer",
 	"settings.users.accessShows": "Serien",
-	"settings.users.accessMusic": "Musek"
+	"settings.users.accessMusic": "Musek",
+	"settings.users.email": "E-Mail",
+	"settings.users.emailHint": "Nëmme fir Messagen, wéi prett fir ze kucken. D'Persoun gesäit se a Mäi Kont a kann se do änneren.",
+	"settings.users.emailNotReady": "Et gëtt nach näischt geschéckt: Meldungen iwwer E-Mail sinn net ageriicht. Du kanns d'Adress awer schonn derbäisetzen."
 }

@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "音乐",
 	"settings.users.ownerServerChoice": "计入所有者",
 	"settings.users.ownerServerYours": "{servers} 只有一个配置文件，没有账户可选。它播放的内容已经计入你的账户，所以无需关联。",
-	"settings.users.ownerServerOthers": "{servers} 只有一个配置文件，它播放的内容计入所有者。无法关联给其他人。"
+	"settings.users.ownerServerOthers": "{servers} 只有一个配置文件，它播放的内容计入所有者。无法关联给其他人。",
+	"settings.users.email": "邮箱",
+	"settings.users.emailHint": "仅用于接收消息，例如“可以观看”。对方可以在“我的账户”中看到并修改它。",
+	"settings.users.emailNotReady": "目前不会发送任何内容：邮件通知尚未设置。你现在就可以添加地址。"
 }

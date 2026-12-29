@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Musikk",
 	"settings.users.ownerServerChoice": "teller for eieren",
 	"settings.users.ownerServerYours": "{servers} har én profil og ingen kontoer å velge mellom. Det som spilles der, teller allerede for deg, så det trengs ingen kobling.",
-	"settings.users.ownerServerOthers": "{servers} har én profil, og det som spilles der, teller for eieren. Den kan ikke kobles til noen andre."
+	"settings.users.ownerServerOthers": "{servers} har én profil, og det som spilles der, teller for eieren. Den kan ikke kobles til noen andre.",
+	"settings.users.email": "E-post",
+	"settings.users.emailHint": "Bare for meldinger, for eksempel klar til å se. Personen ser den i Min konto og kan endre den der.",
+	"settings.users.emailNotReady": "Ingenting sendes ennå: E-postvarsler er ikke satt opp. Du kan legge inn adressen allerede nå."
 }

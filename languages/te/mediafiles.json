@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "దాని ఫైల్‌లు కొత్త ఆల్బమ్‌లలో ఉంచబడుతున్నాయి",
 	"mediafiles.rename.soundMoves": "సౌండ్ ఫైల్ {from}: → {to}",
 	"mediafiles.rename.soundStays": "సౌండ్ ఫైల్ {from}: అలాగే ఉంటుంది, {why}",
-	"mediafiles.rename.soundFollows": "సౌండ్ ఫైల్ {from}: {to}గా వెంట వెళ్తుంది"
+	"mediafiles.rename.soundFollows": "సౌండ్ ఫైల్ {from}: {to}గా వెంట వెళ్తుంది",
+	"mediafiles.save.failed": "ఫైల్‌ను సేవ్ చేయలేకపోయాం",
+	"mediafiles.save.missing": "ఫైల్‌ను సేవ్ చేయలేకపోయాం. దాన్ని తరలించి లేదా తొలగించి ఉండవచ్చు, లేదా దాని డ్రైవ్ కనెక్ట్ కాలేదు."
 }

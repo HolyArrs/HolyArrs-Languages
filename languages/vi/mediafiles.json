@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Các tệp đang được xếp vào album mới",
 	"mediafiles.rename.soundMoves": "Tệp âm thanh {from}: → {to}",
 	"mediafiles.rename.soundStays": "Tệp âm thanh {from}: giữ nguyên, {why}",
-	"mediafiles.rename.soundFollows": "Tệp âm thanh {from}: đi theo với tên {to}"
+	"mediafiles.rename.soundFollows": "Tệp âm thanh {from}: đi theo với tên {to}",
+	"mediafiles.save.failed": "Không thể lưu tệp",
+	"mediafiles.save.missing": "Không thể lưu tệp. Tệp có thể đã bị di chuyển hoặc xóa, hoặc ổ đĩa chứa tệp chưa được kết nối."
 }

@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "De bestanden worden op de nieuwe albums geplaatst",
 	"mediafiles.rename.soundMoves": "Geluidsbestand {from}: → {to}",
 	"mediafiles.rename.soundStays": "Geluidsbestand {from}: blijft staan, {why}",
-	"mediafiles.rename.soundFollows": "Geluidsbestand {from}: gaat mee als {to}"
+	"mediafiles.rename.soundFollows": "Geluidsbestand {from}: gaat mee als {to}",
+	"mediafiles.save.failed": "Kon het bestand niet opslaan",
+	"mediafiles.save.missing": "Kon het bestand niet opslaan. Het is misschien verplaatst of verwijderd, of de schijf ervan is niet verbonden."
 }

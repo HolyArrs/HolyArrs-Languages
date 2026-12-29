@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "ڊائون لوڊ شروع نه ٿي سگھيو",
 	"mediafiles.rename.soundMoves": "آواز فائيل {from}: → {to}",
 	"mediafiles.rename.soundStays": "آواز فائيل {from}: اتي ئي رهندو، {why}",
-	"mediafiles.rename.soundFollows": "آواز فائيل {from}: {to} طور گڏ ويندو"
+	"mediafiles.rename.soundFollows": "آواز فائيل {from}: {to} طور گڏ ويندو",
+	"mediafiles.save.failed": "فائل محفوظ نه ٿي سگھي",
+	"mediafiles.save.missing": "فائل محفوظ نه ٿي سگھي. ٿي سگھي ٿو ته ان کي منتقل يا ختم ڪيو ويو هجي، يا ان جي ڊرائيو ڳنڍيل نه هجي."
 }

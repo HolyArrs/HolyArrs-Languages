@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "فایلونه یې په نويو البومونو کې ځای پر ځای کېږي",
 	"mediafiles.rename.soundMoves": "غږیز فایل {from}: → {to}",
 	"mediafiles.rename.soundStays": "غږیز فایل {from}: پاتې کېږي، {why}",
-	"mediafiles.rename.soundFollows": "غږیز فایل {from}: د {to} په نوم ورسره ځي"
+	"mediafiles.rename.soundFollows": "غږیز فایل {from}: د {to} په نوم ورسره ځي",
+	"mediafiles.save.failed": "فایل خوندي نه شو",
+	"mediafiles.save.missing": "فایل خوندي نه شو. ښایي لېږدول شوی یا ړنګ شوی وي، یا یې ډرایو نښلول شوی نه وي."
 }

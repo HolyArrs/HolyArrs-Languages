@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Failnya sedang diletakkan dalam album baharu",
 	"mediafiles.rename.soundMoves": "Fail bunyi {from}: → {to}",
 	"mediafiles.rename.soundStays": "Fail bunyi {from}: kekal, {why}",
-	"mediafiles.rename.soundFollows": "Fail bunyi {from}: turut dipindahkan sebagai {to}"
+	"mediafiles.rename.soundFollows": "Fail bunyi {from}: turut dipindahkan sebagai {to}",
+	"mediafiles.save.failed": "Tidak dapat menyimpan fail",
+	"mediafiles.save.missing": "Tidak dapat menyimpan fail. Ia mungkin telah dialihkan atau dipadam, atau pemacunya tidak disambungkan."
 }

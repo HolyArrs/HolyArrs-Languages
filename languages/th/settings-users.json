@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "เพลง",
 	"settings.users.ownerServerChoice": "นับให้เจ้าของ",
 	"settings.users.ownerServerYours": "{servers} มีโปรไฟล์เดียวและไม่มีบัญชีให้เลือก สิ่งที่เล่นนับให้คุณอยู่แล้ว จึงไม่ต้องลิงก์",
-	"settings.users.ownerServerOthers": "{servers} มีโปรไฟล์เดียว และสิ่งที่เล่นจะนับให้เจ้าของ ลิงก์กับคนอื่นไม่ได้"
+	"settings.users.ownerServerOthers": "{servers} มีโปรไฟล์เดียว และสิ่งที่เล่นจะนับให้เจ้าของ ลิงก์กับคนอื่นไม่ได้",
+	"settings.users.email": "อีเมล",
+	"settings.users.emailHint": "ใช้สำหรับส่งข้อความเท่านั้น เช่น พร้อมให้ดูแล้ว ผู้ใช้คนนี้จะเห็นอีเมลในบัญชีของฉันและเปลี่ยนได้ที่นั่น",
+	"settings.users.emailNotReady": "ยังไม่มีการส่งอะไร: ยังไม่ได้ตั้งค่าการแจ้งเตือนทางอีเมล คุณเพิ่มที่อยู่ไว้ก่อนได้เลย"
 }

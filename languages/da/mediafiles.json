@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Filerne bliver placeret på de nye album",
 	"mediafiles.rename.soundMoves": "Lydfil {from}: → {to}",
 	"mediafiles.rename.soundStays": "Lydfil {from}: bliver, {why}",
-	"mediafiles.rename.soundFollows": "Lydfil {from}: følger med som {to}"
+	"mediafiles.rename.soundFollows": "Lydfil {from}: følger med som {to}",
+	"mediafiles.save.failed": "Kunne ikke gemme filen",
+	"mediafiles.save.missing": "Kunne ikke gemme filen. Den kan være flyttet eller slettet, eller dens drev er ikke tilsluttet."
 }

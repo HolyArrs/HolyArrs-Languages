@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "A fájljai az új albumokhoz kerülnek",
 	"mediafiles.rename.soundMoves": "Hangfájl {from}: → {to}",
 	"mediafiles.rename.soundStays": "Hangfájl {from}: marad, {why}",
-	"mediafiles.rename.soundFollows": "Hangfájl {from}: követi, új neve {to}"
+	"mediafiles.rename.soundFollows": "Hangfájl {from}: követi, új neve {to}",
+	"mediafiles.save.failed": "Nem sikerült menteni a fájlt",
+	"mediafiles.save.missing": "Nem sikerült menteni a fájlt. Lehet, hogy áthelyezték vagy törölték, vagy a meghajtója nincs csatlakoztatva."
 }
