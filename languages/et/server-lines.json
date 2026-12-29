@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "kleebi ainult võti ise, mitte tervet linki ega küpsist",
 	"server.sources.needs-your-browser-cookie": "{name} vajab sinu brauseri küpsist",
 	"server.sources.needs-your-user-id-and-your": "{name} vajab sinu kasutaja ID-d ja passkey'd",
-	"server.sources.couldn-t-get-the-list-of": "saitide loendit ei õnnestunud hankida; kontrolli, et HolyArrs pääseb internetti"
+	"server.sources.couldn-t-get-the-list-of": "saitide loendit ei õnnestunud hankida; kontrolli, et HolyArrs pääseb internetti",
+	"server.accounts.sign-in-to-change-a-key-line": "võtme muutmiseks logi sisse; võti ei saa võtit muuta",
+	"server.accounts.sign-in-to-make-an-api": "API võtme loomiseks logi sisse; võti ei saa seda luua",
+	"server.accounts.an-ai-key-needs-the-settings": "AI võti vajab seadete õigust, nagu AI rakenduse ühendaminegi",
+	"server.accounts.you-hold-as-many-api-keys": "sul on nii palju API võtmeid, kui ühel inimesel võib olla; tühista enne üks",
+	"server.accounts.sign-in-to-revoke-an-api": "API võtme tühistamiseks logi sisse; võti ei saa seda tühistada",
+	"server.accounts.that-label-is-kept-for-the": "see silt on jäetud kalendri lingile",
+	"server.accounts.sign-in-to-remove-an-app": "rakenduse sisselogimise eemaldamiseks logi sisse; võti ei saa seda eemaldada",
+	"server.accounts.manage-your-api-keys-on-the": "halda oma API võtmeid HolyArrsi põhiaadressil; sellel aadressil tohid vähem",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "peita saab ainult lõppenud või ebaõnnestunud töid; need töötavad veel",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; ühtegi faili ei teisaldata ega nimetata ümber",
+	"server.migrate.its-library-folder-is-not-on-2": "teegikausta {library} selles serveris pole ja siin pole teegikausta tüübile {folderkind}, kuhu seda lisada; lisa üks ja impordi uuesti"
 }

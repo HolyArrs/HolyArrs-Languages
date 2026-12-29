@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "നിങ്ങൾ ലൈബ്രറിയിൽ ചേർത്തു",
 	"downloads.hl.addedAskYou": "നിങ്ങളുടെ അഭ്യർത്ഥനയെ തുടർന്ന് ചേർത്തു",
 	"downloads.hpage.view": "ചരിത്ര കാഴ്ച",
-	"downloads.hpage.groups": "നിങ്ങൾ ഫോളോ ചെയ്യുന്ന ഗ്രൂപ്പുകളിൽ നിന്ന്"
+	"downloads.hpage.groups": "നിങ്ങൾ ഫോളോ ചെയ്യുന്ന ഗ്രൂപ്പുകളിൽ നിന്ന്",
+	"downloads.rm.hideNotImported": "ഇതുവരെ നിങ്ങളുടെ ലൈബ്രറിയിൽ ഇല്ലാത്തവ ഇവിടെ നിന്ന് ഇമ്പോർട്ട് ചെയ്യില്ല, HolyArrs അത് വീണ്ടും ഡൗൺലോഡ് ചെയ്തേക്കാം.",
+	"downloads.ot.kindIndexerFlag": "ഇൻഡെക്സർ ഫ്ലാഗ്",
+	"downloads.ot.k.indexer_flag": "ഇൻഡെക്സർ ഫ്ലാഗ്",
+	"downloads.ot.flag.freeleech": "ഫ്രീലീച്ച്",
+	"downloads.ot.flag.freeleech_75": "75% ഫ്രീലീച്ച്",
+	"downloads.ot.flag.halfleech": "പകുതി ഫ്രീലീച്ച് (50%)",
+	"downloads.ot.flag.freeleech_25": "25% ഫ്രീലീച്ച്",
+	"downloads.ot.flag.double_upload": "ഇരട്ടി അപ്‌ലോഡ്",
+	"downloads.ot.flag.internal": "ഇന്റേണൽ",
+	"downloads.ot.flag.scene": "സീൻ",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "സബ്ടൈറ്റിലുകൾ ഉണ്ട്",
+	"downloads.ot.flag.golden": "ഗോൾഡൻ (PassThePopcorn)",
+	"downloads.ot.flag.approved": "അംഗീകരിച്ചത് (PassThePopcorn)"
 }

@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Ndepụta nlele WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "ndepụta nlele wetrakr arịrịọ igodo ngwa wetrakr watchlist requests client id app key",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Ndepụta nlele WeTrakr m",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "ndepụta nlele wetrakr arịrịọ banye akaụntụ m wetrakr watchlist requests sign in my account"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "ndepụta nlele wetrakr arịrịọ banye akaụntụ m wetrakr watchlist requests sign in my account",
+	"settings.index.account.keys-me.my-api-keys.label": "Igodo API m",
+	"settings.index.account.keys-me.my-api-keys.words": "igodo api token mepụta kagbuo tọgharịa akaụntụ m api key token make revoke reset my account"
 }

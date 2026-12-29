@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Прикажи Заборављена лозинка? на страници за пријаву",
 	"settings.signIn.forgotNote": "Власник добија једнократни код из дневника сервера. Искључи ако се сви пријављују јединственом пријавом. Наредба reset-owner и даље ради.",
 	"settings.signIn.forgotShown": "Заборављена лозинка? је укључено",
-	"settings.signIn.forgotHidden": "Заборављена лозинка? је искључено"
+	"settings.signIn.forgotHidden": "Заборављена лозинка? је искључено",
+	"settings.signIn.apiKeysNoteMine": "Правите и опозивајте своје у одељку Мој налог"
 }

@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Elke aanroep begint hier",
 	"settings.api.openapiHint": "De hele API in één bestand, voor codetools",
 	"settings.api.openFile": "Bestand openen",
-	"settings.api.exampleHint": "Zet eerst HOLYARRS_KEY in je shell op je sleutel."
+	"settings.api.exampleHint": "Zet eerst HOLYARRS_KEY in je shell op je sleutel.",
+	"settings.api.keysMine": "Maak je eigen sleutels en trek ze in bij <a>Mijn account</a>."
 }

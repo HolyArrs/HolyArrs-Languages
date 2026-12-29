@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Одобри",
 	"arrapi.aiApprove.deny": "Одбиј",
 	"arrapi.aiApprove.approved": "Одобрено. Кажете ѝ на AI апликацијата да продолжи.",
-	"arrapi.aiApprove.denied": "Одбиено. AI апликацијата не може да го направи ова."
+	"arrapi.aiApprove.denied": "Одбиено. AI апликацијата не може да го направи ова.",
+	"arrapi.keys.browserSignIn": "Најавете се преку прелистувачот без API клуч за да управувате со вашите клучеви.",
+	"arrapi.keys.signInAgain": "Најавете се повторно за да управувате со API клучевите.",
+	"arrapi.keys.revokeName": "Поништи {label}",
+	"arrapi.keys.everyone": "Клучевите на сите",
+	"arrapi.keys.desc": "Дозволете други апликации да дејствуваат како вас. Клучот никогаш не прави повеќе отколку што смеете вие.",
+	"arrapi.keys.scope": "Што смее да прави",
+	"arrapi.keys.scopeReadWrite": "Гледање и менување",
+	"arrapi.keys.scopeRead": "Само гледање",
+	"arrapi.keys.scopeAll": "Сè што смеете вие",
+	"arrapi.keys.of": "Клуч на {owner}",
+	"arrapi.keys.setPassword": "<a>Поставете лозинка</a> во Моја сметка за да правите или поништувате API клучеви.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Најавата преку доверлив прокси не може да потврди дека сте вие. За да правите или поништувате API клучеви, побарајте лозинка од сопственикот во Поставки › Луѓе."
 }

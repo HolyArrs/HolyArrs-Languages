@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "Bikarhêner û gihîştin › Daxwaz",
 	"settings.requestApps.howTitle": "Yek çawa tê girêdan",
 	"settings.requestApps.how": "Di sepana daxwazan de HolyArrs wek servera Sonarr an Radarr lê zêde bike, bi navnîşana vê serverê û kilîteke API. Paşê daxwazên wê wek her daxwaza din digihîjin HolyArrs.",
-	"settings.requestApps.keyLink": "Kilîteke API di “Kilîtên API” de bistîne ›",
+	"settings.requestApps.keyLink": "Kilîteke Sonarr an Radarr li Mîheng › API bistîne",
 	"settings.downloadApps.intro": "Sepanên daxistinê û îndekser carekê tên sazkirin, di Daxistin de.",
 	"settings.downloadApps.downloaders": "Sepanên daxistinê",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd û sepanên daxistinê yên din",

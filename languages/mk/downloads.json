@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Додадено во Библиотеката од вас",
 	"downloads.hl.addedAskYou": "Додадено по ваше барање",
 	"downloads.hpage.view": "Приказ на историјата",
-	"downloads.hpage.groups": "Од групи што ги следите"
+	"downloads.hpage.groups": "Од групи што ги следите",
+	"downloads.rm.hideNotImported": "Она што сè уште не е во Библиотеката нема да се увезе оттука и HolyArrs може повторно да го преземе.",
+	"downloads.ot.kindIndexerFlag": "ознака од индексер",
+	"downloads.ot.k.indexer_flag": "Ознака од индексер",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Половина freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "Двоен upload",
+	"downloads.ot.flag.internal": "Интерно",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Има титлови",
+	"downloads.ot.flag.golden": "Златно (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Одобрено (PassThePopcorn)"
 }

@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "Mpampiasa sy fidirana › Fangatahana",
 	"settings.requestApps.howTitle": "Fomba fampifandraisana",
 	"settings.requestApps.how": "Ao amin'ny rindranasa fangatahana, ampio ho lohamilina Sonarr na Radarr ny HolyArrs, miaraka amin'ny adiresin'ity lohamilina ity sy fanalahidy API. Tonga ao amin'ny HolyArrs toy ny rehetra ny fangatahana avy aminy.",
-	"settings.requestApps.keyLink": "Makà fanalahidy API ao amin'ny Fanalahidy API ›",
+	"settings.requestApps.keyLink": "Maka fanalahidy Sonarr na Radarr ao amin'ny Fikirana › API",
 	"settings.downloadApps.intro": "Indray mandeha ihany, ao amin'ny Fisintonana, no amboarina ny rindranasa fisintonana sy ny mpanondro.",
 	"settings.downloadApps.downloaders": "Mpisintona",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd ary rindranasa fisintonana hafa",

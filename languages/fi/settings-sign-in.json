@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Näytä Unohtuiko salasana? kirjautumissivulla",
 	"settings.signIn.forgotNote": "Omistaja saa kertakäyttökoodin palvelimen lokista. Poista se käytöstä, jos kaikki kirjautuvat kertakirjautumisella. Komento reset-owner toimii silti.",
 	"settings.signIn.forgotShown": "Unohtuiko salasana? on päällä",
-	"settings.signIn.forgotHidden": "Unohtuiko salasana? on pois"
+	"settings.signIn.forgotHidden": "Unohtuiko salasana? on pois",
+	"settings.signIn.apiKeysNoteMine": "Luo ja peru omat avaimesi kohdassa Oma tili"
 }

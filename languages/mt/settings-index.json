@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Watchlists ta' WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr watchlist talbiet id tal-klijent ċavetta tal-app requests client id app key",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Il-watchlist ta' WeTrakr tiegħi",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr watchlist talbiet idħol il-kont tiegħi requests sign in my account"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr watchlist talbiet idħol il-kont tiegħi requests sign in my account",
+	"settings.index.account.keys-me.my-api-keys.label": "Iċ-ċwievet API tiegħi",
+	"settings.index.account.keys-me.my-api-keys.words": "api ċavetta key token oħloq irrevoka reset il-kont tiegħi my account"
 }

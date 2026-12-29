@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "لەلایەن تۆ بۆ کتێبخانە زیاد کرا",
 	"downloads.hl.addedAskYou": "دوای داواکارییەکی تۆ زیاد کرا",
 	"downloads.hpage.view": "شێوازی پیشاندانی مێژوو",
-	"downloads.hpage.groups": "لەو گرووپانەی شوێنیان دەکەویت"
+	"downloads.hpage.groups": "لەو گرووپانەی شوێنیان دەکەویت",
+	"downloads.rm.hideNotImported": "ئەوەی هێشتا لە کتێبخانەکەتدا نییە لێرەوە هاوردە ناکرێت، و لەوانەیە HolyArrs دووبارە دایبگرێتەوە.",
+	"downloads.ot.kindIndexerFlag": "نیشانەی ئیندێکسەر",
+	"downloads.ot.k.indexer_flag": "نیشانەی ئیندێکسەر",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "نیوە freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "بارکردنی دووهێندە",
+	"downloads.ot.flag.internal": "ناوخۆیی",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "ژێرنووسی هەیە",
+	"downloads.ot.flag.golden": "زێڕین (PassThePopcorn)",
+	"downloads.ot.flag.approved": "پەسەندکراو (PassThePopcorn)"
 }

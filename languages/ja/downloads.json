@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "あなたがライブラリに追加しました",
 	"downloads.hl.addedAskYou": "あなたのリクエストで追加されました",
 	"downloads.hpage.view": "履歴の表示",
-	"downloads.hpage.groups": "フォロー中のグループから"
+	"downloads.hpage.groups": "フォロー中のグループから",
+	"downloads.rm.hideNotImported": "まだライブラリにないものはここから取り込まれなくなり、HolyArrs がもう一度ダウンロードする場合があります。",
+	"downloads.ot.kindIndexerFlag": "インデクサーフラグ",
+	"downloads.ot.k.indexer_flag": "インデクサーフラグ",
+	"downloads.ot.flag.freeleech": "フリーリーチ",
+	"downloads.ot.flag.freeleech_75": "75% フリーリーチ",
+	"downloads.ot.flag.halfleech": "ハーフフリーリーチ (50%)",
+	"downloads.ot.flag.freeleech_25": "25% フリーリーチ",
+	"downloads.ot.flag.double_upload": "アップロード 2 倍",
+	"downloads.ot.flag.internal": "内部リリース",
+	"downloads.ot.flag.scene": "シーン",
+	"downloads.ot.flag.nuked": "Nuke 済み",
+	"downloads.ot.flag.subtitles": "字幕あり",
+	"downloads.ot.flag.golden": "ゴールデン (PassThePopcorn)",
+	"downloads.ot.flag.approved": "承認済み (PassThePopcorn)"
 }

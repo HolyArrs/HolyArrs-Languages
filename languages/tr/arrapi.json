@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Onayla",
 	"arrapi.aiApprove.deny": "Reddet",
 	"arrapi.aiApprove.approved": "Onaylandı. Yapay zekâ uygulamasına devam etmesini söyle.",
-	"arrapi.aiApprove.denied": "Reddedildi. Yapay zekâ uygulaması bunu yapamaz."
+	"arrapi.aiApprove.denied": "Reddedildi. Yapay zekâ uygulaması bunu yapamaz.",
+	"arrapi.keys.browserSignIn": "Anahtarlarını yönetmek için API anahtarı olmadan tarayıcıdan giriş yap.",
+	"arrapi.keys.signInAgain": "API anahtarlarını yönetmek için yeniden giriş yap.",
+	"arrapi.keys.revokeName": "{label} iptal et",
+	"arrapi.keys.everyone": "Herkesin anahtarları",
+	"arrapi.keys.desc": "Diğer uygulamalar senin adına işlem yapsın. Bir anahtar asla senin yetkinden fazlasını yapamaz.",
+	"arrapi.keys.scope": "Neler yapabilir",
+	"arrapi.keys.scopeReadWrite": "Görüntüle ve değiştir",
+	"arrapi.keys.scopeRead": "Yalnızca görüntüle",
+	"arrapi.keys.scopeAll": "Yapabildiğin her şey",
+	"arrapi.keys.of": "{owner} anahtarı",
+	"arrapi.keys.setPassword": "API anahtarı oluşturmak veya iptal etmek için Hesabım'da <a>bir parola belirle</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Güvenilen proxy ile giriş, sen olduğunu doğrulayamaz. API anahtarı oluşturmak veya iptal etmek için Ayarlar › Kişiler'de sahibinden bir parola iste."
 }

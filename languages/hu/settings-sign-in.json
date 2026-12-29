@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Elfelejtett jelszó? megjelenítése a belépési oldalon",
 	"settings.signIn.forgotNote": "A tulajdonos egyszer használatos kódot kap a szerver naplójából. Kapcsold ki, ha mindenki egyszeri bejelentkezéssel lép be. A reset-owner parancs továbbra is működik.",
 	"settings.signIn.forgotShown": "Elfelejtett jelszó? bekapcsolva",
-	"settings.signIn.forgotHidden": "Elfelejtett jelszó? kikapcsolva"
+	"settings.signIn.forgotHidden": "Elfelejtett jelszó? kikapcsolva",
+	"settings.signIn.apiKeysNoteMine": "Sajátot a Saját fiókban hozhat létre és vonhat vissza"
 }

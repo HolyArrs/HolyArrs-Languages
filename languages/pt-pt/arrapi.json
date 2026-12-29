@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Aprovar",
 	"arrapi.aiApprove.deny": "Recusar",
 	"arrapi.aiApprove.approved": "Aprovado. Diga à app de IA para continuar.",
-	"arrapi.aiApprove.denied": "Recusado. A app de IA não pode fazer isto."
+	"arrapi.aiApprove.denied": "Recusado. A app de IA não pode fazer isto.",
+	"arrapi.keys.browserSignIn": "Inicie sessão pelo navegador sem chave de API para gerir as suas chaves.",
+	"arrapi.keys.signInAgain": "Inicie sessão novamente para gerir chaves de API.",
+	"arrapi.keys.revokeName": "Revogar {label}",
+	"arrapi.keys.everyone": "Chaves de todos",
+	"arrapi.keys.desc": "Permita que outras aplicações atuem como você. Uma chave nunca faz mais do que pode fazer.",
+	"arrapi.keys.scope": "O que pode fazer",
+	"arrapi.keys.scopeReadWrite": "Ver e alterar",
+	"arrapi.keys.scopeRead": "Só ver",
+	"arrapi.keys.scopeAll": "Tudo o que pode fazer",
+	"arrapi.keys.of": "Chave de {owner}",
+	"arrapi.keys.setPassword": "<a>Defina uma palavra-passe</a> em A minha conta para criar ou revogar chaves de API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Um início de sessão por proxy fidedigno não confirma que é você. Para criar ou revogar chaves de API, peça uma palavra-passe ao proprietário em Definições › Pessoas."
 }

@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Tòisichidh gach gairm an seo",
 	"settings.api.openapiHint": "An API slàn ann an aon fhaidhle, airson innealan còdaidh",
 	"settings.api.openFile": "Fosgail am faidhle",
-	"settings.api.exampleHint": "Suidhich HOLYARRS_KEY leis an iuchair agad san shell an toiseach."
+	"settings.api.exampleHint": "Suidhich HOLYARRS_KEY leis an iuchair agad san shell an toiseach.",
+	"settings.api.keysMine": "Cruthaich is cùl-ghairm na h-iuchraichean agad fhèin ann an <a>An cunntas agam</a>."
 }

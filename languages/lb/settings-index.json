@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr-Watchlists",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr watchlist ufroen client id app schlëssel",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Meng WeTrakr-Watchlist",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr watchlist ufroen aloggen mäi kont"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr watchlist ufroen aloggen mäi kont",
+	"settings.index.account.keys-me.my-api-keys.label": "Meng API-Schlësselen",
+	"settings.index.account.keys-me.my-api-keys.words": "api key token schlëssel uleeën zeréckzéien zerécksetzen mäi kont"
 }

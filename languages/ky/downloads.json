@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Медиатекага сиз коштуңуз",
 	"downloads.hl.addedAskYou": "Сиздин сурамыңыздан кийин кошулду",
 	"downloads.hpage.view": "Таржымалдын көрүнүшү",
-	"downloads.hpage.groups": "Сиз жазылган топтордон"
+	"downloads.hpage.groups": "Сиз жазылган топтордон",
+	"downloads.rm.hideNotImported": "Медиатекаңызда али жок нерсе бул жерден импорттолбойт жана HolyArrs аны кайра жүктөшү мүмкүн.",
+	"downloads.ot.kindIndexerFlag": "индексатор белгиси",
+	"downloads.ot.k.indexer_flag": "Индексатор белгиси",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Жарым freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "Кош жүктөп берүү",
+	"downloads.ot.flag.internal": "Ички релиз",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Субтитри бар",
+	"downloads.ot.flag.golden": "Алтын (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Жактырылган (PassThePopcorn)"
 }

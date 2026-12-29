@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr izləmə siyahıları",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr izləmə siyahısı sorğular client id tətbiq açarı",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Mənim WeTrakr izləmə siyahım",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr izləmə siyahısı sorğular daxil ol mənim hesabım"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr izləmə siyahısı sorğular daxil ol mənim hesabım",
+	"settings.index.account.keys-me.my-api-keys.label": "API açarlarım",
+	"settings.index.account.keys-me.my-api-keys.words": "api açar token yarat ləğv et sıfırla hesabım"
 }

@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Samþykkja",
 	"arrapi.aiApprove.deny": "Hafna",
 	"arrapi.aiApprove.approved": "Samþykkt. Segðu gervigreindarforritinu að halda áfram.",
-	"arrapi.aiApprove.denied": "Hafnað. Gervigreindarforritið getur ekki gert þetta."
+	"arrapi.aiApprove.denied": "Hafnað. Gervigreindarforritið getur ekki gert þetta.",
+	"arrapi.keys.browserSignIn": "Skráðu þig inn í vafranum án API-lykils til að sjá um lyklana þína.",
+	"arrapi.keys.signInAgain": "Skráðu þig aftur inn til að sjá um API-lykla.",
+	"arrapi.keys.revokeName": "Afturkalla {label}",
+	"arrapi.keys.everyone": "Lyklar allra",
+	"arrapi.keys.desc": "Leyfðu öðrum forritum að vinna í þínu nafni. Lykill gerir aldrei meira en þú mátt.",
+	"arrapi.keys.scope": "Hvað hann má gera",
+	"arrapi.keys.scopeReadWrite": "Skoða og breyta",
+	"arrapi.keys.scopeRead": "Aðeins skoða",
+	"arrapi.keys.scopeAll": "Allt sem þú mátt gera",
+	"arrapi.keys.of": "Lykill sem {owner} á",
+	"arrapi.keys.setPassword": "<a>Settu lykilorð</a> í Mínum aðgangi til að búa til eða afturkalla API-lykla.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Innskráning um treystan proxy getur ekki staðfest að þetta sért þú. Til að búa til eða afturkalla API-lykla skaltu biðja eigandann um lykilorð í Stillingar › Fólk."
 }

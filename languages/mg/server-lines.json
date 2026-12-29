@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "ny fanalahidy irery ihany no apetaho, fa tsy rohy na cookie manontolo",
 	"server.sources.needs-your-browser-cookie": "mila ny cookie an'ny mpitety tranonkalanao ny {name}",
 	"server.sources.needs-your-user-id-and-your": "mila ny user id sy ny passkey-nao ny {name}",
-	"server.sources.couldn-t-get-the-list-of": "tsy azo ny lisitry ny tranonkala; hamarino raha mahazo internet ny HolyArrs"
+	"server.sources.couldn-t-get-the-list-of": "tsy azo ny lisitry ny tranonkala; hamarino raha mahazo internet ny HolyArrs",
+	"server.accounts.sign-in-to-change-a-key-line": "midira raha hanova fanalahidy; tsy afaka manova fanalahidy ny fanalahidy",
+	"server.accounts.sign-in-to-make-an-api": "midira raha hamorona fanalahidy API; tsy afaka mamorona fanalahidy ny fanalahidy",
+	"server.accounts.an-ai-key-needs-the-settings": "mila alalana amin'ny fikirana ny fanalahidy AI, toy ny fampifandraisana rindranasa AI",
+	"server.accounts.you-hold-as-many-api-keys": "efa feno ny isan'ny fanalahidy API azon'ny olona iray tazonina; foano aloha ny iray",
+	"server.accounts.sign-in-to-revoke-an-api": "midira raha hanafoana fanalahidy API; tsy afaka manafoana fanalahidy ny fanalahidy",
+	"server.accounts.that-label-is-kept-for-the": "natokana ho an'ny rohin'ny kalandrie io anarana io",
+	"server.accounts.sign-in-to-remove-an-app": "midira raha hanala ny fidiran'ny rindranasa; tsy afaka manala izany ny fanalahidy",
+	"server.accounts.manage-your-api-keys-on-the": "tantano ao amin'ny adiresy fototry ny HolyArrs ny fanalahidy API-nao; mety ho vitsy kokoa ny azonao atao amin'ity adiresy ity",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "ny asa vita na tsy nahomby ihany no azo afenina; mbola mandeha ireto",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; tsy misy rakitra afindra na ovana anarana",
+	"server.migrate.its-library-folder-is-not-on-2": "tsy ao amin'ity server ity ny lahatahirin'ny Tahiry {library}, ary tsy misy lahatahirin'ny Tahiry {folderkind} eto hanampiana azy; ampio iray dia ampidiro indray"
 }

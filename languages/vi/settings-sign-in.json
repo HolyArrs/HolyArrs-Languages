@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Hiện Quên mật khẩu? trên trang đăng nhập",
 	"settings.signIn.forgotNote": "Chủ sở hữu nhận mã dùng một lần từ nhật ký máy chủ. Tắt nếu mọi người đăng nhập bằng đăng nhập một lần. Lệnh reset-owner vẫn hoạt động.",
 	"settings.signIn.forgotShown": "Quên mật khẩu? đang bật",
-	"settings.signIn.forgotHidden": "Quên mật khẩu? đang tắt"
+	"settings.signIn.forgotHidden": "Quên mật khẩu? đang tắt",
+	"settings.signIn.apiKeysNoteMine": "Tạo và thu hồi khóa của bạn trong Tài khoản của tôi"
 }

@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "پەسەندکردن",
 	"arrapi.aiApprove.deny": "ڕێگەنەدان",
 	"arrapi.aiApprove.approved": "پەسەند کرا. بە ئەپی زیرەکی دەستکردەکە بڵێ بەردەوام بێت.",
-	"arrapi.aiApprove.denied": "ڕێگەی پێ نەدرا. ئەپی زیرەکی دەستکردەکە ناتوانێت ئەمە بکات."
+	"arrapi.aiApprove.denied": "ڕێگەی پێ نەدرا. ئەپی زیرەکی دەستکردەکە ناتوانێت ئەمە بکات.",
+	"arrapi.keys.browserSignIn": "بۆ بەڕێوەبردنی کلیلەکانت، بەبێ کلیلی API لە ڕێگەی وێبگەڕەوە بچۆ ژوورەوە.",
+	"arrapi.keys.signInAgain": "بۆ بەڕێوەبردنی کلیلەکانی API دووبارە بچۆ ژوورەوە.",
+	"arrapi.keys.revokeName": "پووچەڵکردنەوەی {label}",
+	"arrapi.keys.everyone": "کلیلەکانی هەموان",
+	"arrapi.keys.desc": "ڕێگە بدە ئەپەکانی تر بە ناوی تۆوە کار بکەن. کلیل هەرگیز لەوە زیاتر ناکات کە تۆ ڕێگەت پێدراوە.",
+	"arrapi.keys.scope": "چی دەتوانێت بکات",
+	"arrapi.keys.scopeReadWrite": "بینین و گۆڕین",
+	"arrapi.keys.scopeRead": "تەنیا بینین",
+	"arrapi.keys.scopeAll": "هەموو ئەوەی تۆ دەتوانیت",
+	"arrapi.keys.of": "کلیلی {owner}",
+	"arrapi.keys.setPassword": "بۆ دروستکردن یان پووچەڵکردنەوەی کلیلەکانی API، لە «هەژمارەکەم» <a>وشەی تێپەڕ دابنێ</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "چوونەژوورەوە بە پرۆکسییەکی متمانەپێکراو ناتوانێت پشتڕاستی بکاتەوە کە ئەوە تۆیت. بۆ دروستکردن یان پووچەڵکردنەوەی کلیلەکانی API، لە ڕێکخستنەکان › کەسەکان داوای وشەی تێپەڕ لە خاوەنەکە بکە."
 }

@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Godkjenn",
 	"arrapi.aiApprove.deny": "Avslå",
 	"arrapi.aiApprove.approved": "Godkjent. Be KI-appen fortsette.",
-	"arrapi.aiApprove.denied": "Avslått. KI-appen kan ikke gjøre dette."
+	"arrapi.aiApprove.denied": "Avslått. KI-appen kan ikke gjøre dette.",
+	"arrapi.keys.browserSignIn": "Logg inn via nettleseren uten API-nøkkel for å styre nøklene dine.",
+	"arrapi.keys.signInAgain": "Logg inn igjen for å styre API-nøkler.",
+	"arrapi.keys.revokeName": "Tilbakekall {label}",
+	"arrapi.keys.everyone": "Alles nøkler",
+	"arrapi.keys.desc": "La andre apper handle på dine vegne. En nøkkel gjør aldri mer enn du selv får.",
+	"arrapi.keys.scope": "Hva den får gjøre",
+	"arrapi.keys.scopeReadWrite": "Se og endre",
+	"arrapi.keys.scopeRead": "Bare se",
+	"arrapi.keys.scopeAll": "Alt du selv får gjøre",
+	"arrapi.keys.of": "Nøkkelen til {owner}",
+	"arrapi.keys.setPassword": "<a>Angi et passord</a> i Min konto for å lage eller tilbakekalle API-nøkler.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Innlogging via klarert proxy kan ikke bekrefte at det er deg. For å lage eller tilbakekalle API-nøkler, be eieren om et passord i Innstillinger › Personer."
 }

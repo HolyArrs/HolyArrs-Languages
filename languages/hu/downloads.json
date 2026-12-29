@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Te adtad hozzá a Médiatárhoz",
 	"downloads.hl.addedAskYou": "A kérésed után került be",
 	"downloads.hpage.view": "Előzmények nézete",
-	"downloads.hpage.groups": "A követett csoportoktól"
+	"downloads.hpage.groups": "A követett csoportoktól",
+	"downloads.rm.hideNotImported": "Ami még nincs a Médiatárban, az innen nem lesz importálva, és a HolyArrs újra letöltheti.",
+	"downloads.ot.kindIndexerFlag": "indexelőjelző",
+	"downloads.ot.k.indexer_flag": "Indexelőjelző",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Fél freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "Dupla feltöltés",
+	"downloads.ot.flag.internal": "Belső",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Van felirata",
+	"downloads.ot.flag.golden": "Arany (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Jóváhagyott (PassThePopcorn)"
 }

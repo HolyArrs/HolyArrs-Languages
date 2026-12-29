@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "បញ្ជីចង់មើល WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr បញ្ជីចង់មើល សំណើ client id កូនសោកម្មវិធី",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "បញ្ជីចង់មើល WeTrakr របស់ខ្ញុំ",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr បញ្ជីចង់មើល សំណើ ចូល គណនីរបស់ខ្ញុំ"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr បញ្ជីចង់មើល សំណើ ចូល គណនីរបស់ខ្ញុំ",
+	"settings.index.account.keys-me.my-api-keys.label": "API keys របស់ខ្ញុំ",
+	"settings.index.account.keys-me.my-api-keys.words": "api key token សោ បង្កើត ដកហូត កំណត់ឡើងវិញ គណនីរបស់ខ្ញុំ"
 }

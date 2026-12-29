@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Cada chamada começa aqui",
 	"settings.api.openapiHint": "Toda a API num só ficheiro, para ferramentas de código",
 	"settings.api.openFile": "Abrir ficheiro",
-	"settings.api.exampleHint": "Antes, defina HOLYARRS_KEY com a sua chave no seu shell."
+	"settings.api.exampleHint": "Antes, defina HOLYARRS_KEY com a sua chave no seu shell.",
+	"settings.api.keysMine": "Crie e revogue as suas chaves em <a>A minha conta</a>."
 }

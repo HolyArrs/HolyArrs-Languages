@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "ສະແດງ “ລືມລະຫັດຜ່ານບໍ?” ໃນໜ້າເຂົ້າສູ່ລະບົບ",
 	"settings.signIn.forgotNote": "ເຈົ້າຂອງຈະໄດ້ລະຫັດໃຊ້ຄັ້ງດຽວຈາກບັນທຶກລະບົບຂອງເຊີບເວີ. ປິດການນຳໃຊ້ ຖ້າຜູ້ໃຊ້ໃຊ້ “ເຂົ້າສູ່ລະບົບຄັ້ງດຽວ”. ຄຳສັ່ງ reset-owner ຍັງໃຊ້ໄດ້.",
 	"settings.signIn.forgotShown": "“ລືມລະຫັດຜ່ານບໍ?” ເປີດຢູ່",
-	"settings.signIn.forgotHidden": "“ລືມລະຫັດຜ່ານບໍ?” ປິດຢູ່"
+	"settings.signIn.forgotHidden": "“ລືມລະຫັດຜ່ານບໍ?” ປິດຢູ່",
+	"settings.signIn.apiKeysNoteMine": "ສ້າງ ແລະ ຖອນຄືນຂອງທ່ານເອງໃນບັນຊີຂອງຂ້ອຍ"
 }

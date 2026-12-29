@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Mostrar Esqueciches o contrasinal? na páxina de inicio de sesión",
 	"settings.signIn.forgotNote": "O propietario recibe un código dun só uso no rexistro do servidor. Desactívao se a xente inicia sesión con inicio de sesión único. A orde reset-owner segue funcionando.",
 	"settings.signIn.forgotShown": "Esqueciches o contrasinal? está activado",
-	"settings.signIn.forgotHidden": "Esqueciches o contrasinal? está desactivado"
+	"settings.signIn.forgotHidden": "Esqueciches o contrasinal? está desactivado",
+	"settings.signIn.apiKeysNoteMine": "Crea e revoga as túas en A miña conta"
 }

@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "விசையை மட்டுமே ஒட்டவும், முழு இணைப்போ குக்கீயோ அல்ல",
 	"server.sources.needs-your-browser-cookie": "{name} க்கு உங்கள் உலாவி குக்கீ தேவை",
 	"server.sources.needs-your-user-id-and-your": "{name} க்கு உங்கள் பயனர் ID யும் உங்கள் passkey யும் தேவை",
-	"server.sources.couldn-t-get-the-list-of": "தளங்களின் பட்டியலைப் பெற முடியவில்லை; HolyArrs ஆல் இணையத்தை அடைய முடிகிறதா எனச் சரிபார்க்கவும்"
+	"server.sources.couldn-t-get-the-list-of": "தளங்களின் பட்டியலைப் பெற முடியவில்லை; HolyArrs ஆல் இணையத்தை அடைய முடிகிறதா எனச் சரிபார்க்கவும்",
+	"server.accounts.sign-in-to-change-a-key-line": "விசையை மாற்ற உள்நுழையுங்கள்; ஒரு விசையால் விசையை மாற்ற முடியாது",
+	"server.accounts.sign-in-to-make-an-api": "API விசையை உருவாக்க உள்நுழையுங்கள்; ஒரு விசையால் விசையை உருவாக்க முடியாது",
+	"server.accounts.an-ai-key-needs-the-settings": "AI ஆப்பை இணைப்பது போலவே, AI விசைக்கும் அமைப்புகள் அனுமதி தேவை",
+	"server.accounts.you-hold-as-many-api-keys": "ஒருவர் வைத்திருக்கக்கூடிய அதிகபட்ச API விசைகள் உங்களிடம் உள்ளன; முதலில் ஒன்றை ரத்துசெய்யுங்கள்",
+	"server.accounts.sign-in-to-revoke-an-api": "API விசையை ரத்துசெய்ய உள்நுழையுங்கள்; ஒரு விசையால் விசையை ரத்துசெய்ய முடியாது",
+	"server.accounts.that-label-is-kept-for-the": "அந்தப் பெயர் நாள்காட்டி இணைப்புக்காக ஒதுக்கப்பட்டுள்ளது",
+	"server.accounts.sign-in-to-remove-an-app": "ஆப் உள்நுழைவை அகற்ற உள்நுழையுங்கள்; ஒரு விசையால் அதை அகற்ற முடியாது",
+	"server.accounts.manage-your-api-keys-on-the": "உங்கள் API விசைகளை HolyArrs இன் முதன்மை முகவரியில் நிர்வகியுங்கள்; இந்த முகவரியில் உங்களுக்கு அனுமதி குறைவாக இருக்கலாம்",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "முடிந்த அல்லது தோல்வியடைந்த பணிகளை மட்டுமே மறைக்க முடியும்; இவை இன்னும் இயங்குகின்றன",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; எந்தக் கோப்பும் நகர்த்தப்படாது, பெயர் மாற்றப்படாது",
+	"server.migrate.its-library-folder-is-not-on-2": "அதன் நூலகக் கோப்புறை {library} இந்தச் சேவையகத்தில் இல்லை; அதைச் சேர்க்க இங்கு {folderkind} நூலகக் கோப்புறையும் இல்லை; ஒன்றைச் சேர்த்து மீண்டும் இறக்குமதி செய்யுங்கள்"
 }

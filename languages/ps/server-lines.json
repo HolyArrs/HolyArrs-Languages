@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "یوازې خپله کیلي ولګوئ، نه بشپړ لینک یا کوکي",
 	"server.sources.needs-your-browser-cookie": "{name} ستاسو د براوزر کوکي ته اړتیا لري",
 	"server.sources.needs-your-user-id-and-your": "{name} ستاسو د کاروونکي ID او passkey ته اړتیا لري",
-	"server.sources.couldn-t-get-the-list-of": "د سایټونو لېست ترلاسه نه شو؛ وګورئ چې HolyArrs انټرنیټ ته رسېدای شي"
+	"server.sources.couldn-t-get-the-list-of": "د سایټونو لېست ترلاسه نه شو؛ وګورئ چې HolyArrs انټرنیټ ته رسېدای شي",
+	"server.accounts.sign-in-to-change-a-key-line": "د کیلي بدلولو لپاره ننوځئ؛ کیلي بله کیلي نه شي بدلولی",
+	"server.accounts.sign-in-to-make-an-api": "د API کیلي جوړولو لپاره ننوځئ؛ کیلي یې نه شي جوړولی",
+	"server.accounts.an-ai-key-needs-the-settings": "د AI کیلي د تنظیماتو اجازې ته اړتیا لري، لکه د AI اپ د نښلولو په څېر",
+	"server.accounts.you-hold-as-many-api-keys": "تاسو دومره API کیلي لرئ څومره چې یو کس یې لرلی شي؛ لومړی یوه لغوه کړئ",
+	"server.accounts.sign-in-to-revoke-an-api": "د API کیلي لغوه کولو لپاره ننوځئ؛ کیلي یې نه شي لغوه کولی",
+	"server.accounts.that-label-is-kept-for-the": "دا نوم د جنتري د لینک لپاره ساتل شوی دی",
+	"server.accounts.sign-in-to-remove-an-app": "د اپ د ننوتلو لرې کولو لپاره ننوځئ؛ کیلي یې نه شي لرې کولی",
+	"server.accounts.manage-your-api-keys-on-the": "خپل API کیلي د HolyArrs په اصلي پته سمبال کړئ؛ په دې پته تاسو ښايي لږ څه وکولای شئ",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "یوازې بشپړ شوي یا ناکام کارونه پټېدلای شي؛ دا لا روان دي",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}؛ هېڅ فایل نه لېږدول کېږي او نه یې نوم بدلېږي",
+	"server.migrate.its-library-folder-is-not-on-2": "د دې د کتابتون فولډر {library} په دې سرور کې نشته، او دلته داسې {folderkind} کتابتون فولډر نشته چې ورزیات یې کړئ؛ یو ورزیات کړئ او بیا وارد یې کړئ"
 }

@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "تأیید",
 	"arrapi.aiApprove.deny": "رد",
 	"arrapi.aiApprove.approved": "تأیید شد. به برنامهٔ هوش مصنوعی بگویید ادامه دهد.",
-	"arrapi.aiApprove.denied": "رد شد. برنامهٔ هوش مصنوعی نمی‌تواند این کار را انجام دهد."
+	"arrapi.aiApprove.denied": "رد شد. برنامهٔ هوش مصنوعی نمی‌تواند این کار را انجام دهد.",
+	"arrapi.keys.browserSignIn": "برای مدیریت کلیدهایت، بدون کلید API و از طریق مرورگر وارد شو.",
+	"arrapi.keys.signInAgain": "برای مدیریت کلیدهای API دوباره وارد شو.",
+	"arrapi.keys.revokeName": "باطل کردن {label}",
+	"arrapi.keys.everyone": "کلیدهای همه",
+	"arrapi.keys.desc": "بگذار برنامه‌های دیگر از طرف تو کار کنند. یک کلید هرگز بیشتر از خودت اجازه ندارد.",
+	"arrapi.keys.scope": "چه کاری می‌تواند بکند",
+	"arrapi.keys.scopeReadWrite": "دیدن و تغییر دادن",
+	"arrapi.keys.scopeRead": "فقط دیدن",
+	"arrapi.keys.scopeAll": "همه کارهایی که خودت می‌توانی",
+	"arrapi.keys.of": "کلید {owner}",
+	"arrapi.keys.setPassword": "برای ساختن یا باطل کردن کلیدهای API، در حساب من <a>یک رمز عبور تعیین کن</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "ورود با پراکسی مورد اعتماد نمی‌تواند تأیید کند که خودت هستی. برای ساختن یا باطل کردن کلیدهای API، از مالک در تنظیمات › افراد رمز عبور بخواه."
 }

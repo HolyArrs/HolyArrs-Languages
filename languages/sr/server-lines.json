@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "налепи само сам кључ, а не цео линк или колачић",
 	"server.sources.needs-your-browser-cookie": "{name} тражи колачић твог прегледача",
 	"server.sources.needs-your-user-id-and-your": "{name} тражи твој кориснички ID и твој passkey",
-	"server.sources.couldn-t-get-the-list-of": "списак сајтова није могао да се преузме; провери да ли HolyArrs може да приступи интернету"
+	"server.sources.couldn-t-get-the-list-of": "списак сајтова није могао да се преузме; провери да ли HolyArrs може да приступи интернету",
+	"server.accounts.sign-in-to-change-a-key-line": "пријавите се да бисте изменили кључ; кључ не може да мења кључеве",
+	"server.accounts.sign-in-to-make-an-api": "пријавите се да бисте направили API кључ; кључ не може да га направи",
+	"server.accounts.an-ai-key-needs-the-settings": "AI кључу је потребна дозвола за подешавања, као и за повезивање AI апликације",
+	"server.accounts.you-hold-as-many-api-keys": "имате највише API кључева колико особа сме; прво опозовите један",
+	"server.accounts.sign-in-to-revoke-an-api": "пријавите се да бисте опозвали API кључ; кључ не може да га опозове",
+	"server.accounts.that-label-is-kept-for-the": "тај назив је резервисан за линк календара",
+	"server.accounts.sign-in-to-remove-an-app": "пријавите се да бисте уклонили пријаву апликације; кључ не може да је уклони",
+	"server.accounts.manage-your-api-keys-on-the": "управљајте API кључевима на главној HolyArrs адреси; на овој смете мање",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "могу се сакрити само завршени или неуспели задаци; ови се још извршавају",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; ниједна датотека се не премешта нити преименује",
+	"server.migrate.its-library-folder-is-not-on-2": "његова фасцикла Библиотеке {library} није на овом серверу, а овде нема фасцикле Библиотеке типа {folderkind} у коју би се додао; додајте је и увезите поново"
 }

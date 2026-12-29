@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Ankatoavy",
 	"arrapi.aiApprove.deny": "Lavina",
 	"arrapi.aiApprove.approved": "Nankatoavina. Lazao amin'ilay rindranasa AI fa afaka manohy izy.",
-	"arrapi.aiApprove.denied": "Nolavina. Tsy afaka manao izany ilay rindranasa AI."
+	"arrapi.aiApprove.denied": "Nolavina. Tsy afaka manao izany ilay rindranasa AI.",
+	"arrapi.keys.browserSignIn": "Midira amin'ny navigateur tsy misy fanalahidy API raha hitantana ny fanalahidinao.",
+	"arrapi.keys.signInAgain": "Midira indray raha hitantana fanalahidy API.",
+	"arrapi.keys.revokeName": "Foano ny {label}",
+	"arrapi.keys.everyone": "Ny fanalahidin'ny rehetra",
+	"arrapi.keys.desc": "Avelao ny rindranasa hafa hiasa amin'ny anaranao. Tsy mahavita mihoatra izay azonao atao mihitsy ny fanalahidy.",
+	"arrapi.keys.scope": "Izay azony atao",
+	"arrapi.keys.scopeReadWrite": "Mijery sy manova",
+	"arrapi.keys.scopeRead": "Mijery fotsiny",
+	"arrapi.keys.scopeAll": "Izay rehetra azonao atao",
+	"arrapi.keys.of": "Fanalahidin'i {owner}",
+	"arrapi.keys.setPassword": "<a>Mametraha tenimiafina</a> ao amin'ny Kaontiko raha hamorona na hanafoana fanalahidy API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Tsy afaka manamarina fa ianao izany ny fidirana amin'ny alalan'ny proxy azo itokisana. Raha hamorona na hanafoana fanalahidy API, mangataha tenimiafina amin'ny tompony ao amin'ny Fikirana › Olona."
 }

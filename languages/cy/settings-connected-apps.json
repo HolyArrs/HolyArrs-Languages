@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "Defnyddwyr a Mynediad › Ceisiadau",
 	"settings.requestApps.howTitle": "Sut i gysylltu un",
 	"settings.requestApps.how": "Yn yr ap ceisiadau, ychwanegwch HolyArrs fel gweinydd Sonarr neu Radarr gyda chyfeiriad y gweinydd hwn ac allwedd API. Yna mae ei geisiadau'n glanio yn HolyArrs fel unrhyw rai eraill.",
-	"settings.requestApps.keyLink": "Cael allwedd API yn Allweddi API ›",
+	"settings.requestApps.keyLink": "Cewch allwedd Sonarr neu Radarr yn Gosodiadau › API",
 	"settings.downloadApps.intro": "Mae apiau lawrlwytho a mynegeio'n cael eu gosod unwaith, yn Lawrlwythiadau.",
 	"settings.downloadApps.downloaders": "Lawrlwythwyr",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd ac apiau lawrlwytho eraill",

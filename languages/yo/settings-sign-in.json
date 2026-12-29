@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Fi “Ṣé o gbàgbé ọ̀rọ̀ ìgbaniwọlé?” hàn lójú ewé ìwọlé",
 	"settings.signIn.forgotNote": "Onínǹkan máa gba kóòdù ẹ̀ẹ̀kan láti inú àkọsílẹ̀ sáfà. Fi í sí pípa tí àwọn èèyàn bá ń lo ìwọlé ẹ̀ẹ̀kan. Àṣẹ reset-owner á ṣì ṣiṣẹ́.",
 	"settings.signIn.forgotShown": "“Ṣé o gbàgbé ọ̀rọ̀ ìgbaniwọlé?” wà ní títàn",
-	"settings.signIn.forgotHidden": "“Ṣé o gbàgbé ọ̀rọ̀ ìgbaniwọlé?” wà ní pípa"
+	"settings.signIn.forgotHidden": "“Ṣé o gbàgbé ọ̀rọ̀ ìgbaniwọlé?” wà ní pípa",
+	"settings.signIn.apiKeysNoteMine": "Ṣe kí o sì gba àṣẹ tìrẹ padà nínú Àkọọ́lẹ̀ mi"
 }

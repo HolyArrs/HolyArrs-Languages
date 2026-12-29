@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "صرف کلید چسپاں کریں، پورا لنک یا کوکی نہیں",
 	"server.sources.needs-your-browser-cookie": "{name} کو آپ کی براؤزر کوکی چاہیے",
 	"server.sources.needs-your-user-id-and-your": "{name} کو آپ کی user id اور آپ کی passkey چاہیے",
-	"server.sources.couldn-t-get-the-list-of": "سائٹس کی فہرست نہیں مل سکی؛ چیک کریں کہ HolyArrs انٹرنیٹ تک پہنچ سکتا ہے"
+	"server.sources.couldn-t-get-the-list-of": "سائٹس کی فہرست نہیں مل سکی؛ چیک کریں کہ HolyArrs انٹرنیٹ تک پہنچ سکتا ہے",
+	"server.accounts.sign-in-to-change-a-key-line": "کی تبدیل کرنے کے لیے سائن ان کریں؛ ایک کی دوسری کی تبدیل نہیں کر سکتی",
+	"server.accounts.sign-in-to-make-an-api": "API کی بنانے کے لیے سائن ان کریں؛ ایک کی دوسری کی نہیں بنا سکتی",
+	"server.accounts.an-ai-key-needs-the-settings": "AI کی کے لیے سیٹنگز کی اجازت چاہیے، جیسے AI ایپ جوڑنے کے لیے چاہیے",
+	"server.accounts.you-hold-as-many-api-keys": "آپ کے پاس اتنی API کیز ہیں جتنی ایک شخص رکھ سکتا ہے؛ پہلے ایک منسوخ کریں",
+	"server.accounts.sign-in-to-revoke-an-api": "API کی منسوخ کرنے کے لیے سائن ان کریں؛ ایک کی دوسری کی منسوخ نہیں کر سکتی",
+	"server.accounts.that-label-is-kept-for-the": "یہ لیبل کیلنڈر لنک کے لیے مخصوص ہے",
+	"server.accounts.sign-in-to-remove-an-app": "ایپ کا سائن ان ہٹانے کے لیے سائن ان کریں؛ کی اسے نہیں ہٹا سکتی",
+	"server.accounts.manage-your-api-keys-on-the": "اپنی API کیز HolyArrs کے مرکزی پتے پر سنبھالیں؛ اس پتے پر آپ کی اجازتیں کم ہو سکتی ہیں",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "صرف مکمل یا ناکام کام ہی چھپائے جا سکتے ہیں؛ یہ ابھی چل رہے ہیں",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}؛ کوئی فائل منتقل یا اس کا نام تبدیل نہیں ہوتا",
+	"server.migrate.its-library-folder-is-not-on-2": "اس کا لائبریری فولڈر {library} اس سرور پر نہیں ہے، اور یہاں {folderkind} کا کوئی لائبریری فولڈر نہیں جس میں اسے شامل کیا جائے؛ ایک شامل کریں اور دوبارہ امپورٹ کریں"
 }

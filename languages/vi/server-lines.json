@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "chỉ dán riêng khóa, không dán cả liên kết hay cookie",
 	"server.sources.needs-your-browser-cookie": "{name} cần cookie trình duyệt của bạn",
 	"server.sources.needs-your-user-id-and-your": "{name} cần user id và passkey của bạn",
-	"server.sources.couldn-t-get-the-list-of": "không lấy được danh sách trang; hãy kiểm tra xem HolyArrs có vào được internet không"
+	"server.sources.couldn-t-get-the-list-of": "không lấy được danh sách trang; hãy kiểm tra xem HolyArrs có vào được internet không",
+	"server.accounts.sign-in-to-change-a-key-line": "hãy đăng nhập để đổi khóa; không thể dùng khóa để đổi khóa",
+	"server.accounts.sign-in-to-make-an-api": "hãy đăng nhập để tạo khóa API; không thể dùng khóa để tạo khóa",
+	"server.accounts.an-ai-key-needs-the-settings": "khóa AI cần quyền cài đặt, giống như khi kết nối ứng dụng AI",
+	"server.accounts.you-hold-as-many-api-keys": "bạn đã có đủ số khóa API tối đa cho một người; hãy thu hồi một khóa trước",
+	"server.accounts.sign-in-to-revoke-an-api": "hãy đăng nhập để thu hồi khóa API; không thể dùng khóa để thu hồi khóa",
+	"server.accounts.that-label-is-kept-for-the": "nhãn đó được dành cho liên kết lịch",
+	"server.accounts.sign-in-to-remove-an-app": "hãy đăng nhập để gỡ đăng nhập của ứng dụng; không thể dùng khóa để gỡ",
+	"server.accounts.manage-your-api-keys-on-the": "hãy quản lý khóa API tại địa chỉ chính của HolyArrs; ở địa chỉ này bạn có thể làm được ít hơn",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "chỉ ẩn được tác vụ đã xong hoặc thất bại; các tác vụ này vẫn đang chạy",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; không tệp nào bị di chuyển hay đổi tên",
+	"server.migrate.its-library-folder-is-not-on-2": "thư mục thư viện {library} của nó không có trên máy chủ này, và ở đây không có thư mục thư viện {folderkind} để thêm vào; hãy thêm một thư mục rồi nhập lại"
 }

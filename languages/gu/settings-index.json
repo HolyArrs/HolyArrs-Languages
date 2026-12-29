@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr વૉચલિસ્ટ",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr વૉચલિસ્ટ રિક્વેસ્ટ ક્લાયન્ટ id ઍપ કી",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "મારી WeTrakr વૉચલિસ્ટ",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr વૉચલિસ્ટ રિક્વેસ્ટ સાઇન ઇન મારું એકાઉન્ટ"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr વૉચલિસ્ટ રિક્વેસ્ટ સાઇન ઇન મારું એકાઉન્ટ",
+	"settings.index.account.keys-me.my-api-keys.label": "મારી API keys",
+	"settings.index.account.keys-me.my-api-keys.words": "api કી ટોકન બનાવો રદ કરો રીસેટ મારું એકાઉન્ટ api key token make revoke reset my account"
 }

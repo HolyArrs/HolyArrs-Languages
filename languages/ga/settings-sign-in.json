@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Taispeáin “Pasfhocal dearmadta?” ar an leathanach logála isteach",
 	"settings.signIn.forgotNote": "Faigheann an t-úinéir cód aonuaire ó loga an fhreastalaí. Múch é má logálann daoine isteach le logáil isteach aonair. Oibríonn an t-ordú reset-owner i gcónaí.",
 	"settings.signIn.forgotShown": "Tá “Pasfhocal dearmadta?” ar siúl",
-	"settings.signIn.forgotHidden": "Tá “Pasfhocal dearmadta?” múchta"
+	"settings.signIn.forgotHidden": "Tá “Pasfhocal dearmadta?” múchta",
+	"settings.signIn.apiKeysNoteMine": "Cruthaigh agus cúlghair do chuid féin i Mo chuntas"
 }

@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Montri “Ĉu vi forgesis la pasvorton?” en la ensalutpaĝo",
 	"settings.signIn.forgotNote": "La posedanto ricevas unufojan kodon el la protokolo de la servilo. Malŝaltu ĝin, se homoj ensalutas per unuiĝinta ensaluto. La komando reset-owner plu funkcias.",
 	"settings.signIn.forgotShown": "“Ĉu vi forgesis la pasvorton?” estas ŝaltita",
-	"settings.signIn.forgotHidden": "“Ĉu vi forgesis la pasvorton?” estas malŝaltita"
+	"settings.signIn.forgotHidden": "“Ĉu vi forgesis la pasvorton?” estas malŝaltita",
+	"settings.signIn.apiKeysNoteMine": "Kreu kaj senvalidigu viajn proprajn en Mia konto"
 }

@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr 待看清單",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr 待看清單 請求 client id 應用程式金鑰",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "我的 WeTrakr 待看清單",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr 待看清單 請求 登入 我的帳戶"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr 待看清單 請求 登入 我的帳戶",
+	"settings.index.account.keys-me.my-api-keys.label": "我的 API 金鑰",
+	"settings.index.account.keys-me.my-api-keys.words": "api 金鑰 key token 權杖 建立 撤銷 重設 我的帳號"
 }

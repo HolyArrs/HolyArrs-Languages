@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "ସାଇନ-ଇନ ପୃଷ୍ଠାରେ “ପାସୱାର୍ଡ ଭୁଲିଗଲେ କି?” ଦେଖାନ୍ତୁ",
 	"settings.signIn.forgotNote": "ମାଲିକ ସର୍ଭର ଲଗରୁ ଥରେ ବ୍ୟବହାର ହେଉଥିବା କୋଡ ପାଆନ୍ତି। ଲୋକମାନେ ସିଙ୍ଗଲ ସାଇନ-ଅନ ଜରିଆରେ ସାଇନ-ଇନ କରୁଥିଲେ ଏହା ବନ୍ଦ କରନ୍ତୁ। reset-owner କମାଣ୍ଡ ତଥାପି କାମ କରିବ।",
 	"settings.signIn.forgotShown": "“ପାସୱାର୍ଡ ଭୁଲିଗଲେ କି?” ଚାଲୁ ଅଛି",
-	"settings.signIn.forgotHidden": "“ପାସୱାର୍ଡ ଭୁଲିଗଲେ କି?” ବନ୍ଦ ଅଛି"
+	"settings.signIn.forgotHidden": "“ପାସୱାର୍ଡ ଭୁଲିଗଲେ କି?” ବନ୍ଦ ଅଛି",
+	"settings.signIn.apiKeysNoteMine": "ନିଜ କୀ ମୋ ଆକାଉଣ୍ଟରେ ତିଆରି ଓ ପ୍ରତ୍ୟାହାର କରନ୍ତୁ"
 }

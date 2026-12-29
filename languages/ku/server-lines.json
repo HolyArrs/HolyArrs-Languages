@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "tenê kilîtê bi xwe pêve bike, ne lînkeke tevahî an cookie",
 	"server.sources.needs-your-browser-cookie": "ji bo {name} cookieya geroka te pêwîst e",
 	"server.sources.needs-your-user-id-and-your": "ji bo {name} ID ya te ya bikarhêner û passkey a te pêwîst in",
-	"server.sources.couldn-t-get-the-list-of": "lîsteya malperan nehat standin; kontrol bike ka HolyArrs digihîje înternetê"
+	"server.sources.couldn-t-get-the-list-of": "lîsteya malperan nehat standin; kontrol bike ka HolyArrs digihîje înternetê",
+	"server.accounts.sign-in-to-change-a-key-line": "ji bo guhertina kilîtekê têkeve; kilît nikare kilîtekê biguherîne",
+	"server.accounts.sign-in-to-make-an-api": "ji bo çêkirina kilîta API têkeve; kilît nikare kilîtekê çêbike",
+	"server.accounts.an-ai-key-needs-the-settings": "ji kilîteke AI re destûra mîhengan pêwîst e, mîna girêdana sepaneke AI",
+	"server.accounts.you-hold-as-many-api-keys": "hejmara kilîtên te yên API gihîştiye sînorê kesekî; pêşî yekê vekişîne",
+	"server.accounts.sign-in-to-revoke-an-api": "ji bo vekişandina kilîta API têkeve; kilît nikare kilîtekê vekişîne",
+	"server.accounts.that-label-is-kept-for-the": "ev etîket ji bo girêdana salnameyê hatiye veqetandin",
+	"server.accounts.sign-in-to-remove-an-app": "ji bo rakirina têketina sepanekê têkeve; kilît nikare rake",
+	"server.accounts.manage-your-api-keys-on-the": "kilîtên xwe yên API li navnîşana sereke ya HolyArrs birêve bibe; li vê navnîşanê dibe ku tu kêmtir bikarî",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "tenê karên qediyayî an têkçûyî dikarin bên veşartin; ev hîn dixebitin",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; tu dosye nayê veguhestin an navguhertin",
+	"server.migrate.its-library-folder-is-not-on-2": "peldanka wê ya Pirtûkxaneyê {library} li ser vê serverê tune ye, û li vir peldankeke Pirtûkxaneyê ya {folderkind} tune ku lê bê zêdekirin; yekê zêde bike û dîsa têxe"
 }

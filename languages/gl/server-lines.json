@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "pega só a clave en si, non unha ligazón enteira nin unha cookie",
 	"server.sources.needs-your-browser-cookie": "{name} precisa a cookie do teu navegador",
 	"server.sources.needs-your-user-id-and-your": "{name} precisa o teu identificador de usuario e a túa passkey",
-	"server.sources.couldn-t-get-the-list-of": "non se puido obter a lista de sitios; comproba que HolyArrs pode acceder a Internet"
+	"server.sources.couldn-t-get-the-list-of": "non se puido obter a lista de sitios; comproba que HolyArrs pode acceder a Internet",
+	"server.accounts.sign-in-to-change-a-key-line": "inicia sesión para cambiar unha chave; unha chave non pode cambiar outra",
+	"server.accounts.sign-in-to-make-an-api": "inicia sesión para crear unha chave de API; unha chave non pode crear outra",
+	"server.accounts.an-ai-key-needs-the-settings": "unha chave de AI precisa o permiso de configuración, igual que conectar unha app de AI",
+	"server.accounts.you-hold-as-many-api-keys": "tes todas as chaves de API que pode ter unha persoa; revoga unha primeiro",
+	"server.accounts.sign-in-to-revoke-an-api": "inicia sesión para revogar unha chave de API; unha chave non pode revogar outra",
+	"server.accounts.that-label-is-kept-for-the": "esa etiqueta está reservada para a ligazón do calendario",
+	"server.accounts.sign-in-to-remove-an-app": "inicia sesión para quitar o acceso dunha app; unha chave non pode quitalo",
+	"server.accounts.manage-your-api-keys-on-the": "xestiona as túas chaves de API no enderezo principal de HolyArrs; neste podes facer menos",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "só se poden ocultar as tarefas rematadas ou con erro; estas seguen en execución",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; non se move nin se renomea ningún ficheiro",
+	"server.migrate.its-library-folder-is-not-on-2": "o seu cartafol da Biblioteca {library} non está neste servidor, e aquí non hai un cartafol da Biblioteca de {folderkind} ao que engadilo; engade un e importa de novo"
 }

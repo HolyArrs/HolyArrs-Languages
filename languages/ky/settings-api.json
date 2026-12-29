@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Ар бир кайрылуу ушул жерден башталат",
 	"settings.api.openapiHint": "Бүт API бир файлда, код куралдары үчүн",
 	"settings.api.openFile": "Файлды ачуу",
-	"settings.api.exampleHint": "Адегенде терминалыңызда HOLYARRS_KEY маанисине өз ачкычыңызды коюңуз."
+	"settings.api.exampleHint": "Адегенде терминалыңызда HOLYARRS_KEY маанисине өз ачкычыңызды коюңуз.",
+	"settings.api.keysMine": "Өз ачкычтарыңызды <a>Менин аккаунтум</a> бөлүмүндө түзүп, жокко чыгарыңыз."
 }

@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "அனுமதி",
 	"arrapi.aiApprove.deny": "மறு",
 	"arrapi.aiApprove.approved": "அனுமதிக்கப்பட்டது. AI செயலியைத் தொடரச் சொல்லுங்கள்.",
-	"arrapi.aiApprove.denied": "மறுக்கப்பட்டது. AI செயலியால் இதைச் செய்ய முடியாது."
+	"arrapi.aiApprove.denied": "மறுக்கப்பட்டது. AI செயலியால் இதைச் செய்ய முடியாது.",
+	"arrapi.keys.browserSignIn": "உங்கள் விசைகளை நிர்வகிக்க, API விசை இல்லாமல் உலாவி வழியாக உள்நுழையுங்கள்.",
+	"arrapi.keys.signInAgain": "API விசைகளை நிர்வகிக்க மீண்டும் உள்நுழையுங்கள்.",
+	"arrapi.keys.revokeName": "{label} ஐ ரத்துசெய்",
+	"arrapi.keys.everyone": "அனைவரின் விசைகள்",
+	"arrapi.keys.desc": "பிற ஆப்கள் உங்கள் சார்பாகச் செயல்பட அனுமதியுங்கள். உங்களுக்கு உள்ள அனுமதியை விட ஒரு விசை அதிகம் செய்யாது.",
+	"arrapi.keys.scope": "அது செய்யக்கூடியவை",
+	"arrapi.keys.scopeReadWrite": "பார்த்து மாற்று",
+	"arrapi.keys.scopeRead": "பார்வை மட்டும்",
+	"arrapi.keys.scopeAll": "உங்களால் முடிந்த அனைத்தும்",
+	"arrapi.keys.of": "{owner} இன் விசை",
+	"arrapi.keys.setPassword": "API விசைகளை உருவாக்க அல்லது ரத்துசெய்ய, எனது கணக்கில் <a>ஒரு கடவுச்சொல்லை அமையுங்கள்</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "நம்பகமான ப்ராக்ஸி உள்நுழைவால் அது நீங்கள்தான் என உறுதிசெய்ய முடியாது. API விசைகளை உருவாக்க அல்லது ரத்துசெய்ய, அமைப்புகள் › நபர்கள் பகுதியில் உரிமையாளரிடம் ஒரு கடவுச்சொல் கேளுங்கள்."
 }

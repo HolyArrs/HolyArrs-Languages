@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "سائن ان صفحے پر \"پاس ورڈ بھول گئے؟\" دکھائیں",
 	"settings.signIn.forgotNote": "مالک کو سرور لاگ سے ایک بار کا کوڈ ملتا ہے۔ اگر لوگ single sign-on سے سائن ان کرتے ہیں تو اسے بند کریں۔ reset-owner کمانڈ پھر بھی چلتی ہے۔",
 	"settings.signIn.forgotShown": "\"پاس ورڈ بھول گئے؟\" آن ہے",
-	"settings.signIn.forgotHidden": "\"پاس ورڈ بھول گئے؟\" بند ہے"
+	"settings.signIn.forgotHidden": "\"پاس ورڈ بھول گئے؟\" بند ہے",
+	"settings.signIn.apiKeysNoteMine": "اپنی کیز میرا اکاؤنٹ میں بنائیں اور منسوخ کریں"
 }

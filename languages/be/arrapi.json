@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Ухваліць",
 	"arrapi.aiApprove.deny": "Адмовіць",
 	"arrapi.aiApprove.approved": "Ухвалена. Скажыце праграме ШІ, што можна працягваць.",
-	"arrapi.aiApprove.denied": "Адмоўлена. Праграма ШІ не можа гэтага зрабіць."
+	"arrapi.aiApprove.denied": "Адмоўлена. Праграма ШІ не можа гэтага зрабіць.",
+	"arrapi.keys.browserSignIn": "Каб кіраваць сваімі ключамі, увайдзіце праз браўзер без ключа API.",
+	"arrapi.keys.signInAgain": "Увайдзіце зноў, каб кіраваць ключамі API.",
+	"arrapi.keys.revokeName": "Адклікаць {label}",
+	"arrapi.keys.everyone": "Ключы ўсіх",
+	"arrapi.keys.desc": "Дазвольце іншым праграмам дзейнічаць ад вашага імя. Ключ ніколі не робіць больш, чым дазволена вам.",
+	"arrapi.keys.scope": "Што яму дазволена",
+	"arrapi.keys.scopeReadWrite": "Праглядаць і змяняць",
+	"arrapi.keys.scopeRead": "Толькі праглядаць",
+	"arrapi.keys.scopeAll": "Усё, што дазволена вам",
+	"arrapi.keys.of": "Ключ карыстальніка {owner}",
+	"arrapi.keys.setPassword": "<a>Задайце пароль</a> у раздзеле «Мой уліковы запіс», каб ствараць і адклікаць ключы API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Уваход праз давераны проксі не можа пацвердзіць, што гэта вы. Каб ствараць або адклікаць ключы API, папрасіце ва ўладальніка пароль на старонцы «Налады › Людзі»."
 }

@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "algluu nur la ŝlosilon mem, ne tutan ligilon aŭ kuketon",
 	"server.sources.needs-your-browser-cookie": "{name} bezonas la kuketon de via retumilo",
 	"server.sources.needs-your-user-id-and-your": "{name} bezonas vian uzantan identigilon kaj vian pasŝlosilon",
-	"server.sources.couldn-t-get-the-list-of": "ne eblis elŝuti la liston de retejoj; kontrolu, ĉu HolyArrs povas atingi la interreton"
+	"server.sources.couldn-t-get-the-list-of": "ne eblis elŝuti la liston de retejoj; kontrolu, ĉu HolyArrs povas atingi la interreton",
+	"server.accounts.sign-in-to-change-a-key-line": "ensalutu por ŝanĝi ŝlosilon; ŝlosilo ne povas ŝanĝi ŝlosilon",
+	"server.accounts.sign-in-to-make-an-api": "ensalutu por krei API-ŝlosilon; ŝlosilo ne povas krei ĝin",
+	"server.accounts.an-ai-key-needs-the-settings": "AI-ŝlosilo bezonas la permeson pri agordoj, same kiel konektado de AI-aplikaĵo",
+	"server.accounts.you-hold-as-many-api-keys": "vi havas tiom da API-ŝlosiloj, kiom persono rajtas; unue senvalidigu unu",
+	"server.accounts.sign-in-to-revoke-an-api": "ensalutu por senvalidigi API-ŝlosilon; ŝlosilo ne povas senvalidigi ĝin",
+	"server.accounts.that-label-is-kept-for-the": "tiu etikedo estas rezervita por la kalendara ligilo",
+	"server.accounts.sign-in-to-remove-an-app": "ensalutu por forigi aplikaĵan ensaluton; ŝlosilo ne povas forigi ĝin",
+	"server.accounts.manage-your-api-keys-on-the": "administru viajn API-ŝlosilojn ĉe la ĉefa adreso de HolyArrs; ĉe ĉi tiu vi rajtas malpli",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "nur finitaj aŭ malsukcesaj elŝutoj estas kaŝeblaj; ĉi tiuj ankoraŭ ruliĝas",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; neniu dosiero estas movata aŭ renomata",
+	"server.migrate.its-library-folder-is-not-on-2": "ĝia biblioteka dosierujo {library} ne estas en ĉi tiu servilo, kaj ĉi tie estas neniu biblioteka dosierujo ({folderkind}), al kiu aldoni ĝin; aldonu tian kaj importu denove"
 }

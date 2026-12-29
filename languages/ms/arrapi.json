@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Luluskan",
 	"arrapi.aiApprove.deny": "Tolak",
 	"arrapi.aiApprove.approved": "Diluluskan. Beritahu aplikasi AI untuk teruskan.",
-	"arrapi.aiApprove.denied": "Ditolak. Aplikasi AI tidak boleh melakukannya."
+	"arrapi.aiApprove.denied": "Ditolak. Aplikasi AI tidak boleh melakukannya.",
+	"arrapi.keys.browserSignIn": "Log masuk melalui pelayar tanpa kunci API untuk mengurus kunci anda.",
+	"arrapi.keys.signInAgain": "Log masuk semula untuk mengurus kunci API.",
+	"arrapi.keys.revokeName": "Batalkan {label}",
+	"arrapi.keys.everyone": "Kunci semua orang",
+	"arrapi.keys.desc": "Benarkan apl lain bertindak bagi pihak anda. Kunci tidak pernah melakukan lebih daripada yang anda boleh.",
+	"arrapi.keys.scope": "Apa yang boleh dilakukan",
+	"arrapi.keys.scopeReadWrite": "Lihat dan ubah",
+	"arrapi.keys.scopeRead": "Lihat sahaja",
+	"arrapi.keys.scopeAll": "Semua yang anda boleh lakukan",
+	"arrapi.keys.of": "Kunci {owner}",
+	"arrapi.keys.setPassword": "<a>Tetapkan kata laluan</a> dalam Akaun saya untuk membuat atau membatalkan kunci API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Log masuk proksi dipercayai tidak dapat mengesahkan ia anda. Untuk membuat atau membatalkan kunci API, minta kata laluan daripada pemilik dalam Tetapan › Orang."
 }

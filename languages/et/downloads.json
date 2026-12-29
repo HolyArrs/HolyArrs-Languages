@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Sinu lisatud meediakogusse",
 	"downloads.hl.addedAskYou": "Lisatud pärast sinu taotlust",
 	"downloads.hpage.view": "Ajaloo vaade",
-	"downloads.hpage.groups": "Gruppidelt, mida jälgid"
+	"downloads.hpage.groups": "Gruppidelt, mida jälgid",
+	"downloads.rm.hideNotImported": "Seda, mida sinu meediakogus veel pole, siit ei impordita ja HolyArrs võib selle uuesti alla laadida.",
+	"downloads.ot.kindIndexerFlag": "indekseerija märge",
+	"downloads.ot.k.indexer_flag": "Indekseerija märge",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Pool freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "Topeltüleslaadimine",
+	"downloads.ot.flag.internal": "Sisemine",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Subtiitritega",
+	"downloads.ot.flag.golden": "Golden (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Heaks kiidetud (PassThePopcorn)"
 }

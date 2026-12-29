@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "ჩასვით მხოლოდ თავად გასაღები და არა მთელი ბმული ან cookie",
 	"server.sources.needs-your-browser-cookie": "{name} საჭიროებს თქვენი ბრაუზერის cookie-ს",
 	"server.sources.needs-your-user-id-and-your": "{name} საჭიროებს თქვენს მომხმარებლის ID-ს და passkey-ს",
-	"server.sources.couldn-t-get-the-list-of": "საიტების სიის მიღება ვერ მოხერხდა; შეამოწმეთ, რომ HolyArrs ინტერნეტს უკავშირდება"
+	"server.sources.couldn-t-get-the-list-of": "საიტების სიის მიღება ვერ მოხერხდა; შეამოწმეთ, რომ HolyArrs ინტერნეტს უკავშირდება",
+	"server.accounts.sign-in-to-change-a-key-line": "გასაღების შესაცვლელად შედით; გასაღებით გასაღებს ვერ შეცვლით",
+	"server.accounts.sign-in-to-make-an-api": "API გასაღების შესაქმნელად შედით; გასაღებით გასაღებს ვერ შექმნით",
+	"server.accounts.an-ai-key-needs-the-settings": "AI გასაღებს პარამეტრების უფლება სჭირდება, ისევე როგორც AI აპის დაკავშირებას",
+	"server.accounts.you-hold-as-many-api-keys": "უკვე გაქვთ API გასაღებების მაქსიმალური რაოდენობა ერთ ადამიანზე; ჯერ ერთი გააუქმეთ",
+	"server.accounts.sign-in-to-revoke-an-api": "API გასაღების გასაუქმებლად შედით; გასაღებით გასაღებს ვერ გააუქმებთ",
+	"server.accounts.that-label-is-kept-for-the": "ეს სახელი კალენდრის ბმულისთვისაა შენახული",
+	"server.accounts.sign-in-to-remove-an-app": "აპის შესვლის წასაშლელად შედით; გასაღებით მას ვერ წაშლით",
+	"server.accounts.manage-your-api-keys-on-the": "API გასაღებები მართეთ HolyArrs-ის მთავარ მისამართზე; ამ მისამართზე შესაძლოა ნაკლები შეგეძლოთ",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "დამალვა მხოლოდ დასრულებული ან წარუმატებელი დავალებების შეიძლება; ესენი ჯერ კიდევ მუშაობს",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; არცერთი ფაილი არ გადაადგილდება და სახელს არ იცვლის",
+	"server.migrate.its-library-folder-is-not-on-2": "მისი ბიბლიოთეკის საქაღალდე {library} ამ სერვერზე არ არის და აქ არ არის {folderkind} ბიბლიოთეკის საქაღალდე, სადაც დაემატებოდა; დაამატეთ და თავიდან შემოიტანეთ"
 }

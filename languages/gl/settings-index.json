@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Listas de seguimento de WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr lista de seguimento solicitudes client id clave da app",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "A miña lista de seguimento de WeTrakr",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr lista de seguimento solicitudes iniciar sesión a miña conta"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr lista de seguimento solicitudes iniciar sesión a miña conta",
+	"settings.index.account.keys-me.my-api-keys.label": "As miñas chaves de API",
+	"settings.index.account.keys-me.my-api-keys.words": "chave api token crear revogar restablecer a miña conta api key token make revoke reset my account"
 }

@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "ਸਾਈਨ-ਇਨ ਪੰਨੇ 'ਤੇ ਪਾਸਵਰਡ ਭੁੱਲ ਗਏ? ਦਿਖਾਓ",
 	"settings.signIn.forgotNote": "ਮਾਲਕ ਨੂੰ ਸਰਵਰ ਲੌਗ ਤੋਂ ਇੱਕ ਵਾਰ ਦਾ ਕੋਡ ਮਿਲਦਾ ਹੈ। ਜੇ ਲੋਕ ਸਿੰਗਲ ਸਾਈਨ-ਆਨ ਰਾਹੀਂ ਸਾਈਨ ਇਨ ਕਰਦੇ ਹਨ ਤਾਂ ਇਸ ਨੂੰ ਬੰਦ ਕਰੋ। reset-owner ਕਮਾਂਡ ਫਿਰ ਵੀ ਕੰਮ ਕਰਦੀ ਹੈ।",
 	"settings.signIn.forgotShown": "ਪਾਸਵਰਡ ਭੁੱਲ ਗਏ? ਚਾਲੂ ਹੈ",
-	"settings.signIn.forgotHidden": "ਪਾਸਵਰਡ ਭੁੱਲ ਗਏ? ਬੰਦ ਹੈ"
+	"settings.signIn.forgotHidden": "ਪਾਸਵਰਡ ਭੁੱਲ ਗਏ? ਬੰਦ ਹੈ",
+	"settings.signIn.apiKeysNoteMine": "ਆਪਣੀਆਂ ਕੁੰਜੀਆਂ ਮੇਰਾ ਖਾਤਾ ਵਿੱਚ ਬਣਾਓ ਅਤੇ ਰੱਦ ਕਰੋ"
 }

@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "επικολλήστε μόνο το ίδιο το κλειδί, όχι ολόκληρο σύνδεσμο ή cookie",
 	"server.sources.needs-your-browser-cookie": "Το {name} χρειάζεται το cookie του περιηγητή σας",
 	"server.sources.needs-your-user-id-and-your": "Το {name} χρειάζεται το αναγνωριστικό χρήστη και το passkey σας",
-	"server.sources.couldn-t-get-the-list-of": "δεν ήταν δυνατή η λήψη της λίστας ιστότοπων· ελέγξτε ότι το HolyArrs έχει πρόσβαση στο διαδίκτυο"
+	"server.sources.couldn-t-get-the-list-of": "δεν ήταν δυνατή η λήψη της λίστας ιστότοπων· ελέγξτε ότι το HolyArrs έχει πρόσβαση στο διαδίκτυο",
+	"server.accounts.sign-in-to-change-a-key-line": "συνδεθείτε για να αλλάξετε ένα κλειδί· ένα κλειδί δεν μπορεί να το κάνει",
+	"server.accounts.sign-in-to-make-an-api": "συνδεθείτε για να δημιουργήσετε κλειδί API· ένα κλειδί δεν μπορεί να δημιουργήσει",
+	"server.accounts.an-ai-key-needs-the-settings": "ένα κλειδί AI χρειάζεται το δικαίωμα ρυθμίσεων, όπως η σύνδεση μιας εφαρμογής AI",
+	"server.accounts.you-hold-as-many-api-keys": "έχετε όσα κλειδιά API επιτρέπονται σε ένα άτομο· ανακαλέστε πρώτα ένα",
+	"server.accounts.sign-in-to-revoke-an-api": "συνδεθείτε για να ανακαλέσετε κλειδί API· ένα κλειδί δεν μπορεί να ανακαλέσει",
+	"server.accounts.that-label-is-kept-for-the": "αυτή η ετικέτα προορίζεται για τον σύνδεσμο ημερολογίου",
+	"server.accounts.sign-in-to-remove-an-app": "συνδεθείτε για να αφαιρέσετε μια σύνδεση εφαρμογής· ένα κλειδί δεν μπορεί να την αφαιρέσει",
+	"server.accounts.manage-your-api-keys-on-the": "διαχειριστείτε τα κλειδιά API στην κύρια διεύθυνση του HolyArrs· σε αυτήν μπορείτε να κάνετε λιγότερα",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "μόνο ολοκληρωμένες ή αποτυχημένες εργασίες μπορούν να αποκρυφθούν· αυτές εκτελούνται ακόμη",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}· κανένα αρχείο δεν μετακινείται ούτε μετονομάζεται",
+	"server.migrate.its-library-folder-is-not-on-2": "ο φάκελος βιβλιοθήκης {library} δεν υπάρχει σε αυτόν τον διακομιστή και δεν υπάρχει εδώ φάκελος βιβλιοθήκης για {folderkind} όπου να προστεθεί· προσθέστε έναν και εισαγάγετε ξανά"
 }

@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "الصق المفتاح نفسه فقط، لا رابطًا كاملًا ولا كوكيز",
 	"server.sources.needs-your-browser-cookie": "يحتاج {name} إلى كوكيز متصفحك",
 	"server.sources.needs-your-user-id-and-your": "يحتاج {name} إلى معرّف المستخدم ومفتاح passkey",
-	"server.sources.couldn-t-get-the-list-of": "تعذّر جلب قائمة المواقع؛ تأكد من أن HolyArrs يستطيع الوصول إلى الإنترنت"
+	"server.sources.couldn-t-get-the-list-of": "تعذّر جلب قائمة المواقع؛ تأكد من أن HolyArrs يستطيع الوصول إلى الإنترنت",
+	"server.accounts.sign-in-to-change-a-key-line": "سجّل الدخول لتغيير مفتاح؛ لا يمكن لمفتاح أن يغيّر مفتاحًا",
+	"server.accounts.sign-in-to-make-an-api": "سجّل الدخول لإنشاء مفتاح API؛ لا يمكن لمفتاح أن ينشئ مفتاحًا",
+	"server.accounts.an-ai-key-needs-the-settings": "يحتاج مفتاح AI إلى صلاحية الإعدادات، كما يحتاجها ربط تطبيق AI",
+	"server.accounts.you-hold-as-many-api-keys": "لديك الحد الأقصى من مفاتيح API المسموح للشخص؛ ألغِ مفتاحًا أولًا",
+	"server.accounts.sign-in-to-revoke-an-api": "سجّل الدخول لإلغاء مفتاح API؛ لا يمكن لمفتاح أن يلغي مفتاحًا",
+	"server.accounts.that-label-is-kept-for-the": "هذه التسمية محجوزة لرابط التقويم",
+	"server.accounts.sign-in-to-remove-an-app": "سجّل الدخول لإزالة تسجيل دخول تطبيق؛ لا يمكن لمفتاح أن يزيله",
+	"server.accounts.manage-your-api-keys-on-the": "أدر مفاتيح API من عنوان HolyArrs الرئيسي؛ صلاحياتك على هذا العنوان أقل",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "يمكن إخفاء المهام المنتهية أو الفاشلة فقط؛ هذه لا تزال تعمل",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}؛ لا يُنقل أي ملف ولا يُعاد تسميته",
+	"server.migrate.its-library-folder-is-not-on-2": "مجلد المكتبة {library} الخاص به غير موجود على هذا الخادم، ولا يوجد هنا مجلد مكتبة من نوع {folderkind} لإضافته إليه؛ أضف واحدًا ثم استورد مرة أخرى"
 }

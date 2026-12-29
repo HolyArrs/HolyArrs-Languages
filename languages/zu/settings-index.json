@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Izinhlu zokubuka ze-WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr uhlu lokubuka izicelo client id ukhiye wohlelo",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Uhlu lwami lokubuka lwe-WeTrakr",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr uhlu lokubuka izicelo ngena i-akhawunti yami"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr uhlu lokubuka izicelo ngena i-akhawunti yami",
+	"settings.index.account.keys-me.my-api-keys.label": "Okhiye bami be-API",
+	"settings.index.account.keys-me.my-api-keys.words": "api ukhiye key token ithokheni yenza hoxisa setha kabusha i-akhawunti yami"
 }

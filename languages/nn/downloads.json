@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Lagt til i biblioteket av deg",
 	"downloads.hl.addedAskYou": "Lagt til etter ein førespurnad frå deg",
 	"downloads.hpage.view": "Vising av historikken",
-	"downloads.hpage.groups": "Frå grupper du følgjer"
+	"downloads.hpage.groups": "Frå grupper du følgjer",
+	"downloads.rm.hideNotImported": "Det som ikkje er i biblioteket enno, blir ikkje importert herfrå, og HolyArrs kan laste det ned igjen.",
+	"downloads.ot.kindIndexerFlag": "indekserarflagg",
+	"downloads.ot.k.indexer_flag": "Indekserarflagg",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75 % freeleech",
+	"downloads.ot.flag.halfleech": "Halv freeleech (50 %)",
+	"downloads.ot.flag.freeleech_25": "25 % freeleech",
+	"downloads.ot.flag.double_upload": "Dobbel opplasting",
+	"downloads.ot.flag.internal": "Intern",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Har undertekstar",
+	"downloads.ot.flag.golden": "Golden (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Godkjend (PassThePopcorn)"
 }

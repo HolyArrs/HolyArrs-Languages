@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Aontaich ris",
 	"arrapi.aiApprove.deny": "Diùlt",
 	"arrapi.aiApprove.approved": "Aontaichte. Innis dhan aplacaid AI gum faod i leantainn air adhart.",
-	"arrapi.aiApprove.denied": "Air a dhiùltadh. Chan fhaod an aplacaid AI seo a dhèanamh."
+	"arrapi.aiApprove.denied": "Air a dhiùltadh. Chan fhaod an aplacaid AI seo a dhèanamh.",
+	"arrapi.keys.browserSignIn": "Clàraich a-steach tron bhrabhsair gun iuchair API gus na h-iuchraichean agad a stiùireadh.",
+	"arrapi.keys.signInAgain": "Clàraich a-steach a-rithist gus iuchraichean API a stiùireadh.",
+	"arrapi.keys.revokeName": "Cùl-ghairm {label}",
+	"arrapi.keys.everyone": "Iuchraichean a h-uile duine",
+	"arrapi.keys.desc": "Leig le aplacaidean eile gnìomhachadh às do leth. Cha dèan iuchair a-chaoidh barrachd na dh’fhaodas tusa.",
+	"arrapi.keys.scope": "Na dh’fhaodas i a dhèanamh",
+	"arrapi.keys.scopeReadWrite": "Coimhead is atharraich",
+	"arrapi.keys.scopeRead": "Coimhead a-mhàin",
+	"arrapi.keys.scopeAll": "A h-uile rud a dh’fhaodas tu a dhèanamh",
+	"arrapi.keys.of": "Iuchair {owner}",
+	"arrapi.keys.setPassword": "<a>Suidhich facal-faire</a> ann an “An cunntas agam” gus iuchraichean API a chruthachadh no a chùl-ghairm.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Chan urrainn do chlàradh a-steach tro phrogsaidh earbsach dearbhadh gur tusa a th’ ann. Gus iuchraichean API a chruthachadh no a chùl-ghairm, iarr facal-faire air an t-sealbhadair ann an Roghainnean › Daoine."
 }

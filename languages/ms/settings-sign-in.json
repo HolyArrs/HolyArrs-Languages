@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Tunjuk Lupa kata laluan? di halaman log masuk",
 	"settings.signIn.forgotNote": "Pemilik mendapat kod sekali guna daripada log pelayan. Matikan jika semua orang log masuk melalui log masuk tunggal. Arahan reset-owner masih berfungsi.",
 	"settings.signIn.forgotShown": "Lupa kata laluan? dihidupkan",
-	"settings.signIn.forgotHidden": "Lupa kata laluan? dimatikan"
+	"settings.signIn.forgotHidden": "Lupa kata laluan? dimatikan",
+	"settings.signIn.apiKeysNoteMine": "Buat dan batalkan kunci anda sendiri dalam Akaun saya"
 }

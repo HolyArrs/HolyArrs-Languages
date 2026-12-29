@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Cymeradwyo",
 	"arrapi.aiApprove.deny": "Gwrthod",
 	"arrapi.aiApprove.approved": "Cymeradwywyd. Dywedwch wrth yr ap AI am fwrw ymlaen.",
-	"arrapi.aiApprove.denied": "Gwrthodwyd. Ni all yr ap AI wneud hyn."
+	"arrapi.aiApprove.denied": "Gwrthodwyd. Ni all yr ap AI wneud hyn.",
+	"arrapi.keys.browserSignIn": "Mewngofnodwch drwy'r porwr heb allwedd API i reoli eich allweddi.",
+	"arrapi.keys.signInAgain": "Mewngofnodwch eto i reoli allweddi API.",
+	"arrapi.keys.revokeName": "Dirymu {label}",
+	"arrapi.keys.everyone": "Allweddi pawb",
+	"arrapi.keys.desc": "Gadewch i apiau eraill weithredu ar eich rhan. Nid yw allwedd byth yn gwneud mwy nag y cewch chi.",
+	"arrapi.keys.scope": "Beth gaiff ei wneud",
+	"arrapi.keys.scopeReadWrite": "Gweld a newid",
+	"arrapi.keys.scopeRead": "Gweld yn unig",
+	"arrapi.keys.scopeAll": "Popeth y cewch chi ei wneud",
+	"arrapi.keys.of": "Allwedd {owner}",
+	"arrapi.keys.setPassword": "<a>Gosodwch gyfrinair</a> yn Fy nghyfrif i wneud neu ddirymu allweddi API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Ni all mewngofnodi drwy ddirprwy dibynadwy gadarnhau mai chi sydd yno. I wneud neu ddirymu allweddi API, gofynnwch i'r perchennog am gyfrinair yn Gosodiadau › Pobl."
 }

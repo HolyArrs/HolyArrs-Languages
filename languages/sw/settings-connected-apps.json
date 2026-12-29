@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "Watumiaji na Ufikiaji › Maombi",
 	"settings.requestApps.howTitle": "Jinsi ya kuunganisha",
 	"settings.requestApps.how": "Kwenye programu ya maombi, ongeza HolyArrs kama seva ya Sonarr au Radarr kwa anwani ya seva hii na ufunguo wa API. Maombi yake kisha yatafika HolyArrs kama mengine yoyote.",
-	"settings.requestApps.keyLink": "Pata ufunguo wa API kwenye Funguo za API ›",
+	"settings.requestApps.keyLink": "Pata ufunguo wa Sonarr au Radarr katika Mipangilio › API",
 	"settings.downloadApps.intro": "Programu za upakuaji na indexer huwekwa mara moja, kwenye Vipakuliwa.",
 	"settings.downloadApps.downloaders": "Vipakuaji",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd na programu nyingine za upakuaji",

@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "ທຸກການເອີ້ນໃຊ້ເລີ່ມຈາກບ່ອນນີ້",
 	"settings.api.openapiHint": "API ທັງໝົດໃນໄຟລ໌ດຽວ, ສຳລັບເຄື່ອງມືຂຽນໂຄ້ດ",
 	"settings.api.openFile": "ເປີດໄຟລ໌",
-	"settings.api.exampleHint": "ຕັ້ງ HOLYARRS_KEY ເປັນກະແຈຂອງທ່ານໃນ shell ກ່ອນ."
+	"settings.api.exampleHint": "ຕັ້ງ HOLYARRS_KEY ເປັນກະແຈຂອງທ່ານໃນ shell ກ່ອນ.",
+	"settings.api.keysMine": "ສ້າງ ແລະ ຖອນຄືນກະແຈຂອງທ່ານເອງໃນ <a>ບັນຊີຂອງຂ້ອຍ</a>."
 }

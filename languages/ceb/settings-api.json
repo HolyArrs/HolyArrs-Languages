@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Dinhi magsugod ang matag API call",
 	"settings.api.openapiHint": "Ang tibuok API sa usa ka file, para sa mga code tool",
 	"settings.api.openFile": "Ablihi ang file",
-	"settings.api.exampleHint": "I-set una ang HOLYARRS_KEY sa imong key sa imong shell."
+	"settings.api.exampleHint": "I-set una ang HOLYARRS_KEY sa imong key sa imong shell.",
+	"settings.api.keysMine": "Himoa ug bawia ang imong kaugalingong mga key sa <a>Akong account</a>."
 }

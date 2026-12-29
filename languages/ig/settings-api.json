@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Oku ọ bụla na-amalite ebe a",
 	"settings.api.openapiHint": "API niile n'otu faịlụ, maka ngwaọrụ koodu",
 	"settings.api.openFile": "Mepee faịlụ",
-	"settings.api.exampleHint": "Buru ụzọ tọọ HOLYARRS_KEY ka ọ bụrụ igodo gị na shell gị."
+	"settings.api.exampleHint": "Buru ụzọ tọọ HOLYARRS_KEY ka ọ bụrụ igodo gị na shell gị.",
+	"settings.api.keysMine": "Mepụta ma kagbuo ikike igodo nke gị na <a>Akaụntụ m</a>."
 }

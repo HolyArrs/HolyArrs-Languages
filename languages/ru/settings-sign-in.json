@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Показывать Забыли пароль? на странице входа",
 	"settings.signIn.forgotNote": "Владелец получает одноразовый код из журнала сервера. Отключите, если все входят через единый вход. Команда reset-owner продолжит работать.",
 	"settings.signIn.forgotShown": "Забыли пароль? включено",
-	"settings.signIn.forgotHidden": "Забыли пароль? выключено"
+	"settings.signIn.forgotHidden": "Забыли пароль? выключено",
+	"settings.signIn.apiKeysNoteMine": "Создавайте и отзывайте свои в разделе «Моя учётная запись»"
 }

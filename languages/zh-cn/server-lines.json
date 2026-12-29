@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "只粘贴密钥本身，不要粘贴整个链接或 Cookie",
 	"server.sources.needs-your-browser-cookie": "{name} 需要你的浏览器 Cookie",
 	"server.sources.needs-your-user-id-and-your": "{name} 需要你的 user id 和 passkey",
-	"server.sources.couldn-t-get-the-list-of": "无法获取站点列表；请检查 HolyArrs 能否访问互联网"
+	"server.sources.couldn-t-get-the-list-of": "无法获取站点列表；请检查 HolyArrs 能否访问互联网",
+	"server.accounts.sign-in-to-change-a-key-line": "请登录后更改密钥；不能用密钥更改密钥",
+	"server.accounts.sign-in-to-make-an-api": "请登录后创建 API 密钥；不能用密钥创建密钥",
+	"server.accounts.an-ai-key-needs-the-settings": "AI 密钥需要设置权限，和连接 AI 应用一样",
+	"server.accounts.you-hold-as-many-api-keys": "你的 API 密钥数量已达每人上限，请先吊销一个",
+	"server.accounts.sign-in-to-revoke-an-api": "请登录后吊销 API 密钥；不能用密钥吊销密钥",
+	"server.accounts.that-label-is-kept-for-the": "该名称保留给日历链接使用",
+	"server.accounts.sign-in-to-remove-an-app": "请登录后移除应用登录；不能用密钥移除",
+	"server.accounts.manage-your-api-keys-on-the": "请在 HolyArrs 的主地址上管理你的 API 密钥；此地址上你的权限可能较少",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "只能隐藏已完成或失败的任务；这些仍在运行",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}；不会移动或重命名任何文件",
+	"server.migrate.its-library-folder-is-not-on-2": "它的媒体库文件夹 {library} 不在此服务器上，这里也没有可添加它的{folderkind}媒体库文件夹；请添加一个后重新导入"
 }

@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "অনুমোদন কৰক",
 	"arrapi.aiApprove.deny": "অনুমতি নিদিব",
 	"arrapi.aiApprove.approved": "অনুমোদন কৰা হ’ল। AI এপক আগবাঢ়িবলৈ কওক।",
-	"arrapi.aiApprove.denied": "অনুমতি দিয়া নহ’ল। AI এপে এইটো কৰিব নোৱাৰে।"
+	"arrapi.aiApprove.denied": "অনুমতি দিয়া নহ’ল। AI এপে এইটো কৰিব নোৱাৰে।",
+	"arrapi.keys.browserSignIn": "আপোনাৰ কীবোৰ পৰিচালনা কৰিবলৈ API কী নোহোৱাকৈ ব্ৰাউজাৰৰ জৰিয়তে ছাইন ইন কৰক।",
+	"arrapi.keys.signInAgain": "API কী পৰিচালনা কৰিবলৈ পুনৰ ছাইন ইন কৰক।",
+	"arrapi.keys.revokeName": "{label} প্ৰত্যাহাৰ কৰক",
+	"arrapi.keys.everyone": "সকলোৰে কী",
+	"arrapi.keys.desc": "আন এপক আপোনাৰ হৈ কাম কৰিবলৈ দিয়ক। কোনো কীয়ে আপোনাৰ অনুমতিতকৈ বেছি কেতিয়াও নকৰে।",
+	"arrapi.keys.scope": "ই কি কৰিব পাৰে",
+	"arrapi.keys.scopeReadWrite": "চোৱা আৰু সলনি কৰা",
+	"arrapi.keys.scopeRead": "কেৱল চোৱা",
+	"arrapi.keys.scopeAll": "আপুনি কৰিব পৰা সকলো",
+	"arrapi.keys.of": "{owner}ৰ কী",
+	"arrapi.keys.setPassword": "API কী বনাবলৈ বা প্ৰত্যাহাৰ কৰিবলৈ “মোৰ একাউণ্ট” পৃষ্ঠাত <a>এটা পাছৱৰ্ড ছেট কৰক</a>।",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "বিশ্বাসী প্ৰক্সিৰ ছাইন ইনে আপুনিয়েই বুলি নিশ্চিত কৰিব নোৱাৰে। API কী বনাবলৈ বা প্ৰত্যাহাৰ কৰিবলৈ, ছেটিং › লোকসকল পৃষ্ঠাত গৰাকীক এটা পাছৱৰ্ড বিচাৰক।"
 }

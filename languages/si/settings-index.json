@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr නැරඹුම් ලැයිස්තු",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr නැරඹුම් ලැයිස්තුව ඉල්ලීම් client id යෙදුම් යතුර",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "මගේ WeTrakr නැරඹුම් ලැයිස්තුව",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr නැරඹුම් ලැයිස්තුව ඉල්ලීම් පුරනය මගේ ගිණුම"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr නැරඹුම් ලැයිස්තුව ඉල්ලීම් පුරනය මගේ ගිණුම",
+	"settings.index.account.keys-me.my-api-keys.label": "මගේ API යතුරු",
+	"settings.index.account.keys-me.my-api-keys.words": "api යතුර ටෝකනය සාදන්න අවලංගු යළි සකසන්න මගේ ගිණුම"
 }

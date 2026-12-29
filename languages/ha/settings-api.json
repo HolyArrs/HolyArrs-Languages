@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Kowane kira na farawa daga nan",
 	"settings.api.openapiHint": "Duk API a fayil ɗaya, don kayan aikin code",
 	"settings.api.openFile": "Buɗe fayil",
-	"settings.api.exampleHint": "Ku fara saita HOLYARRS_KEY zuwa mabuɗinku a shell ɗinku."
+	"settings.api.exampleHint": "Ku fara saita HOLYARRS_KEY zuwa mabuɗinku a shell ɗinku.",
+	"settings.api.keysMine": "Ku yi kuma ku janye mabuɗanku a <a>Asusuna</a>."
 }

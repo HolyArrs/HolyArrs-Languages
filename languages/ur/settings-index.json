@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr واچ لسٹس",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr واچ لسٹ درخواستیں client id ایپ key",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "میری WeTrakr واچ لسٹ",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr واچ لسٹ درخواستیں سائن اِن میرا اکاؤنٹ"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr واچ لسٹ درخواستیں سائن اِن میرا اکاؤنٹ",
+	"settings.index.account.keys-me.my-api-keys.label": "میری API کیز",
+	"settings.index.account.keys-me.my-api-keys.words": "api کی key token ٹوکن بنائیں منسوخ ری سیٹ میرا اکاؤنٹ"
 }

@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Vuma",
 	"arrapi.aiApprove.deny": "Nqaba",
 	"arrapi.aiApprove.approved": "Kuvunyiwe. Tshela uhlelo lwe-AI ukuthi luqhubeke.",
-	"arrapi.aiApprove.denied": "Kwenqatshiwe. Uhlelo lwe-AI alukwazi ukwenza lokhu."
+	"arrapi.aiApprove.denied": "Kwenqatshiwe. Uhlelo lwe-AI alukwazi ukwenza lokhu.",
+	"arrapi.keys.browserSignIn": "Ngena ngesiphequluli ngaphandle kokhiye we-API ukuze uphathe okhiye bakho.",
+	"arrapi.keys.signInAgain": "Ngena futhi ukuze uphathe okhiye be-API.",
+	"arrapi.keys.revokeName": "Hoxisa {label}",
+	"arrapi.keys.everyone": "Okhiye bawo wonke umuntu",
+	"arrapi.keys.desc": "Vumela ezinye izinhlelo zenze egameni lakho. Ukhiye awenzi ngaphezu kwalokho okuvunyelwe.",
+	"arrapi.keys.scope": "Ongakwenza",
+	"arrapi.keys.scopeReadWrite": "Buka futhi ushintshe",
+	"arrapi.keys.scopeRead": "Bheka kuphela",
+	"arrapi.keys.scopeAll": "Konke ongakwenza",
+	"arrapi.keys.of": "Ukhiye ka-{owner}",
+	"arrapi.keys.setPassword": "<a>Setha iphasiwedi</a> ku-Akhawunti yami ukuze wenze noma uhoxise okhiye be-API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Ukungena nge-proxy ethenjwayo akukwazi ukuqinisekisa ukuthi nguwe. Ukuze wenze noma uhoxise okhiye be-API, cela umnikazi iphasiwedi ku-Izilungiselelo › Abantu."
 }

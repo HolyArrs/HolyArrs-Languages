@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Her bang ji vir dest pê dike",
 	"settings.api.openapiHint": "Tevahiya API di yek dosyeyê de, ji bo amûrên kodê",
 	"settings.api.openFile": "Dosyeyê veke",
-	"settings.api.exampleHint": "Pêşî di shella xwe de HOLYARRS_KEY bike kilîta xwe."
+	"settings.api.exampleHint": "Pêşî di shella xwe de HOLYARRS_KEY bike kilîta xwe.",
+	"settings.api.keysMine": "Kilîtên xwe li <a>Hesabê min</a> çêbike û vekişîne."
 }

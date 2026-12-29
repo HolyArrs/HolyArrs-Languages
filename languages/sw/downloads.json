@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Umeiongeza kwenye Maktaba",
 	"downloads.hl.addedAskYou": "Imeongezwa baada ya ombi lako",
 	"downloads.hpage.view": "Mwonekano wa historia",
-	"downloads.hpage.groups": "Kutoka kwa vikundi unavyofuatilia"
+	"downloads.hpage.groups": "Kutoka kwa vikundi unavyofuatilia",
+	"downloads.rm.hideNotImported": "Kile ambacho bado hakiko kwenye Maktaba yako hakitaingizwa kutoka hapa, na HolyArrs inaweza kukipakua tena.",
+	"downloads.ot.kindIndexerFlag": "alama ya indeksa",
+	"downloads.ot.k.indexer_flag": "Alama ya indeksa",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "Freeleech 75%",
+	"downloads.ot.flag.halfleech": "Nusu freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "Freeleech 25%",
+	"downloads.ot.flag.double_upload": "Upakiaji maradufu",
+	"downloads.ot.flag.internal": "Ya ndani",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Imekataliwa (nuked)",
+	"downloads.ot.flag.subtitles": "Ina manukuu",
+	"downloads.ot.flag.golden": "Dhahabu (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Imeidhinishwa (PassThePopcorn)"
 }

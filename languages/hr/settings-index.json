@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr popisi za gledanje",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr popis za gledanje zahtjevi client id ključ aplikacije",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Moj WeTrakr popis za gledanje",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr popis za gledanje zahtjevi prijava moj račun"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr popis za gledanje zahtjevi prijava moj račun",
+	"settings.index.account.keys-me.my-api-keys.label": "Moji API ključevi",
+	"settings.index.account.keys-me.my-api-keys.words": "api ključ token napravi opozovi poništi moj račun api key token make revoke reset my account"
 }

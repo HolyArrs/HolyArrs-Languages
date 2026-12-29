@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Кирүү барагында «Сырсөздү унуттуңузбу?» дегенди көрсөтүү",
 	"settings.signIn.forgotNote": "Ээси сервердин журналынан бир жолку кодду алат. Адамдар бирдиктүү кирүүнү колдонсо, муну өчүрүп коюңуз. reset-owner буйругу мурдагыдай эле иштейт.",
 	"settings.signIn.forgotShown": "«Сырсөздү унуттуңузбу?» күйүк",
-	"settings.signIn.forgotHidden": "«Сырсөздү унуттуңузбу?» өчүк"
+	"settings.signIn.forgotHidden": "«Сырсөздү унуттуңузбу?» өчүк",
+	"settings.signIn.apiKeysNoteMine": "Өзүңүздүкүн Менин аккаунтум бөлүмүндө түзүп, жокко чыгарыңыз"
 }

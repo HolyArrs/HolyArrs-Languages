@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "wklej tylko sam klucz, a nie cały link ani ciasteczko",
 	"server.sources.needs-your-browser-cookie": "{name} wymaga ciasteczka twojej przeglądarki",
 	"server.sources.needs-your-user-id-and-your": "{name} wymaga twojego identyfikatora użytkownika i passkey",
-	"server.sources.couldn-t-get-the-list-of": "nie udało się pobrać listy stron; sprawdź, czy HolyArrs ma dostęp do internetu"
+	"server.sources.couldn-t-get-the-list-of": "nie udało się pobrać listy stron; sprawdź, czy HolyArrs ma dostęp do internetu",
+	"server.accounts.sign-in-to-change-a-key-line": "zaloguj się, aby zmienić klucz; klucz nie może zmienić klucza",
+	"server.accounts.sign-in-to-make-an-api": "zaloguj się, aby utworzyć klucz API; klucz nie może go utworzyć",
+	"server.accounts.an-ai-key-needs-the-settings": "klucz AI wymaga uprawnienia do ustawień, tak jak podłączenie aplikacji AI",
+	"server.accounts.you-hold-as-many-api-keys": "masz już tyle kluczy API, ile może mieć jedna osoba; najpierw unieważnij któryś",
+	"server.accounts.sign-in-to-revoke-an-api": "zaloguj się, aby unieważnić klucz API; klucz nie może unieważnić klucza",
+	"server.accounts.that-label-is-kept-for-the": "ta etykieta jest zarezerwowana dla linku do kalendarza",
+	"server.accounts.sign-in-to-remove-an-app": "zaloguj się, aby usunąć logowanie aplikacji; klucz nie może go usunąć",
+	"server.accounts.manage-your-api-keys-on-the": "zarządzaj kluczami API pod głównym adresem HolyArrs; pod tym możesz mieć mniejsze uprawnienia",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "ukryć można tylko zadania zakończone lub nieudane; te nadal trwają",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; żaden plik nie jest przenoszony ani nie zmienia nazwy",
+	"server.migrate.its-library-folder-is-not-on-2": "jego folderu biblioteki {library} nie ma na tym serwerze i nie ma tu folderu biblioteki typu {folderkind}, do którego można go dodać; dodaj taki folder i zaimportuj ponownie"
 }

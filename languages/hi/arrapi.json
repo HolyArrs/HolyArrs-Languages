@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "मंज़ूर करें",
 	"arrapi.aiApprove.deny": "मना करें",
 	"arrapi.aiApprove.approved": "मंज़ूर हुआ। एआई ऐप से आगे बढ़ने को कहें।",
-	"arrapi.aiApprove.denied": "मना किया गया। एआई ऐप यह नहीं कर सकता।"
+	"arrapi.aiApprove.denied": "मना किया गया। एआई ऐप यह नहीं कर सकता।",
+	"arrapi.keys.browserSignIn": "अपनी कुंजियां मैनेज करने के लिए बिना API कुंजी के ब्राउज़र से साइन इन करें।",
+	"arrapi.keys.signInAgain": "API कुंजियां मैनेज करने के लिए फिर से साइन इन करें।",
+	"arrapi.keys.revokeName": "{label} रद्द करें",
+	"arrapi.keys.everyone": "सबकी कुंजियां",
+	"arrapi.keys.desc": "दूसरे ऐप को आपकी ओर से काम करने दें। कोई कुंजी कभी आपकी अनुमति से ज़्यादा नहीं करती।",
+	"arrapi.keys.scope": "यह क्या कर सकती है",
+	"arrapi.keys.scopeReadWrite": "देखना और बदलना",
+	"arrapi.keys.scopeRead": "सिर्फ़ देखना",
+	"arrapi.keys.scopeAll": "वह सब जो आप कर सकते हैं",
+	"arrapi.keys.of": "{owner} की कुंजी",
+	"arrapi.keys.setPassword": "API कुंजियां बनाने या रद्द करने के लिए मेरा अकाउंट में <a>पासवर्ड सेट करें</a>।",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "भरोसेमंद प्रॉक्सी साइन-इन से पक्का नहीं हो सकता कि यह आप ही हैं। API कुंजियां बनाने या रद्द करने के लिए सेटिंग › लोग में ओनर से पासवर्ड मांगें।"
 }

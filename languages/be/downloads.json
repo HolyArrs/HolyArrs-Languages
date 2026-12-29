@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Вы дадалі ў бібліятэку",
 	"downloads.hl.addedAskYou": "Дададзена паводле вашага запыту",
 	"downloads.hpage.view": "Выгляд гісторыі",
-	"downloads.hpage.groups": "Ад груп, за якімі вы сочыце"
+	"downloads.hpage.groups": "Ад груп, за якімі вы сочыце",
+	"downloads.rm.hideNotImported": "Тое, чаго яшчэ няма ў вашай бібліятэцы, не будзе імпартавана адсюль, і HolyArrs можа спампаваць гэта зноў.",
+	"downloads.ot.kindIndexerFlag": "пазнака індэксатара",
+	"downloads.ot.k.indexer_flag": "Пазнака індэксатара",
+	"downloads.ot.flag.freeleech": "Фрыліч",
+	"downloads.ot.flag.freeleech_75": "75% фрыліч",
+	"downloads.ot.flag.halfleech": "Палова фрыліча (50%)",
+	"downloads.ot.flag.freeleech_25": "25% фрыліч",
+	"downloads.ot.flag.double_upload": "Падвойная раздача",
+	"downloads.ot.flag.internal": "Унутраны",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Ёсць субцітры",
+	"downloads.ot.flag.golden": "Залаты (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Ухвалены (PassThePopcorn)"
 }

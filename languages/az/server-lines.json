@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "yalnız açarın özünü yapışdırın, bütöv keçid və ya kuki yox",
 	"server.sources.needs-your-browser-cookie": "{name} üçün brauzer kukiniz lazımdır",
 	"server.sources.needs-your-user-id-and-your": "{name} üçün istifadəçi id-niz və passkey-iniz lazımdır",
-	"server.sources.couldn-t-get-the-list-of": "saytların siyahısını almaq olmadı; HolyArrs-ın internetə çıxa bildiyini yoxlayın"
+	"server.sources.couldn-t-get-the-list-of": "saytların siyahısını almaq olmadı; HolyArrs-ın internetə çıxa bildiyini yoxlayın",
+	"server.accounts.sign-in-to-change-a-key-line": "açarı dəyişmək üçün daxil olun; açar açarı dəyişə bilməz",
+	"server.accounts.sign-in-to-make-an-api": "API açarı yaratmaq üçün daxil olun; açar açar yarada bilməz",
+	"server.accounts.an-ai-key-needs-the-settings": "AI açarına ayarlar icazəsi lazımdır, AI tətbiqi qoşmaq üçün lazım olduğu kimi",
+	"server.accounts.you-hold-as-many-api-keys": "bir şəxsə icazə verilən qədər API açarınız var; əvvəlcə birini ləğv edin",
+	"server.accounts.sign-in-to-revoke-an-api": "API açarını ləğv etmək üçün daxil olun; açar açarı ləğv edə bilməz",
+	"server.accounts.that-label-is-kept-for-the": "bu etiket təqvim keçidi üçün saxlanılıb",
+	"server.accounts.sign-in-to-remove-an-app": "tətbiq girişini silmək üçün daxil olun; açar onu silə bilməz",
+	"server.accounts.manage-your-api-keys-on-the": "API açarlarınızı HolyArrs-ın əsas ünvanında idarə edin; bu ünvanda icazəniz daha azdır",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "yalnız bitmiş və ya uğursuz tapşırıqları gizlətmək olar; bunlar hələ işləyir",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; heç bir fayl köçürülmür və adı dəyişdirilmir",
+	"server.migrate.its-library-folder-is-not-on-2": "onun Kitabxana qovluğu {library} bu serverdə yoxdur və onu əlavə etmək üçün burada {folderkind} Kitabxana qovluğu da yoxdur; birini əlavə edib yenidən idxal edin"
 }

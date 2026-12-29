@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "indsæt kun selve nøglen, ikke et helt link eller en cookie",
 	"server.sources.needs-your-browser-cookie": "{name} kræver din browsercookie",
 	"server.sources.needs-your-user-id-and-your": "{name} kræver dit bruger-id og din passkey",
-	"server.sources.couldn-t-get-the-list-of": "kunne ikke hente listen over sider; tjek, at HolyArrs kan nå internettet"
+	"server.sources.couldn-t-get-the-list-of": "kunne ikke hente listen over sider; tjek, at HolyArrs kan nå internettet",
+	"server.accounts.sign-in-to-change-a-key-line": "log ind for at ændre en nøgle; en nøgle kan ikke ændre en",
+	"server.accounts.sign-in-to-make-an-api": "log ind for at lave en API-nøgle; en nøgle kan ikke lave en",
+	"server.accounts.an-ai-key-needs-the-settings": "en AI-nøgle kræver tilladelsen til indstillinger, ligesom når en AI-app forbindes",
+	"server.accounts.you-hold-as-many-api-keys": "du har så mange API-nøgler, som en person må; træk en tilbage først",
+	"server.accounts.sign-in-to-revoke-an-api": "log ind for at trække en API-nøgle tilbage; en nøgle kan ikke trække en tilbage",
+	"server.accounts.that-label-is-kept-for-the": "det navn er forbeholdt kalenderlinket",
+	"server.accounts.sign-in-to-remove-an-app": "log ind for at fjerne et app-login; en nøgle kan ikke fjerne et",
+	"server.accounts.manage-your-api-keys-on-the": "styr dine API-nøgler på HolyArrs' hovedadresse; på denne må du mindre",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "kun færdige eller mislykkede opgaver kan skjules; disse kører stadig",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; ingen fil flyttes eller omdøbes",
+	"server.migrate.its-library-folder-is-not-on-2": "biblioteksmappen {library} findes ikke på denne server, og her er ingen biblioteksmappe til {folderkind} at tilføje den til; tilføj en og importér igen"
 }

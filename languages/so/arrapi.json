@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Ansixi",
 	"arrapi.aiApprove.deny": "Diid",
 	"arrapi.aiApprove.approved": "La ansixiyay. Abka AI u sheeg inuu sii wado.",
-	"arrapi.aiApprove.denied": "La diiday. Abka AI tan ma samayn karo."
+	"arrapi.aiApprove.denied": "La diiday. Abka AI tan ma samayn karo.",
+	"arrapi.keys.browserSignIn": "Ka gal browser-ka adigoon isticmaalin furaha API si aad u maamusho furayaashaada.",
+	"arrapi.keys.signInAgain": "Mar kale gal si aad u maamusho furayaasha API.",
+	"arrapi.keys.revokeName": "Ka noqo {label}",
+	"arrapi.keys.everyone": "Furayaasha qof walba",
+	"arrapi.keys.desc": "U oggolow apps kale inay adiga kaa wakiil ahaadaan. Furuhu waligiis ma sameeyo wax ka badan waxaad adigu samayn karto.",
+	"arrapi.keys.scope": "Waxa uu samayn karo",
+	"arrapi.keys.scopeReadWrite": "Arag oo beddel",
+	"arrapi.keys.scopeRead": "Arag kaliya",
+	"arrapi.keys.scopeAll": "Wax kasta oo aad samayn karto",
+	"arrapi.keys.of": "Furaha {owner}",
+	"arrapi.keys.setPassword": "<a>Samee erayga sirta ah</a> ee Akoonkayga si aad u samayso ama uga noqoto furayaasha API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Gelitaanka proxy-ga la aaminay ma xaqiijin karo inay adiga tahay. Si aad u samayso ama uga noqoto furayaasha API, milkiilaha ka codso eray sir ah oo ku jira Dejimaha › Dadka."
 }

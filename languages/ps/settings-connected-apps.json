@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "کاروونکي او لاسرسی › غوښتنې",
 	"settings.requestApps.howTitle": "څنګه یو ونښلوئ",
 	"settings.requestApps.how": "د غوښتنو په اپ کې، HolyArrs د Sonarr یا Radarr سرور په توګه د دې سرور له پتې او API کیلي سره ورزیات کړئ. بیا یې غوښتنې د نورو په څیر HolyArrs ته رسیږي.",
-	"settings.requestApps.keyLink": "په API کیلي ګانو کې یوه API کیلي ترلاسه کړئ ›",
+	"settings.requestApps.keyLink": "په تنظیمات › API کې د Sonarr یا Radarr کیلي ترلاسه کړئ",
 	"settings.downloadApps.intro": "د ډاونلوډ او انډېکسر اپونه یو ځل په ډاونلوډونو کې تنظیمیږي.",
 	"settings.downloadApps.downloaders": "ډاونلوډرونه",
 	"settings.downloadApps.downloadersWhat": "qBittorrent، SABnzbd او نور د ډاونلوډ اپونه",

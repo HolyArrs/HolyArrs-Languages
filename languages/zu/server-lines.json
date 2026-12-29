@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "namathisela ukhiye uwodwa kuphela, hhayi isixhumanisi sonke noma ikhukhi",
 	"server.sources.needs-your-browser-cookie": "{name} idinga ikhukhi lesiphequluli sakho",
 	"server.sources.needs-your-user-id-and-your": "{name} idinga i-user id yakho ne-passkey yakho",
-	"server.sources.couldn-t-get-the-list-of": "akukwazanga ukuthola uhlu lwamasayithi; hlola ukuthi i-HolyArrs iyakwazi ukufinyelela i-inthanethi"
+	"server.sources.couldn-t-get-the-list-of": "akukwazanga ukuthola uhlu lwamasayithi; hlola ukuthi i-HolyArrs iyakwazi ukufinyelela i-inthanethi",
+	"server.accounts.sign-in-to-change-a-key-line": "ngena ukuze ushintshe ukhiye; ukhiye awukwazi ukushintsha ukhiye",
+	"server.accounts.sign-in-to-make-an-api": "ngena ukuze wenze ukhiye we-API; ukhiye awukwazi ukwenza ukhiye",
+	"server.accounts.an-ai-key-needs-the-settings": "ukhiye we-AI udinga imvume yezilungiselelo, njengokuxhuma uhlelo lwe-AI",
+	"server.accounts.you-hold-as-many-api-keys": "unokhiye be-API abaningi ngendlela umuntu avunyelwe ngayo; hoxisa owodwa kuqala",
+	"server.accounts.sign-in-to-revoke-an-api": "ngena ukuze uhoxise ukhiye we-API; ukhiye awukwazi ukuhoxisa ukhiye",
+	"server.accounts.that-label-is-kept-for-the": "lelo gama ligcinelwe isixhumanisi sekhalenda",
+	"server.accounts.sign-in-to-remove-an-app": "ngena ukuze ususe ukungena kohlelo; ukhiye awukwazi ukukususa",
+	"server.accounts.manage-your-api-keys-on-the": "phatha okhiye bakho be-API ekhelini eliyinhloko le-HolyArrs; kuleli ungase ukwazi ukwenza okuncane",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "yimisebenzi eqediwe noma ehlulekile kuphela engafihlwa; le isaqhubeka",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; alikho ifayela elihanjiswayo noma eliqanjwa kabusha",
+	"server.migrate.its-library-folder-is-not-on-2": "ifolda yayo yoMtapo {library} ayikho kule seva, futhi ayikho ifolda yoMtapo ye-{folderkind} lapha ezoyengezwa kuyo; engeza eyodwa bese ungenisa futhi"
 }

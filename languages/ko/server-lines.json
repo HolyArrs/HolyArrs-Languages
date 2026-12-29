@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "전체 링크나 쿠키가 아닌 키만 붙여 넣으세요",
 	"server.sources.needs-your-browser-cookie": "{name}에는 내 브라우저 쿠키가 필요합니다",
 	"server.sources.needs-your-user-id-and-your": "{name}에는 내 사용자 ID와 passkey가 필요합니다",
-	"server.sources.couldn-t-get-the-list-of": "사이트 목록을 받지 못했습니다. HolyArrs가 인터넷에 연결되는지 확인하세요"
+	"server.sources.couldn-t-get-the-list-of": "사이트 목록을 받지 못했습니다. HolyArrs가 인터넷에 연결되는지 확인하세요",
+	"server.accounts.sign-in-to-change-a-key-line": "키를 변경하려면 로그인하세요. 키로는 키를 변경할 수 없습니다",
+	"server.accounts.sign-in-to-make-an-api": "API 키를 만들려면 로그인하세요. 키로는 키를 만들 수 없습니다",
+	"server.accounts.an-ai-key-needs-the-settings": "AI 앱을 연결할 때처럼 AI 키에는 설정 권한이 필요합니다",
+	"server.accounts.you-hold-as-many-api-keys": "한 사람이 가질 수 있는 API 키를 모두 사용 중입니다. 먼저 하나를 폐기하세요",
+	"server.accounts.sign-in-to-revoke-an-api": "API 키를 폐기하려면 로그인하세요. 키로는 키를 폐기할 수 없습니다",
+	"server.accounts.that-label-is-kept-for-the": "이 라벨은 캘린더 링크용으로 예약되어 있습니다",
+	"server.accounts.sign-in-to-remove-an-app": "앱 로그인을 삭제하려면 로그인하세요. 키로는 삭제할 수 없습니다",
+	"server.accounts.manage-your-api-keys-on-the": "API 키는 HolyArrs 기본 주소에서 관리하세요. 이 주소에서는 할 수 있는 일이 제한될 수 있습니다",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "완료되었거나 실패한 작업만 숨길 수 있습니다. 이 작업은 아직 실행 중입니다",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}. 파일을 옮기거나 이름을 바꾸지 않습니다",
+	"server.migrate.its-library-folder-is-not-on-2": "라이브러리 폴더 {library}이(가) 이 서버에 없고, 추가할 {folderkind} 라이브러리 폴더도 없습니다. 하나를 추가한 뒤 다시 가져오세요"
 }

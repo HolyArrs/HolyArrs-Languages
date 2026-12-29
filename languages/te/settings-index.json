@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr వాచ్‌లిస్ట్‌లు",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr వాచ్‌లిస్ట్ రిక్వెస్ట్‌లు client id యాప్ కీ",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "నా WeTrakr వాచ్‌లిస్ట్",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr వాచ్‌లిస్ట్ రిక్వెస్ట్‌లు సైన్ ఇన్ నా ఖాతా"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr వాచ్‌లిస్ట్ రిక్వెస్ట్‌లు సైన్ ఇన్ నా ఖాతా",
+	"settings.index.account.keys-me.my-api-keys.label": "నా API కీలు",
+	"settings.index.account.keys-me.my-api-keys.words": "api కీ key token టోకెన్ సృష్టించు రద్దు రీసెట్ నా ఖాతా"
 }

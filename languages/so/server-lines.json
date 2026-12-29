@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "ku dheji furaha qudhiisa oo keliya, ma aha xiriiriye ama cookie oo dhan",
 	"server.sources.needs-your-browser-cookie": "{name} wuxuu u baahan yahay cookie-ga biraawsarkaaga",
 	"server.sources.needs-your-user-id-and-your": "{name} wuxuu u baahan yahay ID-gaaga isticmaalaha iyo passkey-gaaga",
-	"server.sources.couldn-t-get-the-list-of": "liiska bogagga lama heli karin; hubi in HolyArrs gaari karo internetka"
+	"server.sources.couldn-t-get-the-list-of": "liiska bogagga lama heli karin; hubi in HolyArrs gaari karo internetka",
+	"server.accounts.sign-in-to-change-a-key-line": "gal si aad u beddesho furaha; furuhu mid kale ma beddeli karo",
+	"server.accounts.sign-in-to-make-an-api": "gal si aad u samayso furaha API; furuhu mid ma samayn karo",
+	"server.accounts.an-ai-key-needs-the-settings": "furaha AI wuxuu u baahan yahay oggolaanshaha dejimaha, sida marka la xirayo app AI ah",
+	"server.accounts.you-hold-as-many-api-keys": "waxaad haysataa tirada ugu badan ee furayaasha API ee qofku yeelan karo; marka hore mid ka noqo",
+	"server.accounts.sign-in-to-revoke-an-api": "gal si aad uga noqoto furaha API; furuhu mid kama noqon karo",
+	"server.accounts.that-label-is-kept-for-the": "magacaas waxaa loo hayaa xiriiriyaha jadwalka",
+	"server.accounts.sign-in-to-remove-an-app": "gal si aad u saarto gelitaanka app; furuhu ma saari karo",
+	"server.accounts.manage-your-api-keys-on-the": "furayaashaada API ka maamul ciwaanka weyn ee HolyArrs; kan waxaad ka samayn kartaa wax ka yar",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "kaliya hawlaha dhammaaday ama fashilmay ayaa la qarin karaa; kuwan weli way socdaan",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; fayl lama rarayo magacna lama beddelayo",
+	"server.migrate.its-library-folder-is-not-on-2": "galkiisa Maktabadda {library} kuma jiro server-kan, halkanna ma leh gal Maktabad oo {folderkind} ah oo lagu daro; mid ku dar oo mar kale soo geli"
 }

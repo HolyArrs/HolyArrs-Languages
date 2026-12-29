@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Te li Pirtûkxaneyê zêde kir",
 	"downloads.hl.addedAskYou": "Piştî daxwaza te hat lêzêdekirin",
 	"downloads.hpage.view": "Dîtina Raboriyê",
-	"downloads.hpage.groups": "Ji komên ku tu dişopînî"
+	"downloads.hpage.groups": "Ji komên ku tu dişopînî",
+	"downloads.rm.hideNotImported": "Tiştê ku hîn ne di Pirtûkxaneya te de ye ji vir nayê têxistin, û dibe ku HolyArrs wî dîsa daxîne.",
+	"downloads.ot.kindIndexerFlag": "nîşana îndekserê",
+	"downloads.ot.k.indexer_flag": "Nîşana îndekserê",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Nîv freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "Barkirina ducarî",
+	"downloads.ot.flag.internal": "Navxweyî",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Binnivîs heye",
+	"downloads.ot.flag.golden": "Zêrîn (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Pejirandî (PassThePopcorn)"
 }

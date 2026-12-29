@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "موافقة",
 	"arrapi.aiApprove.deny": "رفض",
 	"arrapi.aiApprove.approved": "تمت الموافقة. أخبر تطبيق الذكاء الاصطناعي بالمتابعة.",
-	"arrapi.aiApprove.denied": "تم الرفض. لا يمكن لتطبيق الذكاء الاصطناعي فعل ذلك."
+	"arrapi.aiApprove.denied": "تم الرفض. لا يمكن لتطبيق الذكاء الاصطناعي فعل ذلك.",
+	"arrapi.keys.browserSignIn": "سجّل الدخول عبر المتصفح من دون مفتاح API لإدارة مفاتيحك.",
+	"arrapi.keys.signInAgain": "سجّل الدخول مرة أخرى لإدارة مفاتيح API.",
+	"arrapi.keys.revokeName": "إلغاء {label}",
+	"arrapi.keys.everyone": "مفاتيح الجميع",
+	"arrapi.keys.desc": "اسمح للتطبيقات الأخرى بالتصرف باسمك. لا يفعل المفتاح أبدًا أكثر مما يحق لك.",
+	"arrapi.keys.scope": "ما يُسمح له بفعله",
+	"arrapi.keys.scopeReadWrite": "الاطلاع والتغيير",
+	"arrapi.keys.scopeRead": "الاطلاع فقط",
+	"arrapi.keys.scopeAll": "كل ما يحق لك فعله",
+	"arrapi.keys.of": "مفتاح {owner}",
+	"arrapi.keys.setPassword": "<a>عيّن كلمة مرور</a> في حسابي لإنشاء مفاتيح API أو إلغائها.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "تسجيل الدخول عبر وكيل موثوق لا يمكنه تأكيد هويتك. لإنشاء مفاتيح API أو إلغائها، اطلب من المالك كلمة مرور في الإعدادات › الأشخاص."
 }

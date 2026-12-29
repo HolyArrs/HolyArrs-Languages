@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "هر درخواست از اینجا شروع می‌شود",
 	"settings.api.openapiHint": "کل API در یک فایل، برای ابزارهای کد",
 	"settings.api.openFile": "باز کردن فایل",
-	"settings.api.exampleHint": "اول در شل خودت HOLYARRS_KEY را روی کلیدت بگذار."
+	"settings.api.exampleHint": "اول در شل خودت HOLYARRS_KEY را روی کلیدت بگذار.",
+	"settings.api.keysMine": "کلیدهای خودت را در <a>حساب من</a> بساز و باطل کن."
 }

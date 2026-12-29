@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "cole apenas a chave, não um link inteiro nem um cookie",
 	"server.sources.needs-your-browser-cookie": "{name} precisa do cookie do seu navegador",
 	"server.sources.needs-your-user-id-and-your": "{name} precisa do seu ID de usuário e da sua passkey",
-	"server.sources.couldn-t-get-the-list-of": "não foi possível obter a lista de sites; confira se o HolyArrs consegue acessar a internet"
+	"server.sources.couldn-t-get-the-list-of": "não foi possível obter a lista de sites; confira se o HolyArrs consegue acessar a internet",
+	"server.accounts.sign-in-to-change-a-key-line": "entre para alterar uma chave; uma chave não pode alterar outra",
+	"server.accounts.sign-in-to-make-an-api": "entre para criar uma chave de API; uma chave não pode criar outra",
+	"server.accounts.an-ai-key-needs-the-settings": "uma chave de AI exige a permissão de configurações, assim como conectar um app de AI",
+	"server.accounts.you-hold-as-many-api-keys": "você já tem o máximo de chaves de API por pessoa; revogue uma antes",
+	"server.accounts.sign-in-to-revoke-an-api": "entre para revogar uma chave de API; uma chave não pode revogar outra",
+	"server.accounts.that-label-is-kept-for-the": "esse nome é reservado para o link do calendário",
+	"server.accounts.sign-in-to-remove-an-app": "entre para remover o login de um app; uma chave não pode remover",
+	"server.accounts.manage-your-api-keys-on-the": "gerencie suas chaves de API no endereço principal do HolyArrs; neste você pode fazer menos",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "só tarefas concluídas ou com falha podem ser ocultadas; estas ainda estão em andamento",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; nenhum arquivo é movido nem renomeado",
+	"server.migrate.its-library-folder-is-not-on-2": "a pasta da Biblioteca {library} não está neste servidor, e não há aqui uma pasta da Biblioteca de {folderkind} para incluí-lo; adicione uma e importe de novo"
 }

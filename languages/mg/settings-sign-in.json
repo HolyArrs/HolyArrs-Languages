@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Asehoy eo amin'ny pejy fidirana ny Hadino ny tenimiafina?",
 	"settings.signIn.forgotNote": "Mahazo kaody azo ampiasaina indray mandeha avy amin'ny firaketan'ny lohamilina ny tompony. Atsaharo ity raha miditra amin'ny fidirana tokana ny olona. Mbola mandeha ihany ny baiko reset-owner.",
 	"settings.signIn.forgotShown": "Mandeha ny Hadino ny tenimiafina?",
-	"settings.signIn.forgotHidden": "Natsahatra ny Hadino ny tenimiafina?"
+	"settings.signIn.forgotHidden": "Natsahatra ny Hadino ny tenimiafina?",
+	"settings.signIn.apiKeysNoteMine": "Foronina sy foanana ao amin'ny Kaontiko ny anao manokana"
 }

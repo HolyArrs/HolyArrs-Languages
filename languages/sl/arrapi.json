@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Odobri",
 	"arrapi.aiApprove.deny": "Zavrni",
 	"arrapi.aiApprove.approved": "Odobreno. Povej aplikaciji UI, naj nadaljuje.",
-	"arrapi.aiApprove.denied": "Zavrnjeno. Aplikacija UI tega ne more narediti."
+	"arrapi.aiApprove.denied": "Zavrnjeno. Aplikacija UI tega ne more narediti.",
+	"arrapi.keys.browserSignIn": "Za upravljanje ključev se prijavite v brskalniku brez ključa API.",
+	"arrapi.keys.signInAgain": "Za upravljanje ključev API se znova prijavite.",
+	"arrapi.keys.revokeName": "Prekliči {label}",
+	"arrapi.keys.everyone": "Ključi vseh",
+	"arrapi.keys.desc": "Drugim aplikacijam dovolite, da delujejo v vašem imenu. Ključ nikoli ne zmore več kot vi.",
+	"arrapi.keys.scope": "Kaj sme",
+	"arrapi.keys.scopeReadWrite": "Ogled in spreminjanje",
+	"arrapi.keys.scopeRead": "Samo ogled",
+	"arrapi.keys.scopeAll": "Vse, kar smete vi",
+	"arrapi.keys.of": "Ključ uporabnika {owner}",
+	"arrapi.keys.setPassword": "Za ustvarjanje in preklic ključev API v Moj račun <a>nastavite geslo</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Prijava prek zaupanja vrednega posrednika ne potrdi, da ste to vi. Za ustvarjanje in preklic ključev API prosite lastnika za geslo v Nastavitve › Osebe."
 }

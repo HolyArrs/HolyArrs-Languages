@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Passwort vergessen? auf der Anmeldeseite zeigen",
 	"settings.signIn.forgotNote": "Der Besitzer bekommt einen Einmalcode aus dem Server-Log. Schalte es aus, wenn sich alle per Single Sign-on anmelden. Der Befehl reset-owner funktioniert weiter.",
 	"settings.signIn.forgotShown": "Passwort vergessen? ist an",
-	"settings.signIn.forgotHidden": "Passwort vergessen? ist aus"
+	"settings.signIn.forgotHidden": "Passwort vergessen? ist aus",
+	"settings.signIn.apiKeysNoteMine": "Eigene Schlüssel unter Mein Konto erstellen und widerrufen"
 }

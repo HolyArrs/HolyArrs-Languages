@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "ಕೀಯನ್ನು ಮಾತ್ರ ಅಂಟಿಸಿ, ಪೂರ್ಣ ಲಿಂಕ್ ಅಥವಾ ಕುಕೀ ಅಲ್ಲ",
 	"server.sources.needs-your-browser-cookie": "{name} ಗೆ ನಿಮ್ಮ ಬ್ರೌಸರ್ ಕುಕೀ ಬೇಕು",
 	"server.sources.needs-your-user-id-and-your": "{name} ಗೆ ನಿಮ್ಮ ಬಳಕೆದಾರ ID ಮತ್ತು ಪಾಸ್‌ಕೀ ಬೇಕು",
-	"server.sources.couldn-t-get-the-list-of": "ಸೈಟ್‌ಗಳ ಪಟ್ಟಿಯನ್ನು ಪಡೆಯಲಾಗಲಿಲ್ಲ; HolyArrs ಇಂಟರ್ನೆಟ್ ತಲುಪಬಲ್ಲದೇ ಎಂದು ಪರಿಶೀಲಿಸಿ"
+	"server.sources.couldn-t-get-the-list-of": "ಸೈಟ್‌ಗಳ ಪಟ್ಟಿಯನ್ನು ಪಡೆಯಲಾಗಲಿಲ್ಲ; HolyArrs ಇಂಟರ್ನೆಟ್ ತಲುಪಬಲ್ಲದೇ ಎಂದು ಪರಿಶೀಲಿಸಿ",
+	"server.accounts.sign-in-to-change-a-key-line": "ಕೀ ಬದಲಾಯಿಸಲು ಸೈನ್ ಇನ್ ಮಾಡಿ; ಕೀ ಮೂಲಕ ಕೀ ಬದಲಾಯಿಸಲಾಗದು",
+	"server.accounts.sign-in-to-make-an-api": "API ಕೀ ಮಾಡಲು ಸೈನ್ ಇನ್ ಮಾಡಿ; ಕೀ ಮೂಲಕ ಕೀ ಮಾಡಲಾಗದು",
+	"server.accounts.an-ai-key-needs-the-settings": "AI ಆ್ಯಪ್ ಸಂಪರ್ಕಿಸುವಂತೆಯೇ AI ಕೀಗೆ ಸೆಟ್ಟಿಂಗ್ಸ್ ಅನುಮತಿ ಬೇಕು",
+	"server.accounts.you-hold-as-many-api-keys": "ಒಬ್ಬರಿಗೆ ಅನುಮತಿಸಿರುವಷ್ಟು API ಕೀಗಳು ನಿಮ್ಮಲ್ಲಿವೆ; ಮೊದಲು ಒಂದನ್ನು ಹಿಂಪಡೆಯಿರಿ",
+	"server.accounts.sign-in-to-revoke-an-api": "API ಕೀ ಹಿಂಪಡೆಯಲು ಸೈನ್ ಇನ್ ಮಾಡಿ; ಕೀ ಮೂಲಕ ಕೀ ಹಿಂಪಡೆಯಲಾಗದು",
+	"server.accounts.that-label-is-kept-for-the": "ಆ ಲೇಬಲ್ ಅನ್ನು ಕ್ಯಾಲೆಂಡರ್ ಲಿಂಕ್‌ಗಾಗಿ ಕಾದಿರಿಸಲಾಗಿದೆ",
+	"server.accounts.sign-in-to-remove-an-app": "ಆ್ಯಪ್ ಸೈನ್-ಇನ್ ತೆಗೆಯಲು ಸೈನ್ ಇನ್ ಮಾಡಿ; ಕೀ ಮೂಲಕ ತೆಗೆಯಲಾಗದು",
+	"server.accounts.manage-your-api-keys-on-the": "ನಿಮ್ಮ API ಕೀಗಳನ್ನು HolyArrs ನ ಮುಖ್ಯ ವಿಳಾಸದಲ್ಲಿ ನಿರ್ವಹಿಸಿ; ಈ ವಿಳಾಸದಲ್ಲಿ ನೀವು ಕಡಿಮೆ ಮಾಡಬಹುದು",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "ಮುಗಿದ ಅಥವಾ ವಿಫಲವಾದ ಜಾಬ್‌ಗಳನ್ನು ಮಾತ್ರ ಮರೆಮಾಡಬಹುದು; ಇವು ಇನ್ನೂ ನಡೆಯುತ್ತಿವೆ",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; ಯಾವುದೇ ಫೈಲ್ ಸರಿಸಲಾಗುವುದಿಲ್ಲ ಅಥವಾ ಮರುಹೆಸರಿಸಲಾಗುವುದಿಲ್ಲ",
+	"server.migrate.its-library-folder-is-not-on-2": "ಅದರ ಲೈಬ್ರರಿ ಫೋಲ್ಡರ್ {library} ಈ ಸರ್ವರ್‌ನಲ್ಲಿ ಇಲ್ಲ, ಮತ್ತು ಅದನ್ನು ಸೇರಿಸಲು ಇಲ್ಲಿ {folderkind} ಲೈಬ್ರರಿ ಫೋಲ್ಡರ್ ಇಲ್ಲ; ಒಂದನ್ನು ಸೇರಿಸಿ ಮತ್ತೆ ಆಮದು ಮಾಡಿ"
 }

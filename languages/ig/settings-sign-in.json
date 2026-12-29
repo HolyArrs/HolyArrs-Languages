@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Gosi “I chefuru paswọọdụ?” na peeji mbanye",
 	"settings.signIn.forgotNote": "Onye nwe ya na-enweta koodu a na-eji otu ugboro site na ndekọ sava. Gbanyụọ ya ma ndị mmadụ na-eji otu mbanye maka ngwa niile abanye. Iwu reset-owner ka na-arụ ọrụ.",
 	"settings.signIn.forgotShown": "A gbanyere “I chefuru paswọọdụ?”",
-	"settings.signIn.forgotHidden": "A gbanyụrụ “I chefuru paswọọdụ?”"
+	"settings.signIn.forgotHidden": "A gbanyụrụ “I chefuru paswọọdụ?”",
+	"settings.signIn.apiKeysNoteMine": "Mepụta ma kagbuo ikike nke gị n'Akaụntụ m"
 }

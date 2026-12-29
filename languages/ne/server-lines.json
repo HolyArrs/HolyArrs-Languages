@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "पूरै लिङ्क वा कुकी होइन, कुञ्जी मात्र टाँस्नुहोस्",
 	"server.sources.needs-your-browser-cookie": "{name} लाई तपाईंको ब्राउजर कुकी चाहिन्छ",
 	"server.sources.needs-your-user-id-and-your": "{name} लाई तपाईंको user id र passkey चाहिन्छ",
-	"server.sources.couldn-t-get-the-list-of": "साइटहरूको सूची ल्याउन सकिएन; HolyArrs इन्टरनेटसम्म पुग्न सक्छ कि जाँच्नुहोस्"
+	"server.sources.couldn-t-get-the-list-of": "साइटहरूको सूची ल्याउन सकिएन; HolyArrs इन्टरनेटसम्म पुग्न सक्छ कि जाँच्नुहोस्",
+	"server.accounts.sign-in-to-change-a-key-line": "कुञ्जी बदल्न साइन इन गर्नुहोस्; कुञ्जीले कुञ्जी बदल्न सक्दैन",
+	"server.accounts.sign-in-to-make-an-api": "API कुञ्जी बनाउन साइन इन गर्नुहोस्; कुञ्जीले कुञ्जी बनाउन सक्दैन",
+	"server.accounts.an-ai-key-needs-the-settings": "AI एप जोड्दा जस्तै AI कुञ्जीलाई सेटिङ अनुमति चाहिन्छ",
+	"server.accounts.you-hold-as-many-api-keys": "एक व्यक्तिले राख्न पाउने जति API कुञ्जी तपाईंसँग छन्; पहिले एउटा रद्द गर्नुहोस्",
+	"server.accounts.sign-in-to-revoke-an-api": "API कुञ्जी रद्द गर्न साइन इन गर्नुहोस्; कुञ्जीले कुञ्जी रद्द गर्न सक्दैन",
+	"server.accounts.that-label-is-kept-for-the": "त्यो लेबल क्यालेन्डर लिङ्कका लागि राखिएको छ",
+	"server.accounts.sign-in-to-remove-an-app": "एप साइन इन हटाउन साइन इन गर्नुहोस्; कुञ्जीले हटाउन सक्दैन",
+	"server.accounts.manage-your-api-keys-on-the": "आफ्ना API कुञ्जीहरू HolyArrs को मुख्य ठेगानामा व्यवस्थापन गर्नुहोस्; यो ठेगानामा तपाईंको अनुमति कम हुन सक्छ",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "सकिएका वा असफल काम मात्र लुकाउन सकिन्छ; यी अझै चलिरहेका छन्",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; कुनै फाइल सारिँदैन वा नाम बदलिँदैन",
+	"server.migrate.its-library-folder-is-not-on-2": "यसको लाइब्रेरी फोल्डर {library} यो सर्भरमा छैन, र थप्नका लागि यहाँ {folderkind} लाइब्रेरी फोल्डर पनि छैन; एउटा थपेर फेरि आयात गर्नुहोस्"
 }

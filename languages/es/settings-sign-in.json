@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Mostrar ¿Olvidaste la contraseña? en la página de inicio de sesión",
 	"settings.signIn.forgotNote": "El propietario recibe un código de un solo uso del registro del servidor. Apágalo si se entra con inicio de sesión único. El comando reset-owner sigue funcionando.",
 	"settings.signIn.forgotShown": "¿Olvidaste la contraseña? está activado",
-	"settings.signIn.forgotHidden": "¿Olvidaste la contraseña? está desactivado"
+	"settings.signIn.forgotHidden": "¿Olvidaste la contraseña? está desactivado",
+	"settings.signIn.apiKeysNoteMine": "Crea y revoca las tuyas en Mi cuenta"
 }

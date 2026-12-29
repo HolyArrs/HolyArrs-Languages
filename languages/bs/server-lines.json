@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "zalijepi samo ključ, a ne cijeli link ili kolačić",
 	"server.sources.needs-your-browser-cookie": "{name} treba kolačić tvog preglednika",
 	"server.sources.needs-your-user-id-and-your": "{name} treba tvoj korisnički id i passkey",
-	"server.sources.couldn-t-get-the-list-of": "spisak stranica nije se mogao preuzeti; provjeri može li HolyArrs pristupiti internetu"
+	"server.sources.couldn-t-get-the-list-of": "spisak stranica nije se mogao preuzeti; provjeri može li HolyArrs pristupiti internetu",
+	"server.accounts.sign-in-to-change-a-key-line": "prijavi se da promijeniš ključ; ključ ne može mijenjati ključeve",
+	"server.accounts.sign-in-to-make-an-api": "prijavi se da napraviš API ključ; ključ ne može praviti ključeve",
+	"server.accounts.an-ai-key-needs-the-settings": "AI ključ traži dozvolu za postavke, kao i povezivanje AI aplikacije",
+	"server.accounts.you-hold-as-many-api-keys": "imaš najveći broj API ključeva po osobi; prvo opozovi jedan",
+	"server.accounts.sign-in-to-revoke-an-api": "prijavi se da opozoveš API ključ; ključ ne može opozivati ključeve",
+	"server.accounts.that-label-is-kept-for-the": "ta oznaka je rezervisana za link kalendara",
+	"server.accounts.sign-in-to-remove-an-app": "prijavi se da ukloniš prijavu aplikacije; ključ je ne može ukloniti",
+	"server.accounts.manage-your-api-keys-on-the": "upravljaj svojim API ključevima na glavnoj HolyArrs adresi; na ovoj smiješ manje",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "sakriti se mogu samo završeni ili neuspjeli zadaci; ovi još rade",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; nijedna datoteka se ne premješta niti preimenuje",
+	"server.migrate.its-library-folder-is-not-on-2": "njegov folder biblioteke {library} nije na ovom serveru, a ovdje nema foldera biblioteke vrste {folderkind} kojem bi se dodao; dodaj jedan i uvezi ponovo"
 }

@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Wys Wagwoord vergeet? op die aanmeldbladsy",
 	"settings.signIn.forgotNote": "Die eienaar kry 'n eenmalige kode uit die bedienerlog. Skakel dit af as mense deur enkelaanmelding aanmeld. Die reset-owner-opdrag werk steeds.",
 	"settings.signIn.forgotShown": "Wagwoord vergeet? is aan",
-	"settings.signIn.forgotHidden": "Wagwoord vergeet? is af"
+	"settings.signIn.forgotHidden": "Wagwoord vergeet? is af",
+	"settings.signIn.apiKeysNoteMine": "Maak en herroep jou eie in My rekening"
 }

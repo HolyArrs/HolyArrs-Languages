@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "waħħal biss iċ-ċavetta nnifisha, mhux link jew cookie sħiħ",
 	"server.sources.needs-your-browser-cookie": "{name} jeħtieġ il-cookie tal-brawżer tiegħek",
 	"server.sources.needs-your-user-id-and-your": "{name} jeħtieġ il-user id u l-passkey tiegħek",
-	"server.sources.couldn-t-get-the-list-of": "ma setax iġib il-lista tas-siti; iċċekkja li HolyArrs jista' jilħaq l-internet"
+	"server.sources.couldn-t-get-the-list-of": "ma setax iġib il-lista tas-siti; iċċekkja li HolyArrs jista' jilħaq l-internet",
+	"server.accounts.sign-in-to-change-a-key-line": "idħol biex tibdel ċavetta; ċavetta ma tistax tibdel ċavetta",
+	"server.accounts.sign-in-to-make-an-api": "idħol biex toħloq ċavetta API; ċavetta ma tistax toħloq oħra",
+	"server.accounts.an-ai-key-needs-the-settings": "ċavetta AI teħtieġ il-permess għas-settings, bħalma jeħtieġ il-konnessjoni ta' app AI",
+	"server.accounts.you-hold-as-many-api-keys": "għandek l-akbar numru ta' ċwievet API li persuna jista' jkollha; l-ewwel irrevoka waħda",
+	"server.accounts.sign-in-to-revoke-an-api": "idħol biex tirrevoka ċavetta API; ċavetta ma tistax tirrevoka ċavetta",
+	"server.accounts.that-label-is-kept-for-the": "dik it-tikketta hija riservata għall-link tal-kalendarju",
+	"server.accounts.sign-in-to-remove-an-app": "idħol biex tneħħi d-dħul ta' app; ċavetta ma tistax tneħħih",
+	"server.accounts.manage-your-api-keys-on-the": "immaniġġja ċ-ċwievet API tiegħek fuq l-indirizz ewlieni ta' HolyArrs; fuq dan tista' tagħmel inqas",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "xogħlijiet lesti jew falluti biss jistgħu jinħbew; dawn għadhom għaddejjin",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; ebda fajl ma jiġi mċaqlaq jew imsemmi mill-ġdid",
+	"server.migrate.its-library-folder-is-not-on-2": "il-fowlder tal-Librerija tiegħu {library} mhuwiex fuq dan is-server, u hawn m'hemm ebda fowlder tal-Librerija {folderkind} fejn jiżdied; żid wieħed u erġa' importa"
 }

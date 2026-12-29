@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Každé volání začíná tady",
 	"settings.api.openapiHint": "Celé API v jednom souboru, pro nástroje na kód",
 	"settings.api.openFile": "Otevřít soubor",
-	"settings.api.exampleHint": "Nejdřív ve svém shellu nastavte HOLYARRS_KEY na svůj klíč."
+	"settings.api.exampleHint": "Nejdřív ve svém shellu nastavte HOLYARRS_KEY na svůj klíč.",
+	"settings.api.keysMine": "Vlastní klíče vytvářejte a rušte v <a>Mém účtu</a>."
 }

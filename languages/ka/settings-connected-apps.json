@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "მომხმარებლები და წვდომა › მოთხოვნები",
 	"settings.requestApps.howTitle": "როგორ დავაკავშიროთ",
 	"settings.requestApps.how": "მოთხოვნების აპში დაამატეთ HolyArrs როგორც Sonarr ან Radarr სერვერი ამ სერვერის მისამართით და API გასაღებით. მისი მოთხოვნები შემდეგ HolyArrs-ში ხვდება, როგორც ყველა სხვა.",
-	"settings.requestApps.keyLink": "API გასაღების მიღება API გასაღებებში ›",
+	"settings.requestApps.keyLink": "Sonarr-ის ან Radarr-ის გასაღები აიღეთ: პარამეტრები › API",
 	"settings.downloadApps.intro": "ჩამოტვირთვისა და ინდექსერის აპები ერთხელ, ჩამოტვირთვებში ყენდება.",
 	"settings.downloadApps.downloaders": "ჩამომტვირთავები",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd და სხვა ჩამოტვირთვის აპები",

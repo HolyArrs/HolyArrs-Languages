@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Goedkeuren",
 	"arrapi.aiApprove.deny": "Weigeren",
 	"arrapi.aiApprove.approved": "Goedgekeurd. Laat de AI-app verdergaan.",
-	"arrapi.aiApprove.denied": "Geweigerd. De AI-app kan dit niet doen."
+	"arrapi.aiApprove.denied": "Geweigerd. De AI-app kan dit niet doen.",
+	"arrapi.keys.browserSignIn": "Meld je aan via de browser zonder API-sleutel om je sleutels te beheren.",
+	"arrapi.keys.signInAgain": "Meld je opnieuw aan om API-sleutels te beheren.",
+	"arrapi.keys.revokeName": "{label} intrekken",
+	"arrapi.keys.everyone": "Sleutels van iedereen",
+	"arrapi.keys.desc": "Laat andere apps namens jou handelen. Een sleutel doet nooit meer dan jij zelf mag.",
+	"arrapi.keys.scope": "Wat hij mag",
+	"arrapi.keys.scopeReadWrite": "Bekijken en wijzigen",
+	"arrapi.keys.scopeRead": "Alleen bekijken",
+	"arrapi.keys.scopeAll": "Alles wat jij mag",
+	"arrapi.keys.of": "Sleutel van {owner}",
+	"arrapi.keys.setPassword": "<a>Stel een wachtwoord in</a> bij Mijn account om API-sleutels te maken of in te trekken.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Aanmelden via een vertrouwde proxy kan niet bevestigen dat jij het bent. Wil je API-sleutels maken of intrekken, vraag de eigenaar dan om een wachtwoord in Instellingen › Mensen."
 }

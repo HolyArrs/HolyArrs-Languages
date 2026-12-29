@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "سائن اِن صفحي تي “پاسورڊ وسري ويو؟” ڏيکاريو",
 	"settings.signIn.forgotNote": "مالڪ کي سرور جي لاگ مان هڪ ڀيري جو ڪوڊ ملي ٿو. جيڪڏهن ماڻهو سنگل سائن آن سان سائن اِن ڪن ٿا ته ان کي آف ڪريو. reset-owner ڪمانڊ اڃا به ڪم ڪري ٿي.",
 	"settings.signIn.forgotShown": "“پاسورڊ وسري ويو؟” آن آهي",
-	"settings.signIn.forgotHidden": "“پاسورڊ وسري ويو؟” آف آهي"
+	"settings.signIn.forgotHidden": "“پاسورڊ وسري ويو؟” آف آهي",
+	"settings.signIn.apiKeysNoteMine": "پنهنجون چاٻيون منهنجو اڪائونٽ ۾ ٺاهيو ۽ منسوخ ڪريو"
 }

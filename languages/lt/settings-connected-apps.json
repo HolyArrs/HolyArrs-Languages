@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "Naudotojai ir prieiga › Užsakymai",
 	"settings.requestApps.howTitle": "Kaip prijungti",
 	"settings.requestApps.how": "Užsakymų programoje pridėkite HolyArrs kaip Sonarr arba Radarr serverį su šio serverio adresu ir API raktu. Tada jos užsakymai pateks į HolyArrs kaip ir visi kiti.",
-	"settings.requestApps.keyLink": "Gaukite API raktą skiltyje API raktai ›",
+	"settings.requestApps.keyLink": "Sonarr ar Radarr raktą gaukite skiltyje Nustatymai › API",
 	"settings.downloadApps.intro": "Atsisiuntimo ir indeksavimo programos nustatomos vieną kartą, skiltyje Atsisiuntimai.",
 	"settings.downloadApps.downloaders": "Atsisiuntimo programos",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd ir kitos atsisiuntimo programos",

@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr ကြည့်ရန်စာရင်းများ",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr watchlist ကြည့်ရန်စာရင်း တောင်းဆိုမှု client id app key",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "ကျွန်ုပ်၏ WeTrakr ကြည့်ရန်စာရင်း",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr watchlist ကြည့်ရန်စာရင်း တောင်းဆိုမှု ဝင်ရောက် ကျွန်ုပ်အကောင့်"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr watchlist ကြည့်ရန်စာရင်း တောင်းဆိုမှု ဝင်ရောက် ကျွန်ုပ်အကောင့်",
+	"settings.index.account.keys-me.my-api-keys.label": "ကျွန်ုပ်၏ API ကီးများ",
+	"settings.index.account.keys-me.my-api-keys.words": "api ကီး တိုကင် လုပ် ရုပ်သိမ်း ပြန်သတ်မှတ် ကျွန်ုပ်၏ အကောင့်"
 }

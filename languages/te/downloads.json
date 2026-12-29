@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "మీరు లైబ్రరీకి జోడించారు",
 	"downloads.hl.addedAskYou": "మీ అభ్యర్థన తర్వాత జోడించబడింది",
 	"downloads.hpage.view": "చరిత్ర వీక్షణ",
-	"downloads.hpage.groups": "మీరు ఫాలో చేసే గ్రూప్‌ల నుండి"
+	"downloads.hpage.groups": "మీరు ఫాలో చేసే గ్రూప్‌ల నుండి",
+	"downloads.rm.hideNotImported": "మీ లైబ్రరీలో ఇంకా లేనిది ఇక్కడి నుండి దిగుమతి కాదు, HolyArrs దాన్ని మళ్లీ డౌన్‌లోడ్ చేయవచ్చు.",
+	"downloads.ot.kindIndexerFlag": "ఇండెక్సర్ ఫ్లాగ్",
+	"downloads.ot.k.indexer_flag": "ఇండెక్సర్ ఫ్లాగ్",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "సగం freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "రెట్టింపు అప్‌లోడ్",
+	"downloads.ot.flag.internal": "అంతర్గత విడుదల",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "తిరస్కరించబడింది (nuked)",
+	"downloads.ot.flag.subtitles": "సబ్‌టైటిల్‌లు ఉన్నాయి",
+	"downloads.ot.flag.golden": "Golden (PassThePopcorn)",
+	"downloads.ot.flag.approved": "ఆమోదించబడింది (PassThePopcorn)"
 }

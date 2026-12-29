@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Adăugat în Bibliotecă de tine",
 	"downloads.hl.addedAskYou": "Adăugat după o cerere de-a ta",
 	"downloads.hpage.view": "Mod de afișare a istoricului",
-	"downloads.hpage.groups": "De la grupurile pe care le urmărești"
+	"downloads.hpage.groups": "De la grupurile pe care le urmărești",
+	"downloads.rm.hideNotImported": "Ce nu e încă în Biblioteca ta nu va fi importat de aici, iar HolyArrs îl poate descărca din nou.",
+	"downloads.ot.kindIndexerFlag": "marcaj de indexer",
+	"downloads.ot.k.indexer_flag": "Marcaj de indexer",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Jumătate freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "Upload dublu",
+	"downloads.ot.flag.internal": "Intern",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Are subtitrări",
+	"downloads.ot.flag.golden": "Auriu (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Aprobat (PassThePopcorn)"
 }

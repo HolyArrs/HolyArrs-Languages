@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Onyesha Umesahau nenosiri? kwenye ukurasa wa kuingia",
 	"settings.signIn.forgotNote": "Mmiliki hupata msimbo wa mara moja kutoka kwenye kumbukumbu ya seva. Kizime ikiwa watu wanaingia kupitia kuingia mara moja (SSO). Amri ya reset-owner bado inafanya kazi.",
 	"settings.signIn.forgotShown": "Umesahau nenosiri? imewashwa",
-	"settings.signIn.forgotHidden": "Umesahau nenosiri? imezimwa"
+	"settings.signIn.forgotHidden": "Umesahau nenosiri? imezimwa",
+	"settings.signIn.apiKeysNoteMine": "Tengeneza na ubatilishe zako katika Akaunti yangu"
 }

@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "د ننوتلو په پاڼه کې Forgot password? وښیه",
 	"settings.signIn.forgotNote": "څښتن د سرور له لاګ څخه یو ځلي کوډ ترلاسه کوي. که خلک د یو ځلي ننوتلو (SSO) له لارې ننوځي، بند یې کړه. د reset-owner کمانډ لا هم کار کوي.",
 	"settings.signIn.forgotShown": "Forgot password? فعال دی",
-	"settings.signIn.forgotHidden": "Forgot password? بند دی"
+	"settings.signIn.forgotHidden": "Forgot password? بند دی",
+	"settings.signIn.apiKeysNoteMine": "خپلې کیلي په زما حساب کې جوړې او لغوه کړئ"
 }

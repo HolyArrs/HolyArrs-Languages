@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "tampal kunci itu sahaja, bukan seluruh pautan atau kuki",
 	"server.sources.needs-your-browser-cookie": "{name} memerlukan kuki pelayar anda",
 	"server.sources.needs-your-user-id-and-your": "{name} memerlukan user id dan passkey anda",
-	"server.sources.couldn-t-get-the-list-of": "tidak dapat mengambil senarai laman; semak bahawa HolyArrs boleh mencapai internet"
+	"server.sources.couldn-t-get-the-list-of": "tidak dapat mengambil senarai laman; semak bahawa HolyArrs boleh mencapai internet",
+	"server.accounts.sign-in-to-change-a-key-line": "log masuk untuk mengubah kunci; kunci tidak boleh mengubah kunci",
+	"server.accounts.sign-in-to-make-an-api": "log masuk untuk membuat kunci API; kunci tidak boleh membuat kunci",
+	"server.accounts.an-ai-key-needs-the-settings": "kunci AI memerlukan kebenaran tetapan, sama seperti menyambungkan apl AI",
+	"server.accounts.you-hold-as-many-api-keys": "anda sudah mempunyai kunci API sebanyak had bagi seorang; batalkan satu dahulu",
+	"server.accounts.sign-in-to-revoke-an-api": "log masuk untuk membatalkan kunci API; kunci tidak boleh membatalkan kunci",
+	"server.accounts.that-label-is-kept-for-the": "label itu dikhaskan untuk pautan kalendar",
+	"server.accounts.sign-in-to-remove-an-app": "log masuk untuk membuang log masuk apl; kunci tidak boleh membuangnya",
+	"server.accounts.manage-your-api-keys-on-the": "urus kunci API anda di alamat utama HolyArrs; di alamat ini anda mungkin boleh melakukan kurang",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "hanya kerja yang selesai atau gagal boleh disembunyikan; yang ini masih berjalan",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; tiada fail dipindahkan atau dinamakan semula",
+	"server.migrate.its-library-folder-is-not-on-2": "folder Pustaka {library} tiada pada pelayan ini, dan tiada folder Pustaka {folderkind} di sini untuk menambahnya; tambah satu dan import semula"
 }

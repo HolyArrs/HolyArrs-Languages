@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Setujui",
 	"arrapi.aiApprove.deny": "Tolak",
 	"arrapi.aiApprove.approved": "Disetujui. Beri tahu aplikasi AI untuk melanjutkan.",
-	"arrapi.aiApprove.denied": "Ditolak. Aplikasi AI tidak bisa melakukannya."
+	"arrapi.aiApprove.denied": "Ditolak. Aplikasi AI tidak bisa melakukannya.",
+	"arrapi.keys.browserSignIn": "Masuk lewat browser tanpa kunci API untuk mengelola kuncimu.",
+	"arrapi.keys.signInAgain": "Masuk lagi untuk mengelola kunci API.",
+	"arrapi.keys.revokeName": "Cabut {label}",
+	"arrapi.keys.everyone": "Kunci semua orang",
+	"arrapi.keys.desc": "Izinkan aplikasi lain bertindak atas namamu. Kunci tidak pernah melakukan lebih dari yang boleh kamu lakukan.",
+	"arrapi.keys.scope": "Yang boleh dilakukan",
+	"arrapi.keys.scopeReadWrite": "Lihat dan ubah",
+	"arrapi.keys.scopeRead": "Lihat saja",
+	"arrapi.keys.scopeAll": "Semua yang boleh kamu lakukan",
+	"arrapi.keys.of": "Kunci milik {owner}",
+	"arrapi.keys.setPassword": "<a>Atur kata sandi</a> di Akunku untuk membuat atau mencabut kunci API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Masuk lewat proxy tepercaya tidak bisa memastikan bahwa ini kamu. Untuk membuat atau mencabut kunci API, minta kata sandi kepada pemilik di Pengaturan › Orang."
 }

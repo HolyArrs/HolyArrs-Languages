@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Svaki poziv počinje ovdje",
 	"settings.api.openapiHint": "Cijeli API u jednoj datoteci, za alate za kod",
 	"settings.api.openFile": "Otvori datoteku",
-	"settings.api.exampleHint": "Prvo u svojoj ljusci postavi HOLYARRS_KEY na svoj ključ."
+	"settings.api.exampleHint": "Prvo u svojoj ljusci postavi HOLYARRS_KEY na svoj ključ.",
+	"settings.api.keysMine": "Napravi i opozovi vlastite ključeve u <a>Mom računu</a>."
 }

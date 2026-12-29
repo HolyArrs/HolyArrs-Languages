@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "हर कॉल यहीं से शुरू होती है",
 	"settings.api.openapiHint": "पूरा API एक फ़ाइल में, कोड टूल के लिए",
 	"settings.api.openFile": "फ़ाइल खोलें",
-	"settings.api.exampleHint": "पहले अपने शेल में HOLYARRS_KEY को अपनी कुंजी पर सेट करें।"
+	"settings.api.exampleHint": "पहले अपने शेल में HOLYARRS_KEY को अपनी कुंजी पर सेट करें।",
+	"settings.api.keysMine": "<a>मेरा अकाउंट</a> में अपनी कुंजियां बनाएं और रद्द करें।"
 }

@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Schválit",
 	"arrapi.aiApprove.deny": "Zamítnout",
 	"arrapi.aiApprove.approved": "Schváleno. Řekněte aplikaci AI, ať pokračuje.",
-	"arrapi.aiApprove.denied": "Zamítnuto. Aplikace AI to nemůže udělat."
+	"arrapi.aiApprove.denied": "Zamítnuto. Aplikace AI to nemůže udělat.",
+	"arrapi.keys.browserSignIn": "Pro správu klíčů se přihlaste v prohlížeči bez klíče API.",
+	"arrapi.keys.signInAgain": "Pro správu klíčů API se přihlaste znovu.",
+	"arrapi.keys.revokeName": "Zrušit {label}",
+	"arrapi.keys.everyone": "Klíče všech",
+	"arrapi.keys.desc": "Umožněte jiným aplikacím jednat za vás. Klíč nikdy neudělá víc, než smíte vy.",
+	"arrapi.keys.scope": "Co smí dělat",
+	"arrapi.keys.scopeReadWrite": "Prohlížet a měnit",
+	"arrapi.keys.scopeRead": "Jen prohlížet",
+	"arrapi.keys.scopeAll": "Vše, co smíte vy",
+	"arrapi.keys.of": "Klíč uživatele {owner}",
+	"arrapi.keys.setPassword": "Chcete-li vytvářet nebo rušit klíče API, <a>nastavte si heslo</a> v Mém účtu.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Přihlášení přes důvěryhodnou proxy nemůže potvrdit, že jste to vy. Chcete-li vytvářet nebo rušit klíče API, požádejte vlastníka o heslo v Nastavení › Lidé."
 }

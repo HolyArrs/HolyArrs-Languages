@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "រាល់ការហៅចាប់ផ្តើមនៅទីនេះ",
 	"settings.api.openapiHint": "API ទាំងមូលក្នុងឯកសារតែមួយ សម្រាប់ឧបករណ៍កូដ",
 	"settings.api.openFile": "បើកឯកសារ",
-	"settings.api.exampleHint": "ដំបូងកំណត់ HOLYARRS_KEY ជាកូនសោរបស់អ្នកក្នុង shell។"
+	"settings.api.exampleHint": "ដំបូងកំណត់ HOLYARRS_KEY ជាកូនសោរបស់អ្នកក្នុង shell។",
+	"settings.api.keysMine": "បង្កើត និងដកហូត key ផ្ទាល់ខ្លួនក្នុង<a>គណនីរបស់ខ្ញុំ</a>។"
 }

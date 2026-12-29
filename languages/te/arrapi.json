@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "ఆమోదించండి",
 	"arrapi.aiApprove.deny": "నిరాకరించు",
 	"arrapi.aiApprove.approved": "ఆమోదించబడింది. కొనసాగమని AI యాప్‌కు చెప్పండి.",
-	"arrapi.aiApprove.denied": "నిరాకరించబడింది. AI యాప్ ఇది చేయలేదు."
+	"arrapi.aiApprove.denied": "నిరాకరించబడింది. AI యాప్ ఇది చేయలేదు.",
+	"arrapi.keys.browserSignIn": "మీ కీలను నిర్వహించడానికి API కీ లేకుండా బ్రౌజర్ ద్వారా సైన్ ఇన్ చేయండి.",
+	"arrapi.keys.signInAgain": "API కీలను నిర్వహించడానికి మళ్లీ సైన్ ఇన్ చేయండి.",
+	"arrapi.keys.revokeName": "{label} రద్దు చేయి",
+	"arrapi.keys.everyone": "అందరి కీలు",
+	"arrapi.keys.desc": "ఇతర యాప్‌లు మీ తరఫున పనిచేయనివ్వండి. మీకు ఉన్న అనుమతి కంటే కీ ఎప్పుడూ ఎక్కువ చేయదు.",
+	"arrapi.keys.scope": "అది ఏం చేయగలదు",
+	"arrapi.keys.scopeReadWrite": "చూడటం, మార్చడం",
+	"arrapi.keys.scopeRead": "చూడటానికే",
+	"arrapi.keys.scopeAll": "మీరు చేయగలిగేవన్నీ",
+	"arrapi.keys.of": "{owner} కీ",
+	"arrapi.keys.setPassword": "API కీలు సృష్టించడానికి లేదా రద్దు చేయడానికి నా ఖాతాలో <a>పాస్‌వర్డ్ పెట్టండి</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "విశ్వసనీయ ప్రాక్సీ సైన్ ఇన్ అది మీరేనని నిర్ధారించలేదు. API కీలు సృష్టించడానికి లేదా రద్దు చేయడానికి, సెట్టింగ్‌లు › వ్యక్తులు లో పాస్‌వర్డ్ కోసం యజమానిని అడగండి."
 }

@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "د WeTrakr د کتلو لیستونه",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr د کتلو لیست غوښتنې client id د اپ کیلي",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "زما د WeTrakr د کتلو لیست",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr د کتلو لیست غوښتنې ننوتل زما حساب"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr د کتلو لیست غوښتنې ننوتل زما حساب",
+	"settings.index.account.keys-me.my-api-keys.label": "زما API کیلي",
+	"settings.index.account.keys-me.my-api-keys.words": "api کیلي ټوکن جوړول لغوه بیا تنظیمول زما حساب"
 }

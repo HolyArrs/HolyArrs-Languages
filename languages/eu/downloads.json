@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Zuk gehitu duzu Liburutegira",
 	"downloads.hl.addedAskYou": "Zure eskaera baten ondoren gehitua",
 	"downloads.hpage.view": "Historiaren ikuspegia",
-	"downloads.hpage.groups": "Jarraitzen dituzun taldeetatik"
+	"downloads.hpage.groups": "Jarraitzen dituzun taldeetatik",
+	"downloads.rm.hideNotImported": "Oraindik zure Liburutegian ez dagoena ez da hemendik inportatuko, eta baliteke HolyArrs-ek berriro deskargatzea.",
+	"downloads.ot.kindIndexerFlag": "indexatzailearen marka",
+	"downloads.ot.k.indexer_flag": "Indexatzailearen marka",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "% 75 freeleech",
+	"downloads.ot.flag.halfleech": "Freeleech erdia (% 50)",
+	"downloads.ot.flag.freeleech_25": "% 25 freeleech",
+	"downloads.ot.flag.double_upload": "Igoera bikoitza",
+	"downloads.ot.flag.internal": "Barnekoa",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Azpitituluak ditu",
+	"downloads.ot.flag.golden": "Golden (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Onartua (PassThePopcorn)"
 }

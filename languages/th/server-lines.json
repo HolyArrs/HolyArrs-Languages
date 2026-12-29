@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "วางเฉพาะตัวคีย์ ไม่ใช่ลิงก์หรือคุกกี้ทั้งหมด",
 	"server.sources.needs-your-browser-cookie": "{name} ต้องใช้คุกกี้เบราว์เซอร์ของคุณ",
 	"server.sources.needs-your-user-id-and-your": "{name} ต้องใช้ user id และ passkey ของคุณ",
-	"server.sources.couldn-t-get-the-list-of": "ดึงรายการเว็บไซต์ไม่ได้ ตรวจว่า HolyArrs เข้าถึงอินเทอร์เน็ตได้"
+	"server.sources.couldn-t-get-the-list-of": "ดึงรายการเว็บไซต์ไม่ได้ ตรวจว่า HolyArrs เข้าถึงอินเทอร์เน็ตได้",
+	"server.accounts.sign-in-to-change-a-key-line": "เข้าสู่ระบบเพื่อแก้ไขคีย์ คีย์ไม่สามารถใช้แก้ไขคีย์ได้",
+	"server.accounts.sign-in-to-make-an-api": "เข้าสู่ระบบเพื่อสร้างคีย์ API คีย์ไม่สามารถใช้สร้างคีย์ได้",
+	"server.accounts.an-ai-key-needs-the-settings": "คีย์ AI ต้องมีสิทธิ์การตั้งค่า เช่นเดียวกับการเชื่อมต่อแอป AI",
+	"server.accounts.you-hold-as-many-api-keys": "คุณมีคีย์ API ครบตามจำนวนที่แต่ละคนมีได้แล้ว ให้เพิกถอนสักคีย์ก่อน",
+	"server.accounts.sign-in-to-revoke-an-api": "เข้าสู่ระบบเพื่อเพิกถอนคีย์ API คีย์ไม่สามารถใช้เพิกถอนคีย์ได้",
+	"server.accounts.that-label-is-kept-for-the": "ป้ายชื่อนั้นสงวนไว้สำหรับลิงก์ปฏิทิน",
+	"server.accounts.sign-in-to-remove-an-app": "เข้าสู่ระบบเพื่อลบการเข้าสู่ระบบของแอป คีย์ไม่สามารถใช้ลบได้",
+	"server.accounts.manage-your-api-keys-on-the": "จัดการคีย์ API ของคุณที่ที่อยู่หลักของ HolyArrs ที่อยู่นี้อาจให้คุณทำได้น้อยกว่า",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "ซ่อนได้เฉพาะงานที่เสร็จแล้วหรือล้มเหลว งานเหล่านี้ยังทำงานอยู่",
+	"server.migrate.no-file-is-moved-or-renamed": "{d} จะไม่มีการย้ายหรือเปลี่ยนชื่อไฟล์ใด",
+	"server.migrate.its-library-folder-is-not-on-2": "โฟลเดอร์ไลบรารี {library} ของรายการนี้ไม่อยู่บนเซิร์ฟเวอร์นี้ และไม่มีโฟลเดอร์ไลบรารี {folderkind} ที่นี่ให้เพิ่มเข้าไป ให้เพิ่มหนึ่งโฟลเดอร์แล้วนำเข้าอีกครั้ง"
 }

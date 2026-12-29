@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Vsak klic se začne tukaj",
 	"settings.api.openapiHint": "Celoten API v eni datoteki, za orodja za kodo",
 	"settings.api.openFile": "Odpri datoteko",
-	"settings.api.exampleHint": "Najprej v lupini nastavi HOLYARRS_KEY na svoj ključ."
+	"settings.api.exampleHint": "Najprej v lupini nastavi HOLYARRS_KEY na svoj ključ.",
+	"settings.api.keysMine": "Svoje ključe ustvarite in prekličite v <a>Moj račun</a>."
 }

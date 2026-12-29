@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Unggal panggilan dimimitian di dieu",
 	"settings.api.openapiHint": "Sakabéh API dina hiji berkas, pikeun pakakas ngoding",
 	"settings.api.openFile": "Buka berkas",
-	"settings.api.exampleHint": "Setél heula HOLYARRS_KEY kana konci anjeun dina shell."
+	"settings.api.exampleHint": "Setél heula HOLYARRS_KEY kana konci anjeun dina shell.",
+	"settings.api.keysMine": "Jieun jeung cabut konci anjeun sorangan dina <a>Akun anjeun</a>."
 }

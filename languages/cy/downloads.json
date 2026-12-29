@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Ychwanegwyd i'r Llyfrgell gennych chi",
 	"downloads.hl.addedAskYou": "Ychwanegwyd ar ôl cais gennych chi",
 	"downloads.hpage.view": "Gwedd hanes",
-	"downloads.hpage.groups": "Gan grwpiau rydych yn eu dilyn"
+	"downloads.hpage.groups": "Gan grwpiau rydych yn eu dilyn",
+	"downloads.rm.hideNotImported": "Ni fydd yr hyn nad yw yn eich Llyfrgell eto yn cael ei fewnforio o fan hyn, ac efallai y bydd HolyArrs yn ei lawrlwytho eto.",
+	"downloads.ot.kindIndexerFlag": "baner mynegeiwr",
+	"downloads.ot.k.indexer_flag": "Baner mynegeiwr",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Hanner freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "Llwytho i fyny dwbl",
+	"downloads.ot.flag.internal": "Mewnol",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Mae isdeitlau",
+	"downloads.ot.flag.golden": "Euraidd (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Cymeradwy (PassThePopcorn)"
 }

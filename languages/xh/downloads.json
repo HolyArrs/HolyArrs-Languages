@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Yongezwe kwiLayibrari nguwe",
 	"downloads.hl.addedAskYou": "Yongezwe emva kwesicelo sakho",
 	"downloads.hpage.view": "Inkangeleko yembali",
-	"downloads.hpage.groups": "Ezamaqela owalandelayo"
+	"downloads.hpage.groups": "Ezamaqela owalandelayo",
+	"downloads.rm.hideNotImported": "Oko kungekabikho kwiLayibrari yakho akusayi kungeniswa kusuka apha, kwaye i-HolyArrs isenokukudawunlowuda kwakhona.",
+	"downloads.ot.kindIndexerFlag": "uphawu lwe-indexer",
+	"downloads.ot.k.indexer_flag": "Uphawu lwe-indexer",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "Freeleech 75%",
+	"downloads.ot.flag.halfleech": "Isiqingatha se-freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "Freeleech 25%",
+	"downloads.ot.flag.double_upload": "Ulayisho oluphindwe kabini",
+	"downloads.ot.flag.internal": "Yangaphakathi",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Ikhatyiwe (nuked)",
+	"downloads.ot.flag.subtitles": "Inemibhalo engezantsi",
+	"downloads.ot.flag.golden": "Yegolide (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Ivunyiwe (PassThePopcorn)"
 }

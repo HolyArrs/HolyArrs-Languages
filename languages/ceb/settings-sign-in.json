@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Ipakita ang \"Nakalimot sa password?\" sa page sa pag-sign in",
 	"settings.signIn.forgotNote": "Makakuha ang tag-iya ug one-time code gikan sa log sa server. I-off kini kon mo-sign in ang mga tawo pinaagi sa single sign-on. Mogana gihapon ang reset-owner nga command.",
 	"settings.signIn.forgotShown": "Naka-on ang \"Nakalimot sa password?\"",
-	"settings.signIn.forgotHidden": "Naka-off ang \"Nakalimot sa password?\""
+	"settings.signIn.forgotHidden": "Naka-off ang \"Nakalimot sa password?\"",
+	"settings.signIn.apiKeysNoteMine": "Himoa ug bawia ang imo sa Akong account"
 }

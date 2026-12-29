@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "نمایش رمز را فراموش کرده‌اید؟ در صفحهٔ ورود",
 	"settings.signIn.forgotNote": "مالک یک کد یک‌بارمصرف از گزارش سرور می‌گیرد. اگر همه با ورود یکپارچه وارد می‌شوند، خاموشش کنید. فرمان reset-owner همچنان کار می‌کند.",
 	"settings.signIn.forgotShown": "رمز را فراموش کرده‌اید؟ روشن است",
-	"settings.signIn.forgotHidden": "رمز را فراموش کرده‌اید؟ خاموش است"
+	"settings.signIn.forgotHidden": "رمز را فراموش کرده‌اید؟ خاموش است",
+	"settings.signIn.apiKeysNoteMine": "کلیدهای خودت را در حساب من بساز و باطل کن"
 }

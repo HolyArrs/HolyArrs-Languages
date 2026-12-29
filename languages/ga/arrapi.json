@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Ceadaigh",
 	"arrapi.aiApprove.deny": "Diúltaigh",
 	"arrapi.aiApprove.approved": "Ceadaithe. Abair leis an aip AI leanúint ar aghaidh.",
-	"arrapi.aiApprove.denied": "Diúltaithe. Ní féidir leis an aip AI é seo a dhéanamh."
+	"arrapi.aiApprove.denied": "Diúltaithe. Ní féidir leis an aip AI é seo a dhéanamh.",
+	"arrapi.keys.browserSignIn": "Logáil isteach tríd an mbrabhsálaí gan eochair API chun d’eochracha a bhainistiú.",
+	"arrapi.keys.signInAgain": "Logáil isteach arís chun eochracha API a bhainistiú.",
+	"arrapi.keys.revokeName": "Cúlghair {label}",
+	"arrapi.keys.everyone": "Eochracha gach duine",
+	"arrapi.keys.desc": "Lig d’aipeanna eile gníomhú ar do shon. Ní dhéanann eochair níos mó riamh ná mar atá cead agatsa.",
+	"arrapi.keys.scope": "Cad is féidir léi a dhéanamh",
+	"arrapi.keys.scopeReadWrite": "Féachaint agus athrú",
+	"arrapi.keys.scopeRead": "Féachaint amháin",
+	"arrapi.keys.scopeAll": "Gach rud atá cead agatsa a dhéanamh",
+	"arrapi.keys.of": "Eochair {owner}",
+	"arrapi.keys.setPassword": "<a>Socraigh pasfhocal</a> i Mo chuntas chun eochracha API a chruthú nó a chúlghairm.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Ní féidir le logáil isteach trí sheachfhreastalaí iontaofa a dheimhniú gur tusa atá ann. Chun eochracha API a chruthú nó a chúlghairm, iarr pasfhocal ar an úinéir i Socruithe › Daoine."
 }

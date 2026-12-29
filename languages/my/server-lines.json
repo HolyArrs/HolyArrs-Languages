@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "ကီးကိုသာ ကူးထည့်ပါ၊ လင့်ခ် သို့မဟုတ် cookie အပြည့်အစုံ မဟုတ်ပါ",
 	"server.sources.needs-your-browser-cookie": "{name} သည် သင့် browser cookie လိုသည်",
 	"server.sources.needs-your-user-id-and-your": "{name} သည် သင့် user id နှင့် passkey လိုသည်",
-	"server.sources.couldn-t-get-the-list-of": "ဆိုက်စာရင်းကို မရယူနိုင်ပါ၊ HolyArrs အင်တာနက်ကို ရောက်နိုင်မနိုင် စစ်ပါ"
+	"server.sources.couldn-t-get-the-list-of": "ဆိုက်စာရင်းကို မရယူနိုင်ပါ၊ HolyArrs အင်တာနက်ကို ရောက်နိုင်မနိုင် စစ်ပါ",
+	"server.accounts.sign-in-to-change-a-key-line": "ကီးတစ်ခုကို ပြောင်းရန် ဝင်ပါ၊ ကီးဖြင့် ကီးကို မပြောင်းနိုင်ပါ",
+	"server.accounts.sign-in-to-make-an-api": "API ကီး လုပ်ရန် ဝင်ပါ၊ ကီးဖြင့် ကီး မလုပ်နိုင်ပါ",
+	"server.accounts.an-ai-key-needs-the-settings": "AI အက်ပ် ချိတ်ဆက်ခြင်းကဲ့သို့ AI ကီးအတွက်လည်း ဆက်တင်ခွင့်ပြုချက် လိုသည်",
+	"server.accounts.you-hold-as-many-api-keys": "လူတစ်ဦး ကိုင်ဆောင်နိုင်သော API ကီး အရေအတွက် ပြည့်နေပြီ၊ ဦးစွာ တစ်ခုကို ရုပ်သိမ်းပါ",
+	"server.accounts.sign-in-to-revoke-an-api": "API ကီး ရုပ်သိမ်းရန် ဝင်ပါ၊ ကီးဖြင့် ကီးကို မရုပ်သိမ်းနိုင်ပါ",
+	"server.accounts.that-label-is-kept-for-the": "ထိုအမည်ကို ပြက္ခဒိန်လင့်ခ်အတွက် သီးသန့်ထားသည်",
+	"server.accounts.sign-in-to-remove-an-app": "အက်ပ်ဝင်ရောက်မှုကို ဖယ်ရှားရန် ဝင်ပါ၊ ကီးဖြင့် မဖယ်ရှားနိုင်ပါ",
+	"server.accounts.manage-your-api-keys-on-the": "သင့် API ကီးများကို HolyArrs ပင်မလိပ်စာတွင် စီမံပါ၊ ဤလိပ်စာတွင် သင်လုပ်ခွင့် ပိုနည်းနိုင်သည်",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "ပြီးသွားသော သို့မဟုတ် မအောင်မြင်သော အလုပ်များကိုသာ ဖျောက်နိုင်သည်၊ ဤအရာများ လုပ်ဆောင်နေဆဲ ဖြစ်သည်",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}၊ မည်သည့်ဖိုင်ကိုမျှ မရွှေ့ဘဲ အမည်မပြောင်းပါ",
+	"server.migrate.its-library-folder-is-not-on-2": "၎င်း၏ Library ဖိုင်တွဲ {library} သည် ဤဆာဗာတွင် မရှိပါ၊ ထည့်ရန် {folderkind} Library ဖိုင်တွဲလည်း ဤနေရာတွင် မရှိပါ၊ တစ်ခုထည့်ပြီး ထပ်သွင်းပါ"
 }

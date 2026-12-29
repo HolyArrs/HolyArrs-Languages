@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Àtòkọ ìwòran WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "àtòkọ ìwòran ìbéèrè kọ́kọ́rọ́ áàpù wetrakr watchlist client id",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Àtòkọ ìwòran WeTrakr mi",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "àtòkọ ìwòran ìbéèrè ìwọlé àkọọ́lẹ̀ mi wetrakr watchlist"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "àtòkọ ìwòran ìbéèrè ìwọlé àkọọ́lẹ̀ mi wetrakr watchlist",
+	"settings.index.account.keys-me.my-api-keys.label": "Àwọn kọ́kọ́rọ́ API mi",
+	"settings.index.account.keys-me.my-api-keys.words": "api kọ́kọ́rọ́ key token tókìnì ṣe gba àṣẹ padà tún ṣètò àkọọ́lẹ̀ mi"
 }

@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "ielīmē tikai pašu atslēgu, nevis visu saiti vai sīkdatni",
 	"server.sources.needs-your-browser-cookie": "{name} vajag tavu pārlūka sīkdatni",
 	"server.sources.needs-your-user-id-and-your": "{name} vajag tavu lietotāja ID un passkey",
-	"server.sources.couldn-t-get-the-list-of": "neizdevās iegūt vietņu sarakstu; pārbaudi, vai HolyArrs var piekļūt internetam"
+	"server.sources.couldn-t-get-the-list-of": "neizdevās iegūt vietņu sarakstu; pārbaudi, vai HolyArrs var piekļūt internetam",
+	"server.accounts.sign-in-to-change-a-key-line": "piesakies, lai mainītu atslēgu; ar atslēgu atslēgu mainīt nevar",
+	"server.accounts.sign-in-to-make-an-api": "piesakies, lai izveidotu API atslēgu; ar atslēgu atslēgu izveidot nevar",
+	"server.accounts.an-ai-key-needs-the-settings": "AI atslēgai vajag iestatījumu atļauju, tāpat kā AI lietotnes pievienošanai",
+	"server.accounts.you-hold-as-many-api-keys": "tev jau ir tik API atslēgu, cik vienam cilvēkam atļauts; vispirms atsauc kādu",
+	"server.accounts.sign-in-to-revoke-an-api": "piesakies, lai atsauktu API atslēgu; ar atslēgu atslēgu atsaukt nevar",
+	"server.accounts.that-label-is-kept-for-the": "šis nosaukums ir rezervēts kalendāra saitei",
+	"server.accounts.sign-in-to-remove-an-app": "piesakies, lai noņemtu lietotnes pieteikšanos; ar atslēgu to izdarīt nevar",
+	"server.accounts.manage-your-api-keys-on-the": "pārvaldi API atslēgas HolyArrs galvenajā adresē; šajā adresē tu drīksti mazāk",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "paslēpt var tikai pabeigtus vai neizdevušos darbus; šie vēl darbojas",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; neviens fails netiek pārvietots vai pārdēvēts",
+	"server.migrate.its-library-folder-is-not-on-2": "tā Bibliotēkas mapes {library} šajā serverī nav, un šeit nav {folderkind} Bibliotēkas mapes, kurai to pievienot; pievieno kādu un importē vēlreiz"
 }

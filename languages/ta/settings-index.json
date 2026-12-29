@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr பார்வைப் பட்டியல்கள்",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr பார்வைப் பட்டியல் கோரிக்கைகள் client id ஆப் சாவி",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "என் WeTrakr பார்வைப் பட்டியல்",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr பார்வைப் பட்டியல் கோரிக்கைகள் உள்நுழை என் கணக்கு"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr பார்வைப் பட்டியல் கோரிக்கைகள் உள்நுழை என் கணக்கு",
+	"settings.index.account.keys-me.my-api-keys.label": "எனது API விசைகள்",
+	"settings.index.account.keys-me.my-api-keys.words": "api விசை key token டோக்கன் உருவாக்கு ரத்துசெய் மீட்டமை எனது கணக்கு"
 }

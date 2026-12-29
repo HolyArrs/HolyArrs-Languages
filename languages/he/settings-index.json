@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "רשימות צפייה ב־WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr רשימת צפייה בקשות client id מפתח אפליקציה",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "רשימת הצפייה שלי ב־WeTrakr",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr רשימת צפייה בקשות התחברות החשבון שלי"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr רשימת צפייה בקשות התחברות החשבון שלי",
+	"settings.index.account.keys-me.my-api-keys.label": "מפתחות ה־API שלי",
+	"settings.index.account.keys-me.my-api-keys.words": "מפתח api אסימון יצירה ביטול איפוס החשבון שלי api key token make revoke reset my account"
 }

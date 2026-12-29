@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "Gebruikers & toegang › Verzoeken",
 	"settings.requestApps.howTitle": "Zo koppel je er een",
 	"settings.requestApps.how": "Voeg in de aanvraag-app HolyArrs toe als Sonarr- of Radarr-server met het adres van deze server en een API-sleutel. De verzoeken komen dan in HolyArrs binnen zoals alle andere.",
-	"settings.requestApps.keyLink": "Haal een API-sleutel bij API-sleutels ›",
+	"settings.requestApps.keyLink": "Haal een Sonarr- of Radarr-sleutel op in Instellingen › API",
 	"settings.downloadApps.intro": "Download- en indexer-apps stel je één keer in, bij Downloads.",
 	"settings.downloadApps.downloaders": "Downloaders",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd en andere download-apps",

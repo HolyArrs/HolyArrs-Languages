@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Bonisa “Ulibele iphaswedi?” kwiphepha lokungena",
 	"settings.signIn.forgotNote": "Umnini ufumana ikhowudi esebenza kube kanye kwilogi yeseva. Yivale ukuba abantu bangena ngokungena kanye. Umyalelo othi reset-owner usasebenza.",
 	"settings.signIn.forgotShown": "“Ulibele iphaswedi?” iyaboniswa",
-	"settings.signIn.forgotHidden": "“Ulibele iphaswedi?” ifihliwe"
+	"settings.signIn.forgotHidden": "“Ulibele iphaswedi?” ifihliwe",
+	"settings.signIn.apiKeysNoteMine": "Yenza uze uphelise ezakho kwi-akhawunti yam"
 }

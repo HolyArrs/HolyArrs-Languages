@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Jerin kallo na WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr jerin kallo watchlist buƙatu bukatu client id mabuɗin manhaja",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Jerin kallona na WeTrakr",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr jerin kallo watchlist buƙatu bukatu shiga asusuna"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr jerin kallo watchlist buƙatu bukatu shiga asusuna",
+	"settings.index.account.keys-me.my-api-keys.label": "Mabuɗaina na API",
+	"settings.index.account.keys-me.my-api-keys.words": "mabuɗin api token yi janye sake saitawa asusuna api key token make revoke reset my account"
 }

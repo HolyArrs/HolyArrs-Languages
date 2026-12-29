@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "સાઇન-ઇન પેજ પર પાસવર્ડ ભૂલી ગયા? બતાવો",
 	"settings.signIn.forgotNote": "માલિકને સર્વર લૉગમાંથી એક વારનો કોડ મળે છે. લોકો single sign-on થી સાઇન ઇન કરતા હોય તો તેને બંધ કરો. reset-owner કમાન્ડ હજુ કામ કરે છે.",
 	"settings.signIn.forgotShown": "પાસવર્ડ ભૂલી ગયા? ચાલુ છે",
-	"settings.signIn.forgotHidden": "પાસવર્ડ ભૂલી ગયા? બંધ છે"
+	"settings.signIn.forgotHidden": "પાસવર્ડ ભૂલી ગયા? બંધ છે",
+	"settings.signIn.apiKeysNoteMine": "તમારી પોતાની કી મારું એકાઉન્ટમાં બનાવો અને રદ કરો"
 }

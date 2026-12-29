@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "ମଞ୍ଜୁର କରନ୍ତୁ",
 	"arrapi.aiApprove.deny": "ମନା କରନ୍ତୁ",
 	"arrapi.aiApprove.approved": "ମଞ୍ଜୁର ହେଲା। AI ଆପକୁ ଆଗକୁ ବଢ଼ିବାକୁ କୁହନ୍ତୁ।",
-	"arrapi.aiApprove.denied": "ମନା କରାଗଲା। AI ଆପ ଏହା କରିପାରିବ ନାହିଁ।"
+	"arrapi.aiApprove.denied": "ମନା କରାଗଲା। AI ଆପ ଏହା କରିପାରିବ ନାହିଁ।",
+	"arrapi.keys.browserSignIn": "ଆପଣଙ୍କ କୀଗୁଡ଼ିକ ପରିଚାଳନା କରିବାକୁ API କୀ ବିନା ବ୍ରାଉଜରରୁ ସାଇନ-ଇନ କରନ୍ତୁ।",
+	"arrapi.keys.signInAgain": "API କୀ ପରିଚାଳନା କରିବାକୁ ପୁଣି ସାଇନ-ଇନ କରନ୍ତୁ।",
+	"arrapi.keys.revokeName": "{label} ପ୍ରତ୍ୟାହାର କରନ୍ତୁ",
+	"arrapi.keys.everyone": "ସମସ୍ତଙ୍କ କୀ",
+	"arrapi.keys.desc": "ଅନ୍ୟ ଆପଗୁଡ଼ିକୁ ଆପଣଙ୍କ ପକ୍ଷରୁ କାମ କରିବାକୁ ଦିଅନ୍ତୁ। ଆପଣଙ୍କୁ ଯେତିକି ଅନୁମତି ଅଛି, କୀ ତାହାଠାରୁ ଅଧିକ କେବେ କରେ ନାହିଁ।",
+	"arrapi.keys.scope": "ଏହା କ’ଣ କରିପାରିବ",
+	"arrapi.keys.scopeReadWrite": "ଦେଖିବା ଓ ବଦଳାଇବା",
+	"arrapi.keys.scopeRead": "କେବଳ ଦେଖିବା",
+	"arrapi.keys.scopeAll": "ଆପଣ ଯାହା କରିପାରିବେ ସବୁ",
+	"arrapi.keys.of": "{owner}ଙ୍କ କୀ",
+	"arrapi.keys.setPassword": "API କୀ ତିଆରି କିମ୍ବା ପ୍ରତ୍ୟାହାର କରିବାକୁ ମୋ ଆକାଉଣ୍ଟରେ <a>ଏକ ପାସୱାର୍ଡ ସେଟ କରନ୍ତୁ</a>।",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "ବିଶ୍ୱସ୍ତ ପ୍ରକ୍ସି ସାଇନ-ଇନ ଏହା ଆପଣ ବୋଲି ନିଶ୍ଚିତ କରିପାରେ ନାହିଁ। API କୀ ତିଆରି କିମ୍ବା ପ୍ରତ୍ୟାହାର କରିବାକୁ ସେଟିଂସ › ଲୋକମାନେ ପୃଷ୍ଠାରେ ମାଲିକଙ୍କଠାରୁ ପାସୱାର୍ଡ ମାଗନ୍ତୁ।"
 }

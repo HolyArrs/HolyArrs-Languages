@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Ĉiu voko komenciĝas ĉi tie",
 	"settings.api.openapiHint": "La tuta API en unu dosiero, por programistaj iloj",
 	"settings.api.openFile": "Malfermi la dosieron",
-	"settings.api.exampleHint": "Unue agordu HOLYARRS_KEY al via ŝlosilo en via ŝelo."
+	"settings.api.exampleHint": "Unue agordu HOLYARRS_KEY al via ŝlosilo en via ŝelo.",
+	"settings.api.keysMine": "Kreu kaj senvalidigu viajn proprajn ŝlosilojn en <a>Mia konto</a>."
 }

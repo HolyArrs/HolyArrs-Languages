@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Схвалити",
 	"arrapi.aiApprove.deny": "Відхилити",
 	"arrapi.aiApprove.approved": "Схвалено. Скажіть застосунку ШІ продовжити.",
-	"arrapi.aiApprove.denied": "Відхилено. Застосунок ШІ не може цього зробити."
+	"arrapi.aiApprove.denied": "Відхилено. Застосунок ШІ не може цього зробити.",
+	"arrapi.keys.browserSignIn": "Увійдіть через браузер без ключа API, щоб керувати своїми ключами.",
+	"arrapi.keys.signInAgain": "Увійдіть ще раз, щоб керувати ключами API.",
+	"arrapi.keys.revokeName": "Відкликати {label}",
+	"arrapi.keys.everyone": "Ключі всіх",
+	"arrapi.keys.desc": "Дозвольте іншим застосункам діяти від вашого імені. Ключ ніколи не може більше, ніж ви.",
+	"arrapi.keys.scope": "Що він може",
+	"arrapi.keys.scopeReadWrite": "Перегляд і зміни",
+	"arrapi.keys.scopeRead": "Лише перегляд",
+	"arrapi.keys.scopeAll": "Усе, що можете ви",
+	"arrapi.keys.of": "Ключ користувача {owner}",
+	"arrapi.keys.setPassword": "<a>Задайте пароль</a> у розділі «Мій обліковий запис», щоб створювати або відкликати ключі API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Вхід через довірений проксі не може підтвердити, що це ви. Щоб створювати або відкликати ключі API, попросіть у власника пароль у Налаштування › Люди."
 }

@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "由你新增到媒體庫",
 	"downloads.hl.addedAskYou": "應你的請求新增",
 	"downloads.hpage.view": "歷史檢視",
-	"downloads.hpage.groups": "來自你追蹤的發佈組"
+	"downloads.hpage.groups": "來自你追蹤的發佈組",
+	"downloads.rm.hideNotImported": "尚未進入媒體庫的內容不會從這裡匯入，HolyArrs 可能會重新下載。",
+	"downloads.ot.kindIndexerFlag": "索引器標記",
+	"downloads.ot.k.indexer_flag": "索引器標記",
+	"downloads.ot.flag.freeleech": "免費下載",
+	"downloads.ot.flag.freeleech_75": "75% 免費",
+	"downloads.ot.flag.halfleech": "半價下載（50%）",
+	"downloads.ot.flag.freeleech_25": "25% 免費",
+	"downloads.ot.flag.double_upload": "雙倍上傳",
+	"downloads.ot.flag.internal": "內部資源",
+	"downloads.ot.flag.scene": "Scene 發布",
+	"downloads.ot.flag.nuked": "已判廢（nuked）",
+	"downloads.ot.flag.subtitles": "附字幕",
+	"downloads.ot.flag.golden": "金種（PassThePopcorn）",
+	"downloads.ot.flag.approved": "已認證（PassThePopcorn）"
 }

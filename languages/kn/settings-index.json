@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr ವೀಕ್ಷಣಾ ಪಟ್ಟಿಗಳು",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr ವೀಕ್ಷಣಾ ಪಟ್ಟಿ ವಿನಂತಿಗಳು client id ಆ್ಯಪ್ ಕೀ",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "ನನ್ನ WeTrakr ವೀಕ್ಷಣಾ ಪಟ್ಟಿ",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr ವೀಕ್ಷಣಾ ಪಟ್ಟಿ ವಿನಂತಿಗಳು ಸೈನ್ ಇನ್ ನನ್ನ ಖಾತೆ"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr ವೀಕ್ಷಣಾ ಪಟ್ಟಿ ವಿನಂತಿಗಳು ಸೈನ್ ಇನ್ ನನ್ನ ಖಾತೆ",
+	"settings.index.account.keys-me.my-api-keys.label": "ನನ್ನ API ಕೀಗಳು",
+	"settings.index.account.keys-me.my-api-keys.words": "api key token ಕೀ ಟೋಕನ್ ಮಾಡಿ ಹಿಂಪಡೆಯಿರಿ ಮರುಹೊಂದಿಸಿ ನನ್ನ ಖಾತೆ"
 }

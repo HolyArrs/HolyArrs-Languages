@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "स्वीकृत गर्नुहोस्",
 	"arrapi.aiApprove.deny": "अस्वीकार गर्नुहोस्",
 	"arrapi.aiApprove.approved": "स्वीकृत भयो। AI एपलाई अगाडि बढ्न भन्नुहोस्।",
-	"arrapi.aiApprove.denied": "अस्वीकार गरियो। AI एपले यो गर्न सक्दैन।"
+	"arrapi.aiApprove.denied": "अस्वीकार गरियो। AI एपले यो गर्न सक्दैन।",
+	"arrapi.keys.browserSignIn": "आफ्ना कुञ्जीहरू व्यवस्थापन गर्न API कुञ्जी बिना ब्राउजरबाट साइन इन गर्नुहोस्।",
+	"arrapi.keys.signInAgain": "API कुञ्जीहरू व्यवस्थापन गर्न फेरि साइन इन गर्नुहोस्।",
+	"arrapi.keys.revokeName": "{label} रद्द गर्नुहोस्",
+	"arrapi.keys.everyone": "सबैका कुञ्जीहरू",
+	"arrapi.keys.desc": "अन्य एपलाई तपाईंको तर्फबाट काम गर्न दिनुहोस्। कुञ्जीले तपाईंलाई अनुमति भएभन्दा बढी कहिल्यै गर्दैन।",
+	"arrapi.keys.scope": "यसले के गर्न सक्छ",
+	"arrapi.keys.scopeReadWrite": "हेर्ने र बदल्ने",
+	"arrapi.keys.scopeRead": "हेर्ने मात्र",
+	"arrapi.keys.scopeAll": "तपाईंले गर्न सक्ने सबै कुरा",
+	"arrapi.keys.of": "{owner} को कुञ्जी",
+	"arrapi.keys.setPassword": "API कुञ्जी बनाउन वा रद्द गर्न मेरो खातामा <a>पासवर्ड राख्नुहोस्</a>।",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "विश्वसनीय प्रोक्सी साइन इनले तपाईं नै हो भनी पुष्टि गर्न सक्दैन। API कुञ्जी बनाउन वा रद्द गर्न सेटिङ › मानिसहरू मा मालिकसँग पासवर्ड माग्नुहोस्।"
 }

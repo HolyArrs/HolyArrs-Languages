@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Dangos Wedi anghofio'r cyfrinair? ar y dudalen mewngofnodi",
 	"settings.signIn.forgotNote": "Mae'r perchennog yn cael cod untro o log y gweinydd. Diffoddwch ef os yw pobl yn mewngofnodi drwy fewngofnodi sengl. Mae'r gorchymyn reset-owner yn dal i weithio.",
 	"settings.signIn.forgotShown": "Mae Wedi anghofio'r cyfrinair? ymlaen",
-	"settings.signIn.forgotHidden": "Mae Wedi anghofio'r cyfrinair? i ffwrdd"
+	"settings.signIn.forgotHidden": "Mae Wedi anghofio'r cyfrinair? i ffwrdd",
+	"settings.signIn.apiKeysNoteMine": "Gwnewch a dirymwch eich rhai eich hun yn Fy nghyfrif"
 }

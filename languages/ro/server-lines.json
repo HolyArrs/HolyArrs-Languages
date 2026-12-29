@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "lipește doar cheia, nu un link întreg sau un cookie",
 	"server.sources.needs-your-browser-cookie": "{name} are nevoie de cookie-ul din browserul tău",
 	"server.sources.needs-your-user-id-and-your": "{name} are nevoie de ID-ul tău de utilizator și de passkey",
-	"server.sources.couldn-t-get-the-list-of": "nu s-a putut obține lista de site-uri; verifică dacă HolyArrs poate ajunge la internet"
+	"server.sources.couldn-t-get-the-list-of": "nu s-a putut obține lista de site-uri; verifică dacă HolyArrs poate ajunge la internet",
+	"server.accounts.sign-in-to-change-a-key-line": "autentifică-te ca să modifici o cheie; o cheie nu poate modifica alta",
+	"server.accounts.sign-in-to-make-an-api": "autentifică-te ca să creezi o cheie API; o cheie nu poate crea alta",
+	"server.accounts.an-ai-key-needs-the-settings": "o cheie AI are nevoie de permisiunea de setări, la fel ca la conectarea unei aplicații AI",
+	"server.accounts.you-hold-as-many-api-keys": "ai deja numărul maxim de chei API permis unei persoane; revocă mai întâi una",
+	"server.accounts.sign-in-to-revoke-an-api": "autentifică-te ca să revoci o cheie API; o cheie nu poate revoca alta",
+	"server.accounts.that-label-is-kept-for-the": "acest nume este păstrat pentru linkul calendarului",
+	"server.accounts.sign-in-to-remove-an-app": "autentifică-te ca să elimini autentificarea unei aplicații; o cheie nu o poate elimina",
+	"server.accounts.manage-your-api-keys-on-the": "gestionează-ți cheile API pe adresa principală HolyArrs; pe aceasta ai voie să faci mai puține",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "doar sarcinile terminate sau eșuate pot fi ascunse; acestea încă rulează",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; niciun fișier nu este mutat sau redenumit",
+	"server.migrate.its-library-folder-is-not-on-2": "folderul său din Bibliotecă {library} nu este pe acest server și nu există aici un folder de Bibliotecă pentru {folderkind} în care să fie adăugat; adaugă unul și importă din nou"
 }

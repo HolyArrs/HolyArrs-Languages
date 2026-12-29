@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr skatīšanās saraksti",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr skatīšanās saraksts pieprasījumi klienta id lietotnes atslēga",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Mans WeTrakr skatīšanās saraksts",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr skatīšanās saraksts pieprasījumi pierakstīties mans konts"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr skatīšanās saraksts pieprasījumi pierakstīties mans konts",
+	"settings.index.account.keys-me.my-api-keys.label": "Manas API atslēgas",
+	"settings.index.account.keys-me.my-api-keys.words": "api key token atslēga marķieris izveidot atsaukt atiestatīt mans konts"
 }

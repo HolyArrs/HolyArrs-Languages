@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Kabèh alamat API wiwit saka kéné",
 	"settings.api.openapiHint": "Kabèh API ing siji file, kanggo alat kode",
 	"settings.api.openFile": "Bukak file",
-	"settings.api.exampleHint": "Setèlen HOLYARRS_KEY dadi kunci sampéyan ing shell dhisik."
+	"settings.api.exampleHint": "Setèlen HOLYARRS_KEY dadi kunci sampéyan ing shell dhisik.",
+	"settings.api.keysMine": "Gawé lan cabut kuncimu dhéwé ing <a>Akunku</a>."
 }

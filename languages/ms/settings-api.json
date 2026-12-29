@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Setiap panggilan bermula di sini",
 	"settings.api.openapiHint": "Keseluruhan API dalam satu fail, untuk alat kod",
 	"settings.api.openFile": "Buka fail",
-	"settings.api.exampleHint": "Tetapkan HOLYARRS_KEY kepada kunci anda dalam shell anda dahulu."
+	"settings.api.exampleHint": "Tetapkan HOLYARRS_KEY kepada kunci anda dalam shell anda dahulu.",
+	"settings.api.keysMine": "Buat dan batalkan kunci anda sendiri dalam <a>Akaun saya</a>."
 }

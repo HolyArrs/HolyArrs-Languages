@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "ਮਨਜ਼ੂਰ ਕਰੋ",
 	"arrapi.aiApprove.deny": "ਨਾਮਨਜ਼ੂਰ ਕਰੋ",
 	"arrapi.aiApprove.approved": "ਮਨਜ਼ੂਰ। AI ਐਪ ਨੂੰ ਅੱਗੇ ਵਧਣ ਲਈ ਕਹੋ।",
-	"arrapi.aiApprove.denied": "ਨਾਮਨਜ਼ੂਰ। AI ਐਪ ਇਹ ਨਹੀਂ ਕਰ ਸਕਦੀ।"
+	"arrapi.aiApprove.denied": "ਨਾਮਨਜ਼ੂਰ। AI ਐਪ ਇਹ ਨਹੀਂ ਕਰ ਸਕਦੀ।",
+	"arrapi.keys.browserSignIn": "ਆਪਣੀਆਂ ਕੁੰਜੀਆਂ ਸੰਭਾਲਣ ਲਈ API ਕੁੰਜੀ ਤੋਂ ਬਿਨਾਂ ਬ੍ਰਾਊਜ਼ਰ ਰਾਹੀਂ ਸਾਈਨ ਇਨ ਕਰੋ।",
+	"arrapi.keys.signInAgain": "API ਕੁੰਜੀਆਂ ਸੰਭਾਲਣ ਲਈ ਦੁਬਾਰਾ ਸਾਈਨ ਇਨ ਕਰੋ।",
+	"arrapi.keys.revokeName": "{label} ਰੱਦ ਕਰੋ",
+	"arrapi.keys.everyone": "ਸਭ ਦੀਆਂ ਕੁੰਜੀਆਂ",
+	"arrapi.keys.desc": "ਹੋਰ ਐਪਾਂ ਨੂੰ ਤੁਹਾਡੇ ਵੱਲੋਂ ਕੰਮ ਕਰਨ ਦਿਓ। ਕੁੰਜੀ ਕਦੇ ਵੀ ਤੁਹਾਡੀ ਇਜਾਜ਼ਤ ਤੋਂ ਵੱਧ ਨਹੀਂ ਕਰਦੀ।",
+	"arrapi.keys.scope": "ਇਹ ਕੀ ਕਰ ਸਕਦੀ ਹੈ",
+	"arrapi.keys.scopeReadWrite": "ਵੇਖੋ ਅਤੇ ਬਦਲੋ",
+	"arrapi.keys.scopeRead": "ਸਿਰਫ਼ ਵੇਖੋ",
+	"arrapi.keys.scopeAll": "ਉਹ ਸਭ ਜੋ ਤੁਸੀਂ ਕਰ ਸਕਦੇ ਹੋ",
+	"arrapi.keys.of": "{owner} ਦੀ ਕੁੰਜੀ",
+	"arrapi.keys.setPassword": "API ਕੁੰਜੀਆਂ ਬਣਾਉਣ ਜਾਂ ਰੱਦ ਕਰਨ ਲਈ ਮੇਰਾ ਖਾਤਾ ਵਿੱਚ <a>ਪਾਸਵਰਡ ਸੈੱਟ ਕਰੋ</a>।",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "ਭਰੋਸੇਯੋਗ ਪ੍ਰੌਕਸੀ ਸਾਈਨ-ਇਨ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕਰ ਸਕਦਾ ਕਿ ਇਹ ਤੁਸੀਂ ਹੋ। API ਕੁੰਜੀਆਂ ਬਣਾਉਣ ਜਾਂ ਰੱਦ ਕਰਨ ਲਈ ਸੈਟਿੰਗਾਂ › ਲੋਕ ਵਿੱਚ ਮਾਲਕ ਤੋਂ ਪਾਸਵਰਡ ਮੰਗੋ।"
 }

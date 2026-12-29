@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Témbongkeun “Poho kecap sandi?” dina kaca asup",
 	"settings.signIn.forgotNote": "Pamilik meunang kode sakali paké tina log server. Pareuman mun jalma asup maké SSO. Paréntah reset-owner tetep bisa dipaké.",
 	"settings.signIn.forgotShown": "“Poho kecap sandi?” hurung",
-	"settings.signIn.forgotHidden": "“Poho kecap sandi?” pareum"
+	"settings.signIn.forgotHidden": "“Poho kecap sandi?” pareum",
+	"settings.signIn.apiKeysNoteMine": "Jieun jeung cabut konci anjeun sorangan dina Akun anjeun"
 }

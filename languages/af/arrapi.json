@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Keur goed",
 	"arrapi.aiApprove.deny": "Weier",
 	"arrapi.aiApprove.approved": "Goedgekeur. Sê vir die KI-app om voort te gaan.",
-	"arrapi.aiApprove.denied": "Geweier. Die KI-app kan dit nie doen nie."
+	"arrapi.aiApprove.denied": "Geweier. Die KI-app kan dit nie doen nie.",
+	"arrapi.keys.browserSignIn": "Meld deur die blaaier sonder 'n API-sleutel aan om jou sleutels te bestuur.",
+	"arrapi.keys.signInAgain": "Meld weer aan om API-sleutels te bestuur.",
+	"arrapi.keys.revokeName": "Herroep {label}",
+	"arrapi.keys.everyone": "Almal se sleutels",
+	"arrapi.keys.desc": "Laat ander apps namens jou optree. 'n Sleutel doen nooit meer as wat jy mag nie.",
+	"arrapi.keys.scope": "Wat dit mag doen",
+	"arrapi.keys.scopeReadWrite": "Kyk en verander",
+	"arrapi.keys.scopeRead": "Kyk net",
+	"arrapi.keys.scopeAll": "Alles wat jy mag doen",
+	"arrapi.keys.of": "{owner} se sleutel",
+	"arrapi.keys.setPassword": "<a>Stel 'n wagwoord</a> in My rekening om API-sleutels te maak of te herroep.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "'n Aanmelding via 'n vertroude instaanbediener kan nie bevestig dat dit jy is nie. Om API-sleutels te maak of te herroep, vra die eienaar vir 'n wagwoord in Instellings › Mense."
 }

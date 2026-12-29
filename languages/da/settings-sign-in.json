@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Vis Glemt adgangskode? på loginsiden",
 	"settings.signIn.forgotNote": "Ejeren får en engangskode fra serverloggen. Slå det fra, hvis alle logger ind med single sign-on. Kommandoen reset-owner virker stadig.",
 	"settings.signIn.forgotShown": "Glemt adgangskode? er slået til",
-	"settings.signIn.forgotHidden": "Glemt adgangskode? er slået fra"
+	"settings.signIn.forgotHidden": "Glemt adgangskode? er slået fra",
+	"settings.signIn.apiKeysNoteMine": "Lav og træk dine egne tilbage under Min konto"
 }

@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Tampilkan Lupa kata sandi? di halaman masuk",
 	"settings.signIn.forgotNote": "Pemilik mendapat kode sekali pakai dari log server. Matikan jika semua orang masuk lewat single sign-on. Perintah reset-owner tetap berfungsi.",
 	"settings.signIn.forgotShown": "Lupa kata sandi? aktif",
-	"settings.signIn.forgotHidden": "Lupa kata sandi? nonaktif"
+	"settings.signIn.forgotHidden": "Lupa kata sandi? nonaktif",
+	"settings.signIn.apiKeysNoteMine": "Buat dan cabut milikmu sendiri di Akunku"
 }

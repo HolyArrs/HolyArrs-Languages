@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Bætt í safnið af þér",
 	"downloads.hl.addedAskYou": "Bætt við eftir beiðni frá þér",
 	"downloads.hpage.view": "Ferilsýn",
-	"downloads.hpage.groups": "Frá hópum sem þú fylgir"
+	"downloads.hpage.groups": "Frá hópum sem þú fylgir",
+	"downloads.rm.hideNotImported": "Það sem er ekki enn í Safninu þínu verður ekki flutt inn héðan og HolyArrs gæti sótt það aftur.",
+	"downloads.ot.kindIndexerFlag": "merki leitarvélar",
+	"downloads.ot.k.indexer_flag": "Merki leitarvélar",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Hálft freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "Tvöföld upphleðsla",
+	"downloads.ot.flag.internal": "Innanhúss",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Með skjátextum",
+	"downloads.ot.flag.golden": "Gullið (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Samþykkt (PassThePopcorn)"
 }

@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "ncamathisela isitshixo ngokwaso kuphela, hayi ikhonkco lonke okanye i-cookie",
 	"server.sources.needs-your-browser-cookie": "{name} ifuna i-cookie yebhrawuza yakho",
 	"server.sources.needs-your-user-id-and-your": "{name} ifuna i-user id yakho ne-passkey yakho",
-	"server.sources.couldn-t-get-the-list-of": "akukwazekanga ukufumana uluhlu lweesayithi; hlola ukuba i-HolyArrs iyakwazi ukufikelela kwi-intanethi"
+	"server.sources.couldn-t-get-the-list-of": "akukwazekanga ukufumana uluhlu lweesayithi; hlola ukuba i-HolyArrs iyakwazi ukufikelela kwi-intanethi",
+	"server.accounts.sign-in-to-change-a-key-line": "ngena ukuze utshintshe isitshixo; isitshixo asinakutshintsha isitshixo",
+	"server.accounts.sign-in-to-make-an-api": "ngena ukuze wenze isitshixo se-API; isitshixo asinakwenza isitshixo",
+	"server.accounts.an-ai-key-needs-the-settings": "isitshixo se-AI sifuna imvume yeesethingi, njengokuqhagamshela i-app ye-AI",
+	"server.accounts.you-hold-as-many-api-keys": "unezitshixo ze-API ezininzi kangangoko umntu evunyelwe; phelisa esinye kuqala",
+	"server.accounts.sign-in-to-revoke-an-api": "ngena ukuze uphelise isitshixo se-API; isitshixo asinakuphelisa isitshixo",
+	"server.accounts.that-label-is-kept-for-the": "elo gama ligcinelwe ikhonkco lekhalenda",
+	"server.accounts.sign-in-to-remove-an-app": "ngena ukuze ususe ukungena kwe-app; isitshixo asinakukususa",
+	"server.accounts.manage-your-api-keys-on-the": "lawula izitshixo zakho ze-API kwidilesi engundoqo ye-HolyArrs; kule unokwenza okuncinane",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "yimisebenzi egqityiweyo okanye esilelyo kuphela enokufihlwa; le isaqhuba",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; akukho fayile ishenxiswayo okanye ithiywa ngokutsha",
+	"server.migrate.its-library-folder-is-not-on-2": "ifolda yayo yeLayibrari {library} ayikho kule seva, kwaye akukho folda yeLayibrari ye-{folderkind} apha yokuyongeza kuyo; yongeza enye uze ungenise kwakhona"
 }

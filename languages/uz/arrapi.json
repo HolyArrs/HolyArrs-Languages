@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Tasdiqlash",
 	"arrapi.aiApprove.deny": "Rad etish",
 	"arrapi.aiApprove.approved": "Tasdiqlandi. AI ilovasiga davom etishni ayting.",
-	"arrapi.aiApprove.denied": "Rad etildi. AI ilovasi buni qila olmaydi."
+	"arrapi.aiApprove.denied": "Rad etildi. AI ilovasi buni qila olmaydi.",
+	"arrapi.keys.browserSignIn": "Kalitlaringizni boshqarish uchun API kalitisiz brauzer orqali kiring.",
+	"arrapi.keys.signInAgain": "API kalitlarini boshqarish uchun qayta kiring.",
+	"arrapi.keys.revokeName": "{label} ni bekor qilish",
+	"arrapi.keys.everyone": "Hammaning kalitlari",
+	"arrapi.keys.desc": "Boshqa ilovalar sizning nomingizdan ishlasin. Kalit hech qachon sizga ruxsat etilganidan ko‘pini qilmaydi.",
+	"arrapi.keys.scope": "Nima qila oladi",
+	"arrapi.keys.scopeReadWrite": "Ko‘rish va o‘zgartirish",
+	"arrapi.keys.scopeRead": "Faqat ko‘rish",
+	"arrapi.keys.scopeAll": "Siz qila oladigan hamma narsa",
+	"arrapi.keys.of": "{owner} kaliti",
+	"arrapi.keys.setPassword": "API kalitlarini yaratish yoki bekor qilish uchun Mening hisobimda <a>parol o‘rnating</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Ishonchli proksi orqali kirish bu siz ekaningizni tasdiqlay olmaydi. API kalitlarini yaratish yoki bekor qilish uchun Sozlamalar › Odamlar bo‘limida egasidan parol so‘rang."
 }

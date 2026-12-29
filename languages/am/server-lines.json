@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "ቁልፉን ብቻ ይለጥፉ፣ ሙሉ አገናኝ ወይም cookie አይደለም",
 	"server.sources.needs-your-browser-cookie": "{name} የአሳሽ cookieዎን ይፈልጋል",
 	"server.sources.needs-your-user-id-and-your": "{name} የተጠቃሚ መታወቂያዎንና passkeyዎን ይፈልጋል",
-	"server.sources.couldn-t-get-the-list-of": "የጣቢያዎችን ዝርዝር ማግኘት አልተቻለም፤ HolyArrs ኢንተርኔት መድረስ መቻሉን ያረጋግጡ"
+	"server.sources.couldn-t-get-the-list-of": "የጣቢያዎችን ዝርዝር ማግኘት አልተቻለም፤ HolyArrs ኢንተርኔት መድረስ መቻሉን ያረጋግጡ",
+	"server.accounts.sign-in-to-change-a-key-line": "ቁልፍ ለመቀየር ይግቡ፤ ቁልፍ ሌላ ቁልፍ መቀየር አይችልም",
+	"server.accounts.sign-in-to-make-an-api": "API ቁልፍ ለመፍጠር ይግቡ፤ ቁልፍ ሌላ መፍጠር አይችልም",
+	"server.accounts.an-ai-key-needs-the-settings": "የAI ቁልፍ የAI መተግበሪያ ለማገናኘት እንደሚያስፈልገው ሁሉ የቅንብሮች ፈቃድ ያስፈልገዋል",
+	"server.accounts.you-hold-as-many-api-keys": "አንድ ሰው ሊኖረው የሚችለውን ያህል API ቁልፎች አሉዎት፤ መጀመሪያ አንዱን ይሰርዙ",
+	"server.accounts.sign-in-to-revoke-an-api": "API ቁልፍ ለመሰረዝ ይግቡ፤ ቁልፍ ሌላ መሰረዝ አይችልም",
+	"server.accounts.that-label-is-kept-for-the": "ያ መለያ ስም ለቀን መቁጠሪያ አገናኙ የተያዘ ነው",
+	"server.accounts.sign-in-to-remove-an-app": "የመተግበሪያ መግቢያ ለማስወገድ ይግቡ፤ ቁልፍ ማስወገድ አይችልም",
+	"server.accounts.manage-your-api-keys-on-the": "API ቁልፎችዎን በዋናው የHolyArrs አድራሻ ያስተዳድሩ፤ በዚህኛው ማድረግ የሚችሉት ያነሰ ነው",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "መደበቅ የሚቻለው የተጠናቀቁ ወይም ያልተሳኩ ሥራዎችን ብቻ ነው፤ እነዚህ ገና እየሠሩ ነው",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}፤ ምንም ፋይል አይንቀሳቀስም ወይም ስሙ አይቀየርም",
+	"server.migrate.its-library-folder-is-not-on-2": "የቤተ-መጽሐፍት አቃፊው {library} በዚህ አገልጋይ ላይ የለም፣ እሱን የሚጨመርበት የ{folderkind} ቤተ-መጽሐፍት አቃፊም እዚህ የለም፤ አንድ ጨምረው እንደገና ያስገቡ"
 }

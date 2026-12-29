@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "Карыстальнікі і доступ › Запыты",
 	"settings.requestApps.howTitle": "Як падключыць",
 	"settings.requestApps.how": "У праграме для запытаў дадайце HolyArrs як сервер Sonarr або Radarr з адрасам гэтага сервера і ключом API. Тады яе запыты трапляюць у HolyArrs, як і ўсе іншыя.",
-	"settings.requestApps.keyLink": "Атрымаць ключ API ў раздзеле «Ключы API» ›",
+	"settings.requestApps.keyLink": "Атрымайце ключ Sonarr або Radarr на старонцы «Налады › API»",
 	"settings.downloadApps.intro": "Праграмы для спампоўвання і індэксатары наладжваюцца адзін раз, у раздзеле «Спампоўкі».",
 	"settings.downloadApps.downloaders": "Спампоўвальнікі",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd і іншыя праграмы для спампоўвання",

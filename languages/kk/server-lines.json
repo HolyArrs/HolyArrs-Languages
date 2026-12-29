@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "толық сілтемені не cookie-ді емес, тек кілттің өзін қойыңыз",
 	"server.sources.needs-your-browser-cookie": "{name} үшін браузер cookie файлыңыз керек",
 	"server.sources.needs-your-user-id-and-your": "{name} үшін пайдаланушы идентификаторыңыз бен passkey керек",
-	"server.sources.couldn-t-get-the-list-of": "сайттар тізімін алу мүмкін болмады; HolyArrs-тың интернетке шыға алатынын тексеріңіз"
+	"server.sources.couldn-t-get-the-list-of": "сайттар тізімін алу мүмкін болмады; HolyArrs-тың интернетке шыға алатынын тексеріңіз",
+	"server.accounts.sign-in-to-change-a-key-line": "кілтті өзгерту үшін кіріңіз; кілт арқылы кілтті өзгертуге болмайды",
+	"server.accounts.sign-in-to-make-an-api": "API кілтін жасау үшін кіріңіз; кілт арқылы кілт жасауға болмайды",
+	"server.accounts.an-ai-key-needs-the-settings": "AI кілтіне AI қолданбасын қосу сияқты баптаулар рұқсаты керек",
+	"server.accounts.you-hold-as-many-api-keys": "сізде бір адамға рұқсат етілген API кілттерінің ең көп саны бар; алдымен біреуін кері қайтарыңыз",
+	"server.accounts.sign-in-to-revoke-an-api": "API кілтін кері қайтару үшін кіріңіз; кілт арқылы кілтті кері қайтаруға болмайды",
+	"server.accounts.that-label-is-kept-for-the": "бұл атау күнтізбе сілтемесіне сақталған",
+	"server.accounts.sign-in-to-remove-an-app": "қолданбаның кіруін жою үшін кіріңіз; кілт арқылы жоюға болмайды",
+	"server.accounts.manage-your-api-keys-on-the": "API кілттерін HolyArrs-тың негізгі мекенжайында басқарыңыз; бұл мекенжайда мүмкіндігіңіз азырақ болуы мүмкін",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "тек аяқталған немесе сәтсіз тапсырмаларды жасыруға болады; бұлар әлі орындалып жатыр",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; ешбір файл жылжытылмайды және атауы өзгермейді",
+	"server.migrate.its-library-folder-is-not-on-2": "оның {library} Кітапхана қалтасы бұл серверде жоқ және оны қосатын {folderkind} Кітапхана қалтасы мұнда жоқ; біреуін қосып, қайта импорттаңыз"
 }

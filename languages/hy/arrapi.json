@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Հաստատել",
 	"arrapi.aiApprove.deny": "Մերժել",
 	"arrapi.aiApprove.approved": "Հաստատված է։ Ասեք AI հավելվածին շարունակել։",
-	"arrapi.aiApprove.denied": "Մերժված է։ AI հավելվածը չի կարող անել սա։"
+	"arrapi.aiApprove.denied": "Մերժված է։ AI հավելվածը չի կարող անել սա։",
+	"arrapi.keys.browserSignIn": "Ձեր բանալիները կառավարելու համար մուտք գործեք դիտարկիչով՝ առանց API բանալու։",
+	"arrapi.keys.signInAgain": "API բանալիները կառավարելու համար նորից մուտք գործեք։",
+	"arrapi.keys.revokeName": "Չեղարկել {label}",
+	"arrapi.keys.everyone": "Բոլորի բանալիները",
+	"arrapi.keys.desc": "Թույլ տվեք այլ հավելվածներին գործել ձեր անունից։ Բանալին երբեք չի անի ավելին, քան ձեզ է թույլատրված։",
+	"arrapi.keys.scope": "Ինչ կարող է անել",
+	"arrapi.keys.scopeReadWrite": "Դիտել և փոխել",
+	"arrapi.keys.scopeRead": "Միայն դիտել",
+	"arrapi.keys.scopeAll": "Այն ամենը, ինչ դուք կարող եք",
+	"arrapi.keys.of": "{owner}-ի բանալին",
+	"arrapi.keys.setPassword": "API բանալիներ ստեղծելու կամ չեղարկելու համար <a>սահմանեք գաղտնաբառ</a> «Իմ հաշիվը» բաժնում։",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Վստահելի պրոքսիով մուտքը չի կարող հաստատել, որ դա դուք եք։ API բանալիներ ստեղծելու կամ չեղարկելու համար գաղտնաբառ խնդրեք սեփականատիրոջից՝ Կարգավորումներ › Մարդիկ բաժնում։"
 }

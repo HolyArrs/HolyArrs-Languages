@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr চাবলগীয়াৰ তালিকা",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr চাবলগীয়াৰ তালিকা অনুৰোধ ক্লায়েণ্ট id এপ কী watchlist",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "মোৰ WeTrakr চাবলগীয়াৰ তালিকা",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr চাবলগীয়াৰ তালিকা অনুৰোধ ছাইন ইন মোৰ একাউণ্ট watchlist"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr চাবলগীয়াৰ তালিকা অনুৰোধ ছাইন ইন মোৰ একাউণ্ট watchlist",
+	"settings.index.account.keys-me.my-api-keys.label": "মোৰ API কী",
+	"settings.index.account.keys-me.my-api-keys.words": "api কী ট’কেন বনোৱা প্ৰত্যাহাৰ ৰিছেট মোৰ একাউণ্ট"
 }

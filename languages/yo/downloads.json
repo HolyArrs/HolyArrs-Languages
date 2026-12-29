@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Ìwọ lo fi kún Àkójọ",
 	"downloads.hl.addedAskYou": "A fi kún un lẹ́yìn ìbéèrè rẹ",
 	"downloads.hpage.view": "Bí ìtàn ṣe ń hàn",
-	"downloads.hpage.groups": "Láti ọ̀dọ̀ àwọn ẹgbẹ́ tí ò ń tẹ̀lé"
+	"downloads.hpage.groups": "Láti ọ̀dọ̀ àwọn ẹgbẹ́ tí ò ń tẹ̀lé",
+	"downloads.rm.hideNotImported": "Ohun tí kò tíì sí nínú Àkójọ rẹ kò ní kó wọlé láti ibí, HolyArrs sì lè gbà á sílẹ̀ lẹ́ẹ̀kan síi.",
+	"downloads.ot.kindIndexerFlag": "àmì atọ́ka",
+	"downloads.ot.k.indexer_flag": "Àmì atọ́ka",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "Freeleech 75%",
+	"downloads.ot.flag.halfleech": "Ààbọ̀ freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "Freeleech 25%",
+	"downloads.ot.flag.double_upload": "Ìkórùsókè ìlọ́po méjì",
+	"downloads.ot.flag.internal": "Ti inú",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Èyí tí a kọ̀ (nuked)",
+	"downloads.ot.flag.subtitles": "Ó ní àkọlé ìsàlẹ̀",
+	"downloads.ot.flag.golden": "Oníwúrà (PassThePopcorn)",
+	"downloads.ot.flag.approved": "A fọwọ́ sí (PassThePopcorn)"
 }

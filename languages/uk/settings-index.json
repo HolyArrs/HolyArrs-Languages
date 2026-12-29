@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Списки перегляду WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr список перегляду запити client id ключ застосунку",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Мій список перегляду WeTrakr",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr список перегляду запити вхід мій обліковий запис"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr список перегляду запити вхід мій обліковий запис",
+	"settings.index.account.keys-me.my-api-keys.label": "Мої ключі API",
+	"settings.index.account.keys-me.my-api-keys.words": "api ключ key token токен створити відкликати скинути мій обліковий запис"
 }

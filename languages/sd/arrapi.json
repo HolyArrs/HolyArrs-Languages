@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "منظور ڪريو",
 	"arrapi.aiApprove.deny": "اجازت نه ڏيو",
 	"arrapi.aiApprove.approved": "منظور ٿي ويو. AI ايپ کي چئو ته اڳتي وڌي.",
-	"arrapi.aiApprove.denied": "اجازت نه ڏني وئي. AI ايپ اهو نٿي ڪري سگھي."
+	"arrapi.aiApprove.denied": "اجازت نه ڏني وئي. AI ايپ اهو نٿي ڪري سگھي.",
+	"arrapi.keys.browserSignIn": "پنهنجون چاٻيون سنڀالڻ لاءِ API چاٻي کان سواءِ برائوزر ذريعي سائن اِن ڪريو.",
+	"arrapi.keys.signInAgain": "API چاٻيون سنڀالڻ لاءِ ٻيهر سائن اِن ڪريو.",
+	"arrapi.keys.revokeName": "{label} منسوخ ڪريو",
+	"arrapi.keys.everyone": "سڀني جون چاٻيون",
+	"arrapi.keys.desc": "ٻين ايپس کي توهان طور ڪم ڪرڻ ڏيو. چاٻي ڪڏهن به توهان جي اجازت کان وڌيڪ نه ٿي ڪري.",
+	"arrapi.keys.scope": "اها ڇا ڪري سگهي ٿي",
+	"arrapi.keys.scopeReadWrite": "ڏسڻ ۽ بدلائڻ",
+	"arrapi.keys.scopeRead": "صرف ڏسڻ",
+	"arrapi.keys.scopeAll": "اهو سڀ جيڪو توهان ڪري سگهو ٿا",
+	"arrapi.keys.of": "{owner} جي چاٻي",
+	"arrapi.keys.setPassword": "API چاٻيون ٺاهڻ يا منسوخ ڪرڻ لاءِ منهنجو اڪائونٽ ۾ <a>پاسورڊ مقرر ڪريو</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "ڀروسي واري پراڪسي ذريعي سائن اِن اها تصديق نٿو ڪري سگهي ته اهو توهان آهيو. API چاٻيون ٺاهڻ يا منسوخ ڪرڻ لاءِ سيٽنگون › ماڻهو ۾ مالڪ کان پاسورڊ گهرو."
 }

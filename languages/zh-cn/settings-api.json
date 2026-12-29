@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "每次调用都从这里开始",
 	"settings.api.openapiHint": "整个 API 放在一个文件里，供代码工具使用",
 	"settings.api.openFile": "打开文件",
-	"settings.api.exampleHint": "请先在你的 shell 中把 HOLYARRS_KEY 设为你的密钥。"
+	"settings.api.exampleHint": "请先在你的 shell 中把 HOLYARRS_KEY 设为你的密钥。",
+	"settings.api.keysMine": "在<a>我的账户</a>中创建和吊销你自己的密钥。"
 }

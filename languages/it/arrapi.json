@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Approva",
 	"arrapi.aiApprove.deny": "Rifiuta",
 	"arrapi.aiApprove.approved": "Approvato. Di' all'app IA di procedere.",
-	"arrapi.aiApprove.denied": "Rifiutato. L'app IA non può farlo."
+	"arrapi.aiApprove.denied": "Rifiutato. L'app IA non può farlo.",
+	"arrapi.keys.browserSignIn": "Accedi dal browser senza chiave API per gestire le tue chiavi.",
+	"arrapi.keys.signInAgain": "Accedi di nuovo per gestire le chiavi API.",
+	"arrapi.keys.revokeName": "Revoca {label}",
+	"arrapi.keys.everyone": "Chiavi di tutti",
+	"arrapi.keys.desc": "Lascia che altre app agiscano per te. Una chiave non fa mai più di quanto puoi fare tu.",
+	"arrapi.keys.scope": "Cosa può fare",
+	"arrapi.keys.scopeReadWrite": "Vedere e modificare",
+	"arrapi.keys.scopeRead": "Solo vedere",
+	"arrapi.keys.scopeAll": "Tutto ciò che puoi fare tu",
+	"arrapi.keys.of": "Chiave di {owner}",
+	"arrapi.keys.setPassword": "<a>Imposta una password</a> in Il mio account per creare o revocare le chiavi API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Un accesso tramite proxy attendibile non può confermare che sei tu. Per creare o revocare le chiavi API, chiedi una password al proprietario in Impostazioni › Persone."
 }

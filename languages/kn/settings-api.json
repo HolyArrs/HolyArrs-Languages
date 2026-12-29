@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "ಪ್ರತಿ ಕರೆ ಇಲ್ಲಿಂದ ಆರಂಭವಾಗುತ್ತದೆ",
 	"settings.api.openapiHint": "ಕೋಡ್ ಟೂಲ್‌ಗಳಿಗಾಗಿ ಸಂಪೂರ್ಣ API ಒಂದೇ ಫೈಲ್‌ನಲ್ಲಿ",
 	"settings.api.openFile": "ಫೈಲ್ ತೆರೆಯಿರಿ",
-	"settings.api.exampleHint": "ಮೊದಲು ನಿಮ್ಮ ಶೆಲ್‌ನಲ್ಲಿ HOLYARRS_KEY ಅನ್ನು ನಿಮ್ಮ ಕೀಗೆ ಹೊಂದಿಸಿ."
+	"settings.api.exampleHint": "ಮೊದಲು ನಿಮ್ಮ ಶೆಲ್‌ನಲ್ಲಿ HOLYARRS_KEY ಅನ್ನು ನಿಮ್ಮ ಕೀಗೆ ಹೊಂದಿಸಿ.",
+	"settings.api.keysMine": "ನಿಮ್ಮ ಸ್ವಂತ ಕೀಗಳನ್ನು <a>ನನ್ನ ಖಾತೆ</a>ಯಲ್ಲಿ ಮಾಡಿ ಮತ್ತು ಹಿಂಪಡೆಯಿರಿ."
 }

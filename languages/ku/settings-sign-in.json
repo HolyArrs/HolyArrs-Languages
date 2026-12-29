@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "“Te şîfre ji bîr kir?” li ser rûpela têketinê nîşan bide",
 	"settings.signIn.forgotNote": "Xwedî ji tomara serverê kodeke yekcarî distîne. Heke kes bi têketina yekane (SSO) têdikevin, vê neçalak bike. Fermana reset-owner hê jî dixebite.",
 	"settings.signIn.forgotShown": "“Te şîfre ji bîr kir?” çalak e",
-	"settings.signIn.forgotHidden": "“Te şîfre ji bîr kir?” neçalak e"
+	"settings.signIn.forgotHidden": "“Te şîfre ji bîr kir?” neçalak e",
+	"settings.signIn.apiKeysNoteMine": "Yên xwe li Hesabê min çêbike û vekişîne"
 }

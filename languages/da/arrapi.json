@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Godkend",
 	"arrapi.aiApprove.deny": "Afvis",
 	"arrapi.aiApprove.approved": "Godkendt. Bed AI-appen om at fortsætte.",
-	"arrapi.aiApprove.denied": "Afvist. AI-appen kan ikke gøre dette."
+	"arrapi.aiApprove.denied": "Afvist. AI-appen kan ikke gøre dette.",
+	"arrapi.keys.browserSignIn": "Log ind via browseren uden en API-nøgle for at styre dine nøgler.",
+	"arrapi.keys.signInAgain": "Log ind igen for at styre API-nøgler.",
+	"arrapi.keys.revokeName": "Træk {label} tilbage",
+	"arrapi.keys.everyone": "Alles nøgler",
+	"arrapi.keys.desc": "Lad andre apps handle som dig. En nøgle kan aldrig mere, end du selv må.",
+	"arrapi.keys.scope": "Hvad den må",
+	"arrapi.keys.scopeReadWrite": "Se og ændre",
+	"arrapi.keys.scopeRead": "Kun se",
+	"arrapi.keys.scopeAll": "Alt, du selv må",
+	"arrapi.keys.of": "{owner}s nøgle",
+	"arrapi.keys.setPassword": "<a>Vælg en adgangskode</a> under Min konto for at lave eller trække API-nøgler tilbage.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Et login via betroet proxy kan ikke bekræfte, at det er dig. Bed ejeren om en adgangskode under Indstillinger › Personer for at lave eller trække API-nøgler tilbage."
 }

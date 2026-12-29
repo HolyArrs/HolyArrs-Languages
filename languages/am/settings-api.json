@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "እያንዳንዱ ጥሪ እዚህ ይጀምራል",
 	"settings.api.openapiHint": "መላው API በአንድ ፋይል፣ ለኮድ መሣሪያዎች",
 	"settings.api.openFile": "ፋይል ክፈት",
-	"settings.api.exampleHint": "መጀመሪያ በሼልዎ HOLYARRS_KEYን ወደ ቁልፍዎ ያዘጋጁ።"
+	"settings.api.exampleHint": "መጀመሪያ በሼልዎ HOLYARRS_KEYን ወደ ቁልፍዎ ያዘጋጁ።",
+	"settings.api.keysMine": "የራስዎን ቁልፎች በ<a>መለያዬ</a> ውስጥ ይፍጠሩና ይሰርዙ።"
 }

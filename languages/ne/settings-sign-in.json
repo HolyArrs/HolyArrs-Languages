@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "साइन इन पेजमा पासवर्ड बिर्सनुभयो? देखाउनुहोस्",
 	"settings.signIn.forgotNote": "मालिकले सर्भर लगबाट एक-पटके कोड पाउँछ। मानिसहरू single sign-on बाट साइन इन गर्छन् भने बन्द गर्नुहोस्। reset-owner कमान्ड अझै काम गर्छ।",
 	"settings.signIn.forgotShown": "पासवर्ड बिर्सनुभयो? खुला छ",
-	"settings.signIn.forgotHidden": "पासवर्ड बिर्सनुभयो? बन्द छ"
+	"settings.signIn.forgotHidden": "पासवर्ड बिर्सनुभयो? बन्द छ",
+	"settings.signIn.apiKeysNoteMine": "आफ्ना कुञ्जी मेरो खातामा बनाउनुहोस् र रद्द गर्नुहोस्"
 }

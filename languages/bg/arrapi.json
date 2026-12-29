@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Одобряване",
 	"arrapi.aiApprove.deny": "Отказ",
 	"arrapi.aiApprove.approved": "Одобрено. Кажете на ИИ приложението да продължи.",
-	"arrapi.aiApprove.denied": "Отказано. ИИ приложението не може да направи това."
+	"arrapi.aiApprove.denied": "Отказано. ИИ приложението не може да направи това.",
+	"arrapi.keys.browserSignIn": "Влезте през браузъра без API ключ, за да управлявате ключовете си.",
+	"arrapi.keys.signInAgain": "Влезте отново, за да управлявате API ключове.",
+	"arrapi.keys.revokeName": "Отмяна на {label}",
+	"arrapi.keys.everyone": "Ключовете на всички",
+	"arrapi.keys.desc": "Позволете на други приложения да действат от ваше име. Един ключ никога не прави повече от това, което вие можете.",
+	"arrapi.keys.scope": "Какво може да прави",
+	"arrapi.keys.scopeReadWrite": "Преглед и промяна",
+	"arrapi.keys.scopeRead": "Само преглед",
+	"arrapi.keys.scopeAll": "Всичко, което вие можете",
+	"arrapi.keys.of": "Ключ на {owner}",
+	"arrapi.keys.setPassword": "<a>Задайте парола</a> в „Моят акаунт“, за да създавате или отменяте API ключове.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Влизането през доверено прокси не може да потвърди, че това сте вие. За да създавате или отменяте API ключове, поискайте парола от собственика в „Настройки › Хора“."
 }

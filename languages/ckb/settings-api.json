@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "هەموو پەیوەندییەک لێرەوە دەست پێ دەکات",
 	"settings.api.openapiHint": "هەموو API لە یەک پەڕگەدا، بۆ ئامرازەکانی کۆد",
 	"settings.api.openFile": "کردنەوەی پەڕگە",
-	"settings.api.exampleHint": "سەرەتا لە شێڵەکەتدا HOLYARRS_KEY بکە بە کلیلەکەت."
+	"settings.api.exampleHint": "سەرەتا لە شێڵەکەتدا HOLYARRS_KEY بکە بە کلیلەکەت.",
+	"settings.api.keysMine": "کلیلەکانی خۆت لە <a>هەژمارەکەم</a> دروست بکە و پووچەڵیان بکەرەوە."
 }

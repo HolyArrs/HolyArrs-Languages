@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Amince",
 	"arrapi.aiApprove.deny": "Ƙi",
 	"arrapi.aiApprove.approved": "An amince. Ku gaya wa manhajar AI ta ci gaba.",
-	"arrapi.aiApprove.denied": "An ƙi. Manhajar AI ba za ta iya yin wannan ba."
+	"arrapi.aiApprove.denied": "An ƙi. Manhajar AI ba za ta iya yin wannan ba.",
+	"arrapi.keys.browserSignIn": "Ku shiga ta burauza ba tare da mabuɗin API ba don sarrafa mabuɗanku.",
+	"arrapi.keys.signInAgain": "Ku sake shiga don sarrafa mabuɗan API.",
+	"arrapi.keys.revokeName": "Janye {label}",
+	"arrapi.keys.everyone": "Mabuɗan kowa",
+	"arrapi.keys.desc": "Bari wasu manhajoji su yi aiki a madadinku. Mabuɗi ba ya taɓa yin fiye da abin da aka yarda muku.",
+	"arrapi.keys.scope": "Abin da zai iya yi",
+	"arrapi.keys.scopeReadWrite": "Dubawa da canzawa",
+	"arrapi.keys.scopeRead": "Dubawa kawai",
+	"arrapi.keys.scopeAll": "Duk abin da za ku iya yi",
+	"arrapi.keys.of": "Mabuɗin {owner}",
+	"arrapi.keys.setPassword": "<a>Saita kalmar sirri</a> a Asusuna don yin ko janye mabuɗan API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Shiga ta amintaccen proxy ba zai iya tabbatar da cewa ku ne ba. Don yin ko janye mabuɗan API, ku nemi kalmar sirri daga mai shi a Saituna › Mutane."
 }

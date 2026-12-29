@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "залепете го само самиот клуч, не цела врска или колаче",
 	"server.sources.needs-your-browser-cookie": "{name} го бара колачето од вашиот прелистувач",
 	"server.sources.needs-your-user-id-and-your": "{name} ги бара вашиот user id и вашиот passkey",
-	"server.sources.couldn-t-get-the-list-of": "списокот со сајтови не можеше да се преземе; проверете дали HolyArrs има пристап до интернет"
+	"server.sources.couldn-t-get-the-list-of": "списокот со сајтови не можеше да се преземе; проверете дали HolyArrs има пристап до интернет",
+	"server.accounts.sign-in-to-change-a-key-line": "најавете се за да смените клуч; клуч не може да смени друг клуч",
+	"server.accounts.sign-in-to-make-an-api": "најавете се за да направите API клуч; клуч не може да направи клуч",
+	"server.accounts.an-ai-key-needs-the-settings": "за AI клуч е потребна дозволата за поставки, како и за поврзување AI апликација",
+	"server.accounts.you-hold-as-many-api-keys": "веќе имате најмногу API клучеви колку што може да има едно лице; прво поништете некој",
+	"server.accounts.sign-in-to-revoke-an-api": "најавете се за да поништите API клуч; клуч не може да поништи клуч",
+	"server.accounts.that-label-is-kept-for-the": "таа ознака е резервирана за врската за календарот",
+	"server.accounts.sign-in-to-remove-an-app": "најавете се за да отстраните најава на апликација; клуч не може да ја отстрани",
+	"server.accounts.manage-your-api-keys-on-the": "управувајте со вашите API клучеви на главната адреса на HolyArrs; на оваа можеби смеете помалку",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "само завршени или неуспешни задачи може да се скријат; овие сè уште работат",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; ниту една датотека не се преместува или преименува",
+	"server.migrate.its-library-folder-is-not-on-2": "неговата папка на Библиотеката {library} не е на овој сервер, а тука нема папка на Библиотеката за {folderkind} каде да се додаде; додајте ја и увезете повторно"
 }

@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "Úsáideoirí agus rochtain › Iarratais",
 	"settings.requestApps.howTitle": "Conas ceann a cheangal",
 	"settings.requestApps.how": "San aip iarratas, cuir HolyArrs leis mar fhreastalaí Sonarr nó Radarr, le seoladh an fhreastalaí seo agus eochair API. Tagann na hiarratais uaithi isteach i HolyArrs ansin mar aon iarratas eile.",
-	"settings.requestApps.keyLink": "Faigh eochair API faoi “Eochracha API” ›",
+	"settings.requestApps.keyLink": "Faigh eochair Sonarr nó Radarr i Socruithe › API",
 	"settings.downloadApps.intro": "Socraítear aipeanna íoslódála agus innéacsóra uair amháin, faoi “Íoslódálacha”.",
 	"settings.downloadApps.downloaders": "Íoslódálaithe",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd agus aipeanna íoslódála eile",

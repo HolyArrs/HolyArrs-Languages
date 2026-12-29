@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "यूज़र और एक्सेस › रिक्वेस्ट",
 	"settings.requestApps.howTitle": "एक कैसे जोड़ें",
 	"settings.requestApps.how": "रिक्वेस्ट ऐप में HolyArrs को इस सर्वर के पते और एक API कुंजी के साथ Sonarr या Radarr सर्वर के रूप में जोड़ें। फिर उसकी रिक्वेस्ट बाकी सब की तरह HolyArrs में आती हैं।",
-	"settings.requestApps.keyLink": "API कुंजियाँ में API कुंजी पाएं ›",
+	"settings.requestApps.keyLink": "सेटिंग › API में Sonarr या Radarr कुंजी लें",
 	"settings.downloadApps.intro": "डाउनलोड और इंडेक्सर ऐप एक बार, डाउनलोड में सेट होते हैं।",
 	"settings.downloadApps.downloaders": "डाउनलोडर",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd और दूसरे डाउनलोड ऐप",

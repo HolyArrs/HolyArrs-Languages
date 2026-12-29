@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr-watchlists",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr watchlist anmodninger client id appnøgle",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Min WeTrakr-watchlist",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr watchlist anmodninger log ind min konto"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr watchlist anmodninger log ind min konto",
+	"settings.index.account.keys-me.my-api-keys.label": "Mine API-nøgler",
+	"settings.index.account.keys-me.my-api-keys.words": "api nøgle token lav træk tilbage nulstil min konto key"
 }

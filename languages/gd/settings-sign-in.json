@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Seall “Na dhìochuimhnich thu am facal-faire?” air an duilleag clàraidh a-steach",
 	"settings.signIn.forgotNote": "Gheibh an sealbhadair còd aon turais o loga an fhrithealaiche. Cuir dheth e ma chlàraicheas daoine a-steach le clàradh a-steach singilte. Obraichidh an àithne reset-owner fhathast.",
 	"settings.signIn.forgotShown": "Tha “Na dhìochuimhnich thu am facal-faire?” air",
-	"settings.signIn.forgotHidden": "Tha “Na dhìochuimhnich thu am facal-faire?” dheth"
+	"settings.signIn.forgotHidden": "Tha “Na dhìochuimhnich thu am facal-faire?” dheth",
+	"settings.signIn.apiKeysNoteMine": "Cruthaich is cùl-ghairm na h-iuchraichean agad fhèin ann an “An cunntas agam”"
 }

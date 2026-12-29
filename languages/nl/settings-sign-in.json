@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Wachtwoord vergeten? tonen op de aanmeldpagina",
 	"settings.signIn.forgotNote": "De eigenaar krijgt een eenmalige code uit het serverlog. Zet het uit als mensen via single sign-on aanmelden. Het commando reset-owner blijft werken.",
 	"settings.signIn.forgotShown": "Wachtwoord vergeten? staat aan",
-	"settings.signIn.forgotHidden": "Wachtwoord vergeten? staat uit"
+	"settings.signIn.forgotHidden": "Wachtwoord vergeten? staat uit",
+	"settings.signIn.apiKeysNoteMine": "Maak je eigen sleutels en trek ze in bij Mijn account"
 }

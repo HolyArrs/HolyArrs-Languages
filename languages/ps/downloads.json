@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "تاسو کتابتون ته زیات کړ",
 	"downloads.hl.addedAskYou": "ستاسو له غوښتنې وروسته زیات شو",
 	"downloads.hpage.view": "د تاریخچې لید",
-	"downloads.hpage.groups": "له هغو ډلو چې تعقیبوئ یې"
+	"downloads.hpage.groups": "له هغو ډلو چې تعقیبوئ یې",
+	"downloads.rm.hideNotImported": "هغه څه چې لا ستاسو په کتابتون کې نشته، له دې ځایه به وارد نه شي، او HolyArrs ښايي بیا یې ډاونلوډ کړي.",
+	"downloads.ot.kindIndexerFlag": "د انډېکسر نښه",
+	"downloads.ot.k.indexer_flag": "د انډېکسر نښه",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "نیم freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "دوه ګرایه اپلوډ",
+	"downloads.ot.flag.internal": "داخلي",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "رد شوی (Nuked)",
+	"downloads.ot.flag.subtitles": "سب ټایټل لري",
+	"downloads.ot.flag.golden": "طلایي (PassThePopcorn)",
+	"downloads.ot.flag.approved": "تایید شوی (PassThePopcorn)"
 }

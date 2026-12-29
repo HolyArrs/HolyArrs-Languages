@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Curtha leis an Leabharlann agatsa",
 	"downloads.hl.addedAskYou": "Curtha leis tar éis iarratais uaitse",
 	"downloads.hpage.view": "Amharc staire",
-	"downloads.hpage.groups": "Ó ghrúpaí a leanann tú"
+	"downloads.hpage.groups": "Ó ghrúpaí a leanann tú",
+	"downloads.rm.hideNotImported": "Ní iompórtálfar as seo aon rud nach bhfuil i do Leabharlann fós, agus seans go n-íoslódálfaidh HolyArrs arís é.",
+	"downloads.ot.kindIndexerFlag": "bratach innéacsóra",
+	"downloads.ot.k.indexer_flag": "Bratach innéacsóra",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Leath-freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "Uaslódáil dhúbailte",
+	"downloads.ot.flag.internal": "Inmheánach",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Tá fotheidil ann",
+	"downloads.ot.flag.golden": "Golden (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Ceadaithe (PassThePopcorn)"
 }

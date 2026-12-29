@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Patvirtinti",
 	"arrapi.aiApprove.deny": "Atmesti",
 	"arrapi.aiApprove.approved": "Patvirtinta. Pasakykite DI programai tęsti.",
-	"arrapi.aiApprove.denied": "Atmesta. DI programa negali to padaryti."
+	"arrapi.aiApprove.denied": "Atmesta. DI programa negali to padaryti.",
+	"arrapi.keys.browserSignIn": "Norėdami tvarkyti savo raktus, prisijunkite naršyklėje be API rakto.",
+	"arrapi.keys.signInAgain": "Prisijunkite iš naujo, kad galėtumėte tvarkyti API raktus.",
+	"arrapi.keys.revokeName": "Atšaukti {label}",
+	"arrapi.keys.everyone": "Visų raktai",
+	"arrapi.keys.desc": "Leiskite kitoms programoms veikti jūsų vardu. Raktas niekada negali daugiau nei jūs.",
+	"arrapi.keys.scope": "Ką jis gali",
+	"arrapi.keys.scopeReadWrite": "Peržiūrėti ir keisti",
+	"arrapi.keys.scopeRead": "Tik peržiūrėti",
+	"arrapi.keys.scopeAll": "Viską, ką galite jūs",
+	"arrapi.keys.of": "{owner} raktas",
+	"arrapi.keys.setPassword": "Norėdami kurti ar atšaukti API raktus, skiltyje Mano paskyra <a>nustatykite slaptažodį</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Prisijungimas per patikimą tarpinį serverį negali patvirtinti, kad tai jūs. Norėdami kurti ar atšaukti API raktus, paprašykite savininko slaptažodžio skiltyje Nustatymai › Žmonės."
 }

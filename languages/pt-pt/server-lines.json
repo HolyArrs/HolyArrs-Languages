@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "cole apenas a chave, não uma ligação inteira nem um cookie",
 	"server.sources.needs-your-browser-cookie": "{name} precisa do cookie do seu navegador",
 	"server.sources.needs-your-user-id-and-your": "{name} precisa do seu ID de utilizador e da sua passkey",
-	"server.sources.couldn-t-get-the-list-of": "não foi possível obter a lista de sites; verifique se o HolyArrs consegue aceder à internet"
+	"server.sources.couldn-t-get-the-list-of": "não foi possível obter a lista de sites; verifique se o HolyArrs consegue aceder à internet",
+	"server.accounts.sign-in-to-change-a-key-line": "inicie sessão para alterar uma chave; uma chave não pode alterar outra",
+	"server.accounts.sign-in-to-make-an-api": "inicie sessão para criar uma chave de API; uma chave não pode criar outra",
+	"server.accounts.an-ai-key-needs-the-settings": "uma chave de AI precisa da permissão de definições, tal como ligar uma aplicação de AI",
+	"server.accounts.you-hold-as-many-api-keys": "já tem o máximo de chaves de API permitido por pessoa; revogue uma primeiro",
+	"server.accounts.sign-in-to-revoke-an-api": "inicie sessão para revogar uma chave de API; uma chave não pode revogar outra",
+	"server.accounts.that-label-is-kept-for-the": "esse nome está reservado para a ligação do calendário",
+	"server.accounts.sign-in-to-remove-an-app": "inicie sessão para remover o acesso de uma aplicação; uma chave não o pode remover",
+	"server.accounts.manage-your-api-keys-on-the": "gira as suas chaves de API no endereço principal do HolyArrs; neste pode fazer menos",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "só as tarefas concluídas ou falhadas podem ser ocultadas; estas ainda estão em curso",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; nenhum ficheiro é movido nem renomeado",
+	"server.migrate.its-library-folder-is-not-on-2": "a pasta da Biblioteca {library} não está neste servidor, e não há aqui uma pasta da Biblioteca de {folderkind} onde o colocar; adicione uma e importe novamente"
 }

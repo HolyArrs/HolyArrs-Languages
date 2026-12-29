@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Uri “Insejt il-password?” fil-paġna tad-dħul",
 	"settings.signIn.forgotNote": "Is-sid jieħu kodiċi ta' darba mil-log tas-server. Itfiha jekk in-nies jidħlu b'dħul uniku. Il-kmand reset-owner xorta jibqa' jaħdem.",
 	"settings.signIn.forgotShown": "“Insejt il-password?” hi mixgħula",
-	"settings.signIn.forgotHidden": "“Insejt il-password?” hi mitfija"
+	"settings.signIn.forgotHidden": "“Insejt il-password?” hi mitfija",
+	"settings.signIn.apiKeysNoteMine": "Oħloq u rrevoka tiegħek f'“Il-kont tiegħi”"
 }

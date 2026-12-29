@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Fọwọ́ sí",
 	"arrapi.aiApprove.deny": "Kọ̀",
 	"arrapi.aiApprove.approved": "A ti fọwọ́ sí i. Sọ fún áàpù AI náà pé kó máa bá a lọ.",
-	"arrapi.aiApprove.denied": "A kọ̀ ọ́. Áàpù AI náà kò lè ṣe èyí."
+	"arrapi.aiApprove.denied": "A kọ̀ ọ́. Áàpù AI náà kò lè ṣe èyí.",
+	"arrapi.keys.browserSignIn": "Wọlé nípasẹ̀ bíráúsà láìlo kọ́kọ́rọ́ API láti ṣàkóso àwọn kọ́kọ́rọ́ rẹ.",
+	"arrapi.keys.signInAgain": "Wọlé lẹ́ẹ̀kan síi láti ṣàkóso àwọn kọ́kọ́rọ́ API.",
+	"arrapi.keys.revokeName": "Gba àṣẹ {label} padà",
+	"arrapi.keys.everyone": "Kọ́kọ́rọ́ gbogbo ènìyàn",
+	"arrapi.keys.desc": "Jẹ́ kí àwọn áàpù mìíràn ṣiṣẹ́ dípò rẹ. Kọ́kọ́rọ́ kò lè ṣe ju ohun tí a gbà ọ́ láàyè lọ.",
+	"arrapi.keys.scope": "Ohun tó lè ṣe",
+	"arrapi.keys.scopeReadWrite": "Wò kí o sì yípadà",
+	"arrapi.keys.scopeRead": "Wíwò nìkan",
+	"arrapi.keys.scopeAll": "Gbogbo ohun tí o lè ṣe",
+	"arrapi.keys.of": "Kọ́kọ́rọ́ {owner}",
+	"arrapi.keys.setPassword": "<a>Ṣètò ọ̀rọ̀ ìgbaniwọlé</a> nínú Àkọọ́lẹ̀ mi láti ṣe tàbí gba àṣẹ àwọn kọ́kọ́rọ́ API padà.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Ìwọlé nípasẹ̀ proxy tí a gbẹ́kẹ̀lé kò lè jẹ́rìí pé ìwọ ni. Láti ṣe tàbí gba àṣẹ àwọn kọ́kọ́rọ́ API padà, béèrè ọ̀rọ̀ ìgbaniwọlé lọ́wọ́ onínǹkan nínú Ìṣètò › Àwọn èèyàn."
 }

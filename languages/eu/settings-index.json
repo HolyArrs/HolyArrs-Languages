@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr ikusteko zerrendak",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr ikusteko zerrenda eskaerak client id aplikazio gakoa",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Nire WeTrakr ikusteko zerrenda",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr ikusteko zerrenda eskaerak saioa hasi nire kontua"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr ikusteko zerrenda eskaerak saioa hasi nire kontua",
+	"settings.index.account.keys-me.my-api-keys.label": "Nire API gakoak",
+	"settings.index.account.keys-me.my-api-keys.words": "api gakoa key token sortu baliogabetu berrezarri nire kontua"
 }

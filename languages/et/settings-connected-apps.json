@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "Kasutajad ja ligipääs › Soovid",
 	"settings.requestApps.howTitle": "Kuidas ühendada",
 	"settings.requestApps.how": "Lisa soovirakenduses HolyArrs Sonarri või Radarri serverina selle serveri aadressi ja API-võtmega. Selle soovid jõuavad siis HolyArrsi nagu kõik teised.",
-	"settings.requestApps.keyLink": "Hangi API-võti jaotises API-võtmed ›",
+	"settings.requestApps.keyLink": "Hangi Sonarri või Radarri võti jaotises Seaded › API",
 	"settings.downloadApps.intro": "Allalaadimis- ja indekseerijarakendused seadistatakse üks kord, jaotises Allalaadimised.",
 	"settings.downloadApps.downloaders": "Allalaadijad",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd ja teised allalaadimisrakendused",

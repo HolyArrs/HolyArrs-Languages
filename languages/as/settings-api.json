@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "প্ৰতিটো কল ইয়াৰ পৰা আৰম্ভ হয়",
 	"settings.api.openapiHint": "গোটেই API এটা ফাইলত, ক’ডৰ সঁজুলিৰ বাবে",
 	"settings.api.openFile": "ফাইল খোলক",
-	"settings.api.exampleHint": "প্ৰথমে আপোনাৰ শ্বেলত HOLYARRS_KEY চলকত আপোনাৰ কীটো ছেট কৰক।"
+	"settings.api.exampleHint": "প্ৰথমে আপোনাৰ শ্বেলত HOLYARRS_KEY চলকত আপোনাৰ কীটো ছেট কৰক।",
+	"settings.api.keysMine": "আপোনাৰ নিজৰ কী <a>মোৰ একাউণ্ট</a>ত বনাওক আৰু প্ৰত্যাহাৰ কৰক।"
 }

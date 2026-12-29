@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Geneemegen",
 	"arrapi.aiApprove.deny": "Refuséieren",
 	"arrapi.aiApprove.approved": "Geneemegt. So der KI-App, datt se weidermaache kann.",
-	"arrapi.aiApprove.denied": "Refuséiert. D'KI-App kann dat net maachen."
+	"arrapi.aiApprove.denied": "Refuséiert. D'KI-App kann dat net maachen.",
+	"arrapi.keys.browserSignIn": "Logg dech am Browser ouni API-Schlëssel an, fir deng Schlësselen ze geréieren.",
+	"arrapi.keys.signInAgain": "Logg dech nach eng Kéier an, fir API-Schlësselen ze geréieren.",
+	"arrapi.keys.revokeName": "{label} zeréckzéien",
+	"arrapi.keys.everyone": "Jidderengem seng Schlësselen",
+	"arrapi.keys.desc": "Looss aner Appen an dengem Numm schaffen. E Schlëssel däerf ni méi wéi du selwer.",
+	"arrapi.keys.scope": "Wat en däerf",
+	"arrapi.keys.scopeReadWrite": "Kucken an änneren",
+	"arrapi.keys.scopeRead": "Nëmme kucken",
+	"arrapi.keys.scopeAll": "Alles, wat du däerfs",
+	"arrapi.keys.of": "Schlëssel vum {owner}",
+	"arrapi.keys.setPassword": "<a>Setz e Passwuert</a> a Mäi Kont, fir API-Schlësselen unzeleeën oder zeréckzezéien.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Eng Umeldung iwwer e vertraute Proxy kann net bestätegen, datt du et bass. Fir API-Schlësselen unzeleeën oder zeréckzezéien, fro de Proprietär ënner Astellungen › Leit no engem Passwuert."
 }

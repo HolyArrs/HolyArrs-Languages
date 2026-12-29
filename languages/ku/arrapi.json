@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Bipejirîne",
 	"arrapi.aiApprove.deny": "Red bike",
 	"arrapi.aiApprove.approved": "Hat pejirandin. Ji sepana AI re bibêje bila berdewam bike.",
-	"arrapi.aiApprove.denied": "Hat redkirin. Sepana AI nikare vê bike."
+	"arrapi.aiApprove.denied": "Hat redkirin. Sepana AI nikare vê bike.",
+	"arrapi.keys.browserSignIn": "Ji bo birêvebirina kilîtên xwe bêyî kilîta API bi gerokê têkeve.",
+	"arrapi.keys.signInAgain": "Ji bo birêvebirina kilîtên API dîsa têkeve.",
+	"arrapi.keys.revokeName": "{label} vekişîne",
+	"arrapi.keys.everyone": "Kilîtên her kesî",
+	"arrapi.keys.desc": "Bila sepanên din li şûna te tevbigerin. Kilît tu carî ji destûra te zêdetir tiştekî nake.",
+	"arrapi.keys.scope": "Çi dikare bike",
+	"arrapi.keys.scopeReadWrite": "Dîtin û guhertin",
+	"arrapi.keys.scopeRead": "Tenê dîtin",
+	"arrapi.keys.scopeAll": "Her tiştê ku tu dikarî bikî",
+	"arrapi.keys.of": "Kilîta {owner}",
+	"arrapi.keys.setPassword": "Ji bo çêkirin an vekişandina kilîtên API li Hesabê min <a>şîfreyekê deyne</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Têketina bi proxyya pêbawer nikare piştrast bike ku ev tu yî. Ji bo çêkirin an vekişandina kilîtên API, li Mîheng › Kes ji xwedî şîfreyekê bixwaze."
 }

@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Apwouve",
 	"arrapi.aiApprove.deny": "Refize",
 	"arrapi.aiApprove.approved": "Deja apwouve. Di aplikasyon IA a li ka kontinye.",
-	"arrapi.aiApprove.denied": "Deja refize. Aplikasyon IA a pa ka fè sa."
+	"arrapi.aiApprove.denied": "Deja refize. Aplikasyon IA a pa ka fè sa.",
+	"arrapi.keys.browserSignIn": "Konekte ak navigatè a san kle API pou jere kle ou yo.",
+	"arrapi.keys.signInAgain": "Konekte ankò pou jere kle API yo.",
+	"arrapi.keys.revokeName": "Koupe aksè {label}",
+	"arrapi.keys.everyone": "Kle tout moun",
+	"arrapi.keys.desc": "Kite lòt aplikasyon aji nan non ou. Yon kle pa janm fè plis pase sa ou gen dwa fè.",
+	"arrapi.keys.scope": "Sa li ka fè",
+	"arrapi.keys.scopeReadWrite": "Gade epi chanje",
+	"arrapi.keys.scopeRead": "Gade sèlman",
+	"arrapi.keys.scopeAll": "Tout sa ou gen dwa fè",
+	"arrapi.keys.of": "Kle {owner}",
+	"arrapi.keys.setPassword": "<a>Mete yon modpas</a> nan Kont mwen pou kreye kle API oswa koupe aksè yo.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Koneksyon ak yon proxy ou fè konfyans pa ka konfime se ou menm. Pou kreye kle API oswa koupe aksè yo, mande pwopriyetè a yon modpas nan Paramèt › Moun."
 }

@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "منل",
 	"arrapi.aiApprove.deny": "ردول",
 	"arrapi.aiApprove.approved": "ومنل شو. AI اپ ته ووایاست چې مخکې لاړ شي.",
-	"arrapi.aiApprove.denied": "رد شو. AI اپ دا نه شي کولی."
+	"arrapi.aiApprove.denied": "رد شو. AI اپ دا نه شي کولی.",
+	"arrapi.keys.browserSignIn": "د خپلو کیلیو د سمبالولو لپاره د API کیلي پرته د براوزر له لارې ننوځئ.",
+	"arrapi.keys.signInAgain": "د API کیلیو د سمبالولو لپاره بیا ننوځئ.",
+	"arrapi.keys.revokeName": "{label} لغوه کړه",
+	"arrapi.keys.everyone": "د ټولو کیلي",
+	"arrapi.keys.desc": "نورو اپونو ته اجازه ورکړئ چې ستاسو په توګه عمل وکړي. کیلي هېڅکله ستاسو له اجازې زیات څه نه کوي.",
+	"arrapi.keys.scope": "څه کولای شي",
+	"arrapi.keys.scopeReadWrite": "کتل او بدلول",
+	"arrapi.keys.scopeRead": "یوازې کتل",
+	"arrapi.keys.scopeAll": "هر هغه څه چې تاسو یې کولای شئ",
+	"arrapi.keys.of": "د {owner} کیلي",
+	"arrapi.keys.setPassword": "د API کیلیو د جوړولو یا لغوه کولو لپاره په زما حساب کې <a>پټنوم وټاکئ</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "د باوري پراکسي له لارې ننوتل نه شي تاییدولی چې دا تاسو یاست. د API کیلیو د جوړولو یا لغوه کولو لپاره، په تنظیمات › خلک کې له مالک څخه پټنوم وغواړئ."
 }

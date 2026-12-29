@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Kitabxanaya siz əlavə etmisiniz",
 	"downloads.hl.addedAskYou": "Sizin istəyinizdən sonra əlavə edilib",
 	"downloads.hpage.view": "Tarixçə görünüşü",
-	"downloads.hpage.groups": "İzlədiyiniz qruplardan"
+	"downloads.hpage.groups": "İzlədiyiniz qruplardan",
+	"downloads.rm.hideNotImported": "Hələ Kitabxananızda olmayanlar buradan idxal edilməyəcək və HolyArrs onu yenidən endirə bilər.",
+	"downloads.ot.kindIndexerFlag": "indeksator bayrağı",
+	"downloads.ot.k.indexer_flag": "İndeksator bayrağı",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Yarım freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "İkiqat yükləmə",
+	"downloads.ot.flag.internal": "Daxili",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "Altyazılı",
+	"downloads.ot.flag.golden": "Qızıl (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Təsdiqlənmiş (PassThePopcorn)"
 }

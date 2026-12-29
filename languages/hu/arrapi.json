@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Jóváhagyás",
 	"arrapi.aiApprove.deny": "Elutasítás",
 	"arrapi.aiApprove.approved": "Jóváhagyva. Szólj az MI-alkalmazásnak, hogy folytassa.",
-	"arrapi.aiApprove.denied": "Elutasítva. Az MI-alkalmazás ezt nem teheti meg."
+	"arrapi.aiApprove.denied": "Elutasítva. Az MI-alkalmazás ezt nem teheti meg.",
+	"arrapi.keys.browserSignIn": "A kulcsai kezeléséhez jelentkezzen be a böngészőben, API-kulcs nélkül.",
+	"arrapi.keys.signInAgain": "Az API-kulcsok kezeléséhez jelentkezzen be újra.",
+	"arrapi.keys.revokeName": "{label} visszavonása",
+	"arrapi.keys.everyone": "Mindenki kulcsai",
+	"arrapi.keys.desc": "Engedje, hogy más alkalmazások az Ön nevében járjanak el. Egy kulcs sosem tehet többet, mint Ön.",
+	"arrapi.keys.scope": "Mit tehet",
+	"arrapi.keys.scopeReadWrite": "Megtekintés és módosítás",
+	"arrapi.keys.scopeRead": "Csak megtekintés",
+	"arrapi.keys.scopeAll": "Minden, amit Ön is megtehet",
+	"arrapi.keys.of": "{owner} kulcsa",
+	"arrapi.keys.setPassword": "API-kulcs létrehozásához vagy visszavonásához <a>állítson be jelszót</a> a Saját fiókban.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "A megbízható proxyn keresztüli bejelentkezés nem igazolja, hogy Ön az. API-kulcs létrehozásához vagy visszavonásához kérjen jelszót a tulajdonostól a Beállítások › Személyek alatt."
 }

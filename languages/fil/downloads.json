@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Idinagdag mo sa Library",
 	"downloads.hl.addedAskYou": "Idinagdag matapos ang hiling mo",
 	"downloads.hpage.view": "Tingin ng history",
-	"downloads.hpage.groups": "Mula sa mga grupong sinusubaybayan mo"
+	"downloads.hpage.groups": "Mula sa mga grupong sinusubaybayan mo",
+	"downloads.rm.hideNotImported": "Ang wala pa sa Library mo ay hindi ma-i-import mula rito, at maaaring i-download ulit ito ng HolyArrs.",
+	"downloads.ot.kindIndexerFlag": "flag ng indexer",
+	"downloads.ot.k.indexer_flag": "Flag ng indexer",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Kalahating freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "Dobleng upload",
+	"downloads.ot.flag.internal": "Internal",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "May subtitle",
+	"downloads.ot.flag.golden": "Golden (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Aprubado (PassThePopcorn)"
 }

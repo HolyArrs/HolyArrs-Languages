@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Shfaq Harrove fjalëkalimin? në faqen e hyrjes",
 	"settings.signIn.forgotNote": "Pronari merr një kod njëpërdorimësh nga regjistri i serverit. Çaktivizoje nëse njerëzit hyjnë me single sign-on. Komanda reset-owner funksionon ende.",
 	"settings.signIn.forgotShown": "Harrove fjalëkalimin? është aktiv",
-	"settings.signIn.forgotHidden": "Harrove fjalëkalimin? është joaktiv"
+	"settings.signIn.forgotHidden": "Harrove fjalëkalimin? është joaktiv",
+	"settings.signIn.apiKeysNoteMine": "Krijoni dhe revokoni të tuajat te Llogaria ime"
 }

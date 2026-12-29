@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Listat WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr listë kërkesa client id çelës aplikacioni",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Lista ime WeTrakr",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr listë kërkesa hyr llogaria ime"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr listë kërkesa hyr llogaria ime",
+	"settings.index.account.keys-me.my-api-keys.label": "Çelësat e mi API",
+	"settings.index.account.keys-me.my-api-keys.words": "api çelës token krijo revoko rivendos llogaria ime"
 }

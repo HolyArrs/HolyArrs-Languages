@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Vis «Gløymt passordet?» på innloggingssida",
 	"settings.signIn.forgotNote": "Eigaren får ein eingongskode frå tenarloggen. Slå det av viss folk loggar inn med felles innlogging (SSO). Kommandoen reset-owner fungerer framleis.",
 	"settings.signIn.forgotShown": "«Gløymt passordet?» er på",
-	"settings.signIn.forgotHidden": "«Gløymt passordet?» er av"
+	"settings.signIn.forgotHidden": "«Gløymt passordet?» er av",
+	"settings.signIn.apiKeysNoteMine": "Lag og trekk tilbake dine eigne i «Kontoen min»"
 }

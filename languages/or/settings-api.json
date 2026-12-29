@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "ପ୍ରତ୍ୟେକ କଲ ଏଠାରୁ ଆରମ୍ଭ ହୁଏ",
 	"settings.api.openapiHint": "ପୂରା API ଗୋଟିଏ ଫାଇଲରେ, କୋଡ ଟୁଲ ପାଇଁ",
 	"settings.api.openFile": "ଫାଇଲ ଖୋଲନ୍ତୁ",
-	"settings.api.exampleHint": "ପ୍ରଥମେ ନିଜ ଶେଲରେ HOLYARRS_KEY ଭେରିଏବଲରେ ଆପଣଙ୍କ କୀ ସେଟ କରନ୍ତୁ।"
+	"settings.api.exampleHint": "ପ୍ରଥମେ ନିଜ ଶେଲରେ HOLYARRS_KEY ଭେରିଏବଲରେ ଆପଣଙ୍କ କୀ ସେଟ କରନ୍ତୁ।",
+	"settings.api.keysMine": "ନିଜ କୀଗୁଡ଼ିକ <a>ମୋ ଆକାଉଣ୍ଟ</a>ରେ ତିଆରି ଓ ପ୍ରତ୍ୟାହାର କରନ୍ତୁ।"
 }

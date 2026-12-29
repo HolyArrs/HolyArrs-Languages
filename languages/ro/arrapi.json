@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Aprobă",
 	"arrapi.aiApprove.deny": "Refuză",
 	"arrapi.aiApprove.approved": "Aprobat. Spune aplicației AI să continue.",
-	"arrapi.aiApprove.denied": "Refuzat. Aplicația AI nu poate face asta."
+	"arrapi.aiApprove.denied": "Refuzat. Aplicația AI nu poate face asta.",
+	"arrapi.keys.browserSignIn": "Autentifică-te din browser fără cheie API ca să-ți gestionezi cheile.",
+	"arrapi.keys.signInAgain": "Autentifică-te din nou ca să gestionezi cheile API.",
+	"arrapi.keys.revokeName": "Revocă {label}",
+	"arrapi.keys.everyone": "Cheile tuturor",
+	"arrapi.keys.desc": "Permite altor aplicații să acționeze în numele tău. O cheie nu face niciodată mai mult decât ai voie tu.",
+	"arrapi.keys.scope": "Ce poate face",
+	"arrapi.keys.scopeReadWrite": "Vede și modifică",
+	"arrapi.keys.scopeRead": "Doar vede",
+	"arrapi.keys.scopeAll": "Tot ce ai voie tu",
+	"arrapi.keys.of": "Cheia lui {owner}",
+	"arrapi.keys.setPassword": "<a>Setează o parolă</a> în Contul meu ca să creezi sau să revoci chei API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "O autentificare prin proxy de încredere nu poate confirma că ești tu. Ca să creezi sau să revoci chei API, cere proprietarului o parolă în Setări › Persoane."
 }

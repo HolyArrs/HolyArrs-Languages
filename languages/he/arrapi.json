@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "אישור",
 	"arrapi.aiApprove.deny": "דחייה",
 	"arrapi.aiApprove.approved": "אושר. אמור לאפליקציית הבינה המלאכותית להמשיך.",
-	"arrapi.aiApprove.denied": "נדחה. אפליקציית הבינה המלאכותית לא יכולה לעשות זאת."
+	"arrapi.aiApprove.denied": "נדחה. אפליקציית הבינה המלאכותית לא יכולה לעשות זאת.",
+	"arrapi.keys.browserSignIn": "התחבר דרך הדפדפן ללא מפתח API כדי לנהל את המפתחות שלך.",
+	"arrapi.keys.signInAgain": "התחבר שוב כדי לנהל מפתחות API.",
+	"arrapi.keys.revokeName": "ביטול {label}",
+	"arrapi.keys.everyone": "המפתחות של כולם",
+	"arrapi.keys.desc": "אפשר לאפליקציות אחרות לפעול בשמך. מפתח לעולם לא עושה יותר ממה שמותר לך.",
+	"arrapi.keys.scope": "מה מותר לו לעשות",
+	"arrapi.keys.scopeReadWrite": "צפייה ושינוי",
+	"arrapi.keys.scopeRead": "צפייה בלבד",
+	"arrapi.keys.scopeAll": "כל מה שמותר לך",
+	"arrapi.keys.of": "המפתח של {owner}",
+	"arrapi.keys.setPassword": "<a>הגדר סיסמה</a> בחשבון שלי כדי ליצור או לבטל מפתחות API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "התחברות דרך פרוקסי מהימן לא יכולה לאשר שזה אתה. כדי ליצור או לבטל מפתחות API, בקש סיסמה מהבעלים בהגדרות › אנשים."
 }

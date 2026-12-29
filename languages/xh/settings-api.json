@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Umbuzo ngamnye uqala apha",
 	"settings.api.openapiHint": "I-API yonke kwifayile enye, yezixhobo zekhowudi",
 	"settings.api.openFile": "Vula ifayile",
-	"settings.api.exampleHint": "Misela i-HOLYARRS_KEY kwisitshixo sakho kwi-shell yakho kuqala."
+	"settings.api.exampleHint": "Misela i-HOLYARRS_KEY kwisitshixo sakho kwi-shell yakho kuqala.",
+	"settings.api.keysMine": "Yenza uze uphelise izitshixo zakho kwi-<a>I-akhawunti yam</a>."
 }

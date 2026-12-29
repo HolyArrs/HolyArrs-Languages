@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "ခေါ်ဆိုမှုတိုင်း ဤနေရာမှ စသည်",
 	"settings.api.openapiHint": "ကုဒ်ကိရိယာများအတွက် API တစ်ခုလုံးကို ဖိုင်တစ်ခုတည်းတွင်",
 	"settings.api.openFile": "ဖိုင်ဖွင့်ရန်",
-	"settings.api.exampleHint": "သင့် shell တွင် HOLYARRS_KEY ကို သင့် key အဖြစ် အရင်သတ်မှတ်ပါ။"
+	"settings.api.exampleHint": "သင့် shell တွင် HOLYARRS_KEY ကို သင့် key အဖြစ် အရင်သတ်မှတ်ပါ။",
+	"settings.api.keysMine": "သင့်ကိုယ်ပိုင်ကီးများကို <a>ကျွန်ုပ်၏ အကောင့်</a> တွင် လုပ်ပြီး ရုပ်သိမ်းပါ။"
 }

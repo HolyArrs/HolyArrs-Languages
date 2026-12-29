@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Apstiprināt",
 	"arrapi.aiApprove.deny": "Noraidīt",
 	"arrapi.aiApprove.approved": "Apstiprināts. Pasakiet MI lietotnei turpināt.",
-	"arrapi.aiApprove.denied": "Noraidīts. MI lietotne to nevar izdarīt."
+	"arrapi.aiApprove.denied": "Noraidīts. MI lietotne to nevar izdarīt.",
+	"arrapi.keys.browserSignIn": "Lai pārvaldītu savas atslēgas, piesakies pārlūkā bez API atslēgas.",
+	"arrapi.keys.signInAgain": "Piesakies vēlreiz, lai pārvaldītu API atslēgas.",
+	"arrapi.keys.revokeName": "Atsaukt {label}",
+	"arrapi.keys.everyone": "Visu atslēgas",
+	"arrapi.keys.desc": "Ļauj citām lietotnēm darboties tavā vārdā. Atslēga nekad nevar vairāk par to, ko drīksti tu.",
+	"arrapi.keys.scope": "Ko tā drīkst",
+	"arrapi.keys.scopeReadWrite": "Skatīt un mainīt",
+	"arrapi.keys.scopeRead": "Tikai skatīt",
+	"arrapi.keys.scopeAll": "Visu, ko drīksti tu",
+	"arrapi.keys.of": "{owner} atslēga",
+	"arrapi.keys.setPassword": "Lai izveidotu vai atsauktu API atslēgas, sadaļā Mans konts <a>iestati paroli</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Pieteikšanās caur uzticamu starpniekserveri nevar apstiprināt, ka tas esi tu. Lai izveidotu vai atsauktu API atslēgas, palūdz īpašniekam paroli sadaļā Iestatījumi › Cilvēki."
 }

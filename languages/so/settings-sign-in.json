@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Bogga gelitaanka ku muuji “Ma ilowday erayga sirta ah?”",
 	"settings.signIn.forgotNote": "Milkiiluhu wuxuu diiwaanka server-ka ka helayaa kood hal mar shaqeeya. Dami haddii dadku ku soo galaan “Hal mar soo gal”. Amarka reset-owner weli wuu shaqeeyaa.",
 	"settings.signIn.forgotShown": "“Ma ilowday erayga sirta ah?” waa daaran yahay",
-	"settings.signIn.forgotHidden": "“Ma ilowday erayga sirta ah?” waa damsan yahay"
+	"settings.signIn.forgotHidden": "“Ma ilowday erayga sirta ah?” waa damsan yahay",
+	"settings.signIn.apiKeysNoteMine": "Kuwaaga ka samee oo kaga noqo Akoonkayga"
 }

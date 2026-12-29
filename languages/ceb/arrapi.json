@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Aprobahi",
 	"arrapi.aiApprove.deny": "Balibari",
 	"arrapi.aiApprove.approved": "Giaprobahan. Sultihi ang AI app nga mopadayon.",
-	"arrapi.aiApprove.denied": "Gibalibaran. Dili kini mahimo sa AI app."
+	"arrapi.aiApprove.denied": "Gibalibaran. Dili kini mahimo sa AI app.",
+	"arrapi.keys.browserSignIn": "Pag-sign in pinaagi sa browser nga walay API key aron madumala ang imong mga key.",
+	"arrapi.keys.signInAgain": "Pag-sign in pag-usab aron madumala ang mga API key.",
+	"arrapi.keys.revokeName": "Bawion ang {label}",
+	"arrapi.keys.everyone": "Mga key sa tanan",
+	"arrapi.keys.desc": "Tugoti ang ubang app nga molihok puli kanimo. Ang key dili gayod mobuhat ug labaw sa gitugot kanimo.",
+	"arrapi.keys.scope": "Unsay mahimo niini",
+	"arrapi.keys.scopeReadWrite": "Tan-aw ug usab",
+	"arrapi.keys.scopeRead": "Tan-aw lang",
+	"arrapi.keys.scopeAll": "Tanang mahimo nimo",
+	"arrapi.keys.of": "Key ni {owner}",
+	"arrapi.keys.setPassword": "<a>Pagbutang ug password</a> sa Akong account aron makahimo o makabawi ug mga API key.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Ang sign-in pinaagi sa kasaligang proxy dili makakumpirma nga ikaw kana. Aron makahimo o makabawi ug mga API key, pangayo ug password sa tag-iya sa Mga setting › Mga tawo."
 }

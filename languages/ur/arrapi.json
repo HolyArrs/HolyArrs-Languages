@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "منظور کریں",
 	"arrapi.aiApprove.deny": "انکار کریں",
 	"arrapi.aiApprove.approved": "منظور ہو گیا۔ AI ایپ کو آگے بڑھنے کا کہیں۔",
-	"arrapi.aiApprove.denied": "انکار ہو گیا۔ AI ایپ یہ نہیں کر سکتی۔"
+	"arrapi.aiApprove.denied": "انکار ہو گیا۔ AI ایپ یہ نہیں کر سکتی۔",
+	"arrapi.keys.browserSignIn": "اپنی کیز سنبھالنے کے لیے API کی کے بغیر براؤزر سے سائن ان کریں۔",
+	"arrapi.keys.signInAgain": "API کیز سنبھالنے کے لیے دوبارہ سائن ان کریں۔",
+	"arrapi.keys.revokeName": "{label} منسوخ کریں",
+	"arrapi.keys.everyone": "سب کی کیز",
+	"arrapi.keys.desc": "دوسری ایپس کو اپنی طرف سے کام کرنے دیں۔ کوئی کی کبھی آپ کی اجازت سے زیادہ نہیں کرتی۔",
+	"arrapi.keys.scope": "یہ کیا کر سکتی ہے",
+	"arrapi.keys.scopeReadWrite": "دیکھیں اور تبدیل کریں",
+	"arrapi.keys.scopeRead": "صرف دیکھیں",
+	"arrapi.keys.scopeAll": "ہر وہ کام جو آپ کر سکتے ہیں",
+	"arrapi.keys.of": "{owner} کی کی",
+	"arrapi.keys.setPassword": "API کیز بنانے یا منسوخ کرنے کے لیے میرا اکاؤنٹ میں <a>پاس ورڈ رکھیں</a>۔",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "قابلِ اعتماد پراکسی سائن ان یہ تصدیق نہیں کر سکتا کہ یہ آپ ہی ہیں۔ API کیز بنانے یا منسوخ کرنے کے لیے سیٹنگز › لوگ میں مالک سے پاس ورڈ مانگیں۔"
 }

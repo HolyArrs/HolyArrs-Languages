@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "témpelkeun koncina wungkul, lain sakabéh tutumbu atawa cookie",
 	"server.sources.needs-your-browser-cookie": "{name} perlu cookie browser anjeun",
 	"server.sources.needs-your-user-id-and-your": "{name} perlu ID pamaké jeung passkey anjeun",
-	"server.sources.couldn-t-get-the-list-of": "gagal nyokot daptar situs; pariksa naha HolyArrs bisa nyambung ka internét"
+	"server.sources.couldn-t-get-the-list-of": "gagal nyokot daptar situs; pariksa naha HolyArrs bisa nyambung ka internét",
+	"server.accounts.sign-in-to-change-a-key-line": "asup heula pikeun ngarobah konci; konci teu bisa ngarobah konci",
+	"server.accounts.sign-in-to-make-an-api": "asup heula pikeun nyieun konci API; konci teu bisa nyieunna",
+	"server.accounts.an-ai-key-needs-the-settings": "konci AI merlukeun idin setélan, sakumaha nyambungkeun aplikasi AI",
+	"server.accounts.you-hold-as-many-api-keys": "konci API anjeun geus nepi ka wates pikeun saurang; cabut hiji heula",
+	"server.accounts.sign-in-to-revoke-an-api": "asup heula pikeun nyabut konci API; konci teu bisa nyabutna",
+	"server.accounts.that-label-is-kept-for-the": "ngaran éta disimpen pikeun tutumbu kalénder",
+	"server.accounts.sign-in-to-remove-an-app": "asup heula pikeun miceun asupna aplikasi; konci teu bisa miceunna",
+	"server.accounts.manage-your-api-keys-on-the": "kokolakeun konci API anjeun di alamat utama HolyArrs; di alamat ieu anu diidinan leuwih saeutik",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "ngan pagawéan anu réngsé atawa gagal anu bisa disumputkeun; ieu masih jalan",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; teu aya berkas anu dipindahkeun atawa diganti ngaranna",
+	"server.migrate.its-library-folder-is-not-on-2": "folder Pustakana {library} teu aya di server ieu, sarta di dieu teu aya folder Pustaka {folderkind} pikeun nambahkeunana; tambahkeun hiji tuluy impor deui"
 }

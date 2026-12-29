@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Giriş səhifəsində Parolu unutmusunuz? göstər",
 	"settings.signIn.forgotNote": "Sahib server jurnalından birdəfəlik kod alır. İnsanlar vahid giriş ilə daxil olursa, onu söndürün. reset-owner əmri yenə işləyir.",
 	"settings.signIn.forgotShown": "Parolu unutmusunuz? açıqdır",
-	"settings.signIn.forgotHidden": "Parolu unutmusunuz? bağlıdır"
+	"settings.signIn.forgotHidden": "Parolu unutmusunuz? bağlıdır",
+	"settings.signIn.apiKeysNoteMine": "Öz açarlarınızı Hesabım bölməsində yaradın və ləğv edin"
 }

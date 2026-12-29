@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "na cuir ann ach an iuchair fhèin, chan e ceangal slàn no briosgaid",
 	"server.sources.needs-your-browser-cookie": "tha {name} feumach air briosgaid do bhrabhsair",
 	"server.sources.needs-your-user-id-and-your": "tha {name} feumach air ID a’ chleachdaiche is am passkey agad",
-	"server.sources.couldn-t-get-the-list-of": "cha deach liosta nan làraichean fhaighinn; dèan cinnteach gun ruig HolyArrs an t-eadar-lìon"
+	"server.sources.couldn-t-get-the-list-of": "cha deach liosta nan làraichean fhaighinn; dèan cinnteach gun ruig HolyArrs an t-eadar-lìon",
+	"server.accounts.sign-in-to-change-a-key-line": "clàraich a-steach gus iuchair atharrachadh; chan urrainn do dh’iuchair tè atharrachadh",
+	"server.accounts.sign-in-to-make-an-api": "clàraich a-steach gus iuchair API a chruthachadh; chan urrainn do dh’iuchair tè a chruthachadh",
+	"server.accounts.an-ai-key-needs-the-settings": "tha feum aig iuchair AI air cead nan roghainnean, mar a tha aig ceangal aplacaid AI",
+	"server.accounts.you-hold-as-many-api-keys": "tha uimhir de dh’iuchraichean API agad ’s a dh’fhaodas a bhith aig neach; cùl-ghairm tè an toiseach",
+	"server.accounts.sign-in-to-revoke-an-api": "clàraich a-steach gus iuchair API a chùl-ghairm; chan urrainn do dh’iuchair tè a chùl-ghairm",
+	"server.accounts.that-label-is-kept-for-the": "tha an leubail sin glèidhte airson ceangal a’ mhìosachain",
+	"server.accounts.sign-in-to-remove-an-app": "clàraich a-steach gus clàradh a-steach aplacaid a thoirt air falbh; chan urrainn do dh’iuchair a thoirt air falbh",
+	"server.accounts.manage-your-api-keys-on-the": "stiùirich na h-iuchraichean API agad air prìomh sheòladh HolyArrs; faodaidh tu nas lugha a dhèanamh air an fhear seo",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "chan fhaodar ach obraichean crìochnaichte no a dh’fhàillig fhalach; tha iad seo a’ ruith fhathast",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; cha tèid faidhle sam bith a ghluasad no ath-ainmeachadh",
+	"server.migrate.its-library-folder-is-not-on-2": "chan eil am pasgan Leabharlainn aige {library} air an fhrithealaiche seo, agus chan eil pasgan Leabharlainn {folderkind} an seo ris an cuirear e; cuir fear ris is ion-phortaich a-rithist"
 }

@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "យល់ព្រម",
 	"arrapi.aiApprove.deny": "បដិសេធ",
 	"arrapi.aiApprove.approved": "បានយល់ព្រម។ ប្រាប់កម្មវិធី AI ឲ្យបន្ត។",
-	"arrapi.aiApprove.denied": "បានបដិសេធ។ កម្មវិធី AI មិនអាចធ្វើការនេះបានទេ។"
+	"arrapi.aiApprove.denied": "បានបដិសេធ។ កម្មវិធី AI មិនអាចធ្វើការនេះបានទេ។",
+	"arrapi.keys.browserSignIn": "ចូលតាមកម្មវិធីរុករកដោយគ្មាន API key ដើម្បីគ្រប់គ្រង key របស់អ្នក។",
+	"arrapi.keys.signInAgain": "ចូលម្ដងទៀត ដើម្បីគ្រប់គ្រង API keys។",
+	"arrapi.keys.revokeName": "ដកហូត {label}",
+	"arrapi.keys.everyone": "key របស់គ្រប់គ្នា",
+	"arrapi.keys.desc": "អនុញ្ញាតឱ្យកម្មវិធីផ្សេងធ្វើសកម្មភាពជំនួសអ្នក។ key មិនអាចធ្វើលើសពីអ្វីដែលអ្នកមានសិទ្ធិធ្វើឡើយ។",
+	"arrapi.keys.scope": "អ្វីដែលវាអាចធ្វើ",
+	"arrapi.keys.scopeReadWrite": "មើល និងកែប្រែ",
+	"arrapi.keys.scopeRead": "មើលតែប៉ុណ្ណោះ",
+	"arrapi.keys.scopeAll": "អ្វីគ្រប់យ៉ាងដែលអ្នកអាចធ្វើ",
+	"arrapi.keys.of": "key របស់ {owner}",
+	"arrapi.keys.setPassword": "<a>កំណត់ពាក្យសម្ងាត់</a> ក្នុងគណនីរបស់ខ្ញុំ ដើម្បីបង្កើត ឬដកហូត API keys។",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "ការចូលតាមប្រូកស៊ីដែលទុកចិត្ត មិនអាចបញ្ជាក់ថាជាអ្នកទេ។ ដើម្បីបង្កើត ឬដកហូត API keys សូមសុំពាក្យសម្ងាត់ពីម្ចាស់ នៅក្នុង ការកំណត់ › មនុស្ស។"
 }

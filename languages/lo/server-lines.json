@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "ວາງສະເພາະກະແຈເທົ່ານັ້ນ, ບໍ່ແມ່ນລິ້ງ ຫຼື ຄຸກກີ້ທັງໝົດ",
 	"server.sources.needs-your-browser-cookie": "{name} ຕ້ອງໃຊ້ຄຸກກີ້ຂອງໂປຣແກຣມທ່ອງເວັບຂອງທ່ານ",
 	"server.sources.needs-your-user-id-and-your": "{name} ຕ້ອງໃຊ້ ID ຜູ້ໃຊ້ ແລະ passkey ຂອງທ່ານ",
-	"server.sources.couldn-t-get-the-list-of": "ດຶງລາຍຊື່ເວັບໄຊບໍ່ສຳເລັດ; ກວດວ່າ HolyArrs ເຂົ້າເຖິງອິນເຕີເນັດໄດ້"
+	"server.sources.couldn-t-get-the-list-of": "ດຶງລາຍຊື່ເວັບໄຊບໍ່ສຳເລັດ; ກວດວ່າ HolyArrs ເຂົ້າເຖິງອິນເຕີເນັດໄດ້",
+	"server.accounts.sign-in-to-change-a-key-line": "ເຂົ້າສູ່ລະບົບເພື່ອປ່ຽນກະແຈ; ໃຊ້ກະແຈປ່ຽນກະແຈບໍ່ໄດ້",
+	"server.accounts.sign-in-to-make-an-api": "ເຂົ້າສູ່ລະບົບເພື່ອສ້າງກະແຈ API; ໃຊ້ກະແຈສ້າງກະແຈບໍ່ໄດ້",
+	"server.accounts.an-ai-key-needs-the-settings": "ກະແຈ AI ຕ້ອງມີສິດການຕັ້ງຄ່າ ຄືກັນກັບການເຊື່ອມຕໍ່ແອັບ AI",
+	"server.accounts.you-hold-as-many-api-keys": "ທ່ານມີກະແຈ API ຄົບຈຳນວນທີ່ຄົນໜຶ່ງມີໄດ້ແລ້ວ; ໃຫ້ຖອນຄືນອັນໜຶ່ງກ່ອນ",
+	"server.accounts.sign-in-to-revoke-an-api": "ເຂົ້າສູ່ລະບົບເພື່ອຖອນຄືນກະແຈ API; ໃຊ້ກະແຈຖອນຄືນກະແຈບໍ່ໄດ້",
+	"server.accounts.that-label-is-kept-for-the": "ຊື່ນີ້ສະຫງວນໄວ້ສຳລັບລິ້ງປະຕິທິນ",
+	"server.accounts.sign-in-to-remove-an-app": "ເຂົ້າສູ່ລະບົບເພື່ອລຶບການເຂົ້າສູ່ລະບົບຂອງແອັບ; ໃຊ້ກະແຈລຶບບໍ່ໄດ້",
+	"server.accounts.manage-your-api-keys-on-the": "ຈັດການກະແຈ API ຂອງທ່ານໃນທີ່ຢູ່ຫຼັກຂອງ HolyArrs; ໃນທີ່ຢູ່ນີ້ທ່ານອາດເຮັດໄດ້ໜ້ອຍກວ່າ",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "ເຊື່ອງໄດ້ສະເພາະວຽກທີ່ສຳເລັດ ຫຼື ລົ້ມເຫຼວ; ວຽກເຫຼົ່ານີ້ຍັງເຮັດຢູ່",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; ບໍ່ມີໄຟລ໌ໃດຖືກຍ້າຍ ຫຼື ປ່ຽນຊື່",
+	"server.migrate.its-library-folder-is-not-on-2": "ໂຟນເດີຄັງສື່ {library} ບໍ່ຢູ່ໃນເຊີບເວີນີ້ ແລະ ບ່ອນນີ້ບໍ່ມີໂຟນເດີຄັງສື່ {folderkind} ໃຫ້ເພີ່ມໃສ່; ໃຫ້ເພີ່ມໂຟນເດີ ແລ້ວນຳເຂົ້າອີກຄັ້ງ"
 }

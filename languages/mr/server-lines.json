@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "फक्त की पेस्ट करा, पूर्ण लिंक किंवा कुकी नाही",
 	"server.sources.needs-your-browser-cookie": "{name} ला तुमची ब्राउझर कुकी लागते",
 	"server.sources.needs-your-user-id-and-your": "{name} ला तुमचा user id आणि passkey लागतात",
-	"server.sources.couldn-t-get-the-list-of": "साइट्सची यादी मिळवता आली नाही; HolyArrs इंटरनेटपर्यंत पोहोचते का ते तपासा"
+	"server.sources.couldn-t-get-the-list-of": "साइट्सची यादी मिळवता आली नाही; HolyArrs इंटरनेटपर्यंत पोहोचते का ते तपासा",
+	"server.accounts.sign-in-to-change-a-key-line": "की बदलण्यासाठी साइन इन करा; की वापरून की बदलता येत नाही",
+	"server.accounts.sign-in-to-make-an-api": "API की बनवण्यासाठी साइन इन करा; की वापरून की बनवता येत नाही",
+	"server.accounts.an-ai-key-needs-the-settings": "AI ॲप जोडण्याप्रमाणेच AI की साठी सेटिंग्ज परवानगी लागते",
+	"server.accounts.you-hold-as-many-api-keys": "एका व्यक्तीला ठेवता येतील तेवढ्या API की तुमच्याकडे आहेत; आधी एक रद्द करा",
+	"server.accounts.sign-in-to-revoke-an-api": "API की रद्द करण्यासाठी साइन इन करा; की वापरून की रद्द करता येत नाही",
+	"server.accounts.that-label-is-kept-for-the": "ते लेबल कॅलेंडर लिंकसाठी राखीव आहे",
+	"server.accounts.sign-in-to-remove-an-app": "ॲप साइन-इन काढण्यासाठी साइन इन करा; की वापरून ते काढता येत नाही",
+	"server.accounts.manage-your-api-keys-on-the": "तुमच्या API की HolyArrs च्या मुख्य पत्त्यावर व्यवस्थापित करा; या पत्त्यावर तुम्हाला कमी परवानगी असू शकते",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "फक्त पूर्ण झालेली किंवा अयशस्वी कामे लपवता येतात; ही अजून चालू आहेत",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; कोणतीही फाइल हलवली किंवा तिचे नाव बदलले जात नाही",
+	"server.migrate.its-library-folder-is-not-on-2": "त्याचे लायब्ररी फोल्डर {library} या सर्व्हरवर नाही, आणि ते जोडण्यासाठी येथे {folderkind} लायब्ररी फोल्डरही नाही; एक जोडा आणि पुन्हा आयात करा"
 }

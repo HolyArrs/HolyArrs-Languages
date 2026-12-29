@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Ibí ni gbogbo ìpè ti ń bẹ̀rẹ̀",
 	"settings.api.openapiHint": "Gbogbo API nínú fáìlì kan, fún irinṣẹ́ kóòdù",
 	"settings.api.openFile": "Ṣí fáìlì",
-	"settings.api.exampleHint": "Kọ́kọ́ fi kọ́kọ́rọ́ rẹ sínú HOLYARRS_KEY nínú shell rẹ."
+	"settings.api.exampleHint": "Kọ́kọ́ fi kọ́kọ́rọ́ rẹ sínú HOLYARRS_KEY nínú shell rẹ.",
+	"settings.api.keysMine": "Ṣe kí o sì gba àṣẹ àwọn kọ́kọ́rọ́ tìrẹ padà nínú <a>Àkọọ́lẹ̀ mi</a>."
 }

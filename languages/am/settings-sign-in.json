@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "የይለፍ ቃል ረሱ?ን በመግቢያ ገጹ ላይ አሳይ",
 	"settings.signIn.forgotNote": "ባለቤቱ ከአገልጋዩ ምዝግብ የአንድ ጊዜ ኮድ ያገኛል። ሰዎች በነጠላ መግቢያ (single sign-on) የሚገቡ ከሆነ ያጥፉት። የreset-owner ትዕዛዝ አሁንም ይሰራል።",
 	"settings.signIn.forgotShown": "የይለፍ ቃል ረሱ? በርቷል",
-	"settings.signIn.forgotHidden": "የይለፍ ቃል ረሱ? ጠፍቷል"
+	"settings.signIn.forgotHidden": "የይለፍ ቃል ረሱ? ጠፍቷል",
+	"settings.signIn.apiKeysNoteMine": "የራስዎን በመለያዬ ውስጥ ይፍጠሩና ይሰርዙ"
 }

@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Alle kall startar her",
 	"settings.api.openapiHint": "Heile API-et i éi fil, for kodeverktøy",
 	"settings.api.openFile": "Opne fila",
-	"settings.api.exampleHint": "Set først HOLYARRS_KEY til nøkkelen din i skalet."
+	"settings.api.exampleHint": "Set først HOLYARRS_KEY til nøkkelen din i skalet.",
+	"settings.api.keysMine": "Lag og trekk tilbake dine eigne nøklar i <a>Kontoen min</a>."
 }

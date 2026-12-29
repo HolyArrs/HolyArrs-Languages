@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Батлах",
 	"arrapi.aiApprove.deny": "Татгалзах",
 	"arrapi.aiApprove.approved": "Батлагдлаа. AI апп-д үргэлжлүүлэхийг хэлнэ үү.",
-	"arrapi.aiApprove.denied": "Татгалзлаа. AI апп үүнийг хийж чадахгүй."
+	"arrapi.aiApprove.denied": "Татгалзлаа. AI апп үүнийг хийж чадахгүй.",
+	"arrapi.keys.browserSignIn": "Түлхүүрээ удирдахын тулд API түлхүүргүйгээр хөтчөөр нэвтэрнэ үү.",
+	"arrapi.keys.signInAgain": "API түлхүүр удирдахын тулд дахин нэвтэрнэ үү.",
+	"arrapi.keys.revokeName": "{label}-г цуцлах",
+	"arrapi.keys.everyone": "Бүх хүний түлхүүр",
+	"arrapi.keys.desc": "Бусад аппад таны өмнөөс ажиллах боломж олгоно. Түлхүүр таны эрхээс хэтэрсэн зүйл хэзээ ч хийхгүй.",
+	"arrapi.keys.scope": "Юу хийж болох",
+	"arrapi.keys.scopeReadWrite": "Үзэх ба өөрчлөх",
+	"arrapi.keys.scopeRead": "Зөвхөн үзэх",
+	"arrapi.keys.scopeAll": "Таны хийж болох бүх зүйл",
+	"arrapi.keys.of": "{owner}-ийн түлхүүр",
+	"arrapi.keys.setPassword": "API түлхүүр үүсгэх эсвэл цуцлахын тулд Миний бүртгэл хэсэгт <a>нууц үг тохируулна уу</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Итгэмжлэгдсэн прокси нэвтрэлт таныг мөн гэдгийг баталж чадахгүй. API түлхүүр үүсгэх эсвэл цуцлахын тулд Тохиргоо › Хүмүүс хэсэгт эзэмшигчээс нууц үг хүснэ үү."
 }

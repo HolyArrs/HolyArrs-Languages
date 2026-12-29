@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "استعمال ڪندڙ ۽ رسائي › درخواستون",
 	"settings.requestApps.howTitle": "ڪيئن ڪنيڪٽ ڪجي",
 	"settings.requestApps.how": "درخواست واري ايپ ۾ HolyArrs کي Sonarr يا Radarr سرور طور شامل ڪريو، هن سرور جي پتي ۽ هڪ API چاٻيءَ سان. پوءِ ان جون درخواستون ٻين وانگر ئي HolyArrs ۾ اچن ٿيون.",
-	"settings.requestApps.keyLink": "API چاٻين مان هڪ API چاٻي وٺو ›",
+	"settings.requestApps.keyLink": "سيٽنگون › API ۾ Sonarr يا Radarr جي چاٻي حاصل ڪريو",
 	"settings.downloadApps.intro": "ڊائون لوڊ ۽ انڊيڪسر ايپون هڪ ئي ڀيرو سيٽ اپ ٿين ٿيون، ڊائون لوڊ ۾.",
 	"settings.downloadApps.downloaders": "ڊائون لوڊر",
 	"settings.downloadApps.downloadersWhat": "qBittorrent، SABnzbd ۽ ٻيون ڊائون لوڊ ايپون",

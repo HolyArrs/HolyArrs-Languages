@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Təsdiqlə",
 	"arrapi.aiApprove.deny": "Rədd et",
 	"arrapi.aiApprove.approved": "Təsdiqləndi. AI tətbiqinə davam etməsini deyin.",
-	"arrapi.aiApprove.denied": "Rədd edildi. AI tətbiqi bunu edə bilməz."
+	"arrapi.aiApprove.denied": "Rədd edildi. AI tətbiqi bunu edə bilməz.",
+	"arrapi.keys.browserSignIn": "Açarlarınızı idarə etmək üçün API açarı olmadan brauzerdən daxil olun.",
+	"arrapi.keys.signInAgain": "API açarlarını idarə etmək üçün yenidən daxil olun.",
+	"arrapi.keys.revokeName": "{label} açarını ləğv et",
+	"arrapi.keys.everyone": "Hamının açarları",
+	"arrapi.keys.desc": "Başqa tətbiqlərin sizin adınızdan işləməsinə icazə verin. Açar heç vaxt sizə icazə verilməyən şeyi etmir.",
+	"arrapi.keys.scope": "Nə edə bilər",
+	"arrapi.keys.scopeReadWrite": "Baxmaq və dəyişmək",
+	"arrapi.keys.scopeRead": "Yalnız baxmaq",
+	"arrapi.keys.scopeAll": "Sizin edə bildiyiniz hər şey",
+	"arrapi.keys.of": "{owner} istifadəçisinin açarı",
+	"arrapi.keys.setPassword": "API açarı yaratmaq və ya ləğv etmək üçün Hesabım bölməsində <a>parol təyin edin</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Etibarlı proksi ilə giriş bunun siz olduğunuzu təsdiqləyə bilmir. API açarı yaratmaq və ya ləğv etmək üçün Ayarlar › İnsanlar bölməsində sahibdən parol istəyin."
 }

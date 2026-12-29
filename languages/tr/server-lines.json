@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "yalnızca anahtarın kendisini yapıştır, bağlantının ya da çerezin tamamını değil",
 	"server.sources.needs-your-browser-cookie": "{name} tarayıcı çerezini istiyor",
 	"server.sources.needs-your-user-id-and-your": "{name} kullanıcı kimliğini (user id) ve passkey'ini istiyor",
-	"server.sources.couldn-t-get-the-list-of": "site listesi alınamadı; HolyArrs'ın internete ulaşabildiğini denetle"
+	"server.sources.couldn-t-get-the-list-of": "site listesi alınamadı; HolyArrs'ın internete ulaşabildiğini denetle",
+	"server.accounts.sign-in-to-change-a-key-line": "anahtar değiştirmek için giriş yapın; bir anahtar anahtar değiştiremez",
+	"server.accounts.sign-in-to-make-an-api": "API anahtarı oluşturmak için giriş yapın; bir anahtar anahtar oluşturamaz",
+	"server.accounts.an-ai-key-needs-the-settings": "AI anahtarı, AI uygulaması bağlamak gibi ayarlar izni gerektirir",
+	"server.accounts.you-hold-as-many-api-keys": "bir kişinin sahip olabileceği en fazla API anahtarına sahipsiniz; önce birini iptal edin",
+	"server.accounts.sign-in-to-revoke-an-api": "API anahtarını iptal etmek için giriş yapın; bir anahtar anahtar iptal edemez",
+	"server.accounts.that-label-is-kept-for-the": "bu etiket takvim bağlantısına ayrılmıştır",
+	"server.accounts.sign-in-to-remove-an-app": "uygulama girişini kaldırmak için giriş yapın; bir anahtar bunu kaldıramaz",
+	"server.accounts.manage-your-api-keys-on-the": "API anahtarlarınızı ana HolyArrs adresinde yönetin; bu adreste yetkiniz daha az olabilir",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "yalnızca biten veya başarısız işler gizlenebilir; bunlar hâlâ çalışıyor",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; hiçbir dosya taşınmaz veya yeniden adlandırılmaz",
+	"server.migrate.its-library-folder-is-not-on-2": "{library} Kütüphane klasörü bu sunucuda yok ve burada ekleneceği bir {folderkind} Kütüphane klasörü de yok; bir tane ekleyip yeniden içe aktarın"
 }

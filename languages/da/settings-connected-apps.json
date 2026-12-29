@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "Brugere og adgang › Anmodninger",
 	"settings.requestApps.howTitle": "Sådan forbinder du en",
 	"settings.requestApps.how": "Tilføj HolyArrs i anmodningsappen som en Sonarr- eller Radarr-server med denne servers adresse og en API-nøgle. Dens anmodninger lander så i HolyArrs som alle andre.",
-	"settings.requestApps.keyLink": "Hent en API-nøgle under API-nøgler ›",
+	"settings.requestApps.keyLink": "Hent en Sonarr- eller Radarr-nøgle under Indstillinger › API",
 	"settings.downloadApps.intro": "Download- og indekseringsapps sættes op én gang, under Downloads.",
 	"settings.downloadApps.downloaders": "Downloadere",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd og andre download-apps",

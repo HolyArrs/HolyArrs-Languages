@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Vuma",
 	"arrapi.aiApprove.deny": "Yala",
 	"arrapi.aiApprove.approved": "Uvumile. Yixelele i-app ye-AI iqhubeke.",
-	"arrapi.aiApprove.denied": "Walile. I-app ye-AI ayinakukwenza oku."
+	"arrapi.aiApprove.denied": "Walile. I-app ye-AI ayinakukwenza oku.",
+	"arrapi.keys.browserSignIn": "Ngena ngebhrawuza ngaphandle kwesitshixo se-API ukuze ulawule izitshixo zakho.",
+	"arrapi.keys.signInAgain": "Ngena kwakhona ukuze ulawule izitshixo ze-API.",
+	"arrapi.keys.revokeName": "Phelisa {label}",
+	"arrapi.keys.everyone": "Izitshixo zomntu wonke",
+	"arrapi.keys.desc": "Vumela ezinye ii-app zisebenze egameni lakho. Isitshixo asenzi ngaphezu koko uvunyelwe kona.",
+	"arrapi.keys.scope": "Sinokwenza ntoni",
+	"arrapi.keys.scopeReadWrite": "Jonga uze utshintshe",
+	"arrapi.keys.scopeRead": "Jonga kuphela",
+	"arrapi.keys.scopeAll": "Yonke into onokuyenza",
+	"arrapi.keys.of": "Isitshixo sika-{owner}",
+	"arrapi.keys.setPassword": "<a>Seta iphaswedi</a> kwi-akhawunti yam ukuze wenze okanye uphelise izitshixo ze-API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Ukungena nge-proxy ethenjiweyo akunakuqinisekisa ukuba nguwe. Ukwenza okanye ukuphelisa izitshixo ze-API, cela iphaswedi kumnini kwi-Iisethingi › Abantu."
 }

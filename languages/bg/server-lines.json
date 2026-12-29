@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "поставете само самия ключ, а не цяла връзка или бисквитка",
 	"server.sources.needs-your-browser-cookie": "{name} изисква бисквитката от браузъра ви",
 	"server.sources.needs-your-user-id-and-your": "{name} изисква вашето потребителско id и passkey",
-	"server.sources.couldn-t-get-the-list-of": "списъкът със сайтове не можа да се вземе; проверете дали HolyArrs има достъп до интернет"
+	"server.sources.couldn-t-get-the-list-of": "списъкът със сайтове не можа да се вземе; проверете дали HolyArrs има достъп до интернет",
+	"server.accounts.sign-in-to-change-a-key-line": "влезте, за да промените ключ; ключ не може да променя ключове",
+	"server.accounts.sign-in-to-make-an-api": "влезте, за да създадете API ключ; ключ не може да създава ключове",
+	"server.accounts.an-ai-key-needs-the-settings": "AI ключът изисква правото за настройки, както и свързването на AI приложение",
+	"server.accounts.you-hold-as-many-api-keys": "имате максималния брой API ключове за един човек; първо отменете някой",
+	"server.accounts.sign-in-to-revoke-an-api": "влезте, за да отмените API ключ; ключ не може да отменя ключове",
+	"server.accounts.that-label-is-kept-for-the": "този етикет е запазен за връзката към календара",
+	"server.accounts.sign-in-to-remove-an-app": "влезте, за да премахнете вход на приложение; ключ не може да го премахне",
+	"server.accounts.manage-your-api-keys-on-the": "управлявайте API ключовете си на основния адрес на HolyArrs; на този имате по-малко права",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "могат да се скриват само завършени или неуспешни задачи; тези още се изпълняват",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; никой файл не се мести и не се преименува",
+	"server.migrate.its-library-folder-is-not-on-2": "неговата папка в библиотеката {library} не е на този сървър и тук няма папка {folderkind} в библиотеката, към която да се добави; добавете такава и импортирайте отново"
 }

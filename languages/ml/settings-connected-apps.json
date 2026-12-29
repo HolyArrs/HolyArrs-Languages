@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "ഉപയോക്താക്കളും ആക്സസും › അഭ്യർത്ഥനകൾ",
 	"settings.requestApps.howTitle": "ഒരെണ്ണം എങ്ങനെ കണക്റ്റ് ചെയ്യാം",
 	"settings.requestApps.how": "അഭ്യർത്ഥന ആപ്പിൽ, ഈ സെർവറിന്റെ വിലാസവും ഒരു API കീയും ഉപയോഗിച്ച് HolyArrs-നെ Sonarr അല്ലെങ്കിൽ Radarr സെർവറായി ചേർക്കുക. അതിന്റെ അഭ്യർത്ഥനകൾ പിന്നീട് മറ്റേതിനെയും പോലെ HolyArrs-ൽ എത്തും.",
-	"settings.requestApps.keyLink": "API കീകളിൽ ഒരു API കീ നേടുക ›",
+	"settings.requestApps.keyLink": "ക്രമീകരണങ്ങൾ › API എന്നതിൽ നിന്ന് Sonarr അല്ലെങ്കിൽ Radarr കീ എടുക്കുക",
 	"settings.downloadApps.intro": "ഡൗൺലോഡ്, ഇൻഡക്സർ ആപ്പുകൾ ഡൗൺലോഡുകളിൽ ഒരിക്കൽ സജ്ജമാക്കുന്നു.",
 	"settings.downloadApps.downloaders": "ഡൗൺലോഡറുകൾ",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd, മറ്റ് ഡൗൺലോഡ് ആപ്പുകൾ",

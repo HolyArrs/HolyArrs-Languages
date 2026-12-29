@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "ಅನುಮೋದಿಸಿ",
 	"arrapi.aiApprove.deny": "ನಿರಾಕರಿಸಿ",
 	"arrapi.aiApprove.approved": "ಅನುಮೋದಿಸಲಾಗಿದೆ. ಮುಂದುವರಿಯಲು AI ಆ್ಯಪ್‌ಗೆ ಹೇಳಿ.",
-	"arrapi.aiApprove.denied": "ನಿರಾಕರಿಸಲಾಗಿದೆ. AI ಆ್ಯಪ್ ಇದನ್ನು ಮಾಡಲಾಗದು."
+	"arrapi.aiApprove.denied": "ನಿರಾಕರಿಸಲಾಗಿದೆ. AI ಆ್ಯಪ್ ಇದನ್ನು ಮಾಡಲಾಗದು.",
+	"arrapi.keys.browserSignIn": "ನಿಮ್ಮ ಕೀಗಳನ್ನು ನಿರ್ವಹಿಸಲು API ಕೀ ಇಲ್ಲದೆ ಬ್ರೌಸರ್ ಮೂಲಕ ಸೈನ್ ಇನ್ ಮಾಡಿ.",
+	"arrapi.keys.signInAgain": "API ಕೀಗಳನ್ನು ನಿರ್ವಹಿಸಲು ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ.",
+	"arrapi.keys.revokeName": "{label} ಹಿಂಪಡೆಯಿರಿ",
+	"arrapi.keys.everyone": "ಎಲ್ಲರ ಕೀಗಳು",
+	"arrapi.keys.desc": "ಇತರ ಆ್ಯಪ್‌ಗಳು ನಿಮ್ಮ ಪರವಾಗಿ ಕೆಲಸ ಮಾಡಲಿ. ನಿಮಗೆ ಅನುಮತಿ ಇರುವುದಕ್ಕಿಂತ ಹೆಚ್ಚನ್ನು ಕೀ ಎಂದಿಗೂ ಮಾಡುವುದಿಲ್ಲ.",
+	"arrapi.keys.scope": "ಅದು ಏನು ಮಾಡಬಹುದು",
+	"arrapi.keys.scopeReadWrite": "ನೋಡುವುದು ಮತ್ತು ಬದಲಾಯಿಸುವುದು",
+	"arrapi.keys.scopeRead": "ನೋಡುವುದು ಮಾತ್ರ",
+	"arrapi.keys.scopeAll": "ನೀವು ಮಾಡಬಹುದಾದ ಎಲ್ಲವೂ",
+	"arrapi.keys.of": "{owner} ಅವರ ಕೀ",
+	"arrapi.keys.setPassword": "API ಕೀಗಳನ್ನು ಮಾಡಲು ಅಥವಾ ಹಿಂಪಡೆಯಲು ನನ್ನ ಖಾತೆಯಲ್ಲಿ <a>ಪಾಸ್‌ವರ್ಡ್ ಹೊಂದಿಸಿ</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "ವಿಶ್ವಾಸಾರ್ಹ ಪ್ರಾಕ್ಸಿ ಸೈನ್-ಇನ್ ಅದು ನೀವೇ ಎಂದು ದೃಢೀಕರಿಸಲಾಗದು. API ಕೀಗಳನ್ನು ಮಾಡಲು ಅಥವಾ ಹಿಂಪಡೆಯಲು, ಸೆಟ್ಟಿಂಗ್‌ಗಳು › ಜನರು ನಲ್ಲಿ ಮಾಲೀಕರಿಂದ ಪಾಸ್‌ವರ್ಡ್ ಕೇಳಿ."
 }

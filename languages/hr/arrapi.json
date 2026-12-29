@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Odobri",
 	"arrapi.aiApprove.deny": "Odbij",
 	"arrapi.aiApprove.approved": "Odobreno. Recite AI aplikaciji da nastavi.",
-	"arrapi.aiApprove.denied": "Odbijeno. AI aplikacija to ne može učiniti."
+	"arrapi.aiApprove.denied": "Odbijeno. AI aplikacija to ne može učiniti.",
+	"arrapi.keys.browserSignIn": "Prijavi se kroz preglednik bez API ključa da upravljaš svojim ključevima.",
+	"arrapi.keys.signInAgain": "Prijavi se ponovno da upravljaš API ključevima.",
+	"arrapi.keys.revokeName": "Opozovi {label}",
+	"arrapi.keys.everyone": "Svačiji ključevi",
+	"arrapi.keys.desc": "Dopusti drugim aplikacijama da djeluju u tvoje ime. Ključ nikad ne radi više nego što ti smiješ.",
+	"arrapi.keys.scope": "Što smije raditi",
+	"arrapi.keys.scopeReadWrite": "Gledati i mijenjati",
+	"arrapi.keys.scopeRead": "Samo gledati",
+	"arrapi.keys.scopeAll": "Sve što ti smiješ",
+	"arrapi.keys.of": "Ključ korisnika {owner}",
+	"arrapi.keys.setPassword": "<a>Postavi lozinku</a> u Mom računu da napraviš ili opozoveš API ključeve.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Prijava putem pouzdanog proxyja ne može potvrditi da si to ti. Da napraviš ili opozoveš API ključeve, zatraži lozinku od vlasnika u Postavke › Osobe."
 }

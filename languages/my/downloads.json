@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "သင် စာကြည့်တိုက်သို့ ထည့်ခဲ့သည်",
 	"downloads.hl.addedAskYou": "သင်၏ တောင်းဆိုမှုအပြီး ထည့်ခဲ့သည်",
 	"downloads.hpage.view": "မှတ်တမ်း မြင်ကွင်း",
-	"downloads.hpage.groups": "သင် လိုက်ကြည့်သော အဖွဲ့များမှ"
+	"downloads.hpage.groups": "သင် လိုက်ကြည့်သော အဖွဲ့များမှ",
+	"downloads.rm.hideNotImported": "သင့် Library ထဲ မရောက်သေးသည်များကို ဤနေရာမှ မသွင်းတော့ဘဲ HolyArrs က ထပ်ဒေါင်းလုဒ်လုပ်နိုင်သည်။",
+	"downloads.ot.kindIndexerFlag": "အင်ဒက်ဆာ အလံ",
+	"downloads.ot.k.indexer_flag": "အင်ဒက်ဆာ အလံ",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Freeleech တစ်ဝက် (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "Upload နှစ်ဆ",
+	"downloads.ot.flag.internal": "အတွင်းပိုင်း",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Nuked",
+	"downloads.ot.flag.subtitles": "စာတန်းထိုး ပါသည်",
+	"downloads.ot.flag.golden": "ရွှေရောင် (PassThePopcorn)",
+	"downloads.ot.flag.approved": "အတည်ပြုပြီး (PassThePopcorn)"
 }

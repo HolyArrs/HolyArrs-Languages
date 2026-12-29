@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr-Merklisten",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr merkliste anfragen client id app schlüssel",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Meine WeTrakr-Merkliste",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr merkliste anfragen anmelden mein konto"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr merkliste anfragen anmelden mein konto",
+	"settings.index.account.keys-me.my-api-keys.label": "Meine API-Schlüssel",
+	"settings.index.account.keys-me.my-api-keys.words": "api schlüssel key token erstellen widerrufen zurücksetzen mein konto"
 }

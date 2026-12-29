@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr-ønskelister",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr ønskeliste førespurnader klient-id app nøkkel",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "WeTrakr-ønskelista mi",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr ønskeliste førespurnader logg inn kontoen min"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr ønskeliste førespurnader logg inn kontoen min",
+	"settings.index.account.keys-me.my-api-keys.label": "API-nøklane mine",
+	"settings.index.account.keys-me.my-api-keys.words": "api nøkkel token lag trekk tilbake nullstill kontoen min"
 }

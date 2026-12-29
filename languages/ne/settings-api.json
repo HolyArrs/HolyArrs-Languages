@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "हरेक कल यहींबाट सुरु हुन्छ",
 	"settings.api.openapiHint": "कोड उपकरणका लागि, पूरै API एउटै फाइलमा",
 	"settings.api.openFile": "फाइल खोल्नुहोस्",
-	"settings.api.exampleHint": "पहिले आफ्नो शेलमा HOLYARRS_KEY मा आफ्नो कुञ्जी राख्नुहोस्।"
+	"settings.api.exampleHint": "पहिले आफ्नो शेलमा HOLYARRS_KEY मा आफ्नो कुञ्जी राख्नुहोस्।",
+	"settings.api.keysMine": "आफ्ना कुञ्जीहरू <a>मेरो खाता</a>मा बनाउनुहोस् र रद्द गर्नुहोस्।"
 }

@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "मंजूर करा",
 	"arrapi.aiApprove.deny": "नाकारा",
 	"arrapi.aiApprove.approved": "मंजूर. AI अ‍ॅपला पुढे जायला सांगा.",
-	"arrapi.aiApprove.denied": "नाकारले. AI अ‍ॅप हे करू शकत नाही."
+	"arrapi.aiApprove.denied": "नाकारले. AI अ‍ॅप हे करू शकत नाही.",
+	"arrapi.keys.browserSignIn": "तुमच्या की व्यवस्थापित करण्यासाठी API की शिवाय ब्राउझरमधून साइन इन करा.",
+	"arrapi.keys.signInAgain": "API की व्यवस्थापित करण्यासाठी पुन्हा साइन इन करा.",
+	"arrapi.keys.revokeName": "{label} रद्द करा",
+	"arrapi.keys.everyone": "सर्वांच्या की",
+	"arrapi.keys.desc": "इतर ॲप्सना तुमच्या वतीने काम करू द्या. तुम्हाला जेवढी परवानगी आहे त्यापेक्षा जास्त की कधीच करत नाही.",
+	"arrapi.keys.scope": "ती काय करू शकते",
+	"arrapi.keys.scopeReadWrite": "पाहणे आणि बदलणे",
+	"arrapi.keys.scopeRead": "फक्त पाहणे",
+	"arrapi.keys.scopeAll": "तुम्ही करू शकता ते सर्व",
+	"arrapi.keys.of": "{owner} ची की",
+	"arrapi.keys.setPassword": "API की बनवण्यासाठी किंवा रद्द करण्यासाठी माझे खाते मध्ये <a>पासवर्ड सेट करा</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "विश्वसनीय प्रॉक्सी साइन-इन ते तुम्हीच आहात याची पुष्टी करू शकत नाही. API की बनवण्यासाठी किंवा रद्द करण्यासाठी सेटिंग्ज › लोक मध्ये मालकाकडे पासवर्ड मागा."
 }

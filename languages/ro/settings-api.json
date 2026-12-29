@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Fiecare apel începe de aici",
 	"settings.api.openapiHint": "Tot API-ul într-un singur fișier, pentru unelte de cod",
 	"settings.api.openFile": "Deschide fișierul",
-	"settings.api.exampleHint": "Setează mai întâi HOLYARRS_KEY la cheia ta în shell."
+	"settings.api.exampleHint": "Setează mai întâi HOLYARRS_KEY la cheia ta în shell.",
+	"settings.api.keysMine": "Creează și revocă propriile chei în <a>Contul meu</a>."
 }

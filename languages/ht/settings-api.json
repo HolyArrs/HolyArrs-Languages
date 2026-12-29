@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Tout apèl kòmanse isit la",
 	"settings.api.openapiHint": "Tout API a nan yon sèl fichye, pou zouti kòd",
 	"settings.api.openFile": "Ouvri fichye a",
-	"settings.api.exampleHint": "Mete kle ou nan HOLYARRS_KEY nan tèminal ou anvan."
+	"settings.api.exampleHint": "Mete kle ou nan HOLYARRS_KEY nan tèminal ou anvan.",
+	"settings.api.keysMine": "Kreye pwòp kle ou yo epi koupe aksè yo nan <a>Kont mwen</a>."
 }

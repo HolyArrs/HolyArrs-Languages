@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "কেৱল কীটো পে’ষ্ট কৰক, গোটেই লিংক বা কুকি নহয়",
 	"server.sources.needs-your-browser-cookie": "{name} ক আপোনাৰ ব্ৰাউজাৰ কুকি লাগে",
 	"server.sources.needs-your-user-id-and-your": "{name} ক আপোনাৰ ব্যৱহাৰকাৰী id আৰু পাছকী লাগে",
-	"server.sources.couldn-t-get-the-list-of": "ছাইটৰ তালিকা আনিব পৰা নগ’ল; HolyArrs এপে ইণ্টাৰনেটলৈ যাব পাৰে নে নাই চাওক"
+	"server.sources.couldn-t-get-the-list-of": "ছাইটৰ তালিকা আনিব পৰা নগ’ল; HolyArrs এপে ইণ্টাৰনেটলৈ যাব পাৰে নে নাই চাওক",
+	"server.accounts.sign-in-to-change-a-key-line": "কী সলনি কৰিবলৈ ছাইন ইন কৰক; এটা কীয়ে আন কী সলনি কৰিব নোৱাৰে",
+	"server.accounts.sign-in-to-make-an-api": "API কী বনাবলৈ ছাইন ইন কৰক; এটা কীয়ে আন কী বনাব নোৱাৰে",
+	"server.accounts.an-ai-key-needs-the-settings": "AI কীক ছেটিঙৰ অনুমতি লাগে, যেনেকৈ AI এপ সংযোগ কৰিবলৈ লাগে",
+	"server.accounts.you-hold-as-many-api-keys": "এজন ব্যক্তিয়ে ৰাখিব পৰা সিমানবোৰ API কী আপোনাৰ আছে; প্ৰথমে এটা প্ৰত্যাহাৰ কৰক",
+	"server.accounts.sign-in-to-revoke-an-api": "API কী প্ৰত্যাহাৰ কৰিবলৈ ছাইন ইন কৰক; এটা কীয়ে আন কী প্ৰত্যাহাৰ কৰিব নোৱাৰে",
+	"server.accounts.that-label-is-kept-for-the": "সেই লেবেলটো কেলেণ্ডাৰ লিংকৰ বাবে ৰখা হৈছে",
+	"server.accounts.sign-in-to-remove-an-app": "এপৰ ছাইন ইন আঁতৰাবলৈ ছাইন ইন কৰক; কীয়ে ইয়াক আঁতৰাব নোৱাৰে",
+	"server.accounts.manage-your-api-keys-on-the": "আপোনাৰ API কী HolyArrs-ৰ মূল ঠিকনাত পৰিচালনা কৰক; এইটোত আপুনি কম কাম কৰিব পাৰে",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "কেৱল সম্পূৰ্ণ হোৱা বা বিফল হোৱা কামহে লুকুৱাব পাৰি; এইবোৰ এতিয়াও চলি আছে",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; কোনো ফাইল স্থানান্তৰ বা নাম সলনি কৰা নহয়",
+	"server.migrate.its-library-folder-is-not-on-2": "ইয়াৰ লাইব্ৰেৰী ফোল্ডাৰ {library} এই ছাৰ্ভাৰত নাই, আৰু ইয়াক যোগ কৰিবলৈ ইয়াত কোনো {folderkind} লাইব্ৰেৰী ফোল্ডাৰো নাই; এটা যোগ কৰি পুনৰ ইম্প’ৰ্ট কৰক"
 }

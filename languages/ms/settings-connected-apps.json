@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "Pengguna & Akses › Permintaan",
 	"settings.requestApps.howTitle": "Cara menyambungkan satu",
 	"settings.requestApps.how": "Dalam apl permintaan, tambah HolyArrs sebagai pelayan Sonarr atau Radarr dengan alamat pelayan ini dan kunci API. Permintaannya kemudian masuk ke HolyArrs seperti yang lain.",
-	"settings.requestApps.keyLink": "Dapatkan kunci API dalam Kunci API ›",
+	"settings.requestApps.keyLink": "Dapatkan kunci Sonarr atau Radarr dalam Tetapan › API",
 	"settings.downloadApps.intro": "Apl muat turun dan pengindeks disediakan sekali, dalam Muat turun.",
 	"settings.downloadApps.downloaders": "Pemuat turun",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd dan apl muat turun lain",

@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Lîsteyên temaşeyê yên WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr lîsteya temaşeyê daxwaz client id kilîta sepanê",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Lîsteya min a temaşeyê ya WeTrakr",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr lîsteya temaşeyê daxwaz têketin hesabê min"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr lîsteya temaşeyê daxwaz têketin hesabê min",
+	"settings.index.account.keys-me.my-api-keys.label": "Kilîtên min ên API",
+	"settings.index.account.keys-me.my-api-keys.words": "api key token kilît çêkirin vekişandin vesazkirin hesabê min"
 }

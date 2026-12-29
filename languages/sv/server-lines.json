@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "klistra in bara själva nyckeln, inte en hel länk eller cookie",
 	"server.sources.needs-your-browser-cookie": "{name} kräver din webbläsarcookie",
 	"server.sources.needs-your-user-id-and-your": "{name} kräver ditt användar-ID och din passkey",
-	"server.sources.couldn-t-get-the-list-of": "kunde inte hämta listan över sajter; kontrollera att HolyArrs når internet"
+	"server.sources.couldn-t-get-the-list-of": "kunde inte hämta listan över sajter; kontrollera att HolyArrs når internet",
+	"server.accounts.sign-in-to-change-a-key-line": "logga in för att ändra en nyckel; en nyckel kan inte ändra någon",
+	"server.accounts.sign-in-to-make-an-api": "logga in för att skapa en API-nyckel; en nyckel kan inte skapa någon",
+	"server.accounts.an-ai-key-needs-the-settings": "en AI-nyckel kräver behörighet för inställningar, precis som att ansluta en AI-app",
+	"server.accounts.you-hold-as-many-api-keys": "du har så många API-nycklar som en person får ha; återkalla en först",
+	"server.accounts.sign-in-to-revoke-an-api": "logga in för att återkalla en API-nyckel; en nyckel kan inte återkalla någon",
+	"server.accounts.that-label-is-kept-for-the": "det namnet är reserverat för kalenderlänken",
+	"server.accounts.sign-in-to-remove-an-app": "logga in för att ta bort en appinloggning; en nyckel kan inte ta bort någon",
+	"server.accounts.manage-your-api-keys-on-the": "hantera dina API-nycklar på HolyArrs huvudadress; på den här får du göra mindre",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "bara klara eller misslyckade jobb kan döljas; de här körs fortfarande",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; ingen fil flyttas eller byter namn",
+	"server.migrate.its-library-folder-is-not-on-2": "dess biblioteksmapp {library} finns inte på den här servern, och här finns ingen biblioteksmapp för {folderkind} att lägga den i; lägg till en och importera igen"
 }

@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "የWeTrakr የመመልከቻ ዝርዝሮች",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr የመመልከቻ ዝርዝር ጥያቄዎች client id የመተግበሪያ ቁልፍ",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "የእኔ የWeTrakr የመመልከቻ ዝርዝር",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr የመመልከቻ ዝርዝር ጥያቄዎች መግባት የእኔ መለያ"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr የመመልከቻ ዝርዝር ጥያቄዎች መግባት የእኔ መለያ",
+	"settings.index.account.keys-me.my-api-keys.label": "የእኔ API ቁልፎች",
+	"settings.index.account.keys-me.my-api-keys.words": "api ቁልፍ ቶከን ፍጠር ሰርዝ ዳግም አስጀምር የእኔ መለያ"
 }

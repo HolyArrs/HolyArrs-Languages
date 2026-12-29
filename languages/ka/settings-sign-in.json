@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "„დაგავიწყდათ პაროლი?“-ს ჩვენება შესვლის გვერდზე",
 	"settings.signIn.forgotNote": "მფლობელი იღებს ერთჯერად კოდს სერვერის ჟურნალიდან. გამორთეთ, თუ ხალხი ერთიანი შესვლით (single sign-on) შედის. reset-owner ბრძანება მაინც მუშაობს.",
 	"settings.signIn.forgotShown": "„დაგავიწყდათ პაროლი?“ ჩართულია",
-	"settings.signIn.forgotHidden": "„დაგავიწყდათ პაროლი?“ გამორთულია"
+	"settings.signIn.forgotHidden": "„დაგავიწყდათ პაროლი?“ გამორთულია",
+	"settings.signIn.apiKeysNoteMine": "საკუთარი შექმენით და გააუქმეთ ჩემს ანგარიშში"
 }

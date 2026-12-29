@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr ਵਾਚਲਿਸਟਾਂ",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr ਵਾਚਲਿਸਟ ਬੇਨਤੀਆਂ client id ਐਪ ਕੁੰਜੀ",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "ਮੇਰੀ WeTrakr ਵਾਚਲਿਸਟ",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr ਵਾਚਲਿਸਟ ਬੇਨਤੀਆਂ ਸਾਈਨ ਇਨ ਮੇਰਾ ਖਾਤਾ"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr ਵਾਚਲਿਸਟ ਬੇਨਤੀਆਂ ਸਾਈਨ ਇਨ ਮੇਰਾ ਖਾਤਾ",
+	"settings.index.account.keys-me.my-api-keys.label": "ਮੇਰੀਆਂ API ਕੁੰਜੀਆਂ",
+	"settings.index.account.keys-me.my-api-keys.words": "api ਕੁੰਜੀ ਟੋਕਨ ਬਣਾਓ ਰੱਦ ਰੀਸੈੱਟ ਮੇਰਾ ਖਾਤਾ"
 }

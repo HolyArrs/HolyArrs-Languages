@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Aprobi",
 	"arrapi.aiApprove.deny": "Malpermesi",
 	"arrapi.aiApprove.approved": "Aprobita. Diru al la AI-aplikaĵo, ke ĝi daŭrigu.",
-	"arrapi.aiApprove.denied": "Malpermesita. La AI-aplikaĵo ne povas fari ĉi tion."
+	"arrapi.aiApprove.denied": "Malpermesita. La AI-aplikaĵo ne povas fari ĉi tion.",
+	"arrapi.keys.browserSignIn": "Ensalutu per la retumilo sen API-ŝlosilo por administri viajn ŝlosilojn.",
+	"arrapi.keys.signInAgain": "Ensalutu denove por administri API-ŝlosilojn.",
+	"arrapi.keys.revokeName": "Senvalidigi {label}",
+	"arrapi.keys.everyone": "Ŝlosiloj de ĉiuj",
+	"arrapi.keys.desc": "Permesu al aliaj aplikaĵoj agi kiel vi. Ŝlosilo neniam faras pli ol vi rajtas.",
+	"arrapi.keys.scope": "Kion ĝi rajtas fari",
+	"arrapi.keys.scopeReadWrite": "Rigardi kaj ŝanĝi",
+	"arrapi.keys.scopeRead": "Nur rigardi",
+	"arrapi.keys.scopeAll": "Ĉion, kion vi rajtas",
+	"arrapi.keys.of": "Ŝlosilo de {owner}",
+	"arrapi.keys.setPassword": "<a>Agordu pasvorton</a> en Mia konto por krei aŭ senvalidigi API-ŝlosilojn.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Ensaluto per fidata prokurilo ne povas konfirmi, ke temas pri vi. Por krei aŭ senvalidigi API-ŝlosilojn, petu pasvorton de la posedanto en Agordoj › Homoj."
 }

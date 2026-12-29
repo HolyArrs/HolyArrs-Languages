@@ -1581,5 +1581,19 @@
 	"downloads.hl.addedYou": "Додано в Бібліотеку тобою",
 	"downloads.hl.addedAskYou": "Додано за твоїм запитом",
 	"downloads.hpage.view": "Вигляд історії",
-	"downloads.hpage.groups": "Від груп, за якими ти стежиш"
+	"downloads.hpage.groups": "Від груп, за якими ти стежиш",
+	"downloads.rm.hideNotImported": "Те, чого ще немає у вашій бібліотеці, звідси не імпортується, і HolyArrs може завантажити це знову.",
+	"downloads.ot.kindIndexerFlag": "прапорець індексатора",
+	"downloads.ot.k.indexer_flag": "Прапорець індексатора",
+	"downloads.ot.flag.freeleech": "Freeleech",
+	"downloads.ot.flag.freeleech_75": "75% freeleech",
+	"downloads.ot.flag.halfleech": "Половинний freeleech (50%)",
+	"downloads.ot.flag.freeleech_25": "25% freeleech",
+	"downloads.ot.flag.double_upload": "Подвійне віддавання",
+	"downloads.ot.flag.internal": "Внутрішній реліз",
+	"downloads.ot.flag.scene": "Scene",
+	"downloads.ot.flag.nuked": "Забракований (nuked)",
+	"downloads.ot.flag.subtitles": "Є субтитри",
+	"downloads.ot.flag.golden": "Золотий (PassThePopcorn)",
+	"downloads.ot.flag.approved": "Схвалений (PassThePopcorn)"
 }

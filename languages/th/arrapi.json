@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "อนุมัติ",
 	"arrapi.aiApprove.deny": "ปฏิเสธ",
 	"arrapi.aiApprove.approved": "อนุมัติแล้ว บอกแอป AI ให้ดำเนินการต่อ",
-	"arrapi.aiApprove.denied": "ปฏิเสธแล้ว แอป AI ทำสิ่งนี้ไม่ได้"
+	"arrapi.aiApprove.denied": "ปฏิเสธแล้ว แอป AI ทำสิ่งนี้ไม่ได้",
+	"arrapi.keys.browserSignIn": "เข้าสู่ระบบผ่านเบราว์เซอร์โดยไม่ใช้คีย์ API เพื่อจัดการคีย์ของคุณ",
+	"arrapi.keys.signInAgain": "เข้าสู่ระบบอีกครั้งเพื่อจัดการคีย์ API",
+	"arrapi.keys.revokeName": "เพิกถอน {label}",
+	"arrapi.keys.everyone": "คีย์ของทุกคน",
+	"arrapi.keys.desc": "ให้แอปอื่นทำแทนคุณ คีย์จะทำได้ไม่เกินสิทธิ์ของคุณ",
+	"arrapi.keys.scope": "สิ่งที่ทำได้",
+	"arrapi.keys.scopeReadWrite": "ดูและแก้ไข",
+	"arrapi.keys.scopeRead": "ดูอย่างเดียว",
+	"arrapi.keys.scopeAll": "ทุกอย่างที่คุณทำได้",
+	"arrapi.keys.of": "คีย์ของ {owner}",
+	"arrapi.keys.setPassword": "<a>ตั้งรหัสผ่าน</a>ในบัญชีของฉันเพื่อสร้างหรือเพิกถอนคีย์ API",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "การเข้าสู่ระบบผ่านพร็อกซีที่เชื่อถือได้ยืนยันไม่ได้ว่าเป็นคุณ หากต้องการสร้างหรือเพิกถอนคีย์ API ให้ขอรหัสผ่านจากเจ้าของใน ตั้งค่า › ผู้คน"
 }

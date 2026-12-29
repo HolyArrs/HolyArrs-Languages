@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "サインインページに「パスワードをお忘れですか?」を表示",
 	"settings.signIn.forgotNote": "オーナーはサーバーログからワンタイムコードを受け取ります。全員がシングルサインオンでサインインするならオフにしてください。reset-owner コマンドは引き続き使えます。",
 	"settings.signIn.forgotShown": "「パスワードをお忘れですか?」はオン",
-	"settings.signIn.forgotHidden": "「パスワードをお忘れですか?」はオフ"
+	"settings.signIn.forgotHidden": "「パスワードをお忘れですか?」はオフ",
+	"settings.signIn.apiKeysNoteMine": "自分のキーはマイアカウントで作成と無効化ができます"
 }

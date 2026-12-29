@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Varje anrop börjar här",
 	"settings.api.openapiHint": "Hela API:et i en fil, för kodverktyg",
 	"settings.api.openFile": "Öppna filen",
-	"settings.api.exampleHint": "Sätt först HOLYARRS_KEY till din nyckel i ditt skal."
+	"settings.api.exampleHint": "Sätt först HOLYARRS_KEY till din nyckel i ditt skal.",
+	"settings.api.keysMine": "Skapa och återkalla dina egna nycklar i <a>Mitt konto</a>."
 }

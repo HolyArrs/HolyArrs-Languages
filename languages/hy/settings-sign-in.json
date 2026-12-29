@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Ցույց տալ «Մոռացե՞լ եք գաղտնաբառը» մուտքի էջում",
 	"settings.signIn.forgotNote": "Սեփականատերը ստանում է մեկանգամյա կոդ սերվերի մատյանից։ Անջատեք, եթե մարդիկ մուտք են գործում միասնական մուտքով։ reset-owner հրամանը դեռ աշխատում է։",
 	"settings.signIn.forgotShown": "«Մոռացե՞լ եք գաղտնաբառը» միացված է",
-	"settings.signIn.forgotHidden": "«Մոռացե՞լ եք գաղտնաբառը» անջատված է"
+	"settings.signIn.forgotHidden": "«Մոռացե՞լ եք գաղտնաբառը» անջատված է",
+	"settings.signIn.apiKeysNoteMine": "Ստեղծեք և չեղարկեք ձերը «Իմ հաշիվը» բաժնում"
 }

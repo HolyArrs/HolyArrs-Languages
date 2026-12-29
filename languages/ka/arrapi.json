@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "დამტკიცება",
 	"arrapi.aiApprove.deny": "უარყოფა",
 	"arrapi.aiApprove.approved": "დამტკიცდა. უთხარით AI აპს, რომ გააგრძელოს.",
-	"arrapi.aiApprove.denied": "უარყოფილია. AI აპი ამას ვერ გააკეთებს."
+	"arrapi.aiApprove.denied": "უარყოფილია. AI აპი ამას ვერ გააკეთებს.",
+	"arrapi.keys.browserSignIn": "გასაღებების სამართავად შედით ბრაუზერით, API გასაღების გარეშე.",
+	"arrapi.keys.signInAgain": "API გასაღებების სამართავად თავიდან შედით.",
+	"arrapi.keys.revokeName": "{label}-ის გაუქმება",
+	"arrapi.keys.everyone": "ყველას გასაღებები",
+	"arrapi.keys.desc": "მიეცით სხვა აპებს თქვენი სახელით მოქმედების საშუალება. გასაღები არასდროს აკეთებს იმაზე მეტს, რაც თქვენ შეგიძლიათ.",
+	"arrapi.keys.scope": "რისი გაკეთება შეუძლია",
+	"arrapi.keys.scopeReadWrite": "ნახვა და შეცვლა",
+	"arrapi.keys.scopeRead": "მხოლოდ ნახვა",
+	"arrapi.keys.scopeAll": "ყველაფერი, რაც თქვენ შეგიძლიათ",
+	"arrapi.keys.of": "{owner}-ის გასაღები",
+	"arrapi.keys.setPassword": "API გასაღებების შესაქმნელად ან გასაუქმებლად <a>დააყენეთ პაროლი</a> ჩემს ანგარიშში.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "სანდო პროქსით შესვლა ვერ ადასტურებს, რომ ეს თქვენ ხართ. API გასაღებების შესაქმნელად ან გასაუქმებლად სთხოვეთ მფლობელს პაროლი: პარამეტრები › ადამიანები."
 }

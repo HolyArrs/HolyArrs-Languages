@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr-ის სანახავი სიები",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr სანახავი სია watchlist მოთხოვნები client id აპის გასაღები",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "ჩემი WeTrakr-ის სანახავი სია",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr სანახავი სია watchlist მოთხოვნები შესვლა ჩემი ანგარიში"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr სანახავი სია watchlist მოთხოვნები შესვლა ჩემი ანგარიში",
+	"settings.index.account.keys-me.my-api-keys.label": "ჩემი API გასაღებები",
+	"settings.index.account.keys-me.my-api-keys.words": "api key token გასაღები ტოკენი შექმნა გაუქმება განულება ჩემი ანგარიში"
 }

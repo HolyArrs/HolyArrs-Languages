@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "Approva",
 	"arrapi.aiApprove.deny": "Irrifjuta",
 	"arrapi.aiApprove.approved": "Approvata. Għid lill-app tal-IA biex tkompli.",
-	"arrapi.aiApprove.denied": "Irrifjutata. L-app tal-IA ma tistax tagħmel dan."
+	"arrapi.aiApprove.denied": "Irrifjutata. L-app tal-IA ma tistax tagħmel dan.",
+	"arrapi.keys.browserSignIn": "Idħol mill-brawżer mingħajr ċavetta API biex timmaniġġja ċ-ċwievet tiegħek.",
+	"arrapi.keys.signInAgain": "Erġa' idħol biex timmaniġġja ċ-ċwievet API.",
+	"arrapi.keys.revokeName": "Irrevoka {label}",
+	"arrapi.keys.everyone": "Iċ-ċwievet ta' kulħadd",
+	"arrapi.keys.desc": "Ħalli apps oħra jaġixxu f'ismek. Ċavetta qatt ma tagħmel aktar milli tista' tagħmel int.",
+	"arrapi.keys.scope": "X'tista' tagħmel",
+	"arrapi.keys.scopeReadWrite": "Tara u tibdel",
+	"arrapi.keys.scopeRead": "Tara biss",
+	"arrapi.keys.scopeAll": "Kulma tista' tagħmel int",
+	"arrapi.keys.of": "Iċ-ċavetta ta' {owner}",
+	"arrapi.keys.setPassword": "<a>Issettja password</a> f'“Il-kont tiegħi” biex toħloq jew tirrevoka ċwievet API.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "Dħul minn proxy fdat ma jistax jikkonferma li int. Biex toħloq jew tirrevoka ċwievet API, staqsi lis-sid għal password f'Settings › Nies."
 }

@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Bonisa okuthi Ukhohlwe iphasiwedi? ekhasini lokungena",
 	"settings.signIn.forgotNote": "Umnikazi uthola ikhodi yesikhathi esisodwa kurekhodi leseva. Kuvale uma abantu bengena ngokungena okukodwa (single sign-on). Umyalo we-reset-owner usasebenza.",
 	"settings.signIn.forgotShown": "Ukhohlwe iphasiwedi? kuvuliwe",
-	"settings.signIn.forgotHidden": "Ukhohlwe iphasiwedi? kuvaliwe"
+	"settings.signIn.forgotHidden": "Ukhohlwe iphasiwedi? kuvaliwe",
+	"settings.signIn.apiKeysNoteMine": "Yenza futhi uhoxise okwakho ku-Akhawunti yami"
 }

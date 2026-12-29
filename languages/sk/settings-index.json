@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Zoznamy na pozretie WeTrakr",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr zoznam na pozretie žiadosti client id kľúč aplikácie",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Môj zoznam na pozretie WeTrakr",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr zoznam na pozretie žiadosti prihlásiť môj účet"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr zoznam na pozretie žiadosti prihlásiť môj účet",
+	"settings.index.account.keys-me.my-api-keys.label": "Moje kľúče API",
+	"settings.index.account.keys-me.my-api-keys.words": "api kľúč token vytvoriť zrušiť obnoviť môj účet"
 }

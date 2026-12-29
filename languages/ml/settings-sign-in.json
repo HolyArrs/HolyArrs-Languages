@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "സൈൻ ഇൻ പേജിൽ 'പാസ്‌വേഡ് മറന്നോ?' കാണിക്കുക",
 	"settings.signIn.forgotNote": "ഉടമയ്ക്ക് സെർവർ ലോഗിൽ നിന്ന് ഒറ്റത്തവണ കോഡ് ലഭിക്കും. ആളുകൾ സിംഗിൾ സൈൻ-ഓൺ വഴി സൈൻ ഇൻ ചെയ്യുന്നെങ്കിൽ ഓഫ് ചെയ്യുക. reset-owner കമാൻഡ് ഇപ്പോഴും പ്രവർത്തിക്കും.",
 	"settings.signIn.forgotShown": "'പാസ്‌വേഡ് മറന്നോ?' ഓണാണ്",
-	"settings.signIn.forgotHidden": "'പാസ്‌വേഡ് മറന്നോ?' ഓഫാണ്"
+	"settings.signIn.forgotHidden": "'പാസ്‌വേഡ് മറന്നോ?' ഓഫാണ്",
+	"settings.signIn.apiKeysNoteMine": "നിങ്ങളുടേത് എന്റെ അക്കൗണ്ടിൽ ഉണ്ടാക്കുകയും റദ്ദാക്കുകയും ചെയ്യുക"
 }

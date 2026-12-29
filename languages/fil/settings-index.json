@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "Mga WeTrakr watchlist",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr watchlist request client id app key",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Ang WeTrakr watchlist ko",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr watchlist request mag-sign in account ko"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr watchlist request mag-sign in account ko",
+	"settings.index.account.keys-me.my-api-keys.label": "Mga API key ko",
+	"settings.index.account.keys-me.my-api-keys.words": "api key token gumawa mag-revoke i-reset account ko"
 }

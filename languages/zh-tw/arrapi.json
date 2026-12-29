@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "核准",
 	"arrapi.aiApprove.deny": "拒絕",
 	"arrapi.aiApprove.approved": "已核准。請告訴 AI 應用程式繼續。",
-	"arrapi.aiApprove.denied": "已拒絕。AI 應用程式無法執行此操作。"
+	"arrapi.aiApprove.denied": "已拒絕。AI 應用程式無法執行此操作。",
+	"arrapi.keys.browserSignIn": "請在瀏覽器中登入（不使用 API 金鑰）來管理你的金鑰。",
+	"arrapi.keys.signInAgain": "請重新登入以管理 API 金鑰。",
+	"arrapi.keys.revokeName": "撤銷 {label}",
+	"arrapi.keys.everyone": "所有人的金鑰",
+	"arrapi.keys.desc": "讓其他應用程式代你操作。金鑰的權限永遠不會超過你自己。",
+	"arrapi.keys.scope": "可執行的操作",
+	"arrapi.keys.scopeReadWrite": "檢視和變更",
+	"arrapi.keys.scopeRead": "僅檢視",
+	"arrapi.keys.scopeAll": "你能做的一切",
+	"arrapi.keys.of": "{owner} 的金鑰",
+	"arrapi.keys.setPassword": "請在「我的帳號」中<a>設定密碼</a>，才能建立或撤銷 API 金鑰。",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "受信任代理登入無法確認是你本人。要建立或撤銷 API 金鑰，請在 設定 › 成員 中向擁有者索取密碼。"
 }

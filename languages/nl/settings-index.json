@@ -372,5 +372,7 @@
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.label": "WeTrakr-kijklijsten",
 	"settings.index.requests.wetrakr-watchlists.wetrakr-watchlists.words": "wetrakr kijklijst verzoeken client id app-sleutel",
 	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.label": "Mijn WeTrakr-kijklijst",
-	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr kijklijst verzoeken aanmelden mijn account"
+	"settings.index.account.wetrakr-me.my-wetrakr-watchlist.words": "wetrakr kijklijst verzoeken aanmelden mijn account",
+	"settings.index.account.keys-me.my-api-keys.label": "Mijn API-sleutels",
+	"settings.index.account.keys-me.my-api-keys.words": "api sleutel key token maken intrekken resetten mijn account"
 }

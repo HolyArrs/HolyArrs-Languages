@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "رڳو ڪي پيسٽ ڪريو، پوري لنڪ يا ڪوڪي نه",
 	"server.sources.needs-your-browser-cookie": "{name} کي توهان جي برائوزر ڪوڪي گھرجي",
 	"server.sources.needs-your-user-id-and-your": "{name} کي توهان جي يوزر ID ۽ passkey گھرجي",
-	"server.sources.couldn-t-get-the-list-of": "سائيٽن جي فهرست نه ملي سگھي؛ جانچيو ته HolyArrs انٽرنيٽ تائين پهچي سگھي ٿو"
+	"server.sources.couldn-t-get-the-list-of": "سائيٽن جي فهرست نه ملي سگھي؛ جانچيو ته HolyArrs انٽرنيٽ تائين پهچي سگھي ٿو",
+	"server.accounts.sign-in-to-change-a-key-line": "چاٻي بدلائڻ لاءِ سائن اِن ڪريو؛ چاٻي ٻي چاٻي نٿي بدلائي سگهي",
+	"server.accounts.sign-in-to-make-an-api": "API چاٻي ٺاهڻ لاءِ سائن اِن ڪريو؛ چاٻي اها نٿي ٺاهي سگهي",
+	"server.accounts.an-ai-key-needs-the-settings": "AI چاٻي کي سيٽنگن جي اجازت گهرجي، جيئن AI ايپ ڳنڍڻ وقت گهرجي",
+	"server.accounts.you-hold-as-many-api-keys": "توهان وٽ اوتريون API چاٻيون آهن جيتريون هڪ ماڻهو رکي سگهي ٿو؛ پهرين هڪ منسوخ ڪريو",
+	"server.accounts.sign-in-to-revoke-an-api": "API چاٻي منسوخ ڪرڻ لاءِ سائن اِن ڪريو؛ چاٻي اها منسوخ نٿي ڪري سگهي",
+	"server.accounts.that-label-is-kept-for-the": "اهو نالو ڪئلينڊر لنڪ لاءِ رکيل آهي",
+	"server.accounts.sign-in-to-remove-an-app": "ايپ جو سائن اِن هٽائڻ لاءِ سائن اِن ڪريو؛ چاٻي اهو نٿي هٽائي سگهي",
+	"server.accounts.manage-your-api-keys-on-the": "پنهنجون API چاٻيون HolyArrs جي مکيه پتي تي سنڀاليو؛ هن پتي تي توهان گهٽ ڪم ڪري سگهو ٿا",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "صرف مڪمل يا ناڪام ڪم لڪائي سگهجن ٿا؛ اهي اڃا هلي رهيا آهن",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}؛ ڪا به فائيل نه منتقل ٿئي ٿي ۽ نه ان جو نالو بدلجي ٿو",
+	"server.migrate.its-library-folder-is-not-on-2": "ان جو لائبريري فولڊر {library} هن سرور تي ناهي، ۽ هتي اهڙو {folderkind} لائبريري فولڊر ناهي جنهن ۾ ان کي شامل ڪجي؛ هڪ شامل ڪريو ۽ ٻيهر امپورٽ ڪريو"
 }

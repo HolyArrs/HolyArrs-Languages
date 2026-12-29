@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "Pengguna & Akses › Permintaan",
 	"settings.requestApps.howTitle": "Cara menghubungkannya",
 	"settings.requestApps.how": "Di aplikasi permintaan, tambahkan HolyArrs sebagai server Sonarr atau Radarr dengan alamat server ini dan kunci API. Permintaannya lalu masuk ke HolyArrs seperti yang lain.",
-	"settings.requestApps.keyLink": "Dapatkan kunci API di Kunci API ›",
+	"settings.requestApps.keyLink": "Dapatkan kunci Sonarr atau Radarr di Pengaturan › API",
 	"settings.downloadApps.intro": "Aplikasi unduhan dan indexer diatur sekali, di Unduhan.",
 	"settings.downloadApps.downloaders": "Pengunduh",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd, dan aplikasi unduhan lain",

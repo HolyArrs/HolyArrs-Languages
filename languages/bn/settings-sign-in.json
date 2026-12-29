@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "সাইন-ইন পেজে পাসওয়ার্ড ভুলে গেছেন? দেখান",
 	"settings.signIn.forgotNote": "মালিক সার্ভার লগ থেকে একবার-ব্যবহারের কোড পান। সবাই সিঙ্গেল সাইন-অন দিয়ে সাইন ইন করলে এটি বন্ধ করুন। reset-owner কমান্ড তবুও কাজ করে।",
 	"settings.signIn.forgotShown": "পাসওয়ার্ড ভুলে গেছেন? চালু",
-	"settings.signIn.forgotHidden": "পাসওয়ার্ড ভুলে গেছেন? বন্ধ"
+	"settings.signIn.forgotHidden": "পাসওয়ার্ড ভুলে গেছেন? বন্ধ",
+	"settings.signIn.apiKeysNoteMine": "আমার অ্যাকাউন্টে নিজেরটি বানান ও বাতিল করুন"
 }

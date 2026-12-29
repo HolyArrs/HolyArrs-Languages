@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "Rādīt Aizmirsi paroli? pieteikšanās lapā",
 	"settings.signIn.forgotNote": "Īpašnieks saņem vienreizēju kodu no servera žurnāla. Izslēdz, ja visi piesakās ar vienoto pieteikšanos. Komanda reset-owner joprojām darbojas.",
 	"settings.signIn.forgotShown": "Aizmirsi paroli? ir ieslēgts",
-	"settings.signIn.forgotHidden": "Aizmirsi paroli? ir izslēgts"
+	"settings.signIn.forgotHidden": "Aizmirsi paroli? ir izslēgts",
+	"settings.signIn.apiKeysNoteMine": "Izveido un atsauc savas sadaļā Mans konts"
 }

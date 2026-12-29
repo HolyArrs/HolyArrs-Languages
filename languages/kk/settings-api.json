@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Әр шақыру осы жерден басталады",
 	"settings.api.openapiHint": "Бүкіл API бір файлда, код құралдарына арналған",
 	"settings.api.openFile": "Файлды ашу",
-	"settings.api.exampleHint": "Алдымен shell-де HOLYARRS_KEY мәнін кілтіңізге қойыңыз."
+	"settings.api.exampleHint": "Алдымен shell-де HOLYARRS_KEY мәнін кілтіңізге қойыңыз.",
+	"settings.api.keysMine": "Өз кілттеріңізді <a>Менің аккаунтым</a> бөлімінде жасап, кері қайтарыңыз."
 }

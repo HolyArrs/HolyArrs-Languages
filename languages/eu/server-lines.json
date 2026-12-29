@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "itsatsi gakoa bera bakarrik, ez esteka osoa ezta cookiea ere",
 	"server.sources.needs-your-browser-cookie": "{name} zerbitzuak zure nabigatzailearen cookiea behar du",
 	"server.sources.needs-your-user-id-and-your": "{name} zerbitzuak zure erabiltzaile IDa eta passkey-a behar ditu",
-	"server.sources.couldn-t-get-the-list-of": "ezin izan da guneen zerrenda lortu; egiaztatu HolyArrs internetera irits daitekeela"
+	"server.sources.couldn-t-get-the-list-of": "ezin izan da guneen zerrenda lortu; egiaztatu HolyArrs internetera irits daitekeela",
+	"server.accounts.sign-in-to-change-a-key-line": "hasi saioa gako bat aldatzeko; gako batek ezin du gakorik aldatu",
+	"server.accounts.sign-in-to-make-an-api": "hasi saioa API gako bat sortzeko; gako batek ezin du sortu",
+	"server.accounts.an-ai-key-needs-the-settings": "AI gako batek ezarpenen baimena behar du, AI aplikazio bat konektatzeak bezala",
+	"server.accounts.you-hold-as-many-api-keys": "pertsona batek izan ditzakeen API gako guztiak dituzu; baliogabetu bat lehenik",
+	"server.accounts.sign-in-to-revoke-an-api": "hasi saioa API gako bat baliogabetzeko; gako batek ezin du baliogabetu",
+	"server.accounts.that-label-is-kept-for-the": "etiketa hori egutegiaren estekarako gordeta dago",
+	"server.accounts.sign-in-to-remove-an-app": "hasi saioa aplikazioko saio-hasiera bat kentzeko; gako batek ezin du kendu",
+	"server.accounts.manage-your-api-keys-on-the": "kudeatu zure API gakoak HolyArrs-en helbide nagusian; honetan gutxiago egin dezakezu",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "amaitutako edo huts egindako lanak bakarrik ezkuta daitezke; hauek oraindik martxan daude",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}; ez da fitxategirik mugitzen edo berrizendatzen",
+	"server.migrate.its-library-folder-is-not-on-2": "bere liburutegiko karpeta ({library}) ez dago zerbitzari honetan, eta ez dago {folderkind} liburutegiko karpetarik hemen gehitzeko; gehitu bat eta inportatu berriro"
 }

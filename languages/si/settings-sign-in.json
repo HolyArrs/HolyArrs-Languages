@@ -140,5 +140,6 @@
 	"settings.signIn.forgotOn": "පුරනය පිටුවේ මුරපදය අමතකද? පෙන්වන්න",
 	"settings.signIn.forgotNote": "හිමිකරුට සේවාදායක ලොගයෙන් එක් වරක් කේතයක් ලැබේ. අය single sign-on හරහා පුරනය වේ නම් එය අක්‍රිය කරන්න. reset-owner විධානය තවමත් ක්‍රියා කරයි.",
 	"settings.signIn.forgotShown": "මුරපදය අමතකද? සක්‍රියයි",
-	"settings.signIn.forgotHidden": "මුරපදය අමතකද? අක්‍රියයි"
+	"settings.signIn.forgotHidden": "මුරපදය අමතකද? අක්‍රියයි",
+	"settings.signIn.apiKeysNoteMine": "ඔබේම ඒවා මගේ ගිණුම තුළ සාදන්න, අවලංගු කරන්න"
 }

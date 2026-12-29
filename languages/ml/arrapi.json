@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "അംഗീകരിക്കുക",
 	"arrapi.aiApprove.deny": "നിരസിക്കുക",
 	"arrapi.aiApprove.approved": "അംഗീകരിച്ചു. തുടരാൻ AI ആപ്പിനോട് പറയുക.",
-	"arrapi.aiApprove.denied": "നിരസിച്ചു. AI ആപ്പിന് ഇത് ചെയ്യാനാകില്ല."
+	"arrapi.aiApprove.denied": "നിരസിച്ചു. AI ആപ്പിന് ഇത് ചെയ്യാനാകില്ല.",
+	"arrapi.keys.browserSignIn": "നിങ്ങളുടെ കീകൾ നിയന്ത്രിക്കാൻ API കീ ഇല്ലാതെ ബ്രൗസറിലൂടെ സൈൻ ഇൻ ചെയ്യുക.",
+	"arrapi.keys.signInAgain": "API കീകൾ നിയന്ത്രിക്കാൻ വീണ്ടും സൈൻ ഇൻ ചെയ്യുക.",
+	"arrapi.keys.revokeName": "{label} റദ്ദാക്കുക",
+	"arrapi.keys.everyone": "എല്ലാവരുടെയും കീകൾ",
+	"arrapi.keys.desc": "മറ്റ് ആപ്പുകളെ നിങ്ങൾക്കുവേണ്ടി പ്രവർത്തിക്കാൻ അനുവദിക്കുക. നിങ്ങൾക്ക് ചെയ്യാവുന്നതിലപ്പുറം ഒരു കീ ഒരിക്കലും ചെയ്യില്ല.",
+	"arrapi.keys.scope": "ഇതിന് ചെയ്യാവുന്നത്",
+	"arrapi.keys.scopeReadWrite": "കാണുകയും മാറ്റുകയും",
+	"arrapi.keys.scopeRead": "കാണാൻ മാത്രം",
+	"arrapi.keys.scopeAll": "നിങ്ങൾക്ക് ചെയ്യാവുന്നതെല്ലാം",
+	"arrapi.keys.of": "{owner} എന്നയാളുടെ കീ",
+	"arrapi.keys.setPassword": "API കീകൾ ഉണ്ടാക്കാനോ റദ്ദാക്കാനോ എന്റെ അക്കൗണ്ടിൽ <a>ഒരു പാസ്‌വേഡ് സജ്ജമാക്കുക</a>.",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "വിശ്വസനീയ പ്രോക്സി വഴിയുള്ള സൈൻ ഇന്നിന് അത് നിങ്ങളാണെന്ന് സ്ഥിരീകരിക്കാനാവില്ല. API കീകൾ ഉണ്ടാക്കാനോ റദ്ദാക്കാനോ, ക്രമീകരണങ്ങൾ › ആളുകൾ എന്നതിൽ ഒരു പാസ്‌വേഡ് നൽകാൻ ഉടമയോട് ആവശ്യപ്പെടുക."
 }

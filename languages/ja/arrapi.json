@@ -96,5 +96,18 @@
 	"arrapi.aiApprove.approve": "承認",
 	"arrapi.aiApprove.deny": "拒否",
 	"arrapi.aiApprove.approved": "承認しました。AI アプリに続けるよう伝えてください。",
-	"arrapi.aiApprove.denied": "拒否しました。AI アプリはこれを行えません。"
+	"arrapi.aiApprove.denied": "拒否しました。AI アプリはこれを行えません。",
+	"arrapi.keys.browserSignIn": "キーを管理するには、API キーを使わずにブラウザーでサインインしてください。",
+	"arrapi.keys.signInAgain": "API キーを管理するには、もう一度サインインしてください。",
+	"arrapi.keys.revokeName": "{label} を無効にする",
+	"arrapi.keys.everyone": "全員のキー",
+	"arrapi.keys.desc": "ほかのアプリがあなたとして操作できるようにします。キーにあなた以上の権限が与えられることはありません。",
+	"arrapi.keys.scope": "できること",
+	"arrapi.keys.scopeReadWrite": "閲覧と変更",
+	"arrapi.keys.scopeRead": "閲覧のみ",
+	"arrapi.keys.scopeAll": "あなたができるすべてのこと",
+	"arrapi.keys.of": "{owner} のキー",
+	"arrapi.keys.setPassword": "API キーを作成または無効にするには、マイアカウントで<a>パスワードを設定</a>してください。",
+	"arrapi.keys.ai": "AI",
+	"arrapi.keys.askOwner": "信頼されたプロキシでのサインインでは本人確認ができません。API キーを作成または無効にするには、設定 › ユーザーでオーナーにパスワードを設定してもらってください。"
 }

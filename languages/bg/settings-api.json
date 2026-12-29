@@ -32,5 +32,6 @@
 	"settings.api.baseHint": "Всяко извикване започва оттук",
 	"settings.api.openapiHint": "Целият API в един файл, за инструменти за код",
 	"settings.api.openFile": "Отваряне на файла",
-	"settings.api.exampleHint": "Първо задайте HOLYARRS_KEY с вашия ключ в терминала."
+	"settings.api.exampleHint": "Първо задайте HOLYARRS_KEY с вашия ключ в терминала.",
+	"settings.api.keysMine": "Създавайте и отменяйте собствените си ключове в <a>Моят акаунт</a>."
 }

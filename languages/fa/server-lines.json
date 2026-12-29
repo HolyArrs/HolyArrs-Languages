@@ -3173,5 +3173,16 @@
 	"server.sources.paste-only-the-key-itself-not": "فقط خود کلید را بچسبان، نه کل پیوند یا کوکی",
 	"server.sources.needs-your-browser-cookie": "{name} به کوکی مرورگر تو نیاز دارد",
 	"server.sources.needs-your-user-id-and-your": "{name} به شناسه کاربری و passkey تو نیاز دارد",
-	"server.sources.couldn-t-get-the-list-of": "فهرست سایت‌ها دریافت نشد؛ بررسی کن که HolyArrs به اینترنت دسترسی دارد"
+	"server.sources.couldn-t-get-the-list-of": "فهرست سایت‌ها دریافت نشد؛ بررسی کن که HolyArrs به اینترنت دسترسی دارد",
+	"server.accounts.sign-in-to-change-a-key-line": "برای تغییر کلید وارد شوید؛ کلید نمی‌تواند کلیدی را تغییر دهد",
+	"server.accounts.sign-in-to-make-an-api": "برای ساختن کلید API وارد شوید؛ کلید نمی‌تواند کلید بسازد",
+	"server.accounts.an-ai-key-needs-the-settings": "کلید AI مانند وصل کردن یک برنامه AI به مجوز تنظیمات نیاز دارد",
+	"server.accounts.you-hold-as-many-api-keys": "به بیشترین تعداد کلید API برای یک نفر رسیده‌اید؛ اول یکی را باطل کنید",
+	"server.accounts.sign-in-to-revoke-an-api": "برای باطل کردن کلید API وارد شوید؛ کلید نمی‌تواند کلیدی را باطل کند",
+	"server.accounts.that-label-is-kept-for-the": "این برچسب برای پیوند تقویم نگه داشته شده است",
+	"server.accounts.sign-in-to-remove-an-app": "برای حذف ورود برنامه وارد شوید؛ کلید نمی‌تواند آن را حذف کند",
+	"server.accounts.manage-your-api-keys-on-the": "کلیدهای API خود را در نشانی اصلی HolyArrs مدیریت کنید؛ در این نشانی اجازه کمتری دارید",
+	"server.downloads.only-finished-or-failed-jobs-can-2": "فقط کارهای تمام‌شده یا ناموفق را می‌شود پنهان کرد؛ این‌ها هنوز در حال اجرا هستند",
+	"server.migrate.no-file-is-moved-or-renamed": "{d}؛ هیچ فایلی جابه‌جا یا تغییر نام داده نمی‌شود",
+	"server.migrate.its-library-folder-is-not-on-2": "پوشهٔ کتابخانهٔ {library} روی این سرور نیست و اینجا هیچ پوشهٔ کتابخانه‌ای برای {folderkind} نیست که به آن افزوده شود؛ یکی بیفزایید و دوباره وارد کنید"
 }

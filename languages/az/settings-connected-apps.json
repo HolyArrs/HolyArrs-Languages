@@ -3,7 +3,7 @@
 	"settings.requestApps.whoLink": "İstifadəçilər və giriş › Sorğular",
 	"settings.requestApps.howTitle": "Necə qoşmaq olar",
 	"settings.requestApps.how": "Sorğu tətbiqində HolyArrs-ı bu serverin ünvanı və API açarı ilə Sonarr və ya Radarr serveri kimi əlavə edin. Bundan sonra onun sorğuları digərləri kimi HolyArrs-a düşür.",
-	"settings.requestApps.keyLink": "API açarını API açarları bölməsində alın ›",
+	"settings.requestApps.keyLink": "Ayarlar › API bölməsində Sonarr və ya Radarr açarı alın",
 	"settings.downloadApps.intro": "Yükləmə və indeksator tətbiqləri bir dəfə, Yükləmələr bölməsində qurulur.",
 	"settings.downloadApps.downloaders": "Yükləyicilər",
 	"settings.downloadApps.downloadersWhat": "qBittorrent, SABnzbd və digər yükləmə tətbiqləri",
