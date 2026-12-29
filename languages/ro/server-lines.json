@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "gestionează-ți cheile API pe adresa principală HolyArrs; pe aceasta ai voie să faci mai puține",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "doar sarcinile terminate sau eșuate pot fi ascunse; acestea încă rulează",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; niciun fișier nu este mutat sau redenumit",
-	"server.migrate.its-library-folder-is-not-on-2": "folderul său din Bibliotecă {library} nu este pe acest server și nu există aici un folder de Bibliotecă pentru {folderkind} în care să fie adăugat; adaugă unul și importă din nou"
+	"server.migrate.its-library-folder-is-not-on-2": "folderul său din Bibliotecă {library} nu este pe acest server și nu există aici un folder de Bibliotecă pentru {folderkind} în care să fie adăugat; adaugă unul și importă din nou",
+	"server.migrate.nothing-is-added-to-it-looks": "nu se adaugă nimic în {folder}: se pare că discul sau partajarea lui nu e montată. Dacă dosarul e corect așa cum e, adaugă-l sau alege „Folosește această unitate” în Setări › Biblioteci, apoi importă din nou",
+	"server.migrate.it-looks-like-the-drive-or": "se pare că discul sau partajarea pentru {library} nu e montată; după ce e montată, adaugă copia 4K pe pagina titlului"
 }

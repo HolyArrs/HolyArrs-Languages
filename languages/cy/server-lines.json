@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "rheolwch eich allweddi API ar brif gyfeiriad HolyArrs; cewch wneud llai ar yr un hwn",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "dim ond tasgau sydd wedi gorffen neu fethu y gellir eu cuddio; mae'r rhain yn dal i redeg",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ni chaiff unrhyw ffeil ei symud na'i hailenwi",
-	"server.migrate.its-library-folder-is-not-on-2": "nid yw ei ffolder Llyfrgell {library} ar y gweinydd hwn, ac nid oes ffolder Llyfrgell {folderkind} yma i'w ychwanegu ato; ychwanegwch un a mewnforiwch eto"
+	"server.migrate.its-library-folder-is-not-on-2": "nid yw ei ffolder Llyfrgell {library} ar y gweinydd hwn, ac nid oes ffolder Llyfrgell {folderkind} yma i'w ychwanegu ato; ychwanegwch un a mewnforiwch eto",
+	"server.migrate.nothing-is-added-to-it-looks": "ni ychwanegir dim at {folder}: mae'n edrych fel nad yw ei gyriant neu gyfran wedi'i osod. Os yw'r ffolder yn gywir fel y mae, ychwanegwch hi neu dewiswch Defnyddio'r gyriant hwn yn Gosodiadau › Llyfrgelloedd, yna mewnforiwch eto",
+	"server.migrate.it-looks-like-the-drive-or": "mae'n edrych fel nad yw gyriant neu gyfran {library} wedi'i osod; unwaith y bydd, ychwanegwch y copi 4K ar dudalen y teitl"
 }

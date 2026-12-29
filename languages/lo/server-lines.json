@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "ຈັດການກະແຈ API ຂອງທ່ານໃນທີ່ຢູ່ຫຼັກຂອງ HolyArrs; ໃນທີ່ຢູ່ນີ້ທ່ານອາດເຮັດໄດ້ໜ້ອຍກວ່າ",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "ເຊື່ອງໄດ້ສະເພາະວຽກທີ່ສຳເລັດ ຫຼື ລົ້ມເຫຼວ; ວຽກເຫຼົ່ານີ້ຍັງເຮັດຢູ່",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ບໍ່ມີໄຟລ໌ໃດຖືກຍ້າຍ ຫຼື ປ່ຽນຊື່",
-	"server.migrate.its-library-folder-is-not-on-2": "ໂຟນເດີຄັງສື່ {library} ບໍ່ຢູ່ໃນເຊີບເວີນີ້ ແລະ ບ່ອນນີ້ບໍ່ມີໂຟນເດີຄັງສື່ {folderkind} ໃຫ້ເພີ່ມໃສ່; ໃຫ້ເພີ່ມໂຟນເດີ ແລ້ວນຳເຂົ້າອີກຄັ້ງ"
+	"server.migrate.its-library-folder-is-not-on-2": "ໂຟນເດີຄັງສື່ {library} ບໍ່ຢູ່ໃນເຊີບເວີນີ້ ແລະ ບ່ອນນີ້ບໍ່ມີໂຟນເດີຄັງສື່ {folderkind} ໃຫ້ເພີ່ມໃສ່; ໃຫ້ເພີ່ມໂຟນເດີ ແລ້ວນຳເຂົ້າອີກຄັ້ງ",
+	"server.migrate.nothing-is-added-to-it-looks": "ບໍ່ມີຫຍັງຖືກເພີ່ມໃສ່ {folder}: ເບິ່ງຄືວ່າດິສກ໌ ຫຼື ໂຟນເດີເຄືອຂ່າຍຂອງມັນບໍ່ໄດ້ mount. ຖ້າໂຟນເດີຖືກຕ້ອງຕາມທີ່ເປັນຢູ່, ໃຫ້ເພີ່ມມັນ ຫຼື ເລືອກ ໃຊ້ດິສກ໌ນີ້ ໃນ ການຕັ້ງຄ່າ › ຄັງສື່, ແລ້ວນຳເຂົ້າອີກຄັ້ງ",
+	"server.migrate.it-looks-like-the-drive-or": "ເບິ່ງຄືວ່າດິສກ໌ ຫຼື ໂຟນເດີເຄືອຂ່າຍຂອງ {library} ບໍ່ໄດ້ mount; ເມື່ອ mount ແລ້ວ, ໃຫ້ເພີ່ມສຳເນົາ 4K ໃນໜ້າຂອງເລື່ອງນັ້ນ"
 }

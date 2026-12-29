@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "phatha okhiye bakho be-API ekhelini eliyinhloko le-HolyArrs; kuleli ungase ukwazi ukwenza okuncane",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "yimisebenzi eqediwe noma ehlulekile kuphela engafihlwa; le isaqhubeka",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; alikho ifayela elihanjiswayo noma eliqanjwa kabusha",
-	"server.migrate.its-library-folder-is-not-on-2": "ifolda yayo yoMtapo {library} ayikho kule seva, futhi ayikho ifolda yoMtapo ye-{folderkind} lapha ezoyengezwa kuyo; engeza eyodwa bese ungenisa futhi"
+	"server.migrate.its-library-folder-is-not-on-2": "ifolda yayo yoMtapo {library} ayikho kule seva, futhi ayikho ifolda yoMtapo ye-{folderkind} lapha ezoyengezwa kuyo; engeza eyodwa bese ungenisa futhi",
+	"server.migrate.nothing-is-added-to-it-looks": "akukho okufakwa ku-{folder}: kubukeka sengathi idrayivu noma i-share yayo ayixhunyiwe. Uma ifolda ilungile njengoba injalo, yifake noma ukhethe Sebenzisa le drayivu ku-Izilungiselelo › Amalabhulali, bese ungenisa futhi",
+	"server.migrate.it-looks-like-the-drive-or": "kubukeka sengathi idrayivu noma i-share ye-{library} ayixhunyiwe; lapho isixhunyiwe, faka ikhophi ye-4K ekhasini lesihloko"
 }

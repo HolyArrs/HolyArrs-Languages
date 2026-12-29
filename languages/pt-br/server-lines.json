@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "gerencie suas chaves de API no endereço principal do HolyArrs; neste você pode fazer menos",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "só tarefas concluídas ou com falha podem ser ocultadas; estas ainda estão em andamento",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; nenhum arquivo é movido nem renomeado",
-	"server.migrate.its-library-folder-is-not-on-2": "a pasta da Biblioteca {library} não está neste servidor, e não há aqui uma pasta da Biblioteca de {folderkind} para incluí-lo; adicione uma e importe de novo"
+	"server.migrate.its-library-folder-is-not-on-2": "a pasta da Biblioteca {library} não está neste servidor, e não há aqui uma pasta da Biblioteca de {folderkind} para incluí-lo; adicione uma e importe de novo",
+	"server.migrate.nothing-is-added-to-it-looks": "nada é adicionado a {folder}: parece que o disco ou compartilhamento dela não está montado. Se a pasta estiver certa como está, adicione-a ou selecione Usar este disco em Configurações › Bibliotecas e importe de novo",
+	"server.migrate.it-looks-like-the-drive-or": "parece que o disco ou compartilhamento de {library} não está montado; quando estiver, adicione a cópia 4K na página do título"
 }

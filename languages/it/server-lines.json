@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "gestisci le tue chiavi API dall'indirizzo principale di HolyArrs; da questo puoi fare meno cose",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "si possono nascondere solo le attività completate o fallite; queste sono ancora in corso",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; nessun file viene spostato o rinominato",
-	"server.migrate.its-library-folder-is-not-on-2": "la sua cartella della Libreria {library} non è su questo server, e qui non c'è una cartella della Libreria per {folderkind} a cui aggiungerlo; aggiungine una e importa di nuovo"
+	"server.migrate.its-library-folder-is-not-on-2": "la sua cartella della Libreria {library} non è su questo server, e qui non c'è una cartella della Libreria per {folderkind} a cui aggiungerlo; aggiungine una e importa di nuovo",
+	"server.migrate.nothing-is-added-to-it-looks": "non viene aggiunto nulla a {folder}: sembra che il suo disco o condivisione non sia montato. Se la cartella va bene così com'è, aggiungila o seleziona Usa questo disco in Impostazioni › Librerie, poi importa di nuovo",
+	"server.migrate.it-looks-like-the-drive-or": "sembra che il disco o la condivisione di {library} non sia montato; quando lo sarà, aggiungi la copia 4K nella pagina del titolo"
 }

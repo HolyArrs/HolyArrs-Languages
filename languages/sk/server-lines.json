@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "kľúče API spravujte na hlavnej adrese HolyArrs; na tejto smiete menej",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "skryť možno len dokončené alebo neúspešné úlohy; tieto ešte bežia",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; žiadny súbor sa nepresunie ani nepremenuje",
-	"server.migrate.its-library-folder-is-not-on-2": "jeho priečinok Knižnice {library} na tomto serveri nie je a nie je tu žiadny priečinok Knižnice typu {folderkind}, kam ho pridať; pridajte ho a importujte znova"
+	"server.migrate.its-library-folder-is-not-on-2": "jeho priečinok Knižnice {library} na tomto serveri nie je a nie je tu žiadny priečinok Knižnice typu {folderkind}, kam ho pridať; pridajte ho a importujte znova",
+	"server.migrate.nothing-is-added-to-it-looks": "do priečinka {folder} sa nič nepridá: vyzerá to, že jeho disk alebo zdieľanie nie je pripojené. Ak je priečinok správny tak, ako je, pridajte ho alebo v časti Nastavenia › Knižnice vyberte Použiť tento disk a potom importujte znova",
+	"server.migrate.it-looks-like-the-drive-or": "vyzerá to, že disk alebo zdieľanie knižnice {library} nie je pripojené; keď bude pripojené, pridajte 4K kópiu na stránke titulu"
 }

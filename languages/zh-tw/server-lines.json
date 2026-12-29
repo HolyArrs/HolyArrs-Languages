@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "請在 HolyArrs 的主要位址上管理你的 API 金鑰；此位址上你的權限可能較少",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "只能隱藏已完成或失敗的工作；這些仍在執行",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}；不會移動或重新命名任何檔案",
-	"server.migrate.its-library-folder-is-not-on-2": "它的媒體庫資料夾 {library} 不在此伺服器上，這裡也沒有可加入它的{folderkind}媒體庫資料夾；請新增一個後重新匯入"
+	"server.migrate.its-library-folder-is-not-on-2": "它的媒體庫資料夾 {library} 不在此伺服器上，這裡也沒有可加入它的{folderkind}媒體庫資料夾；請新增一個後重新匯入",
+	"server.migrate.nothing-is-added-to-it-looks": "不會向 {folder} 新增任何內容：它所在的磁碟或共享目錄似乎沒有掛載。如果該資料夾目前的狀態就是正確的，請新增它，或在「設定 › 媒體庫」中選擇「使用此磁碟機」，然後重新匯入",
+	"server.migrate.it-looks-like-the-drive-or": "{library} 所在的磁碟或共享目錄似乎沒有掛載；掛載後，請在影片詳細頁面新增 4K 版本"
 }

@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "pamahalaan ang mga API key mo sa pangunahing address ng HolyArrs; mas kaunti ang puwede mong gawin dito",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "mga natapos o pumalyang job lang ang maitatago; tumatakbo pa ang mga ito",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; walang file na inililipat o pinapalitan ng pangalan",
-	"server.migrate.its-library-folder-is-not-on-2": "wala sa server na ito ang Library folder na {library}, at walang Library folder para sa {folderkind} dito na mapagdadagdagan nito; magdagdag ng isa at mag-import muli"
+	"server.migrate.its-library-folder-is-not-on-2": "wala sa server na ito ang Library folder na {library}, at walang Library folder para sa {folderkind} dito na mapagdadagdagan nito; magdagdag ng isa at mag-import muli",
+	"server.migrate.nothing-is-added-to-it-looks": "walang idinadagdag sa {folder}: mukhang hindi naka-mount ang drive o share nito. Kung tama na ang folder sa lagay nito ngayon, idagdag ito o piliin ang Gamitin ang drive na ito sa Mga Setting › Mga Library, pagkatapos ay mag-import ulit",
+	"server.migrate.it-looks-like-the-drive-or": "mukhang hindi naka-mount ang drive o share ng {library}; kapag na-mount na, idagdag ang 4K na kopya sa page ng pamagat"
 }

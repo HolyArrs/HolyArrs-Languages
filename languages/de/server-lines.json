@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "verwalte deine API-Schlüssel unter der Hauptadresse von HolyArrs; auf dieser darfst du weniger",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "nur beendete oder fehlgeschlagene Aufgaben lassen sich ausblenden; diese laufen noch",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; keine Datei wird verschoben oder umbenannt",
-	"server.migrate.its-library-folder-is-not-on-2": "der Bibliotheksordner {library} ist nicht auf diesem Server, und hier gibt es keinen Bibliotheksordner für {folderkind}, dem er hinzugefügt werden kann; lege einen an und importiere erneut"
+	"server.migrate.its-library-folder-is-not-on-2": "der Bibliotheksordner {library} ist nicht auf diesem Server, und hier gibt es keinen Bibliotheksordner für {folderkind}, dem er hinzugefügt werden kann; lege einen an und importiere erneut",
+	"server.migrate.nothing-is-added-to-it-looks": "zu {folder} wird nichts hinzugefügt: Anscheinend ist das Laufwerk oder die Freigabe nicht eingebunden. Wenn der Ordner so richtig ist, füge ihn hinzu oder wähle „Dieses Laufwerk nutzen“ unter Einstellungen › Bibliotheken und importiere dann erneut",
+	"server.migrate.it-looks-like-the-drive-or": "anscheinend ist das Laufwerk oder die Freigabe von {library} nicht eingebunden; sobald es eingebunden ist, füge die 4K-Kopie auf der Titelseite hinzu"
 }

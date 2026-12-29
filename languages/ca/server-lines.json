@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "gestiona les claus d'API a l'adreça principal de HolyArrs; en aquesta pots fer menys coses",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "només es poden amagar les tasques acabades o fallides; aquestes encara s'executen",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; no es mou ni es reanomena cap fitxer",
-	"server.migrate.its-library-folder-is-not-on-2": "la seva carpeta de Biblioteca {library} no és en aquest servidor, i aquí no hi ha cap carpeta de Biblioteca de {folderkind} on afegir-lo; afegeix-ne una i torna a importar"
+	"server.migrate.its-library-folder-is-not-on-2": "la seva carpeta de Biblioteca {library} no és en aquest servidor, i aquí no hi ha cap carpeta de Biblioteca de {folderkind} on afegir-lo; afegeix-ne una i torna a importar",
+	"server.migrate.nothing-is-added-to-it-looks": "no s'afegeix res a {folder}: sembla que la seva unitat o recurs compartit no està muntat. Si la carpeta és correcta tal com és, afegiu-la o seleccioneu Fes servir aquesta unitat a Configuració › Biblioteques, i torneu a importar",
+	"server.migrate.it-looks-like-the-drive-or": "sembla que la unitat o el recurs compartit de {library} no està muntat; quan ho estigui, afegiu la còpia 4K a la pàgina del títol"
 }

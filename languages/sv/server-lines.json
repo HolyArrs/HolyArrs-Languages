@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "hantera dina API-nycklar på HolyArrs huvudadress; på den här får du göra mindre",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "bara klara eller misslyckade jobb kan döljas; de här körs fortfarande",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ingen fil flyttas eller byter namn",
-	"server.migrate.its-library-folder-is-not-on-2": "dess biblioteksmapp {library} finns inte på den här servern, och här finns ingen biblioteksmapp för {folderkind} att lägga den i; lägg till en och importera igen"
+	"server.migrate.its-library-folder-is-not-on-2": "dess biblioteksmapp {library} finns inte på den här servern, och här finns ingen biblioteksmapp för {folderkind} att lägga den i; lägg till en och importera igen",
+	"server.migrate.nothing-is-added-to-it-looks": "inget läggs till i {folder}: det verkar som att dess disk eller delning inte är monterad. Om mappen är rätt som den är, lägg till den eller välj ”Använd den här enheten” i Inställningar › Bibliotek och importera sedan igen",
+	"server.migrate.it-looks-like-the-drive-or": "det verkar som att disken eller delningen för {library} inte är monterad; när den är det kan du lägga till 4K-kopian på titelsidan"
 }

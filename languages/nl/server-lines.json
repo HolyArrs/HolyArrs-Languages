@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "beheer je API-sleutels op het hoofdadres van HolyArrs; op dit adres mag je misschien minder",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "alleen voltooide of mislukte taken kunnen worden verborgen; deze lopen nog",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; er wordt geen bestand verplaatst of hernoemd",
-	"server.migrate.its-library-folder-is-not-on-2": "de bibliotheekmap {library} staat niet op deze server, en er is hier geen bibliotheekmap voor {folderkind} om het aan toe te voegen; voeg er een toe en importeer opnieuw"
+	"server.migrate.its-library-folder-is-not-on-2": "de bibliotheekmap {library} staat niet op deze server, en er is hier geen bibliotheekmap voor {folderkind} om het aan toe te voegen; voeg er een toe en importeer opnieuw",
+	"server.migrate.nothing-is-added-to-it-looks": "er wordt niets toegevoegd aan {folder}: het lijkt erop dat de schijf of share niet gemount is. Als de map goed is zoals hij is, voeg hem toe of kies Deze schijf gebruiken in Instellingen › Bibliotheken en importeer daarna opnieuw",
+	"server.migrate.it-looks-like-the-drive-or": "het lijkt erop dat de schijf of share van {library} niet gemount is; voeg zodra dat wel zo is de 4K-kopie toe op de titelpagina"
 }

@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "sjáðu um API-lyklana þína á aðalvistfangi HolyArrs; á þessu máttu gera minna",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "aðeins er hægt að fela verk sem er lokið eða mistókust; þessi eru enn í gangi",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; engin skrá er færð eða endurnefnd",
-	"server.migrate.its-library-folder-is-not-on-2": "safnmappan {library} er ekki á þessum þjóni og hér er engin safnmappa fyrir {folderkind} til að bæta því í; bættu einni við og flyttu inn aftur"
+	"server.migrate.its-library-folder-is-not-on-2": "safnmappan {library} er ekki á þessum þjóni og hér er engin safnmappa fyrir {folderkind} til að bæta því í; bættu einni við og flyttu inn aftur",
+	"server.migrate.nothing-is-added-to-it-looks": "engu er bætt við {folder}: svo virðist sem diskur eða sameign hennar sé ekki tengd. Ef mappan er rétt eins og hún er skaltu bæta henni við eða velja „Nota þetta drif“ í Stillingar › Söfn og flytja svo inn aftur",
+	"server.migrate.it-looks-like-the-drive-or": "svo virðist sem diskur eða sameign {library} sé ekki tengd; þegar hún er tengd skaltu bæta 4K-eintakinu við á síðu titilsins"
 }

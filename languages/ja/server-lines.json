@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "API キーは HolyArrs のメインアドレスで管理してください。このアドレスではできることが制限される場合があります",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "非表示にできるのは完了または失敗したジョブだけです。これらはまだ実行中です",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}。ファイルの移動や名前の変更は行いません",
-	"server.migrate.its-library-folder-is-not-on-2": "そのライブラリフォルダー {library} はこのサーバーになく、追加先となる{folderkind}のライブラリフォルダーもありません。追加してからもう一度インポートしてください"
+	"server.migrate.its-library-folder-is-not-on-2": "そのライブラリフォルダー {library} はこのサーバーになく、追加先となる{folderkind}のライブラリフォルダーもありません。追加してからもう一度インポートしてください",
+	"server.migrate.nothing-is-added-to-it-looks": "{folder} には何も追加されません。ドライブまたは共有がマウントされていないようです。フォルダーがこのままで正しい場合は、フォルダーを追加するか、設定 › ライブラリで「このドライブを使う」を選択してから、もう一度インポートしてください",
+	"server.migrate.it-looks-like-the-drive-or": "{library} のドライブまたは共有がマウントされていないようです。マウントされたら、タイトルのページで 4K コピーを追加してください"
 }

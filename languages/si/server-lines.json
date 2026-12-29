@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "ඔබේ API යතුරු ප්‍රධාන HolyArrs ලිපිනයෙන් කළමනාකරණය කරන්න; මෙම ලිපිනයෙන් ඔබට කළ හැක්කේ අඩු දේවල්ය",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "සැඟවිය හැක්කේ අවසන් වූ හෝ අසාර්ථක වූ කාර්යයන් පමණි; මේවා තවම ක්‍රියාත්මකයි",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; කිසිදු ගොනුවක් ගෙන යාමක් හෝ නම් වෙනස් කිරීමක් නොකෙරේ",
-	"server.migrate.its-library-folder-is-not-on-2": "එහි පුස්තකාල ෆෝල්ඩරය {library} මෙම සේවාදායකයේ නැත, සහ එය එක් කිරීමට මෙහි {folderkind} පුස්තකාල ෆෝල්ඩරයක් නැත; එකක් එක් කර නැවත ආයාත කරන්න"
+	"server.migrate.its-library-folder-is-not-on-2": "එහි පුස්තකාල ෆෝල්ඩරය {library} මෙම සේවාදායකයේ නැත, සහ එය එක් කිරීමට මෙහි {folderkind} පුස්තකාල ෆෝල්ඩරයක් නැත; එකක් එක් කර නැවත ආයාත කරන්න",
+	"server.migrate.nothing-is-added-to-it-looks": "{folder} වෙත කිසිවක් එක් නොකෙරේ: එහි ධාවකය හෝ share එක සවි කර නැති බව පෙනේ. ෆෝල්ඩරය දැන් ඇති ආකාරයටම නිවැරදි නම්, එය එක් කරන්න හෝ සැකසුම් › පුස්තකාල තුළ මෙම ධාවකය භාවිත කරන්න තෝරා, පසුව නැවත ආයාත කරන්න",
+	"server.migrate.it-looks-like-the-drive-or": "{library} හි ධාවකය හෝ share එක සවි කර නැති බව පෙනේ; එය සවි කළ පසු, මාතෘකා පිටුවෙන් 4K පිටපත එක් කරන්න"
 }

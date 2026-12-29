@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "ku sarrafa mabuɗanku na API a babban adireshin HolyArrs; a wannan abin da za ku iya yi ya ragu",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "ayyukan da suka ƙare ko suka kasa kawai ake iya ɓoyewa; waɗannan har yanzu suna gudana",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ba a matsar ko sake sunan wani fayil",
-	"server.migrate.its-library-folder-is-not-on-2": "babban fayil ɗinsa na Laburare {library} ba ya kan wannan sabar, kuma babu babban fayil na Laburare na {folderkind} a nan da za a ƙara shi a ciki; ku ƙara ɗaya ku sake shigo da shi"
+	"server.migrate.its-library-folder-is-not-on-2": "babban fayil ɗinsa na Laburare {library} ba ya kan wannan sabar, kuma babu babban fayil na Laburare na {folderkind} a nan da za a ƙara shi a ciki; ku ƙara ɗaya ku sake shigo da shi",
+	"server.migrate.nothing-is-added-to-it-looks": "ba a ƙara komai a {folder}: da alama ba a haɗa faifansa ko babban fayil ɗin da aka raba ba. Idan babban fayil ɗin daidai yake yadda yake, ƙara shi ko zaɓi Yi amfani da wannan faifai a Saituna › Laburarori, sannan ka sake shigowa da shi",
+	"server.migrate.it-looks-like-the-drive-or": "da alama ba a haɗa faifan ko babban fayil ɗin da aka raba na {library} ba; idan an haɗa shi, ƙara kwafin 4K a shafin taken"
 }

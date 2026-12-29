@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "styr API-nøklane dine på hovudadressa til HolyArrs; du kan få gjere mindre på denne",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "berre ferdige eller mislykka jobbar kan gøymast; desse køyrer framleis",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; inga fil blir flytta eller får nytt namn",
-	"server.migrate.its-library-folder-is-not-on-2": "bibliotekmappa {library} finst ikkje på denne tenaren, og det er inga bibliotekmappe for {folderkind} her å leggje henne til i; legg til ei og importer på nytt"
+	"server.migrate.its-library-folder-is-not-on-2": "bibliotekmappa {library} finst ikkje på denne tenaren, og det er inga bibliotekmappe for {folderkind} her å leggje henne til i; legg til ei og importer på nytt",
+	"server.migrate.nothing-is-added-to-it-looks": "ingenting blir lagt til i {folder}: det ser ut til at disken eller den delte mappa ikkje er montert. Om mappa er rett slik ho er, legg henne til eller vel Bruk denne disken i Innstillingar › Bibliotek, og importer på nytt",
+	"server.migrate.it-looks-like-the-drive-or": "det ser ut til at disken eller den delte mappa til {library} ikkje er montert. Når ho er det, legg til 4K-kopien på tittelsida"
 }

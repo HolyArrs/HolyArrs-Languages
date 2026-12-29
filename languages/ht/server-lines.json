@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "jere kle API ou yo sou adrès prensipal HolyArrs la; sou adrès sa a ou ka fè mwens bagay",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "se sèlman travay ki fini oswa ki echwe ou ka kache; sa yo ap mache toujou",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; pa gen fichye ki deplase ni ki chanje non",
-	"server.migrate.its-library-folder-is-not-on-2": "dosye Bibliyotèk li {library} pa sou sèvè sa a, epi pa gen dosye Bibliyotèk {folderkind} isit la pou ajoute li ladan; ajoute youn epi enpòte ankò"
+	"server.migrate.its-library-folder-is-not-on-2": "dosye Bibliyotèk li {library} pa sou sèvè sa a, epi pa gen dosye Bibliyotèk {folderkind} isit la pou ajoute li ladan; ajoute youn epi enpòte ankò",
+	"server.migrate.nothing-is-added-to-it-looks": "pa gen anyen ki ajoute nan {folder}: sanble disk li a oswa dosye pataje li a pa monte. Si dosye a bon jan li ye a, ajoute l oswa chwazi «Itilize disk sa a» nan Paramèt › Bibliyotèk, epi enpòte ankò",
+	"server.migrate.it-looks-like-the-drive-or": "sanble disk oswa dosye pataje {library} a pa monte; lè li monte, ajoute kopi 4K a sou paj tit la"
 }

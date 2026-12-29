@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "bainistigh d’eochracha API ag príomhsheoladh HolyArrs; tá níos lú ceada agat ar an gceann seo",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "ní féidir ach tascanna críochnaithe nó teipthe a fholú; tá siad seo ag rith fós",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ní bhogtar ná ní athainmnítear aon chomhad",
-	"server.migrate.its-library-folder-is-not-on-2": "níl a fhillteán leabharlainne {library} ar an bhfreastalaí seo, agus níl aon fhillteán leabharlainne {folderkind} anseo chun é a chur leis; cuir ceann leis agus iompórtáil arís"
+	"server.migrate.its-library-folder-is-not-on-2": "níl a fhillteán leabharlainne {library} ar an bhfreastalaí seo, agus níl aon fhillteán leabharlainne {folderkind} anseo chun é a chur leis; cuir ceann leis agus iompórtáil arís",
+	"server.migrate.nothing-is-added-to-it-looks": "ní chuirtear aon rud le {folder}: is cosúil nach bhfuil a thiomántán ná a fhillteán comhroinnte feistithe. Má tá an fillteán ceart mar atá sé, cuir leis é nó roghnaigh Úsáid an tiomántán seo in Socruithe › Leabharlanna, ansin iompórtáil arís",
+	"server.migrate.it-looks-like-the-drive-or": "is cosúil nach bhfuil tiomántán ná fillteán comhroinnte {library} feistithe; nuair a bheidh, cuir an chóip 4K leis ar leathanach an teidil"
 }

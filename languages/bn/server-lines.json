@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "আপনার API কী HolyArrs-এর মূল ঠিকানায় পরিচালনা করুন; এই ঠিকানায় আপনার অনুমতি কম",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "শুধু শেষ হওয়া বা ব্যর্থ কাজ লুকানো যায়; এগুলো এখনও চলছে",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; কোনো ফাইল সরানো বা নাম বদলানো হয় না",
-	"server.migrate.its-library-folder-is-not-on-2": "এর লাইব্রেরি ফোল্ডার {library} এই সার্ভারে নেই, আর এটিকে যোগ করার মতো কোনো {folderkind} লাইব্রেরি ফোল্ডারও এখানে নেই; একটি যোগ করে আবার ইমপোর্ট করুন"
+	"server.migrate.its-library-folder-is-not-on-2": "এর লাইব্রেরি ফোল্ডার {library} এই সার্ভারে নেই, আর এটিকে যোগ করার মতো কোনো {folderkind} লাইব্রেরি ফোল্ডারও এখানে নেই; একটি যোগ করে আবার ইমপোর্ট করুন",
+	"server.migrate.nothing-is-added-to-it-looks": "{folder}-এ কিছু যোগ করা হয় না: মনে হচ্ছে এর ড্রাইভ বা শেয়ার মাউন্ট করা নেই। ফোল্ডারটি যেমন আছে তেমনই ঠিক হলে, সেটি যোগ করুন অথবা সেটিংস › লাইব্রেরি-তে এই ড্রাইভ ব্যবহার করুন বেছে নিন, তারপর আবার ইমপোর্ট করুন",
+	"server.migrate.it-looks-like-the-drive-or": "মনে হচ্ছে {library}-এর ড্রাইভ বা শেয়ার মাউন্ট করা নেই; মাউন্ট হলে শিরোনামের পাতায় 4K কপিটি যোগ করুন"
 }

@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "halda oma API võtmeid HolyArrsi põhiaadressil; sellel aadressil tohid vähem",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "peita saab ainult lõppenud või ebaõnnestunud töid; need töötavad veel",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ühtegi faili ei teisaldata ega nimetata ümber",
-	"server.migrate.its-library-folder-is-not-on-2": "teegikausta {library} selles serveris pole ja siin pole teegikausta tüübile {folderkind}, kuhu seda lisada; lisa üks ja impordi uuesti"
+	"server.migrate.its-library-folder-is-not-on-2": "teegikausta {library} selles serveris pole ja siin pole teegikausta tüübile {folderkind}, kuhu seda lisada; lisa üks ja impordi uuesti",
+	"server.migrate.nothing-is-added-to-it-looks": "kausta {folder} ei lisata midagi: tundub, et selle ketas või jagatud kaust on ühendamata. Kui kaust on sellisena õige, lisage see või valige Seaded › Meediakogud all Kasuta seda ketast ja importige seejärel uuesti",
+	"server.migrate.it-looks-like-the-drive-or": "tundub, et meediakogu {library} ketas või jagatud kaust on ühendamata; kui see on ühendatud, lisage 4K koopia pealkirja lehel"
 }

@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "geréier deng API-Schlësselen op der Haaptadress vun HolyArrs; op dëser däerfs du vläicht manner",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "nëmme fäerdeg oder feelgeschloen Downloade kënne verstoppt ginn; dës lafen nach",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; kee Fichier gëtt verréckelt oder ëmbenannt",
-	"server.migrate.its-library-folder-is-not-on-2": "säi Bibliothéiksdossier {library} ass net op dësem Server, an et gëtt hei kee Bibliothéiksdossier fir {folderkind}, fir en derbäizesetzen; setz een derbäi an importéier nach eng Kéier"
+	"server.migrate.its-library-folder-is-not-on-2": "säi Bibliothéiksdossier {library} ass net op dësem Server, an et gëtt hei kee Bibliothéiksdossier fir {folderkind}, fir en derbäizesetzen; setz een derbäi an importéier nach eng Kéier",
+	"server.migrate.nothing-is-added-to-it-looks": "an {folder} gëtt näischt derbäigesat: et gesäit aus, wéi wann d'Festplack oder den Netzwierkdossier net agebonnen ass. Wann den Dossier esou richteg ass, setz en derbäi oder wiel Dës Festplack benotzen ënner Astellungen › Bibliothéiken, an importéier dann nach eng Kéier",
+	"server.migrate.it-looks-like-the-drive-or": "et gesäit aus, wéi wann d'Festplack oder den Netzwierkdossier vu(n) {library} net agebonnen ass; soubal dat de Fall ass, setz d'4K-Kopie op der Titelsäit derbäi"
 }

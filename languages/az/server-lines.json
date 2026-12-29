@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "API açarlarınızı HolyArrs-ın əsas ünvanında idarə edin; bu ünvanda icazəniz daha azdır",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "yalnız bitmiş və ya uğursuz tapşırıqları gizlətmək olar; bunlar hələ işləyir",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; heç bir fayl köçürülmür və adı dəyişdirilmir",
-	"server.migrate.its-library-folder-is-not-on-2": "onun Kitabxana qovluğu {library} bu serverdə yoxdur və onu əlavə etmək üçün burada {folderkind} Kitabxana qovluğu da yoxdur; birini əlavə edib yenidən idxal edin"
+	"server.migrate.its-library-folder-is-not-on-2": "onun Kitabxana qovluğu {library} bu serverdə yoxdur və onu əlavə etmək üçün burada {folderkind} Kitabxana qovluğu da yoxdur; birini əlavə edib yenidən idxal edin",
+	"server.migrate.nothing-is-added-to-it-looks": "{folder} qovluğuna heç nə əlavə edilmir: görünür, onun diski və ya paylaşımı qoşulmayıb. Qovluq olduğu kimi düzgündürsə, onu əlavə edin və ya Ayarlar › Kitabxanalar bölməsində Bu diski istifadə et seçin, sonra yenidən idxal edin",
+	"server.migrate.it-looks-like-the-drive-or": "görünür, {library} üçün disk və ya paylaşım qoşulmayıb; qoşulduqdan sonra 4K nüsxəsini başlıq səhifəsindən əlavə edin"
 }

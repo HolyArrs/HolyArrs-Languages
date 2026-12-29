@@ -3183,5 +3183,7 @@
 	"server.accounts.manage-your-api-keys-on-the": "upravljaj svojim API ključevima na glavnoj HolyArrs adresi; na ovoj smiješ manje",
 	"server.downloads.only-finished-or-failed-jobs-can-2": "sakriti se mogu samo završeni ili neuspjeli zadaci; ovi još rade",
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; nijedna datoteka se ne premješta niti preimenuje",
-	"server.migrate.its-library-folder-is-not-on-2": "njegov folder biblioteke {library} nije na ovom serveru, a ovdje nema foldera biblioteke vrste {folderkind} kojem bi se dodao; dodaj jedan i uvezi ponovo"
+	"server.migrate.its-library-folder-is-not-on-2": "njegov folder biblioteke {library} nije na ovom serveru, a ovdje nema foldera biblioteke vrste {folderkind} kojem bi se dodao; dodaj jedan i uvezi ponovo",
+	"server.migrate.nothing-is-added-to-it-looks": "ništa se ne dodaje u {folder}: izgleda da njegov disk ili dijeljeni resurs nije montiran. Ako je folder ispravan takav kakav je, dodajte ga ili odaberite Koristi ovaj disk u Postavke › Biblioteke, a zatim ponovo uvezite",
+	"server.migrate.it-looks-like-the-drive-or": "izgleda da disk ili dijeljeni resurs za {library} nije montiran; kada bude, dodajte 4K kopiju na stranici naslova"
 }
