@@ -5,8 +5,8 @@
   "english": "Afrikaans",
   "country": "South Africa",
   "region": "Africa",
-  "version": "1.4.21",
-  "size": 206966,
+  "version": "1.4.22",
+  "size": 207786,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#fff\"/><rect x=\"0\" y=\"0\" width=\"30\" height=\"10.01\" fill=\"#e03c31\"/><rect x=\"0\" y=\"10\" width=\"30\" height=\"10.01\" fill=\"#001489\"/><polygon points=\"0,0 15,10 0,20\" fill=\"#fff\"/><polygon points=\"0,0 3,0 30,7 30,13 3,20 0,20 12,10\" fill=\"#fff\"/><polygon points=\"0,2 13,10 0,18\" fill=\"#007749\"/><polygon points=\"0,3.5 11,10 0,16.5\" fill=\"#ffb81c\"/><polygon points=\"0,5 9,10 0,15\" fill=\"#000\"/><rect x=\"13\" y=\"7.5\" width=\"17\" height=\"5\" fill=\"#007749\"/>"
  },
  {
@@ -15,8 +15,8 @@
   "english": "Albanian",
   "country": "Albania",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 210232,
+  "version": "1.4.22",
+  "size": 210772,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#e41e20\"/><polygon points=\"15,4 19,6 23,4 21,9 18,10 17,14 15,16 13,14 12,10 9,9 7,4 11,6\" fill=\"#000\"/>"
  },
  {
@@ -25,8 +25,8 @@
   "english": "Amharic",
   "country": "Ethiopia",
   "region": "Africa",
-  "version": "1.4.21",
-  "size": 208788,
+  "version": "1.4.22",
+  "size": 209477,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#078930\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#fcdd09\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#da121a\"/><circle cx=\"15\" cy=\"10\" r=\"4.5\" fill=\"#0f47af\"/><polygon points=\"15.0,7.1 15.8,9.3 18.0,9.3 16.2,10.7 16.9,12.9 15.0,11.6 13.1,12.9 13.8,10.7 12.0,9.3 14.2,9.3\" fill=\"#fcdd09\"/>"
  },
  {
@@ -35,8 +35,8 @@
   "english": "Arabic",
   "country": "Saudi Arabia",
   "region": "Middle East",
-  "version": "1.4.21",
-  "size": 202530,
+  "version": "1.4.22",
+  "size": 203007,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#006c35\"/><rect x=\"7\" y=\"6\" width=\"16\" height=\"2\" fill=\"#fff\"/><rect x=\"8\" y=\"12\" width=\"14\" height=\"1.2\" fill=\"#fff\"/>"
  },
  {
@@ -45,8 +45,8 @@
   "english": "Armenian",
   "country": "Armenia",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 207816,
+  "version": "1.4.22",
+  "size": 208317,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#d90012\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#0033a0\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#f2a800\"/>"
  },
  {
@@ -55,8 +55,8 @@
   "english": "Assamese",
   "country": "India",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 200248,
+  "version": "1.4.22",
+  "size": 200681,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#f93\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#138808\"/><circle cx=\"15\" cy=\"10\" r=\"2.4\" fill=\"#008\"/><circle cx=\"15\" cy=\"10\" r=\"1.9\" fill=\"#fff\"/><circle cx=\"15\" cy=\"10\" r=\"0.5\" fill=\"#008\"/>"
  },
  {
@@ -65,8 +65,8 @@
   "english": "Azerbaijani",
   "country": "Azerbaijan",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 204322,
+  "version": "1.4.22",
+  "size": 204907,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#00b5e2\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#ef3340\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#509e2f\"/><circle cx=\"14\" cy=\"10\" r=\"3\" fill=\"#fff\"/><circle cx=\"14.9\" cy=\"10\" r=\"2.4000000000000004\" fill=\"#ef3340\"/><polygon points=\"17.5,8.7 17.8,9.6 18.7,9.6 18.0,10.2 18.3,11.1 17.5,10.5 16.7,11.1 17.0,10.2 16.3,9.6 17.2,9.6\" fill=\"#fff\"/>"
  },
  {
@@ -75,8 +75,8 @@
   "english": "Bangla",
   "country": "Bangladesh",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 198815,
+  "version": "1.4.22",
+  "size": 199821,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20.01\" fill=\"#006a4e\"/><circle cx=\"13.5\" cy=\"10\" r=\"6\" fill=\"#f42a41\"/>"
  },
  {
@@ -85,8 +85,8 @@
   "english": "Basque",
   "country": "Spain",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 206188,
+  "version": "1.4.22",
+  "size": 206878,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#d52b1e\"/><path d=\"M0 0L30 20M30 0L0 20\" stroke=\"#009b48\" stroke-width=\"3\"/><rect x=\"13.5\" y=\"0\" width=\"3\" height=\"20\" fill=\"#fff\"/><rect x=\"0\" y=\"8.5\" width=\"30\" height=\"3\" fill=\"#fff\"/>"
  },
  {
@@ -95,8 +95,8 @@
   "english": "Belarusian",
   "country": "Belarus",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 212941,
+  "version": "1.4.22",
+  "size": 213470,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#ce1720\"/><rect x=\"0\" y=\"13.33\" width=\"30\" height=\"6.67\" fill=\"#007c30\"/><rect x=\"0\" y=\"0\" width=\"3.6\" height=\"20\" fill=\"#fff\"/><polygon points=\"1.8,0.3 3.2,2.5 1.8,4.7 0.4,2.5\" fill=\"#ce1720\"/><rect x=\"1.4\" y=\"2.1\" width=\"0.8\" height=\"0.8\" fill=\"#fff\"/><polygon points=\"1.8,5.3 3.2,7.5 1.8,9.7 0.4,7.5\" fill=\"#ce1720\"/><rect x=\"1.4\" y=\"7.1\" width=\"0.8\" height=\"0.8\" fill=\"#fff\"/><polygon points=\"1.8,10.3 3.2,12.5 1.8,14.7 0.4,12.5\" fill=\"#ce1720\"/><rect x=\"1.4\" y=\"12.1\" width=\"0.8\" height=\"0.8\" fill=\"#fff\"/><polygon points=\"1.8,15.3 3.2,17.5 1.8,19.7 0.4,17.5\" fill=\"#ce1720\"/><rect x=\"1.4\" y=\"17.1\" width=\"0.8\" height=\"0.8\" fill=\"#fff\"/>"
  },
  {
@@ -105,8 +105,8 @@
   "english": "Bosnian",
   "country": "Bosnia & Herzegovina",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 211109,
+  "version": "1.4.22",
+  "size": 211690,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#002395\"/><polygon points=\"9,0 22,0 22,20\" fill=\"#fecb00\"/><polygon points=\"6.9,1.5 7.1,2.2 7.9,2.2 7.3,2.6 7.5,3.3 6.9,2.9 6.3,3.3 6.5,2.6 5.9,2.2 6.7,2.2\" fill=\"#fff\"/><polygon points=\"9.0,4.5 9.2,5.2 10.0,5.2 9.4,5.6 9.6,6.3 9.0,5.9 8.4,6.3 8.6,5.6 8.0,5.2 8.8,5.2\" fill=\"#fff\"/><polygon points=\"11.1,7.5 11.3,8.2 12.1,8.2 11.5,8.6 11.7,9.3 11.1,8.9 10.5,9.3 10.7,8.6 10.1,8.2 10.9,8.2\" fill=\"#fff\"/><polygon points=\"13.2,10.5 13.4,11.2 14.2,11.2 13.6,11.6 13.8,12.3 13.2,11.9 12.6,12.3 12.8,11.6 12.2,11.2 13.0,11.2\" fill=\"#fff\"/><polygon points=\"15.3,13.5 15.5,14.2 16.3,14.2 15.7,14.6 15.9,15.3 15.3,14.9 14.7,15.3 14.9,14.6 14.3,14.2 15.1,14.2\" fill=\"#fff\"/><polygon points=\"17.4,16.5 17.6,17.2 18.4,17.2 17.8,17.6 18.0,18.3 17.4,17.9 16.8,18.3 17.0,17.6 16.4,17.2 17.2,17.2\" fill=\"#fff\"/>"
  },
  {
@@ -115,8 +115,8 @@
   "english": "Brazilian Portuguese",
   "country": "Brazil",
   "region": "Americas",
-  "version": "1.4.21",
-  "size": 207840,
+  "version": "1.4.22",
+  "size": 208405,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#009c3b\"/><polygon points=\"15,2 28,10 15,18 2,10\" fill=\"#ffdf00\"/><circle cx=\"15\" cy=\"10\" r=\"4.2\" fill=\"#002776\"/>"
  },
  {
@@ -125,8 +125,8 @@
   "english": "Bulgarian",
   "country": "Bulgaria",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 210137,
+  "version": "1.4.22",
+  "size": 210823,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#00966e\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#d62612\"/>"
  },
  {
@@ -135,8 +135,8 @@
   "english": "Burmese",
   "country": "Myanmar (Burma)",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 206001,
+  "version": "1.4.22",
+  "size": 206800,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#fecb00\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#34b233\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#ea2839\"/><polygon points=\"15.0,3.8 16.6,8.5 21.7,8.6 17.7,11.7 19.1,16.5 15.0,13.6 10.9,16.5 12.3,11.7 8.3,8.6 13.4,8.5\" fill=\"#fff\"/>"
  },
  {
@@ -145,8 +145,8 @@
   "english": "Canadian French",
   "country": "Canada",
   "region": "Americas",
-  "version": "1.4.21",
-  "size": 212462,
+  "version": "1.4.22",
+  "size": 213337,
   "flag": "<rect x=\"0\" y=\"0\" width=\"7.51\" height=\"20\" fill=\"#d52b1e\"/><rect x=\"7.5\" y=\"0\" width=\"7.51\" height=\"20\" fill=\"#fff\"/><rect x=\"15\" y=\"0\" width=\"7.51\" height=\"20\" fill=\"#fff\"/><rect x=\"22.5\" y=\"0\" width=\"7.51\" height=\"20\" fill=\"#d52b1e\"/><polygon points=\"15,3 16.5,6 18.5,5.5 17.5,9.5 20,8 19.5,10.5 16,12.5 15.4,16 14.6,16 14,12.5 10.5,10.5 10,8 12.5,9.5 11.5,5.5 13.5,6\" fill=\"#d52b1e\"/>"
  },
  {
@@ -155,8 +155,8 @@
   "english": "Catalan",
   "country": "Spain",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 210095,
+  "version": "1.4.22",
+  "size": 210929,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"2.232222222222222\" fill=\"#fcdd09\"/><rect x=\"0\" y=\"2.2222222222222223\" width=\"30\" height=\"2.232222222222222\" fill=\"#da121a\"/><rect x=\"0\" y=\"4.444444444444445\" width=\"30\" height=\"2.232222222222222\" fill=\"#fcdd09\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"2.232222222222222\" fill=\"#da121a\"/><rect x=\"0\" y=\"8.88888888888889\" width=\"30\" height=\"2.232222222222222\" fill=\"#fcdd09\"/><rect x=\"0\" y=\"11.11111111111111\" width=\"30\" height=\"2.232222222222222\" fill=\"#da121a\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"2.232222222222222\" fill=\"#fcdd09\"/><rect x=\"0\" y=\"15.555555555555557\" width=\"30\" height=\"2.232222222222222\" fill=\"#da121a\"/><rect x=\"0\" y=\"17.77777777777778\" width=\"30\" height=\"2.232222222222222\" fill=\"#fcdd09\"/>"
  },
  {
@@ -165,8 +165,8 @@
   "english": "Cebuano",
   "country": "Philippines",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 202978,
+  "version": "1.4.22",
+  "size": 203601,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"10.01\" fill=\"#0038a8\"/><rect x=\"0\" y=\"10\" width=\"30\" height=\"10.01\" fill=\"#ce1126\"/><polygon points=\"0,0 17.3,10 0,20\" fill=\"#fff\"/><circle cx=\"5.5\" cy=\"10\" r=\"2.2\" fill=\"#fcd116\"/><polygon points=\"1.8,1.8 2.0,2.5 2.8,2.5 2.2,2.9 2.4,3.6 1.8,3.2 1.2,3.6 1.4,2.9 0.8,2.5 1.6,2.5\" fill=\"#fcd116\"/><polygon points=\"1.8,16.2 2.0,16.9 2.8,16.9 2.2,17.3 2.4,18.0 1.8,17.6 1.2,18.0 1.4,17.3 0.8,16.9 1.6,16.9\" fill=\"#fcd116\"/><polygon points=\"14.0,9.0 14.2,9.7 15.0,9.7 14.4,10.1 14.6,10.8 14.0,10.4 13.4,10.8 13.6,10.1 13.0,9.7 13.8,9.7\" fill=\"#fcd116\"/>"
  },
  {
@@ -175,8 +175,8 @@
   "english": "Central Kurdish",
   "country": "Iraq",
   "region": "Middle East",
-  "version": "1.4.21",
-  "size": 209676,
+  "version": "1.4.22",
+  "size": 210444,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#ed2024\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#278e43\"/><circle cx=\"15\" cy=\"10\" r=\"4.6\" fill=\"#febd11\"/>"
  },
  {
@@ -185,8 +185,8 @@
   "english": "Chinese (China)",
   "country": "China",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 201195,
+  "version": "1.4.22",
+  "size": 201700,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#de2910\"/><polygon points=\"5.0,2.0 5.7,4.0 7.9,4.1 6.1,5.4 6.8,7.4 5.0,6.2 3.2,7.4 3.9,5.4 2.1,4.1 4.3,4.0\" fill=\"#ffde00\"/><polygon points=\"10.0,1.0 10.2,1.7 11.0,1.7 10.4,2.1 10.6,2.8 10.0,2.4 9.4,2.8 9.6,2.1 9.0,1.7 9.8,1.7\" fill=\"#ffde00\"/><polygon points=\"12.0,3.0 12.2,3.7 13.0,3.7 12.4,4.1 12.6,4.8 12.0,4.4 11.4,4.8 11.6,4.1 11.0,3.7 11.8,3.7\" fill=\"#ffde00\"/><polygon points=\"12.0,6.0 12.2,6.7 13.0,6.7 12.4,7.1 12.6,7.8 12.0,7.4 11.4,7.8 11.6,7.1 11.0,6.7 11.8,6.7\" fill=\"#ffde00\"/><polygon points=\"10.0,8.0 10.2,8.7 11.0,8.7 10.4,9.1 10.6,9.8 10.0,9.4 9.4,9.8 9.6,9.1 9.0,8.7 9.8,8.7\" fill=\"#ffde00\"/>"
  },
  {
@@ -195,8 +195,8 @@
   "english": "Chinese (Taiwan)",
   "country": "Taiwan",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 202430,
+  "version": "1.4.22",
+  "size": 203157,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#fe0000\"/><rect x=\"0\" y=\"0\" width=\"15\" height=\"10\" fill=\"#000095\"/><circle cx=\"7.5\" cy=\"5\" r=\"3.2\" fill=\"#fff\"/><circle cx=\"7.5\" cy=\"5\" r=\"2.2\" fill=\"#000095\"/><circle cx=\"7.5\" cy=\"5\" r=\"1.8\" fill=\"#fff\"/>"
  },
  {
@@ -205,8 +205,8 @@
   "english": "Croatian",
   "country": "Croatia",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 211343,
+  "version": "1.4.22",
+  "size": 212272,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#f00\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#171796\"/><rect x=\"12.5\" y=\"5\" width=\"5\" height=\"6.5\" fill=\"#fff\"/><rect x=\"12.5\" y=\"5\" width=\"1.67\" height=\"1.63\" fill=\"#f00\"/><rect x=\"15.8\" y=\"5\" width=\"1.67\" height=\"1.63\" fill=\"#f00\"/><rect x=\"14.17\" y=\"6.63\" width=\"1.67\" height=\"1.63\" fill=\"#f00\"/><rect x=\"12.5\" y=\"8.26\" width=\"1.67\" height=\"1.63\" fill=\"#f00\"/><rect x=\"15.8\" y=\"8.26\" width=\"1.67\" height=\"1.63\" fill=\"#f00\"/><rect x=\"14.17\" y=\"9.89\" width=\"1.63\" height=\"1.61\" fill=\"#f00\"/>"
  },
  {
@@ -215,8 +215,8 @@
   "english": "Czech",
   "country": "Czechia",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 212363,
+  "version": "1.4.22",
+  "size": 213048,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"10.01\" fill=\"#fff\"/><rect x=\"0\" y=\"10\" width=\"30\" height=\"10.01\" fill=\"#d7141a\"/><polygon points=\"0,0 15,10 0,20\" fill=\"#11457e\"/>"
  },
  {
@@ -225,8 +225,8 @@
   "english": "Danish",
   "country": "Denmark",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 207401,
+  "version": "1.4.22",
+  "size": 208111,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#c8102e\"/><rect x=\"8\" y=\"0\" width=\"6\" height=\"20\" fill=\"#fff\"/><rect x=\"0\" y=\"7\" width=\"30\" height=\"6\" fill=\"#fff\"/>"
  },
  {
@@ -235,8 +235,8 @@
   "english": "Dutch",
   "country": "Netherlands",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 209016,
+  "version": "1.4.22",
+  "size": 209663,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#ae1c28\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#21468b\"/>"
  },
  {
@@ -245,8 +245,8 @@
   "english": "Esperanto",
   "country": "world",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 205345,
+  "version": "1.4.22",
+  "size": 205895,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#009900\"/><rect x=\"0\" y=\"0\" width=\"10\" height=\"10\" fill=\"#fff\"/><polygon points=\"5.0,1.5 5.9,4.1 8.6,4.1 6.4,5.8 7.2,8.4 5.0,6.8 2.8,8.4 3.6,5.8 1.4,4.1 4.1,4.1\" fill=\"#009900\"/>"
  },
  {
@@ -255,8 +255,8 @@
   "english": "Estonian",
   "country": "Estonia",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 209601,
+  "version": "1.4.22",
+  "size": 210229,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#0072ce\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#000\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/>"
  },
  {
@@ -265,8 +265,8 @@
   "english": "European Portuguese",
   "country": "Portugal",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 209166,
+  "version": "1.4.22",
+  "size": 209602,
   "flag": "<rect x=\"0\" y=\"0\" width=\"12\" height=\"20\" fill=\"#006600\"/><rect x=\"12\" y=\"0\" width=\"18\" height=\"20\" fill=\"#f00\"/><circle cx=\"12\" cy=\"10\" r=\"4\" fill=\"#ff0\"/><circle cx=\"12\" cy=\"10\" r=\"2.6\" fill=\"#f00\"/><rect x=\"10.8\" y=\"8\" width=\"2.4\" height=\"3.6\" fill=\"#fff\"/>"
  },
  {
@@ -275,8 +275,8 @@
   "english": "Filipino",
   "country": "Philippines",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 205629,
+  "version": "1.4.22",
+  "size": 206199,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"10.01\" fill=\"#0038a8\"/><rect x=\"0\" y=\"10\" width=\"30\" height=\"10.01\" fill=\"#ce1126\"/><polygon points=\"0,0 17.3,10 0,20\" fill=\"#fff\"/><circle cx=\"5.5\" cy=\"10\" r=\"2.2\" fill=\"#fcd116\"/><polygon points=\"1.8,1.8 2.0,2.5 2.8,2.5 2.2,2.9 2.4,3.6 1.8,3.2 1.2,3.6 1.4,2.9 0.8,2.5 1.6,2.5\" fill=\"#fcd116\"/><polygon points=\"1.8,16.2 2.0,16.9 2.8,16.9 2.2,17.3 2.4,18.0 1.8,17.6 1.2,18.0 1.4,17.3 0.8,16.9 1.6,16.9\" fill=\"#fcd116\"/><polygon points=\"14.0,9.0 14.2,9.7 15.0,9.7 14.4,10.1 14.6,10.8 14.0,10.4 13.4,10.8 13.6,10.1 13.0,9.7 13.8,9.7\" fill=\"#fcd116\"/>"
  },
  {
@@ -285,8 +285,8 @@
   "english": "Finnish",
   "country": "Finland",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 210873,
+  "version": "1.4.22",
+  "size": 211653,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#fff\"/><rect x=\"8\" y=\"0\" width=\"6\" height=\"20\" fill=\"#002f6c\"/><rect x=\"0\" y=\"7\" width=\"30\" height=\"6\" fill=\"#002f6c\"/>"
  },
  {
@@ -295,8 +295,8 @@
   "english": "French",
   "country": "France",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 212339,
+  "version": "1.4.22",
+  "size": 212988,
   "flag": "<rect x=\"0\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#002395\"/><rect x=\"10\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#fff\"/><rect x=\"20\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#ed2939\"/>"
  },
  {
@@ -305,8 +305,8 @@
   "english": "Galician",
   "country": "Spain",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 208153,
+  "version": "1.4.22",
+  "size": 208904,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#fff\"/><polygon points=\"0,0 4,0 30,17 30,20 26,20 0,3\" fill=\"#0099cc\"/>"
  },
  {
@@ -315,8 +315,8 @@
   "english": "Georgian",
   "country": "Georgia",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 205001,
+  "version": "1.4.22",
+  "size": 205453,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#fff\"/><rect x=\"13\" y=\"0\" width=\"4\" height=\"20\" fill=\"#f00\"/><rect x=\"0\" y=\"8\" width=\"30\" height=\"4\" fill=\"#f00\"/><rect x=\"4.7\" y=\"3.5\" width=\"3.6\" height=\"1\" fill=\"#f00\"/><rect x=\"6\" y=\"2.2\" width=\"1\" height=\"3.6\" fill=\"#f00\"/><rect x=\"21.7\" y=\"3.5\" width=\"3.6\" height=\"1\" fill=\"#f00\"/><rect x=\"23\" y=\"2.2\" width=\"1\" height=\"3.6\" fill=\"#f00\"/><rect x=\"4.7\" y=\"15.5\" width=\"3.6\" height=\"1\" fill=\"#f00\"/><rect x=\"6\" y=\"14.2\" width=\"1\" height=\"3.6\" fill=\"#f00\"/><rect x=\"21.7\" y=\"15.5\" width=\"3.6\" height=\"1\" fill=\"#f00\"/><rect x=\"23\" y=\"14.2\" width=\"1\" height=\"3.6\" fill=\"#f00\"/>"
  },
  {
@@ -325,8 +325,8 @@
   "english": "German",
   "country": "Germany",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 211741,
+  "version": "1.4.22",
+  "size": 212374,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#000\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#d00\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#ffce00\"/>"
  },
  {
@@ -335,8 +335,8 @@
   "english": "Greek",
   "country": "Greece",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 214213,
+  "version": "1.4.22",
+  "size": 214729,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"2.232222222222222\" fill=\"#0d5eaf\"/><rect x=\"0\" y=\"2.2222222222222223\" width=\"30\" height=\"2.232222222222222\" fill=\"#fff\"/><rect x=\"0\" y=\"4.444444444444445\" width=\"30\" height=\"2.232222222222222\" fill=\"#0d5eaf\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"2.232222222222222\" fill=\"#fff\"/><rect x=\"0\" y=\"8.88888888888889\" width=\"30\" height=\"2.232222222222222\" fill=\"#0d5eaf\"/><rect x=\"0\" y=\"11.11111111111111\" width=\"30\" height=\"2.232222222222222\" fill=\"#fff\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"2.232222222222222\" fill=\"#0d5eaf\"/><rect x=\"0\" y=\"15.555555555555557\" width=\"30\" height=\"2.232222222222222\" fill=\"#fff\"/><rect x=\"0\" y=\"17.77777777777778\" width=\"30\" height=\"2.232222222222222\" fill=\"#0d5eaf\"/><rect x=\"0\" y=\"0\" width=\"11.1\" height=\"11.1\" fill=\"#0d5eaf\"/><rect x=\"4.44\" y=\"0\" width=\"2.22\" height=\"11.1\" fill=\"#fff\"/><rect x=\"0\" y=\"4.44\" width=\"11.1\" height=\"2.22\" fill=\"#fff\"/>"
  },
  {
@@ -345,8 +345,8 @@
   "english": "Gujarati",
   "country": "India",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 200361,
+  "version": "1.4.22",
+  "size": 201299,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#f93\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#138808\"/><circle cx=\"15\" cy=\"10\" r=\"2.4\" fill=\"#008\"/><circle cx=\"15\" cy=\"10\" r=\"1.9\" fill=\"#fff\"/><circle cx=\"15\" cy=\"10\" r=\"0.5\" fill=\"#008\"/>"
  },
  {
@@ -355,8 +355,8 @@
   "english": "Haitian Creole",
   "country": "Haiti",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 197561,
+  "version": "1.4.22",
+  "size": 198205,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"10.01\" fill=\"#00209f\"/><rect x=\"0\" y=\"10\" width=\"30\" height=\"10.01\" fill=\"#d21034\"/><rect x=\"11\" y=\"7\" width=\"8\" height=\"6\" fill=\"#fff\"/>"
  },
  {
@@ -365,8 +365,8 @@
   "english": "Hausa",
   "country": "Nigeria",
   "region": "Africa",
-  "version": "1.4.21",
-  "size": 204496,
+  "version": "1.4.22",
+  "size": 205092,
   "flag": "<rect x=\"0\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#008751\"/><rect x=\"10\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#fff\"/><rect x=\"20\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#008751\"/>"
  },
  {
@@ -375,8 +375,8 @@
   "english": "Hebrew",
   "country": "Israel",
   "region": "Middle East",
-  "version": "1.4.21",
-  "size": 200815,
+  "version": "1.4.22",
+  "size": 201493,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#fff\"/><rect x=\"0\" y=\"2\" width=\"30\" height=\"3\" fill=\"#0038b8\"/><rect x=\"0\" y=\"15\" width=\"30\" height=\"3\" fill=\"#0038b8\"/><path d=\"M15 6.5l3.5 6h-7zM15 13.5l3.5-6h-7z\" fill=\"none\" stroke=\"#0038b8\" stroke-width=\"0.8\"/>"
  },
  {
@@ -385,8 +385,8 @@
   "english": "Hindi",
   "country": "India",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 201692,
+  "version": "1.4.22",
+  "size": 202177,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#f93\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#138808\"/><circle cx=\"15\" cy=\"10\" r=\"2.4\" fill=\"#008\"/><circle cx=\"15\" cy=\"10\" r=\"1.9\" fill=\"#fff\"/><circle cx=\"15\" cy=\"10\" r=\"0.5\" fill=\"#008\"/>"
  },
  {
@@ -395,8 +395,8 @@
   "english": "Hungarian",
   "country": "Hungary",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 215966,
+  "version": "1.4.22",
+  "size": 216829,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#ce2939\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#477050\"/>"
  },
  {
@@ -405,8 +405,8 @@
   "english": "Icelandic",
   "country": "Iceland",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 211272,
+  "version": "1.4.22",
+  "size": 211997,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#02529c\"/><rect x=\"8\" y=\"0\" width=\"6\" height=\"20\" fill=\"#fff\"/><rect x=\"0\" y=\"7\" width=\"30\" height=\"6\" fill=\"#fff\"/><rect x=\"9.5\" y=\"0\" width=\"3\" height=\"20\" fill=\"#dc1e35\"/><rect x=\"0\" y=\"8.5\" width=\"30\" height=\"3\" fill=\"#dc1e35\"/>"
  },
  {
@@ -415,8 +415,8 @@
   "english": "Igbo",
   "country": "Nigeria",
   "region": "Africa",
-  "version": "1.4.21",
-  "size": 199777,
+  "version": "1.4.22",
+  "size": 200855,
   "flag": "<rect x=\"0\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#008751\"/><rect x=\"10\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#fff\"/><rect x=\"20\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#008751\"/>"
  },
  {
@@ -425,8 +425,8 @@
   "english": "Indonesian",
   "country": "Indonesia",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 195740,
+  "version": "1.4.22",
+  "size": 195561,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"10.01\" fill=\"#ce1126\"/><rect x=\"0\" y=\"10\" width=\"30\" height=\"10.01\" fill=\"#fff\"/>"
  },
  {
@@ -435,8 +435,8 @@
   "english": "Irish",
   "country": "Ireland",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 216057,
+  "version": "1.4.22",
+  "size": 216730,
   "flag": "<rect x=\"0\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#169b62\"/><rect x=\"10\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#fff\"/><rect x=\"20\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#ff883e\"/>"
  },
  {
@@ -445,8 +445,8 @@
   "english": "Italian",
   "country": "Italy",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 208270,
+  "version": "1.4.22",
+  "size": 208812,
   "flag": "<rect x=\"0\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#009246\"/><rect x=\"10\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#fff\"/><rect x=\"20\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#ce2b37\"/>"
  },
  {
@@ -455,8 +455,8 @@
   "english": "Japanese",
   "country": "Japan",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 201979,
+  "version": "1.4.22",
+  "size": 202684,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#fff\"/><circle cx=\"15\" cy=\"10\" r=\"6\" fill=\"#bc002d\"/>"
  },
  {
@@ -465,8 +465,8 @@
   "english": "Javanese",
   "country": "Indonesia",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 197734,
+  "version": "1.4.22",
+  "size": 198306,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"10.01\" fill=\"#ce1126\"/><rect x=\"0\" y=\"10\" width=\"30\" height=\"10.01\" fill=\"#fff\"/>"
  },
  {
@@ -475,8 +475,8 @@
   "english": "Kannada",
   "country": "India",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 198082,
+  "version": "1.4.22",
+  "size": 198673,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#f93\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#138808\"/><circle cx=\"15\" cy=\"10\" r=\"2.4\" fill=\"#008\"/><circle cx=\"15\" cy=\"10\" r=\"1.9\" fill=\"#fff\"/><circle cx=\"15\" cy=\"10\" r=\"0.5\" fill=\"#008\"/>"
  },
  {
@@ -485,8 +485,8 @@
   "english": "Kazakh",
   "country": "Kazakhstan",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 201664,
+  "version": "1.4.22",
+  "size": 202122,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#00afca\"/><circle cx=\"15\" cy=\"9\" r=\"3.6\" fill=\"#fec50c\"/><rect x=\"2\" y=\"2\" width=\"1.2\" height=\"16\" fill=\"#fec50c\"/><path d=\"M11 15.5q4 2 8 0\" stroke=\"#fec50c\" fill=\"none\" stroke-width=\"1\"/>"
  },
  {
@@ -495,8 +495,8 @@
   "english": "Khmer",
   "country": "Cambodia",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 197556,
+  "version": "1.4.22",
+  "size": 197965,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"5.01\" fill=\"#032ea1\"/><rect x=\"0\" y=\"5\" width=\"30\" height=\"5.01\" fill=\"#e00025\"/><rect x=\"0\" y=\"10\" width=\"30\" height=\"5.01\" fill=\"#e00025\"/><rect x=\"0\" y=\"15\" width=\"30\" height=\"5.01\" fill=\"#032ea1\"/><polygon points=\"10,14 12,8 13.5,9 15,5 16.5,9 18,8 20,14\" fill=\"#fff\"/>"
  },
  {
@@ -505,8 +505,8 @@
   "english": "Korean",
   "country": "South Korea",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 198516,
+  "version": "1.4.22",
+  "size": 198752,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#fff\"/><path d=\"M10 10a5 5 0 0 1 10 0z\" fill=\"#cd2e3a\"/><path d=\"M10 10a5 5 0 0 0 10 0z\" fill=\"#0047a0\"/><rect x=\"3\" y=\"3\" width=\"4\" height=\"1\" fill=\"#000\"/><rect x=\"23\" y=\"3\" width=\"4\" height=\"1\" fill=\"#000\"/><rect x=\"3\" y=\"16\" width=\"4\" height=\"1\" fill=\"#000\"/><rect x=\"23\" y=\"16\" width=\"4\" height=\"1\" fill=\"#000\"/><rect x=\"3\" y=\"4.6\" width=\"4\" height=\"1\" fill=\"#000\"/><rect x=\"23\" y=\"14.4\" width=\"4\" height=\"1\" fill=\"#000\"/>"
  },
  {
@@ -515,8 +515,8 @@
   "english": "Kurdish",
   "country": "Türkiye",
   "region": "Middle East",
-  "version": "1.4.21",
-  "size": 208514,
+  "version": "1.4.22",
+  "size": 209289,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#ed2024\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#278e43\"/><circle cx=\"15\" cy=\"10\" r=\"4.6\" fill=\"#febd11\"/>"
  },
  {
@@ -525,8 +525,8 @@
   "english": "Kyrgyz",
   "country": "Kyrgyzstan",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 204543,
+  "version": "1.4.22",
+  "size": 205213,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#e8112d\"/><circle cx=\"15\" cy=\"10\" r=\"5.4\" fill=\"#ffef00\"/><circle cx=\"15\" cy=\"10\" r=\"3\" fill=\"#e8112d\"/><circle cx=\"15\" cy=\"10\" r=\"2.2\" fill=\"#ffef00\"/>"
  },
  {
@@ -535,8 +535,8 @@
   "english": "Lao",
   "country": "Laos",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 195445,
+  "version": "1.4.22",
+  "size": 196168,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#ce1126\"/><rect x=\"0\" y=\"5\" width=\"30\" height=\"10\" fill=\"#002868\"/><circle cx=\"15\" cy=\"10\" r=\"4\" fill=\"#fff\"/>"
  },
  {
@@ -545,8 +545,8 @@
   "english": "Latin American Spanish",
   "country": "Latin America",
   "region": "Americas",
-  "version": "1.4.21",
-  "size": 208524,
+  "version": "1.4.22",
+  "size": 209251,
   "flag": "<rect x=\"0\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#006847\"/><rect x=\"10\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#fff\"/><rect x=\"20\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#ce1126\"/><circle cx=\"15\" cy=\"10\" r=\"2\" fill=\"#8c5a2b\"/>"
  },
  {
@@ -555,8 +555,8 @@
   "english": "Latvian",
   "country": "Latvia",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 209499,
+  "version": "1.4.22",
+  "size": 210118,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"4.01\" fill=\"#9e3039\"/><rect x=\"0\" y=\"4\" width=\"30\" height=\"4.01\" fill=\"#9e3039\"/><rect x=\"0\" y=\"8\" width=\"30\" height=\"4.01\" fill=\"#fff\"/><rect x=\"0\" y=\"12\" width=\"30\" height=\"4.01\" fill=\"#9e3039\"/><rect x=\"0\" y=\"16\" width=\"30\" height=\"4.01\" fill=\"#9e3039\"/>"
  },
  {
@@ -565,8 +565,8 @@
   "english": "Lithuanian",
   "country": "Lithuania",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 211516,
+  "version": "1.4.22",
+  "size": 212016,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#fdb913\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#006a44\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#c1272d\"/>"
  },
  {
@@ -575,8 +575,8 @@
   "english": "Luxembourgish",
   "country": "Luxembourg",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 213018,
+  "version": "1.4.22",
+  "size": 213992,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#ed2939\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#00a1de\"/>"
  },
  {
@@ -585,8 +585,8 @@
   "english": "Macedonian",
   "country": "North Macedonia",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 208827,
+  "version": "1.4.22",
+  "size": 209518,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#d20000\"/><polygon points=\"0,0 4,0 15,10 0,3\" fill=\"#ffe600\"/><polygon points=\"30,0 26,0 15,10 30,3\" fill=\"#ffe600\"/><polygon points=\"0,20 4,20 15,10 0,17\" fill=\"#ffe600\"/><polygon points=\"30,20 26,20 15,10 30,17\" fill=\"#ffe600\"/><polygon points=\"13.5,0 16.5,0 15,10\" fill=\"#ffe600\"/><polygon points=\"13.5,20 16.5,20 15,10\" fill=\"#ffe600\"/><polygon points=\"0,8.5 0,11.5 15,10\" fill=\"#ffe600\"/><polygon points=\"30,8.5 30,11.5 15,10\" fill=\"#ffe600\"/><circle cx=\"15\" cy=\"10\" r=\"3.2\" fill=\"#d20000\"/><circle cx=\"15\" cy=\"10\" r=\"2.6\" fill=\"#ffe600\"/>"
  },
  {
@@ -595,8 +595,8 @@
   "english": "Malagasy",
   "country": "Madagascar",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 205490,
+  "version": "1.4.22",
+  "size": 206103,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"10\" fill=\"#fc3d32\"/><rect x=\"0\" y=\"10\" width=\"30\" height=\"10\" fill=\"#007e3a\"/><rect x=\"0\" y=\"0\" width=\"10\" height=\"20\" fill=\"#fff\"/>"
  },
  {
@@ -605,8 +605,8 @@
   "english": "Malay",
   "country": "Malaysia",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 195163,
+  "version": "1.4.22",
+  "size": 195333,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"1.4385714285714286\" fill=\"#cc0001\"/><rect x=\"0\" y=\"1.4285714285714286\" width=\"30\" height=\"1.4385714285714286\" fill=\"#fff\"/><rect x=\"0\" y=\"2.857142857142857\" width=\"30\" height=\"1.4385714285714286\" fill=\"#cc0001\"/><rect x=\"0\" y=\"4.285714285714286\" width=\"30\" height=\"1.4385714285714286\" fill=\"#fff\"/><rect x=\"0\" y=\"5.714285714285714\" width=\"30\" height=\"1.4385714285714286\" fill=\"#cc0001\"/><rect x=\"0\" y=\"7.142857142857143\" width=\"30\" height=\"1.4385714285714286\" fill=\"#fff\"/><rect x=\"0\" y=\"8.571428571428571\" width=\"30\" height=\"1.4385714285714286\" fill=\"#cc0001\"/><rect x=\"0\" y=\"10\" width=\"30\" height=\"1.4385714285714286\" fill=\"#fff\"/><rect x=\"0\" y=\"11.428571428571429\" width=\"30\" height=\"1.4385714285714286\" fill=\"#cc0001\"/><rect x=\"0\" y=\"12.857142857142858\" width=\"30\" height=\"1.4385714285714286\" fill=\"#fff\"/><rect x=\"0\" y=\"14.285714285714286\" width=\"30\" height=\"1.4385714285714286\" fill=\"#cc0001\"/><rect x=\"0\" y=\"15.714285714285715\" width=\"30\" height=\"1.4385714285714286\" fill=\"#fff\"/><rect x=\"0\" y=\"17.142857142857142\" width=\"30\" height=\"1.4385714285714286\" fill=\"#cc0001\"/><rect x=\"0\" y=\"18.571428571428573\" width=\"30\" height=\"1.4385714285714286\" fill=\"#fff\"/><rect x=\"0\" y=\"0\" width=\"15\" height=\"11.4\" fill=\"#010066\"/><circle cx=\"5.5\" cy=\"5.7\" r=\"4\" fill=\"#fc0\"/><circle cx=\"6.7\" cy=\"5.7\" r=\"3.2\" fill=\"#010066\"/><polygon points=\"10.5,3.1 11.1,4.9 13.0,4.9 11.5,6.0 12.0,7.8 10.5,6.7 9.0,7.8 9.5,6.0 8.0,4.9 9.9,4.9\" fill=\"#fc0\"/>"
  },
  {
@@ -615,8 +615,8 @@
   "english": "Malayalam",
   "country": "India",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 201304,
+  "version": "1.4.22",
+  "size": 201847,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#f93\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#138808\"/><circle cx=\"15\" cy=\"10\" r=\"2.4\" fill=\"#008\"/><circle cx=\"15\" cy=\"10\" r=\"1.9\" fill=\"#fff\"/><circle cx=\"15\" cy=\"10\" r=\"0.5\" fill=\"#008\"/>"
  },
  {
@@ -625,8 +625,8 @@
   "english": "Maltese",
   "country": "Malta",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 211670,
+  "version": "1.4.22",
+  "size": 212280,
   "flag": "<rect x=\"0\" y=\"0\" width=\"15.01\" height=\"20\" fill=\"#fff\"/><rect x=\"15\" y=\"0\" width=\"15.01\" height=\"20\" fill=\"#cf142b\"/><rect x=\"4.1\" y=\"2\" width=\"1.8\" height=\"6\" fill=\"#96918f\"/><rect x=\"2\" y=\"4.1\" width=\"6\" height=\"1.8\" fill=\"#96918f\"/><circle cx=\"5\" cy=\"5\" r=\"0.9\" fill=\"#cf142b\"/>"
  },
  {
@@ -635,8 +635,8 @@
   "english": "Marathi",
   "country": "India",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 199739,
+  "version": "1.4.22",
+  "size": 200068,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#f93\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#138808\"/><circle cx=\"15\" cy=\"10\" r=\"2.4\" fill=\"#008\"/><circle cx=\"15\" cy=\"10\" r=\"1.9\" fill=\"#fff\"/><circle cx=\"15\" cy=\"10\" r=\"0.5\" fill=\"#008\"/>"
  },
  {
@@ -645,8 +645,8 @@
   "english": "Mongolian",
   "country": "Mongolia",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 199673,
+  "version": "1.4.22",
+  "size": 200262,
   "flag": "<rect x=\"0\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#da2032\"/><rect x=\"10\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#015197\"/><rect x=\"20\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#da2032\"/><circle cx=\"5\" cy=\"6\" r=\"1.3\" fill=\"#ffd900\"/><rect x=\"3.8\" y=\"8\" width=\"2.4\" height=\"7\" fill=\"#ffd900\"/>"
  },
  {
@@ -655,8 +655,8 @@
   "english": "Nepali",
   "country": "Nepal",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 197418,
+  "version": "1.4.22",
+  "size": 197483,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#fff\"/><polygon points=\"9,0.5 21,9.5 12,9.5 21,19.5 9,19.5\" fill=\"#003893\"/><polygon points=\"10,2.5 18,8.5 10,8.5 10,10.5 18,18.5 10,18.5\" fill=\"#dc143c\"/><circle cx=\"12.5\" cy=\"7\" r=\"1.2\" fill=\"#fff\"/><circle cx=\"12.5\" cy=\"15\" r=\"1.4\" fill=\"#fff\"/>"
  },
  {
@@ -665,8 +665,8 @@
   "english": "Norwegian Bokmål",
   "country": "Norway",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 204827,
+  "version": "1.4.22",
+  "size": 205546,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#ba0c2f\"/><rect x=\"8\" y=\"0\" width=\"6\" height=\"20\" fill=\"#fff\"/><rect x=\"0\" y=\"7\" width=\"30\" height=\"6\" fill=\"#fff\"/><rect x=\"9.5\" y=\"0\" width=\"3\" height=\"20\" fill=\"#00205b\"/><rect x=\"0\" y=\"8.5\" width=\"30\" height=\"3\" fill=\"#00205b\"/>"
  },
  {
@@ -675,8 +675,8 @@
   "english": "Norwegian Nynorsk",
   "country": "Norway",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 207104,
+  "version": "1.4.22",
+  "size": 207754,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#ba0c2f\"/><rect x=\"8\" y=\"0\" width=\"6\" height=\"20\" fill=\"#fff\"/><rect x=\"0\" y=\"7\" width=\"30\" height=\"6\" fill=\"#fff\"/><rect x=\"9.5\" y=\"0\" width=\"3\" height=\"20\" fill=\"#00205b\"/><rect x=\"0\" y=\"8.5\" width=\"30\" height=\"3\" fill=\"#00205b\"/>"
  },
  {
@@ -685,8 +685,8 @@
   "english": "Odia",
   "country": "India",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 198070,
+  "version": "1.4.22",
+  "size": 198598,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#f93\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#138808\"/><circle cx=\"15\" cy=\"10\" r=\"2.4\" fill=\"#008\"/><circle cx=\"15\" cy=\"10\" r=\"1.9\" fill=\"#fff\"/><circle cx=\"15\" cy=\"10\" r=\"0.5\" fill=\"#008\"/>"
  },
  {
@@ -695,8 +695,8 @@
   "english": "Pashto",
   "country": "Afghanistan",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 205443,
+  "version": "1.4.22",
+  "size": 206322,
   "flag": "<rect x=\"0\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#000\"/><rect x=\"10\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#d32011\"/><rect x=\"20\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#007a36\"/>"
  },
  {
@@ -705,8 +705,8 @@
   "english": "Persian",
   "country": "Iran",
   "region": "Middle East",
-  "version": "1.4.21",
-  "size": 202363,
+  "version": "1.4.22",
+  "size": 202999,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#239f40\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#da0000\"/><circle cx=\"15\" cy=\"10\" r=\"2\" fill=\"#da0000\"/><circle cx=\"15\" cy=\"10\" r=\"1.3\" fill=\"#fff\"/>"
  },
  {
@@ -715,8 +715,8 @@
   "english": "Polish",
   "country": "Poland",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 212780,
+  "version": "1.4.22",
+  "size": 212890,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"10.01\" fill=\"#fff\"/><rect x=\"0\" y=\"10\" width=\"30\" height=\"10.01\" fill=\"#dc143c\"/>"
  },
  {
@@ -725,8 +725,8 @@
   "english": "Punjabi",
   "country": "India",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 200456,
+  "version": "1.4.22",
+  "size": 201068,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#f93\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#138808\"/><circle cx=\"15\" cy=\"10\" r=\"2.4\" fill=\"#008\"/><circle cx=\"15\" cy=\"10\" r=\"1.9\" fill=\"#fff\"/><circle cx=\"15\" cy=\"10\" r=\"0.5\" fill=\"#008\"/>"
  },
  {
@@ -735,8 +735,8 @@
   "english": "Romanian",
   "country": "Romania",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 211403,
+  "version": "1.4.22",
+  "size": 211904,
   "flag": "<rect x=\"0\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#002b7f\"/><rect x=\"10\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#fcd116\"/><rect x=\"20\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#ce1126\"/>"
  },
  {
@@ -745,8 +745,8 @@
   "english": "Russian",
   "country": "Russia",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 211513,
+  "version": "1.4.22",
+  "size": 212190,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#0039a6\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#d52b1e\"/>"
  },
  {
@@ -755,8 +755,8 @@
   "english": "Scottish Gaelic",
   "country": "United Kingdom",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 217361,
+  "version": "1.4.22",
+  "size": 217964,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#005eb8\"/><path d=\"M0 0l30 20M30 0L0 20\" stroke=\"#fff\" stroke-width=\"3.6\"/>"
  },
  {
@@ -765,8 +765,8 @@
   "english": "Serbian",
   "country": "Serbia",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 210121,
+  "version": "1.4.22",
+  "size": 210969,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#c6363c\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#0c4076\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><polygon points=\"7,4 12,4 12,11 9.5,13.5 7,11\" fill=\"#c6363c\"/><rect x=\"9\" y=\"5\" width=\"1\" height=\"7\" fill=\"#fff\"/>"
  },
  {
@@ -775,8 +775,8 @@
   "english": "Sindhi",
   "country": "Pakistan",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 206840,
+  "version": "1.4.22",
+  "size": 207691,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#01411c\"/><rect x=\"0\" y=\"0\" width=\"7.5\" height=\"20\" fill=\"#fff\"/><circle cx=\"18.5\" cy=\"10\" r=\"5.5\" fill=\"#fff\"/><circle cx=\"20.15\" cy=\"10\" r=\"4.4\" fill=\"#01411c\"/><polygon points=\"21.5,5.2 21.9,6.4 23.2,6.4 22.2,7.2 22.6,8.5 21.5,7.7 20.4,8.5 20.8,7.2 19.8,6.4 21.1,6.4\" fill=\"#fff\"/>"
  },
  {
@@ -785,8 +785,8 @@
   "english": "Sinhala",
   "country": "Sri Lanka",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 198617,
+  "version": "1.4.22",
+  "size": 199411,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#ffbe29\"/><rect x=\"1\" y=\"1\" width=\"3.5\" height=\"18\" fill=\"#00534e\"/><rect x=\"4.5\" y=\"1\" width=\"3.5\" height=\"18\" fill=\"#eb7400\"/><rect x=\"9\" y=\"1\" width=\"20\" height=\"18\" fill=\"#8d153a\"/><circle cx=\"19\" cy=\"10\" r=\"3.5\" fill=\"#ffbe29\"/>"
  },
  {
@@ -795,8 +795,8 @@
   "english": "Slovak",
   "country": "Slovakia",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 212868,
+  "version": "1.4.22",
+  "size": 213373,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#0b4ea2\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#ee1c25\"/><polygon points=\"7,4 14,4 14,11 10.5,15 7,11\" fill=\"#ee1c25\"/><rect x=\"10\" y=\"5.5\" width=\"1\" height=\"6\" fill=\"#fff\"/><rect x=\"8.5\" y=\"7\" width=\"4\" height=\"1\" fill=\"#fff\"/>"
  },
  {
@@ -805,8 +805,8 @@
   "english": "Slovenian",
   "country": "Slovenia",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 209819,
+  "version": "1.4.22",
+  "size": 210361,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#005da4\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#ed1c24\"/><polygon points=\"6,4 11,4 11,9 8.5,11 6,9\" fill=\"#005da4\"/><polygon points=\"6.5,8 8.5,5.5 10.5,8\" fill=\"#fff\"/>"
  },
  {
@@ -815,8 +815,8 @@
   "english": "Somali",
   "country": "Somalia",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 216945,
+  "version": "1.4.22",
+  "size": 217477,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#4189dd\"/><polygon points=\"15.0,4.5 16.4,8.6 20.7,8.6 17.3,11.2 18.5,15.4 15.0,12.9 11.5,15.4 12.7,11.2 9.3,8.6 13.6,8.6\" fill=\"#fff\"/>"
  },
  {
@@ -825,8 +825,8 @@
   "english": "Spanish",
   "country": "Spain",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 208536,
+  "version": "1.4.22",
+  "size": 209098,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"5.01\" fill=\"#aa151b\"/><rect x=\"0\" y=\"5\" width=\"30\" height=\"5.01\" fill=\"#f1bf00\"/><rect x=\"0\" y=\"10\" width=\"30\" height=\"5.01\" fill=\"#f1bf00\"/><rect x=\"0\" y=\"15\" width=\"30\" height=\"5.01\" fill=\"#aa151b\"/>"
  },
  {
@@ -835,8 +835,8 @@
   "english": "Sundanese",
   "country": "Indonesia",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 198605,
+  "version": "1.4.22",
+  "size": 199331,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"10.01\" fill=\"#ce1126\"/><rect x=\"0\" y=\"10\" width=\"30\" height=\"10.01\" fill=\"#fff\"/>"
  },
  {
@@ -845,8 +845,8 @@
   "english": "Swahili",
   "country": "Tanzania",
   "region": "Africa",
-  "version": "1.4.21",
-  "size": 202799,
+  "version": "1.4.22",
+  "size": 203462,
   "flag": "<polygon points=\"0,0 30,0 0,20\" fill=\"#1eb53a\"/><polygon points=\"30,0 30,20 0,20\" fill=\"#00a3dd\"/><path d=\"M0 20L30 0\" stroke=\"#fcd116\" stroke-width=\"7\"/><path d=\"M0 20L30 0\" stroke=\"#000\" stroke-width=\"4.5\"/>"
  },
  {
@@ -855,8 +855,8 @@
   "english": "Swedish",
   "country": "Sweden",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 206454,
+  "version": "1.4.22",
+  "size": 207137,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#006aa7\"/><rect x=\"8\" y=\"0\" width=\"6\" height=\"20\" fill=\"#fecc00\"/><rect x=\"0\" y=\"7\" width=\"30\" height=\"6\" fill=\"#fecc00\"/>"
  },
  {
@@ -865,8 +865,8 @@
   "english": "Tajik",
   "country": "Tajikistan",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 206342,
+  "version": "1.4.22",
+  "size": 207297,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#c00\"/><rect x=\"0\" y=\"5.7\" width=\"30\" height=\"8.6\" fill=\"#fff\"/><rect x=\"0\" y=\"14.3\" width=\"30\" height=\"5.7\" fill=\"#060\"/><polygon points=\"12.5,12 12,9 13.8,10.2 15,8.4 16.2,10.2 18,9 17.5,12\" fill=\"#f8c300\"/>"
  },
  {
@@ -875,8 +875,8 @@
   "english": "Tamil",
   "country": "India",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 206023,
+  "version": "1.4.22",
+  "size": 206751,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#f93\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#138808\"/><circle cx=\"15\" cy=\"10\" r=\"2.4\" fill=\"#008\"/><circle cx=\"15\" cy=\"10\" r=\"1.9\" fill=\"#fff\"/><circle cx=\"15\" cy=\"10\" r=\"0.5\" fill=\"#008\"/>"
  },
  {
@@ -885,8 +885,8 @@
   "english": "Telugu",
   "country": "India",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 199357,
+  "version": "1.4.22",
+  "size": 199988,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#f93\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#138808\"/><circle cx=\"15\" cy=\"10\" r=\"2.4\" fill=\"#008\"/><circle cx=\"15\" cy=\"10\" r=\"1.9\" fill=\"#fff\"/><circle cx=\"15\" cy=\"10\" r=\"0.5\" fill=\"#008\"/>"
  },
  {
@@ -895,8 +895,8 @@
   "english": "Thai",
   "country": "Thailand",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 195088,
+  "version": "1.4.22",
+  "size": 195571,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"3.3433333333333333\" fill=\"#a51931\"/><rect x=\"0\" y=\"3.3333333333333335\" width=\"30\" height=\"3.3433333333333333\" fill=\"#f4f5f8\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"3.3433333333333333\" fill=\"#2d2a4a\"/><rect x=\"0\" y=\"10\" width=\"30\" height=\"3.3433333333333333\" fill=\"#2d2a4a\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"3.3433333333333333\" fill=\"#f4f5f8\"/><rect x=\"0\" y=\"16.666666666666668\" width=\"30\" height=\"3.3433333333333333\" fill=\"#a51931\"/>"
  },
  {
@@ -905,8 +905,8 @@
   "english": "Turkish",
   "country": "Türkiye",
   "region": "Middle East",
-  "version": "1.4.21",
-  "size": 203692,
+  "version": "1.4.22",
+  "size": 204417,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#e30a17\"/><circle cx=\"11\" cy=\"10\" r=\"5\" fill=\"#fff\"/><circle cx=\"12.5\" cy=\"10\" r=\"4\" fill=\"#e30a17\"/><polygon points=\"17.5,7.5 18.1,9.2 19.9,9.2 18.5,10.3 19.0,12.0 17.5,11.0 16.0,12.0 16.5,10.3 15.1,9.2 16.9,9.2\" fill=\"#fff\"/>"
  },
  {
@@ -915,8 +915,8 @@
   "english": "Ukrainian",
   "country": "Ukraine",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 211610,
+  "version": "1.4.22",
+  "size": 212028,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"10.01\" fill=\"#0057b7\"/><rect x=\"0\" y=\"10\" width=\"30\" height=\"10.01\" fill=\"#ffd700\"/>"
  },
  {
@@ -925,8 +925,8 @@
   "english": "Urdu",
   "country": "Pakistan",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 201845,
+  "version": "1.4.22",
+  "size": 202771,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#01411c\"/><rect x=\"0\" y=\"0\" width=\"7.5\" height=\"20\" fill=\"#fff\"/><circle cx=\"18.5\" cy=\"10\" r=\"5.5\" fill=\"#fff\"/><circle cx=\"20.15\" cy=\"10\" r=\"4.4\" fill=\"#01411c\"/><polygon points=\"21.5,5.2 21.9,6.4 23.2,6.4 22.2,7.2 22.6,8.5 21.5,7.7 20.4,8.5 20.8,7.2 19.8,6.4 21.1,6.4\" fill=\"#fff\"/>"
  },
  {
@@ -935,8 +935,8 @@
   "english": "Uzbek",
   "country": "Uzbekistan",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 205620,
+  "version": "1.4.22",
+  "size": 206050,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"6.676666666666667\" fill=\"#0099b5\"/><rect x=\"0\" y=\"6.666666666666667\" width=\"30\" height=\"6.676666666666667\" fill=\"#fff\"/><rect x=\"0\" y=\"13.333333333333334\" width=\"30\" height=\"6.676666666666667\" fill=\"#1eb53a\"/><rect x=\"0\" y=\"6.4\" width=\"30\" height=\"0.6\" fill=\"#ce1126\"/><rect x=\"0\" y=\"13\" width=\"30\" height=\"0.6\" fill=\"#ce1126\"/><circle cx=\"4.5\" cy=\"3.3\" r=\"2.3\" fill=\"#fff\"/><circle cx=\"5.1899999999999995\" cy=\"3.3\" r=\"1.8399999999999999\" fill=\"#0099b5\"/>"
  },
  {
@@ -945,8 +945,8 @@
   "english": "Vietnamese",
   "country": "Vietnam",
   "region": "Asia",
-  "version": "1.4.21",
-  "size": 197137,
+  "version": "1.4.22",
+  "size": 197792,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#da251d\"/><polygon points=\"15.0,4.5 16.4,8.6 20.7,8.6 17.3,11.2 18.5,15.4 15.0,12.9 11.5,15.4 12.7,11.2 9.3,8.6 13.6,8.6\" fill=\"#ff0\"/>"
  },
  {
@@ -955,8 +955,8 @@
   "english": "Welsh",
   "country": "United Kingdom",
   "region": "Europe",
-  "version": "1.4.21",
-  "size": 207579,
+  "version": "1.4.22",
+  "size": 208519,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"10.01\" fill=\"#fff\"/><rect x=\"0\" y=\"10\" width=\"30\" height=\"10.01\" fill=\"#00b140\"/><polygon points=\"7,13 10,7 15,6 19,8 23,5 22,9 19,11 21,14 17,13 13,15 10,13\" fill=\"#d30731\"/>"
  },
  {
@@ -965,8 +965,8 @@
   "english": "Xhosa",
   "country": "South Africa",
   "region": "Africa",
-  "version": "1.4.21",
-  "size": 214023,
+  "version": "1.4.22",
+  "size": 214917,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#fff\"/><rect x=\"0\" y=\"0\" width=\"30\" height=\"10.01\" fill=\"#e03c31\"/><rect x=\"0\" y=\"10\" width=\"30\" height=\"10.01\" fill=\"#001489\"/><polygon points=\"0,0 15,10 0,20\" fill=\"#fff\"/><polygon points=\"0,0 3,0 30,7 30,13 3,20 0,20 12,10\" fill=\"#fff\"/><polygon points=\"0,2 13,10 0,18\" fill=\"#007749\"/><polygon points=\"0,3.5 11,10 0,16.5\" fill=\"#ffb81c\"/><polygon points=\"0,5 9,10 0,15\" fill=\"#000\"/><rect x=\"13\" y=\"7.5\" width=\"17\" height=\"5\" fill=\"#007749\"/>"
  },
  {
@@ -975,8 +975,8 @@
   "english": "Yoruba",
   "country": "Nigeria",
   "region": "Africa",
-  "version": "1.4.21",
-  "size": 204386,
+  "version": "1.4.22",
+  "size": 204866,
   "flag": "<rect x=\"0\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#008751\"/><rect x=\"10\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#fff\"/><rect x=\"20\" y=\"0\" width=\"10.01\" height=\"20\" fill=\"#008751\"/>"
  },
  {
@@ -985,8 +985,8 @@
   "english": "Zulu",
   "country": "South Africa",
   "region": "Africa",
-  "version": "1.4.21",
-  "size": 210830,
+  "version": "1.4.22",
+  "size": 211510,
   "flag": "<rect x=\"0\" y=\"0\" width=\"30\" height=\"20\" fill=\"#fff\"/><rect x=\"0\" y=\"0\" width=\"30\" height=\"10.01\" fill=\"#e03c31\"/><rect x=\"0\" y=\"10\" width=\"30\" height=\"10.01\" fill=\"#001489\"/><polygon points=\"0,0 15,10 0,20\" fill=\"#fff\"/><polygon points=\"0,0 3,0 30,7 30,13 3,20 0,20 12,10\" fill=\"#fff\"/><polygon points=\"0,2 13,10 0,18\" fill=\"#007749\"/><polygon points=\"0,3.5 11,10 0,16.5\" fill=\"#ffb81c\"/><polygon points=\"0,5 9,10 0,15\" fill=\"#000\"/><rect x=\"13\" y=\"7.5\" width=\"17\" height=\"5\" fill=\"#007749\"/>"
  }
 ]
