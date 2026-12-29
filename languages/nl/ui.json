@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Downloads",
 	"ui.settingsGroups.naming": "Bestanden en mappen",
 	"ui.settingsGroups.metadata": "Details",
-	"ui.settingsGroups.danger": "Gevaar"
+	"ui.settingsGroups.danger": "Gevaar",
+	"ui.form.saveFailed": "Kan {name} niet opslaan",
+	"ui.form.removeFailed": "Kan {name} niet verwijderen"
 }

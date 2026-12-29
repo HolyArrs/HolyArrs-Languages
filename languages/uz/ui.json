@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Yuklamalar",
 	"ui.settingsGroups.naming": "Fayllar va papkalar",
 	"ui.settingsGroups.metadata": "Tafsilotlar",
-	"ui.settingsGroups.danger": "Xavfli"
+	"ui.settingsGroups.danger": "Xavfli",
+	"ui.form.saveFailed": "{name} saqlanmadi",
+	"ui.form.removeFailed": "{name} olib tashlanmadi"
 }

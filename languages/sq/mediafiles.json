@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Tani i përputhur me {name}",
 	"mediafiles.match.doneBody.movie": "Riemërto skedarët u jep skedarëve emrin e ri",
 	"mediafiles.match.doneBody.show": "Skedarët pa episod përkatës renditen te skeda Biblioteka",
-	"mediafiles.match.doneBody.artist": "Skedarët e tij po vendosen te albumet e reja"
+	"mediafiles.match.doneBody.artist": "Skedarët e tij po vendosen te albumet e reja",
+	"mediafiles.rename.soundMoves": "Skedari i zërit {from}: → {to}",
+	"mediafiles.rename.soundStays": "Skedari i zërit {from}: mbetet ku është, {why}",
+	"mediafiles.rename.soundFollows": "Skedari i zërit {from}: shkon bashkë si {to}"
 }

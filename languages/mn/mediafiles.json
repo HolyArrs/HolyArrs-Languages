@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Одоо {name}-тэй тааруулсан",
 	"mediafiles.match.doneBody.movie": "Файлын нэр солих нь түүний файлуудад шинэ нэр өгнө",
 	"mediafiles.match.doneBody.show": "Тохирох ангигүй файлуудыг Сангийн табд жагсаасан",
-	"mediafiles.match.doneBody.artist": "Файлуудыг нь шинэ цомгуудад байрлуулж байна"
+	"mediafiles.match.doneBody.artist": "Файлуудыг нь шинэ цомгуудад байрлуулж байна",
+	"mediafiles.rename.soundMoves": "Дууны файл {from}: → {to}",
+	"mediafiles.rename.soundStays": "Дууны файл {from}: хэвээр үлдэнэ, {why}",
+	"mediafiles.rename.soundFollows": "Дууны файл {from}: {to} нэртэйгээр дагаж зөөгдөнө"
 }

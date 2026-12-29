@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Енді {name} атауымен сәйкестендірілді",
 	"mediafiles.match.doneBody.movie": "«Файлдардың атын өзгерту» оның файлдарына жаңа атау береді",
 	"mediafiles.match.doneBody.show": "Сәйкес бөлімі жоқ файлдар Кітапхана қойындысында көрсетіледі",
-	"mediafiles.match.doneBody.artist": "Оның файлдары жаңа альбомдарға орналастырылуда"
+	"mediafiles.match.doneBody.artist": "Оның файлдары жаңа альбомдарға орналастырылуда",
+	"mediafiles.rename.soundMoves": "Дыбыс файлы {from}: → {to}",
+	"mediafiles.rename.soundStays": "Дыбыс файлы {from}: орнында қалады, {why}",
+	"mediafiles.rename.soundFollows": "Дыбыс файлы {from}: {to} болып бірге ауысады"
 }

@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; heç bir fayl köçürülmür və adı dəyişdirilmir",
 	"server.migrate.its-library-folder-is-not-on-2": "onun Kitabxana qovluğu {library} bu serverdə yoxdur və onu əlavə etmək üçün burada {folderkind} Kitabxana qovluğu da yoxdur; birini əlavə edib yenidən idxal edin",
 	"server.migrate.nothing-is-added-to-it-looks": "{folder} qovluğuna heç nə əlavə edilmir: görünür, onun diski və ya paylaşımı qoşulmayıb. Qovluq olduğu kimi düzgündürsə, onu əlavə edin və ya Ayarlar › Kitabxanalar bölməsində Bu diski istifadə et seçin, sonra yenidən idxal edin",
-	"server.migrate.it-looks-like-the-drive-or": "görünür, {library} üçün disk və ya paylaşım qoşulmayıb; qoşulduqdan sonra 4K nüsxəsini başlıq səhifəsindən əlavə edin"
+	"server.migrate.it-looks-like-the-drive-or": "görünür, {library} üçün disk və ya paylaşım qoşulmayıb; qoşulduqdan sonra 4K nüsxəsini başlıq səhifəsindən əlavə edin",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "göndərmədən imtina edildi; başqa Buraxılış seçməzdən əvvəl Yükləyicini yoxlayın",
+	"server.sources.automatic-downloads-are-off": "avtomatik yükləmələr söndürülüb",
+	"server.sources.no-torrent-downloader-is-set-up": "heç bir torrent Yükləyicisi qurulmayıb",
+	"server.sources.no-usenet-downloader-is-set-up": "heç bir Usenet Yükləyicisi qurulmayıb",
+	"server.sources.the-search-stopped-before-it-finished": "axtarış bitməmiş dayandı",
+	"server.importer.the-movie-is-in-files-and-2": "film {n} fayldadır, HolyArrs isə bir film üçün bir fayl saxlayır"
 }

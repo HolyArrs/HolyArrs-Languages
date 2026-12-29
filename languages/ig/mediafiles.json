@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "Faịlụ trela dịlarị ebe ahụ",
 	"mediafiles.trailer.none": "A hụghị trela maka taịtụl a",
 	"mediafiles.trailer.failed": "E nweghị ike ibudata ya. Nwaa ọzọ ma emechaa.",
-	"mediafiles.trailer.couldNot": "E nweghị ike ịmalite mbudata ahụ"
+	"mediafiles.trailer.couldNot": "E nweghị ike ịmalite mbudata ahụ",
+	"mediafiles.rename.soundMoves": "Faịlụ ụda {from}: → {to}",
+	"mediafiles.rename.soundStays": "Faịlụ ụda {from}: na-anọgide, {why}",
+	"mediafiles.rename.soundFollows": "Faịlụ ụda {from}: na-eso dị ka {to}"
 }

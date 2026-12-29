@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; kee Fichier gëtt verréckelt oder ëmbenannt",
 	"server.migrate.its-library-folder-is-not-on-2": "säi Bibliothéiksdossier {library} ass net op dësem Server, an et gëtt hei kee Bibliothéiksdossier fir {folderkind}, fir en derbäizesetzen; setz een derbäi an importéier nach eng Kéier",
 	"server.migrate.nothing-is-added-to-it-looks": "an {folder} gëtt näischt derbäigesat: et gesäit aus, wéi wann d'Festplack oder den Netzwierkdossier net agebonnen ass. Wann den Dossier esou richteg ass, setz en derbäi oder wiel Dës Festplack benotzen ënner Astellungen › Bibliothéiken, an importéier dann nach eng Kéier",
-	"server.migrate.it-looks-like-the-drive-or": "et gesäit aus, wéi wann d'Festplack oder den Netzwierkdossier vu(n) {library} net agebonnen ass; soubal dat de Fall ass, setz d'4K-Kopie op der Titelsäit derbäi"
+	"server.migrate.it-looks-like-the-drive-or": "et gesäit aus, wéi wann d'Festplack oder den Netzwierkdossier vu(n) {library} net agebonnen ass; soubal dat de Fall ass, setz d'4K-Kopie op der Titelsäit derbäi",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "Schécken opginn; kuck den Downloader no, ier s du en anert Release wiels",
+	"server.sources.automatic-downloads-are-off": "automatesch Downloade sinn aus",
+	"server.sources.no-torrent-downloader-is-set-up": "et ass keen Torrent-Downloader ageriicht",
+	"server.sources.no-usenet-downloader-is-set-up": "et ass keen Usenet-Downloader ageriicht",
+	"server.sources.the-search-stopped-before-it-finished": "d'Sich huet opgehalen, ier se fäerdeg war",
+	"server.importer.the-movie-is-in-files-and-2": "de Film ass op {n} Fichieren verdeelt, an HolyArrs hält ee Fichier pro Film"
 }

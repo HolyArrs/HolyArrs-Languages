@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Nu gekoppeld aan {name}",
 	"mediafiles.match.doneBody.movie": "Bestanden hernoemen geeft de bestanden de nieuwe naam",
 	"mediafiles.match.doneBody.show": "Bestanden zonder passende aflevering staan in het tabblad Bibliotheek",
-	"mediafiles.match.doneBody.artist": "De bestanden worden op de nieuwe albums geplaatst"
+	"mediafiles.match.doneBody.artist": "De bestanden worden op de nieuwe albums geplaatst",
+	"mediafiles.rename.soundMoves": "Geluidsbestand {from}: → {to}",
+	"mediafiles.rename.soundStays": "Geluidsbestand {from}: blijft staan, {why}",
+	"mediafiles.rename.soundFollows": "Geluidsbestand {from}: gaat mee als {to}"
 }

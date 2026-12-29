@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Soo dejinta",
 	"ui.settingsGroups.naming": "Faylasha iyo galalka",
 	"ui.settingsGroups.metadata": "Faahfaahin",
-	"ui.settingsGroups.danger": "Khatar"
+	"ui.settingsGroups.danger": "Khatar",
+	"ui.form.saveFailed": "Lama kaydin karin {name}",
+	"ui.form.removeFailed": "Lama saari karin {name}"
 }

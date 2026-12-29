@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "ഡൗൺലോഡുകൾ",
 	"ui.settingsGroups.naming": "ഫയലുകളും ഫോൾഡറുകളും",
 	"ui.settingsGroups.metadata": "വിശദാംശങ്ങൾ",
-	"ui.settingsGroups.danger": "അപകടം"
+	"ui.settingsGroups.danger": "അപകടം",
+	"ui.form.saveFailed": "{name} സേവ് ചെയ്യാനായില്ല",
+	"ui.form.removeFailed": "{name} നീക്കം ചെയ്യാനായില്ല"
 }

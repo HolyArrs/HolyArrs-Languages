@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Преземања",
 	"ui.settingsGroups.naming": "Датотеки и папки",
 	"ui.settingsGroups.metadata": "Детали",
-	"ui.settingsGroups.danger": "Опасност"
+	"ui.settingsGroups.danger": "Опасност",
+	"ui.form.saveFailed": "Не можеше да се зачува {name}",
+	"ui.form.removeFailed": "Не можеше да се отстрани {name}"
 }

@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "ଏକ ଟ୍ରେଲର ଫାଇଲ ଆଗରୁ ଅଛି",
 	"mediafiles.trailer.none": "ଏହି ଟାଇଟଲ ପାଇଁ କୌଣସି ଟ୍ରେଲର ମିଳିଲା ନାହିଁ",
 	"mediafiles.trailer.failed": "ଏହା ଡାଉନଲୋଡ ହୋଇପାରିଲା ନାହିଁ। ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",
-	"mediafiles.trailer.couldNot": "ଡାଉନଲୋଡ ଆରମ୍ଭ ହୋଇପାରିଲା ନାହିଁ"
+	"mediafiles.trailer.couldNot": "ଡାଉନଲୋଡ ଆରମ୍ଭ ହୋଇପାରିଲା ନାହିଁ",
+	"mediafiles.rename.soundMoves": "ସାଉଣ୍ଡ ଫାଇଲ {from}: → {to}",
+	"mediafiles.rename.soundStays": "ସାଉଣ୍ଡ ଫାଇଲ {from}: ଯେଉଁଠି ଅଛି ସେଠି ରହିବ, {why}",
+	"mediafiles.rename.soundFollows": "ସାଉଣ୍ଡ ଫାଇଲ {from}: {to} ଭାବେ ସାଙ୍ଗରେ ଯିବ"
 }

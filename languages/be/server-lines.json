@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ніводзін файл не перамяшчаецца і не перайменоўваецца",
 	"server.migrate.its-library-folder-is-not-on-2": "яго папкі бібліятэкі {library} няма на гэтым серверы, і тут няма папкі бібліятэкі тыпу {folderkind}, каб дадаць яго туды; дадайце яе і імпартуйце зноў",
 	"server.migrate.nothing-is-added-to-it-looks": "у {folder} нічога не дадаецца: падобна, яе дыск або сеткавая папка не падключаны. Калі папка правільная, дадайце яе або выберыце «Выкарыстаць гэты дыск» у раздзеле Налады › Бібліятэкі, потым імпартуйце зноў",
-	"server.migrate.it-looks-like-the-drive-or": "падобна, дыск або сеткавая папка {library} не падключаны; калі іх падключыце, дадайце копію 4K на старонцы назвы"
+	"server.migrate.it-looks-like-the-drive-or": "падобна, дыск або сеткавая папка {library} не падключаны; калі іх падключыце, дадайце копію 4K на старонцы назвы",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "адпраўка спынена; праверце Спампоўвальнік, перш чым выбіраць іншы рэліз",
+	"server.sources.automatic-downloads-are-off": "аўтаматычныя спампоўкі выключаны",
+	"server.sources.no-torrent-downloader-is-set-up": "не наладжаны ніводзін torrent-Спампоўвальнік",
+	"server.sources.no-usenet-downloader-is-set-up": "не наладжаны ніводзін Usenet-Спампоўвальнік",
+	"server.sources.the-search-stopped-before-it-finished": "пошук спыніўся, не завяршыўшыся",
+	"server.importer.the-movie-is-in-files-and-2": "фільм складаецца з некалькіх файлаў ({n}), а HolyArrs захоўвае адзін файл на фільм"
 }

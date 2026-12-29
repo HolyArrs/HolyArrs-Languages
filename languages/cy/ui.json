@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Lawrlwythiadau",
 	"ui.settingsGroups.naming": "Ffeiliau a ffolderi",
 	"ui.settingsGroups.metadata": "Manylion",
-	"ui.settingsGroups.danger": "Perygl"
+	"ui.settingsGroups.danger": "Perygl",
+	"ui.form.saveFailed": "Methu cadw {name}",
+	"ui.form.removeFailed": "Methu tynnu {name}"
 }

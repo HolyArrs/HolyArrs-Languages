@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Orain honekin lotuta: {name}",
 	"mediafiles.match.doneBody.movie": "Berrizendatu fitxategiak aukerak izen berria ematen die bere fitxategiei",
 	"mediafiles.match.doneBody.show": "Bat datorren atalik gabeko fitxategiak Liburutegia fitxan zerrendatzen dira",
-	"mediafiles.match.doneBody.artist": "Bere fitxategiak album berrietan kokatzen ari dira"
+	"mediafiles.match.doneBody.artist": "Bere fitxategiak album berrietan kokatzen ari dira",
+	"mediafiles.rename.soundMoves": "{from} soinu-fitxategia: → {to}",
+	"mediafiles.rename.soundStays": "{from} soinu-fitxategia: bere horretan geratzen da, {why}",
+	"mediafiles.rename.soundFollows": "{from} soinu-fitxategia: atzetik doa, izen berriarekin: {to}"
 }

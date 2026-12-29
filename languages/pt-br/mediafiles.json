@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Agora corresponde a {name}",
 	"mediafiles.match.doneBody.movie": "Renomear arquivos dá o novo nome aos arquivos",
 	"mediafiles.match.doneBody.show": "Os arquivos sem episódio correspondente aparecem na aba Biblioteca",
-	"mediafiles.match.doneBody.artist": "Os arquivos estão sendo colocados nos novos álbuns"
+	"mediafiles.match.doneBody.artist": "Os arquivos estão sendo colocados nos novos álbuns",
+	"mediafiles.rename.soundMoves": "Arquivo de áudio {from}: → {to}",
+	"mediafiles.rename.soundStays": "Arquivo de áudio {from}: fica onde está, {why}",
+	"mediafiles.rename.soundFollows": "Arquivo de áudio {from}: acompanha como {to}"
 }

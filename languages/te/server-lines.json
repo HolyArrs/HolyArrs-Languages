@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ఏ ఫైల్ తరలించబడదు, పేరు మారదు",
 	"server.migrate.its-library-folder-is-not-on-2": "దాని లైబ్రరీ ఫోల్డర్ {library} ఈ సర్వర్‌లో లేదు, దాన్ని చేర్చడానికి ఇక్కడ {folderkind} లైబ్రరీ ఫోల్డర్ కూడా లేదు; ఒకటి జోడించి మళ్లీ దిగుమతి చేయండి",
 	"server.migrate.nothing-is-added-to-it-looks": "{folder}కి ఏదీ జోడించబడదు: దాని డ్రైవ్ లేదా షేర్ మౌంట్ కానట్లు ఉంది. ఫోల్డర్ ఉన్నది ఉన్నట్లే సరైనదైతే, దాన్ని జోడించండి లేదా సెట్టింగ్‌లు › లైబ్రరీలులో «ఈ డ్రైవ్ వాడండి» ఎంచుకుని, ఆపై మళ్లీ దిగుమతి చేయండి",
-	"server.migrate.it-looks-like-the-drive-or": "{library} డ్రైవ్ లేదా షేర్ మౌంట్ కానట్లు ఉంది; మౌంట్ అయిన తర్వాత, టైటిల్ పేజీలో 4K కాపీని జోడించండి"
+	"server.migrate.it-looks-like-the-drive-or": "{library} డ్రైవ్ లేదా షేర్ మౌంట్ కానట్లు ఉంది; మౌంట్ అయిన తర్వాత, టైటిల్ పేజీలో 4K కాపీని జోడించండి",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "పంపడం విరమించబడింది; మరో రిలీజ్ ఎంచుకునే ముందు డౌన్‌లోడర్‌ను పరిశీలించండి",
+	"server.sources.automatic-downloads-are-off": "ఆటోమేటిక్ డౌన్‌లోడ్‌లు ఆఫ్‌లో ఉన్నాయి",
+	"server.sources.no-torrent-downloader-is-set-up": "torrent డౌన్‌లోడర్ ఏదీ సెటప్ చేయలేదు",
+	"server.sources.no-usenet-downloader-is-set-up": "Usenet డౌన్‌లోడర్ ఏదీ సెటప్ చేయలేదు",
+	"server.sources.the-search-stopped-before-it-finished": "శోధన పూర్తికాకముందే ఆగిపోయింది",
+	"server.importer.the-movie-is-in-files-and-2": "సినిమా {n} ఫైల్‌లలో ఉంది, HolyArrs ఒక సినిమాకు ఒకే ఫైల్ ఉంచుతుంది"
 }

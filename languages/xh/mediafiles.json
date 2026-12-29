@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "Ifayile yetreyila sele ikho",
 	"mediafiles.trailer.none": "Akukho treyila ifunyenweyo yesi sihloko",
 	"mediafiles.trailer.failed": "Akukwazekanga ukuyidawunlowuda. Zama kwakhona kamva.",
-	"mediafiles.trailer.couldNot": "Akukwazekanga ukuqalisa ukudawunlowuda"
+	"mediafiles.trailer.couldNot": "Akukwazekanga ukuqalisa ukudawunlowuda",
+	"mediafiles.rename.soundMoves": "Ifayile yesandi {from}: → {to}",
+	"mediafiles.rename.soundStays": "Ifayile yesandi {from}: iyahlala, {why}",
+	"mediafiles.rename.soundFollows": "Ifayile yesandi {from}: iyalandela njenge-{to}"
 }

@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "دانلودها",
 	"ui.settingsGroups.naming": "فایل‌ها و پوشه‌ها",
 	"ui.settingsGroups.metadata": "جزئیات",
-	"ui.settingsGroups.danger": "خطر"
+	"ui.settingsGroups.danger": "خطر",
+	"ui.form.saveFailed": "ذخیره {name} انجام نشد",
+	"ui.form.removeFailed": "حذف {name} انجام نشد"
 }

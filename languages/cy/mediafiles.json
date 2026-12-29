@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Bellach wedi'i baru â {name}",
 	"mediafiles.match.doneBody.movie": "Mae Ailenwi ffeiliau yn rhoi'r enw newydd i'w ffeiliau",
 	"mediafiles.match.doneBody.show": "Mae ffeiliau heb bennod yn cyfateb wedi'u rhestru yn nhab y Llyfrgell",
-	"mediafiles.match.doneBody.artist": "Mae ei ffeiliau'n cael eu rhoi ar yr albymau newydd"
+	"mediafiles.match.doneBody.artist": "Mae ei ffeiliau'n cael eu rhoi ar yr albymau newydd",
+	"mediafiles.rename.soundMoves": "Ffeil sain {from}: → {to}",
+	"mediafiles.rename.soundStays": "Ffeil sain {from}: yn aros, {why}",
+	"mediafiles.rename.soundFollows": "Ffeil sain {from}: yn dilyn fel {to}"
 }

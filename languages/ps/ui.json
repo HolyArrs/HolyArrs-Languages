@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "ډاونلوډونه",
 	"ui.settingsGroups.naming": "فایلونه او فولډرونه",
 	"ui.settingsGroups.metadata": "جزیات",
-	"ui.settingsGroups.danger": "خطر"
+	"ui.settingsGroups.danger": "خطر",
+	"ui.form.saveFailed": "{name} خوندي نه شو",
+	"ui.form.removeFailed": "{name} لرې نه شو"
 }

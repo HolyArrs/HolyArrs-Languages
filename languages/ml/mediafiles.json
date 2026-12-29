@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "ഇപ്പോൾ {name} ആയി പൊരുത്തപ്പെടുത്തി",
 	"mediafiles.match.doneBody.movie": "ഫയലുകളുടെ പേരുമാറ്റുക അതിന്റെ ഫയലുകൾക്ക് പുതിയ പേര് നൽകും",
 	"mediafiles.match.doneBody.show": "ചേരുന്ന എപ്പിസോഡ് ഇല്ലാത്ത ഫയലുകൾ ലൈബ്രറി ടാബിൽ കാണാം",
-	"mediafiles.match.doneBody.artist": "അതിന്റെ ഫയലുകൾ പുതിയ ആൽബങ്ങളിൽ വെച്ചുകൊണ്ടിരിക്കുന്നു"
+	"mediafiles.match.doneBody.artist": "അതിന്റെ ഫയലുകൾ പുതിയ ആൽബങ്ങളിൽ വെച്ചുകൊണ്ടിരിക്കുന്നു",
+	"mediafiles.rename.soundMoves": "സൗണ്ട് ഫയൽ {from}: → {to}",
+	"mediafiles.rename.soundStays": "സൗണ്ട് ഫയൽ {from}: അവിടെത്തന്നെ തുടരും, {why}",
+	"mediafiles.rename.soundFollows": "സൗണ്ട് ഫയൽ {from}: {to} എന്ന പേരിൽ ഒപ്പം നീങ്ങും"
 }

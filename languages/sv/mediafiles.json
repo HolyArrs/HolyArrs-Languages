@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Nu matchad mot {name}",
 	"mediafiles.match.doneBody.movie": "Byt namn på filer ger filerna det nya namnet",
 	"mediafiles.match.doneBody.show": "Filer utan matchande avsnitt listas på fliken Bibliotek",
-	"mediafiles.match.doneBody.artist": "Filerna placeras på de nya albumen"
+	"mediafiles.match.doneBody.artist": "Filerna placeras på de nya albumen",
+	"mediafiles.rename.soundMoves": "Ljudfil {from}: → {to}",
+	"mediafiles.rename.soundStays": "Ljudfil {from}: ligger kvar, {why}",
+	"mediafiles.rename.soundFollows": "Ljudfil {from}: följer med som {to}"
 }

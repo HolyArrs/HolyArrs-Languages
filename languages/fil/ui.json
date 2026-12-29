@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Mga Download",
 	"ui.settingsGroups.naming": "Mga file at folder",
 	"ui.settingsGroups.metadata": "Mga detalye",
-	"ui.settingsGroups.danger": "Panganib"
+	"ui.settingsGroups.danger": "Panganib",
+	"ui.form.saveFailed": "Hindi ma-save ang {name}",
+	"ui.form.removeFailed": "Hindi maalis ang {name}"
 }

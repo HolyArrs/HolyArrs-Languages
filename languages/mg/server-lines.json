@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; tsy misy rakitra afindra na ovana anarana",
 	"server.migrate.its-library-folder-is-not-on-2": "tsy ao amin'ity server ity ny lahatahirin'ny Tahiry {library}, ary tsy misy lahatahirin'ny Tahiry {folderkind} eto hanampiana azy; ampio iray dia ampidiro indray",
 	"server.migrate.nothing-is-added-to-it-looks": "tsy misy ampiana ao amin'ny {folder}: toa tsy mifandray ny kapila na ny lahatahiry zaraina misy azy. Raha marina ny lahatahiry araka ny maha izy azy, ampio izy na safidio Ampiasao ity kapila ity ao amin'ny Fikirana › Tahiry, dia ampidiro indray",
-	"server.migrate.it-looks-like-the-drive-or": "toa tsy mifandray ny kapila na ny lahatahiry zaraina an'ny {library}; rehefa mifandray izy, ampio ny dika 4K eo amin'ny pejin'ny lohateny"
+	"server.migrate.it-looks-like-the-drive-or": "toa tsy mifandray ny kapila na ny lahatahiry zaraina an'ny {library}; rehefa mifandray izy, ampio ny dika 4K eo amin'ny pejin'ny lohateny",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "najanona ny fandefasana; zahao ny Mpisintona alohan'ny hisafidianana famoahana hafa",
+	"server.sources.automatic-downloads-are-off": "tsy mandeha ny fisintonana ho azy",
+	"server.sources.no-torrent-downloader-is-set-up": "tsy misy Mpisintona torrent voaomana",
+	"server.sources.no-usenet-downloader-is-set-up": "tsy misy Mpisintona Usenet voaomana",
+	"server.sources.the-search-stopped-before-it-finished": "nijanona talohan'ny nahavitany ny fikarohana",
+	"server.importer.the-movie-is-in-files-and-2": "mizara ho rakitra {n} ny sarimihetsika, nefa rakitra iray isaky ny sarimihetsika no tazonin'ny HolyArrs"
 }

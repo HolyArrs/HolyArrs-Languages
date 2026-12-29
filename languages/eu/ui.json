@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Deskargak",
 	"ui.settingsGroups.naming": "Fitxategiak eta karpetak",
 	"ui.settingsGroups.metadata": "Xehetasunak",
-	"ui.settingsGroups.danger": "Arriskua"
+	"ui.settingsGroups.danger": "Arriskua",
+	"ui.form.saveFailed": "Ezin izan da gorde: {name}",
+	"ui.form.removeFailed": "Ezin izan da kendu: {name}"
 }

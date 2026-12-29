@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Undeuran",
 	"ui.settingsGroups.naming": "Berkas jeung folder",
 	"ui.settingsGroups.metadata": "Rincian",
-	"ui.settingsGroups.danger": "Bahaya"
+	"ui.settingsGroups.danger": "Bahaya",
+	"ui.form.saveFailed": "Teu bisa nyimpen {name}",
+	"ui.form.removeFailed": "Teu bisa ngaluarkeun {name}"
 }

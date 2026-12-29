@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; er wordt geen bestand verplaatst of hernoemd",
 	"server.migrate.its-library-folder-is-not-on-2": "de bibliotheekmap {library} staat niet op deze server, en er is hier geen bibliotheekmap voor {folderkind} om het aan toe te voegen; voeg er een toe en importeer opnieuw",
 	"server.migrate.nothing-is-added-to-it-looks": "er wordt niets toegevoegd aan {folder}: het lijkt erop dat de schijf of share niet gemount is. Als de map goed is zoals hij is, voeg hem toe of kies Deze schijf gebruiken in Instellingen › Bibliotheken en importeer daarna opnieuw",
-	"server.migrate.it-looks-like-the-drive-or": "het lijkt erop dat de schijf of share van {library} niet gemount is; voeg zodra dat wel zo is de 4K-kopie toe op de titelpagina"
+	"server.migrate.it-looks-like-the-drive-or": "het lijkt erop dat de schijf of share van {library} niet gemount is; voeg zodra dat wel zo is de 4K-kopie toe op de titelpagina",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "verzenden opgegeven; controleer de downloader voordat je een andere release kiest",
+	"server.sources.automatic-downloads-are-off": "automatische downloads staan uit",
+	"server.sources.no-torrent-downloader-is-set-up": "er is geen torrent-downloader ingesteld",
+	"server.sources.no-usenet-downloader-is-set-up": "er is geen Usenet-downloader ingesteld",
+	"server.sources.the-search-stopped-before-it-finished": "de zoekopdracht stopte voordat die klaar was",
+	"server.importer.the-movie-is-in-files-and-2": "de film staat in {n} bestanden, en HolyArrs bewaart één bestand per film"
 }

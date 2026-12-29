@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "ダウンロード",
 	"ui.settingsGroups.naming": "ファイルとフォルダー",
 	"ui.settingsGroups.metadata": "詳細",
-	"ui.settingsGroups.danger": "危険な操作"
+	"ui.settingsGroups.danger": "危険な操作",
+	"ui.form.saveFailed": "{name} を保存できませんでした",
+	"ui.form.removeFailed": "{name} を削除できませんでした"
 }

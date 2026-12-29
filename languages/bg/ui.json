@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Изтегляния",
 	"ui.settingsGroups.naming": "Файлове и папки",
 	"ui.settingsGroups.metadata": "Подробности",
-	"ui.settingsGroups.danger": "Опасна зона"
+	"ui.settingsGroups.danger": "Опасна зона",
+	"ui.form.saveFailed": "{name} не можа да бъде запазено",
+	"ui.form.removeFailed": "{name} не можа да бъде премахнато"
 }

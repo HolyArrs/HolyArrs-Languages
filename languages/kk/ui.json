@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Жүктеулер",
 	"ui.settingsGroups.naming": "Файлдар мен қалталар",
 	"ui.settingsGroups.metadata": "Мәліметтер",
-	"ui.settingsGroups.danger": "Қауіпті аймақ"
+	"ui.settingsGroups.danger": "Қауіпті аймақ",
+	"ui.form.saveFailed": "{name} сақталмады",
+	"ui.form.removeFailed": "{name} жойылмады"
 }

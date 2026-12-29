@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; neniu dosiero estas movata aŭ renomata",
 	"server.migrate.its-library-folder-is-not-on-2": "ĝia biblioteka dosierujo {library} ne estas en ĉi tiu servilo, kaj ĉi tie estas neniu biblioteka dosierujo ({folderkind}), al kiu aldoni ĝin; aldonu tian kaj importu denove",
 	"server.migrate.nothing-is-added-to-it-looks": "nenio estas aldonata al {folder}: ŝajnas, ke ĝia disko aŭ kundividata dosierujo ne estas muntita. Se la dosierujo estas ĝusta tia, kia ĝi estas, aldonu ĝin aŭ elektu Uzi ĉi tiun diskon en Agordoj › Bibliotekoj, kaj poste importu denove",
-	"server.migrate.it-looks-like-the-drive-or": "ŝajnas, ke la disko aŭ kundividata dosierujo de {library} ne estas muntita; post kiam ĝi estos muntita, aldonu la 4K-kopion sur la paĝo de la titolo"
+	"server.migrate.it-looks-like-the-drive-or": "ŝajnas, ke la disko aŭ kundividata dosierujo de {library} ne estas muntita; post kiam ĝi estos muntita, aldonu la 4K-kopion sur la paĝo de la titolo",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "sendado forlasita; kontrolu la elŝutilon antaŭ ol elekti alian eldonon",
+	"server.sources.automatic-downloads-are-off": "aŭtomataj elŝutoj estas malŝaltitaj",
+	"server.sources.no-torrent-downloader-is-set-up": "neniu torrent-elŝutilo estas agordita",
+	"server.sources.no-usenet-downloader-is-set-up": "neniu Usenet-elŝutilo estas agordita",
+	"server.sources.the-search-stopped-before-it-finished": "la serĉo haltis antaŭ ol ĝi finiĝis",
+	"server.importer.the-movie-is-in-files-and-2": "la filmo estas en {n} dosieroj, kaj HolyArrs konservas unu dosieron por filmo"
 }

@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "Et gëtt schonn en Trailerfichier",
 	"mediafiles.trailer.none": "Keen Trailer fir dësen Titel fonnt",
 	"mediafiles.trailer.failed": "Konnt en net eroflueden. Probéier et spéider nach eng Kéier.",
-	"mediafiles.trailer.couldNot": "Konnt den Download net starten"
+	"mediafiles.trailer.couldNot": "Konnt den Download net starten",
+	"mediafiles.rename.soundMoves": "Tounfichier {from}: → {to}",
+	"mediafiles.rename.soundStays": "Tounfichier {from}: bleift, {why}",
+	"mediafiles.rename.soundFollows": "Tounfichier {from}: geet mat als {to}"
 }

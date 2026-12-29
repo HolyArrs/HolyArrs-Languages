@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Undhuhan",
 	"ui.settingsGroups.naming": "File lan folder",
 	"ui.settingsGroups.metadata": "Rincian",
-	"ui.settingsGroups.danger": "Bebaya"
+	"ui.settingsGroups.danger": "Bebaya",
+	"ui.form.saveFailed": "Ora bisa nyimpen {name}",
+	"ui.form.removeFailed": "Ora bisa nyopot {name}"
 }

@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Teraz priradené k {name}",
 	"mediafiles.match.doneBody.movie": "Premenovanie súborov dá jeho súborom nový názov",
 	"mediafiles.match.doneBody.show": "Súbory bez zodpovedajúcej epizódy sú uvedené na karte Knižnica",
-	"mediafiles.match.doneBody.artist": "Jeho súbory sa zaraďujú do nových albumov"
+	"mediafiles.match.doneBody.artist": "Jeho súbory sa zaraďujú do nových albumov",
+	"mediafiles.rename.soundMoves": "Zvukový súbor {from}: → {to}",
+	"mediafiles.rename.soundStays": "Zvukový súbor {from}: zostáva, {why}",
+	"mediafiles.rename.soundFollows": "Zvukový súbor {from}: presunie sa spolu ako {to}"
 }

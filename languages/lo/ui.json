@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "ດາວໂຫຼດ",
 	"ui.settingsGroups.naming": "ໄຟລ໌ ແລະ ໂຟນເດີ",
 	"ui.settingsGroups.metadata": "ລາຍລະອຽດ",
-	"ui.settingsGroups.danger": "ອັນຕະລາຍ"
+	"ui.settingsGroups.danger": "ອັນຕະລາຍ",
+	"ui.form.saveFailed": "ບໍ່ສາມາດບັນທຶກ {name} ໄດ້",
+	"ui.form.removeFailed": "ບໍ່ສາມາດເອົາ {name} ອອກໄດ້"
 }

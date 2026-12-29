@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; hech bir fayl ko‘chirilmaydi va nomi o‘zgartirilmaydi",
 	"server.migrate.its-library-folder-is-not-on-2": "uning {library} Kutubxona papkasi bu serverda yo‘q va bu yerda uni qo‘shish uchun {folderkind} Kutubxona papkasi ham yo‘q; bittasini qo‘shib, qayta import qiling",
 	"server.migrate.nothing-is-added-to-it-looks": "{folder} papkasiga hech narsa qo‘shilmaydi: uning diski yoki tarmoq papkasi ulanmaganga o‘xshaydi. Agar papka shundayligicha to‘g‘ri bo‘lsa, uni qo‘shing yoki Sozlamalar › Kutubxonalar bo‘limida “Shu diskni ishlatish” ni tanlang, so‘ng qayta import qiling",
-	"server.migrate.it-looks-like-the-drive-or": "{library} diski yoki tarmoq papkasi ulanmaganga o‘xshaydi; u ulangach, 4K nusxani nom sahifasida qo‘shing"
+	"server.migrate.it-looks-like-the-drive-or": "{library} diski yoki tarmoq papkasi ulanmaganga o‘xshaydi; u ulangach, 4K nusxani nom sahifasida qo‘shing",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "yuborishdan voz kechildi; boshqa Reliz tanlashdan oldin Yuklovchini tekshiring",
+	"server.sources.automatic-downloads-are-off": "avtomatik yuklab olish o‘chirilgan",
+	"server.sources.no-torrent-downloader-is-set-up": "hech qanday torrent Yuklovchi sozlanmagan",
+	"server.sources.no-usenet-downloader-is-set-up": "hech qanday Usenet Yuklovchi sozlanmagan",
+	"server.sources.the-search-stopped-before-it-finished": "qidiruv tugamasdan to‘xtab qoldi",
+	"server.importer.the-movie-is-in-files-and-2": "film {n} ta faylda, HolyArrs esa bitta film uchun bitta fayl saqlaydi"
 }

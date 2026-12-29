@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ບໍ່ມີໄຟລ໌ໃດຖືກຍ້າຍ ຫຼື ປ່ຽນຊື່",
 	"server.migrate.its-library-folder-is-not-on-2": "ໂຟນເດີຄັງສື່ {library} ບໍ່ຢູ່ໃນເຊີບເວີນີ້ ແລະ ບ່ອນນີ້ບໍ່ມີໂຟນເດີຄັງສື່ {folderkind} ໃຫ້ເພີ່ມໃສ່; ໃຫ້ເພີ່ມໂຟນເດີ ແລ້ວນຳເຂົ້າອີກຄັ້ງ",
 	"server.migrate.nothing-is-added-to-it-looks": "ບໍ່ມີຫຍັງຖືກເພີ່ມໃສ່ {folder}: ເບິ່ງຄືວ່າດິສກ໌ ຫຼື ໂຟນເດີເຄືອຂ່າຍຂອງມັນບໍ່ໄດ້ mount. ຖ້າໂຟນເດີຖືກຕ້ອງຕາມທີ່ເປັນຢູ່, ໃຫ້ເພີ່ມມັນ ຫຼື ເລືອກ ໃຊ້ດິສກ໌ນີ້ ໃນ ການຕັ້ງຄ່າ › ຄັງສື່, ແລ້ວນຳເຂົ້າອີກຄັ້ງ",
-	"server.migrate.it-looks-like-the-drive-or": "ເບິ່ງຄືວ່າດິສກ໌ ຫຼື ໂຟນເດີເຄືອຂ່າຍຂອງ {library} ບໍ່ໄດ້ mount; ເມື່ອ mount ແລ້ວ, ໃຫ້ເພີ່ມສຳເນົາ 4K ໃນໜ້າຂອງເລື່ອງນັ້ນ"
+	"server.migrate.it-looks-like-the-drive-or": "ເບິ່ງຄືວ່າດິສກ໌ ຫຼື ໂຟນເດີເຄືອຂ່າຍຂອງ {library} ບໍ່ໄດ້ mount; ເມື່ອ mount ແລ້ວ, ໃຫ້ເພີ່ມສຳເນົາ 4K ໃນໜ້າຂອງເລື່ອງນັ້ນ",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "ຍົກເລີກການສົ່ງແລ້ວ; ກວດແອັບດາວໂຫຼດກ່ອນເລືອກຣີລີສອື່ນ",
+	"server.sources.automatic-downloads-are-off": "ການດາວໂຫຼດອັດຕະໂນມັດປິດຢູ່",
+	"server.sources.no-torrent-downloader-is-set-up": "ຍັງບໍ່ໄດ້ຕັ້ງຄ່າແອັບດາວໂຫຼດ torrent",
+	"server.sources.no-usenet-downloader-is-set-up": "ຍັງບໍ່ໄດ້ຕັ້ງຄ່າແອັບດາວໂຫຼດ Usenet",
+	"server.sources.the-search-stopped-before-it-finished": "ການຊອກຫາຢຸດກ່ອນຈະສຳເລັດ",
+	"server.importer.the-movie-is-in-files-and-2": "ຮູບເງົານີ້ແຍກເປັນ {n} ໄຟລ໌, ແຕ່ HolyArrs ເກັບໄຟລ໌ດຽວຕໍ່ຮູບເງົາ"
 }

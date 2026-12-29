@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; कोई फ़ाइल न हटाई जाती है, न उसका नाम बदलता है",
 	"server.migrate.its-library-folder-is-not-on-2": "इसका लाइब्रेरी फ़ोल्डर {library} इस सर्वर पर नहीं है, और इसे जोड़ने के लिए यहां कोई {folderkind} लाइब्रेरी फ़ोल्डर नहीं है; एक जोड़ें और फिर से इंपोर्ट करें",
 	"server.migrate.nothing-is-added-to-it-looks": "{folder} में कुछ नहीं जोड़ा जा रहा: लगता है इसकी ड्राइव या शेयर माउंट नहीं है। अगर फ़ोल्डर जैसा है वैसा ही सही है, तो उसे जोड़ें या सेटिंग › लाइब्रेरी में यह ड्राइव इस्तेमाल करें चुनें, फिर दोबारा इंपोर्ट करें",
-	"server.migrate.it-looks-like-the-drive-or": "लगता है {library} की ड्राइव या शेयर माउंट नहीं है; माउंट होने के बाद, टाइटल पेज पर 4K कॉपी जोड़ें"
+	"server.migrate.it-looks-like-the-drive-or": "लगता है {library} की ड्राइव या शेयर माउंट नहीं है; माउंट होने के बाद, टाइटल पेज पर 4K कॉपी जोड़ें",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "भेजना छोड़ दिया गया; दूसरी रिलीज़ चुनने से पहले डाउनलोडर जांचें",
+	"server.sources.automatic-downloads-are-off": "अपने आप डाउनलोड बंद हैं",
+	"server.sources.no-torrent-downloader-is-set-up": "कोई टोरेंट डाउनलोडर सेट नहीं है",
+	"server.sources.no-usenet-downloader-is-set-up": "कोई Usenet डाउनलोडर सेट नहीं है",
+	"server.sources.the-search-stopped-before-it-finished": "खोज पूरी होने से पहले रुक गई",
+	"server.importer.the-movie-is-in-files-and-2": "फ़िल्म {n} फ़ाइलों में है, और HolyArrs एक फ़िल्म के लिए एक ही फ़ाइल रखता है"
 }

@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; אף קובץ לא מועבר ושמו לא משתנה",
 	"server.migrate.its-library-folder-is-not-on-2": "תיקיית הספרייה שלו {library} לא נמצאת בשרת הזה, ואין כאן תיקיית ספרייה של {folderkind} להוסיף אותו אליה; הוסף אחת וייבא שוב",
 	"server.migrate.nothing-is-added-to-it-looks": "שום דבר לא נוסף אל {folder}: נראה שהכונן או השיתוף שלה לא מחובר. אם התיקייה נכונה כמו שהיא, הוסף אותה או בחר «שימוש בכונן הזה» בהגדרות › ספריות, ואז ייבא שוב",
-	"server.migrate.it-looks-like-the-drive-or": "נראה שהכונן או השיתוף של {library} לא מחובר; אחרי שיחובר, הוסף את עותק 4K בדף הכותר"
+	"server.migrate.it-looks-like-the-drive-or": "נראה שהכונן או השיתוף של {library} לא מחובר; אחרי שיחובר, הוסף את עותק 4K בדף הכותר",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "השליחה ננטשה; בדוק את המוריד לפני בחירת ריליז אחר",
+	"server.sources.automatic-downloads-are-off": "ההורדות האוטומטיות כבויות",
+	"server.sources.no-torrent-downloader-is-set-up": "לא הוגדר מוריד טורנט",
+	"server.sources.no-usenet-downloader-is-set-up": "לא הוגדר מוריד Usenet",
+	"server.sources.the-search-stopped-before-it-finished": "החיפוש נעצר לפני שהסתיים",
+	"server.importer.the-movie-is-in-files-and-2": "הסרט נמצא ב-{n} קבצים, ו-HolyArrs שומר קובץ אחד לסרט"
 }

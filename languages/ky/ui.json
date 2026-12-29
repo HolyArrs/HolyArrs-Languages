@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Жүктөөлөр",
 	"ui.settingsGroups.naming": "Файлдар жана папкалар",
 	"ui.settingsGroups.metadata": "Чоо-жайы",
-	"ui.settingsGroups.danger": "Кооптуу аймак"
+	"ui.settingsGroups.danger": "Кооптуу аймак",
+	"ui.form.saveFailed": "{name} сакталган жок",
+	"ui.form.removeFailed": "{name} алып салынган жок"
 }

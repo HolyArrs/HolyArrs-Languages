@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; engin skrá er færð eða endurnefnd",
 	"server.migrate.its-library-folder-is-not-on-2": "safnmappan {library} er ekki á þessum þjóni og hér er engin safnmappa fyrir {folderkind} til að bæta því í; bættu einni við og flyttu inn aftur",
 	"server.migrate.nothing-is-added-to-it-looks": "engu er bætt við {folder}: svo virðist sem diskur eða sameign hennar sé ekki tengd. Ef mappan er rétt eins og hún er skaltu bæta henni við eða velja „Nota þetta drif“ í Stillingar › Söfn og flytja svo inn aftur",
-	"server.migrate.it-looks-like-the-drive-or": "svo virðist sem diskur eða sameign {library} sé ekki tengd; þegar hún er tengd skaltu bæta 4K-eintakinu við á síðu titilsins"
+	"server.migrate.it-looks-like-the-drive-or": "svo virðist sem diskur eða sameign {library} sé ekki tengd; þegar hún er tengd skaltu bæta 4K-eintakinu við á síðu titilsins",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "hætt við sendingu; skoðaðu niðurhalarann áður en þú velur aðra útgáfu",
+	"server.sources.automatic-downloads-are-off": "slökkt er á sjálfvirku niðurhali",
+	"server.sources.no-torrent-downloader-is-set-up": "enginn torrent-niðurhalari er uppsettur",
+	"server.sources.no-usenet-downloader-is-set-up": "enginn Usenet-niðurhalari er uppsettur",
+	"server.sources.the-search-stopped-before-it-finished": "leitin stöðvaðist áður en henni lauk",
+	"server.importer.the-movie-is-in-files-and-2": "kvikmyndin er í {n} skrám en HolyArrs geymir eina skrá fyrir hverja kvikmynd"
 }

@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; никой файл не се мести и не се преименува",
 	"server.migrate.its-library-folder-is-not-on-2": "неговата папка в библиотеката {library} не е на този сървър и тук няма папка {folderkind} в библиотеката, към която да се добави; добавете такава и импортирайте отново",
 	"server.migrate.nothing-is-added-to-it-looks": "нищо не се добавя в {folder}: изглежда нейният диск или споделена папка не са монтирани. Ако папката е правилна такава, каквато е, добавете я или изберете „Използвай този диск“ в Настройки › Библиотеки, след което импортирайте отново",
-	"server.migrate.it-looks-like-the-drive-or": "изглежда дискът или споделената папка на {library} не са монтирани; щом бъдат, добавете 4K копието от страницата на заглавието"
+	"server.migrate.it-looks-like-the-drive-or": "изглежда дискът или споделената папка на {library} не са монтирани; щом бъдат, добавете 4K копието от страницата на заглавието",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "изпращането е изоставено; проверете програмата за изтегляне, преди да изберете друг релийз",
+	"server.sources.automatic-downloads-are-off": "автоматичните изтегляния са изключени",
+	"server.sources.no-torrent-downloader-is-set-up": "не е настроена torrent програма за изтегляне",
+	"server.sources.no-usenet-downloader-is-set-up": "не е настроена Usenet програма за изтегляне",
+	"server.sources.the-search-stopped-before-it-finished": "търсенето спря, преди да приключи",
+	"server.importer.the-movie-is-in-files-and-2": "филмът е в {n} файла, а HolyArrs пази един файл за филм"
 }

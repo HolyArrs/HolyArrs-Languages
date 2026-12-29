@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Stahování",
 	"ui.settingsGroups.naming": "Soubory a složky",
 	"ui.settingsGroups.metadata": "Podrobnosti",
-	"ui.settingsGroups.danger": "Nebezpečná zóna"
+	"ui.settingsGroups.danger": "Nebezpečná zóna",
+	"ui.form.saveFailed": "{name} se nepodařilo uložit",
+	"ui.form.removeFailed": "{name} se nepodařilo odebrat"
 }

@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; hiçbir dosya taşınmaz veya yeniden adlandırılmaz",
 	"server.migrate.its-library-folder-is-not-on-2": "{library} Kütüphane klasörü bu sunucuda yok ve burada ekleneceği bir {folderkind} Kütüphane klasörü de yok; bir tane ekleyip yeniden içe aktarın",
 	"server.migrate.nothing-is-added-to-it-looks": "{folder} klasörüne hiçbir şey eklenmiyor: sürücüsü ya da paylaşımı bağlanmamış gibi görünüyor. Klasör bu haliyle doğruysa onu ekleyin ya da Ayarlar › Kütüphaneler bölümünde Bu sürücüyü kullan seçeneğini seçin, ardından yeniden içe aktarın",
-	"server.migrate.it-looks-like-the-drive-or": "{library} için sürücü ya da paylaşım bağlanmamış gibi görünüyor; bağlandıktan sonra 4K kopyayı yapım sayfasından ekleyin"
+	"server.migrate.it-looks-like-the-drive-or": "{library} için sürücü ya da paylaşım bağlanmamış gibi görünüyor; bağlandıktan sonra 4K kopyayı yapım sayfasından ekleyin",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "gönderimden vazgeçildi; başka bir Sürüm adayı seçmeden önce İndiriciyi kontrol et",
+	"server.sources.automatic-downloads-are-off": "otomatik indirmeler kapalı",
+	"server.sources.no-torrent-downloader-is-set-up": "kurulu bir torrent İndiricisi yok",
+	"server.sources.no-usenet-downloader-is-set-up": "kurulu bir Usenet İndiricisi yok",
+	"server.sources.the-search-stopped-before-it-finished": "arama bitmeden durdu",
+	"server.importer.the-movie-is-in-files-and-2": "film {n} dosya halinde, HolyArrs ise bir film için tek dosya tutar"
 }

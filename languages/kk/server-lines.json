@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ешбір файл жылжытылмайды және атауы өзгермейді",
 	"server.migrate.its-library-folder-is-not-on-2": "оның {library} Кітапхана қалтасы бұл серверде жоқ және оны қосатын {folderkind} Кітапхана қалтасы мұнда жоқ; біреуін қосып, қайта импорттаңыз",
 	"server.migrate.nothing-is-added-to-it-looks": "{folder} қалтасына ештеңе қосылмайды: оның дискі немесе ортақ қалтасы қосылмаған сияқты. Қалта осы күйінде дұрыс болса, оны қосыңыз немесе Баптаулар › Кітапханалар бөлімінде «Осы дискіні қолдану» түймесін таңдаңыз, содан кейін қайта импорттаңыз",
-	"server.migrate.it-looks-like-the-drive-or": "{library} дискі немесе ортақ қалтасы қосылмаған сияқты; қосылғаннан кейін атау бетінде 4K көшірмесін қосыңыз"
+	"server.migrate.it-looks-like-the-drive-or": "{library} дискі немесе ортақ қалтасы қосылмаған сияқты; қосылғаннан кейін атау бетінде 4K көшірмесін қосыңыз",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "жіберуден бас тартылды; басқа релиз таңдамас бұрын Жүктеушіні тексеріңіз",
+	"server.sources.automatic-downloads-are-off": "автоматты жүктеулер өшірулі",
+	"server.sources.no-torrent-downloader-is-set-up": "торрент Жүктеушісі бапталмаған",
+	"server.sources.no-usenet-downloader-is-set-up": "Usenet Жүктеушісі бапталмаған",
+	"server.sources.the-search-stopped-before-it-finished": "іздеу аяқталмай тоқтап қалды",
+	"server.importer.the-movie-is-in-files-and-2": "фильм {n} файлда, ал HolyArrs бір фильм үшін бір файл сақтайды"
 }

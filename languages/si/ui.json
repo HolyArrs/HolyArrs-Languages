@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "බාගැනීම්",
 	"ui.settingsGroups.naming": "ගොනු සහ ෆෝල්ඩර",
 	"ui.settingsGroups.metadata": "විස්තර",
-	"ui.settingsGroups.danger": "අන්තරාය"
+	"ui.settingsGroups.danger": "අන්තරාය",
+	"ui.form.saveFailed": "{name} සුරැකීමට නොහැකි විය",
+	"ui.form.removeFailed": "{name} ඉවත් කිරීමට නොහැකි විය"
 }

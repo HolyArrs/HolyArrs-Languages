@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Ara coincideix amb {name}",
 	"mediafiles.match.doneBody.movie": "Amb Canvia el nom dels fitxers, els seus fitxers reben el nom nou",
 	"mediafiles.match.doneBody.show": "Els fitxers sense cap episodi que coincideixi surten a la pestanya Biblioteca",
-	"mediafiles.match.doneBody.artist": "Els seus fitxers s'estan situant als àlbums nous"
+	"mediafiles.match.doneBody.artist": "Els seus fitxers s'estan situant als àlbums nous",
+	"mediafiles.rename.soundMoves": "Fitxer de so {from}: → {to}",
+	"mediafiles.rename.soundStays": "Fitxer de so {from}: es queda, {why}",
+	"mediafiles.rename.soundFollows": "Fitxer de so {from}: el segueix com a {to}"
 }

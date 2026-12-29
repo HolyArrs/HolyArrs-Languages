@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Letöltések",
 	"ui.settingsGroups.naming": "Fájlok és mappák",
 	"ui.settingsGroups.metadata": "Részletek",
-	"ui.settingsGroups.danger": "Veszélyes"
+	"ui.settingsGroups.danger": "Veszélyes",
+	"ui.form.saveFailed": "Nem sikerült menteni: {name}",
+	"ui.form.removeFailed": "Nem sikerült eltávolítani: {name}"
 }

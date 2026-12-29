@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Atsisiuntimai",
 	"ui.settingsGroups.naming": "Failai ir aplankai",
 	"ui.settingsGroups.metadata": "Duomenys",
-	"ui.settingsGroups.danger": "Pavojus"
+	"ui.settingsGroups.danger": "Pavojus",
+	"ui.form.saveFailed": "Nepavyko išsaugoti: {name}",
+	"ui.form.removeFailed": "Nepavyko pašalinti: {name}"
 }

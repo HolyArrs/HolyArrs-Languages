@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "File trailer wis ana ing kana",
 	"mediafiles.trailer.none": "Ora ana trailer sing ketemu kanggo judhul iki",
 	"mediafiles.trailer.failed": "Ora bisa ngundhuh trailer. Coba manèh mengko.",
-	"mediafiles.trailer.couldNot": "Ora bisa miwiti undhuhan"
+	"mediafiles.trailer.couldNot": "Ora bisa miwiti undhuhan",
+	"mediafiles.rename.soundMoves": "Filé swara {from}: → {to}",
+	"mediafiles.rename.soundStays": "Filé swara {from}: tetep, {why}",
+	"mediafiles.rename.soundFollows": "Filé swara {from}: mèlu dadi {to}"
 }

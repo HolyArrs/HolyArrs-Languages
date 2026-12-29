@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "ডাউনলোড",
 	"ui.settingsGroups.naming": "ফাইল ও ফোল্ডার",
 	"ui.settingsGroups.metadata": "বিস্তারিত",
-	"ui.settingsGroups.danger": "বিপজ্জনক"
+	"ui.settingsGroups.danger": "বিপজ্জনক",
+	"ui.form.saveFailed": "{name} সেভ করা যায়নি",
+	"ui.form.removeFailed": "{name} সরানো যায়নি"
 }

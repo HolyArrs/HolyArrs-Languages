@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "अब {name} सँग मिलाइएको छ",
 	"mediafiles.match.doneBody.movie": "\"फाइलहरूको नाम बदल्नुहोस्\" ले यसका फाइललाई नयाँ नाम दिन्छ",
 	"mediafiles.match.doneBody.show": "मिल्ने एपिसोड नभएका फाइलहरू लाइब्रेरी ट्याबमा सूचीबद्ध छन्",
-	"mediafiles.match.doneBody.artist": "यसका फाइलहरू नयाँ एल्बममा राखिँदै छन्"
+	"mediafiles.match.doneBody.artist": "यसका फाइलहरू नयाँ एल्बममा राखिँदै छन्",
+	"mediafiles.rename.soundMoves": "ध्वनि फाइल {from}: → {to}",
+	"mediafiles.rename.soundStays": "ध्वनि फाइल {from}: जस्ताको तस्तै रहन्छ, {why}",
+	"mediafiles.rename.soundFollows": "ध्वनि फाइल {from}: {to} नाममा सँगै सर्छ"
 }

@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Вече е съпоставено с {name}",
 	"mediafiles.match.doneBody.movie": "„Преименуване на файловете“ дава на файловете му новото име",
 	"mediafiles.match.doneBody.show": "Файловете без съвпадащ епизод са изброени в раздела „Библиотека“",
-	"mediafiles.match.doneBody.artist": "Файловете му се разпределят по новите албуми"
+	"mediafiles.match.doneBody.artist": "Файловете му се разпределят по новите албуми",
+	"mediafiles.rename.soundMoves": "Звуков файл {from}: → {to}",
+	"mediafiles.rename.soundStays": "Звуков файл {from}: остава, {why}",
+	"mediafiles.rename.soundFollows": "Звуков файл {from}: следва като {to}"
 }

@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Fisintonana",
 	"ui.settingsGroups.naming": "Rakitra sy lahatahiry",
 	"ui.settingsGroups.metadata": "Antsipiriany",
-	"ui.settingsGroups.danger": "Loza"
+	"ui.settingsGroups.danger": "Loza",
+	"ui.form.saveFailed": "Tsy voatahiry ny {name}",
+	"ui.form.removeFailed": "Tsy voaesotra ny {name}"
 }

@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; pa gen fichye ki deplase ni ki chanje non",
 	"server.migrate.its-library-folder-is-not-on-2": "dosye Bibliyotèk li {library} pa sou sèvè sa a, epi pa gen dosye Bibliyotèk {folderkind} isit la pou ajoute li ladan; ajoute youn epi enpòte ankò",
 	"server.migrate.nothing-is-added-to-it-looks": "pa gen anyen ki ajoute nan {folder}: sanble disk li a oswa dosye pataje li a pa monte. Si dosye a bon jan li ye a, ajoute l oswa chwazi «Itilize disk sa a» nan Paramèt › Bibliyotèk, epi enpòte ankò",
-	"server.migrate.it-looks-like-the-drive-or": "sanble disk oswa dosye pataje {library} a pa monte; lè li monte, ajoute kopi 4K a sou paj tit la"
+	"server.migrate.it-looks-like-the-drive-or": "sanble disk oswa dosye pataje {library} a pa monte; lè li monte, ajoute kopi 4K a sou paj tit la",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "yo abandone anvwa a; verifye aplikasyon telechajman an anvan ou chwazi yon lòt piblikasyon",
+	"server.sources.automatic-downloads-are-off": "telechajman otomatik yo etenn",
+	"server.sources.no-torrent-downloader-is-set-up": "pa gen okenn aplikasyon telechajman torrent ki konfigire",
+	"server.sources.no-usenet-downloader-is-set-up": "pa gen okenn aplikasyon telechajman Usenet ki konfigire",
+	"server.sources.the-search-stopped-before-it-finished": "rechèch la kanpe anvan li fini",
+	"server.importer.the-movie-is-in-files-and-2": "fim nan nan {n} fichye, epi HolyArrs kenbe yon sèl fichye pou yon fim"
 }

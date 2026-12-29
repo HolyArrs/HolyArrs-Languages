@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; non se move nin se renomea ningún ficheiro",
 	"server.migrate.its-library-folder-is-not-on-2": "o seu cartafol da Biblioteca {library} non está neste servidor, e aquí non hai un cartafol da Biblioteca de {folderkind} ao que engadilo; engade un e importa de novo",
 	"server.migrate.nothing-is-added-to-it-looks": "non se engade nada a {folder}: parece que a súa unidade ou recurso compartido non está montado. Se o cartafol está ben como está, engádeo ou selecciona Usar esta unidade en Axustes › Bibliotecas, e despois importa de novo",
-	"server.migrate.it-looks-like-the-drive-or": "parece que a unidade ou o recurso compartido de {library} non está montado; cando o estea, engade a copia 4K na páxina do título"
+	"server.migrate.it-looks-like-the-drive-or": "parece que a unidade ou o recurso compartido de {library} non está montado; cando o estea, engade a copia 4K na páxina do título",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "envío abandonado; revisa o Descargador antes de escoller outro Lanzamento",
+	"server.sources.automatic-downloads-are-off": "as descargas automáticas están desactivadas",
+	"server.sources.no-torrent-downloader-is-set-up": "non hai ningún Descargador torrent configurado",
+	"server.sources.no-usenet-downloader-is-set-up": "non hai ningún Descargador Usenet configurado",
+	"server.sources.the-search-stopped-before-it-finished": "a busca detívose antes de rematar",
+	"server.importer.the-movie-is-in-files-and-2": "a película está en {n} ficheiros, e HolyArrs conserva un só ficheiro por película"
 }

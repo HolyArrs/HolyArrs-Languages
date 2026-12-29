@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Downloads",
 	"ui.settingsGroups.naming": "Filer og mapper",
 	"ui.settingsGroups.metadata": "Detaljer",
-	"ui.settingsGroups.danger": "Fare"
+	"ui.settingsGroups.danger": "Fare",
+	"ui.form.saveFailed": "{name} kunne ikke gemmes",
+	"ui.form.removeFailed": "{name} kunne ikke fjernes"
 }

@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "הותאם כעת ל-{name}",
 	"mediafiles.match.doneBody.movie": "\"שינוי שמות קבצים\" נותן לקבצים שלו את השם החדש",
 	"mediafiles.match.doneBody.show": "קבצים בלי פרק מתאים מופיעים בלשונית הספרייה",
-	"mediafiles.match.doneBody.artist": "הקבצים שלו משובצים כעת באלבומים החדשים"
+	"mediafiles.match.doneBody.artist": "הקבצים שלו משובצים כעת באלבומים החדשים",
+	"mediafiles.rename.soundMoves": "קובץ שמע {from}: ← {to}",
+	"mediafiles.rename.soundStays": "קובץ שמע {from}: נשאר במקומו, {why}",
+	"mediafiles.rename.soundFollows": "קובץ שמע {from}: עובר יחד איתו בשם {to}"
 }

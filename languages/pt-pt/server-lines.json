@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; nenhum ficheiro é movido nem renomeado",
 	"server.migrate.its-library-folder-is-not-on-2": "a pasta da Biblioteca {library} não está neste servidor, e não há aqui uma pasta da Biblioteca de {folderkind} onde o colocar; adicione uma e importe novamente",
 	"server.migrate.nothing-is-added-to-it-looks": "nada é adicionado a {folder}: parece que o disco ou partilhamento dela não está montado. Se a pasta está certa tal como está, adiciona-a ou seleciona Usar este disco em Definições › Bibliotecas e depois importa de novo",
-	"server.migrate.it-looks-like-the-drive-or": "parece que o disco ou partilhamento de {library} não está montado; quando estiver, adiciona a cópia 4K na página do título"
+	"server.migrate.it-looks-like-the-drive-or": "parece que o disco ou partilhamento de {library} não está montado; quando estiver, adiciona a cópia 4K na página do título",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "envio abandonado; verifique o Gestor de downloads antes de escolher outro lançamento",
+	"server.sources.automatic-downloads-are-off": "as transferências automáticas estão desativadas",
+	"server.sources.no-torrent-downloader-is-set-up": "não há nenhum Gestor de downloads de torrent configurado",
+	"server.sources.no-usenet-downloader-is-set-up": "não há nenhum Gestor de downloads de Usenet configurado",
+	"server.sources.the-search-stopped-before-it-finished": "a pesquisa parou antes de terminar",
+	"server.importer.the-movie-is-in-files-and-2": "o filme está em {n} ficheiros, e o HolyArrs mantém um ficheiro por filme"
 }

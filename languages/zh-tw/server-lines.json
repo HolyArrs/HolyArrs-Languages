@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}；不會移動或重新命名任何檔案",
 	"server.migrate.its-library-folder-is-not-on-2": "它的媒體庫資料夾 {library} 不在此伺服器上，這裡也沒有可加入它的{folderkind}媒體庫資料夾；請新增一個後重新匯入",
 	"server.migrate.nothing-is-added-to-it-looks": "不會向 {folder} 新增任何內容：它所在的磁碟或共享目錄似乎沒有掛載。如果該資料夾目前的狀態就是正確的，請新增它，或在「設定 › 媒體庫」中選擇「使用此磁碟機」，然後重新匯入",
-	"server.migrate.it-looks-like-the-drive-or": "{library} 所在的磁碟或共享目錄似乎沒有掛載；掛載後，請在影片詳細頁面新增 4K 版本"
+	"server.migrate.it-looks-like-the-drive-or": "{library} 所在的磁碟或共享目錄似乎沒有掛載；掛載後，請在影片詳細頁面新增 4K 版本",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "已放棄傳送；請先檢查下載器，再選擇其他資源",
+	"server.sources.automatic-downloads-are-off": "自動下載已關閉",
+	"server.sources.no-torrent-downloader-is-set-up": "尚未設定 torrent 下載器",
+	"server.sources.no-usenet-downloader-is-set-up": "尚未設定 Usenet 下載器",
+	"server.sources.the-search-stopped-before-it-finished": "搜尋在完成前就停止了",
+	"server.importer.the-movie-is-in-files-and-2": "這部電影分成了 {n} 個檔案，而 HolyArrs 每部電影只保留一個檔案"
 }

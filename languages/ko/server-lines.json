@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}. 파일을 옮기거나 이름을 바꾸지 않습니다",
 	"server.migrate.its-library-folder-is-not-on-2": "라이브러리 폴더 {library}이(가) 이 서버에 없고, 추가할 {folderkind} 라이브러리 폴더도 없습니다. 하나를 추가한 뒤 다시 가져오세요",
 	"server.migrate.nothing-is-added-to-it-looks": "{folder}에는 아무것도 추가되지 않습니다. 드라이브나 공유가 마운트되지 않은 것 같습니다. 폴더가 지금 그대로 맞다면 폴더를 추가하거나 설정 › 라이브러리에서 이 드라이브 사용을 선택한 다음 다시 가져오세요",
-	"server.migrate.it-looks-like-the-drive-or": "{library}의 드라이브나 공유가 마운트되지 않은 것 같습니다. 마운트된 후에 작품 페이지에서 4K 사본을 추가하세요"
+	"server.migrate.it-looks-like-the-drive-or": "{library}의 드라이브나 공유가 마운트되지 않은 것 같습니다. 마운트된 후에 작품 페이지에서 4K 사본을 추가하세요",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "전송을 중단했습니다. 다른 릴리스를 선택하기 전에 다운로더를 확인하세요",
+	"server.sources.automatic-downloads-are-off": "자동 다운로드가 꺼져 있습니다",
+	"server.sources.no-torrent-downloader-is-set-up": "설정된 토렌트 다운로더가 없습니다",
+	"server.sources.no-usenet-downloader-is-set-up": "설정된 Usenet 다운로더가 없습니다",
+	"server.sources.the-search-stopped-before-it-finished": "검색이 끝나기 전에 중단되었습니다",
+	"server.importer.the-movie-is-in-files-and-2": "영화가 파일 {n}개로 나뉘어 있는데, HolyArrs는 영화 한 편에 파일 하나만 보관합니다"
 }

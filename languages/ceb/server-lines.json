@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; walay file nga ibalhin o ilisan ug ngalan",
 	"server.migrate.its-library-folder-is-not-on-2": "ang folder niini sa Library nga {library} wala niini nga server, ug walay {folderkind} nga folder sa Library dinhi nga kadugangan niini; pagdugang ug usa ug i-import pag-usab",
 	"server.migrate.nothing-is-added-to-it-looks": "walay idugang sa {folder}: murag wala ma-mount ang drive o share niini. Kung husto na ang folder sa iyang kahimtang karon, idugang kini o pilia ang Gamita kini nga drive sa Mga Setting › Mga Library, dayon i-import pag-usab",
-	"server.migrate.it-looks-like-the-drive-or": "murag wala ma-mount ang drive o share sa {library}; kung ma-mount na, idugang ang kopya nga 4K sa pahina sa titulo"
+	"server.migrate.it-looks-like-the-drive-or": "murag wala ma-mount ang drive o share sa {library}; kung ma-mount na, idugang ang kopya nga 4K sa pahina sa titulo",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "gibiyaan ang pagpadala; susiha ang Downloader sa dili pa mopili ug laing Release",
+	"server.sources.automatic-downloads-are-off": "gipalong ang awtomatikong mga download",
+	"server.sources.no-torrent-downloader-is-set-up": "walay torrent Downloader nga na-set up",
+	"server.sources.no-usenet-downloader-is-set-up": "walay Usenet Downloader nga na-set up",
+	"server.sources.the-search-stopped-before-it-finished": "mihunong ang pagpangita sa wala pa kini mahuman",
+	"server.importer.the-movie-is-in-files-and-2": "ang pelikula naa sa {n} ka file, ug usa lang ka file ang tipigan sa HolyArrs alang sa usa ka pelikula"
 }

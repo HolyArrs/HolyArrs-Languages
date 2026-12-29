@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Tagad sasaistīts ar {name}",
 	"mediafiles.match.doneBody.movie": "Pārdēvēt failus piešķirs failiem jauno nosaukumu",
 	"mediafiles.match.doneBody.show": "Faili bez atbilstošas epizodes ir uzskaitīti cilnē Bibliotēka",
-	"mediafiles.match.doneBody.artist": "Tā faili tiek novietoti jaunajos albumos"
+	"mediafiles.match.doneBody.artist": "Tā faili tiek novietoti jaunajos albumos",
+	"mediafiles.rename.soundMoves": "Skaņas fails {from}: → {to}",
+	"mediafiles.rename.soundStays": "Skaņas fails {from}: paliek, {why}",
+	"mediafiles.rename.soundFollows": "Skaņas fails {from}: seko līdzi kā {to}"
 }

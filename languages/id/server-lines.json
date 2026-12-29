@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; tidak ada file yang dipindah atau diganti namanya",
 	"server.migrate.its-library-folder-is-not-on-2": "folder pustakanya {library} tidak ada di server ini, dan tidak ada folder pustaka {folderkind} di sini untuk menampungnya; tambahkan satu lalu impor lagi",
 	"server.migrate.nothing-is-added-to-it-looks": "tidak ada yang ditambahkan ke {folder}: sepertinya drive atau share-nya belum terpasang. Jika folder sudah benar apa adanya, tambahkan atau pilih Pakai drive ini di Pengaturan › Pustaka, lalu impor lagi",
-	"server.migrate.it-looks-like-the-drive-or": "sepertinya drive atau share {library} belum terpasang; setelah terpasang, tambahkan salinan 4K di halaman judul"
+	"server.migrate.it-looks-like-the-drive-or": "sepertinya drive atau share {library} belum terpasang; setelah terpasang, tambahkan salinan 4K di halaman judul",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "pengiriman dibatalkan; periksa Pengunduh sebelum memilih Rilis lain",
+	"server.sources.automatic-downloads-are-off": "unduhan otomatis dimatikan",
+	"server.sources.no-torrent-downloader-is-set-up": "belum ada Pengunduh torrent yang disiapkan",
+	"server.sources.no-usenet-downloader-is-set-up": "belum ada Pengunduh Usenet yang disiapkan",
+	"server.sources.the-search-stopped-before-it-finished": "pencarian berhenti sebelum selesai",
+	"server.importer.the-movie-is-in-files-and-2": "film ini ada dalam {n} file, sedangkan HolyArrs menyimpan satu file untuk satu film"
 }

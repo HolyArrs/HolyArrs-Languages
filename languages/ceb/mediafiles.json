@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "Naa na daan ang trailer file",
 	"mediafiles.trailer.none": "Walay nakit-ang trailer para niini nga title",
 	"mediafiles.trailer.failed": "Wala ma-download. Sulayi pag-usab unya.",
-	"mediafiles.trailer.couldNot": "Wala masugdi ang download"
+	"mediafiles.trailer.couldNot": "Wala masugdi ang download",
+	"mediafiles.rename.soundMoves": "File sa tingog {from}: → {to}",
+	"mediafiles.rename.soundStays": "File sa tingog {from}: magpabilin, {why}",
+	"mediafiles.rename.soundFollows": "File sa tingog {from}: mosunod isip {to}"
 }

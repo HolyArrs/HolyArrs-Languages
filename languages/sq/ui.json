@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Shkarkime",
 	"ui.settingsGroups.naming": "Skedarë dhe dosje",
 	"ui.settingsGroups.metadata": "Detaje",
-	"ui.settingsGroups.danger": "Rrezik"
+	"ui.settingsGroups.danger": "Rrezik",
+	"ui.form.saveFailed": "Nuk u ruajt dot {name}",
+	"ui.form.removeFailed": "Nuk u hoq dot {name}"
 }

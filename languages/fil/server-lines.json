@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; walang file na inililipat o pinapalitan ng pangalan",
 	"server.migrate.its-library-folder-is-not-on-2": "wala sa server na ito ang Library folder na {library}, at walang Library folder para sa {folderkind} dito na mapagdadagdagan nito; magdagdag ng isa at mag-import muli",
 	"server.migrate.nothing-is-added-to-it-looks": "walang idinadagdag sa {folder}: mukhang hindi naka-mount ang drive o share nito. Kung tama na ang folder sa lagay nito ngayon, idagdag ito o piliin ang Gamitin ang drive na ito sa Mga Setting › Mga Library, pagkatapos ay mag-import ulit",
-	"server.migrate.it-looks-like-the-drive-or": "mukhang hindi naka-mount ang drive o share ng {library}; kapag na-mount na, idagdag ang 4K na kopya sa page ng pamagat"
+	"server.migrate.it-looks-like-the-drive-or": "mukhang hindi naka-mount ang drive o share ng {library}; kapag na-mount na, idagdag ang 4K na kopya sa page ng pamagat",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "inabandona ang pagpapadala; suriin ang Downloader bago pumili ng ibang Release",
+	"server.sources.automatic-downloads-are-off": "naka-off ang mga awtomatikong download",
+	"server.sources.no-torrent-downloader-is-set-up": "walang naka-set up na torrent Downloader",
+	"server.sources.no-usenet-downloader-is-set-up": "walang naka-set up na Usenet Downloader",
+	"server.sources.the-search-stopped-before-it-finished": "huminto ang paghahanap bago ito natapos",
+	"server.importer.the-movie-is-in-files-and-2": "nasa {n} file ang pelikula, at isang file lang ang itinatago ng HolyArrs para sa isang pelikula"
 }

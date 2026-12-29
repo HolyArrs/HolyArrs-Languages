@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Baixades",
 	"ui.settingsGroups.naming": "Fitxers i carpetes",
 	"ui.settingsGroups.metadata": "Detalls",
-	"ui.settingsGroups.danger": "Perill"
+	"ui.settingsGroups.danger": "Perill",
+	"ui.form.saveFailed": "No s'ha pogut desar {name}",
+	"ui.form.removeFailed": "No s'ha pogut eliminar {name}"
 }

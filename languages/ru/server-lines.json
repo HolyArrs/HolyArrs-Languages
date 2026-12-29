@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ни один файл не перемещается и не переименовывается",
 	"server.migrate.its-library-folder-is-not-on-2": "папки Медиатеки {library} нет на этом сервере, и здесь нет папки Медиатеки типа {folderkind}, куда это добавить; добавьте её и импортируйте снова",
 	"server.migrate.nothing-is-added-to-it-looks": "в {folder} ничего не добавляется: похоже, его диск или общий ресурс не смонтирован. Если папка верна в таком виде, добавьте её или выберите «Использовать этот диск» в разделе Настройки › Медиатеки, затем импортируйте снова",
-	"server.migrate.it-looks-like-the-drive-or": "похоже, диск или общий ресурс {library} не смонтирован; когда он будет смонтирован, добавьте 4K-копию на странице тайтла"
+	"server.migrate.it-looks-like-the-drive-or": "похоже, диск или общий ресурс {library} не смонтирован; когда он будет смонтирован, добавьте 4K-копию на странице тайтла",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "отправка прекращена; проверьте Загрузчик, прежде чем выбирать другой релиз",
+	"server.sources.automatic-downloads-are-off": "автоматические загрузки выключены",
+	"server.sources.no-torrent-downloader-is-set-up": "торрент-Загрузчик не настроен",
+	"server.sources.no-usenet-downloader-is-set-up": "Загрузчик Usenet не настроен",
+	"server.sources.the-search-stopped-before-it-finished": "поиск остановился, не успев завершиться",
+	"server.importer.the-movie-is-in-files-and-2": "фильм разбит на файлы ({n}), а HolyArrs хранит один файл на фильм"
 }

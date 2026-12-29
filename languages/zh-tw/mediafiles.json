@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "現在比對到 {name}",
 	"mediafiles.match.doneBody.movie": "使用「重新命名檔案」可讓它的檔案換成新名稱",
 	"mediafiles.match.doneBody.show": "沒有對應單集的檔案會列在「媒體庫」分頁中",
-	"mediafiles.match.doneBody.artist": "正在把它的檔案歸到新專輯上"
+	"mediafiles.match.doneBody.artist": "正在把它的檔案歸到新專輯上",
+	"mediafiles.rename.soundMoves": "聲音檔案 {from}：→ {to}",
+	"mediafiles.rename.soundStays": "聲音檔案 {from}：維持不動，{why}",
+	"mediafiles.rename.soundFollows": "聲音檔案 {from}：跟著改為 {to}"
 }

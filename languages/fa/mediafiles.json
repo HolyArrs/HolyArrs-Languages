@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "اکنون با {name} مطابق شده",
 	"mediafiles.match.doneBody.movie": "«تغییر نام فایل‌ها» نام جدید را به فایل‌هایش می‌دهد",
 	"mediafiles.match.doneBody.show": "فایل‌هایی که قسمت مطابق ندارند در زبانه کتابخانه فهرست شده‌اند",
-	"mediafiles.match.doneBody.artist": "فایل‌هایش دارند روی آلبوم‌های جدید قرار می‌گیرند"
+	"mediafiles.match.doneBody.artist": "فایل‌هایش دارند روی آلبوم‌های جدید قرار می‌گیرند",
+	"mediafiles.rename.soundMoves": "فایل صدا {from}: ← {to}",
+	"mediafiles.rename.soundStays": "فایل صدا {from}: سر جایش می‌ماند، {why}",
+	"mediafiles.rename.soundFollows": "فایل صدا {from}: همراه آن با نام {to} می‌آید"
 }

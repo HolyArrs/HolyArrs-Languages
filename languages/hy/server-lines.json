@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}. ոչ մի ֆայլ չի տեղափոխվում կամ վերանվանվում",
 	"server.migrate.its-library-folder-is-not-on-2": "դրա Գրադարանի {library} թղթապանակը այս սերվերում չէ, և այստեղ չկա {folderkind} Գրադարանի թղթապանակ, որին այն ավելացվի. ավելացրեք մեկը և նորից ներմուծեք",
 	"server.migrate.nothing-is-added-to-it-looks": "{folder} թղթապանակում ոչինչ չի ավելացվում. կարծես դրա սկավառակը կամ ընդհանուր ռեսուրսը միացված չէ։ Եթե թղթապանակը ճիշտ է այնպես, ինչպես կա, ավելացրեք այն կամ ընտրեք Օգտագործել այս սկավառակը՝ Կարգավորումներ › Գրադարաններ բաժնում, ապա նորից ներմուծեք",
-	"server.migrate.it-looks-like-the-drive-or": "կարծես {library} գրադարանի սկավառակը կամ ընդհանուր ռեսուրսը միացված չէ. միանալուց հետո ավելացրեք 4K տարբերակը վերնագրի էջում"
+	"server.migrate.it-looks-like-the-drive-or": "կարծես {library} գրադարանի սկավառակը կամ ընդհանուր ռեսուրսը միացված չէ. միանալուց հետո ավելացրեք 4K տարբերակը վերնագրի էջում",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "ուղարկումը դադարեցվեց. ստուգեք Ներբեռնիչը, նախքան այլ թողարկում ընտրելը",
+	"server.sources.automatic-downloads-are-off": "ավտոմատ ներբեռնումներն անջատված են",
+	"server.sources.no-torrent-downloader-is-set-up": "տորենտ Ներբեռնիչ կարգավորված չէ",
+	"server.sources.no-usenet-downloader-is-set-up": "Usenet Ներբեռնիչ կարգավորված չէ",
+	"server.sources.the-search-stopped-before-it-finished": "որոնումը կանգ առավ մինչև ավարտվելը",
+	"server.importer.the-movie-is-in-files-and-2": "ֆիլմը {n} ֆայլի մեջ է, իսկ HolyArrs-ը մեկ ֆիլմի համար պահում է մեկ ֆայլ"
 }

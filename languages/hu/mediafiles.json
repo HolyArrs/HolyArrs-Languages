@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Most ezzel egyezik: {name}",
 	"mediafiles.match.doneBody.movie": "A Fájlok átnevezése új nevet ad a fájljainak",
 	"mediafiles.match.doneBody.show": "A megfelelő epizód nélküli fájlok a Médiatár fülön láthatók",
-	"mediafiles.match.doneBody.artist": "A fájljai az új albumokhoz kerülnek"
+	"mediafiles.match.doneBody.artist": "A fájljai az új albumokhoz kerülnek",
+	"mediafiles.rename.soundMoves": "Hangfájl {from}: → {to}",
+	"mediafiles.rename.soundStays": "Hangfájl {from}: marad, {why}",
+	"mediafiles.rename.soundFollows": "Hangfájl {from}: követi, új neve {to}"
 }

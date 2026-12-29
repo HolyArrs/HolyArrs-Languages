@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "ჩამოტვირთვები",
 	"ui.settingsGroups.naming": "ფაილები და საქაღალდეები",
 	"ui.settingsGroups.metadata": "დეტალები",
-	"ui.settingsGroups.danger": "საშიში"
+	"ui.settingsGroups.danger": "საშიში",
+	"ui.form.saveFailed": "ვერ შეინახა: {name}",
+	"ui.form.removeFailed": "ვერ წაიშალა: {name}"
 }

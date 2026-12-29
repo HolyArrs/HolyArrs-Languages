@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}؛ هیچ فایلی جابه‌جا یا تغییر نام داده نمی‌شود",
 	"server.migrate.its-library-folder-is-not-on-2": "پوشهٔ کتابخانهٔ {library} روی این سرور نیست و اینجا هیچ پوشهٔ کتابخانه‌ای برای {folderkind} نیست که به آن افزوده شود؛ یکی بیفزایید و دوباره وارد کنید",
 	"server.migrate.nothing-is-added-to-it-looks": "چیزی به {folder} افزوده نمی‌شود: به نظر می‌رسد درایو یا اشتراک آن نصب نشده است. اگر پوشه همین‌طور که هست درست است، آن را اضافه کنید یا در تنظیمات › کتابخانه‌ها «استفاده از این درایو» را انتخاب کنید، سپس دوباره وارد کنید",
-	"server.migrate.it-looks-like-the-drive-or": "به نظر می‌رسد درایو یا اشتراک {library} نصب نشده است؛ پس از نصب شدن، نسخه 4K را در صفحه عنوان اضافه کنید"
+	"server.migrate.it-looks-like-the-drive-or": "به نظر می‌رسد درایو یا اشتراک {library} نصب نشده است؛ پس از نصب شدن، نسخه 4K را در صفحه عنوان اضافه کنید",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "ارسال رها شد؛ پیش از انتخاب ریلیز دیگر، دانلودر را بررسی کنید",
+	"server.sources.automatic-downloads-are-off": "دانلودهای خودکار خاموش است",
+	"server.sources.no-torrent-downloader-is-set-up": "هیچ دانلودر تورنتی راه‌اندازی نشده است",
+	"server.sources.no-usenet-downloader-is-set-up": "هیچ دانلودر Usenet راه‌اندازی نشده است",
+	"server.sources.the-search-stopped-before-it-finished": "جستجو پیش از تمام شدن متوقف شد",
+	"server.importer.the-movie-is-in-files-and-2": "فیلم در {n} فایل است و HolyArrs برای هر فیلم یک فایل نگه می‌دارد"
 }

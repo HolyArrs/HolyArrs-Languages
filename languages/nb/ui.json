@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Nedlastinger",
 	"ui.settingsGroups.naming": "Filer og mapper",
 	"ui.settingsGroups.metadata": "Detaljer",
-	"ui.settingsGroups.danger": "Fare"
+	"ui.settingsGroups.danger": "Fare",
+	"ui.form.saveFailed": "Kunne ikke lagre {name}",
+	"ui.form.removeFailed": "Kunne ikke fjerne {name}"
 }

@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Artık {name} ile eşleşiyor",
 	"mediafiles.match.doneBody.movie": "Dosyaları yeniden adlandır, dosyalarına yeni adı verir",
 	"mediafiles.match.doneBody.show": "Eşleşen bölümü olmayan dosyalar Kütüphane sekmesinde listelenir",
-	"mediafiles.match.doneBody.artist": "Dosyaları yeni albümlere yerleştiriliyor"
+	"mediafiles.match.doneBody.artist": "Dosyaları yeni albümlere yerleştiriliyor",
+	"mediafiles.rename.soundMoves": "Ses dosyası {from}: → {to}",
+	"mediafiles.rename.soundStays": "Ses dosyası {from}: yerinde kalıyor, {why}",
+	"mediafiles.rename.soundFollows": "Ses dosyası {from}: {to} olarak birlikte taşınıyor"
 }

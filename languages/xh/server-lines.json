@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; akukho fayile ishenxiswayo okanye ithiywa ngokutsha",
 	"server.migrate.its-library-folder-is-not-on-2": "ifolda yayo yeLayibrari {library} ayikho kule seva, kwaye akukho folda yeLayibrari ye-{folderkind} apha yokuyongeza kuyo; yongeza enye uze ungenise kwakhona",
 	"server.migrate.nothing-is-added-to-it-looks": "akukho nto yongezwa kwi-{folder}: kubonakala ngathi idrayivu yayo okanye ifolda ekwabelwana ngayo ayiqhagamshelwanga. Ukuba ifolda ilungile njengoko injalo, yongeze okanye ukhethe Sebenzisa le drayivu kwiiSethingi › Iilayibrari, uze ungenise kwakhona",
-	"server.migrate.it-looks-like-the-drive-or": "kubonakala ngathi idrayivu okanye ifolda ekwabelwana ngayo ye-{library} ayiqhagamshelwanga; yakuba iqhagamshelwe, yongeza ikopi ye-4K kwiphepha lesihloko"
+	"server.migrate.it-looks-like-the-drive-or": "kubonakala ngathi idrayivu okanye ifolda ekwabelwana ngayo ye-{library} ayiqhagamshelwanga; yakuba iqhagamshelwe, yongeza ikopi ye-4K kwiphepha lesihloko",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "ukuthumela kuyekiwe; hlola isidawunlowudi ngaphambi kokukhetha enye i-release",
+	"server.sources.automatic-downloads-are-off": "iidawunlowudi ezizenzekelayo zicinyiwe",
+	"server.sources.no-torrent-downloader-is-set-up": "akukho sidawunlowudi se-torrent simiselweyo",
+	"server.sources.no-usenet-downloader-is-set-up": "akukho sidawunlowudi se-Usenet simiselweyo",
+	"server.sources.the-search-stopped-before-it-finished": "ukukhangela kume ngaphambi kokugqiba",
+	"server.importer.the-movie-is-in-files-and-2": "imuvi ikwiifayile ezi-{n}, kwaye i-HolyArrs igcina ifayile enye kwimuvi nganye"
 }

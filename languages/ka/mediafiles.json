@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "ახლა შეესაბამება: {name}",
 	"mediafiles.match.doneBody.movie": "„ფაილების გადარქმევა“ მის ფაილებს ახალ სახელს მისცემს",
 	"mediafiles.match.doneBody.show": "ფაილები, რომლებსაც შესაბამისი ეპიზოდი არ აქვს, ჩამოთვლილია ბიბლიოთეკის ჩანართში",
-	"mediafiles.match.doneBody.artist": "მისი ფაილები ახალ ალბომებზე თავსდება"
+	"mediafiles.match.doneBody.artist": "მისი ფაილები ახალ ალბომებზე თავსდება",
+	"mediafiles.rename.soundMoves": "ხმის ფაილი {from}: → {to}",
+	"mediafiles.rename.soundStays": "ხმის ფაილი {from}: რჩება, {why}",
+	"mediafiles.rename.soundFollows": "ხმის ფაილი {from}: მიჰყვება სახელით {to}"
 }

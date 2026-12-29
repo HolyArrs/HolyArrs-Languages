@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Lataukset",
 	"ui.settingsGroups.naming": "Tiedostot ja kansiot",
 	"ui.settingsGroups.metadata": "Tiedot",
-	"ui.settingsGroups.danger": "Vaaravyöhyke"
+	"ui.settingsGroups.danger": "Vaaravyöhyke",
+	"ui.form.saveFailed": "Kohteen {name} tallennus ei onnistunut",
+	"ui.form.removeFailed": "Kohteen {name} poisto ei onnistunut"
 }

@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "डाउनलोड",
 	"ui.settingsGroups.naming": "फ़ाइलें और फ़ोल्डर",
 	"ui.settingsGroups.metadata": "ब्योरा",
-	"ui.settingsGroups.danger": "खतरा"
+	"ui.settingsGroups.danger": "खतरा",
+	"ui.form.saveFailed": "{name} सेव नहीं हो सका",
+	"ui.form.removeFailed": "{name} हटाया नहीं जा सका"
 }

@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Ahora coincide con {name}",
 	"mediafiles.match.doneBody.movie": "Renombrar archivos les pone el nombre nuevo a sus archivos",
 	"mediafiles.match.doneBody.show": "Los archivos sin un episodio que coincida aparecen en la pestaña Biblioteca",
-	"mediafiles.match.doneBody.artist": "Sus archivos se están ubicando en los álbumes nuevos"
+	"mediafiles.match.doneBody.artist": "Sus archivos se están ubicando en los álbumes nuevos",
+	"mediafiles.rename.soundMoves": "Archivo de sonido {from}: → {to}",
+	"mediafiles.rename.soundStays": "Archivo de sonido {from}: se queda, {why}",
+	"mediafiles.rename.soundFollows": "Archivo de sonido {from}: le sigue como {to}"
 }

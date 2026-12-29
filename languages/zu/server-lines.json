@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; alikho ifayela elihanjiswayo noma eliqanjwa kabusha",
 	"server.migrate.its-library-folder-is-not-on-2": "ifolda yayo yoMtapo {library} ayikho kule seva, futhi ayikho ifolda yoMtapo ye-{folderkind} lapha ezoyengezwa kuyo; engeza eyodwa bese ungenisa futhi",
 	"server.migrate.nothing-is-added-to-it-looks": "akukho okufakwa ku-{folder}: kubukeka sengathi idrayivu noma i-share yayo ayixhunyiwe. Uma ifolda ilungile njengoba injalo, yifake noma ukhethe Sebenzisa le drayivu ku-Izilungiselelo › Amalabhulali, bese ungenisa futhi",
-	"server.migrate.it-looks-like-the-drive-or": "kubukeka sengathi idrayivu noma i-share ye-{library} ayixhunyiwe; lapho isixhunyiwe, faka ikhophi ye-4K ekhasini lesihloko"
+	"server.migrate.it-looks-like-the-drive-or": "kubukeka sengathi idrayivu noma i-share ye-{library} ayixhunyiwe; lapho isixhunyiwe, faka ikhophi ye-4K ekhasini lesihloko",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "ukuthumela kuyekiwe; hlola uMlandi ngaphambi kokukhetha enye i-Release",
+	"server.sources.automatic-downloads-are-off": "ukulanda okuzenzakalelayo kuvaliwe",
+	"server.sources.no-torrent-downloader-is-set-up": "awekho uMlandi we-torrent osethiwe",
+	"server.sources.no-usenet-downloader-is-set-up": "awekho uMlandi we-Usenet osethiwe",
+	"server.sources.the-search-stopped-before-it-finished": "ukusesha kume ngaphambi kokuqeda",
+	"server.importer.the-movie-is-in-files-and-2": "imuvi isemafayeleni angu-{n}, futhi i-HolyArrs igcina ifayela elilodwa ngemuvi"
 }

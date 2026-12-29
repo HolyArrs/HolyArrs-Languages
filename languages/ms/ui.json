@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Muat turun",
 	"ui.settingsGroups.naming": "Fail dan folder",
 	"ui.settingsGroups.metadata": "Butiran",
-	"ui.settingsGroups.danger": "Bahaya"
+	"ui.settingsGroups.danger": "Bahaya",
+	"ui.form.saveFailed": "Tidak dapat menyimpan {name}",
+	"ui.form.removeFailed": "Tidak dapat membuang {name}"
 }

@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; nijedna datoteka se ne premješta niti preimenuje",
 	"server.migrate.its-library-folder-is-not-on-2": "njegov folder biblioteke {library} nije na ovom serveru, a ovdje nema foldera biblioteke vrste {folderkind} kojem bi se dodao; dodaj jedan i uvezi ponovo",
 	"server.migrate.nothing-is-added-to-it-looks": "ništa se ne dodaje u {folder}: izgleda da njegov disk ili dijeljeni resurs nije montiran. Ako je folder ispravan takav kakav je, dodajte ga ili odaberite Koristi ovaj disk u Postavke › Biblioteke, a zatim ponovo uvezite",
-	"server.migrate.it-looks-like-the-drive-or": "izgleda da disk ili dijeljeni resurs za {library} nije montiran; kada bude, dodajte 4K kopiju na stranici naslova"
+	"server.migrate.it-looks-like-the-drive-or": "izgleda da disk ili dijeljeni resurs za {library} nije montiran; kada bude, dodajte 4K kopiju na stranici naslova",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "slanje je napušteno; provjeri program za preuzimanje prije nego što odabereš drugo izdanje",
+	"server.sources.automatic-downloads-are-off": "automatska preuzimanja su isključena",
+	"server.sources.no-torrent-downloader-is-set-up": "nije postavljen nijedan torrent program za preuzimanje",
+	"server.sources.no-usenet-downloader-is-set-up": "nije postavljen nijedan Usenet program za preuzimanje",
+	"server.sources.the-search-stopped-before-it-finished": "pretraga je stala prije nego što je završila",
+	"server.importer.the-movie-is-in-files-and-2": "film je u više datoteka ({n}), a HolyArrs čuva jednu datoteku po filmu"
 }

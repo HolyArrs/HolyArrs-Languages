@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ní bhogtar ná ní athainmnítear aon chomhad",
 	"server.migrate.its-library-folder-is-not-on-2": "níl a fhillteán leabharlainne {library} ar an bhfreastalaí seo, agus níl aon fhillteán leabharlainne {folderkind} anseo chun é a chur leis; cuir ceann leis agus iompórtáil arís",
 	"server.migrate.nothing-is-added-to-it-looks": "ní chuirtear aon rud le {folder}: is cosúil nach bhfuil a thiomántán ná a fhillteán comhroinnte feistithe. Má tá an fillteán ceart mar atá sé, cuir leis é nó roghnaigh Úsáid an tiomántán seo in Socruithe › Leabharlanna, ansin iompórtáil arís",
-	"server.migrate.it-looks-like-the-drive-or": "is cosúil nach bhfuil tiomántán ná fillteán comhroinnte {library} feistithe; nuair a bheidh, cuir an chóip 4K leis ar leathanach an teidil"
+	"server.migrate.it-looks-like-the-drive-or": "is cosúil nach bhfuil tiomántán ná fillteán comhroinnte {library} feistithe; nuair a bheidh, cuir an chóip 4K leis ar leathanach an teidil",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "tréigeadh an seoladh; scrúdaigh an t-íoslódálaí sula roghnaíonn tú eisiúint eile",
+	"server.sources.automatic-downloads-are-off": "tá íoslódálacha uathoibríocha múchta",
+	"server.sources.no-torrent-downloader-is-set-up": "níl aon íoslódálaí torrent socraithe",
+	"server.sources.no-usenet-downloader-is-set-up": "níl aon íoslódálaí Usenet socraithe",
+	"server.sources.the-search-stopped-before-it-finished": "stop an cuardach sular críochnaíodh é",
+	"server.importer.the-movie-is-in-files-and-2": "tá an scannán i {n} comhad, agus ní choinníonn HolyArrs ach comhad amháin do scannán"
 }

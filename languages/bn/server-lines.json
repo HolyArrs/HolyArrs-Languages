@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; কোনো ফাইল সরানো বা নাম বদলানো হয় না",
 	"server.migrate.its-library-folder-is-not-on-2": "এর লাইব্রেরি ফোল্ডার {library} এই সার্ভারে নেই, আর এটিকে যোগ করার মতো কোনো {folderkind} লাইব্রেরি ফোল্ডারও এখানে নেই; একটি যোগ করে আবার ইমপোর্ট করুন",
 	"server.migrate.nothing-is-added-to-it-looks": "{folder}-এ কিছু যোগ করা হয় না: মনে হচ্ছে এর ড্রাইভ বা শেয়ার মাউন্ট করা নেই। ফোল্ডারটি যেমন আছে তেমনই ঠিক হলে, সেটি যোগ করুন অথবা সেটিংস › লাইব্রেরি-তে এই ড্রাইভ ব্যবহার করুন বেছে নিন, তারপর আবার ইমপোর্ট করুন",
-	"server.migrate.it-looks-like-the-drive-or": "মনে হচ্ছে {library}-এর ড্রাইভ বা শেয়ার মাউন্ট করা নেই; মাউন্ট হলে শিরোনামের পাতায় 4K কপিটি যোগ করুন"
+	"server.migrate.it-looks-like-the-drive-or": "মনে হচ্ছে {library}-এর ড্রাইভ বা শেয়ার মাউন্ট করা নেই; মাউন্ট হলে শিরোনামের পাতায় 4K কপিটি যোগ করুন",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "পাঠানো বাদ দেওয়া হয়েছে; অন্য রিলিজ বেছে নেওয়ার আগে ডাউনলোডারটি দেখুন",
+	"server.sources.automatic-downloads-are-off": "স্বয়ংক্রিয় ডাউনলোড বন্ধ আছে",
+	"server.sources.no-torrent-downloader-is-set-up": "কোনো torrent ডাউনলোডার সেট আপ করা নেই",
+	"server.sources.no-usenet-downloader-is-set-up": "কোনো Usenet ডাউনলোডার সেট আপ করা নেই",
+	"server.sources.the-search-stopped-before-it-finished": "সার্চ শেষ হওয়ার আগেই থেমে গেছে",
+	"server.importer.the-movie-is-in-files-and-2": "সিনেমাটি {n}টি ফাইলে আছে, আর HolyArrs একটি সিনেমার জন্য একটি ফাইল রাখে"
 }

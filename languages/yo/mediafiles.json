@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "Fáìlì fídíò ìpolówó kan ti wà níbẹ̀",
 	"mediafiles.trailer.none": "A kò rí fídíò ìpolówó fún àkọlé yìí",
 	"mediafiles.trailer.failed": "A kò lè gbà á sílẹ̀. Tún gbìyànjú tó bá yá.",
-	"mediafiles.trailer.couldNot": "A kò lè bẹ̀rẹ̀ ìgbàsílẹ̀ náà"
+	"mediafiles.trailer.couldNot": "A kò lè bẹ̀rẹ̀ ìgbàsílẹ̀ náà",
+	"mediafiles.rename.soundMoves": "Fáìlì ohùn {from}: → {to}",
+	"mediafiles.rename.soundStays": "Fáìlì ohùn {from}: ó dúró sí ipò rẹ̀, {why}",
+	"mediafiles.rename.soundFollows": "Fáìlì ohùn {from}: ó tẹ̀lé e gẹ́gẹ́ bí {to}"
 }

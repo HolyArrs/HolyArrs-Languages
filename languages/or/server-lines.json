@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; କୌଣସି ଫାଇଲ ଘୁଞ୍ଚାଯାଏ ନାହିଁ କିମ୍ବା ନାମ ବଦଳାଯାଏ ନାହିଁ",
 	"server.migrate.its-library-folder-is-not-on-2": "ଏହାର ଲାଇବ୍ରେରୀ ଫୋଲ୍ଡର {library} ଏହି ସର୍ଭରରେ ନାହିଁ, ଏବଂ ଏହାକୁ ଯୋଗ କରିବା ପାଇଁ ଏଠାରେ କୌଣସି {folderkind} ଲାଇବ୍ରେରୀ ଫୋଲ୍ଡର ନାହିଁ; ଗୋଟିଏ ଯୋଗ କରି ପୁଣି ଇମ୍ପୋର୍ଟ କରନ୍ତୁ",
 	"server.migrate.nothing-is-added-to-it-looks": "{folder} ରେ କିଛି ଯୋଡ଼ାଯାଉନାହିଁ: ଏହାର ଡ୍ରାଇଭ କିମ୍ବା ସେୟାର ମାଉଣ୍ଟ ହୋଇନଥିବା ପରି ଲାଗୁଛି। ଯଦି ଫୋଲ୍ଡରଟି ଯେମିତି ଅଛି ସେମିତି ଠିକ, ତେବେ ଏହାକୁ ଯୋଡ଼ନ୍ତୁ କିମ୍ବା ସେଟିଂସ › ଲାଇବ୍ରେରୀ ରେ ଏହି ଡ୍ରାଇଭ ବ୍ୟବହାର କରନ୍ତୁ ବାଛନ୍ତୁ, ତାପରେ ପୁଣି ଇମ୍ପୋର୍ଟ କରନ୍ତୁ",
-	"server.migrate.it-looks-like-the-drive-or": "{library} ର ଡ୍ରାଇଭ କିମ୍ବା ସେୟାର ମାଉଣ୍ଟ ହୋଇନଥିବା ପରି ଲାଗୁଛି; ମାଉଣ୍ଟ ହେବା ପରେ ଟାଇଟଲ ପୃଷ୍ଠାରେ 4K କପି ଯୋଡ଼ନ୍ତୁ"
+	"server.migrate.it-looks-like-the-drive-or": "{library} ର ଡ୍ରାଇଭ କିମ୍ବା ସେୟାର ମାଉଣ୍ଟ ହୋଇନଥିବା ପରି ଲାଗୁଛି; ମାଉଣ୍ଟ ହେବା ପରେ ଟାଇଟଲ ପୃଷ୍ଠାରେ 4K କପି ଯୋଡ଼ନ୍ତୁ",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "ପଠାଇବା ଛାଡ଼ି ଦିଆଗଲା; ଅନ୍ୟ ରିଲିଜ ବାଛିବା ପୂର୍ବରୁ ଡାଉନଲୋଡ ଆପ ଯାଞ୍ଚ କରନ୍ତୁ",
+	"server.sources.automatic-downloads-are-off": "ସ୍ୱୟଂଚାଳିତ ଡାଉନଲୋଡ ବନ୍ଦ ଅଛି",
+	"server.sources.no-torrent-downloader-is-set-up": "କୌଣସି ଟରେଣ୍ଟ ଡାଉନଲୋଡ ଆପ ସେଟ ଅପ ହୋଇନାହିଁ",
+	"server.sources.no-usenet-downloader-is-set-up": "କୌଣସି Usenet ଡାଉନଲୋଡ ଆପ ସେଟ ଅପ ହୋଇନାହିଁ",
+	"server.sources.the-search-stopped-before-it-finished": "ଖୋଜା ଶେଷ ହେବା ପୂର୍ବରୁ ବନ୍ଦ ହୋଇଗଲା",
+	"server.importer.the-movie-is-in-files-and-2": "ଫିଲ୍ମଟି {n}ଟି ଫାଇଲରେ ଅଛି, ଏବଂ HolyArrs ଗୋଟିଏ ଫିଲ୍ମ ପାଇଁ ଗୋଟିଏ ଫାଇଲ ରଖେ"
 }

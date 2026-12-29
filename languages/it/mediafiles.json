@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Ora abbinato a {name}",
 	"mediafiles.match.doneBody.movie": "Con Rinomina i file, i suoi file ricevono il nuovo nome",
 	"mediafiles.match.doneBody.show": "I file senza un episodio corrispondente sono elencati nella scheda Libreria",
-	"mediafiles.match.doneBody.artist": "I suoi file vengono collocati nei nuovi album"
+	"mediafiles.match.doneBody.artist": "I suoi file vengono collocati nei nuovi album",
+	"mediafiles.rename.soundMoves": "File audio {from}: → {to}",
+	"mediafiles.rename.soundStays": "File audio {from}: resta com'è, {why}",
+	"mediafiles.rename.soundFollows": "File audio {from}: segue come {to}"
 }

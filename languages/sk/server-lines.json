@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; žiadny súbor sa nepresunie ani nepremenuje",
 	"server.migrate.its-library-folder-is-not-on-2": "jeho priečinok Knižnice {library} na tomto serveri nie je a nie je tu žiadny priečinok Knižnice typu {folderkind}, kam ho pridať; pridajte ho a importujte znova",
 	"server.migrate.nothing-is-added-to-it-looks": "do priečinka {folder} sa nič nepridá: vyzerá to, že jeho disk alebo zdieľanie nie je pripojené. Ak je priečinok správny tak, ako je, pridajte ho alebo v časti Nastavenia › Knižnice vyberte Použiť tento disk a potom importujte znova",
-	"server.migrate.it-looks-like-the-drive-or": "vyzerá to, že disk alebo zdieľanie knižnice {library} nie je pripojené; keď bude pripojené, pridajte 4K kópiu na stránke titulu"
+	"server.migrate.it-looks-like-the-drive-or": "vyzerá to, že disk alebo zdieľanie knižnice {library} nie je pripojené; keď bude pripojené, pridajte 4K kópiu na stránke titulu",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "odosielanie zrušené; pred výberom iného vydania skontrolujte sťahovač",
+	"server.sources.automatic-downloads-are-off": "automatické sťahovanie je vypnuté",
+	"server.sources.no-torrent-downloader-is-set-up": "nie je nastavený žiadny torrentový sťahovač",
+	"server.sources.no-usenet-downloader-is-set-up": "nie je nastavený žiadny Usenet sťahovač",
+	"server.sources.the-search-stopped-before-it-finished": "hľadanie sa zastavilo pred dokončením",
+	"server.importer.the-movie-is-in-files-and-2": "film je v {n} súboroch a HolyArrs má pre jeden film jeden súbor"
 }

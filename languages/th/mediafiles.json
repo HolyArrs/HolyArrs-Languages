@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "ตอนนี้จับคู่กับ {name}",
 	"mediafiles.match.doneBody.movie": "ใช้ เปลี่ยนชื่อไฟล์ เพื่อให้ไฟล์ได้ชื่อใหม่",
 	"mediafiles.match.doneBody.show": "ไฟล์ที่ไม่มีตอนตรงกันจะแสดงในแท็บไลบรารี",
-	"mediafiles.match.doneBody.artist": "กำลังจัดไฟล์เข้าอัลบั้มใหม่"
+	"mediafiles.match.doneBody.artist": "กำลังจัดไฟล์เข้าอัลบั้มใหม่",
+	"mediafiles.rename.soundMoves": "ไฟล์เสียง {from}: → {to}",
+	"mediafiles.rename.soundStays": "ไฟล์เสียง {from}: อยู่ที่เดิม {why}",
+	"mediafiles.rename.soundFollows": "ไฟล์เสียง {from}: ย้ายตามไปเป็น {to}"
 }

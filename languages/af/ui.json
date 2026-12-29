@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Aflaaie",
 	"ui.settingsGroups.naming": "Lêers en vouers",
 	"ui.settingsGroups.metadata": "Besonderhede",
-	"ui.settingsGroups.danger": "Gevaar"
+	"ui.settingsGroups.danger": "Gevaar",
+	"ui.form.saveFailed": "Kon nie {name} stoor nie",
+	"ui.form.removeFailed": "Kon nie {name} verwyder nie"
 }

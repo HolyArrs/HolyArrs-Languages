@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "डाउनलोडहरू",
 	"ui.settingsGroups.naming": "फाइल र फोल्डरहरू",
 	"ui.settingsGroups.metadata": "विवरण",
-	"ui.settingsGroups.danger": "जोखिम"
+	"ui.settingsGroups.danger": "जोखिम",
+	"ui.form.saveFailed": "{name} सेभ गर्न सकिएन",
+	"ui.form.removeFailed": "{name} हटाउन सकिएन"
 }

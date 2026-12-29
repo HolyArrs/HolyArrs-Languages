@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ez da fitxategirik mugitzen edo berrizendatzen",
 	"server.migrate.its-library-folder-is-not-on-2": "bere liburutegiko karpeta ({library}) ez dago zerbitzari honetan, eta ez dago {folderkind} liburutegiko karpetarik hemen gehitzeko; gehitu bat eta inportatu berriro",
 	"server.migrate.nothing-is-added-to-it-looks": "ez da ezer gehitzen {folder} karpetara: badirudi haren unitatea edo partekatzea ez dagoela muntatuta. Karpeta bere horretan zuzena bada, gehitu ezazu edo hautatu Erabili unitate hau Ezarpenak › Liburutegiak atalean, eta inportatu berriro",
-	"server.migrate.it-looks-like-the-drive-or": "badirudi {library} liburutegiaren unitatea edo partekatzea ez dagoela muntatuta; muntatutakoan, gehitu 4K kopia izenburuaren orrian"
+	"server.migrate.it-looks-like-the-drive-or": "badirudi {library} liburutegiaren unitatea edo partekatzea ez dagoela muntatuta; muntatutakoan, gehitu 4K kopia izenburuaren orrian",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "bidalketa bertan behera utzi da; begiratu deskarga-kudeatzailea beste argitalpen bat aukeratu aurretik",
+	"server.sources.automatic-downloads-are-off": "deskarga automatikoak desaktibatuta daude",
+	"server.sources.no-torrent-downloader-is-set-up": "ez dago torrent deskarga-kudeatzailerik konfiguratuta",
+	"server.sources.no-usenet-downloader-is-set-up": "ez dago Usenet deskarga-kudeatzailerik konfiguratuta",
+	"server.sources.the-search-stopped-before-it-finished": "bilaketa amaitu baino lehen gelditu da",
+	"server.importer.the-movie-is-in-files-and-2": "filma {n} fitxategitan dago, eta HolyArrs-ek fitxategi bakarra gordetzen du film bakoitzeko"
 }

@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Τώρα αντιστοιχισμένο με {name}",
 	"mediafiles.match.doneBody.movie": "Η Μετονομασία αρχείων δίνει στα αρχεία το νέο όνομα",
 	"mediafiles.match.doneBody.show": "Τα αρχεία χωρίς αντίστοιχο επεισόδιο εμφανίζονται στην καρτέλα Βιβλιοθήκη",
-	"mediafiles.match.doneBody.artist": "Τα αρχεία του τοποθετούνται στα νέα άλμπουμ"
+	"mediafiles.match.doneBody.artist": "Τα αρχεία του τοποθετούνται στα νέα άλμπουμ",
+	"mediafiles.rename.soundMoves": "Αρχείο ήχου {from}: → {to}",
+	"mediafiles.rename.soundStays": "Αρχείο ήχου {from}: μένει ως έχει, {why}",
+	"mediafiles.rename.soundFollows": "Αρχείο ήχου {from}: ακολουθεί ως {to}"
 }

@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "ಈಗ {name} ಗೆ ಹೊಂದಿಸಲಾಗಿದೆ",
 	"mediafiles.match.doneBody.movie": "ಫೈಲ್‌ಗಳನ್ನು ಮರುಹೆಸರಿಸಿ ಬಳಸಿದರೆ ಅದರ ಫೈಲ್‌ಗಳಿಗೆ ಹೊಸ ಹೆಸರು ಸಿಗುತ್ತದೆ",
 	"mediafiles.match.doneBody.show": "ಹೊಂದುವ ಎಪಿಸೋಡ್ ಇಲ್ಲದ ಫೈಲ್‌ಗಳು ಲೈಬ್ರರಿ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಕಾಣುತ್ತವೆ",
-	"mediafiles.match.doneBody.artist": "ಅದರ ಫೈಲ್‌ಗಳನ್ನು ಹೊಸ ಆಲ್ಬಮ್‌ಗಳಲ್ಲಿ ಇಡಲಾಗುತ್ತಿದೆ"
+	"mediafiles.match.doneBody.artist": "ಅದರ ಫೈಲ್‌ಗಳನ್ನು ಹೊಸ ಆಲ್ಬಮ್‌ಗಳಲ್ಲಿ ಇಡಲಾಗುತ್ತಿದೆ",
+	"mediafiles.rename.soundMoves": "ಧ್ವನಿ ಫೈಲ್ {from}: → {to}",
+	"mediafiles.rename.soundStays": "ಧ್ವನಿ ಫೈಲ್ {from}: ಹಾಗೆಯೇ ಉಳಿಯುತ್ತದೆ, {why}",
+	"mediafiles.rename.soundFollows": "ಧ್ವನಿ ಫೈಲ್ {from}: {to} ಆಗಿ ಜೊತೆಗೆ ಬರುತ್ತದೆ"
 }

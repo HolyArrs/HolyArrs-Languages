@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Nou gepas by {name}",
 	"mediafiles.match.doneBody.movie": "Hernoem lêers gee die lêers die nuwe naam",
 	"mediafiles.match.doneBody.show": "Lêers sonder 'n passende episode word in die Biblioteek-oortjie gelys",
-	"mediafiles.match.doneBody.artist": "Die lêers word op die nuwe albums geplaas"
+	"mediafiles.match.doneBody.artist": "Die lêers word op die nuwe albums geplaas",
+	"mediafiles.rename.soundMoves": "Klanklêer {from}: → {to}",
+	"mediafiles.rename.soundStays": "Klanklêer {from}: bly, {why}",
+	"mediafiles.rename.soundFollows": "Klanklêer {from}: volg as {to}"
 }

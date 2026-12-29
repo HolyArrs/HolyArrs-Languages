@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Nå matchet til {name}",
 	"mediafiles.match.doneBody.movie": "Gi filene nytt navn gir filene det nye navnet",
 	"mediafiles.match.doneBody.show": "Filer uten en passende episode står i fanen Bibliotek",
-	"mediafiles.match.doneBody.artist": "Filene blir lagt på de nye albumene"
+	"mediafiles.match.doneBody.artist": "Filene blir lagt på de nye albumene",
+	"mediafiles.rename.soundMoves": "Lydfil {from}: → {to}",
+	"mediafiles.rename.soundStays": "Lydfil {from}: blir værende, {why}",
+	"mediafiles.rename.soundFollows": "Lydfil {from}: følger med som {to}"
 }

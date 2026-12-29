@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Descărcări",
 	"ui.settingsGroups.naming": "Fișiere și dosare",
 	"ui.settingsGroups.metadata": "Detalii",
-	"ui.settingsGroups.danger": "Pericol"
+	"ui.settingsGroups.danger": "Pericol",
+	"ui.form.saveFailed": "Nu s-a putut salva {name}",
+	"ui.form.removeFailed": "Nu s-a putut elimina {name}"
 }

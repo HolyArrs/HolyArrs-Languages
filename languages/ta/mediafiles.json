@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "இப்போது {name} உடன் பொருத்தப்பட்டது",
 	"mediafiles.match.doneBody.movie": "கோப்புகளுக்குப் பெயர் மாற்று என்பது அதன் கோப்புகளுக்குப் புதிய பெயரைத் தரும்",
 	"mediafiles.match.doneBody.show": "பொருந்தும் எபிசோட் இல்லாத கோப்புகள் நூலகத் தாவலில் பட்டியலிடப்படும்",
-	"mediafiles.match.doneBody.artist": "அதன் கோப்புகள் புதிய ஆல்பங்களில் வைக்கப்படுகின்றன"
+	"mediafiles.match.doneBody.artist": "அதன் கோப்புகள் புதிய ஆல்பங்களில் வைக்கப்படுகின்றன",
+	"mediafiles.rename.soundMoves": "ஒலிக் கோப்பு {from}: → {to}",
+	"mediafiles.rename.soundStays": "ஒலிக் கோப்பு {from}: அப்படியே இருக்கும், {why}",
+	"mediafiles.rename.soundFollows": "ஒலிக் கோப்பு {from}: {to} ஆக உடன் செல்லும்"
 }

@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Sasa imelinganishwa na {name}",
 	"mediafiles.match.doneBody.movie": "Badilisha majina ya faili huzipa faili zake jina jipya",
 	"mediafiles.match.doneBody.show": "Faili zisizo na kipindi kinacholingana zimeorodheshwa kwenye kichupo cha Maktaba",
-	"mediafiles.match.doneBody.artist": "Faili zake zinawekwa kwenye albamu mpya"
+	"mediafiles.match.doneBody.artist": "Faili zake zinawekwa kwenye albamu mpya",
+	"mediafiles.rename.soundMoves": "Faili ya sauti {from}: → {to}",
+	"mediafiles.rename.soundStays": "Faili ya sauti {from}: inabaki, {why}",
+	"mediafiles.rename.soundFollows": "Faili ya sauti {from}: inafuata kama {to}"
 }

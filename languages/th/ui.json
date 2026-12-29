@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "ดาวน์โหลด",
 	"ui.settingsGroups.naming": "ไฟล์และโฟลเดอร์",
 	"ui.settingsGroups.metadata": "รายละเอียด",
-	"ui.settingsGroups.danger": "อันตราย"
+	"ui.settingsGroups.danger": "อันตราย",
+	"ui.form.saveFailed": "บันทึก {name} ไม่ได้",
+	"ui.form.removeFailed": "ลบ {name} ไม่ได้"
 }

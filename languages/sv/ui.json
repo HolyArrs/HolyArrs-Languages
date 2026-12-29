@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Nedladdningar",
 	"ui.settingsGroups.naming": "Filer och mappar",
 	"ui.settingsGroups.metadata": "Detaljer",
-	"ui.settingsGroups.danger": "Fara"
+	"ui.settingsGroups.danger": "Fara",
+	"ui.form.saveFailed": "Det gick inte att spara {name}",
+	"ui.form.removeFailed": "Det gick inte att ta bort {name}"
 }

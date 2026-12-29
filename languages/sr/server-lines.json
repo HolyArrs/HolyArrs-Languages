@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ниједна датотека се не премешта нити преименује",
 	"server.migrate.its-library-folder-is-not-on-2": "његова фасцикла Библиотеке {library} није на овом серверу, а овде нема фасцикле Библиотеке типа {folderkind} у коју би се додао; додајте је и увезите поново",
 	"server.migrate.nothing-is-added-to-it-looks": "ништа се не додаје у {folder}: изгледа да њен диск или дељење није монтирано. Ако је фасцикла исправна таква каква јесте, додајте је или изаберите Користи овај диск у Подешавања › Библиотеке, а затим поново увезите",
-	"server.migrate.it-looks-like-the-drive-or": "изгледа да диск или дељење библиотеке {library} није монтирано; када буде монтирано, додајте 4K копију на страници наслова"
+	"server.migrate.it-looks-like-the-drive-or": "изгледа да диск или дељење библиотеке {library} није монтирано; када буде монтирано, додајте 4K копију на страници наслова",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "слање је обустављено; провери преузимач пре него што изабереш друго издање",
+	"server.sources.automatic-downloads-are-off": "аутоматска преузимања су искључена",
+	"server.sources.no-torrent-downloader-is-set-up": "није подешен ниједан торент преузимач",
+	"server.sources.no-usenet-downloader-is-set-up": "није подешен ниједан Usenet преузимач",
+	"server.sources.the-search-stopped-before-it-finished": "претрага је стала пре него што се завршила",
+	"server.importer.the-movie-is-in-files-and-2": "филм је подељен у датотеке ({n}), а HolyArrs чува једну датотеку по филму"
 }

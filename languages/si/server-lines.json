@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; කිසිදු ගොනුවක් ගෙන යාමක් හෝ නම් වෙනස් කිරීමක් නොකෙරේ",
 	"server.migrate.its-library-folder-is-not-on-2": "එහි පුස්තකාල ෆෝල්ඩරය {library} මෙම සේවාදායකයේ නැත, සහ එය එක් කිරීමට මෙහි {folderkind} පුස්තකාල ෆෝල්ඩරයක් නැත; එකක් එක් කර නැවත ආයාත කරන්න",
 	"server.migrate.nothing-is-added-to-it-looks": "{folder} වෙත කිසිවක් එක් නොකෙරේ: එහි ධාවකය හෝ share එක සවි කර නැති බව පෙනේ. ෆෝල්ඩරය දැන් ඇති ආකාරයටම නිවැරදි නම්, එය එක් කරන්න හෝ සැකසුම් › පුස්තකාල තුළ මෙම ධාවකය භාවිත කරන්න තෝරා, පසුව නැවත ආයාත කරන්න",
-	"server.migrate.it-looks-like-the-drive-or": "{library} හි ධාවකය හෝ share එක සවි කර නැති බව පෙනේ; එය සවි කළ පසු, මාතෘකා පිටුවෙන් 4K පිටපත එක් කරන්න"
+	"server.migrate.it-looks-like-the-drive-or": "{library} හි ධාවකය හෝ share එක සවි කර නැති බව පෙනේ; එය සවි කළ පසු, මාතෘකා පිටුවෙන් 4K පිටපත එක් කරන්න",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "යැවීම අත්හැර දමන ලදී; වෙනත් Release එකක් තෝරා ගැනීමට පෙර බාගන්නා පරීක්ෂා කරන්න",
+	"server.sources.automatic-downloads-are-off": "ස්වයංක්‍රීය බාගැනීම් අක්‍රියයි",
+	"server.sources.no-torrent-downloader-is-set-up": "ටොරන්ට් බාගන්නෙකු පිහිටුවා නැත",
+	"server.sources.no-usenet-downloader-is-set-up": "Usenet බාගන්නෙකු පිහිටුවා නැත",
+	"server.sources.the-search-stopped-before-it-finished": "සෙවීම අවසන් වීමට පෙර නතර විය",
+	"server.importer.the-movie-is-in-files-and-2": "චිත්‍රපටය ගොනු {n}ක ඇත, HolyArrs එක් චිත්‍රපටයකට එක් ගොනුවක් තබා ගනී"
 }

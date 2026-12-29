@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d} ; aucun fichier n'est déplacé ni renommé",
 	"server.migrate.its-library-folder-is-not-on-2": "son dossier de bibliothèque {library} n'est pas sur ce serveur et il n'y a ici aucun dossier de bibliothèque {folderkind} où l'ajouter ; ajoutez-en un et importez à nouveau",
 	"server.migrate.nothing-is-added-to-it-looks": "rien n'est ajouté à {folder} : son disque ou partage ne semble pas monté. Si le dossier est correct tel quel, ajoutez-le ou sélectionnez Utiliser ce disque dans Paramètres › Bibliothèques, puis relancez l'importation",
-	"server.migrate.it-looks-like-the-drive-or": "le disque ou partage de {library} ne semble pas monté ; une fois monté, ajoutez la copie 4K sur la page du titre"
+	"server.migrate.it-looks-like-the-drive-or": "le disque ou partage de {library} ne semble pas monté ; une fois monté, ajoutez la copie 4K sur la page du titre",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "envoi abandonné ; vérifiez le client de téléchargement avant de choisir une autre release",
+	"server.sources.automatic-downloads-are-off": "les téléchargements automatiques sont désactivés",
+	"server.sources.no-torrent-downloader-is-set-up": "aucun client de téléchargement torrent n'est configuré",
+	"server.sources.no-usenet-downloader-is-set-up": "aucun client de téléchargement Usenet n'est configuré",
+	"server.sources.the-search-stopped-before-it-finished": "la recherche s'est arrêtée avant d'être terminée",
+	"server.importer.the-movie-is-in-files-and-2": "le film est réparti dans {n} fichiers, et HolyArrs ne garde qu'un fichier par film"
 }

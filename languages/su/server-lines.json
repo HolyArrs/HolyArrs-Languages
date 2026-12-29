@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; teu aya berkas anu dipindahkeun atawa diganti ngaranna",
 	"server.migrate.its-library-folder-is-not-on-2": "folder Pustakana {library} teu aya di server ieu, sarta di dieu teu aya folder Pustaka {folderkind} pikeun nambahkeunana; tambahkeun hiji tuluy impor deui",
 	"server.migrate.nothing-is-added-to-it-looks": "teu aya nu ditambahkeun kana {folder}: sigana disk atawa folder jaringanana can dipasang (mount). Lamun folderna geus bener kitu, tambahkeun atawa pilih Paké disk ieu di Setélan › Pustaka, tuluy impor deui",
-	"server.migrate.it-looks-like-the-drive-or": "sigana disk atawa folder jaringan {library} can dipasang (mount); sanggeus dipasang, tambahkeun salinan 4K di kaca judul"
+	"server.migrate.it-looks-like-the-drive-or": "sigana disk atawa folder jaringan {library} can dipasang (mount); sanggeus dipasang, tambahkeun salinan 4K di kaca judul",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "pangiriman dieureunkeun; pariksa Pangundeur saméméh milih Rilisan séjén",
+	"server.sources.automatic-downloads-are-off": "undeuran otomatis dipareuman",
+	"server.sources.no-torrent-downloader-is-set-up": "can aya Pangundeur torrent nu disetél",
+	"server.sources.no-usenet-downloader-is-set-up": "can aya Pangundeur Usenet nu disetél",
+	"server.sources.the-search-stopped-before-it-finished": "panéangan eureun saméméh réngsé",
+	"server.importer.the-movie-is-in-files-and-2": "pilem ieu aya dina {n} berkas, sedengkeun HolyArrs nyimpen hiji berkas pikeun hiji pilem"
 }

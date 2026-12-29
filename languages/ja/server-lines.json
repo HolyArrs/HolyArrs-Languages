@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}。ファイルの移動や名前の変更は行いません",
 	"server.migrate.its-library-folder-is-not-on-2": "そのライブラリフォルダー {library} はこのサーバーになく、追加先となる{folderkind}のライブラリフォルダーもありません。追加してからもう一度インポートしてください",
 	"server.migrate.nothing-is-added-to-it-looks": "{folder} には何も追加されません。ドライブまたは共有がマウントされていないようです。フォルダーがこのままで正しい場合は、フォルダーを追加するか、設定 › ライブラリで「このドライブを使う」を選択してから、もう一度インポートしてください",
-	"server.migrate.it-looks-like-the-drive-or": "{library} のドライブまたは共有がマウントされていないようです。マウントされたら、タイトルのページで 4K コピーを追加してください"
+	"server.migrate.it-looks-like-the-drive-or": "{library} のドライブまたは共有がマウントされていないようです。マウントされたら、タイトルのページで 4K コピーを追加してください",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "送信を中止しました。別のリリースを選ぶ前にダウンローダーを確認してください",
+	"server.sources.automatic-downloads-are-off": "自動ダウンロードはオフです",
+	"server.sources.no-torrent-downloader-is-set-up": "torrent のダウンローダーが設定されていません",
+	"server.sources.no-usenet-downloader-is-set-up": "Usenet のダウンローダーが設定されていません",
+	"server.sources.the-search-stopped-before-it-finished": "検索は完了する前に停止しました",
+	"server.importer.the-movie-is-in-files-and-2": "この映画は {n} 個のファイルに分かれていますが、HolyArrs が映画 1 本につき保持するファイルは 1 つです"
 }

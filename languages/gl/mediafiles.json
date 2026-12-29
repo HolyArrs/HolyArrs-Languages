@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Agora coincide con {name}",
 	"mediafiles.match.doneBody.movie": "Renomear ficheiros ponlles o nome novo aos seus ficheiros",
 	"mediafiles.match.doneBody.show": "Os ficheiros sen un episodio que coincida aparecen na lapela Biblioteca",
-	"mediafiles.match.doneBody.artist": "Os seus ficheiros estanse a colocar nos álbums novos"
+	"mediafiles.match.doneBody.artist": "Os seus ficheiros estanse a colocar nos álbums novos",
+	"mediafiles.rename.soundMoves": "Ficheiro de son {from}: → {to}",
+	"mediafiles.rename.soundStays": "Ficheiro de son {from}: queda onde está, {why}",
+	"mediafiles.rename.soundFollows": "Ficheiro de son {from}: acompaña co nome {to}"
 }

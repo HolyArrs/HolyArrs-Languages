@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Saukewa",
 	"ui.settingsGroups.naming": "Fayiloli da manyan fayiloli",
 	"ui.settingsGroups.metadata": "Cikakken bayani",
-	"ui.settingsGroups.danger": "Haɗari"
+	"ui.settingsGroups.danger": "Haɗari",
+	"ui.form.saveFailed": "Ba a iya adana {name} ba",
+	"ui.form.removeFailed": "Ba a iya cire {name} ba"
 }

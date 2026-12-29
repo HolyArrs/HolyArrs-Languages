@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Zdaj se ujema z {name}",
 	"mediafiles.match.doneBody.movie": "»Preimenuj datoteke« da njegovim datotekam novo ime",
 	"mediafiles.match.doneBody.show": "Datoteke brez ustrezne epizode so navedene na zavihku Knjižnica",
-	"mediafiles.match.doneBody.artist": "Njegove datoteke se razporejajo v nove albume"
+	"mediafiles.match.doneBody.artist": "Njegove datoteke se razporejajo v nove albume",
+	"mediafiles.rename.soundMoves": "Zvočna datoteka {from}: → {to}",
+	"mediafiles.rename.soundStays": "Zvočna datoteka {from}: ostane, {why}",
+	"mediafiles.rename.soundFollows": "Zvočna datoteka {from}: gre zraven kot {to}"
 }

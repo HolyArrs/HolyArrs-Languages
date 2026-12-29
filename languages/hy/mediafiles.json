@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Այժմ համապատասխանեցված է {name}-ին",
 	"mediafiles.match.doneBody.movie": "«Վերանվանել ֆայլերը»-ն դրա ֆայլերին տալիս է նոր անունը",
 	"mediafiles.match.doneBody.show": "Համապատասխան դրվագ չունեցող ֆայլերը թվարկված են Գրադարան ներդիրում",
-	"mediafiles.match.doneBody.artist": "Դրա ֆայլերը տեղադրվում են նոր ալբոմներում"
+	"mediafiles.match.doneBody.artist": "Դրա ֆայլերը տեղադրվում են նոր ալբոմներում",
+	"mediafiles.rename.soundMoves": "Ձայնային ֆայլ {from}՝ → {to}",
+	"mediafiles.rename.soundStays": "Ձայնային ֆայլ {from}՝ մնում է, {why}",
+	"mediafiles.rename.soundFollows": "Ձայնային ֆայլ {from}՝ հետևում է որպես {to}"
 }

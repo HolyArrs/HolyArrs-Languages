@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Sťahovania",
 	"ui.settingsGroups.naming": "Súbory a priečinky",
 	"ui.settingsGroups.metadata": "Podrobnosti",
-	"ui.settingsGroups.danger": "Nebezpečenstvo"
+	"ui.settingsGroups.danger": "Nebezpečenstvo",
+	"ui.form.saveFailed": "Nepodarilo sa uložiť {name}",
+	"ui.form.removeFailed": "Nepodarilo sa odstrániť {name}"
 }
