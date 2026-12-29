@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "{path} gëtt et schonn",
 	"library.tidy.whyTwo": "Zwee Fichiere géifen den Numm {path} kréien",
 	"library.tidy.whyHasMovie": "Am Dossier {path} läit schonn e Film",
+	"library.tidy.whyNoMovie": "Gesäit aus wéi en Trailer, eng Prouf oder en Extra, a säi Film läit hei net als eenzelne Fichier",
 	"library.tidy.unmatched": "Kee Joer am Fichiersnumm, bleiwe wéi se sinn: {n}",
 	"library.tidy.move": "Fichiere réckelen",
 	"library.tidy.cancel": "Ofbriechen",

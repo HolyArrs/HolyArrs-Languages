@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} is reeds daar",
 	"library.tidy.whyTwo": "Twee lêers sou die naam {path} kry",
 	"library.tidy.whyHasMovie": "Die gids {path} het reeds 'n fliek daarin",
+	"library.tidy.whyNoMovie": "Lyk soos 'n lokprent, voorbeeld of ekstra, en sy fliek is nie 'n los lêer hier nie",
 	"library.tidy.unmatched": "Geen jaar in die lêernaam nie, gelaat soos hulle is: {n}",
 	"library.tidy.move": "Skuif lêers",
 	"library.tidy.cancel": "Kanselleer",

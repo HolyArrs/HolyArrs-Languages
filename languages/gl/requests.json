@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "rexeitou a chave",
 	"requests.outcome.why.broken": "está avariado",
 	"requests.outcome.why.botCheck": "foi bloqueado pola comprobación anti-bots do sitio",
+	"requests.outcome.why.siteList": "agardando pola lista de sitios",
 	"requests.outcome.why.siteBan": "rexeita o enderezo de HolyArrs",
 	"requests.outcome.why.paused": "estaba en pausa",
 	"requests.kidMark.title": "Esta persoa ten un límite de idade",

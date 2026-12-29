@@ -278,6 +278,8 @@
 	"home.noneForSources": "hiányzik ahhoz, amit az Indexelőid találnak",
 	"home.addedTwice": "kétszer van hozzáadva",
 	"home.addedTwiceMany": "kétszer vannak hozzáadva",
+	"home.sendToCheck": "egy küldése ellenőrzésre vár",
+	"home.sendToCheckMany": "küldései ellenőrzésre várnak",
 	"home.notSetUpYet": "Még nincs beállítva",
 	"home.setUpToAdd": "Fejezd be a beállítást a(z) {name} hozzáadásához",
 	"home.comingThisWeek": "Ezen a héten",

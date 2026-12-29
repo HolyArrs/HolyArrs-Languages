@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} ഇതിനകം ഉണ്ട്",
 	"library.tidy.whyTwo": "രണ്ട് ഫയലുകൾക്ക് {path} എന്ന പേര് ലഭിക്കും",
 	"library.tidy.whyHasMovie": "{path} ഫോൾഡറിൽ ഇതിനകം ഒരു സിനിമയുണ്ട്",
+	"library.tidy.whyNoMovie": "ഇത് ട്രെയിലറോ സാമ്പിളോ എക്സ്ട്രായോ പോലെ തോന്നുന്നു, ഇതിന്റെ സിനിമ ഇവിടെ ഒറ്റ ഫയലായി ഇല്ല",
 	"library.tidy.unmatched": "ഫയൽ നാമത്തിൽ വർഷമില്ല, അതേപടി വിട്ടവ: {n}",
 	"library.tidy.move": "ഫയലുകൾ നീക്കുക",
 	"library.tidy.cancel": "റദ്ദാക്കുക",

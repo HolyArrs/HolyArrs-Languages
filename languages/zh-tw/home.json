@@ -278,6 +278,8 @@
 	"home.noneForSources": "你的索引器找到的內容中缺少",
 	"home.addedTwice": "被重複新增",
 	"home.addedTwiceMany": "被重複新增",
+	"home.sendToCheck": "有一次傳送需要檢查",
+	"home.sendToCheckMany": "有多次傳送需要檢查",
 	"home.notSetUpYet": "尚未設定",
 	"home.setUpToAdd": "完成設定後即可新增 {name}",
 	"home.comingThisWeek": "本週上線",

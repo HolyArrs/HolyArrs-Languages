@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Tarkistettu 1 tunti sitten",
 	"sources.sites.checkedRecently": "Tarkistettu alle tunti sitten",
 	"sources.sites.anyLanguage": "Mikä tahansa",
+	"sources.sites.noList": "HolyArrs ei ole vielä saanut sivustoluetteloa. Tarkista, että se saa yhteyden internetiin, ja päivitä sitten.",
+	"sources.sites.noListRefresh": "Päivitä luettelo",
 	"sources.sites.count": "{n} sivustoa",
 	"sources.sites.countOf": "{n}/{all} sivustoa"
 }

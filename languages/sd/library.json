@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "{path} اتي اڳي ئي موجود آهي",
 	"library.tidy.whyTwo": "ٻن فائيلن جو نالو {path} ٿي ويندو",
 	"library.tidy.whyHasMovie": "فولڊر {path} ۾ اڳي ئي هڪ فلم آهي",
+	"library.tidy.whyNoMovie": "ٽريلر، نموني يا اضافي وڊيو جھڙو لڳي ٿو، ۽ ان جي فلم هتي فولڊر کان ٻاهر پيل فائيل طور ناهي",
 	"library.tidy.unmatched": "فائيل جي نالي ۾ سال ناهي، جيئن جو تيئن ڇڏيل: {n}",
 	"library.tidy.move": "فائيلون منتقل ڪريو",
 	"library.tidy.cancel": "منسوخ ڪريو",

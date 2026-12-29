@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Framvinda innflutnings",
 	"migrate.youCanLeaveThis": "Þú getur farið af þessari síðu. Innflutningurinn heldur áfram.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs ræsti í öruggri stillingu. Endurræstu það venjulega til að flytja inn eða afturkalla. <a>Endurræsa og slökkva</a>",
-	"migrate.sourcesAndDownloadersArrive": "Indexerar og niðurhalarar koma í bið. Þeir ná ekki til heimanetsins þíns fyrr en þú kveikir á Má ná til staðarnetsins.",
+	"migrate.sourcesAndDownloadersArrive": "Indexerar og niðurhalarar koma í bið þar til þú heldur áfram með þá. Indexerar ná ekki til heimanetsins þíns fyrr en þú kveikir á „Ná til staðarnetsins“.",
 	"migrate.keyOrPasswordTo": "{n} lykil eða lykilorð þarf að slá inn aftur á eftir",
 	"migrate.keysAndPasswordsTo": "{n} lykla og lykilorð þarf að slá inn aftur á eftir",
 	"migrate.keysToAddAgain": "Lyklar til að bæta við aftur",

@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "miał odrzucony klucz",
 	"requests.outcome.why.broken": "jest zepsuty",
 	"requests.outcome.why.botCheck": "został zablokowany przez kontrolę botów serwisu",
+	"requests.outcome.why.siteList": "oczekiwanie na listę stron",
 	"requests.outcome.why.siteBan": "odrzuca adres HolyArrs",
 	"requests.outcome.why.paused": "został wstrzymany",
 	"requests.kidMark.title": "Ta osoba ma limit wieku",

@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "1 மணிநேரத்திற்கு முன் சோதிக்கப்பட்டது",
 	"sources.sites.checkedRecently": "ஒரு மணிநேரத்திற்கும் குறைவான நேரத்திற்கு முன் சோதிக்கப்பட்டது",
 	"sources.sites.anyLanguage": "ஏதேனும்",
+	"sources.sites.noList": "HolyArrs க்குத் தளங்களின் பட்டியல் இன்னும் கிடைக்கவில்லை. HolyArrs ஆல் இணையத்தை அடைய முடிகிறதா எனச் சரிபார்த்து, பிறகு புதுப்பிக்கவும்.",
+	"sources.sites.noListRefresh": "பட்டியலைப் புதுப்பி",
 	"sources.sites.count": "{n} தளங்கள்",
 	"sources.sites.countOf": "{all} தளங்களில் {n}"
 }

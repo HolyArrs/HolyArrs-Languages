@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Priebeh importu",
 	"migrate.youCanLeaveThis": "Túto stránku môžete opustiť. Import pokračuje.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs sa spustil v bezpečnom režime. Reštartujte ho normálne, aby ste mohli importovať alebo vrátiť späť. <a>Reštart a vypnutie</a>",
-	"migrate.sourcesAndDownloadersArrive": "Indexery a sťahovače prichádzajú pozastavené. Nedostanú sa do domácej siete, kým nezapnete Môže pristupovať k lokálnej sieti.",
+	"migrate.sourcesAndDownloadersArrive": "Indexery a sťahovače sa pridajú pozastavené, kým ich neobnovíte. Indexery sa nedostanú do vašej domácej siete, kým nezapnete „Dosiahnuť lokálnu sieť“.",
 	"migrate.keyOrPasswordTo": "{n} kľúč alebo heslo na opätovné zadanie potom",
 	"migrate.keysAndPasswordsTo": "Kľúčov a hesiel na opätovné zadanie potom: {n}",
 	"migrate.keysToAddAgain": "Kľúče na opätovné pridanie",

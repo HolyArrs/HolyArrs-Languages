@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "An duba awa 1 da ta wuce",
 	"sources.sites.checkedRecently": "An duba ƙasa da awa ɗaya da ta wuce",
 	"sources.sites.anyLanguage": "Kowanne",
+	"sources.sites.noList": "HolyArrs ba ta samu jerin shafuka ba tukuna. Ku duba ko tana iya isa ga intanet, sannan ku sake lodawa.",
+	"sources.sites.noListRefresh": "Sake loda jeri",
 	"sources.sites.count": "shafuka {n}",
 	"sources.sites.countOf": "shafuka {n} cikin {all}"
 }

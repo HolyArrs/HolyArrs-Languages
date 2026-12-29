@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "رُفض مفتاحه",
 	"requests.outcome.why.broken": "معطّل",
 	"requests.outcome.why.botCheck": "حظره فحص الروبوتات في الموقع",
+	"requests.outcome.why.siteList": "في انتظار قائمة المواقع",
 	"requests.outcome.why.siteBan": "يرفض عنوان HolyArrs",
 	"requests.outcome.why.paused": "أُوقف مؤقتًا",
 	"requests.kidMark.title": "لهذا الشخص حد عمري",

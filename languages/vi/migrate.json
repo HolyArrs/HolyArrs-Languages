@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Tiến độ nhập",
 	"migrate.youCanLeaveThis": "Bạn có thể rời trang này. Việc nhập vẫn tiếp tục.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs đã khởi động ở chế độ an toàn. Khởi động lại bình thường để nhập hoặc hoàn tác. <a>Khởi động lại & Tắt</a>",
-	"migrate.sourcesAndDownloadersArrive": "Trình chỉ mục và Trình tải được nhập ở trạng thái tạm dừng. Chúng không thể vào mạng gia đình cho đến khi bạn bật Được vào mạng cục bộ.",
+	"migrate.sourcesAndDownloadersArrive": "Trình chỉ mục và Trình tải được đưa vào ở trạng thái tạm dừng cho đến khi bạn bấm tiếp tục. Trình chỉ mục không vào được mạng gia đình của bạn cho đến khi bạn bật \"Truy cập mạng nội bộ\".",
 	"migrate.keyOrPasswordTo": "{n} khóa hoặc mật khẩu cần nhập lại sau đó",
 	"migrate.keysAndPasswordsTo": "{n} khóa và mật khẩu cần nhập lại sau đó",
 	"migrate.keysToAddAgain": "Các khóa cần thêm lại",

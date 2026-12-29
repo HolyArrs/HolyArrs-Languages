@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "İçe aktarma ilerlemesi",
 	"migrate.youCanLeaveThis": "Bu sayfadan çıkabilirsin. İçe aktarma sürer.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs güvenli modda başladı. İçe aktarmak veya geri almak için normal şekilde yeniden başlatın. <a>Yeniden Başlat ve Kapat</a>",
-	"migrate.sourcesAndDownloadersArrive": "İndeksleyiciler ve indiriciler duraklatılmış gelir. Yerel ağa erişebilir'i açana kadar ev ağınıza ulaşamazlar.",
+	"migrate.sourcesAndDownloadersArrive": "İndeksleyiciler ve İndiriciler, sen devam ettirene kadar duraklatılmış olarak gelir. İndeksleyiciler, \"Yerel ağa eriş\" seçeneğini açana kadar ev ağına ulaşamaz.",
 	"migrate.keyOrPasswordTo": "Sonradan yeniden yazılacak {n} anahtar ya da parola",
 	"migrate.keysAndPasswordsTo": "Sonradan yeniden yazılacak {n} anahtar ve parola",
 	"migrate.keysToAddAgain": "Yeniden eklenecek anahtarlar",

@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "furaha ma aqbalin",
 	"requests.outcome.why.broken": "wuu jaban yahay",
 	"requests.outcome.why.botCheck": "waxaa xannibtay hubinta bot-ka ee bogga",
+	"requests.outcome.why.siteList": "waxaa la sugayaa liiska bogagga",
 	"requests.outcome.why.siteBan": "wuu diidaa ciwaanka HolyArrs",
 	"requests.outcome.why.paused": "waa la hakiyay",
 	"requests.kidMark.title": "Qofkan wuxuu leeyahay xad da'eed",

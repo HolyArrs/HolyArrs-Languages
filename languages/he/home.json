@@ -278,6 +278,8 @@
 	"home.noneForSources": "חסר עבור מה שהאינדקסרים שלך מוצאים",
 	"home.addedTwice": "נוסף פעמיים",
 	"home.addedTwiceMany": "נוספו פעמיים",
+	"home.sendToCheck": "יש בו שליחה לבדיקה",
+	"home.sendToCheckMany": "יש בהם שליחות לבדיקה",
 	"home.notSetUpYet": "עדיין לא הוגדר",
 	"home.setUpToAdd": "סיימו את ההגדרה כדי להוסיף את {name}",
 	"home.comingThisWeek": "מגיע השבוע",

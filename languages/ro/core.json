@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Unele rânduri sunt oprite pe această instalare.",
 	"core.plain.noDownloader": "Indexatorii tăi găsesc descărcări pe care niciun program de descărcare configurat nu le poate prelua, așa că nu se poate trimite nimic.",
 	"core.plain.sameDownloader": "Două programe de descărcare ajung la aceeași aplicație, așa că descărcările pot apărea de două ori.",
+	"core.plain.unconfirmedSend": "HolyArrs nu știe dacă o descărcare a ajuns. Verifică programul de descărcare.",
 	"core.plain.peopleCheck": "Lista de utilizatori a serverului media nu poate fi citită, deci persoanele eliminate acolo nu sunt oprite aici.",
 	"core.plain.pluginImportCheck": "Un plugin nu a putut verifica o descărcare terminată, așa că a fost importată neverificată.",
 	"core.plain.deleted": "șters",

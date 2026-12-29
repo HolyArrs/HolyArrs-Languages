@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "המפתח נדחה",
 	"requests.outcome.why.broken": "שבור",
 	"requests.outcome.why.botCheck": "נחסם על ידי בדיקת הבוטים של האתר",
+	"requests.outcome.why.siteList": "ממתין לרשימת האתרים",
 	"requests.outcome.why.siteBan": "דוחה את הכתובת של HolyArrs",
 	"requests.outcome.why.paused": "הושהה",
 	"requests.kidMark.title": "לאדם הזה יש הגבלת גיל",

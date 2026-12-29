@@ -278,6 +278,8 @@
 	"home.noneForSources": "puudu selle jaoks, mida sinu indekseerijad leiavad",
 	"home.addedTwice": "on lisatud kaks korda",
 	"home.addedTwiceMany": "on lisatud kaks korda",
+	"home.sendToCheck": "on üks saatmine, mida kontrollida",
+	"home.sendToCheckMany": "on saatmisi, mida kontrollida",
 	"home.notSetUpYet": "Veel seadistamata",
 	"home.setUpToAdd": "Lõpeta seadistus, et lisada {name}",
 	"home.comingThisWeek": "Sel nädalal tulekul",

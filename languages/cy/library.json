@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "Mae {path} yno eisoes",
 	"library.tidy.whyTwo": "Byddai dwy ffeil yn cael yr enw {path}",
 	"library.tidy.whyHasMovie": "Mae ffilm yn y ffolder {path} eisoes",
+	"library.tidy.whyNoMovie": "Mae'n edrych fel rhaghysbyseb, sampl neu ychwanegyn, ac nid yw ei ffilm yn ffeil rydd yma",
 	"library.tidy.unmatched": "Dim blwyddyn yn enw'r ffeil, wedi'u gadael fel y maen nhw: {n}",
 	"library.tidy.move": "Symud ffeiliau",
 	"library.tidy.cancel": "Canslo",

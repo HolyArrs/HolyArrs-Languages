@@ -278,6 +278,8 @@
 	"home.noneForSources": "ನಿಮ್ಮ ಇಂಡೆಕ್ಸರ್‌ಗಳು ಹುಡುಕುವುದಕ್ಕೆ ಕಾಣೆಯಾಗಿದೆ",
 	"home.addedTwice": "ಎರಡು ಬಾರಿ ಸೇರಿಸಲಾಗಿದೆ",
 	"home.addedTwiceMany": "ಎರಡು ಬಾರಿ ಸೇರಿಸಲಾಗಿವೆ",
+	"home.sendToCheck": "ಪರಿಶೀಲಿಸಬೇಕಾದ ಒಂದು ಕಳುಹಿಸುವಿಕೆ ಹೊಂದಿದೆ",
+	"home.sendToCheckMany": "ಪರಿಶೀಲಿಸಬೇಕಾದ ಕಳುಹಿಸುವಿಕೆಗಳನ್ನು ಹೊಂದಿವೆ",
 	"home.notSetUpYet": "ಇನ್ನೂ ಹೊಂದಿಸಿಲ್ಲ",
 	"home.setUpToAdd": "{name} ಸೇರಿಸಲು ಸೆಟಪ್ ಮುಗಿಸಿ",
 	"home.comingThisWeek": "ಈ ವಾರ ಬರಲಿವೆ",

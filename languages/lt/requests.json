@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "raktas buvo atmestas",
 	"requests.outcome.why.broken": "sugedęs",
 	"requests.outcome.why.botCheck": "buvo užblokuotas svetainės botų patikros",
+	"requests.outcome.why.siteList": "laukiama svetainių sąrašo",
 	"requests.outcome.why.siteBan": "atmeta HolyArrs adresą",
 	"requests.outcome.why.paused": "buvo pristabdytas",
 	"requests.kidMark.title": "Šis žmogus turi amžiaus apribojimą",

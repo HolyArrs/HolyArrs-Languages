@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Tuonnin eteneminen",
 	"migrate.youCanLeaveThis": "Voit poistua tältä sivulta. Tuonti jatkuu.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs käynnistyi vikasietotilassa. Käynnistä se uudelleen normaalisti tuodaksesi tai kumotaksesi. <a>Uudelleenkäynnistys ja sammutus</a>",
-	"migrate.sourcesAndDownloadersArrive": "Indeksoijat ja lataajat saapuvat tauolla. Ne eivät pääse kotiverkkoosi, ennen kuin otat käyttöön Saa käyttää paikallisverkkoa.",
+	"migrate.sourcesAndDownloadersArrive": "Indeksoijat ja lataajat tulevat tauolla, kunnes jatkat niitä. Indeksoijat eivät tavoita kotiverkkoasi, ennen kuin laitat päälle ”Yhteys paikalliseen verkkoon”.",
 	"migrate.keyOrPasswordTo": "{n} avain tai salasana kirjoitettava uudelleen jälkikäteen",
 	"migrate.keysAndPasswordsTo": "{n} avainta ja salasanaa kirjoitettava uudelleen jälkikäteen",
 	"migrate.keysToAddAgain": "Avaimet lisättäväksi uudelleen",

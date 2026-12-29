@@ -278,6 +278,8 @@
 	"home.noneForSources": "インデクサーが見つけるものに対応するものがありません",
 	"home.addedTwice": "が二重に追加されています",
 	"home.addedTwiceMany": "が二重に追加されています",
+	"home.sendToCheck": "に確認が必要な送信があります",
+	"home.sendToCheckMany": "に確認が必要な送信が複数あります",
 	"home.notSetUpYet": "まだ設定されていません",
 	"home.setUpToAdd": "{name} を追加するにはセットアップを完了してください",
 	"home.comingThisWeek": "今週の公開",

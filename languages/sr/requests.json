@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "је одбио кључ",
 	"requests.outcome.why.broken": "је покварен",
 	"requests.outcome.why.botCheck": "је блокиран провером ботова на сајту",
+	"requests.outcome.why.siteList": "чека се списак сајтова",
 	"requests.outcome.why.siteBan": "одбија адресу HolyArrs-а",
 	"requests.outcome.why.paused": "је паузиран",
 	"requests.kidMark.title": "Ова особа има старосно ограничење",

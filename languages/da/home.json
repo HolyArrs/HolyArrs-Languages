@@ -278,6 +278,8 @@
 	"home.noneForSources": "mangler for det, dine indekserere finder",
 	"home.addedTwice": "er tilføjet to gange",
 	"home.addedTwiceMany": "er tilføjet to gange",
+	"home.sendToCheck": "har en afsendelse, der skal tjekkes",
+	"home.sendToCheckMany": "har afsendelser, der skal tjekkes",
 	"home.notSetUpYet": "Ikke sat op endnu",
 	"home.setUpToAdd": "Gør opsætningen færdig for at tilføje {name}",
 	"home.comingThisWeek": "Kommer i denne uge",

@@ -278,6 +278,8 @@
 	"home.noneForSources": "in easnamh don mhéid a aimsíonn d'innéacsóirí",
 	"home.addedTwice": "curtha leis faoi dhó",
 	"home.addedTwiceMany": "curtha leis faoi dhó",
+	"home.sendToCheck": "tá seoladh le seiceáil ann",
+	"home.sendToCheckMany": "tá seoltaí le seiceáil iontu",
 	"home.notSetUpYet": "Gan socrú fós",
 	"home.setUpToAdd": "Críochnaigh an socrú tosaigh chun {name} a chur leis",
 	"home.comingThisWeek": "An tseachtain seo",

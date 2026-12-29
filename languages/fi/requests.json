@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "avain hylättiin",
 	"requests.outcome.why.broken": "on rikki",
 	"requests.outcome.why.botCheck": "sivuston bottitarkistus esti sen",
+	"requests.outcome.why.siteList": "odottaa sivustoluetteloa",
 	"requests.outcome.why.siteBan": "hylkää HolyArrsin osoitteen",
 	"requests.outcome.why.paused": "keskeytettiin",
 	"requests.kidMark.title": "Tällä henkilöllä on ikäraja",

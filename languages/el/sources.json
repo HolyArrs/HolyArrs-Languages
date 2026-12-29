@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Ελέγχθηκε πριν από 1 ώρα",
 	"sources.sites.checkedRecently": "Ελέγχθηκε πριν από λιγότερο από μία ώρα",
 	"sources.sites.anyLanguage": "Οποιαδήποτε",
+	"sources.sites.noList": "Το HolyArrs δεν έχει πάρει ακόμη τη λίστα ιστότοπων. Ελέγξτε ότι έχει πρόσβαση στο διαδίκτυο και μετά κάντε ανανέωση.",
+	"sources.sites.noListRefresh": "Ανανέωση λίστας",
 	"sources.sites.count": "{n} ιστότοποι",
 	"sources.sites.countOf": "{n} από {all} ιστότοπους"
 }

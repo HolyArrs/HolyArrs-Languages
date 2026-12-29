@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "{path} پێشتر لەوێ هەیە",
 	"library.tidy.whyTwo": "دوو پەڕگە هەمان ناویان دەبێت: {path}",
 	"library.tidy.whyHasMovie": "بوخچەی {path} پێشتر فیلمێکی تێدایە",
+	"library.tidy.whyNoMovie": "وەک تریلەر، نموونە یان شتێکی زیادە دەردەکەوێت، و فیلمەکەی لێرە وەک پەڕگەیەکی پەرش نییە",
 	"library.tidy.unmatched": "ساڵ لە ناوی پەڕگەکەدا نییە، وەک خۆیان مانەوە: {n}",
 	"library.tidy.move": "گواستنەوەی پەڕگەکان",
 	"library.tidy.cancel": "پاشگەزبوونەوە",

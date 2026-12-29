@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "1 saet berê hat kontrolkirin",
 	"sources.sites.checkedRecently": "Berî kêmtir ji saetekê hat kontrolkirin",
 	"sources.sites.anyLanguage": "Ferq nake",
+	"sources.sites.noList": "HolyArrs hê lîsteya malperan nestandiye. Kontrol bike ka ew digihîje înternetê, paşê nû bike.",
+	"sources.sites.noListRefresh": "Lîsteyê nû bike",
 	"sources.sites.count": "{n} malper",
 	"sources.sites.countOf": "{n} ji {all} malperan"
 }

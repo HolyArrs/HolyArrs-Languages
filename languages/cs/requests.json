@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "odmítlo klíč",
 	"requests.outcome.why.broken": "je rozbité",
 	"requests.outcome.why.botCheck": "bylo zablokováno kontrolou robotů na webu",
+	"requests.outcome.why.siteList": "čeká se na seznam webů",
 	"requests.outcome.why.siteBan": "odmítá adresu HolyArrs",
 	"requests.outcome.why.paused": "bylo pozastaveno",
 	"requests.kidMark.title": "Tato osoba má věkové omezení",

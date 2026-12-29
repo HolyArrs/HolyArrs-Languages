@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Cần một container phụ trợ riêng. Tải nhạc từ các liên kết Spotify và YouTube của bạn và giữ cho danh sách phát luôn khớp.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby và Plex trong một trang đang phát, kiểu Tautulli. Ai đang xem gì, kèm lịch sử và thống kê.",
 	"plugins.about.language-checker": "Từ chối các bản phát hành HolyArrs loại vì thiếu ngôn ngữ âm thanh, chặn chúng cho phim hoặc tập đó và tìm lại.",
+	"plugins.about.media-toolbox": "Chuyển mã video, sắp xếp gọn gàng âm thanh và phụ đề.",
 	"plugins.about.music-checks": "Kiểm tra nhạc: mọi tệp phát đến hết, số bài và độ dài khớp album, thẻ bản thu đúng, tùy chọn khớp AcoustID. Có thể chặn bản tải lỗi trước khi nhập.",
 	"plugins.about.navidrome": "Ai đang nghe trên Navidrome ngay lúc này, kèm lịch sử nghe và 30 ngày qua bằng con số, trên một trang.",
 	"plugins.about.postarr": "Poster và ảnh nền đẹp hơn cho phim lẻ và phim bộ của bạn, có huy hiệu chất lượng và điểm đánh giá, luôn được cập nhật trong HolyArrs, Plex, Emby và Jellyfin.",

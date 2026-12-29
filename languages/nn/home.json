@@ -278,6 +278,8 @@
 	"home.noneForSources": "manglar for det indekserarane dine finn",
 	"home.addedTwice": "finst to gonger",
 	"home.addedTwiceMany": "finst to gonger",
+	"home.sendToCheck": "har ei sending som må sjekkast",
+	"home.sendToCheckMany": "har sendingar som må sjekkast",
 	"home.notSetUpYet": "Ikkje sett opp enno",
 	"home.setUpToAdd": "Gjer ferdig oppsettet for å leggje til {name}",
 	"home.comingThisWeek": "Kjem denne veka",

@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Sommige rijen staan uit op deze installatie.",
 	"core.plain.noDownloader": "Je indexers vinden downloads die geen van je downloaders kan aannemen, dus er kan niets worden verstuurd.",
 	"core.plain.sameDownloader": "Twee Downloaders bereiken dezelfde download-app, dus downloads kunnen dubbel verschijnen.",
+	"core.plain.unconfirmedSend": "HolyArrs kan niet zien of een download is aangekomen. Controleer de downloader.",
 	"core.plain.peopleCheck": "De gebruikerslijst van de mediaserver is niet leesbaar, dus mensen die daar zijn verwijderd, worden hier niet uitgezet.",
 	"core.plain.pluginImportCheck": "Een plugin kon een voltooide download niet controleren, dus die is ongecontroleerd geïmporteerd.",
 	"core.plain.deleted": "verwijderd",

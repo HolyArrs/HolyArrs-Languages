@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Comprovat fa 1 hora",
 	"sources.sites.checkedRecently": "Comprovat fa menys d'una hora",
 	"sources.sites.anyLanguage": "Qualsevol",
+	"sources.sites.noList": "HolyArrs encara no té la llista de llocs. Comprova que pot accedir a internet i després actualitza.",
+	"sources.sites.noListRefresh": "Actualitza la llista",
 	"sources.sites.count": "{n} llocs",
 	"sources.sites.countOf": "{n} de {all} llocs"
 }

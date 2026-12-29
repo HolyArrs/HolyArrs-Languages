@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "{path} jam ekzistas",
 	"library.tidy.whyTwo": "Du dosieroj ricevus la nomon {path}",
 	"library.tidy.whyHasMovie": "La dosierujo {path} jam enhavas filmon",
+	"library.tidy.whyNoMovie": "Aspektas kiel filmanonco, specimeno aŭ kromaĵo, kaj ĝia filmo ne estas ĉi tie kiel unuopa dosiero",
 	"library.tidy.unmatched": "Neniu jaro en la dosiernomo, lasitaj senŝanĝaj: {n}",
 	"library.tidy.move": "Movi dosierojn",
 	"library.tidy.cancel": "Nuligi",

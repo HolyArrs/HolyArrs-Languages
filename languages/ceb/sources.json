@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Gisusi 1 ka oras ang milabay",
 	"sources.sites.checkedRecently": "Gisusi wala pay usa ka oras ang milabay",
 	"sources.sites.anyLanguage": "Bisan unsa",
+	"sources.sites.noList": "Wala pa makuha sa HolyArrs ang listahan sa mga site. Susiha kon makaabot ba kini sa internet, dayon i-refresh.",
+	"sources.sites.noListRefresh": "I-refresh ang listahan",
 	"sources.sites.count": "{n} ka site",
 	"sources.sites.countOf": "{n} sa {all} ka site"
 }

@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} finnes allerede",
 	"library.tidy.whyTwo": "To filer ville fått navnet {path}",
 	"library.tidy.whyHasMovie": "Mappen {path} har allerede en film",
+	"library.tidy.whyNoMovie": "Ser ut som en trailer, en prøve eller ekstramateriale, og filmen den hører til er ikke en løs fil her",
 	"library.tidy.unmatched": "Ikke noe år i filnavnet, latt være som de er: {n}",
 	"library.tidy.move": "Flytt filer",
 	"library.tidy.cancel": "Avbryt",

@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "kunciné ditolak",
 	"requests.outcome.why.broken": "rusak",
 	"requests.outcome.why.botCheck": "kablokir pamriksan bot ing situsé",
+	"requests.outcome.why.siteList": "ngentèni dhaptar situs",
 	"requests.outcome.why.siteBan": "nolak alamat HolyArrs",
 	"requests.outcome.why.paused": "dijeda",
 	"requests.kidMark.title": "Wong iki ana wates umuré",

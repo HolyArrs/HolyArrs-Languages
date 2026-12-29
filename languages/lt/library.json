@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} jau yra",
 	"library.tidy.whyTwo": "Du failai gautų pavadinimą {path}",
 	"library.tidy.whyHasMovie": "Aplanke {path} jau yra filmas",
+	"library.tidy.whyNoMovie": "Atrodo kaip anonsas, pavyzdys ar priedas, o jo filmas čia nėra paskiras failas",
 	"library.tidy.unmatched": "Failo pavadinime nėra metų, palikta kaip yra: {n}",
 	"library.tidy.move": "Perkelti failus",
 	"library.tidy.cancel": "Atšaukti",

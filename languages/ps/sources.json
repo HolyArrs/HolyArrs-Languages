@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "۱ ساعت مخکې کتل شوی",
 	"sources.sites.checkedRecently": "له یوه ساعت څخه لږ مخکې کتل شوی",
 	"sources.sites.anyLanguage": "هره یوه",
+	"sources.sites.noList": "HolyArrs لا د سایټونو لېست نه دی ترلاسه کړی. وګورئ چې انټرنیټ ته رسېدای شي، بیا تازه کړئ.",
+	"sources.sites.noListRefresh": "لېست تازه کړئ",
 	"sources.sites.count": "{n} سایټونه",
 	"sources.sites.countOf": "له {all} څخه {n} سایټونه"
 }

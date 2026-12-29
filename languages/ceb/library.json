@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "Naa na ang {path}",
 	"library.tidy.whyTwo": "Duha ka file ang makakuha sa ngalan nga {path}",
 	"library.tidy.whyHasMovie": "Ang folder nga {path} naa nay pelikula",
+	"library.tidy.whyNoMovie": "Morag trailer, sample o extra, ug ang pelikula niini dili usa ka file nga walay folder dinhi",
 	"library.tidy.unmatched": "Walay tuig sa ngalan sa file, gipasagdan lang: {n}",
 	"library.tidy.move": "Ibalhin ang mga file",
 	"library.tidy.cancel": "I-cancel",

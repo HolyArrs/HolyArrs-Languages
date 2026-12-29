@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "1 uur geleden gecontroleerd",
 	"sources.sites.checkedRecently": "Minder dan een uur geleden gecontroleerd",
 	"sources.sites.anyLanguage": "Alle",
+	"sources.sites.noList": "HolyArrs heeft de lijst met sites nog niet. Controleer of het het internet kan bereiken en vernieuw daarna.",
+	"sources.sites.noListRefresh": "Lijst vernieuwen",
 	"sources.sites.count": "{n} sites",
 	"sources.sites.countOf": "{n} van {all} sites"
 }

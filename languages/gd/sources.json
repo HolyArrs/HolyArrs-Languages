@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Air a sgrùdadh uair a thìde air ais",
 	"sources.sites.checkedRecently": "Air a sgrùdadh nas lugha na uair a thìde air ais",
 	"sources.sites.anyLanguage": "Cànan sam bith",
+	"sources.sites.noList": "Chan eil liosta nan làraichean aig HolyArrs fhathast. Dèan cinnteach gun ruig e an t-eadar-lìon, is an uair sin ath-nuadhaich.",
+	"sources.sites.noListRefresh": "Ath-nuadhaich an liosta",
 	"sources.sites.count": "Làraichean: {n}",
 	"sources.sites.countOf": "Làraichean: {n} à {all}"
 }

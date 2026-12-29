@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Neki su retci isključeni na ovoj instalaciji.",
 	"core.plain.noDownloader": "Tvoji indekseri pronalaze preuzimanja koja nijedan tvoj preuzimatelj ne može primiti, pa se ništa ne može poslati.",
 	"core.plain.sameDownloader": "Dva preuzimatelja vode do iste aplikacije za preuzimanje, pa se preuzimanja mogu prikazati dvaput.",
+	"core.plain.unconfirmedSend": "HolyArrs ne može utvrditi je li preuzimanje stiglo. Provjeri preuzimatelj.",
 	"core.plain.peopleCheck": "Popis korisnika medijskog poslužitelja ne može se pročitati, pa se ovdje ne isključuju osobe uklonjene ondje.",
 	"core.plain.pluginImportCheck": "Dodatak nije mogao provjeriti dovršeno preuzimanje pa je uvezeno bez provjere.",
 	"core.plain.deleted": "izbrisan",

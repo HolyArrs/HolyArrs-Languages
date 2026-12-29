@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} вже існує",
 	"library.tidy.whyTwo": "Два файли отримали б назву {path}",
 	"library.tidy.whyHasMovie": "У теці {path} вже є фільм",
+	"library.tidy.whyNoMovie": "Схоже на трейлер, семпл або додатковий матеріал, а його фільм тут не лежить окремим файлом",
 	"library.tidy.unmatched": "У назві файлу немає року, залишено як є: {n}",
 	"library.tidy.move": "Перенести файли",
 	"library.tidy.cancel": "Скасувати",

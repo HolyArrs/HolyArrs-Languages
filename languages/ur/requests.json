@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "کی رد کر دی گئی",
 	"requests.outcome.why.broken": "خراب ہے",
 	"requests.outcome.why.botCheck": "سائٹ کے بوٹ چیک نے روک دیا",
+	"requests.outcome.why.siteList": "سائٹ فہرست کا انتظار",
 	"requests.outcome.why.siteBan": "HolyArrs کا پتہ رد کرتا ہے",
 	"requests.outcome.why.paused": "روکا گیا تھا",
 	"requests.kidMark.title": "اس شخص پر عمر کی حد ہے",

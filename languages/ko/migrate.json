@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "가져오기 진행 상황",
 	"migrate.youCanLeaveThis": "이 페이지를 떠나도 가져오기는 계속됩니다.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs가 안전 모드로 시작되었습니다. 가져오기나 취소를 하려면 정상적으로 다시 시작하세요. <a>다시 시작 및 종료</a>",
-	"migrate.sourcesAndDownloadersArrive": "인덱서와 다운로더는 일시 중지된 상태로 들어옵니다. 로컬 네트워크 접근 허용을 켜기 전까지는 홈 네트워크에 접근할 수 없습니다.",
+	"migrate.sourcesAndDownloadersArrive": "인덱서와 다운로더는 재개할 때까지 일시 중지된 상태로 들어옵니다. '로컬 네트워크 접근'을 켜기 전에는 인덱서가 집 네트워크에 접근할 수 없습니다.",
 	"migrate.keyOrPasswordTo": "나중에 다시 입력할 키 또는 비밀번호 {n}개",
 	"migrate.keysAndPasswordsTo": "나중에 다시 입력할 키와 비밀번호 {n}개",
 	"migrate.keysToAddAgain": "다시 추가할 키",

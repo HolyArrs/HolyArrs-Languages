@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "కీ తిరస్కరించబడింది",
 	"requests.outcome.why.broken": "పనిచేయడం లేదు",
 	"requests.outcome.why.botCheck": "సైట్ బాట్ తనిఖీ ద్వారా బ్లాక్ చేయబడింది",
+	"requests.outcome.why.siteList": "సైట్ జాబితా కోసం వేచి ఉంది",
 	"requests.outcome.why.siteBan": "HolyArrs చిరునామాను తిరస్కరిస్తోంది",
 	"requests.outcome.why.paused": "పాజ్ చేయబడింది",
 	"requests.kidMark.title": "ఈ వ్యక్తికి వయస్సు పరిమితి ఉంది",

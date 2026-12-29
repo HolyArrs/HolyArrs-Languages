@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Kamajuan impor",
 	"migrate.youCanLeaveThis": "Kaca ieu bisa ditinggalkeun. Imporna jalan terus.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs dimimitian dina mode aman. Mimitian deui sacara biasa pikeun ngimpor atawa ngabolaykeun. <a>Mimitian Deui & Pareuman</a>",
-	"migrate.sourcesAndDownloadersArrive": "Indexer jeung pangundeur nu dibawa téh dijeda heula. Duanana teu bisa ngahubungi jaringan imah anjeun saméméh “Aksés ka jaringan lokal” dihurungkeun.",
+	"migrate.sourcesAndDownloadersArrive": "Indexer jeung Pangundeur datang dina kaayaan direureuhkeun nepi ka anjeun neruskeunana. Indexer teu bisa ngahontal jaringan imah anjeun nepi ka anjeun ngahurungkeun \"Aksés ka jaringan lokal\".",
 	"migrate.keyOrPasswordTo": "{n} konci atawa kecap sandi kudu diketik deui sanggeusna",
 	"migrate.keysAndPasswordsTo": "{n} konci jeung kecap sandi kudu diketik deui sanggeusna",
 	"migrate.keysToAddAgain": "Konci nu kudu ditambahkeun deui",

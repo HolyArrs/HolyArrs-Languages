@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "eochair diúltaithe",
 	"requests.outcome.why.broken": "briste",
 	"requests.outcome.why.botCheck": "bactha ag seiceáil róbat an tsuímh",
+	"requests.outcome.why.siteList": "ag fanacht le liosta na suíomhanna",
 	"requests.outcome.why.siteBan": "ag diúltú do sheoladh HolyArrs",
 	"requests.outcome.why.paused": "ar sos",
 	"requests.kidMark.title": "Tá teorainn aoise ag an duine seo",

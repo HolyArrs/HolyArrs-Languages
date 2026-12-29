@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "відхилило ключ",
 	"requests.outcome.why.broken": "зламане",
 	"requests.outcome.why.botCheck": "було заблоковано перевіркою сайту на ботів",
+	"requests.outcome.why.siteList": "очікування списку сайтів",
 	"requests.outcome.why.siteBan": "відмовляє адресі HolyArrs",
 	"requests.outcome.why.paused": "було призупинено",
 	"requests.kidMark.title": "Ця людина має вікове обмеження",

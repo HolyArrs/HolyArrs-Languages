@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "{path} geus aya di dinya",
 	"library.tidy.whyTwo": "Aya dua berkas nu bakal meunang ngaran {path}",
 	"library.tidy.whyHasMovie": "Folder {path} geus aya pilemna",
+	"library.tidy.whyNoMovie": "Siga trailer, sampel atawa tambahan, sarta pilemna lain berkas lepas di dieu",
 	"library.tidy.unmatched": "Teu aya taun dina ngaran berkasna, jadi diantep: {n}",
 	"library.tidy.move": "Pindahkeun berkas",
 	"library.tidy.cancel": "Batal",

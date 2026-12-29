@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "je zavrnil ključ",
 	"requests.outcome.why.broken": "je pokvarjen",
 	"requests.outcome.why.botCheck": "ga je blokiralo preverjanje botov na spletnem mestu",
+	"requests.outcome.why.siteList": "čakanje na seznam strani",
 	"requests.outcome.why.siteBan": "zavrača naslov HolyArrs",
 	"requests.outcome.why.paused": "je bil zaustavljen",
 	"requests.kidMark.title": "Ta oseba ima starostno omejitev",

@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "키가 거부됨",
 	"requests.outcome.why.broken": "오류 상태",
 	"requests.outcome.why.botCheck": "사이트의 봇 확인에 막힘",
+	"requests.outcome.why.siteList": "사이트 목록을 기다리는 중",
 	"requests.outcome.why.siteBan": "HolyArrs 주소를 거부함",
 	"requests.outcome.why.paused": "일시 중지됨",
 	"requests.kidMark.title": "이 사용자에게는 연령 제한이 있습니다",

@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "1時間前に確認",
 	"sources.sites.checkedRecently": "1時間以内に確認",
 	"sources.sites.anyLanguage": "すべて",
+	"sources.sites.noList": "HolyArrs はまだサイト一覧を取得していません。インターネットに接続できるか確認してから、更新してください。",
+	"sources.sites.noListRefresh": "一覧を更新",
 	"sources.sites.count": "{n} 件のサイト",
 	"sources.sites.countOf": "{all} 件中 {n} 件のサイト"
 }

@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Framdrift for importen",
 	"migrate.youCanLeaveThis": "Du kan gå frå denne sida. Importen held fram.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs starta i trygg modus. Start på nytt som vanleg for å importere eller angre. <a>Start på nytt og avslutt</a>",
-	"migrate.sourcesAndDownloadersArrive": "Indekserarar og nedlastarar er på pause når dei kjem over. Dei kan ikkje nå heimenettverket ditt før du slår på «Tilgang til lokalnettet».",
+	"migrate.sourcesAndDownloadersArrive": "Indekserarar og nedlastarar kjem inn på pause til du held fram med dei. Indekserarar når ikkje heimenettverket ditt før du slår på «Tilgang til lokalnettet».",
 	"migrate.keyOrPasswordTo": "{n} nøkkel eller passord å skrive inn på nytt etterpå",
 	"migrate.keysAndPasswordsTo": "{n} nøklar og passord å skrive inn på nytt etterpå",
 	"migrate.keysToAddAgain": "Nøklar å leggje til på nytt",

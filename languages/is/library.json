@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} er þegar til",
 	"library.tidy.whyTwo": "Tvær skrár fengju nafnið {path}",
 	"library.tidy.whyHasMovie": "Mappan {path} inniheldur þegar mynd",
+	"library.tidy.whyNoMovie": "Lítur út fyrir að vera stikla, sýnishorn eða aukaefni, og kvikmyndin þess er ekki hér sem laus skrá",
 	"library.tidy.unmatched": "Ekkert ár í skráarnafninu, látið vera: {n}",
 	"library.tidy.move": "Færa skrár",
 	"library.tidy.cancel": "Hætta við",

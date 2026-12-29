@@ -278,6 +278,8 @@
 	"home.noneForSources": "бракує для того, що знаходять твої індексатори",
 	"home.addedTwice": "додано двічі",
 	"home.addedTwiceMany": "додано двічі",
+	"home.sendToCheck": "має надсилання для перевірки",
+	"home.sendToCheckMany": "мають надсилання для перевірки",
 	"home.notSetUpYet": "Ще не налаштовано",
 	"home.setUpToAdd": "Завершіть налаштування, щоб додати {name}",
 	"home.comingThisWeek": "Цього тижня",

@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Ստուգվել է 1 ժամ առաջ",
 	"sources.sites.checkedRecently": "Ստուգվել է մեկ ժամից պակաս առաջ",
 	"sources.sites.anyLanguage": "Ցանկացած",
+	"sources.sites.noList": "HolyArrs-ը դեռ չի ստացել կայքերի ցանկը։ Ստուգեք, որ այն կարողանում է կապվել ինտերնետին, ապա թարմացրեք։",
+	"sources.sites.noListRefresh": "Թարմացնել ցանկը",
 	"sources.sites.count": "{n} կայք",
 	"sources.sites.countOf": "{n} կայք {all}-ից"
 }

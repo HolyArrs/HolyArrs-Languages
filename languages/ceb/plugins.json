@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Nagkinahanglan og kaugalingong helper container. Mag-download sa musika gikan sa imong mga link sa Spotify ug YouTube ug magpabiling parehas ang mga playlist.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby ug Plex sa usa ka page sa gina-play karon, sama sa Tautulli. Kinsay nagtan-aw ug unsa, apil ang history ug stats.",
 	"plugins.about.language-checker": "Isalikway ang mga release nga dili dawaton sa HolyArrs tungod sa kulang nga pinulongan sa audio, aron ma-block kini para niana nga pelikula o episode ug mangita pag-usab.",
+	"plugins.about.media-toolbox": "Mag-transcode sa video ug mohan-ay sa audio ug mga subtitle.",
 	"plugins.about.music-checks": "Susihon ang imong musika: ma-play ba ang matag file hangtod sa katapusan, tugma ba sa album ang ihap ug gitas-on sa mga track, husto ba ang mga tag sa recording, ug kon gusto nimo, ang AcoustID. Makapugong sa mga guba nga download sa dili pa i-import.",
 	"plugins.about.navidrome": "Kinsay naminaw sa Navidrome karon, apil ang history sa pagpaminaw ug ang miaging 30 ka adlaw sa numero, sa usa ka page.",
 	"plugins.about.postarr": "Mas nindot nga mga poster ug background para sa imong mga pelikula ug TV show, nga adunay badge sa quality ug rating, kanunay updated sa HolyArrs, Plex, Emby ug Jellyfin.",

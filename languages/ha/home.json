@@ -278,6 +278,8 @@
 	"home.noneForSources": "babu wadda za ta karɓi abin da indexers ɗinku ke samu",
 	"home.addedTwice": "an ƙara sau biyu",
 	"home.addedTwiceMany": "an ƙara sau biyu",
+	"home.sendToCheck": "na da aikawa da za a duba",
+	"home.sendToCheckMany": "na da aikawa da yawa da za a duba",
 	"home.notSetUpYet": "Ba a saita ba tukuna",
 	"home.setUpToAdd": "Ku kammala saitin don ƙara {name}",
 	"home.comingThisWeek": "Masu zuwa makon nan",

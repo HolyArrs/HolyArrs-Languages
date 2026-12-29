@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Fortschrëtt vum Import",
 	"migrate.youCanLeaveThis": "Du kanns dës Säit verloossen. Den Import leeft weider.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs ass am ofgesécherte Modus gestart. Start et normal nei, fir z'importéieren oder réckgängeg ze maachen. <a>Nei starten & ausschalten</a>",
-	"migrate.sourcesAndDownloadersArrive": "Indexeren an Downloadere komme pauséiert un. Si hu keen Zougrëff op däin Heemnetzwierk, bis s de „Zougrëff op d'lokaalt Netzwierk“ aktivéiers.",
+	"migrate.sourcesAndDownloadersArrive": "Indexeren an Downloadere komme pauséiert un, bis s de se virufiers. Indexeren erreechen däin Netzwierk doheem net, bis s de „Zougrëff op d'lokaalt Netzwierk“ aktivéiers.",
 	"migrate.keyOrPasswordTo": "{n} Schlëssel oder Passwuert duerno nei anzeginn",
 	"migrate.keysAndPasswordsTo": "{n} Schlësselen a Passwierder duerno nei anzeginn",
 	"migrate.keysToAddAgain": "Schlëssele fir nei anzeginn",

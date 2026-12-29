@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Zkontrolováno před 1 hodinou",
 	"sources.sites.checkedRecently": "Zkontrolováno před méně než hodinou",
 	"sources.sites.anyLanguage": "Jakýkoli",
+	"sources.sites.noList": "HolyArrs ještě nemá seznam webů. Zkontrolujte, zda se dostane na internet, a potom seznam obnovte.",
+	"sources.sites.noListRefresh": "Obnovit seznam",
 	"sources.sites.count": "Weby: {n}",
 	"sources.sites.countOf": "Weby: {n} z {all}"
 }

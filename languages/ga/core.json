@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Tá roinnt rónna múchta ar an tsuiteáil seo.",
 	"core.plain.noDownloader": "Aimsíonn d'innéacsóirí íoslódálacha nach féidir le haon íoslódálaí a shocraigh tú glacadh leo, mar sin ní féidir aon cheann a sheoladh.",
 	"core.plain.sameDownloader": "Tá dhá íoslódálaí ceangailte leis an aip íoslódála chéanna, mar sin d'fhéadfadh íoslódálacha a bheith le feiceáil faoi dhó.",
+	"core.plain.unconfirmedSend": "Ní féidir le HolyArrs a rá ar tháinig íoslódáil. Seiceáil an t-íoslódálaí.",
 	"core.plain.peopleCheck": "Ní féidir liosta úsáideoirí an fhreastalaí meán a léamh, mar sin ní mhúchtar anseo cuntais na ndaoine a baineadh ansin.",
 	"core.plain.pluginImportCheck": "Níorbh fhéidir le forlíontán íoslódáil chríochnaithe a sheiceáil, mar sin iompórtáladh í gan seiceáil.",
 	"core.plain.deleted": "scriosta",

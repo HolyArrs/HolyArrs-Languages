@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} sudah ada",
 	"library.tidy.whyTwo": "Dua file akan mendapat nama {path}",
 	"library.tidy.whyHasMovie": "Folder {path} sudah berisi film",
+	"library.tidy.whyNoMovie": "Tampaknya trailer, sampel, atau ekstra, dan filmnya tidak ada di sini sebagai file lepas",
 	"library.tidy.unmatched": "Tidak ada tahun di nama file, dibiarkan apa adanya: {n}",
 	"library.tidy.move": "Pindahkan file",
 	"library.tidy.cancel": "Batal",

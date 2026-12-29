@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "কী প্রত্যাখ্যাত হয়েছিল",
 	"requests.outcome.why.broken": "নষ্ট",
 	"requests.outcome.why.botCheck": "সাইটের বট চেক আটকে দিয়েছিল",
+	"requests.outcome.why.siteList": "সাইটের তালিকার অপেক্ষায়",
 	"requests.outcome.why.siteBan": "HolyArrs-এর ঠিকানা প্রত্যাখ্যান করে",
 	"requests.outcome.why.paused": "থামানো হয়েছিল",
 	"requests.kidMark.title": "এই ব্যক্তির বয়সসীমা আছে",

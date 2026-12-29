@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "võti keelati",
 	"requests.outcome.why.broken": "on katki",
 	"requests.outcome.why.botCheck": "blokeeriti saidi robotikontrolliga",
+	"requests.outcome.why.siteList": "ootab saitide loendit",
 	"requests.outcome.why.siteBan": "keeldub HolyArrsi aadressist",
 	"requests.outcome.why.paused": "oli peatatud",
 	"requests.kidMark.title": "Sellel inimesel on vanusepiirang",

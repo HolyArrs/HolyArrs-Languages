@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "Tha {path} ann mu thràth",
 	"library.tidy.whyTwo": "Bhiodh an t-ainm {path} air dà fhaidhle",
 	"library.tidy.whyHasMovie": "Tha film sa phasgan {path} mu thràth",
+	"library.tidy.whyNoMovie": "Tha coltas trèilear, sampaill no rud a bharrachd air, is chan eil am film aige an seo mar fhaidhle sgaoilte",
 	"library.tidy.unmatched": "Gun bhliadhna ann an ainm an fhaidhle, air am fàgail mar a tha iad: {n}",
 	"library.tidy.move": "Gluais na faidhlichean",
 	"library.tidy.cancel": "Sguir dheth",

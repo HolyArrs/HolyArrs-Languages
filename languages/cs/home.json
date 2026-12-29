@@ -278,6 +278,8 @@
 	"home.noneForSources": "chybí pro to, co najdou vaše indexery",
 	"home.addedTwice": "je přidán dvakrát",
 	"home.addedTwiceMany": "jsou přidány dvakrát",
+	"home.sendToCheck": "má odeslání ke kontrole",
+	"home.sendToCheckMany": "mají odeslání ke kontrole",
 	"home.notSetUpYet": "Zatím nenastaveno",
 	"home.setUpToAdd": "Dokončete nastavení a přidejte {name}",
 	"home.comingThisWeek": "Tento týden",

@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Alcune righe sono disattivate in questa installazione.",
 	"core.plain.noDownloader": "I tuoi Indexer trovano download che nessuno dei tuoi downloader può accettare, quindi non se ne può inviare nessuno.",
 	"core.plain.sameDownloader": "Due Downloader raggiungono la stessa app di download, quindi i download possono comparire due volte.",
+	"core.plain.unconfirmedSend": "HolyArrs non sa dire se un download è arrivato. Controlla il downloader.",
 	"core.plain.peopleCheck": "L’elenco utenti del server multimediale non è leggibile, quindi chi viene rimosso lì non viene disattivato qui.",
 	"core.plain.pluginImportCheck": "Un plugin non è riuscito a controllare un download finito, quindi è stato importato senza controllo.",
 	"core.plain.deleted": "eliminato",

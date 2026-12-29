@@ -278,6 +278,8 @@
 	"home.noneForSources": "բացակայում է ձեր Ինդեքսերների գտածի համար",
 	"home.addedTwice": "ավելացված է երկու անգամ",
 	"home.addedTwiceMany": "ավելացված են երկու անգամ",
+	"home.sendToCheck": "ունի ստուգելու ուղարկում",
+	"home.sendToCheckMany": "ունի ստուգելու ուղարկումներ",
 	"home.notSetUpYet": "Դեռ կարգավորված չէ",
 	"home.setUpToAdd": "Ավարտեք կարգավորումը՝ {name} ավելացնելու համար",
 	"home.comingThisWeek": "Այս շաբաթ",

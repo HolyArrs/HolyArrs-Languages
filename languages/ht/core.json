@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Gen kèk ranje ki pa aktif sou enstalasyon sa a.",
 	"core.plain.noDownloader": "Endeksè ou yo jwenn telechajman, men okenn aplikasyon telechajman ou konfigire pa ka pran yo, kidonk HolyArrs pa ka voye okenn.",
 	"core.plain.sameDownloader": "De aplikasyon telechajman nan HolyArrs konekte ak menm aplikasyon an, kidonk telechajman yo ka parèt de fwa.",
+	"core.plain.unconfirmedSend": "HolyArrs pa ka di si yon telechajman te rive. Verifye aplikasyon telechajman an.",
 	"core.plain.peopleCheck": "HolyArrs pa ka li lis itilizatè sèvè medya a, kidonk moun yo te retire sou sèvè a toujou aktif isit la.",
 	"core.plain.pluginImportCheck": "Yon plugin pa t ka verifye yon telechajman ki fini, kidonk HolyArrs te enpòte li san verifikasyon.",
 	"core.plain.deleted": "fin efase",

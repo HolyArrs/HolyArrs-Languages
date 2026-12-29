@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "lykli var hafnað",
 	"requests.outcome.why.broken": "er bilað",
 	"requests.outcome.why.botCheck": "var lokað af vélmennaathugun síðunnar",
+	"requests.outcome.why.siteList": "bíður eftir listanum yfir síður",
 	"requests.outcome.why.siteBan": "hafnar vistfangi HolyArrs",
 	"requests.outcome.why.paused": "var sett í bið",
 	"requests.kidMark.title": "Þessi manneskja hefur aldurstakmark",

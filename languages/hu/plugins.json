@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Saját segédkonténert igényel. Letölti a zenét a Spotify- és YouTube-linkjeiről, és szinkronban tartja a lejátszási listákat.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby és Plex egy 'Most megy' oldalon, Tautulli stílusban. Ki mit néz, előzményekkel és statisztikákkal.",
 	"plugins.about.language-checker": "Elutasítja a HolyArrs által hiányzó hangnyelv miatt el nem fogadott kiadásokat: letiltja őket az adott filmhez vagy epizódhoz, és újra keres.",
+	"plugins.about.media-toolbox": "Átkódolja a videót, rendbe teszi a hangot és a feliratokat.",
 	"plugins.about.music-checks": "Ellenőrzi a zenéidet: minden fájl végig lejátszható, a dalok száma és hossza egyezik az albuméval, a felvételcímkék helyesek, AcoustID opcionális. Megállíthatja a hibás letöltéseket.",
 	"plugins.about.navidrome": "Ki hallgat éppen zenét a Navidrome-on, plusz a hallgatási előzmények és az elmúlt 30 nap számokban, egy oldalon.",
 	"plugins.about.postarr": "Jobb poszterek és hátterek a filmjeidhez és sorozataidhoz, minőség- és értékelésjelvényekkel, mindig frissen a HolyArrsban, Plexben, Embyben és Jellyfinben.",

@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "A yẹ̀ ẹ́ wò ní wákàtí 1 sẹ́yìn",
 	"sources.sites.checkedRecently": "A yẹ̀ ẹ́ wò ní àkókò tí kò tó wákàtí kan sẹ́yìn",
 	"sources.sites.anyLanguage": "Èyíkéyìí",
+	"sources.sites.noList": "HolyArrs kò tíì rí àtòkọ ìkànnì gbà. Yẹ̀ ẹ́ wò pé ó lè dé íńtánẹ́ẹ̀tì, lẹ́yìn náà sọ ọ́ dọ̀tun.",
+	"sources.sites.noListRefresh": "Sọ àtòkọ dọ̀tun",
 	"sources.sites.count": "Ìkànnì {n}",
 	"sources.sites.countOf": "Ìkànnì {n} nínú {all}"
 }

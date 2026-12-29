@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "1 soat oldin tekshirilgan",
 	"sources.sites.checkedRecently": "Bir soatdan kamroq vaqt oldin tekshirilgan",
 	"sources.sites.anyLanguage": "Istalgan",
+	"sources.sites.noList": "HolyArrs saytlar ro‘yxatini hali olmadi. U internetga ulana olishini tekshiring, so‘ng yangilang.",
+	"sources.sites.noListRefresh": "Ro‘yxatni yangilash",
 	"sources.sites.count": "{n} ta sayt",
 	"sources.sites.countOf": "{all} ta saytdan {n} tasi"
 }

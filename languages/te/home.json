@@ -278,6 +278,8 @@
 	"home.noneForSources": "మీ ఇండెక్సర్‌లు కనుగొన్నవాటికి తప్పిపోయినవి",
 	"home.addedTwice": "రెండుసార్లు జోడించబడింది",
 	"home.addedTwiceMany": "రెండుసార్లు జోడించబడ్డాయి",
+	"home.sendToCheck": "లో తనిఖీ చేయాల్సిన ఒక పంపకం ఉంది",
+	"home.sendToCheckMany": "లో తనిఖీ చేయాల్సిన పంపకాలు ఉన్నాయి",
 	"home.notSetUpYet": "ఇంకా సెటప్ కాలేదు",
 	"home.setUpToAdd": "{name} జోడించడానికి సెటప్ పూర్తి చేయండి",
 	"home.comingThisWeek": "ఈ వారం వస్తున్నవి",

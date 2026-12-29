@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "1 ڪلاڪ اڳ جانچيل",
 	"sources.sites.checkedRecently": "هڪ ڪلاڪ کان به گھٽ وقت اڳ جانچيل",
 	"sources.sites.anyLanguage": "ڪابه",
+	"sources.sites.noList": "HolyArrs کي اڃا سائيٽن جي فهرست ناهي ملي. جانچيو ته اهو انٽرنيٽ تائين پهچي سگھي ٿو، پوءِ ريفريش ڪريو.",
+	"sources.sites.noListRefresh": "فهرست ريفريش ڪريو",
 	"sources.sites.count": "{n} سائيٽون",
 	"sources.sites.countOf": "{all} مان {n} سائيٽون"
 }

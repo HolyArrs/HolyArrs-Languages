@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "ตรวจสอบเมื่อ 1 ชั่วโมงที่แล้ว",
 	"sources.sites.checkedRecently": "ตรวจสอบเมื่อไม่ถึงหนึ่งชั่วโมงที่แล้ว",
 	"sources.sites.anyLanguage": "ทุกภาษา",
+	"sources.sites.noList": "HolyArrs ยังไม่ได้รับรายการเว็บไซต์ ตรวจว่าเข้าถึงอินเทอร์เน็ตได้ แล้วรีเฟรช",
+	"sources.sites.noListRefresh": "รีเฟรชรายการ",
 	"sources.sites.count": "{n} เว็บไซต์",
 	"sources.sites.countOf": "{n} จาก {all} เว็บไซต์"
 }

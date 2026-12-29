@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "密钥被拒绝",
 	"requests.outcome.why.broken": "出了故障",
 	"requests.outcome.why.botCheck": "被站点的机器人检查拦住",
+	"requests.outcome.why.siteList": "正在等待站点列表",
 	"requests.outcome.why.siteBan": "拒绝了 HolyArrs 的地址",
 	"requests.outcome.why.paused": "已暂停",
 	"requests.kidMark.title": "这个人有年龄限制",

@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Fandrosoan'ny fampidirana",
 	"migrate.youCanLeaveThis": "Azonao ialana ity pejy ity. Mitohy ny fampidirana.",
 	"migrate.holyarrsStartedInSafe2": "Nanomboka tamin'ny fomba azo antoka ny HolyArrs. Atombohy indray amin'ny fomba mahazatra izy raha hampiditra na hanafoana. <a>Atombohy indray na vonoy</a>",
-	"migrate.sourcesAndDownloadersArrive": "Miato ny mpanondro sy mpisintona rehefa tonga. Tsy afaka mifandray amin'ny tambajotra ao an-tranonao izy ireo raha tsy ampandehaninao ny “Mifandraisa amin'ny tambajotra anatiny”.",
+	"migrate.sourcesAndDownloadersArrive": "Tonga miato ny Mpanondro sy ny Mpisintona mandra-pamelomanao azy. Tsy afaka mifandray amin'ny tambajotra ao an-tranonao ny Mpanondro raha tsy ampandehaninao ny \"Mifandraisa amin'ny tambajotra anatiny\".",
 	"migrate.keyOrPasswordTo": "fanalahidy na tenimiafina {n} hosoratana indray avy eo",
 	"migrate.keysAndPasswordsTo": "fanalahidy sy tenimiafina {n} hosoratana indray avy eo",
 	"migrate.keysToAddAgain": "Fanalahidy hampiana indray",

@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "விசை மறுக்கப்பட்டது",
 	"requests.outcome.why.broken": "பழுதாக உள்ளது",
 	"requests.outcome.why.botCheck": "தளத்தின் பாட் சோதனையால் தடுக்கப்பட்டது",
+	"requests.outcome.why.siteList": "தளப் பட்டியலுக்காகக் காத்திருக்கிறது",
 	"requests.outcome.why.siteBan": "HolyArrs இன் முகவரியை மறுக்கிறது",
 	"requests.outcome.why.paused": "இடைநிறுத்தப்பட்டது",
 	"requests.kidMark.title": "இந்த நபருக்கு வயது வரம்பு உள்ளது",

@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "huet de Schlëssel refuséiert",
 	"requests.outcome.why.broken": "ass futti",
 	"requests.outcome.why.botCheck": "gouf vun der Bot-Kontroll vum Site blockéiert",
+	"requests.outcome.why.siteList": "waart op d'Lëscht vun de Sitten",
 	"requests.outcome.why.siteBan": "refuséiert d'Adress vun HolyArrs",
 	"requests.outcome.why.paused": "war pauséiert",
 	"requests.kidMark.title": "Dës Persoun huet eng Alterslimitt",

@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "此安裝中有些列已關閉。",
 	"core.plain.noDownloader": "你的索引器找到的下載沒有任何已設定的下載器能接收，所以都無法傳送。",
 	"core.plain.sameDownloader": "兩個下載器連到同一個下載應用程式，因此下載可能顯示兩次。",
+	"core.plain.unconfirmedSend": "HolyArrs 無法判斷下載是否已送達。請檢查下載器。",
 	"core.plain.peopleCheck": "無法讀取媒體伺服器的使用者清單，因此在那裡移除的人不會在這裡被關閉。",
 	"core.plain.pluginImportCheck": "有個外掛無法檢查已完成的下載，因此未經檢查就匯入了。",
 	"core.plain.deleted": "已刪除",

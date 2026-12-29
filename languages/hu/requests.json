@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "a kulcsát elutasították",
 	"requests.outcome.why.broken": "hibás",
 	"requests.outcome.why.botCheck": "az oldal robotellenőrzése letiltotta",
+	"requests.outcome.why.siteList": "az oldallistára vár",
 	"requests.outcome.why.siteBan": "elutasítja a HolyArrs címét",
 	"requests.outcome.why.paused": "szünetelt",
 	"requests.kidMark.title": "Ennek a személynek korhatára van",

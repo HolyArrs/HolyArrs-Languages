@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "gibalibaran ang key",
 	"requests.outcome.why.broken": "guba",
 	"requests.outcome.why.botCheck": "gibabagan sa bot check sa site",
+	"requests.outcome.why.siteList": "naghulat sa listahan sa mga site",
 	"requests.outcome.why.siteBan": "nagbalibad sa address sa HolyArrs",
 	"requests.outcome.why.paused": "gi-pause",
 	"requests.kidMark.title": "Naay limit sa edad kini nga tawo",

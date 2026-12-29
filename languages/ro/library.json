@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} există deja",
 	"library.tidy.whyTwo": "Două fișiere ar primi numele {path}",
 	"library.tidy.whyHasMovie": "Folderul {path} are deja un film",
+	"library.tidy.whyNoMovie": "Pare un trailer, o mostră sau un extra, iar filmul lui nu este aici ca fișier răzleț",
 	"library.tidy.unmatched": "Fără an în numele fișierului, lăsate cum sunt: {n}",
 	"library.tidy.move": "Mută fișierele",
 	"library.tidy.cancel": "Anulează",

@@ -278,6 +278,8 @@
 	"home.noneForSources": "còn thiếu so với những gì Trình chỉ mục tìm thấy",
 	"home.addedTwice": "được thêm hai lần",
 	"home.addedTwiceMany": "được thêm hai lần",
+	"home.sendToCheck": "có một lượt gửi cần kiểm tra",
+	"home.sendToCheckMany": "có các lượt gửi cần kiểm tra",
 	"home.notSetUpYet": "Chưa thiết lập",
 	"home.setUpToAdd": "Hoàn tất thiết lập để thêm {name}",
 	"home.comingThisWeek": "Ra mắt tuần này",

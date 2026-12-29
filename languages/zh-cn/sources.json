@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "1 小时前检查过",
 	"sources.sites.checkedRecently": "不到 1 小时前检查过",
 	"sources.sites.anyLanguage": "不限",
+	"sources.sites.noList": "HolyArrs 还没有拿到站点列表。请检查它能否访问互联网，然后刷新。",
+	"sources.sites.noListRefresh": "刷新列表",
 	"sources.sites.count": "{n} 个站点",
 	"sources.sites.countOf": "{n} / {all} 个站点"
 }

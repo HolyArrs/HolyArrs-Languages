@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "түлхүүрийг хүлээж аваагүй",
 	"requests.outcome.why.broken": "эвдэрсэн",
 	"requests.outcome.why.botCheck": "сайтын бот шалгалтад хаагдсан",
+	"requests.outcome.why.siteList": "сайтын жагсаалтыг хүлээж байна",
 	"requests.outcome.why.siteBan": "HolyArrs-ийн хаягийг хүлээн авахгүй байна",
 	"requests.outcome.why.paused": "түр зогссон",
 	"requests.kidMark.title": "Энэ хүнд насны хязгаар бий",

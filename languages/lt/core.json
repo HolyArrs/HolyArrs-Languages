@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Kai kurios eilutės šioje diegtyje išjungtos.",
 	"core.plain.noDownloader": "Jūsų indeksuotojai randa atsisiuntimų, kurių negali priimti nė vienas nustatytas siuntiklis, todėl nė vieno negalima išsiųsti.",
 	"core.plain.sameDownloader": "Du atsisiuntėjai pasiekia tą pačią atsisiuntimo programą, todėl atsisiuntimai gali būti rodomi du kartus.",
+	"core.plain.unconfirmedSend": "HolyArrs negali pasakyti, ar atsisiuntimas atkeliavo. Patikrinkite Atsisiuntėją.",
 	"core.plain.peopleCheck": "Nepavyksta perskaityti medijos serverio naudotojų sąrašo, todėl ten pašalinti žmonės čia neišjungiami.",
 	"core.plain.pluginImportCheck": "Papildinys negalėjo patikrinti baigto atsisiuntimo, todėl jis importuotas be patikros.",
 	"core.plain.deleted": "ištrintas",

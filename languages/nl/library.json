@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} bestaat al",
 	"library.tidy.whyTwo": "Twee bestanden zouden de naam {path} krijgen",
 	"library.tidy.whyHasMovie": "In de map {path} staat al een film",
+	"library.tidy.whyNoMovie": "Lijkt op een trailer, sample of extra, en de bijbehorende film is hier geen los bestand",
 	"library.tidy.unmatched": "Geen jaar in de bestandsnaam, gelaten zoals ze zijn: {n}",
 	"library.tidy.move": "Bestanden verplaatsen",
 	"library.tidy.cancel": "Annuleren",

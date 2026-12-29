@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Inahitaji kontena lake saidizi. Inapakua muziki kutoka kwenye viungo vyako vya Spotify na YouTube na kuweka orodha za nyimbo sawa na za asili.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby na Plex kwenye ukurasa mmoja wa kinachochezwa sasa, mtindo wa Tautulli. Nani anatazama nini, pamoja na historia na takwimu.",
 	"plugins.about.language-checker": "Hukataa matoleo ambayo HolyArrs inakataa kwa kukosa lugha ya sauti, huyazuia kwa filamu au kipindi hicho na hutafuta tena.",
+	"plugins.about.media-toolbox": "Hubadilisha umbizo la video na hupanga vizuri sauti na manukuu.",
 	"plugins.about.music-checks": "Hukagua muziki: kila faili linacheza hadi mwisho, idadi na urefu wa nyimbo vinalingana na albamu, lebo za rekodi ni sahihi, AcoustID hiari. Huzuia upakuaji mbovu kabla ya kuingizwa.",
 	"plugins.about.navidrome": "Nani anasikiliza kwenye Navidrome sasa hivi, pamoja na historia ya usikilizaji na siku 30 zilizopita kwa takwimu, kwenye ukurasa mmoja.",
 	"plugins.about.postarr": "Mabango na mandharinyuma bora kwa filamu na vipindi vyako, yenye beji za ubora na ukadiriaji, yakisasishwa kila wakati katika HolyArrs, Plex, Emby na Jellyfin.",

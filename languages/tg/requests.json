@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "калидро қабул накард",
 	"requests.outcome.why.broken": "вайрон аст",
 	"requests.outcome.why.botCheck": "аз тарафи санҷиши зидди ботҳои сомона манъ шуд",
+	"requests.outcome.why.siteList": "дар интизори рӯйхати сомонаҳо",
 	"requests.outcome.why.siteBan": "ба нишонии HolyArrs иҷозат намедиҳад",
 	"requests.outcome.why.paused": "дар таваққуф буд",
 	"requests.kidMark.title": "Ин шахс маҳдудияти синну сол дорад",

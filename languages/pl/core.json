@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Niektóre rzędy są wyłączone w tej instalacji.",
 	"core.plain.noDownloader": "Twoje indeksery znajdują pobrania, których nie może przyjąć żaden z twoich downloaderów, więc nic nie może zostać wysłane.",
 	"core.plain.sameDownloader": "Dwa Downloadery łączą się z tą samą aplikacją do pobierania, więc pobrania mogą pojawiać się podwójnie.",
+	"core.plain.unconfirmedSend": "HolyArrs nie wie, czy pobieranie dotarło. Sprawdź Downloader.",
 	"core.plain.peopleCheck": "Nie można odczytać listy użytkowników serwera multimediów, więc osoby tam usunięte nie są tu wyłączane.",
 	"core.plain.pluginImportCheck": "Wtyczka nie mogła sprawdzić ukończonego pobrania, więc zaimportowano je bez sprawdzenia.",
 	"core.plain.deleted": "usunięty",

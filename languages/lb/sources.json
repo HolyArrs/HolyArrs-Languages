@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Virun 1 Stonn nogekuckt",
 	"sources.sites.checkedRecently": "Viru manner wéi enger Stonn nogekuckt",
 	"sources.sites.anyLanguage": "All",
+	"sources.sites.noList": "HolyArrs huet d'Lëscht vun de Sitten nach net. Kuck no, ob en un den Internet kënnt, an aktualiséier dann.",
+	"sources.sites.noListRefresh": "Lëscht aktualiséieren",
 	"sources.sites.count": "{n} Sitten",
 	"sources.sites.countOf": "{n} vu(n) {all} Sitten"
 }

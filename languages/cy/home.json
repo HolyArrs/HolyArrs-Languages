@@ -278,6 +278,8 @@
 	"home.noneForSources": "ar goll ar gyfer yr hyn y mae eich Mynegeiwyr yn ei ganfod",
 	"home.addedTwice": "wedi'i ychwanegu ddwywaith",
 	"home.addedTwiceMany": "wedi'u hychwanegu ddwywaith",
+	"home.sendToCheck": "ag anfoniad i'w wirio",
+	"home.sendToCheckMany": "ag anfoniadau i'w gwirio",
 	"home.notSetUpYet": "Heb ei osod eto",
 	"home.setUpToAdd": "Gorffennwch y gosod i ychwanegu {name}",
 	"home.comingThisWeek": "Yn dod yr wythnos hon",

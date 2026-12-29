@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Mõned read on selles paigalduses välja lülitatud.",
 	"core.plain.noDownloader": "Sinu indekseerijad leiavad allalaadimisi, mida ükski seadistatud allalaadija vastu võtta ei saa, seega ei saa ühtegi saata.",
 	"core.plain.sameDownloader": "Kaks allalaadijat jõuavad samasse rakendusse, seega võivad allalaadimised näha kaks korda.",
+	"core.plain.unconfirmedSend": "HolyArrs ei oska öelda, kas allalaadimine jõudis kohale. Kontrolli allalaadijat.",
 	"core.plain.peopleCheck": "Meediaserveri kasutajate loendit ei saa lugeda, seega sealt eemaldatud inimesi siin välja ei lülitata.",
 	"core.plain.pluginImportCheck": "Plugin ei saanud lõpetatud allalaadimist kontrollida, nii et see imporditi kontrollimata.",
 	"core.plain.deleted": "kustutatud",

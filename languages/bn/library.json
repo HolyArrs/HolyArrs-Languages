@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} আগে থেকেই আছে",
 	"library.tidy.whyTwo": "দুটি ফাইল {path} নাম পাবে",
 	"library.tidy.whyHasMovie": "{path} ফোল্ডারে আগে থেকেই একটি মুভি আছে",
+	"library.tidy.whyNoMovie": "দেখে ট্রেলার, নমুনা বা এক্সট্রা মনে হচ্ছে, আর এর মুভিটি এখানে আলগা ফাইল নয়",
 	"library.tidy.unmatched": "ফাইলের নামে সাল নেই, যেমন ছিল তেমন রাখা হয়েছে: {n}",
 	"library.tidy.move": "ফাইল সরান",
 	"library.tidy.cancel": "বাতিল",

@@ -278,6 +278,8 @@
 	"home.noneForSources": "ኢንዴክሰሮችዎ ለሚያገኙት ጎድሏል",
 	"home.addedTwice": "ሁለት ጊዜ ታክሏል",
 	"home.addedTwiceMany": "ሁለት ጊዜ ታክለዋል",
+	"home.sendToCheck": "መፈተሽ ያለበት አንድ መላክ አለው",
+	"home.sendToCheckMany": "መፈተሽ ያለባቸው መላኮች አሉት",
 	"home.notSetUpYet": "ገና አልተዋቀረም",
 	"home.setUpToAdd": "{name}ን ለማከል ማዋቀሩን ይጨርሱ",
 	"home.comingThisWeek": "በዚህ ሳምንት የሚመጡ",

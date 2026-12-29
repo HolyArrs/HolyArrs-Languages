@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Gwiriwyd 1 awr yn ôl",
 	"sources.sites.checkedRecently": "Gwiriwyd lai nag awr yn ôl",
 	"sources.sites.anyLanguage": "Unrhyw un",
+	"sources.sites.noList": "Nid yw HolyArrs wedi cael y rhestr o safleoedd eto. Gwiriwch y gall gyrraedd y rhyngrwyd, yna adnewyddwch.",
+	"sources.sites.noListRefresh": "Adnewyddu'r rhestr",
 	"sources.sites.count": "{n} safle",
 	"sources.sites.countOf": "{n} o {all} safle"
 }

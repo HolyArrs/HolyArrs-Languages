@@ -278,6 +278,8 @@
 	"home.noneForSources": "برای آنچه ایندکسرهایت پیدا می‌کنند ناموجود است",
 	"home.addedTwice": "دو بار افزوده شده",
 	"home.addedTwiceMany": "دو بار افزوده شده‌اند",
+	"home.sendToCheck": "یک ارسال برای بررسی دارد",
+	"home.sendToCheckMany": "ارسال‌هایی برای بررسی دارند",
 	"home.notSetUpYet": "هنوز راه‌اندازی نشده",
 	"home.setUpToAdd": "برای افزودن {name} راه‌اندازی را تمام کنید",
 	"home.comingThisWeek": "این هفته می‌آید",

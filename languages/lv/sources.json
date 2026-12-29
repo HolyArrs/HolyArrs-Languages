@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Pārbaudīts pirms 1 stundas",
 	"sources.sites.checkedRecently": "Pārbaudīts pirms mazāk nekā stundas",
 	"sources.sites.anyLanguage": "Jebkura",
+	"sources.sites.noList": "HolyArrs vēl nav ieguvis vietņu sarakstu. Pārbaudi, vai tas var piekļūt internetam, tad atsvaidzini.",
+	"sources.sites.noListRefresh": "Atsvaidzināt sarakstu",
 	"sources.sites.count": "Vietnes: {n}",
 	"sources.sites.countOf": "Vietnes: {n} no {all}"
 }

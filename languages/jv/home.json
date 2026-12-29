@@ -278,6 +278,8 @@
 	"home.noneForSources": "durung ana sing cocog karo undhuhan saka indexer sampéyan",
 	"home.addedTwice": "ditambahaké ping pindho",
 	"home.addedTwiceMany": "ditambahaké ping pindho",
+	"home.sendToCheck": "duwé kiriman sing kudu dipriksa",
+	"home.sendToCheckMany": "duwé sawetara kiriman sing kudu dipriksa",
 	"home.notSetUpYet": "Durung disetèl",
 	"home.setUpToAdd": "Rampungna setèlan wiwitan kanggo nambah {name}",
 	"home.comingThisWeek": "Teka minggu iki",

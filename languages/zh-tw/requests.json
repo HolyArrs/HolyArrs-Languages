@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "金鑰被拒絕",
 	"requests.outcome.why.broken": "出了故障",
 	"requests.outcome.why.botCheck": "被網站的機器人檢查攔住",
+	"requests.outcome.why.siteList": "正在等待網站清單",
 	"requests.outcome.why.siteBan": "拒絕了 HolyArrs 的位址",
 	"requests.outcome.why.paused": "已暫停",
 	"requests.kidMark.title": "這個人有年齡限制",

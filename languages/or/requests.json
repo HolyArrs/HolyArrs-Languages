@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "କୀ ଗ୍ରହଣ କଲା ନାହିଁ",
 	"requests.outcome.why.broken": "ଖରାପ ଅଛି",
 	"requests.outcome.why.botCheck": "ସାଇଟର ବଟ ଯାଞ୍ଚ ଯୋଗୁଁ ବ୍ଲକ ହୋଇଥିଲା",
+	"requests.outcome.why.siteList": "ସାଇଟ ତାଲିକା ପାଇଁ ଅପେକ୍ଷା କରୁଛି",
 	"requests.outcome.why.siteBan": "HolyArrs ଆପର ଠିକଣାକୁ ଗ୍ରହଣ କରୁନାହିଁ",
 	"requests.outcome.why.paused": "ପଜ ହୋଇଥିଲା",
 	"requests.kidMark.title": "ଏହି ଲୋକଙ୍କ ପାଇଁ ବୟସ ସୀମା ଅଛି",

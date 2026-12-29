@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Ellenőrizve: 1 órája",
 	"sources.sites.checkedRecently": "Ellenőrizve: kevesebb mint egy órája",
 	"sources.sites.anyLanguage": "Bármelyik",
+	"sources.sites.noList": "A HolyArrs még nem kapta meg az oldalak listáját. Ellenőrizd, hogy eléri-e az internetet, majd frissíts.",
+	"sources.sites.noListRefresh": "Lista frissítése",
 	"sources.sites.count": "{n} oldal",
 	"sources.sites.countOf": "{n} / {all} oldal"
 }

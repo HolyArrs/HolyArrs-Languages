@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "açarı qəbul edilmədi",
 	"requests.outcome.why.broken": "xarabdır",
 	"requests.outcome.why.botCheck": "saytın bot yoxlaması tərəfindən bloklandı",
+	"requests.outcome.why.siteList": "sayt siyahısı gözlənilir",
 	"requests.outcome.why.siteBan": "HolyArrs-ın ünvanını rədd edir",
 	"requests.outcome.why.paused": "dayandırılmışdı",
 	"requests.kidMark.title": "Bu şəxsin yaş həddi var",

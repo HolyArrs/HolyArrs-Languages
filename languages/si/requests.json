@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "යතුර ප්‍රතික්ෂේප කළා",
 	"requests.outcome.why.broken": "කැඩී ඇත",
 	"requests.outcome.why.botCheck": "අඩවියේ bot පරීක්ෂාවෙන් අවහිර කළා",
+	"requests.outcome.why.siteList": "අඩවි ලැයිස්තුව එනතුරු රැඳී සිටී",
 	"requests.outcome.why.siteBan": "HolyArrs හි ලිපිනය ප්‍රතික්ෂේප කරයි",
 	"requests.outcome.why.paused": "විරාම කළා",
 	"requests.kidMark.title": "මෙම පුද්ගලයාට වයස් සීමාවක් ඇත",

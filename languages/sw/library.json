@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} tayari ipo",
 	"library.tidy.whyTwo": "Faili mbili zingepata jina {path}",
 	"library.tidy.whyHasMovie": "Folda {path} tayari ina filamu ndani yake",
+	"library.tidy.whyNoMovie": "Inaonekana kama trela, sampuli au ziada, na filamu yake haipo hapa kama faili iliyolegea",
 	"library.tidy.unmatched": "Hakuna mwaka kwenye jina la faili, zimeachwa kama zilivyo: {n}",
 	"library.tidy.move": "Hamisha faili",
 	"library.tidy.cancel": "Ghairi",

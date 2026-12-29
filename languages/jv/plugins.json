@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Butuh kontainer pambantu dhéwé. Ngundhuh musik saka tautan Spotify lan YouTube panjenengan lan njaga playlist tetep padha karo asliné.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby lan Plex ing siji kaca sing nuduhaké apa sing lagi diputer, gayané Tautulli. Sapa nonton apa, uga riwayat lan statistik.",
 	"plugins.about.language-checker": "Nampik rilisan sing ora ditampa HolyArrs amarga basa audioné kurang, supaya rilisan iku diblokir kanggo film utawa épisodé lan digolèki manèh.",
+	"plugins.about.media-toolbox": "Ngowahi format vidéo, ngrapikaké audio lan subtitel.",
 	"plugins.about.music-checks": "Mriksa musik sampéyan: saben file bisa diputer nganti rampung, cacah lan dawané trèk cocog karo albumé, tag rekamané bener, uga bisa dicocogaké nganggo AcoustID (ora wajib). Bisa mandhegaké undhuhan rusak sadurungé diimpor.",
 	"plugins.about.navidrome": "Sapa sing lagi ngrungokaké ing Navidrome saiki, uga riwayat ngrungokaké lan 30 dina pungkasan awujud angka, ing siji kaca.",
 	"plugins.about.postarr": "Poster lan latar sing luwih apik kanggo film lan acara TV sampéyan, nganggo lencana kualitas lan rating, tansah dianyari ing HolyArrs, Plex, Emby lan Jellyfin.",

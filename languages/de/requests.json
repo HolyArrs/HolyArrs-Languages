@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "hat den Schlüssel abgelehnt",
 	"requests.outcome.why.broken": "ist defekt",
 	"requests.outcome.why.botCheck": "wurde von der Bot-Prüfung der Seite blockiert",
+	"requests.outcome.why.siteList": "wartet auf die Seitenliste",
 	"requests.outcome.why.siteBan": "lehnt die Adresse von HolyArrs ab",
 	"requests.outcome.why.paused": "wurde pausiert",
 	"requests.kidMark.title": "Diese Person hat eine Altersgrenze",

@@ -278,6 +278,8 @@
 	"home.noneForSources": "барои ёфтаҳои индексаторҳои шумо намерасад",
 	"home.addedTwice": "ду бор илова шудааст",
 	"home.addedTwiceMany": "ду бор илова шудаанд",
+	"home.sendToCheck": "як фиристода барои санҷиш дорад",
+	"home.sendToCheckMany": "фиристодаҳо барои санҷиш доранд",
 	"home.notSetUpYet": "Ҳанӯз танзим нашудааст",
 	"home.setUpToAdd": "Барои илова кардани {name} танзимро анҷом диҳед",
 	"home.comingThisWeek": "Ин ҳафта мебароянд",

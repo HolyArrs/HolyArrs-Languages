@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "մերժեց բանալին",
 	"requests.outcome.why.broken": "չի աշխատում",
 	"requests.outcome.why.botCheck": "արգելափակվեց կայքի բոտերի ստուգմամբ",
+	"requests.outcome.why.siteList": "սպասում է կայքերի ցանկին",
 	"requests.outcome.why.siteBan": "մերժում է HolyArrs-ի հասցեն",
 	"requests.outcome.why.paused": "դադարեցված էր",
 	"requests.kidMark.title": "Այս անձն ունի տարիքային սահմանափակում",

@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Importo eiga",
 	"migrate.youCanLeaveThis": "Galite palikti šį puslapį. Importas tęsiasi.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs paleista saugiuoju režimu. Paleiskite iš naujo įprastai, kad galėtumėte importuoti ar atšaukti. <a>Paleisti iš naujo ir išjungti</a>",
-	"migrate.sourcesAndDownloadersArrive": "Indeksuotojai ir siuntikliai atkeliauja pristabdyti. Jie negali pasiekti jūsų namų tinklo, kol neįjungsite Gali pasiekti vietinį tinklą.",
+	"migrate.sourcesAndDownloadersArrive": "Indeksuotojai ir Atsisiuntėjai atkeliauja pristabdyti, kol jų netęsite. Indeksuotojai negali pasiekti jūsų namų tinklo, kol neįjungsite „Pasiekti vietinį tinklą“.",
 	"migrate.keyOrPasswordTo": "{n} raktą ar slaptažodį reikės įvesti vėliau",
 	"migrate.keysAndPasswordsTo": "Raktų ir slaptažodžių, kuriuos reikės įvesti vėliau: {n}",
 	"migrate.keysToAddAgain": "Raktai, kuriuos reikia pridėti iš naujo",

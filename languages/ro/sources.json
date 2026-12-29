@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Verificat acum 1 oră",
 	"sources.sites.checkedRecently": "Verificat acum mai puțin de o oră",
 	"sources.sites.anyLanguage": "Oricare",
+	"sources.sites.noList": "HolyArrs nu are încă lista de site-uri. Verifică dacă poate ajunge la internet, apoi reîmprospătează.",
+	"sources.sites.noListRefresh": "Reîmprospătează lista",
 	"sources.sites.count": "Site-uri: {n}",
 	"sources.sites.countOf": "Site-uri: {n} din {all}"
 }

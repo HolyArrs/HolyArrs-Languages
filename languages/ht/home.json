@@ -278,6 +278,8 @@
 	"home.noneForSources": "manke pou sa endeksè ou yo jwenn",
 	"home.addedTwice": "ajoute de fwa",
 	"home.addedTwiceMany": "ajoute de fwa",
+	"home.sendToCheck": "gen yon anvwa pou verifye",
+	"home.sendToCheckMany": "gen anvwa pou verifye",
 	"home.notSetUpYet": "Poko konfigire",
 	"home.setUpToAdd": "Fini konfigirasyon an pou ajoute {name}",
 	"home.comingThisWeek": "K ap vini semèn sa a",

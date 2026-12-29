@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Importfremdrift",
 	"migrate.youCanLeaveThis": "Du kan forlade denne side. Importen fortsætter.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs startede i fejlsikret tilstand. Genstart det normalt for at importere eller fortryde. <a>Genstart og luk ned</a>",
-	"migrate.sourcesAndDownloadersArrive": "Indekserere og downloadere ankommer på pause. De kan ikke nå dit hjemmenetværk, før du slår Må nå det lokale netværk til.",
+	"migrate.sourcesAndDownloadersArrive": "Indeksere og downloadere ankommer på pause, indtil du genoptager dem. Indeksere kan ikke nå dit hjemmenetværk, før du slår \"Nå det lokale netværk\" til.",
 	"migrate.keyOrPasswordTo": "{n} nøgle eller adgangskode at skrive igen bagefter",
 	"migrate.keysAndPasswordsTo": "{n} nøgler og adgangskoder at skrive igen bagefter",
 	"migrate.keysToAddAgain": "Nøgler at tilføje igen",

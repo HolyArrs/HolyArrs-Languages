@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} jau pastāv",
 	"library.tidy.whyTwo": "Diviem failiem būtu nosaukums {path}",
 	"library.tidy.whyHasMovie": "Mapē {path} jau ir filma",
+	"library.tidy.whyNoMovie": "Izskatās pēc treilera, parauga vai papildmateriāla, un tā filma šeit nav brīvs fails",
 	"library.tidy.unmatched": "Faila nosaukumā nav gada, atstāts kā ir: {n}",
 	"library.tidy.move": "Pārvietot failus",
 	"library.tidy.cancel": "Atcelt",

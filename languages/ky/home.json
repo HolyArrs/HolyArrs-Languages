@@ -278,6 +278,8 @@
 	"home.noneForSources": "индексаторлоруңуз тапкандар үчүн жок",
 	"home.addedTwice": "эки жолу кошулган",
 	"home.addedTwiceMany": "эки жолу кошулган",
+	"home.sendToCheck": "текшериле турган жөнөтүүсү бар",
+	"home.sendToCheckMany": "текшериле турган жөнөтүүлөрү бар",
 	"home.notSetUpYet": "Азырынча жөндөлө элек",
 	"home.setUpToAdd": "{name} кошуу үчүн баштапкы жөндөөнү бүтүрүңүз",
 	"home.comingThisWeek": "Ушул аптада чыгат",

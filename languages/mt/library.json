@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "{path} diġà jeżisti",
 	"library.tidy.whyTwo": "Żewġ fajls jieħdu l-isem {path}",
 	"library.tidy.whyHasMovie": "Il-fowlder {path} diġà fih film",
+	"library.tidy.whyNoMovie": "Jidher bħal trailer, kampjun jew ekstra, u l-film tiegħu mhuwiex hawn bħala fajl barra minn fowlder",
 	"library.tidy.unmatched": "Bla sena fl-isem tal-fajl, jibqgħu kif inhuma: {n}",
 	"library.tidy.move": "Mexxi l-fajls",
 	"library.tidy.cancel": "Ikkanċella",

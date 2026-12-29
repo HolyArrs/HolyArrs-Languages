@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "ከ1 ሰዓት በፊት ተፈትሿል",
 	"sources.sites.checkedRecently": "ከአንድ ሰዓት ባነሰ ጊዜ በፊት ተፈትሿል",
 	"sources.sites.anyLanguage": "ማንኛውም",
+	"sources.sites.noList": "HolyArrs የጣቢያዎችን ዝርዝር ገና አላገኘም። ኢንተርኔት መድረስ መቻሉን ያረጋግጡ፣ ከዚያ ያድሱ።",
+	"sources.sites.noListRefresh": "ዝርዝሩን አድስ",
 	"sources.sites.count": "{n} ጣቢያዎች",
 	"sources.sites.countOf": "ከ{all} ጣቢያዎች {n}"
 }

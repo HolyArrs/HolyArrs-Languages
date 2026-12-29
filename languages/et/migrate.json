@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Impordi edenemine",
 	"migrate.youCanLeaveThis": "Võid sellelt lehelt lahkuda. Import jätkub.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs käivitus turvarežiimis. Taaskäivita see tavaliselt, et importida või tagasi võtta. <a>Taaskäivitus ja väljalülitus</a>",
-	"migrate.sourcesAndDownloadersArrive": "Indekseerijad ja allalaadijad saabuvad peatatuna. Nad ei pääse sinu koduvõrku enne, kui lülitad sisse Võib kasutada kohtvõrku.",
+	"migrate.sourcesAndDownloadersArrive": "Indekseerijad ja allalaadijad saabuvad peatatuna, kuni sa neid jätkad. Indekseerijad ei pääse sinu koduvõrku enne, kui lülitad sisse „Luba ligipääs kohtvõrku“.",
 	"migrate.keyOrPasswordTo": "{n} võti või parool tuleb pärast uuesti sisestada",
 	"migrate.keysAndPasswordsTo": "{n} võtit ja parooli tuleb pärast uuesti sisestada",
 	"migrate.keysToAddAgain": "Võtmed, mis tuleb uuesti lisada",

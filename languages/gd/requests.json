@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "chaidh an iuchair a dhiùltadh",
 	"requests.outcome.why.broken": "briste",
 	"requests.outcome.why.botCheck": "air a bhacadh le sgrùdadh bhotaichean na làraich",
+	"requests.outcome.why.siteList": "a’ feitheamh ri liosta nan làraichean",
 	"requests.outcome.why.siteBan": "a’ diùltadh seòladh HolyArrs",
 	"requests.outcome.why.paused": "na stad",
 	"requests.kidMark.title": "Tha cuingeachadh aoise aig an neach seo",

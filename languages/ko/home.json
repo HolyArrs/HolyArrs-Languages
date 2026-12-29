@@ -278,6 +278,8 @@
 	"home.noneForSources": "인덱서가 찾은 항목에 없음",
 	"home.addedTwice": "두 번 추가됨",
 	"home.addedTwiceMany": "두 번 추가됨",
+	"home.sendToCheck": "확인할 전송이 있음",
+	"home.sendToCheckMany": "확인할 전송이 여러 건 있음",
 	"home.notSetUpYet": "아직 설정되지 않음",
 	"home.setUpToAdd": "{name}을(를) 추가하려면 설정을 마치세요",
 	"home.comingThisWeek": "이번 주 공개",

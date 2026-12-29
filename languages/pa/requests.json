@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "ਨੇ ਕੁੰਜੀ ਨਾਮਨਜ਼ੂਰ ਕੀਤੀ",
 	"requests.outcome.why.broken": "ਖਰਾਬ ਹੈ",
 	"requests.outcome.why.botCheck": "ਸਾਈਟ ਦੀ ਬੋਟ ਜਾਂਚ ਨੇ ਬਲੌਕ ਕੀਤਾ",
+	"requests.outcome.why.siteList": "ਸਾਈਟ ਸੂਚੀ ਦੀ ਉਡੀਕ ਹੈ",
 	"requests.outcome.why.siteBan": "HolyArrs ਦਾ ਪਤਾ ਨਹੀਂ ਮੰਨਦੀ",
 	"requests.outcome.why.paused": "ਰੋਕਿਆ ਗਿਆ ਸੀ",
 	"requests.kidMark.title": "ਇਸ ਵਿਅਕਤੀ ਦੀ ਉਮਰ ਸੀਮਾ ਹੈ",

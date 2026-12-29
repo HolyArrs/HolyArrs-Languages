@@ -278,6 +278,8 @@
 	"home.noneForSources": "akukho kulokho okutholwa ama-Indexer akho",
 	"home.addedTwice": "yengezwe kabili",
 	"home.addedTwiceMany": "zengezwe kabili",
+	"home.sendToCheck": "inokuthumela okufanele kuhlolwe",
+	"home.sendToCheckMany": "zinokuthumela okufanele kuhlolwe",
 	"home.notSetUpYet": "Akukasethwa",
 	"home.setUpToAdd": "Qedela ukusetha ukuze wengeze u-{name}",
 	"home.comingThisWeek": "Okuzayo kuleli viki",

@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "১ ঘণ্টা আগে যাচাই করা হয়েছে",
 	"sources.sites.checkedRecently": "এক ঘণ্টারও কম আগে যাচাই করা হয়েছে",
 	"sources.sites.anyLanguage": "যেকোনো",
+	"sources.sites.noList": "HolyArrs এখনও সাইটের তালিকা পায়নি। এটি ইন্টারনেটে পৌঁছাতে পারে কি না দেখুন, তারপর রিফ্রেশ করুন।",
+	"sources.sites.noListRefresh": "তালিকা রিফ্রেশ করুন",
 	"sources.sites.count": "{n}টি সাইট",
 	"sources.sites.countOf": "{all}টির মধ্যে {n}টি সাইট"
 }

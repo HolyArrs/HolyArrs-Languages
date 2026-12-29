@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} đã có sẵn",
 	"library.tidy.whyTwo": "Hai tệp sẽ có cùng tên {path}",
 	"library.tidy.whyHasMovie": "Thư mục {path} đã có một phim",
+	"library.tidy.whyNoMovie": "Trông giống trailer, đoạn mẫu hoặc nội dung thêm, và phim của nó không phải là tệp lẻ ở đây",
 	"library.tidy.unmatched": "Tên tệp không có năm, giữ nguyên: {n}",
 	"library.tidy.move": "Di chuyển tệp",
 	"library.tidy.cancel": "Hủy",

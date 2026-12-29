@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} ya existe",
 	"library.tidy.whyTwo": "Dos archivos tendrían el nombre {path}",
 	"library.tidy.whyHasMovie": "La carpeta {path} ya tiene una película",
+	"library.tidy.whyNoMovie": "Parece un tráiler, una muestra o un extra, y su película no está aquí como archivo suelto",
 	"library.tidy.unmatched": "Sin año en el nombre del archivo, se dejan como están: {n}",
 	"library.tidy.move": "Mover archivos",
 	"library.tidy.cancel": "Cancelar",

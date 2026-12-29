@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Праверана 1 гадзіну таму",
 	"sources.sites.checkedRecently": "Праверана менш за гадзіну таму",
 	"sources.sites.anyLanguage": "Любая",
+	"sources.sites.noList": "HolyArrs яшчэ не атрымаў спіс сайтаў. Праверце, што ён мае доступ да інтэрнэту, і абнавіце спіс.",
+	"sources.sites.noListRefresh": "Абнавіць спіс",
 	"sources.sites.count": "Сайтаў: {n}",
 	"sources.sites.countOf": "Сайтаў: {n} з {all}"
 }

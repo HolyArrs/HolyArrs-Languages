@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "ачкычты кабыл алган эмес",
 	"requests.outcome.why.broken": "бузулган",
 	"requests.outcome.why.botCheck": "сайттын ботторду текшерүүсү бөгөттөгөн",
+	"requests.outcome.why.siteList": "сайттардын тизмеси күтүлүүдө",
 	"requests.outcome.why.siteBan": "HolyArrs дарегин кабыл албайт",
 	"requests.outcome.why.paused": "паузада болгон",
 	"requests.kidMark.title": "Бул адамга жаш чеги коюлган",

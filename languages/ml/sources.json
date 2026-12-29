@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "1 മണിക്കൂർ മുമ്പ് പരിശോധിച്ചു",
 	"sources.sites.checkedRecently": "ഒരു മണിക്കൂറിനുള്ളിൽ പരിശോധിച്ചു",
 	"sources.sites.anyLanguage": "ഏതും",
+	"sources.sites.noList": "HolyArrs-ന് സൈറ്റുകളുടെ ലിസ്റ്റ് ഇതുവരെ കിട്ടിയിട്ടില്ല. അതിന് ഇന്റർനെറ്റിൽ എത്താനാകുന്നുണ്ടോ എന്ന് പരിശോധിച്ച് പുതുക്കുക.",
+	"sources.sites.noListRefresh": "ലിസ്റ്റ് പുതുക്കുക",
 	"sources.sites.count": "{n} സൈറ്റുകൾ",
 	"sources.sites.countOf": "{all} സൈറ്റുകളിൽ {n}"
 }

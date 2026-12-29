@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Dažas rindas šajā instalācijā ir izslēgtas.",
 	"core.plain.noDownloader": "Jūsu indeksētāji atrod lejupielādes, kuras nevar pieņemt neviens iestatītais lejupielādētājs, tāpēc nevienu nevar nosūtīt.",
 	"core.plain.sameDownloader": "Divi lejupielādētāji sasniedz to pašu lejupielādes lietotni, tāpēc lejupielādes var parādīties divreiz.",
+	"core.plain.unconfirmedSend": "HolyArrs nevar pateikt, vai lejupielāde ir ieradusies. Pārbaudi Lejupielādētāju.",
 	"core.plain.peopleCheck": "Multivides servera lietotāju sarakstu nevar nolasīt, tāpēc tur noņemtie cilvēki šeit netiek izslēgti.",
 	"core.plain.pluginImportCheck": "Spraudnis nevarēja pārbaudīt pabeigtu lejupielādi, tāpēc tā tika importēta bez pārbaudes.",
 	"core.plain.deleted": "dzēsts",

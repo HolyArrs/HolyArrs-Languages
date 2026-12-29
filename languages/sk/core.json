@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Niektoré riadky sú v tejto inštalácii vypnuté.",
 	"core.plain.noDownloader": "Vaše indexery nachádzajú sťahovania, ktoré neprevezme žiadny nastavený sťahovač, takže sa nedajú odoslať.",
 	"core.plain.sameDownloader": "Dva sťahovače vedú k rovnakej sťahovacej aplikácii, preto sa sťahovania môžu zobraziť dvakrát.",
+	"core.plain.unconfirmedSend": "HolyArrs nevie určiť, či sťahovanie dorazilo. Skontrolujte sťahovač.",
 	"core.plain.peopleCheck": "Zoznam používateľov mediálneho servera sa nedá prečítať, preto sa tu nevypínajú ľudia, ktorí tam boli odstránení.",
 	"core.plain.pluginImportCheck": "Doplnok nemohol skontrolovať dokončené sťahovanie, preto bolo importované bez kontroly.",
 	"core.plain.deleted": "zmazaný",

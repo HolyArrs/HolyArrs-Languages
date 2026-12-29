@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Sababaraha baris dipareuman di HolyArrs ieu.",
 	"core.plain.noDownloader": "Indexer anjeun manggih undeuran nu teu bisa ditarima ku pangundeur nu geus disetél, jadi teu aya nu bisa dikirim.",
 	"core.plain.sameDownloader": "Aya dua pangundeur nu nyambung ka aplikasi undeuran nu sarua, jadi undeuran bisa némbongan dua kali.",
+	"core.plain.unconfirmedSend": "HolyArrs teu bisa mastikeun naha undeuran geus nepi. Pariksa Pangundeurna.",
 	"core.plain.peopleCheck": "Daptar pamaké di server média teu bisa dibaca, jadi akun nu geus dikaluarkeun di ditu teu dipareuman di dieu.",
 	"core.plain.pluginImportCheck": "Aya plugin nu teu bisa mariksa undeuran nu geus réngsé, jadi undeuranana diimpor tanpa dipariksa.",
 	"core.plain.deleted": "dihapus",

@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "tsy nanaiky ny fanalahidy",
 	"requests.outcome.why.broken": "tsy mandeha",
 	"requests.outcome.why.botCheck": "voasakan'ny fanamarinana robot ao amin'ny tranonkala",
+	"requests.outcome.why.siteList": "miandry ny lisitry ny tranonkala",
 	"requests.outcome.why.siteBan": "tsy manaiky ny adiresin'ny HolyArrs",
 	"requests.outcome.why.paused": "niato",
 	"requests.kidMark.title": "Misy fetran-taona io olona io",

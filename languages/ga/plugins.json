@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Tá a choimeádán cúnta féin ag teastáil uaidh. Íoslódálann sé an ceol ó do naisc Spotify agus YouTube agus coinníonn sé na seinmliostaí ag teacht leis na cinn bhunaidh.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby agus Plex ar aon leathanach amháin a thaispeánann cad atá á sheinm anois, i stíl Tautulli. Cé atá ag féachaint ar cad, mar aon le stair agus staitisticí.",
 	"plugins.about.language-checker": "Eitíonn sé eisiúintí a ndiúltaíonn HolyArrs dóibh toisc teanga fuaime a bheith ar iarraidh, sa chaoi go mblocáiltear iad don scannán nó don eipeasóid sin agus go ndéantar cuardach arís.",
+	"plugins.about.media-toolbox": "Traschódaíonn sé físeáin agus cuireann sé slacht ar fhuaim agus ar fhotheidil.",
 	"plugins.about.music-checks": "Seiceálann sé do chuid ceoil: go seinneann gach comhad go dtí an deireadh, go bhfuil líon agus fad na rianta ag teacht leis an albam, go bhfuil clibeanna na dtaifeadtaí ceart, agus meaitseáil AcoustID más mian leat. Is féidir leis drochíoslódálacha a stopadh roimh an iompórtáil.",
 	"plugins.about.navidrome": "Cé atá ag éisteacht ar Navidrome faoi láthair, mar aon leis an stair éisteachta agus an 30 lá seo caite i bhfigiúirí, ar leathanach amháin.",
 	"plugins.about.postarr": "Póstaeir agus cúlraí níos fearr do do chuid scannán agus sraitheanna, le suaitheantais cháilíochta agus rátála, cothrom le dáta i gcónaí i HolyArrs, Plex, Emby agus Jellyfin.",

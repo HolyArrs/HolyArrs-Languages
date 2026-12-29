@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} бұрыннан бар",
 	"library.tidy.whyTwo": "Екі файл {path} атауын алар еді",
 	"library.tidy.whyHasMovie": "{path} қалтасында бұрыннан фильм бар",
+	"library.tidy.whyNoMovie": "Трейлерге, үлгіге немесе қосымша материалға ұқсайды, ал оның фильмі мұнда өз қалтасынан тыс жатқан файл емес",
 	"library.tidy.unmatched": "Файл атауында жыл жоқ, өзгеріссіз қалды: {n}",
 	"library.tidy.move": "Файлдарды жылжыту",
 	"library.tidy.cancel": "Бас тарту",

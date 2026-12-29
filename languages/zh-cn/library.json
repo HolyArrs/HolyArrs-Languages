@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} 已存在",
 	"library.tidy.whyTwo": "两个文件会得到同一名称 {path}",
 	"library.tidy.whyHasMovie": "文件夹 {path} 中已有电影",
+	"library.tidy.whyNoMovie": "看起来像预告片、样片或花絮，而它的电影在这里不是零散文件",
 	"library.tidy.unmatched": "文件名中没有年份，保持原样：{n}",
 	"library.tidy.move": "移动文件",
 	"library.tidy.cancel": "取消",

@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} දැනටමත් ඇත",
 	"library.tidy.whyTwo": "ගොනු දෙකකට {path} නම ලැබේ",
 	"library.tidy.whyHasMovie": "{path} ෆෝල්ඩරයේ දැනටමත් චිත්‍රපටයක් ඇත",
+	"library.tidy.whyNoMovie": "ට්‍රේලරයක්, සාම්පලයක් හෝ අමතරයක් ලෙස පෙනේ, එහි චිත්‍රපටය මෙහි ෆෝල්ඩරයකට නොදැමූ ගොනුවක් ලෙස නැත",
 	"library.tidy.unmatched": "ගොනු නාමයේ වර්ෂයක් නැත, ඒ ආකාරයෙන්ම තැබුවා: {n}",
 	"library.tidy.move": "ගොනු ගෙන යන්න",
 	"library.tidy.cancel": "අවලංගු කරන්න",

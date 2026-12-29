@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "kaliti rad etilgan edi",
 	"requests.outcome.why.broken": "buzilgan",
 	"requests.outcome.why.botCheck": "saytning bot tekshiruvi tomonidan bloklandi",
+	"requests.outcome.why.siteList": "saytlar ro‘yxati kutilmoqda",
 	"requests.outcome.why.siteBan": "HolyArrs manzilini rad etadi",
 	"requests.outcome.why.paused": "to‘xtatilgan edi",
 	"requests.kidMark.title": "Bu odamda yosh cheklovi bor",

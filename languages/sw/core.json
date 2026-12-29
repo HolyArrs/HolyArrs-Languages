@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Baadhi ya safu zimezimwa kwenye usakinishaji huu.",
 	"core.plain.noDownloader": "Indeksa zako hupata vipakuliwa ambavyo hakuna Kipakuzi ulichoweka kinaweza kuchukua, kwa hivyo hakuna kinachoweza kutumwa.",
 	"core.plain.sameDownloader": "Vipakuaji viwili vinafikia programu moja ya kupakua, kwa hivyo vipakuliwa vinaweza kuonekana mara mbili.",
+	"core.plain.unconfirmedSend": "HolyArrs haiwezi kujua kama upakuaji ulifika. Kagua Kipakuaji.",
 	"core.plain.peopleCheck": "Orodha ya watumiaji ya seva ya media haiwezi kusomwa, kwa hivyo watu walioondolewa huko hawazimwi hapa.",
 	"core.plain.pluginImportCheck": "Programu-jalizi haikuweza kukagua kipakuliwa kilichokamilika, kwa hivyo kimeingizwa bila kukaguliwa.",
 	"core.plain.deleted": "imefutwa",

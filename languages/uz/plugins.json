@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "O‘zining alohida yordamchi konteyneri kerak. Spotify va YouTube havolalaringizdan musiqani yuklab oladi va pleylistlarni bir xil holatda saqlaydi.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby va Plex bitta “hozir ijro etilmoqda” sahifasida, Tautulli uslubida. Kim nimani ko‘ryapti, tarix va statistika bilan.",
 	"plugins.about.language-checker": "Audio tili yo‘qligi uchun HolyArrs rad etgan relizlarni qaytaradi, o‘sha film yoki qism uchun bloklaydi va qayta qidiradi.",
+	"plugins.about.media-toolbox": "Videoni qayta kodlaydi, ovoz va subtitrlarni tartibga soladi.",
 	"plugins.about.music-checks": "Musiqani tekshiradi: har fayl oxirigacha ijro etiladi, trek soni va uzunligi albomga mos, yozuv teglari to‘g‘ri, ixtiyoriy AcoustID. Yomon yuklanmalarni importdan oldin to‘xtatadi.",
 	"plugins.about.navidrome": "Hozir Navidrome’da kim tinglayapti, tinglash tarixi va so‘nggi 30 kun raqamlarda, bitta sahifada.",
 	"plugins.about.postarr": "Filmlaringiz va seriallaringiz uchun yaxshiroq posterlar va fonlar, sifat va reyting belgilari bilan, HolyArrs, Plex, Emby va Jellyfin’da doim yangi.",

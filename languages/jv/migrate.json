@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Kamajuan impor",
 	"migrate.youCanLeaveThis": "Sampéyan olèh metu saka kaca iki. Impor tetep mlaku.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs diwiwiti ing mode aman. Wiwiti manèh kaya biyasané supaya bisa ngimpor utawa murungaké. <a>Wiwiti manèh & patèni</a>",
-	"migrate.sourcesAndDownloadersArrive": "Indexer lan pangundhuh teka kanthi dijeda. Kabèh iku ora bisa ngaksès jaringan omah sampéyan nganti sampéyan ngaktifaké Bisa ngaksès jaringan lokal.",
+	"migrate.sourcesAndDownloadersArrive": "Indexer lan Pangundhuh teka kanthi dijeda nganti sampéyan nerusaké. Indexer ora bisa ngaksès jaringan omah sampéyan nganti sampéyan ngaktifaké “Bisa ngaksès jaringan lokal”.",
 	"migrate.keyOrPasswordTo": "{n} kunci utawa tembung sandi kudu diketik manèh sawisé iku",
 	"migrate.keysAndPasswordsTo": "{n} kunci lan tembung sandi kudu diketik manèh sawisé iku",
 	"migrate.keysToAddAgain": "Kunci sing kudu ditambahaké manèh",

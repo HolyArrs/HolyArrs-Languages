@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "anahtarı reddedildi",
 	"requests.outcome.why.broken": "bozuk",
 	"requests.outcome.why.botCheck": "sitenin bot denetimi tarafından engellendi",
+	"requests.outcome.why.siteList": "site listesi bekleniyor",
 	"requests.outcome.why.siteBan": "HolyArrs'ın adresini reddediyor",
 	"requests.outcome.why.paused": "duraklatıldı",
 	"requests.kidMark.title": "Bu kişinin yaş sınırı var",

@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "လွန်ခဲ့သော 1 နာရီက စစ်ဆေးခဲ့သည်",
 	"sources.sites.checkedRecently": "လွန်ခဲ့သော တစ်နာရီမပြည့်မီက စစ်ဆေးခဲ့သည်",
 	"sources.sites.anyLanguage": "မည်သည့်ဘာသာမဆို",
+	"sources.sites.noList": "HolyArrs သည် ဆိုက်စာရင်းကို မရသေးပါ။ အင်တာနက်ကို ရောက်နိုင်မနိုင် စစ်ပြီးမှ ပြန်လည်ဆန်းသစ်ပါ။",
+	"sources.sites.noListRefresh": "စာရင်း ပြန်ယူရန်",
 	"sources.sites.count": "ဆိုက် {n} ခု",
 	"sources.sites.countOf": "ဆိုက် {all} ခုအနက် {n} ခု"
 }

@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Necessita el seu propi contenidor auxiliar. Baixa la música dels teus enllaços de Spotify i YouTube i manté les llistes de reproducció al dia.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby i Plex en una sola pàgina d'ara en reproducció, estil Tautulli. Qui mira què, amb historial i estadístiques.",
 	"plugins.about.language-checker": "Descarta les versions que HolyArrs rebutja per falta d'un idioma d'àudio: es bloquegen per a aquella pel·lícula o episodi i es torna a cercar.",
+	"plugins.about.media-toolbox": "Transcodifica el vídeo i endreça l'àudio i els subtítols.",
 	"plugins.about.music-checks": "Revisa la música: cada fitxer sona sencer, nombre i durada de pistes quadren amb l'àlbum, les etiquetes de gravació coincideixen, AcoustID opcional. Pot aturar males baixades abans d'importar.",
 	"plugins.about.navidrome": "Qui escolta ara mateix a Navidrome, amb l'historial d'escoltes i els últims 30 dies en xifres, en una sola pàgina.",
 	"plugins.about.postarr": "Millors pòsters i fons per a les teves pel·lícules i sèries, amb insígnies de qualitat i valoració, sempre al dia a HolyArrs, Plex, Emby i Jellyfin.",

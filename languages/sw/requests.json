@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "ufunguo ulikataliwa",
 	"requests.outcome.why.broken": "imeharibika",
 	"requests.outcome.why.botCheck": "ilizuiwa na ukaguzi wa roboti wa tovuti",
+	"requests.outcome.why.siteList": "inasubiri orodha ya tovuti",
 	"requests.outcome.why.siteBan": "inakataa anwani ya HolyArrs",
 	"requests.outcome.why.paused": "ilisitishwa",
 	"requests.kidMark.title": "Mtu huyu ana kikomo cha umri",

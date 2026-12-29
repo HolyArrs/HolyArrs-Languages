@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Adhartas an ion-phortaidh",
 	"migrate.youCanLeaveThis": "Faodaidh tu an duilleag seo fhàgail. Leanaidh an t-ion-phortadh air adhart.",
 	"migrate.holyarrsStartedInSafe2": "Thòisich HolyArrs sa mhodh shàbhailte. Ath-thòisich e mar as àbhaist gus ion-phortadh no neo-dhèanamh. <a>Ath-thòisich is dùin sìos</a>",
-	"migrate.sourcesAndDownloadersArrive": "Bidh inneacsairean is aplacaidean luchdaidh nan stad nuair a thig iad a-nall. Chan urrainn dhaibh lìonra an taighe agad a ruighinn gus an cuir thu “Ruig an lìonra ionadail” air.",
+	"migrate.sourcesAndDownloadersArrive": "Thig inneacsairean is aplacaidean luchdaidh a-nall nan stad gus an leig thu leotha leantainn air. Chan urrainn do dh’inneacsairean lìonra an taighe agad a ruighinn gus an cuir thu “Ruig an lìonra ionadail” air.",
 	"migrate.keyOrPasswordTo": "{n} iuchair no fhacal-faire ri sgrìobhadh a-rithist an dèidh làimh",
 	"migrate.keysAndPasswordsTo": "Iuchraichean is faclan-faire ri sgrìobhadh a-rithist an dèidh làimh: {n}",
 	"migrate.keysToAddAgain": "Iuchraichean ri chur ris a-rithist",

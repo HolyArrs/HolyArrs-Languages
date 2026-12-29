@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Progreso sa pag-import",
 	"migrate.youCanLeaveThis": "Pwede kang mobiya niini nga page. Magpadayon ang pag-import.",
 	"migrate.holyarrsStartedInSafe2": "Misugod ang HolyArrs sa safe mode. I-restart kini sa normal nga paagi aron maka-import o maka-undo. <a>I-restart ug i-shut down</a>",
-	"migrate.sourcesAndDownloadersArrive": "Moabot nga naka-pause ang mga indexer ug downloader. Dili kini makaabot sa network sa imong balay hangtod nga i-on nimo ang \"Pag-access sa local network\".",
+	"migrate.sourcesAndDownloadersArrive": "Moabot nga naka-pause ang Mga indexer ug Mga downloader hangtod ipadayon nimo sila. Dili makaabot ang Mga indexer sa imong home network hangtod i-on nimo ang \"Pag-access sa local network\".",
 	"migrate.keyOrPasswordTo": "{n} ka key o password ang i-type pag-usab human niini",
 	"migrate.keysAndPasswordsTo": "{n} ka key ug password ang i-type pag-usab human niini",
 	"migrate.keysToAddAgain": "Mga key nga idugang pag-usab",

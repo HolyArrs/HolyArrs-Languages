@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "キーが拒否されました",
 	"requests.outcome.why.broken": "壊れています",
 	"requests.outcome.why.botCheck": "サイトのボット対策でブロックされました",
+	"requests.outcome.why.siteList": "サイト一覧を待っています",
 	"requests.outcome.why.siteBan": "HolyArrs のアドレスを拒否しています",
 	"requests.outcome.why.paused": "一時停止中でした",
 	"requests.kidMark.title": "このユーザーには年齢制限があります",

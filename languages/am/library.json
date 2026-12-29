@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} ቀድሞውኑ አለ",
 	"library.tidy.whyTwo": "ሁለት ፋይሎች {path} የሚል ስም ያገኛሉ",
 	"library.tidy.whyHasMovie": "አቃፊው {path} ቀድሞውኑ ፊልም ይዟል",
+	"library.tidy.whyNoMovie": "ትሬይለር፣ ናሙና ወይም ተጨማሪ ይመስላል፣ ፊልሙም እዚህ ልቅ ፋይል አይደለም",
 	"library.tidy.unmatched": "በፋይሉ ስም ውስጥ ዓመት የለም፣ እንዳሉ የቀሩ፦ {n}",
 	"library.tidy.move": "ፋይሎችን አንቀሳቅስ",
 	"library.tidy.cancel": "ሰርዝ",

@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "የራሱ ረዳት ኮንቴይነር ያስፈልገዋል። ከSpotify እና YouTube አገናኞችዎ ሙዚቃውን ያወርዳል፣ አጫዋች ዝርዝሮችንም ከምንጩ ጋር እኩል ያቆያል።",
 	"plugins.about.jemplex": "Jemplex፦ Jellyfin፣ Emby እና Plex በአንድ አሁን እየታየ ገጽ፣ በTautulli ዘይቤ። ማን ምን እያየ እንደሆነ፣ ታሪክ እና ስታቲስቲክስ።",
 	"plugins.about.language-checker": "HolyArrs በጎደለ የድምፅ ቋንቋ ምክንያት የማይቀበላቸውን ልቀቶች ይከለክላል፤ ለዚያ ፊልም ወይም ክፍል ታግደው እንደገና ይፈለጋል።",
+	"plugins.about.media-toolbox": "ቪዲዮን ወደ ሌላ ቅርጸት ይቀይራል፤ ድምፅንና የግርጌ ጽሑፎችን ያስተካክላል።",
 	"plugins.about.music-checks": "ሙዚቃዎን ይፈትሻል፦ እያንዳንዱ ፋይል እስከ መጨረሻ ይጫወታል፣ የትራኮች ብዛትና ርዝመት ከአልበሙ ይመሳሰላል፣ የቅጂ መለያዎች ይስማማሉ፣ አማራጭ AcoustID ማዛመድ። መጥፎ ውርዶችን ከማስገባት በፊት ያቆማል።",
 	"plugins.about.navidrome": "አሁን በNavidrome ላይ ማን እያዳመጠ እንደሆነ፣ የማዳመጥ ታሪክ እና ያለፉት 30 ቀናት በቁጥር፣ ሁሉም በአንድ ገጽ።",
 	"plugins.about.postarr": "ለፊልሞችዎ እና ተከታታዮችዎ የተሻሉ ፖስተሮች እና የጀርባ ምስሎች፣ ከጥራት እና ደረጃ ምልክቶች ጋር፣ በHolyArrs፣ Plex፣ Emby እና Jellyfin ውስጥ ሁልጊዜ የዘመኑ።",

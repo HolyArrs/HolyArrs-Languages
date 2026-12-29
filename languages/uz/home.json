@@ -278,6 +278,8 @@
 	"home.noneForSources": "indekserlaringiz topgan narsalar uchun yetishmayapti",
 	"home.addedTwice": "ikki marta qo'shilgan",
 	"home.addedTwiceMany": "ikki marta qo'shilgan",
+	"home.sendToCheck": "uchun tekshirilishi kerak bo‘lgan yuborish bor",
+	"home.sendToCheckMany": "uchun tekshirilishi kerak bo‘lgan yuborishlar bor",
 	"home.notSetUpYet": "Hali sozlanmagan",
 	"home.setUpToAdd": "{name} ni qo'shish uchun sozlashni tugating",
 	"home.comingThisWeek": "Bu hafta keladi",

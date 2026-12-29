@@ -278,6 +278,8 @@
 	"home.noneForSources": "جو آپ کے انڈیکسرز ڈھونڈتے ہیں اس کے لیے غائب",
 	"home.addedTwice": "دو بار شامل ہے",
 	"home.addedTwiceMany": "دو بار شامل ہیں",
+	"home.sendToCheck": "کے لیے ایک بھیجنا جانچنا باقی ہے",
+	"home.sendToCheckMany": "کے لیے بھیجے گئے جانچنے باقی ہیں",
 	"home.notSetUpYet": "ابھی سیٹ اپ نہیں",
 	"home.setUpToAdd": "{name} شامل کرنے کے لیے سیٹ اپ مکمل کریں",
 	"home.comingThisWeek": "اس ہفتے آ رہا ہے",

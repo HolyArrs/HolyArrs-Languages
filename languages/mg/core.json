@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Natsahatra ny andalana sasany eto amin'ity HolyArrs ity.",
 	"core.plain.noDownloader": "Mahita fisintonana ny mpanondronao, nefa tsy misy mpisintona napetrakao afaka mandray azy, ka tsy misy azo alefa.",
 	"core.plain.sameDownloader": "Misy mpisintona roa mifandray amin'ny rindranasa fisintonana iray ihany, ka mety hiseho indroa ny fisintonana.",
+	"core.plain.unconfirmedSend": "Tsy hain'ny HolyArrs raha tonga ny fisintonana iray. Jereo ny Mpisintona.",
 	"core.plain.peopleCheck": "Tsy azo vakina ny lisitry ny mpampiasa ao amin'ny lohamilina media, ka tsy atsahatra eto ny kaontin'ny olona nesorina tao.",
 	"core.plain.pluginImportCheck": "Tsy afaka nanamarina fisintonana vita ny plugin iray, ka nampidirina tsy voamarina ilay izy.",
 	"core.plain.deleted": "voafafa",

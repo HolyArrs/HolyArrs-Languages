@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "بررسی ۱ ساعت پیش",
 	"sources.sites.checkedRecently": "بررسی کمتر از یک ساعت پیش",
 	"sources.sites.anyLanguage": "هر زبانی",
+	"sources.sites.noList": "HolyArrs هنوز فهرست سایت‌ها را دریافت نکرده. بررسی کن که به اینترنت دسترسی دارد، سپس تازه‌سازی کن.",
+	"sources.sites.noListRefresh": "تازه‌سازی فهرست",
 	"sources.sites.count": "{n} سایت",
 	"sources.sites.countOf": "{n} از {all} سایت"
 }

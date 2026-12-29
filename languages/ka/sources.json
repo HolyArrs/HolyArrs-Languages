@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "შემოწმდა 1 საათის წინ",
 	"sources.sites.checkedRecently": "შემოწმდა ერთ საათზე ნაკლები ხნის წინ",
 	"sources.sites.anyLanguage": "ნებისმიერი",
+	"sources.sites.noList": "HolyArrs-ს საიტების სია ჯერ არ მიუღია. შეამოწმეთ, რომ ის ინტერნეტს უკავშირდება, შემდეგ განაახლეთ.",
+	"sources.sites.noListRefresh": "სიის განახლება",
 	"sources.sites.count": "{n} საიტი",
 	"sources.sites.countOf": "{n} საიტი {all}-დან"
 }

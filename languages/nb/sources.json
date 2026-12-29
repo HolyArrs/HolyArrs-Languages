@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Sjekket for 1 time siden",
 	"sources.sites.checkedRecently": "Sjekket for under en time siden",
 	"sources.sites.anyLanguage": "Alle",
+	"sources.sites.noList": "HolyArrs har ikke fått listen over sider ennå. Sjekk at den når internett, og oppdater.",
+	"sources.sites.noListRefresh": "Oppdater listen",
 	"sources.sites.count": "{n} nettsteder",
 	"sources.sites.countOf": "{n} av {all} nettsteder"
 }

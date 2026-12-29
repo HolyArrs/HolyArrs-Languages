@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "ບໍ່ຮັບກະແຈ",
 	"requests.outcome.why.broken": "ເສຍຢູ່",
 	"requests.outcome.why.botCheck": "ຖືກບລັອກໂດຍການກວດບັອດຂອງເວັບໄຊ",
+	"requests.outcome.why.siteList": "ກຳລັງລໍຖ້າລາຍຊື່ເວັບໄຊ",
 	"requests.outcome.why.siteBan": "ບໍ່ຮັບທີ່ຢູ່ຂອງ HolyArrs",
 	"requests.outcome.why.paused": "ຖືກຢຸດຊົ່ວຄາວ",
 	"requests.kidMark.title": "ຜູ້ໃຊ້ຄົນນີ້ມີຂີດຈຳກັດອາຍຸ",

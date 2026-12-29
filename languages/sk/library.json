@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} už existuje",
 	"library.tidy.whyTwo": "Dva súbory by dostali názov {path}",
 	"library.tidy.whyHasMovie": "Priečinok {path} už obsahuje film",
+	"library.tidy.whyNoMovie": "Vyzerá to ako trailer, ukážka alebo bonus a jeho film tu nie je ako voľný súbor",
 	"library.tidy.unmatched": "Bez roku v názve súboru, ponechané bez zmeny: {n}",
 	"library.tidy.move": "Presunúť súbory",
 	"library.tidy.cancel": "Zrušiť",

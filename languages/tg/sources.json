@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "1 соат пеш санҷида шуд",
 	"sources.sites.checkedRecently": "Камтар аз як соат пеш санҷида шуд",
 	"sources.sites.anyLanguage": "Дилхоҳ",
+	"sources.sites.noList": "HolyArrs ҳанӯз рӯйхати сомонаҳоро нагирифтааст. Санҷед, ки он ба интернет пайваст шуда метавонад, баъд аз нав бор кунед.",
+	"sources.sites.noListRefresh": "Аз нав бор кардани рӯйхат",
 	"sources.sites.count": "{n} сомона",
 	"sources.sites.countOf": "{n} аз {all} сомона"
 }

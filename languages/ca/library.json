@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} ja existeix",
 	"library.tidy.whyTwo": "Dos fitxers tindrien el nom {path}",
 	"library.tidy.whyHasMovie": "La carpeta {path} ja té una pel·lícula",
+	"library.tidy.whyNoMovie": "Sembla un tràiler, una mostra o un extra, i la seva pel·lícula no és un fitxer solt aquí",
 	"library.tidy.unmatched": "Sense any al nom del fitxer, es deixen com estan: {n}",
 	"library.tidy.move": "Mou els fitxers",
 	"library.tidy.cancel": "Cancel·la",

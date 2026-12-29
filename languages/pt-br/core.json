@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Algumas linhas estão desligadas nesta instalação.",
 	"core.plain.noDownloader": "Seus indexadores encontram downloads que nenhum gerenciador de downloads configurado aceita, então nenhum pode ser enviado.",
 	"core.plain.sameDownloader": "Dois gerenciadores de downloads chegam ao mesmo app, então os downloads podem aparecer duas vezes.",
+	"core.plain.unconfirmedSend": "O HolyArrs não sabe se um download chegou. Confira o Gerenciador de downloads.",
 	"core.plain.peopleCheck": "Não é possível ler a lista de usuários do servidor de mídia, então quem é removido lá não é desativado aqui.",
 	"core.plain.pluginImportCheck": "Um plugin não conseguiu verificar um download concluído, então ele foi importado sem verificação.",
 	"core.plain.deleted": "excluído",

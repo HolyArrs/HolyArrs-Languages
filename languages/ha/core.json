@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Wasu layuka a kashe suke a wannan sabar.",
 	"core.plain.noDownloader": "Indexers ɗinku na samo abubuwan da babu manhajar saukewa da kuka saita da za ta iya karɓa, don haka ba za a iya aika ko ɗaya ba.",
 	"core.plain.sameDownloader": "Manhajojin saukewa biyu na haɗawa da manhaja ɗaya, don haka abin saukewa na iya fitowa sau biyu.",
+	"core.plain.unconfirmedSend": "HolyArrs ba ta iya sanin ko abin saukewa ya isa. Ku duba Manhajar saukewa.",
 	"core.plain.peopleCheck": "An kasa karanta jerin masu amfani na sabar media, don haka asusun mutanen da aka cire a can na nan a kunne a nan.",
 	"core.plain.pluginImportCheck": "Wani plugin ya kasa duba abin da aka gama saukewa, don haka an shigo da shi ba tare da dubawa ba.",
 	"core.plain.deleted": "an goge",

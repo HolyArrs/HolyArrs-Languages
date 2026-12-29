@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "te refize kle a",
 	"requests.outcome.why.broken": "an pàn",
 	"requests.outcome.why.botCheck": "te bloke akòz verifikasyon anti-robo sit la",
+	"requests.outcome.why.siteList": "ap tann lis sit la",
 	"requests.outcome.why.siteBan": "refize adrès HolyArrs",
 	"requests.outcome.why.paused": "te sou poz",
 	"requests.kidMark.title": "Moun sa a gen yon limit laj",

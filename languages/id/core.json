@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Beberapa baris dimatikan di instalasi ini.",
 	"core.plain.noDownloader": "Indexer-mu menemukan unduhan yang tidak bisa diterima Pengunduh mana pun yang kamu siapkan, jadi tidak ada yang bisa dikirim.",
 	"core.plain.sameDownloader": "Dua pengunduh terhubung ke aplikasi unduhan yang sama, jadi unduhan bisa muncul dua kali.",
+	"core.plain.unconfirmedSend": "HolyArrs tidak bisa memastikan apakah sebuah unduhan sampai. Periksa Pengunduh.",
 	"core.plain.peopleCheck": "Daftar pengguna server media tidak bisa dibaca, jadi orang yang dihapus di sana tidak dimatikan di sini.",
 	"core.plain.pluginImportCheck": "Sebuah plugin tidak bisa memeriksa unduhan yang selesai, jadi unduhan itu diimpor tanpa diperiksa.",
 	"core.plain.deleted": "dihapus",

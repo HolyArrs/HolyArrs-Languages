@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "ကီးကို လက်မခံပါ",
 	"requests.outcome.why.broken": "ပျက်နေသည်",
 	"requests.outcome.why.botCheck": "ဆိုက်၏ ဘော့စစ်ဆေးမှုက ပိတ်ဆို့ထားသည်",
+	"requests.outcome.why.siteList": "ဆိုက်စာရင်းကို စောင့်နေသည်",
 	"requests.outcome.why.siteBan": "HolyArrs ၏ လိပ်စာကို ငြင်းပယ်သည်",
 	"requests.outcome.why.paused": "ခဏရပ်ထားသည်",
 	"requests.kidMark.title": "ဤသူတွင် အသက်ကန့်သတ်ချက် ရှိသည်",

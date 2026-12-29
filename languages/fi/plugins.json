@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Tarvitsee oman apukontin. Lataa musiikin Spotify- ja YouTube-linkeistäsi ja pitää soittolistat niiden tasalla.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby ja Plex yhdellä Nyt toistetaan -sivulla Tautullin tapaan. Kuka katsoo mitä, sekä historia ja tilastot.",
 	"plugins.about.language-checker": "Hylkää julkaisut, joita HolyArrs ei huoli puuttuvan äänikielen takia: ne estetään kyseiselle elokuvalle tai jaksolle ja haetaan uudelleen.",
+	"plugins.about.media-toolbox": "Muuntaa videon ja siistii äänen ja tekstitykset.",
 	"plugins.about.music-checks": "Tarkistaa musiikkisi: tiedostot soivat loppuun, kappalemäärä ja kestot täsmäävät albumiin, äänitteen tunnisteet pitävät paikkansa, valinnainen AcoustID. Voi pysäyttää huonot lataukset ennen tuontia.",
 	"plugins.about.navidrome": "Kuka kuuntelee Navidromessa juuri nyt, sekä kuunteluhistoria ja viimeiset 30 päivää lukuina, yhdellä sivulla.",
 	"plugins.about.postarr": "Paremmat julisteet ja taustakuvat elokuvillesi ja sarjoillesi, laatu- ja arviomerkeillä, aina ajan tasalla HolyArrsissa, Plexissä, Embyssä ja Jellyfinissä.",

@@ -278,6 +278,8 @@
 	"home.noneForSources": "ຍັງບໍ່ມີສຳລັບສິ່ງທີ່ອິນເດັກເຊີຂອງທ່ານພົບ",
 	"home.addedTwice": "ຖືກເພີ່ມ 2 ຄັ້ງ",
 	"home.addedTwiceMany": "ຖືກເພີ່ມ 2 ຄັ້ງ",
+	"home.sendToCheck": "ມີການສົ່ງທີ່ຕ້ອງກວດ",
+	"home.sendToCheckMany": "ມີການສົ່ງຫຼາຍລາຍການທີ່ຕ້ອງກວດ",
 	"home.notSetUpYet": "ຍັງບໍ່ໄດ້ຕັ້ງຄ່າ",
 	"home.setUpToAdd": "ຕັ້ງຄ່າໃຫ້ສຳເລັດເພື່ອເພີ່ມ {name}",
 	"home.comingThisWeek": "ມາໃນອາທິດນີ້",

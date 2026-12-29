@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "gakoa ukatu zen",
 	"requests.outcome.why.broken": "hondatuta dago",
 	"requests.outcome.why.botCheck": "guneko bot-egiaztapenak blokeatu zuen",
+	"requests.outcome.why.siteList": "guneen zerrendaren zain",
 	"requests.outcome.why.siteBan": "HolyArrs-en helbidea ukatzen du",
 	"requests.outcome.why.paused": "pausatuta zegoen",
 	"requests.kidMark.title": "Pertsona honek adin-muga du",

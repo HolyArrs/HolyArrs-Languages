@@ -278,6 +278,8 @@
 	"home.noneForSources": "trūksta to, ką randa jūsų indeksuotojai",
 	"home.addedTwice": "pridėtas du kartus",
 	"home.addedTwiceMany": "pridėti du kartus",
+	"home.sendToCheck": "turi siuntimą, kurį reikia patikrinti",
+	"home.sendToCheckMany": "turi siuntimų, kuriuos reikia patikrinti",
 	"home.notSetUpYet": "Dar nenustatyta",
 	"home.setUpToAdd": "Užbaikite sąranką, kad pridėtumėte {name}",
 	"home.comingThisWeek": "Šią savaitę",

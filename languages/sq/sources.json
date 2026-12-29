@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Kontrolluar 1 orë më parë",
 	"sources.sites.checkedRecently": "Kontrolluar më pak se një orë më parë",
 	"sources.sites.anyLanguage": "Çdo gjuhë",
+	"sources.sites.noList": "HolyArrs nuk e ka marrë ende listën e faqeve. Kontrollo që mund të lidhet me internetin, pastaj rifresko.",
+	"sources.sites.noListRefresh": "Rifresko listën",
 	"sources.sites.count": "{n} faqe",
 	"sources.sites.countOf": "{n} nga {all} faqe"
 }

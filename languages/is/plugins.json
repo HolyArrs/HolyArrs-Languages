@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Þarf eigin hjálpargám. Sækir tónlistina úr Spotify- og YouTube-tenglunum þínum og heldur spilunarlistum í takt.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby og Plex á einni 'Í spilun' síðu, í anda Tautulli. Hver horfir á hvað, ásamt sögu og tölfræði.",
 	"plugins.about.language-checker": "Hafnar útgáfum sem HolyArrs vill ekki vegna þess að hljóðtungumál vantar: þær eru útilokaðar fyrir þá mynd eða þátt og leitað er aftur.",
+	"plugins.about.media-toolbox": "Umkóðar myndbönd og lagar til hljóð og texta.",
 	"plugins.about.music-checks": "Athugar tónlistina: hver skrá spilast til enda, fjöldi og lengd laga passa, upptökumerki stemma, AcoustID valfrjálst. Getur stöðvað gallað niðurhal.",
 	"plugins.about.navidrome": "Hver er að hlusta á Navidrome núna, ásamt hlustunarsögu og síðustu 30 dögum í tölum, á einni síðu.",
 	"plugins.about.postarr": "Betri plaköt og bakgrunnar fyrir kvikmyndirnar þínar og þættina, með gæða- og einkunnamerkjum, alltaf uppfærð í HolyArrs, Plex, Emby og Jellyfin.",

@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "irrifjuta ċ-ċavetta",
 	"requests.outcome.why.broken": "hu bil-ħsara",
 	"requests.outcome.why.botCheck": "kien imblukkat mill-kontroll tas-sit kontra l-bots",
+	"requests.outcome.why.siteList": "qed jistenna l-lista tas-siti",
 	"requests.outcome.why.siteBan": "jirrifjuta l-indirizz ta' HolyArrs",
 	"requests.outcome.why.paused": "kien sospiż",
 	"requests.kidMark.title": "Din il-persuna għandha limitu ta' età",

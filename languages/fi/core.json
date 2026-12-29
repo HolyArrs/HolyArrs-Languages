@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Jotkin rivit ovat pois päältä tässä asennuksessa.",
 	"core.plain.noDownloader": "Indeksoijasi löytävät latauksia, joita mikään määrittämäsi lataaja ei voi ottaa, joten mitään ei voi lähettää.",
 	"core.plain.sameDownloader": "Kaksi lataajaa yltää samaan lataussovellukseen, joten lataukset voivat näkyä kahdesti.",
+	"core.plain.unconfirmedSend": "HolyArrs ei osaa sanoa, saapuiko lataus perille. Tarkista lataaja.",
 	"core.plain.peopleCheck": "Mediapalvelimen käyttäjäluetteloa ei voi lukea, joten sieltä poistettuja ei poisteta täällä käytöstä.",
 	"core.plain.pluginImportCheck": "Laajennus ei voinut tarkistaa valmista latausta, joten se tuotiin tarkistamatta.",
 	"core.plain.deleted": "poistettu",

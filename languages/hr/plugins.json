@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Treba vlastiti pomoćni kontejner. Preuzima glazbu s tvojih Spotify i YouTube poveznica i drži popise za reprodukciju usklađenima.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby i Plex na jednoj stranici 'Sada se gleda', u stilu Tautullija. Tko što gleda, uz povijest i statistiku.",
 	"plugins.about.language-checker": "Odbija izdanja koja HolyArrs ne prihvaća jer nedostaje jezik zvuka: blokiraju se za taj film ili epizodu i traži se ponovno.",
+	"plugins.about.media-toolbox": "Pretvara video, sređuje zvuk i titlove.",
 	"plugins.about.music-checks": "Provjerava glazbu: svaka datoteka svira do kraja, broj i duljina pjesama odgovaraju albumu, oznake snimki se slažu, AcoustID po želji. Može zaustaviti loša preuzimanja.",
 	"plugins.about.navidrome": "Tko trenutačno sluša na Navidromeu, uz povijest slušanja i zadnjih 30 dana u brojkama, na jednoj stranici.",
 	"plugins.about.postarr": "Bolji posteri i pozadine za tvoje filmove i serije, s oznakama kvalitete i ocjena, uvijek ažurni u HolyArrsu, Plexu, Embyju i Jellyfinu.",

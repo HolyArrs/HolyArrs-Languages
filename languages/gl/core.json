@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Algunhas filas están desactivadas nesta instalación.",
 	"core.plain.noDownloader": "Os teus Indexadores atopan descargas que ningún Descargador configurado pode coller, así que non se pode enviar ningunha.",
 	"core.plain.sameDownloader": "Dous Descargadores chegan á mesma app de descarga, así que as descargas poden aparecer dúas veces.",
+	"core.plain.unconfirmedSend": "HolyArrs non pode saber se chegou unha descarga. Comproba o Descargador.",
 	"core.plain.peopleCheck": "Non se pode ler a lista de usuarios do servidor multimedia, así que as persoas quitadas alí non se desactivan aquí.",
 	"core.plain.pluginImportCheck": "Un complemento non puido comprobar unha descarga rematada, así que se importou sen comprobar.",
 	"core.plain.deleted": "eliminado",

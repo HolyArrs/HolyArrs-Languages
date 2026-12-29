@@ -278,6 +278,8 @@
 	"home.noneForSources": "a dhìth airson na lorgas na h-inneacsairean agad",
 	"home.addedTwice": "air a chur ris dà thuras",
 	"home.addedTwiceMany": "air an cur ris dà thuras",
+	"home.sendToCheck": "tha cur ri sgrùdadh ann",
+	"home.sendToCheckMany": "tha rudan a chaidh a chur ri sgrùdadh annta",
 	"home.notSetUpYet": "Gun suidheachadh fhathast",
 	"home.setUpToAdd": "Crìochnaich an suidheachadh gus {name} a chur ris",
 	"home.comingThisWeek": "An t-seachdain seo",

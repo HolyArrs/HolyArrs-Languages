@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "E nyochara ya awa 1 gara aga",
 	"sources.sites.checkedRecently": "E nyochara ya n'ihe na-erughị otu awa gara aga",
 	"sources.sites.anyLanguage": "Nke ọ bụla",
+	"sources.sites.noList": "HolyArrs enwetabeghị ndepụta saịtị. Nyochaa ma ọ nwere ike iru ịntanetị, wee nwetagharịa ya.",
+	"sources.sites.noListRefresh": "Nwetagharịa ndepụta",
 	"sources.sites.count": "saịtị {n}",
 	"sources.sites.countOf": "saịtị {n} n'ime {all}"
 }

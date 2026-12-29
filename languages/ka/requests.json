@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "გასაღები უარყო",
 	"requests.outcome.why.broken": "გაფუჭებულია",
 	"requests.outcome.why.botCheck": "დაბლოკა საიტის ბოტების შემოწმებამ",
+	"requests.outcome.why.siteList": "ელოდება საიტების სიას",
 	"requests.outcome.why.siteBan": "არ იღებს HolyArrs-ის მისამართს",
 	"requests.outcome.why.paused": "შეჩერებული იყო",
 	"requests.kidMark.title": "ამ ადამიანს ასაკობრივი ლიმიტი აქვს",

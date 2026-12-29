@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Memerlukan bekas pembantunya sendiri. Memuat turun muzik daripada pautan Spotify dan YouTube anda serta memastikan senarai main sentiasa sepadan.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby dan Plex dalam satu halaman sedang dimainkan, gaya Tautulli. Siapa tonton apa, serta sejarah dan statistik.",
 	"plugins.about.language-checker": "Menolak keluaran yang HolyArrs tolak kerana tiada bahasa audio, supaya disekat untuk filem atau episod itu dan dicari semula.",
+	"plugins.about.media-toolbox": "Menukar format video, mengemaskan audio dan sari kata.",
 	"plugins.about.music-checks": "Menyemak muzik: setiap fail dimainkan hingga habis, bilangan dan panjang lagu sepadan dengan album, tag rakaman betul, AcoustID pilihan. Boleh hentikan muat turun rosak.",
 	"plugins.about.navidrome": "Siapa yang sedang mendengar di Navidrome sekarang, serta sejarah pendengaran dan 30 hari terakhir dalam angka, dalam satu halaman.",
 	"plugins.about.postarr": "Poster dan latar belakang yang lebih cantik untuk filem dan siri anda, dengan lencana kualiti dan rating, sentiasa terkini di HolyArrs, Plex, Emby dan Jellyfin.",

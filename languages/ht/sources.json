@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Verifye sa gen 1 èdtan",
 	"sources.sites.checkedRecently": "Verifye sa gen mwens pase yon èdtan",
 	"sources.sites.anyLanguage": "Nenpòt",
+	"sources.sites.noList": "HolyArrs poko gen lis sit yo. Verifye li ka rive sou entènèt, epi rafrechi.",
+	"sources.sites.noListRefresh": "Rafrechi lis la",
 	"sources.sites.count": "{n} sit",
 	"sources.sites.countOf": "{n} sou {all} sit"
 }

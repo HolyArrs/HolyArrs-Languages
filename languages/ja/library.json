@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} はすでにあります",
 	"library.tidy.whyTwo": "2つのファイルが {path} という名前になります",
 	"library.tidy.whyHasMovie": "フォルダー {path} にはすでに映画があります",
+	"library.tidy.whyNoMovie": "予告編、サンプル、特典映像のいずれかのようですが、その映画は単独のファイルとしてここにありません",
 	"library.tidy.unmatched": "ファイル名に年がないため、そのままにしたもの：{n}",
 	"library.tidy.move": "ファイルを移動",
 	"library.tidy.cancel": "キャンセル",

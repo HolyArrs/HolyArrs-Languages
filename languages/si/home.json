@@ -278,6 +278,8 @@
 	"home.noneForSources": "ඔබේ ඉන්ඩෙක්සර් සොයන දේ සඳහා අතුරුදන්",
 	"home.addedTwice": "දෙවරක් එක් කර ඇත",
 	"home.addedTwiceMany": "දෙවරක් එක් කර ඇත",
+	"home.sendToCheck": "හි පරීක්ෂා කිරීමට යැවීමක් ඇත",
+	"home.sendToCheckMany": "හි පරීක්ෂා කිරීමට යැවීම් ඇත",
 	"home.notSetUpYet": "තවම සකසා නැත",
 	"home.setUpToAdd": "{name} එක් කිරීමට සැකසුම අවසන් කරන්න",
 	"home.comingThisWeek": "මේ සතියේ එයි",

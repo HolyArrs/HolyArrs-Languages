@@ -278,6 +278,8 @@
 	"home.noneForSources": "falta dira zure indexatzaileek aurkitzen dutenerako",
 	"home.addedTwice": "bi aldiz gehituta dago",
 	"home.addedTwiceMany": "bi aldiz gehituta daude",
+	"home.sendToCheck": "bidalketa bat du egiaztatzeko",
+	"home.sendToCheckMany": "bidalketak dituzte egiaztatzeko",
 	"home.notSetUpYet": "Oraindik konfiguratu gabe",
 	"home.setUpToAdd": "Amaitu konfigurazioa hau gehitzeko: {name}",
 	"home.comingThisWeek": "Aste honetan datozenak",

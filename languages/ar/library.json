@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} موجود بالفعل",
 	"library.tidy.whyTwo": "سيحصل ملفان على الاسم {path}",
 	"library.tidy.whyHasMovie": "المجلد {path} فيه فيلم بالفعل",
+	"library.tidy.whyNoMovie": "يبدو إعلانًا تشويقيًا أو عيّنة أو مادة إضافية، وفيلمه ليس ملفًا منفردًا هنا",
 	"library.tidy.unmatched": "لا توجد سنة في اسم الملف، تُركت كما هي: {n}",
 	"library.tidy.move": "انقل الملفات",
 	"library.tidy.cancel": "إلغاء",

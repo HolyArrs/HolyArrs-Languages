@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "ukhiye wenqatshwa",
 	"requests.outcome.why.broken": "kuphukile",
 	"requests.outcome.why.botCheck": "kuvinjwe ukuhlola kwamabhothi kwesayithi",
+	"requests.outcome.why.siteList": "kulindwe uhlu lwamasayithi",
 	"requests.outcome.why.siteBan": "yenqaba ikheli le-HolyArrs",
 	"requests.outcome.why.paused": "kumisiwe okwesikhashana",
 	"requests.kidMark.title": "Lo muntu unomkhawulo weminyaka",

@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Sprawdzono 1 godzinę temu",
 	"sources.sites.checkedRecently": "Sprawdzono mniej niż godzinę temu",
 	"sources.sites.anyLanguage": "Dowolny",
+	"sources.sites.noList": "HolyArrs nie ma jeszcze listy stron. Sprawdź, czy ma dostęp do internetu, a potem odśwież.",
+	"sources.sites.noListRefresh": "Odśwież listę",
 	"sources.sites.count": "Strony: {n}",
 	"sources.sites.countOf": "Strony: {n} z {all}"
 }
