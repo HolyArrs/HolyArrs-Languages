@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Progrés de la importació",
 	"migrate.youCanLeaveThis": "Pots sortir d'aquesta pàgina. La importació continua.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs s'ha iniciat en mode segur. Reinicia'l amb normalitat per importar o desfer. <a>Reinicia i apaga</a>",
-	"migrate.sourcesAndDownloadersArrive": "Els indexadors i Gestors de baixades arriben en pausa. No poden arribar a la teva xarxa local fins que activis Pot accedir a la xarxa local.",
+	"migrate.sourcesAndDownloadersArrive": "Els Indexadors i els Gestors de baixades arriben en pausa fins que els reprenguis. Els Indexadors no poden accedir a la teva xarxa de casa fins que activis \"Accedeix a la xarxa local\".",
 	"migrate.keyOrPasswordTo": "{n} clau o contrasenya per tornar a escriure després",
 	"migrate.keysAndPasswordsTo": "{n} claus i contrasenyes per tornar a escriure després",
 	"migrate.keysToAddAgain": "Claus per tornar a afegir",

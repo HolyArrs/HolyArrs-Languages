@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Bere edukiontzi laguntzailea behar du. Zure Spotify eta YouTube esteketako musika deskargatzen du eta erreprodukzio-zerrendak eguneratuta mantentzen ditu.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby eta Plex \"orain erreproduzitzen\" orri bakarrean, Tautulli estiloan. Nor zer ari den ikusten, historia eta estatistikak.",
 	"plugins.about.language-checker": "Audio-hizkuntza falta delako HolyArrs-ek onartzen ez dituen bertsioak baztertzen ditu: film edo atal horretarako blokeatu eta berriro bilatzen da.",
+	"plugins.about.media-toolbox": "Bideoa transkodetzen du, eta audioa eta azpitituluak txukuntzen ditu.",
 	"plugins.about.music-checks": "Musika egiaztatzen du: fitxategiak osorik jotzen dira, pista kopurua eta luzerak bat datoz, grabazio-etiketak zuzenak dira, AcoustID aukeran. Deskarga txarrak inportatu aurretik geldiaraz ditzake.",
 	"plugins.about.navidrome": "Nor ari den entzuten Navidrome-n oraintxe, entzute-historia eta azken 30 egunak zenbakitan, orri bakarrean.",
 	"plugins.about.postarr": "Poster eta atzeko plano hobeak zure film eta serieentzat, kalitate- eta balorazio-bereizgarriekin, beti eguneratuta HolyArrs, Plex, Emby eta Jellyfin-en.",

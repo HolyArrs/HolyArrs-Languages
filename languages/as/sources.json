@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "1 ঘণ্টা আগতে পৰীক্ষা কৰা হ’ল",
 	"sources.sites.checkedRecently": "এক ঘণ্টাতকৈও কম সময় আগতে পৰীক্ষা কৰা হ’ল",
 	"sources.sites.anyLanguage": "যিকোনো",
+	"sources.sites.noList": "HolyArrs এপে এতিয়াও ছাইটৰ তালিকা পোৱা নাই। ই ইণ্টাৰনেটলৈ যাব পাৰে নে নাই চাওক, তাৰ পাছত ৰিফ্ৰেশ্ব কৰক।",
+	"sources.sites.noListRefresh": "তালিকা ৰিফ্ৰেশ্ব কৰক",
 	"sources.sites.count": "{n} টা ছাইট",
 	"sources.sites.countOf": "{all} টা ছাইটৰ ভিতৰত {n} টা"
 }

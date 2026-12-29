@@ -278,6 +278,8 @@
 	"home.noneForSources": "tidak ada untuk yang ditemukan Indexer-mu",
 	"home.addedTwice": "ditambahkan dua kali",
 	"home.addedTwiceMany": "ditambahkan dua kali",
+	"home.sendToCheck": "punya pengiriman yang perlu diperiksa",
+	"home.sendToCheckMany": "punya beberapa pengiriman yang perlu diperiksa",
 	"home.notSetUpYet": "Belum diatur",
 	"home.setUpToAdd": "Selesaikan penyiapan untuk menambahkan {name}",
 	"home.comingThisWeek": "Hadir minggu ini",

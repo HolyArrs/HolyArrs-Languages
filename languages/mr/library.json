@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} आधीच तिथे आहे",
 	"library.tidy.whyTwo": "दोन फाइल्सना {path} हे नाव मिळेल",
 	"library.tidy.whyHasMovie": "{path} फोल्डरमध्ये आधीच एक चित्रपट आहे",
+	"library.tidy.whyNoMovie": "हे ट्रेलर, नमुना किंवा अतिरिक्त साहित्य वाटते, आणि त्याचा चित्रपट इथे सुटी फाइल नाही",
 	"library.tidy.unmatched": "फाइल नावात वर्ष नाही, तसेच ठेवले: {n}",
 	"library.tidy.move": "फाइल्स हलवा",
 	"library.tidy.cancel": "रद्द करा",

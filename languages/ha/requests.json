@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "an ƙi mabuɗinsa",
 	"requests.outcome.why.broken": "ya lalace",
 	"requests.outcome.why.botCheck": "tsarin gano robot na shafin ya toshe shi",
+	"requests.outcome.why.siteList": "ana jiran jerin shafuka",
 	"requests.outcome.why.siteBan": "yana ƙin adireshin HolyArrs",
 	"requests.outcome.why.paused": "an dakatar da shi",
 	"requests.kidMark.title": "Wannan mutum na da iyakar shekaru",

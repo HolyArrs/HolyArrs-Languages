@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Eminye imigqa ivaliwe kulokhu kufakwa.",
 	"core.plain.noDownloader": "Ama-Indexer akho athola okulandwayo okungekho Mlandi owusethile ongakuthatha, ngakho akukho okungathunyelwa.",
 	"core.plain.sameDownloader": "Abalandi ababili bafinyelela i-app yokulanda efanayo, ngakho okulandiwe kungavela kabili.",
+	"core.plain.unconfirmedSend": "I-HolyArrs ayikwazi ukubona ukuthi okulandwayo kufikile yini. Hlola uMlandi.",
 	"core.plain.peopleCheck": "Uhlu lwabasebenzisi lweseva yemidiya alufundeki, ngakho abantu abasuswe lapho abavalwa lapha.",
 	"core.plain.pluginImportCheck": "I-plugin ayikwazanga ukuhlola okulandiwe okuqediwe, ngakho kungeniswe kungahloliwe.",
 	"core.plain.deleted": "kususiwe",

@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "kilîta wê hat redkirin",
 	"requests.outcome.why.broken": "xirab e",
 	"requests.outcome.why.botCheck": "ji aliyê kontrola botan a malperê ve hat astengkirin",
+	"requests.outcome.why.siteList": "li benda lîsteya malperan e",
 	"requests.outcome.why.siteBan": "navnîşana HolyArrs qebûl nake",
 	"requests.outcome.why.paused": "di navberê de bû",
 	"requests.kidMark.title": "Sînorê temenî yê vî kesî heye",

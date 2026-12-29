@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} već postoji",
 	"library.tidy.whyTwo": "Dvije datoteke dobile bi naziv {path}",
 	"library.tidy.whyHasMovie": "Mapa {path} već sadrži film",
+	"library.tidy.whyNoMovie": "Izgleda kao najava, uzorak ili dodatak, a njegov film ovdje nije slobodna datoteka",
 	"library.tidy.unmatched": "Bez godine u nazivu datoteke, ostavljeno kako jest: {n}",
 	"library.tidy.move": "Premjesti datoteke",
 	"library.tidy.cancel": "Odustani",

@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Ana baris sing nonaktif ing instalasi iki.",
 	"core.plain.noDownloader": "Indexer sampéyan nemokaké undhuhan sing ora bisa ditampa pangundhuh endi waé sing wis sampéyan setèl, dadi ora ana sing bisa dikirim.",
 	"core.plain.sameDownloader": "Ana rong pangundhuh sing nyambung menyang aplikasi undhuhan sing padha, dadi undhuhan bisa katon ping pindho.",
+	"core.plain.unconfirmedSend": "HolyArrs ora bisa mesthèkaké apa undhuhan wis tekan. Priksa pangundhuh.",
 	"core.plain.peopleCheck": "Dhaptar panganggo ing server média ora bisa diwaca, dadi wong sing dicopot ing kana ora dinonaktifaké ing kéné.",
 	"core.plain.pluginImportCheck": "Ana plugin sing ora bisa mriksa undhuhan sing wis rampung, dadi undhuhan iku diimpor tanpa dipriksa.",
 	"core.plain.deleted": "dibusak",

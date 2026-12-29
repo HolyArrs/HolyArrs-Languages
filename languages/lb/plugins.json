@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Brauch en eegenen Hëllefscontainer. Lued d'Musek vun denge Spotify- a YouTube-Linken erof an hält d'Playlisten synchron.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby a Plex op enger Säit, déi weist, wat grad leeft, am Stil vun Tautulli. Wie wat kuckt, dobäi Historique a Statistiken.",
 	"plugins.about.language-checker": "Refuséiert Releases, déi HolyArrs net hëlt, well eng Audiosprooch feelt: Si gi fir dee Film oder déi Episod gespaart, an et gëtt nei gesicht.",
+	"plugins.about.media-toolbox": "Konvertéiert Videoen a raumt Audio an Ënnertitelen op.",
 	"plugins.about.music-checks": "Kontrolléiert deng Musek: All Fichier spillt bis zum Schluss, Zuel a Längt vun den Tracks passen zum Album, d'Tags vun den Opname stëmmen, op Wonsch och mat AcoustID. Ka schlecht Downloads virum Import stoppen.",
 	"plugins.about.navidrome": "Wien grad op Navidrome lauschtert, dobäi den Historique an déi lescht 30 Deeg an Zuelen, op enger Säit.",
 	"plugins.about.postarr": "Besser Posteren an Hannergrënn fir deng Filmer a Serien, mat Badge fir Qualitéit a Bewäertung, ëmmer aktuell an HolyArrs, Plex, Emby a Jellyfin.",

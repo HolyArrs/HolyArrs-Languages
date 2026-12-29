@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Naka-off ang pipila ka laray niini nga installation.",
 	"core.plain.noDownloader": "Makakita ang imong mga indexer ug mga download nga dili madawat sa bisan unsang downloader nga imong gi-set up, mao nga walay mapadala.",
 	"core.plain.sameDownloader": "Duha ka downloader ang naka-connect sa parehas nga download app, mao nga pwedeng makaduha mogawas ang mga download.",
+	"core.plain.unconfirmedSend": "Dili masiguro sa HolyArrs kon miabot ba ang usa ka download. Susiha ang Downloader.",
 	"core.plain.peopleCheck": "Dili mabasa ang listahan sa mga user sa media server, mao nga ang mga tawo nga gitangtang didto wala ma-off dinhi.",
 	"core.plain.pluginImportCheck": "Naay plugin nga wala makasusi sa usa ka nahuman nga download, mao nga na-import kini nga wala masusi.",
 	"core.plain.deleted": "gi-delete",

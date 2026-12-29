@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "ಕೀ ನಿರಾಕರಿಸಲ್ಪಟ್ಟಿತು",
 	"requests.outcome.why.broken": "ಕೆಟ್ಟಿದೆ",
 	"requests.outcome.why.botCheck": "ಸೈಟ್‌ನ ಬಾಟ್ ಪರಿಶೀಲನೆಯಿಂದ ನಿರ್ಬಂಧಿಸಲಾಗಿತ್ತು",
+	"requests.outcome.why.siteList": "ಸೈಟ್ ಪಟ್ಟಿಗಾಗಿ ಕಾಯುತ್ತಿದೆ",
 	"requests.outcome.why.siteBan": "HolyArrs ವಿಳಾಸವನ್ನು ನಿರಾಕರಿಸುತ್ತದೆ",
 	"requests.outcome.why.paused": "ವಿರಾಮದಲ್ಲಿತ್ತು",
 	"requests.kidMark.title": "ಈ ವ್ಯಕ್ತಿಗೆ ವಯಸ್ಸಿನ ಮಿತಿ ಇದೆ",

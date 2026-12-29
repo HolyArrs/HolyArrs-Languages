@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "{path} ti wà níbẹ̀",
 	"library.tidy.whyTwo": "Fáìlì méjì máa ní orúkọ kan náà, {path}",
 	"library.tidy.whyHasMovie": "Fíìmù kan ti wà nínú fódà {path}",
+	"library.tidy.whyNoMovie": "Ó dà bí fídíò ìpolówó, àyẹ̀wò kúkúrú tàbí àfikún, fíìmù rẹ̀ kì í sì í ṣe fáìlì lásán níbí",
 	"library.tidy.unmatched": "Kò sí ọdún nínú orúkọ fáìlì, a fi wọ́n sílẹ̀ bí wọ́n ṣe wà: {n}",
 	"library.tidy.move": "Kó àwọn fáìlì lọ",
 	"library.tidy.cancel": "Fagilé",

@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Inportazioaren aurrerapena",
 	"migrate.youCanLeaveThis": "Orri hau utz dezakezu. Inportazioak jarraitu egiten du.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs modu seguruan abiarazi da. Berrabiarazi normal inportatzeko edo desegiteko. <a>Berrabiarazi eta itzali</a>",
-	"migrate.sourcesAndDownloadersArrive": "Indexatzaileak eta deskarga-kudeatzaileak pausatuta iristen dira. Ezin dute zure etxeko sarera iritsi Sare lokalera iritsi daiteke piztu arte.",
+	"migrate.sourcesAndDownloadersArrive": "Indexatzaileak eta deskarga-kudeatzaileak pausatuta iristen dira, zuk berrekin arte. Indexatzaileak ezin dira zure etxeko sarera iritsi \"Iritsi sare lokalera\" piztu arte.",
 	"migrate.keyOrPasswordTo": "{n} gako edo pasahitz gero berriro idazteko",
 	"migrate.keysAndPasswordsTo": "{n} gako eta pasahitz gero berriro idazteko",
 	"migrate.keysToAddAgain": "Berriro gehitu beharreko gakoak",

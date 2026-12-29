@@ -278,6 +278,8 @@
 	"home.noneForSources": "липсват за това, което намират индексаторите ви",
 	"home.addedTwice": "е добавена два пъти",
 	"home.addedTwiceMany": "са добавени два пъти",
+	"home.sendToCheck": "има изпращане за проверка",
+	"home.sendToCheckMany": "има изпращания за проверка",
 	"home.notSetUpYet": "Още не е настроено",
 	"home.setUpToAdd": "Завършете настройката, за да добавите {name}",
 	"home.comingThisWeek": "Идва тази седмица",

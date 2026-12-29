@@ -278,6 +278,8 @@
 	"home.noneForSources": "tiada untuk apa yang ditemui pengindeks anda",
 	"home.addedTwice": "ditambah dua kali",
 	"home.addedTwiceMany": "ditambah dua kali",
+	"home.sendToCheck": "ada satu penghantaran untuk diperiksa",
+	"home.sendToCheckMany": "ada beberapa penghantaran untuk diperiksa",
 	"home.notSetUpYet": "Belum disediakan",
 	"home.setUpToAdd": "Selesaikan persediaan untuk menambah {name}",
 	"home.comingThisWeek": "Tiba minggu ini",

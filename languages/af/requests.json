@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "se sleutel is geweier",
 	"requests.outcome.why.broken": "is stukkend",
 	"requests.outcome.why.botCheck": "is deur die webwerf se bot-toets geblokkeer",
+	"requests.outcome.why.siteList": "wag vir die werflys",
 	"requests.outcome.why.siteBan": "weier HolyArrs se adres",
 	"requests.outcome.why.paused": "was gepouseer",
 	"requests.kidMark.title": "Hierdie persoon het 'n ouderdomsperk",

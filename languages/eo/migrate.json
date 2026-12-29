@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Progreso de la importo",
 	"migrate.youCanLeaveThis": "Vi povas forlasi ĉi tiun paĝon. La importo daŭras.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs startis en sekura reĝimo. Restartigu ĝin normale por importi aŭ malfari. <a>Restartigi kaj haltigi</a>",
-	"migrate.sourcesAndDownloadersArrive": "Indeksiloj kaj elŝutiloj alvenas paŭzigitaj. Ili ne povas atingi vian hejman reton, ĝis vi ŝaltos “Atingi la lokan reton”.",
+	"migrate.sourcesAndDownloadersArrive": "Indeksiloj kaj elŝutiloj alvenas paŭzigitaj, ĝis vi daŭrigos ilin. Indeksiloj ne povas atingi vian hejman reton, ĝis vi ŝaltos “Atingi la lokan reton”.",
 	"migrate.keyOrPasswordTo": "{n} ŝlosilo aŭ pasvorto retajpenda poste",
 	"migrate.keysAndPasswordsTo": "{n} ŝlosiloj kaj pasvortoj retajpendaj poste",
 	"migrate.keysToAddAgain": "Ŝlosiloj aldonendaj denove",

@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "{path} мурунтан эле бар",
 	"library.tidy.whyTwo": "Эки файлдын аты бирдей болуп калат: {path}",
 	"library.tidy.whyHasMovie": "{path} папкасында тасма бар",
+	"library.tidy.whyNoMovie": "Трейлерге, үлгүгө же кошумча видеого окшойт, ал эми анын тасмасы бул жерде папкага салынбай жаткан файл эмес",
 	"library.tidy.unmatched": "Файлынын атында жылы жок, ошол бойдон калтырылды: {n}",
 	"library.tidy.move": "Файлдарды жылдыруу",
 	"library.tidy.cancel": "Баш тартуу",

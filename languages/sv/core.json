@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Vissa rader är avstängda i den här installationen.",
 	"core.plain.noDownloader": "Dina indexerare hittar nedladdningar som ingen nedladdare du har ställt in kan ta emot, så inga kan skickas.",
 	"core.plain.sameDownloader": "Två nedladdare når samma nedladdningsapp, så nedladdningar kan visas två gånger.",
+	"core.plain.unconfirmedSend": "HolyArrs kan inte avgöra om en nedladdning kom fram. Kontrollera nedladdaren.",
 	"core.plain.peopleCheck": "Mediaserverns användarlista kan inte läsas, så personer som tagits bort där stängs inte av här.",
 	"core.plain.pluginImportCheck": "Ett plugin kunde inte kontrollera en färdig nedladdning, så den importerades okontrollerad.",
 	"core.plain.deleted": "raderad",

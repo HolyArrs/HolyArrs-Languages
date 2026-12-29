@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "1 ଘଣ୍ଟା ପୂର୍ବେ ଯାଞ୍ଚ ହୋଇଛି",
 	"sources.sites.checkedRecently": "ଏକ ଘଣ୍ଟାରୁ କମ ସମୟ ପୂର୍ବେ ଯାଞ୍ଚ ହୋଇଛି",
 	"sources.sites.anyLanguage": "ଯେକୌଣସି",
+	"sources.sites.noList": "HolyArrs ଏପର୍ଯ୍ୟନ୍ତ ସାଇଟ ତାଲିକା ପାଇନାହିଁ। ଏହା ଇଣ୍ଟରନେଟରେ ପହଞ୍ଚିପାରୁଛି କି ଯାଞ୍ଚ କରନ୍ତୁ, ତା’ପରେ ରିଫ୍ରେସ କରନ୍ତୁ।",
+	"sources.sites.noListRefresh": "ତାଲିକା ରିଫ୍ରେସ କରନ୍ତୁ",
 	"sources.sites.count": "{n} ଟି ସାଇଟ",
 	"sources.sites.countOf": "{all} ଟିରୁ {n} ଟି ସାଇଟ"
 }

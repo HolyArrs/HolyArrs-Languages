@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Horumarka soo gelinta",
 	"migrate.youCanLeaveThis": "Boggan waad ka bixi kartaa. Soo gelintu way sii socotaa.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs wuxuu ku bilaabmay habka badbaadada. Si caadi ah dib ugu bilow si aad wax u soo geliso ama uga noqoto. <a>Dib u bilowga iyo daminta</a>",
-	"migrate.sourcesAndDownloadersArrive": "Indexer-rada iyo soo-dejiyayaashu waxay imanayaan iyagoo la hakiyay. Shabakadda gurigaaga ma gaari karaan ilaa aad daarto “Gaar shabakadda gudaha”.",
+	"migrate.sourcesAndDownloadersArrive": "Indexer-ro iyo Soo-dejiyayaashu waxay yimaadaan iyagoo hakad ah ilaa aad sii waddo. Indexer-ro ma gaari karaan shabakadda gurigaaga ilaa aad daarto \"Gaar shabakadda gudaha\".",
 	"migrate.keyOrPasswordTo": "{n} fure ama eray sir ah oo mar kale la qoro soo gelinta ka dib",
 	"migrate.keysAndPasswordsTo": "{n} fure iyo eray sir ah oo mar kale la qoro soo gelinta ka dib",
 	"migrate.keysToAddAgain": "Furayaasha mar kale lagu daro",

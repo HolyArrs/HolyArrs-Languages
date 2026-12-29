@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "ปฏิเสธคีย์",
 	"requests.outcome.why.broken": "เสีย",
 	"requests.outcome.why.botCheck": "ถูกบล็อกโดยการตรวจบอทของไซต์",
+	"requests.outcome.why.siteList": "กำลังรอรายการเว็บไซต์",
 	"requests.outcome.why.siteBan": "ไซต์ปฏิเสธที่อยู่ของ HolyArrs",
 	"requests.outcome.why.paused": "ถูกหยุดชั่วคราว",
 	"requests.kidMark.title": "คนนี้มีการจำกัดอายุ",

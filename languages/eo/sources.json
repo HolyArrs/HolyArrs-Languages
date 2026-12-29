@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Kontrolita antaŭ 1 horo",
 	"sources.sites.checkedRecently": "Kontrolita antaŭ malpli ol unu horo",
 	"sources.sites.anyLanguage": "Ajna",
+	"sources.sites.noList": "HolyArrs ankoraŭ ne ricevis la liston de retejoj. Kontrolu, ĉu ĝi povas atingi la interreton, poste refreŝigu.",
+	"sources.sites.noListRefresh": "Refreŝigi la liston",
 	"sources.sites.count": "{n} retejoj",
 	"sources.sites.countOf": "{n} el {all} retejoj"
 }

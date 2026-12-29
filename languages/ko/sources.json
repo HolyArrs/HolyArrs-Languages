@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "1시간 전 확인",
 	"sources.sites.checkedRecently": "1시간 이내에 확인",
 	"sources.sites.anyLanguage": "모두",
+	"sources.sites.noList": "HolyArrs가 아직 사이트 목록을 받지 못했습니다. 인터넷에 연결되는지 확인한 뒤 새로 고침하세요.",
+	"sources.sites.noListRefresh": "목록 새로 고침",
 	"sources.sites.count": "사이트 {n}개",
 	"sources.sites.countOf": "사이트 {all}개 중 {n}개"
 }

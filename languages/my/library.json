@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} ရှိပြီးသား",
 	"library.tidy.whyTwo": "ဖိုင်နှစ်ခုသည် {path} အမည် ရမည်",
 	"library.tidy.whyHasMovie": "{path} ဖိုင်တွဲတွင် ရုပ်ရှင်တစ်ကား ရှိပြီးသား",
+	"library.tidy.whyNoMovie": "trailer၊ နမူနာ သို့မဟုတ် အပိုဖိုင်ဟု ထင်ရပြီး ၎င်း၏ ရုပ်ရှင်သည် ဤနေရာတွင် ဖိုင်လွတ်အဖြစ် မရှိပါ",
 	"library.tidy.unmatched": "ဖိုင်အမည်တွင် ခုနှစ်မပါ၍ ရှိရာတွင် ထားခဲ့သည်: {n}",
 	"library.tidy.move": "ဖိုင်များ ရွှေ့ရန်",
 	"library.tidy.cancel": "မလုပ်တော့",

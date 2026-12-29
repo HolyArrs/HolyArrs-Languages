@@ -278,6 +278,8 @@
 	"home.noneForSources": "saknas för det dina indexerare hittar",
 	"home.addedTwice": "är tillagd två gånger",
 	"home.addedTwiceMany": "är tillagda två gånger",
+	"home.sendToCheck": "har en sändning att kontrollera",
+	"home.sendToCheckMany": "har sändningar att kontrollera",
 	"home.notSetUpYet": "Inte konfigurerat än",
 	"home.setUpToAdd": "Slutför konfigurationen för att lägga till {name}",
 	"home.comingThisWeek": "Kommer den här veckan",

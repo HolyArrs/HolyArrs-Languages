@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Import jarayoni",
 	"migrate.youCanLeaveThis": "Bu sahifani tark etishingiz mumkin. Import davom etadi.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs xavfsiz rejimda ishga tushdi. Import qilish yoki bekor qilish uchun uni oddiy qayta ishga tushiring. <a>Qayta ishga tushirish va oʻchirish</a>",
-	"migrate.sourcesAndDownloadersArrive": "Indekserlar va Yuklagichlar toʻxtatilgan holda keladi. Mahalliy tarmoqqa kirishi mumkin yoqilmaguncha ular uy tarmogʻingizga yeta olmaydi.",
+	"migrate.sourcesAndDownloadersArrive": "Indekserlar va Yuklovchilar siz davom ettirmaguningizcha to‘xtatilgan holda keladi. \"Mahalliy tarmoqqa ulanish\" yoqilmaguncha Indekserlar uy tarmog‘ingizga ulana olmaydi.",
 	"migrate.keyOrPasswordTo": "Keyin qayta kiritiladigan {n} ta kalit yoki parol",
 	"migrate.keysAndPasswordsTo": "Keyin qayta kiritiladigan {n} ta kalit va parol",
 	"migrate.keysToAddAgain": "Qayta qo‘shiladigan kalitlar",

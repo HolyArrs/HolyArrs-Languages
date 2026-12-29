@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "පැය 1කට පෙර පරීක්ෂා කළා",
 	"sources.sites.checkedRecently": "පැයකටත් අඩු කාලයකට පෙර පරීක්ෂා කළා",
 	"sources.sites.anyLanguage": "ඕනෑම",
+	"sources.sites.noList": "HolyArrs ට තවම අඩවි ලැයිස්තුව ලැබී නැත. එයට අන්තර්ජාලයට පිවිසිය හැකිදැයි පරීක්ෂා කර, පසුව නැවුම් කරන්න.",
+	"sources.sites.noListRefresh": "ලැයිස්තුව නැවුම් කරන්න",
 	"sources.sites.count": "අඩවි {n}",
 	"sources.sites.countOf": "අඩවි {all}න් {n}"
 }

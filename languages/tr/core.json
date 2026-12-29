@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Bu kurulumda bazı satırlar kapalı.",
 	"core.plain.noDownloader": "İndeksleyicileriniz, kurduğunuz hiçbir indiricinin alamayacağı indirmeler buluyor, bu yüzden hiçbiri gönderilemiyor.",
 	"core.plain.sameDownloader": "İki indirici aynı indirme uygulamasına ulaşıyor; bu yüzden indirmeler iki kez görünebilir.",
+	"core.plain.unconfirmedSend": "HolyArrs bir indirmenin ulaşıp ulaşmadığını anlayamıyor. İndiriciyi denetle.",
 	"core.plain.peopleCheck": "Medya sunucusunun kullanıcı listesi okunamıyor, bu yüzden orada kaldırılanlar burada kapatılmıyor.",
 	"core.plain.pluginImportCheck": "Bir eklenti biten bir indirmeyi denetleyemedi, bu yüzden indirme denetlenmeden içe aktarıldı.",
 	"core.plain.deleted": "silindi",

@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "ключът беше отказан",
 	"requests.outcome.why.broken": "е повреден",
 	"requests.outcome.why.botCheck": "беше блокиран от проверката за ботове на сайта",
+	"requests.outcome.why.siteList": "изчаква списъка със сайтове",
 	"requests.outcome.why.siteBan": "отказва адреса на HolyArrs",
 	"requests.outcome.why.paused": "беше на пауза",
 	"requests.kidMark.title": "Този човек има възрастово ограничение",

@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Pwogrè enpòtasyon an",
 	"migrate.youCanLeaveThis": "Ou ka soti nan paj sa a. Enpòtasyon an ap kontinye.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs demare nan mòd sekirite. Redemare li nòmalman pou enpòte oswa defè. <a>Redemare ak etenn</a>",
-	"migrate.sourcesAndDownloadersArrive": "Endeksè ak aplikasyon telechajman yo vini sou poz. Yo pa ka kontakte rezo lakay ou jiskaske ou aktive “Gen aksè ak rezo lokal la”.",
+	"migrate.sourcesAndDownloadersArrive": "Endeksè ak aplikasyon telechajman yo rive sou poz jiskaske ou reprann yo. Endeksè yo pa ka rive sou rezo lakay ou jiskaske ou aktive “Gen aksè ak rezo lokal la”.",
 	"migrate.keyOrPasswordTo": "{n} kle oswa modpas pou ekri ankò apre sa",
 	"migrate.keysAndPasswordsTo": "{n} kle ak modpas pou ekri ankò apre sa",
 	"migrate.keysToAddAgain": "Kle pou ajoute ankò",

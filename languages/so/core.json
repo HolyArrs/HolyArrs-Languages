@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Tixaha qaar way ka damsan yihiin rakibiddan.",
 	"core.plain.noDownloader": "Indexer-radaadu waxay helaan waxyaabo uusan soo dejin karin soo-dejiye aad diyaarisay, sidaas darteed midna lama diri karo.",
 	"core.plain.sameDownloader": "Laba soo-dejiye ayaa isku ab ku xiran, sidaas darteed soo dejintu laba jeer bay soo muuqan kartaa.",
+	"core.plain.unconfirmedSend": "HolyArrs ma ogaan karo in soo dejin timid. Hubi Soo-dejiyaha.",
 	"core.plain.peopleCheck": "Liiska isticmaalayaasha ee server-ka warbaahinta lama akhrin karo, sidaas darteed akoonnada dadka halkaas laga saaray halkan laguma damiyo.",
 	"core.plain.pluginImportCheck": "Mid ka mid ah plugin-nada ayaan hubin karin soo dejin dhammaatay, sidaas darteed waa la soo geliyay iyada oo aan la hubin.",
 	"core.plain.deleted": "la tirtiray",

@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} on juba olemas",
 	"library.tidy.whyTwo": "Kaks faili saaksid nime {path}",
 	"library.tidy.whyHasMovie": "Kaustas {path} on juba film",
+	"library.tidy.whyNoMovie": "Näib olevat treiler, näidis või lisa ja selle film pole siin lahtise failina",
 	"library.tidy.unmatched": "Failinimes pole aastat, jäetakse nii nagu on: {n}",
 	"library.tidy.move": "Liiguta failid",
 	"library.tidy.cancel": "Loobu",

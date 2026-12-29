@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "{path} jixwe li wir e",
 	"library.tidy.whyTwo": "Du dosye dê navê {path} bistînin",
 	"library.tidy.whyHasMovie": "Di peldanka {path} de jixwe fîlmek heye",
+	"library.tidy.whyNoMovie": "Dişibe fragman, nimûne an tiştekî zêde, û fîlma wê li vir ne dosyeyeke belav e",
 	"library.tidy.unmatched": "Di navê dosyeyê de sal tune, wek xwe man: {n}",
 	"library.tidy.move": "Dosyeyan veguhêze",
 	"library.tidy.cancel": "Betal bike",

@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path}-ն արդեն կա",
 	"library.tidy.whyTwo": "Երկու ֆայլ կստանային {path} անունը",
 	"library.tidy.whyHasMovie": "{path} թղթապանակում արդեն ֆիլմ կա",
+	"library.tidy.whyNoMovie": "Նման է թրեյլերի, նմուշի կամ հավելյալ նյութի, և դրա ֆիլմը այստեղ առանձին ֆայլ չէ",
 	"library.tidy.unmatched": "Ֆայլի անվանը տարի չկա, թողնված են անփոփոխ՝ {n}",
 	"library.tidy.move": "Տեղափոխել ֆայլերը",
 	"library.tidy.cancel": "Չեղարկել",

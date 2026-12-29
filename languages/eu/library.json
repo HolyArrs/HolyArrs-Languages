@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "Dagoeneko badago: {path}",
 	"library.tidy.whyTwo": "Bi fitxategik izen bera jasoko lukete: {path}",
 	"library.tidy.whyHasMovie": "Karpetak dagoeneko badu film bat: {path}",
+	"library.tidy.whyNoMovie": "Trailer, lagin edo extra bat dirudi, eta dagokion filma ez dago hemen fitxategi solte gisa",
 	"library.tidy.unmatched": "Fitxategi-izenean urterik ez, dauden bezala utzita: {n}",
 	"library.tidy.move": "Mugitu fitxategiak",
 	"library.tidy.cancel": "Utzi",

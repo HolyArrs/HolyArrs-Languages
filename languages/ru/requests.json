@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "отклонил ключ",
 	"requests.outcome.why.broken": "сломан",
 	"requests.outcome.why.botCheck": "был заблокирован проверкой сайта на ботов",
+	"requests.outcome.why.siteList": "ожидание списка сайтов",
 	"requests.outcome.why.siteBan": "отклоняет адрес HolyArrs",
 	"requests.outcome.why.paused": "был приостановлен",
 	"requests.kidMark.title": "У этого человека возрастное ограничение",

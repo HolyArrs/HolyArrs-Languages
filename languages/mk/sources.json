@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Проверено пред 1 час",
 	"sources.sites.checkedRecently": "Проверено пред помалку од еден час",
 	"sources.sites.anyLanguage": "Кој било",
+	"sources.sites.noList": "HolyArrs сè уште го нема списокот со сајтови. Проверете дали има пристап до интернет, па освежете.",
+	"sources.sites.noListRefresh": "Освежи листа",
 	"sources.sites.count": "Сајтови: {n}",
 	"sources.sites.countOf": "{n} од {all} сајтови"
 }

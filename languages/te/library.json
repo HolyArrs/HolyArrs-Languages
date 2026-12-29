@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} ఇప్పటికే ఉంది",
 	"library.tidy.whyTwo": "రెండు ఫైల్‌లకు {path} పేరు వస్తుంది",
 	"library.tidy.whyHasMovie": "{path} ఫోల్డర్‌లో ఇప్పటికే ఒక సినిమా ఉంది",
+	"library.tidy.whyNoMovie": "ఇది ట్రైలర్, శాంపిల్ లేదా ఎక్స్‌ట్రాలా ఉంది, దీని సినిమా ఇక్కడ విడి ఫైల్‌గా లేదు",
 	"library.tidy.unmatched": "ఫైల్ పేరులో సంవత్సరం లేదు, అలాగే వదిలేశాం: {n}",
 	"library.tidy.move": "ఫైల్‌లు తరలించు",
 	"library.tidy.cancel": "రద్దు చేయండి",

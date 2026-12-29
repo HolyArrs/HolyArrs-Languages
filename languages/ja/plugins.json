@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "専用の補助コンテナが必要です。Spotify と YouTube のリンクから音楽をダウンロードし、プレイリストをそろえ続けます。",
 	"plugins.about.jemplex": "Jemplex：Jellyfin、Emby、Plex をひとつの再生中ページに、Tautulli 風に。誰が何を見ているか、履歴と統計も。",
 	"plugins.about.language-checker": "音声言語が足りないためHolyArrsが受け付けないリリースを拒否します。その映画やエピソードではブロックされ、再検索されます。",
+	"plugins.about.media-toolbox": "動画を変換し、音声と字幕を整理します。",
 	"plugins.about.music-checks": "音楽をチェック：各ファイルが最後まで再生でき、曲数と長さがアルバムと一致、録音タグも正しいか確認、AcoustID は任意。不良ダウンロードを取り込み前に止められます。",
 	"plugins.about.navidrome": "いま Navidrome で誰が聴いているか、再生履歴と過去 30 日間の数字も、ひとつのページで。",
 	"plugins.about.postarr": "映画や番組のポスターと背景をもっときれいに。画質と評価のバッジ付きで、HolyArrs、Plex、Emby、Jellyfin でいつも最新の状態に保ちます。",

@@ -278,6 +278,8 @@
 	"home.noneForSources": "നിങ്ങളുടെ ഇൻഡെക്സറുകൾ കണ്ടെത്തുന്നവയിൽ കാണാനില്ല",
 	"home.addedTwice": "രണ്ടുതവണ ചേർത്തിരിക്കുന്നു",
 	"home.addedTwiceMany": "രണ്ടുതവണ ചേർത്തിരിക്കുന്നു",
+	"home.sendToCheck": "പരിശോധിക്കാൻ ഒരു അയയ്ക്കൽ ഉണ്ട്",
+	"home.sendToCheckMany": "പരിശോധിക്കാൻ അയയ്ക്കലുകൾ ഉണ്ട്",
 	"home.notSetUpYet": "ഇതുവരെ സജ്ജമാക്കിയിട്ടില്ല",
 	"home.setUpToAdd": "{name} ചേർക്കാൻ സജ്ജീകരണം പൂർത്തിയാക്കുക",
 	"home.comingThisWeek": "ഈ ആഴ്ച വരുന്നു",

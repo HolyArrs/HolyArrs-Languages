@@ -278,6 +278,8 @@
 	"home.noneForSources": "mankas por tio, kion viaj indeksiloj trovas",
 	"home.addedTwice": "estas aldonita duoble",
 	"home.addedTwiceMany": "estas aldonitaj duoble",
+	"home.sendToCheck": "havas sendon kontrolendan",
+	"home.sendToCheckMany": "havas sendojn kontrolendajn",
 	"home.notSetUpYet": "Ankoraŭ ne agordita",
 	"home.setUpToAdd": "Finu la agordadon por aldoni: {name}",
 	"home.comingThisWeek": "Venontaj ĉi-semajne",

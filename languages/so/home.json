@@ -278,6 +278,8 @@
 	"home.noneForSources": "looma hayo waxa indexer-radaadu helaan",
 	"home.addedTwice": "laba jeer ayaa lagu daray",
 	"home.addedTwiceMany": "laba jeer ayaa lagu daray",
+	"home.sendToCheck": "wuxuu leeyahay dirid la hubinayo",
+	"home.sendToCheckMany": "waxay leeyihiin dirisyo la hubinayo",
 	"home.notSetUpYet": "Weli lama diyaarin",
 	"home.setUpToAdd": "Dhammaystir diyaarinta si aad ugu darto {name}",
 	"home.comingThisWeek": "Toddobaadkan",

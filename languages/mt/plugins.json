@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Jeħtieġ kontejner ta' għajnuna tiegħu stess. Iniżżel il-mużika mil-links tiegħek ta' Spotify u YouTube u jżomm il-playlists allinjati.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby u Plex f'paġna waħda ta' x'qed jintwera, bħal Tautulli. Min qed jara xiex, bil-kronoloġija u l-istatistika.",
 	"plugins.about.language-checker": "Jiskarta r-rilaxxi li HolyArrs jirrifjuta għax tonqos lingwa tal-awdjo, biex jiġu mblukkati għal dak il-film jew episodju u jerġa' jfittex.",
+	"plugins.about.media-toolbox": "Jikkonverti l-vidjo, jorganizza l-awdjo u s-sottotitoli.",
 	"plugins.about.music-checks": "Jiċċekkja l-mużika tiegħek: kull fajl jindaqq sal-aħħar, l-għadd u t-tul tat-trekks jaqblu mal-album, it-tags tar-reġistrazzjoni huma korretti, u jekk trid iqabbel b'AcoustID. Jista' jwaqqaf downloads ħżiena qabel l-importazzjoni.",
 	"plugins.about.navidrome": "Min qed jisma' fuq Navidrome bħalissa, flimkien mal-kronoloġija tas-smigħ u l-aħħar 30 jum f'numri, f'paġna waħda.",
 	"plugins.about.postarr": "Posters u sfondi aħjar għall-films u s-serje tiegħek, b'badges tal-kwalità u l-punteġġ, dejjem aġġornati f'HolyArrs, Plex, Emby u Jellyfin.",

@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Patikrinta prieš 1 valandą",
 	"sources.sites.checkedRecently": "Patikrinta mažiau nei prieš valandą",
 	"sources.sites.anyLanguage": "Bet kuri",
+	"sources.sites.noList": "HolyArrs dar negavo svetainių sąrašo. Patikrinkite, ar jis pasiekia internetą, tada atnaujinkite.",
+	"sources.sites.noListRefresh": "Atnaujinti sąrašą",
 	"sources.sites.count": "Svetainių: {n}",
 	"sources.sites.countOf": "Svetainių: {n} iš {all}"
 }

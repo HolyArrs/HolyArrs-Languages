@@ -278,6 +278,8 @@
 	"home.noneForSources": "nedostaje za ono što tvoji indekseri nađu",
 	"home.addedTwice": "je dodan dvaput",
 	"home.addedTwiceMany": "su dodani dvaput",
+	"home.sendToCheck": "ima slanje za provjeru",
+	"home.sendToCheckMany": "ima slanja za provjeru",
 	"home.notSetUpYet": "Još nije postavljeno",
 	"home.setUpToAdd": "Dovrši postavljanje da dodaš {name}",
 	"home.comingThisWeek": "Stiže ove sedmice",

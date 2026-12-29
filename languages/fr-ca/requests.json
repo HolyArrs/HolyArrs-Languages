@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "a refusé la clé",
 	"requests.outcome.why.broken": "est brisé",
 	"requests.outcome.why.botCheck": "était bloqué par l'anti-robot du site",
+	"requests.outcome.why.siteList": "en attente de la liste des sites",
 	"requests.outcome.why.siteBan": "refuse l'adresse de HolyArrs",
 	"requests.outcome.why.paused": "était en pause",
 	"requests.kidMark.title": "Cette personne a une limite d'âge",

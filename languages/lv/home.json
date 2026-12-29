@@ -278,6 +278,8 @@
 	"home.noneForSources": "trūkst tam, ko atrod jūsu indeksētāji",
 	"home.addedTwice": "ir pievienots divreiz",
 	"home.addedTwiceMany": "ir pievienoti divreiz",
+	"home.sendToCheck": "ir pārbaudāma sūtīšana",
+	"home.sendToCheckMany": "ir pārbaudāmas sūtīšanas",
 	"home.notSetUpYet": "Vēl nav iestatīts",
 	"home.setUpToAdd": "Pabeidziet iestatīšanu, lai pievienotu {name}",
 	"home.comingThisWeek": "Šonedēļ",

@@ -278,6 +278,8 @@
 	"home.noneForSources": "ontbreek vir wat jou Indekseerders vind",
 	"home.addedTwice": "is twee keer bygevoeg",
 	"home.addedTwiceMany": "is twee keer bygevoeg",
+	"home.sendToCheck": "het 'n versending om te kontroleer",
+	"home.sendToCheckMany": "het versendings om te kontroleer",
 	"home.notSetUpYet": "Nog nie opgestel nie",
 	"home.setUpToAdd": "Voltooi opstelling om {name} by te voeg",
 	"home.comingThisWeek": "Kom hierdie week",

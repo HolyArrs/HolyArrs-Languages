@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "weigerde de sleutel",
 	"requests.outcome.why.broken": "is kapot",
 	"requests.outcome.why.botCheck": "werd geblokkeerd door de botcontrole van de site",
+	"requests.outcome.why.siteList": "wacht op de lijst met sites",
 	"requests.outcome.why.siteBan": "weigert het adres van HolyArrs",
 	"requests.outcome.why.paused": "was gepauzeerd",
 	"requests.kidMark.title": "Deze persoon heeft een leeftijdsgrens",

@@ -278,6 +278,8 @@
 	"home.noneForSources": "индексерүүдийн олсонд зориулсан нь алга",
 	"home.addedTwice": "хоёр удаа нэмэгдсэн",
 	"home.addedTwiceMany": "хоёр удаа нэмэгдсэн",
+	"home.sendToCheck": "шалгах нэг илгээлттэй",
+	"home.sendToCheckMany": "шалгах илгээлтүүдтэй",
 	"home.notSetUpYet": "Хараахан тохируулаагүй",
 	"home.setUpToAdd": "{name} нэмэхийн тулд тохиргоог дуусгана уу",
 	"home.comingThisWeek": "Энэ долоо хоногт гарна",

@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "Mayroon nang {path}",
 	"library.tidy.whyTwo": "Dalawang file ang makakakuha ng pangalang {path}",
 	"library.tidy.whyHasMovie": "May pelikula na sa folder na {path}",
+	"library.tidy.whyNoMovie": "Mukhang trailer, sample o extra, at wala rito ang pelikula nito bilang maluwag na file",
 	"library.tidy.unmatched": "Walang taon sa pangalan ng file, iniwan kung ano sila: {n}",
 	"library.tidy.move": "Ilipat ang mga file",
 	"library.tidy.cancel": "Kanselahin",

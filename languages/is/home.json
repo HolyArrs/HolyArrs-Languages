@@ -278,6 +278,8 @@
 	"home.noneForSources": "vantar fyrir það sem indexerarnir þínir finna",
 	"home.addedTwice": "er bætt við tvisvar",
 	"home.addedTwiceMany": "eru bætt við tvisvar",
+	"home.sendToCheck": "er með sendingu sem þarf að athuga",
+	"home.sendToCheckMany": "er með sendingar sem þarf að athuga",
 	"home.notSetUpYet": "Ekki sett upp enn",
 	"home.setUpToAdd": "Ljúktu uppsetningu til að bæta við {name}",
 	"home.comingThisWeek": "Kemur í þessari viku",

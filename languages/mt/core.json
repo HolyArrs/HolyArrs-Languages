@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Xi ringieli huma mitfija f'din l-installazzjoni.",
 	"core.plain.noDownloader": "L-indexers tiegħek isibu downloads li l-ebda downloader li ssettjajt ma jista' jieħu, għalhekk ma jista' jintbagħat xejn.",
 	"core.plain.sameDownloader": "Żewġ downloaders jilħqu l-istess app tad-download, għalhekk id-downloads jistgħu jidhru darbtejn.",
+	"core.plain.unconfirmedSend": "HolyArrs ma jistax jgħid jekk download wasalx. Iċċekkja d-Downloader.",
 	"core.plain.peopleCheck": "Il-lista tal-utenti tas-server tal-midja ma tistax tinqara, għalhekk in-nies li tneħħew minn hemm ma jintfewx hawn.",
 	"core.plain.pluginImportCheck": "Plugin ma setax jiċċekkja download lest, għalhekk id-download ġie importat mingħajr ma ġie ċċekkjat.",
 	"core.plain.deleted": "imħassar",

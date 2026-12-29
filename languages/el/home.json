@@ -278,6 +278,8 @@
 	"home.noneForSources": "λείπουν για ό,τι βρίσκουν οι indexers σας",
 	"home.addedTwice": "προστέθηκε δύο φορές",
 	"home.addedTwiceMany": "προστέθηκαν δύο φορές",
+	"home.sendToCheck": "έχει μια αποστολή για έλεγχο",
+	"home.sendToCheckMany": "έχουν αποστολές για έλεγχο",
 	"home.notSetUpYet": "Δεν έχει ρυθμιστεί ακόμα",
 	"home.setUpToAdd": "Ολοκληρώστε τη ρύθμιση για να προσθέσετε {name}",
 	"home.comingThisWeek": "Έρχεται αυτή την εβδομάδα",

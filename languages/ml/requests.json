@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "കീ നിരസിച്ചു",
 	"requests.outcome.why.broken": "തകരാറിലാണ്",
 	"requests.outcome.why.botCheck": "സൈറ്റിന്റെ ബോട്ട് പരിശോധന തടഞ്ഞു",
+	"requests.outcome.why.siteList": "സൈറ്റ് ലിസ്റ്റിനായി കാത്തിരിക്കുന്നു",
 	"requests.outcome.why.siteBan": "HolyArrs-ന്റെ വിലാസം നിരസിക്കുന്നു",
 	"requests.outcome.why.paused": "താൽക്കാലികമായി നിർത്തി",
 	"requests.kidMark.title": "ഈ വ്യക്തിക്ക് പ്രായപരിധിയുണ്ട്",

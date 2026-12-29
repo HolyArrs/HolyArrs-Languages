@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "isitshixo sayo saliwe",
 	"requests.outcome.why.broken": "yonakele",
 	"requests.outcome.why.botCheck": "ithintelwe luhlolo lwesayithi lwee-bot",
+	"requests.outcome.why.siteList": "kulindwe uluhlu lweesayithi",
 	"requests.outcome.why.siteBan": "ayiyamkeli idilesi ye-HolyArrs",
 	"requests.outcome.why.paused": "ibinqumamile",
 	"requests.kidMark.title": "Lo mntu unomda weminyaka",

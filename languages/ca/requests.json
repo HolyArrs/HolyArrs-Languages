@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "tenia la clau refusada",
 	"requests.outcome.why.broken": "està avariat",
 	"requests.outcome.why.botCheck": "el lloc el va bloquejar per la comprovació de bots",
+	"requests.outcome.why.siteList": "esperant la llista de llocs",
 	"requests.outcome.why.siteBan": "el lloc refusa l'adreça de HolyArrs",
 	"requests.outcome.why.paused": "s'havia posat en pausa",
 	"requests.kidMark.title": "Aquesta persona té un límit d'edat",

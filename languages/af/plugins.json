@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Benodig sy eie helperhouer. Laai die musiek van jou Spotify- en YouTube-skakels af en hou snitlyste gelyk.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby en Plex op een speel-nou-bladsy, in Tautulli-styl. Wie kyk wat, plus geskiedenis en statistieke.",
 	"plugins.about.language-checker": "Keur vrystellings af wat HolyArrs weier weens 'n ontbrekende klanktaal, sodat hulle vir dié fliek of episode geblokkeer word en daar weer gesoek word.",
+	"plugins.about.media-toolbox": "Skakel video om en maak klank en onderskrifte netjies.",
 	"plugins.about.music-checks": "Toets jou musiek: elke lêer speel tot die einde, snitgetal en lengtes pas by die album, opname-etikette klop, opsionele AcoustID-pasmaat. Kan slegte aflaaie voor invoer stop.",
 	"plugins.about.navidrome": "Wie nou op Navidrome luister, plus die luistergeskiedenis en die laaste 30 dae in syfers, alles op een bladsy.",
 	"plugins.about.postarr": "Beter plakkate en agtergronde vir jou flieks en reekse, met kentekens vir gehalte en gradering, altyd bygewerk in HolyArrs, Plex, Emby en Jellyfin.",

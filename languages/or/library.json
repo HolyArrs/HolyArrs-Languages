@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "{path} ସେଠାରେ ଆଗରୁ ଅଛି",
 	"library.tidy.whyTwo": "ଦୁଇଟି ଫାଇଲର ନାମ {path} ହୋଇଯିବ",
 	"library.tidy.whyHasMovie": "{path} ଫୋଲ୍ଡରରେ ଆଗରୁ ଏକ ଫିଲ୍ମ ଅଛି",
+	"library.tidy.whyNoMovie": "ଟ୍ରେଲର, ନମୁନା କିମ୍ବା ଅତିରିକ୍ତ ଭିଡିଓ ପରି ଲାଗୁଛି, ଏବଂ ଏହାର ଫିଲ୍ମ ଏଠାରେ ଅଲଗା ଫାଇଲ ଭାବେ ନାହିଁ",
 	"library.tidy.unmatched": "ଫାଇଲ ନାମରେ ବର୍ଷ ନାହିଁ, ଯେମିତି ଅଛି ସେମିତି ରଖାଗଲା: {n}",
 	"library.tidy.move": "ଫାଇଲ ଘୁଞ୍ଚାନ୍ତୁ",
 	"library.tidy.cancel": "ବାତିଲ କରନ୍ତୁ",

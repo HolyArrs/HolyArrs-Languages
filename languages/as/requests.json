@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "কী প্ৰত্যাখ্যান কৰিছিল",
 	"requests.outcome.why.broken": "নষ্ট হৈ আছে",
 	"requests.outcome.why.botCheck": "ছাইটৰ ব’ট পৰীক্ষাই বাধা দিছিল",
+	"requests.outcome.why.siteList": "ছাইটৰ তালিকাৰ বাবে অপেক্ষা",
 	"requests.outcome.why.siteBan": "HolyArrs এপৰ ঠিকনা নাকচ কৰে",
 	"requests.outcome.why.paused": "পজ হৈ আছিল",
 	"requests.kidMark.title": "এই লোকজনৰ বয়সৰ সীমা আছে",

@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Napredek uvoza",
 	"migrate.youCanLeaveThis": "To stran lahko zapustiš. Uvoz teče naprej.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs se je zagnal v varnem načinu. Znova ga zaženite normalno za uvoz ali razveljavitev. <a>Ponovni zagon in izklop</a>",
-	"migrate.sourcesAndDownloadersArrive": "Indekserji in prenašalniki prispejo začasno ustavljeni. Vašega domačega omrežja ne dosežejo, dokler ne vklopite Lahko dostopa do lokalnega omrežja.",
+	"migrate.sourcesAndDownloadersArrive": "Indekserji in prenašalniki prispejo zaustavljeni, dokler jih ne nadaljuješ. Indekserji ne morejo doseči tvojega domačega omrežja, dokler ne vklopiš “Dostop do lokalnega omrežja”.",
 	"migrate.keyOrPasswordTo": "Ključi ali gesla za ponovni vnos pozneje: {n}",
 	"migrate.keysAndPasswordsTo": "Ključi in gesla za ponovni vnos pozneje: {n}",
 	"migrate.keysToAddAgain": "Ključi za ponovno dodajanje",

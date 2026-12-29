@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "{path} আগৰে পৰা তাত আছে",
 	"library.tidy.whyTwo": "দুটা ফাইলে একেটা নাম পাব: {path}",
 	"library.tidy.whyHasMovie": "{path} ফোল্ডাৰত আগৰে পৰা এখন চিনেমা আছে",
+	"library.tidy.whyNoMovie": "ট্ৰেইলাৰ, নমুনা বা অতিৰিক্ত ভিডিঅ’ যেন লাগে, আৰু ইয়াৰ চিনেমাখন ইয়াত খুচুৰা ফাইল হিচাপে নাই",
 	"library.tidy.unmatched": "ফাইলৰ নামত বছৰ নাই, আগৰ দৰেই ৰখা হ’ল: {n}",
 	"library.tidy.move": "ফাইলবোৰ স্থানান্তৰ কৰক",
 	"library.tidy.cancel": "বাতিল কৰক",

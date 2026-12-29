@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "e refuzoi çelësin",
 	"requests.outcome.why.broken": "është i prishur",
 	"requests.outcome.why.botCheck": "u bllokua nga kontrolli kundër robotëve i faqes",
+	"requests.outcome.why.siteList": "po pritet lista e faqeve",
 	"requests.outcome.why.siteBan": "refuzon adresën e HolyArrs",
 	"requests.outcome.why.paused": "ishte në pauzë",
 	"requests.kidMark.title": "Ky person ka kufi moshe",

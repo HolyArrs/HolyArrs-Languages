@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "このインストールでは一部の行がオフです。",
 	"core.plain.noDownloader": "インデクサーが見つけたダウンロードを受け取れるダウンローダーが設定されていないため、送信できません。",
 	"core.plain.sameDownloader": "2つのダウンローダーが同じダウンロードアプリにつながっているため、ダウンロードが二重に表示されることがあります。",
+	"core.plain.unconfirmedSend": "HolyArrs では、ダウンロードが届いたかどうか判断できません。ダウンローダーを確認してください。",
 	"core.plain.peopleCheck": "メディアサーバーのユーザー一覧を読み取れないため、そこで削除された人をここでオフにできません。",
 	"core.plain.pluginImportCheck": "プラグインが完了したダウンロードを確認できなかったため、確認せずに取り込みました。",
 	"core.plain.deleted": "削除済み",

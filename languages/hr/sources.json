@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Provjereno prije 1 sat",
 	"sources.sites.checkedRecently": "Provjereno prije manje od sat vremena",
 	"sources.sites.anyLanguage": "Bilo koji",
+	"sources.sites.noList": "HolyArrs još nema popis stranica. Provjeri može li doći do interneta, a zatim osvježi.",
+	"sources.sites.noListRefresh": "Osvježi popis",
 	"sources.sites.count": "Stranica: {n}",
 	"sources.sites.countOf": "Stranica: {n} od {all}"
 }

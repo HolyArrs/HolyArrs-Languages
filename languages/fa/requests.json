@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "کلیدش رد شد",
 	"requests.outcome.why.broken": "خراب است",
 	"requests.outcome.why.botCheck": "با بررسی ربات سایت مسدود شد",
+	"requests.outcome.why.siteList": "در انتظار فهرست سایت‌ها",
 	"requests.outcome.why.siteBan": "آدرس HolyArrs را رد می‌کند",
 	"requests.outcome.why.paused": "متوقف شد",
 	"requests.kidMark.title": "این فرد محدودیت سنی دارد",

@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "התקדמות הייבוא",
 	"migrate.youCanLeaveThis": "אפשר לעזוב את העמוד. הייבוא ממשיך.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs הופעל במצב בטוח. הפעל אותו מחדש כרגיל כדי לייבא או לבטל. <a>הפעלה מחדש וכיבוי</a>",
-	"migrate.sourcesAndDownloadersArrive": "אינדקסרים ומורידים מגיעים מושהים. הם לא יכולים להגיע לרשת הביתית שלך עד שתפעיל את „מותר להגיע לרשת המקומית”.",
+	"migrate.sourcesAndDownloadersArrive": "אינדקסרים ומורידים מגיעים מושהים עד שתחדש אותם. אינדקסרים לא יכולים להגיע לרשת הביתית שלך עד שתפעיל את „גישה לרשת המקומית”.",
 	"migrate.keyOrPasswordTo": "{n} מפתח או סיסמה להקלדה מחדש אחר כך",
 	"migrate.keysAndPasswordsTo": "{n} מפתחות וסיסמאות להקלדה מחדש אחר כך",
 	"migrate.keysToAddAgain": "מפתחות להוספה מחדש",

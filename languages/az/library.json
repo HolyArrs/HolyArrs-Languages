@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} artıq var",
 	"library.tidy.whyTwo": "İki fayl {path} adını alardı",
 	"library.tidy.whyHasMovie": "{path} qovluğunda artıq film var",
+	"library.tidy.whyNoMovie": "Treyler, nümunə və ya əlavə materiala oxşayır, filmi isə burada ayrı fayl deyil",
 	"library.tidy.unmatched": "Fayl adında il yoxdur, olduğu kimi qaldı: {n}",
 	"library.tidy.move": "Faylları köçür",
 	"library.tidy.cancel": "Ləğv et",

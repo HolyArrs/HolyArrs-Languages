@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Tha cuid de na ràghan dheth san stàladh seo.",
 	"core.plain.noDownloader": "Lorgaidh na h-inneacsairean agad luchdaidhean a-nuas nach gabh gin de na h-aplacaidean luchdaidh a shuidhich thu, mar sin cha ghabh gin a chur.",
 	"core.plain.sameDownloader": "Tha dà aplacaid luchdaidh ceangailte ris an aon aplacaid, mar sin dh’fhaodte gum faic thu luchdaidhean a-nuas dà thuras.",
+	"core.plain.unconfirmedSend": "Chan urrainn do HolyArrs innse an do ràinig luchdadh a-nuas. Thoir sùil air an aplacaid luchdaidh.",
 	"core.plain.peopleCheck": "Cha ghabh liosta nan cleachdaichean air an fhrithealaiche mheadhanan a leughadh, mar sin cha tèid daoine a chaidh a thoirt air falbh an sin a chur dheth an seo.",
 	"core.plain.pluginImportCheck": "Cha b’ urrainn do phlugan sùil a thoirt air luchdadh a-nuas deiseil, mar sin chaidh ion-phortadh gun sgrùdadh.",
 	"core.plain.deleted": "air a sguabadh às",

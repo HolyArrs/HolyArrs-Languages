@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} ಈಗಾಗಲೇ ಇದೆ",
 	"library.tidy.whyTwo": "ಎರಡು ಫೈಲ್‌ಗಳಿಗೆ {path} ಎಂಬ ಹೆಸರು ಬರುತ್ತದೆ",
 	"library.tidy.whyHasMovie": "{path} ಫೋಲ್ಡರ್‌ನಲ್ಲಿ ಈಗಾಗಲೇ ಒಂದು ಚಲನಚಿತ್ರ ಇದೆ",
+	"library.tidy.whyNoMovie": "ಟ್ರೇಲರ್, ಮಾದರಿ ಅಥವಾ ಹೆಚ್ಚುವರಿಯಂತೆ ಕಾಣುತ್ತದೆ, ಮತ್ತು ಅದರ ಚಲನಚಿತ್ರ ಇಲ್ಲಿ ಬಿಡಿ ಫೈಲ್ ಆಗಿಲ್ಲ",
 	"library.tidy.unmatched": "ಫೈಲ್ ಹೆಸರಿನಲ್ಲಿ ವರ್ಷ ಇಲ್ಲ, ಹಾಗೆಯೇ ಬಿಡಲಾಗಿದೆ: {n}",
 	"library.tidy.move": "ಫೈಲ್‌ಗಳನ್ನು ಸ್ಥಳಾಂತರಿಸಿ",
 	"library.tidy.cancel": "ರದ್ದುಮಾಡಿ",

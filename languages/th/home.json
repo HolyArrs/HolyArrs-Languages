@@ -278,6 +278,8 @@
 	"home.noneForSources": "ขาดหายจากสิ่งที่อินเด็กเซอร์ของคุณพบ",
 	"home.addedTwice": "ถูกเพิ่มซ้ำ",
 	"home.addedTwiceMany": "ถูกเพิ่มซ้ำ",
+	"home.sendToCheck": "มีการส่งที่ต้องตรวจ",
+	"home.sendToCheckMany": "มีการส่งที่ต้องตรวจ",
 	"home.notSetUpYet": "ยังไม่ได้ตั้งค่า",
 	"home.setUpToAdd": "ตั้งค่าให้เสร็จเพื่อเพิ่ม {name}",
 	"home.comingThisWeek": "มาสัปดาห์นี้",

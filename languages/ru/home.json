@@ -278,6 +278,8 @@
 	"home.noneForSources": "отсутствует для того, что находят ваши индексаторы",
 	"home.addedTwice": "добавлен дважды",
 	"home.addedTwiceMany": "добавлены дважды",
+	"home.sendToCheck": "есть отправка, которую нужно проверить",
+	"home.sendToCheckMany": "есть отправки, которые нужно проверить",
 	"home.notSetUpYet": "Ещё не настроено",
 	"home.setUpToAdd": "Завершите настройку, чтобы добавить {name}",
 	"home.comingThisWeek": "На этой неделе",

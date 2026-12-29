@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Cynnydd mewnforio",
 	"migrate.youCanLeaveThis": "Gallwch adael y dudalen hon. Mae'r mewnforio'n parhau.",
 	"migrate.holyarrsStartedInSafe2": "Dechreuodd HolyArrs yn y modd diogel. Ailgychwynnwch ef fel arfer i fewnforio neu ddadwneud. <a>Ailgychwyn a Diffodd</a>",
-	"migrate.sourcesAndDownloadersArrive": "Mae Mynegeiwyr a Lawrlwythwyr yn cyrraedd wedi'u seibio. Ni allan nhw gyrraedd eich rhwydwaith cartref nes i chi droi Caiff gyrraedd y rhwydwaith lleol ymlaen.",
+	"migrate.sourcesAndDownloadersArrive": "Mae Mynegeiwyr a Lawrlwythwyr yn cyrraedd wedi'u seibio nes i chi eu hailddechrau. Ni all Mynegeiwyr gyrraedd eich rhwydwaith cartref nes i chi droi \"Cyrraedd y rhwydwaith lleol\" ymlaen.",
 	"migrate.keyOrPasswordTo": "{n} allwedd neu gyfrinair i'w deipio eto wedyn",
 	"migrate.keysAndPasswordsTo": "{n} allwedd a chyfrinair i'w teipio eto wedyn",
 	"migrate.keysToAddAgain": "Allweddi i'w hychwanegu eto",

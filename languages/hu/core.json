@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Néhány sor ki van kapcsolva ezen a telepítésen.",
 	"core.plain.noDownloader": "Az Indexelőid olyan letöltéseket találnak, amelyeket egyik letöltőd sem tud fogadni, így egyik sem küldhető el.",
 	"core.plain.sameDownloader": "Két letöltő ugyanahhoz a letöltő alkalmazáshoz kapcsolódik, így a letöltések kétszer is megjelenhetnek.",
+	"core.plain.unconfirmedSend": "A HolyArrs nem tudja megállapítani, hogy egy letöltés megérkezett-e. Ellenőrizd a Letöltőt.",
 	"core.plain.peopleCheck": "A médiaszerver felhasználólistája nem olvasható, ezért az ott eltávolítottak itt nincsenek kikapcsolva.",
 	"core.plain.pluginImportCheck": "Egy bővítmény nem tudott ellenőrizni egy kész letöltést, ezért ellenőrzés nélkül lett importálva.",
 	"core.plain.deleted": "törölve",

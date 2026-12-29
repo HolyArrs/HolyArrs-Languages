@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "a avut cheia refuzată",
 	"requests.outcome.why.broken": "e defect",
 	"requests.outcome.why.botCheck": "a fost blocat de verificarea anti-bot a site-ului",
+	"requests.outcome.why.siteList": "se așteaptă lista de site-uri",
 	"requests.outcome.why.siteBan": "refuză adresa HolyArrs",
 	"requests.outcome.why.paused": "a fost pus pe pauză",
 	"requests.kidMark.title": "Această persoană are o limită de vârstă",

@@ -278,6 +278,8 @@
 	"home.noneForSources": "asikho esinokuthatha okufunyanwa zii-indexer zakho",
 	"home.addedTwice": "songezwe kabini",
 	"home.addedTwiceMany": "zongezwe kabini",
+	"home.sendToCheck": "inokuthumela okufuna ukuhlolwa",
+	"home.sendToCheckMany": "zinokuthumela okufuna ukuhlolwa",
 	"home.notSetUpYet": "Ayikasetwa",
 	"home.setUpToAdd": "Gqiba useto ukuze wongeze {name}",
 	"home.comingThisWeek": "Ezizayo kule veki",

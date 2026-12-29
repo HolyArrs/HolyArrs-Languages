@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} është tashmë aty",
 	"library.tidy.whyTwo": "Dy skedarë do merrnin emrin {path}",
 	"library.tidy.whyHasMovie": "Dosja {path} ka tashmë një film brenda",
+	"library.tidy.whyNoMovie": "Duket si trailer, mostër ose shtesë, dhe filmi i tij nuk është këtu si skedar i lirë",
 	"library.tidy.unmatched": "Pa vit në emrin e skedarit, lënë siç janë: {n}",
 	"library.tidy.move": "Zhvendos skedarët",
 	"library.tidy.cancel": "Anulo",

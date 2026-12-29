@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "1 گھنٹہ پہلے جانچا گیا",
 	"sources.sites.checkedRecently": "ایک گھنٹے سے کم وقت پہلے جانچا گیا",
 	"sources.sites.anyLanguage": "کوئی بھی",
+	"sources.sites.noList": "HolyArrs کو ابھی سائٹس کی فہرست نہیں ملی۔ چیک کریں کہ یہ انٹرنیٹ تک پہنچ سکتا ہے، پھر ریفریش کریں۔",
+	"sources.sites.noListRefresh": "فہرست تازہ کریں",
 	"sources.sites.count": "{n} سائٹس",
 	"sources.sites.countOf": "{all} میں سے {n} سائٹس"
 }

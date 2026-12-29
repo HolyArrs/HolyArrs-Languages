@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Bu quraşdırmada bəzi sətirlər söndürülüb.",
 	"core.plain.noDownloader": "İndeksatorlarınız qurduğunuz heç bir Yükləyicinin qəbul edə bilmədiyi yükləmələr tapır, ona görə heç biri göndərilə bilmir.",
 	"core.plain.sameDownloader": "İki Yükləyici eyni yükləmə tətbiqinə qoşulur, ona görə yükləmələr iki dəfə görünə bilər.",
+	"core.plain.unconfirmedSend": "HolyArrs yükləmənin çatıb-çatmadığını bilə bilmir. Yükləyicini yoxlayın.",
 	"core.plain.peopleCheck": "Media serverinin istifadəçi siyahısı oxuna bilmir, ona görə orada silinən insanlar burada söndürülmür.",
 	"core.plain.pluginImportCheck": "Plagin bitmiş yükləməni yoxlaya bilmədi, ona görə o yoxlanmadan idxal edildi.",
 	"core.plain.deleted": "silinib",

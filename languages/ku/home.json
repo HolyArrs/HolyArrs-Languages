@@ -278,6 +278,8 @@
 	"home.noneForSources": "ji bo yên ku îndekserên te dibînin tune",
 	"home.addedTwice": "du caran hatiye lêzêdekirin",
 	"home.addedTwiceMany": "du caran hatine lêzêdekirin",
+	"home.sendToCheck": "şandinek heye ku divê were kontrolkirin",
+	"home.sendToCheckMany": "şandin hene ku divê werin kontrolkirin",
 	"home.notSetUpYet": "Hê nehatiye sazkirin",
 	"home.setUpToAdd": "Ji bo lêzêdekirina {name} sazkirinê biqedîne",
 	"home.comingThisWeek": "Vê hefteyê tên",

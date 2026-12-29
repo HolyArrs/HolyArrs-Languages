@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Một số hàng đang tắt trên bản cài đặt này.",
 	"core.plain.noDownloader": "Các Trình chỉ mục của bạn tìm thấy bản tải mà không Trình tải nào bạn đã thiết lập nhận được, nên không thể gửi.",
 	"core.plain.sameDownloader": "Hai trình tải kết nối tới cùng một ứng dụng tải xuống, nên các lượt tải có thể hiện hai lần.",
+	"core.plain.unconfirmedSend": "HolyArrs không biết một lượt tải đã đến hay chưa. Hãy kiểm tra Trình tải.",
 	"core.plain.peopleCheck": "Không đọc được danh sách người dùng của máy chủ đa phương tiện, nên người bị xóa ở đó không bị tắt ở đây.",
 	"core.plain.pluginImportCheck": "Một plugin không kiểm tra được bản tải đã xong, nên bản tải được nhập mà không kiểm tra.",
 	"core.plain.deleted": "đã xóa",

@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Idinga isiqukathi sayo esisizayo. Ilanda umculo kumalinki akho e-Spotify nawe-YouTube futhi igcine izinhlu zokudlalayo zihambisana.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby ne-Plex ekhasini elilodwa elidlalwa manje, ngesitayela se-Tautulli. Ubani obukeleni, kanye nomlando nezibalo.",
 	"plugins.about.language-checker": "Yenqaba ukukhishwa i-HolyArrs ekwalayo ngenxa yolimi lomsindo olungekho, ikuvimbele kuleyo filimu noma isiqephu bese isesha futhi.",
+	"plugins.about.media-toolbox": "Iguqula ividiyo, ihlele umsindo nemibhalo engezansi.",
 	"plugins.about.music-checks": "Ihlola umculo: yonke ifayela idlala kuze kuphele, inani nobude bamathrekhi kufana ne-albhamu, amathegi okurekhoda alungile, ne-AcoustID uma uthanda. Imisa ukulanda okubi kungakangeniswa.",
 	"plugins.about.navidrome": "Ubani olalele ku-Navidrome manje, kanye nomlando wokulalela nezinsuku ezingu-30 ezedlule ngezibalo, ekhasini elilodwa.",
 	"plugins.about.postarr": "Amaphosta nezizinda ezingcono zamafilimu nezinhlelo zakho, ezinamabheji ekhwalithi nesilinganiso, zihlala zibuyekeziwe ku-HolyArrs, Plex, Emby ne-Jellyfin.",

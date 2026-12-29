@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} از قبل وجود دارد",
 	"library.tidy.whyTwo": "دو فایل نام {path} را می‌گیرند",
 	"library.tidy.whyHasMovie": "پوشه {path} از قبل یک فیلم دارد",
+	"library.tidy.whyNoMovie": "شبیه تریلر، نمونه یا محتوای اضافه است و فیلمش اینجا به صورت فایل پراکنده نیست",
 	"library.tidy.unmatched": "سال در نام فایل نیست، همان‌طور ماندند: {n}",
 	"library.tidy.move": "جابه‌جایی فایل‌ها",
 	"library.tidy.cancel": "لغو",

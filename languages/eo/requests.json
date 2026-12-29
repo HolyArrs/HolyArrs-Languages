@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "rifuzis la ŝlosilon",
 	"requests.outcome.why.broken": "estas difektita",
 	"requests.outcome.why.botCheck": "estis blokita de la robotokontrolo de la retejo",
+	"requests.outcome.why.siteList": "atendas la liston de retejoj",
 	"requests.outcome.why.siteBan": "rifuzas la adreson de HolyArrs",
 	"requests.outcome.why.paused": "estis paŭzigita",
 	"requests.kidMark.title": "Ĉi tiu persono havas aĝlimon",

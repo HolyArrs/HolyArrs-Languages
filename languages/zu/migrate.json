@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Inqubekela phambili yokungenisa",
 	"migrate.youCanLeaveThis": "Ungashiya leli khasi. Ukungenisa kuyaqhubeka.",
 	"migrate.holyarrsStartedInSafe2": "I-HolyArrs iqale kumodi ephephile. Yiqale kabusha ngokujwayelekile ukuze ungenise noma uhlehlise. <a>Qala kabusha futhi Uvale</a>",
-	"migrate.sourcesAndDownloadersArrive": "Ama-Indexer nabalandi bafika bemisiwe. Abakwazi ukufinyelela inethiwekhi yakho yasekhaya uze uvule Kungafinyelela inethiwekhi yendawo.",
+	"migrate.sourcesAndDownloadersArrive": "Ama-Indexer nabalandi bafika bemisiwe uze ubaqhubekise. Ama-Indexer awakwazi ukufinyelela inethiwekhi yakho yasekhaya uze uvule u-\"Finyelela inethiwekhi yasekhaya\".",
 	"migrate.keyOrPasswordTo": "Ukhiye noma iphasiwedi engu-{n} okufanele uyithayiphe futhi ngemuva",
 	"migrate.keysAndPasswordsTo": "Okhiye namaphasiwedi angu-{n} okufanele uwathayiphe futhi ngemuva",
 	"migrate.keysToAddAgain": "Okhiye okufanele bengezwe futhi",

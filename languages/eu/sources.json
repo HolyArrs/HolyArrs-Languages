@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Duela ordu 1 egiaztatuta",
 	"sources.sites.checkedRecently": "Duela ordubete baino gutxiago egiaztatuta",
 	"sources.sites.anyLanguage": "Edozein",
+	"sources.sites.noList": "HolyArrs-ek oraindik ez du guneen zerrenda. Egiaztatu internetera irits daitekeela, eta gero freskatu.",
+	"sources.sites.noListRefresh": "Freskatu zerrenda",
 	"sources.sites.count": "{n} gune",
 	"sources.sites.countOf": "{all} gunetik {n}"
 }

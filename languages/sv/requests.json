@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "nekade nyckeln",
 	"requests.outcome.why.broken": "är trasig",
 	"requests.outcome.why.botCheck": "blockerades av sajtens botkontroll",
+	"requests.outcome.why.siteList": "väntar på listan över sajter",
 	"requests.outcome.why.siteBan": "nekar HolyArrs adress",
 	"requests.outcome.why.paused": "pausades",
 	"requests.kidMark.title": "Den här personen har en åldersgräns",

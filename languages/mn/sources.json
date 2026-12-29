@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "1 цагийн өмнө шалгасан",
 	"sources.sites.checkedRecently": "Нэг цаг хүрэхгүй хугацааны өмнө шалгасан",
 	"sources.sites.anyLanguage": "Дурын",
+	"sources.sites.noList": "HolyArrs сайтуудын жагсаалтыг хараахан аваагүй байна. Интернэтэд холбогдож чадаж байгаа эсэхийг шалгаад сэргээнэ үү.",
+	"sources.sites.noListRefresh": "Жагсаалт шинэчлэх",
 	"sources.sites.count": "{n} сайт",
 	"sources.sites.countOf": "{all} сайтаас {n}"
 }

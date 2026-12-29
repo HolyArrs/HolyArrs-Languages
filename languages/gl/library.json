@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} xa existe",
 	"library.tidy.whyTwo": "Dous ficheiros terían o nome {path}",
 	"library.tidy.whyHasMovie": "O cartafol {path} xa ten unha película",
+	"library.tidy.whyNoMovie": "Parece un tráiler, unha mostra ou un extra, e a súa película non está aquí como ficheiro solto",
 	"library.tidy.unmatched": "Sen ano no nome do ficheiro, quedan como están: {n}",
 	"library.tidy.move": "Mover ficheiros",
 	"library.tidy.cancel": "Cancelar",

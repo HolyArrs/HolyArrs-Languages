@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "چاٻي قبول نه ٿي",
 	"requests.outcome.why.broken": "خراب آهي",
 	"requests.outcome.why.botCheck": "سائيٽ جي بوٽ جانچ روڪي ڇڏيو",
+	"requests.outcome.why.siteList": "سائيٽن جي فهرست جو انتظار آهي",
 	"requests.outcome.why.siteBan": "HolyArrs جو پتو قبول نٿو ڪري",
 	"requests.outcome.why.paused": "وقفي تي هو",
 	"requests.kidMark.title": "هن ماڻهوءَ لاءِ عمر جي حد مقرر آهي",

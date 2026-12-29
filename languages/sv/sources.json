@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Kontrollerad för 1 timme sedan",
 	"sources.sites.checkedRecently": "Kontrollerad för mindre än en timme sedan",
 	"sources.sites.anyLanguage": "Alla",
+	"sources.sites.noList": "HolyArrs har inte fått listan över sajter än. Kontrollera att den når internet och uppdatera sedan.",
+	"sources.sites.noListRefresh": "Uppdatera listan",
 	"sources.sites.count": "{n} webbplatser",
 	"sources.sites.countOf": "{n} av {all} webbplatser"
 }

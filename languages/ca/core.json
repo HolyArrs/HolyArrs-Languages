@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Algunes files estan desactivades en aquesta instal·lació.",
 	"core.plain.noDownloader": "Els teus indexadors troben baixades que cap Gestor de baixades configurat pot acceptar, així que no se'n pot enviar cap.",
 	"core.plain.sameDownloader": "Dos gestors de baixades arriben a la mateixa aplicació, així que les baixades poden sortir dues vegades.",
+	"core.plain.unconfirmedSend": "HolyArrs no pot saber si una baixada ha arribat. Comprova el Gestor de baixades.",
 	"core.plain.peopleCheck": "No es pot llegir la llista d’usuaris del servidor multimèdia, així que qui s’hi elimina no es desactiva aquí.",
 	"core.plain.pluginImportCheck": "Un connector no ha pogut comprovar una baixada acabada, així que s'ha importat sense comprovar.",
 	"core.plain.deleted": "eliminat",

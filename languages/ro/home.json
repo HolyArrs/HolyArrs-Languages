@@ -278,6 +278,8 @@
 	"home.noneForSources": "lipsește pentru ce găsesc indexatorii tăi",
 	"home.addedTwice": "este adăugat de două ori",
 	"home.addedTwiceMany": "sunt adăugate de două ori",
+	"home.sendToCheck": "are o trimitere de verificat",
+	"home.sendToCheckMany": "au trimiteri de verificat",
 	"home.notSetUpYet": "Încă neconfigurat",
 	"home.setUpToAdd": "Termină configurarea pentru a adăuga {name}",
 	"home.comingThisWeek": "Vine săptămâna asta",

@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} аль хэдийн байна",
 	"library.tidy.whyTwo": "Хоёр файл {path} нэртэй болох байсан",
 	"library.tidy.whyHasMovie": "{path} хавтсанд аль хэдийн кино байна",
+	"library.tidy.whyNoMovie": "Трейлер, дээж эсвэл нэмэлт шиг харагдаж байгаа бөгөөд түүний кино энд сул файл биш байна",
 	"library.tidy.unmatched": "Файлын нэрэнд он алга, хэвээр үлдээв: {n}",
 	"library.tidy.move": "Файлуудыг зөөх",
 	"library.tidy.cancel": "Цуцлах",

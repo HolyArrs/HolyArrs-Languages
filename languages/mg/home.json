@@ -278,6 +278,8 @@
 	"home.noneForSources": "tsy misy ho an'izay hitan'ny mpanondronao",
 	"home.addedTwice": "nampiana indroa",
 	"home.addedTwiceMany": "nampiana indroa",
+	"home.sendToCheck": "manana fandefasana iray hohamarinina",
+	"home.sendToCheckMany": "manana fandefasana hohamarinina",
 	"home.notSetUpYet": "Mbola tsy voapetraka",
 	"home.setUpToAdd": "Vitao ny fametrahana voalohany raha hampiditra ny {name}",
 	"home.comingThisWeek": "Ity herinandro ity",

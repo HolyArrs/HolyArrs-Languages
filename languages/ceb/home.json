@@ -278,6 +278,8 @@
 	"home.noneForSources": "kulang para sa mga makita sa imong mga indexer",
 	"home.addedTwice": "kaduha gidugang",
 	"home.addedTwiceMany": "kaduha gidugang",
+	"home.sendToCheck": "adunay usa ka pagpadala nga susihon",
+	"home.sendToCheckMany": "adunay mga pagpadala nga susihon",
 	"home.notSetUpYet": "Wala pa ma-set up",
 	"home.setUpToAdd": "Humana ang setup aron madugang ang {name}",
 	"home.comingThisWeek": "Karong semanaha",

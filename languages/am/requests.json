@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "ቁልፉን አልተቀበለም",
 	"requests.outcome.why.broken": "ተበላሽቷል",
 	"requests.outcome.why.botCheck": "በጣቢያው የቦት ፍተሻ ታግዶ ነበር",
+	"requests.outcome.why.siteList": "የጣቢያ ዝርዝሩን በመጠበቅ ላይ",
 	"requests.outcome.why.siteBan": "የHolyArrsን አድራሻ አይቀበልም",
 	"requests.outcome.why.paused": "ቆሞ ነበር",
 	"requests.kidMark.title": "ይህ ሰው የዕድሜ ገደብ አለው",

@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "Akwai {path} a wurin tuni",
 	"library.tidy.whyTwo": "Fayiloli biyu za su samu suna {path}",
 	"library.tidy.whyHasMovie": "Babban fayil ɗin {path} na da fim a ciki tuni",
+	"library.tidy.whyNoMovie": "Ya yi kama da trailer, samfuri ko ƙari, kuma fim ɗinsa ba fayil ne a warwatse a nan ba",
 	"library.tidy.unmatched": "Babu shekara a sunan fayil, an bar su yadda suke: {n}",
 	"library.tidy.move": "Matsar da fayiloli",
 	"library.tidy.cancel": "Soke",

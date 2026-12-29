@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "کلیلەکەی ڕەت کرابووەوە",
 	"requests.outcome.why.broken": "تێکچووە",
 	"requests.outcome.why.botCheck": "بە پشکنینی دژە بۆتی ماڵپەڕەکە بلۆک کرا",
+	"requests.outcome.why.siteList": "چاوەڕێی لیستی ماڵپەڕەکان",
 	"requests.outcome.why.siteBan": "ناونیشانی HolyArrs ڕەت دەکاتەوە",
 	"requests.outcome.why.paused": "ڕاگیرابوو",
 	"requests.kidMark.title": "ئەم کەسە سنووری تەمەنی هەیە",

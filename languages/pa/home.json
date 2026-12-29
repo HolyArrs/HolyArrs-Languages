@@ -278,6 +278,8 @@
 	"home.noneForSources": "ਤੁਹਾਡੇ ਇੰਡੈਕਸਰਾਂ ਦੀਆਂ ਲੱਭਤਾਂ ਲਈ ਗੁੰਮ",
 	"home.addedTwice": "ਦੋ ਵਾਰ ਜੋੜਿਆ ਹੈ",
 	"home.addedTwiceMany": "ਦੋ ਵਾਰ ਜੋੜੇ ਹਨ",
+	"home.sendToCheck": "ਵਿੱਚ ਜਾਂਚਣ ਲਈ ਇੱਕ ਭੇਜਿਆ ਡਾਊਨਲੋਡ ਹੈ",
+	"home.sendToCheckMany": "ਵਿੱਚ ਜਾਂਚਣ ਲਈ ਭੇਜੇ ਡਾਊਨਲੋਡ ਹਨ",
 	"home.notSetUpYet": "ਅਜੇ ਸੈੱਟ ਨਹੀਂ",
 	"home.setUpToAdd": "{name} ਜੋੜਨ ਲਈ ਸੈੱਟਅੱਪ ਪੂਰਾ ਕਰੋ",
 	"home.comingThisWeek": "ਇਸ ਹਫ਼ਤੇ ਆ ਰਿਹਾ",

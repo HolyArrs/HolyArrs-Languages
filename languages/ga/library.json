@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "Tá {path} ann cheana",
 	"library.tidy.whyTwo": "Bheadh an t-ainm {path} ar dhá chomhad",
 	"library.tidy.whyHasMovie": "Tá scannán san fhillteán {path} cheana",
+	"library.tidy.whyNoMovie": "Is cosúil gur tréiléar, sampla nó ábhar breise é, agus níl a scannán anseo mar chomhad scaoilte",
 	"library.tidy.unmatched": "Gan bhliain in ainm an chomhaid, fágtha mar atá: {n}",
 	"library.tidy.move": "Bog comhaid",
 	"library.tidy.cancel": "Cealaigh",

@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "a nabataghị igodo ya",
 	"requests.outcome.why.broken": "o nwere nsogbu",
 	"requests.outcome.why.botCheck": "nyocha bot nke saịtị ahụ gbochiri ya",
+	"requests.outcome.why.siteList": "na-eche ndepụta saịtị",
 	"requests.outcome.why.siteBan": "ọ naghị anabata adreesị HolyArrs",
 	"requests.outcome.why.paused": "a kwụsịtụrụ ya",
 	"requests.kidMark.title": "Onye a nwere njedebe afọ",

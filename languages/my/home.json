@@ -278,6 +278,8 @@
 	"home.noneForSources": "သင့်အင်ဒက်ဆာများ ရှာတွေ့သည့်အတွက် မရှိပါ",
 	"home.addedTwice": "နှစ်ကြိမ် ထည့်ထားသည်",
 	"home.addedTwiceMany": "နှစ်ကြိမ် ထည့်ထားသည်",
+	"home.sendToCheck": "တွင် စစ်ရမည့် ပို့မှုတစ်ခု ရှိသည်",
+	"home.sendToCheckMany": "တွင် စစ်ရမည့် ပို့မှုများ ရှိသည်",
 	"home.notSetUpYet": "မသတ်မှတ်ရသေး",
 	"home.setUpToAdd": "{name} ထည့်ရန် setup ကို ပြီးအောင်လုပ်ပါ",
 	"home.comingThisWeek": "ဤအပတ် လာမည်",

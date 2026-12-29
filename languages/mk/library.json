@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} веќе постои",
 	"library.tidy.whyTwo": "Две датотеки би го добиле името {path}",
 	"library.tidy.whyHasMovie": "Папката {path} веќе има филм во неа",
+	"library.tidy.whyNoMovie": "Изгледа како трејлер, примерок или додаток, а неговиот филм не е поединечна датотека тука",
 	"library.tidy.unmatched": "Без година во името на датотеката, оставени какви што се: {n}",
 	"library.tidy.move": "Премести датотеки",
 	"library.tidy.cancel": "Откажи",

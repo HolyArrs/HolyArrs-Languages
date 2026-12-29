@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "fekk nøkkelen avvist",
 	"requests.outcome.why.broken": "fungerer ikkje",
 	"requests.outcome.why.botCheck": "blei blokkert av botsjekken på sida",
+	"requests.outcome.why.siteList": "ventar på sidelista",
 	"requests.outcome.why.siteBan": "avviser adressa til HolyArrs",
 	"requests.outcome.why.paused": "var på pause",
 	"requests.kidMark.title": "Denne personen har ei aldersgrense",

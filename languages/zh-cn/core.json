@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "此安装中部分行已关闭。",
 	"core.plain.noDownloader": "你的索引器找到的下载没有任何已设置的下载器能接收，所以都无法发送。",
 	"core.plain.sameDownloader": "两个下载器连接到同一个下载应用，因此下载可能显示两次。",
+	"core.plain.unconfirmedSend": "HolyArrs 无法判断下载是否已送达。请检查下载器。",
 	"core.plain.peopleCheck": "无法读取媒体服务器的用户列表，因此在那里删除的人不会在这里被关闭。",
 	"core.plain.pluginImportCheck": "一个插件无法检查已完成的下载，因此未经检查就导入了。",
 	"core.plain.deleted": "已删除",

@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "wedi gwrthod yr allwedd",
 	"requests.outcome.why.broken": "wedi torri",
 	"requests.outcome.why.botCheck": "wedi'i rwystro gan wiriad bot y wefan",
+	"requests.outcome.why.siteList": "yn aros am y rhestr safleoedd",
 	"requests.outcome.why.siteBan": "yn gwrthod cyfeiriad HolyArrs",
 	"requests.outcome.why.paused": "wedi'i oedi",
 	"requests.kidMark.title": "Mae gan y person hwn gyfyngiad oed",

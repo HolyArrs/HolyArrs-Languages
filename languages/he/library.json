@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} כבר קיים",
 	"library.tidy.whyTwo": "שני קבצים יקבלו את השם {path}",
 	"library.tidy.whyHasMovie": "בתיקייה {path} כבר יש סרט",
+	"library.tidy.whyNoMovie": "נראה כמו טריילר, דוגמה או תוספת, והסרט שלו לא נמצא כאן כקובץ בודד",
 	"library.tidy.unmatched": "אין שנה בשם הקובץ, נשארו כמו שהם: {n}",
 	"library.tidy.move": "העבר קבצים",
 	"library.tidy.cancel": "ביטול",

@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Necesita su propio contenedor auxiliar. Descarga la música de tus enlaces de Spotify y YouTube y mantiene las listas de reproducción al día.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby y Plex en una sola página de reproducción actual, estilo Tautulli. Quién ve qué, además de historial y estadísticas.",
 	"plugins.about.language-checker": "Descarta lanzamientos que HolyArrs rechaza por falta de un idioma de audio: se bloquean para esa película o episodio y se busca de nuevo.",
+	"plugins.about.media-toolbox": "Convierte el video y ordena el audio y los subtítulos.",
 	"plugins.about.music-checks": "Revisa tu música: cada archivo suena hasta el final, cantidad y duración de pistas coinciden, las etiquetas de grabación concuerdan, AcoustID opcional. Puede frenar malas descargas antes de importar.",
 	"plugins.about.navidrome": "Quién está escuchando en Navidrome ahora mismo, además del historial de escucha y los últimos 30 días en números, en una sola página.",
 	"plugins.about.postarr": "Mejores pósters y fondos para tus películas y series, con insignias de calidad y calificación, siempre al día en HolyArrs, Plex, Emby y Jellyfin.",

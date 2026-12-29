@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "кілті қабылданбады",
 	"requests.outcome.why.broken": "бұзылған",
 	"requests.outcome.why.botCheck": "сайттың бот тексеруі бұғаттады",
+	"requests.outcome.why.siteList": "сайттар тізімі күтілуде",
 	"requests.outcome.why.siteBan": "HolyArrs мекенжайын қабылдамайды",
 	"requests.outcome.why.paused": "кідіртілді",
 	"requests.kidMark.title": "Бұл адамның жас шектеуі бар",

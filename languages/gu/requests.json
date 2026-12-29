@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "કી નકારી",
 	"requests.outcome.why.broken": "બગડેલું છે",
 	"requests.outcome.why.botCheck": "સાઇટની બૉટ તપાસે અવરોધ્યું",
+	"requests.outcome.why.siteList": "સાઇટ્સની યાદીની રાહ જોવાય છે",
 	"requests.outcome.why.siteBan": "HolyArrs નું સરનામું નકારે છે",
 	"requests.outcome.why.paused": "થોભાવેલું હતું",
 	"requests.kidMark.title": "આ વ્યક્તિ માટે ઉંમર મર્યાદા છે",

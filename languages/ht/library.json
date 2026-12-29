@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "{path} deja egziste",
 	"library.tidy.whyTwo": "De fichye t ap gen menm non {path}",
 	"library.tidy.whyHasMovie": "Dosye {path} deja gen yon fim ladan",
+	"library.tidy.whyNoMovie": "Sa sanble ak yon bann anons, yon echantiyon oswa yon bonis, epi fim li a pa isit la kòm yon fichye apa",
 	"library.tidy.unmatched": "Pa gen ane nan non fichye a, yo rete jan yo ye a: {n}",
 	"library.tidy.move": "Deplase fichye yo",
 	"library.tidy.cancel": "Anile",

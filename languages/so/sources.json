@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "La hubiyay 1 saac ka hor",
 	"sources.sites.checkedRecently": "La hubiyay wax ka yar saac ka hor",
 	"sources.sites.anyLanguage": "Mid kasta",
+	"sources.sites.noList": "HolyArrs weli ma helin liiska bogagga. Hubi inuu gaari karo internetka, ka dibna dib u soo rar.",
+	"sources.sites.noListRefresh": "Dib u soo rar liiska",
 	"sources.sites.count": "{n} bog",
 	"sources.sites.countOf": "{n} ka mid ah {all} bog"
 }

@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Sommige rye is af op hierdie installasie.",
 	"core.plain.noDownloader": "Jou Indekseerders vind aflaaie wat geen Aflaaier wat jy opgestel het kan neem nie, so niks kan gestuur word nie.",
 	"core.plain.sameDownloader": "Twee Aflaaiers bereik dieselfde aflaaitoepassing, so aflaaie kan twee keer wys.",
+	"core.plain.unconfirmedSend": "HolyArrs kan nie sê of 'n aflaai aangekom het nie. Kontroleer die Aflaaier.",
 	"core.plain.peopleCheck": "Die mediabediener se gebruikerslys kan nie gelees word nie, so mense wat daar verwyder is, word nie hier afgeskakel nie.",
 	"core.plain.pluginImportCheck": "'n Inprop kon 'n voltooide aflaai nie nagaan nie, so dit is ongetoets ingevoer.",
 	"core.plain.deleted": "geskrap",

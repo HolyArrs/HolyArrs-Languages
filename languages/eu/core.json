@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Errenkada batzuk desaktibatuta daude instalazio honetan.",
 	"core.plain.noDownloader": "Zure indexatzaileek konfiguratutako inongo deskarga-kudeatzailek har ezin dituen deskargak aurkitzen dituzte, beraz, ezin da bat ere bidali.",
 	"core.plain.sameDownloader": "Bi deskarga-kudeatzaile deskarga-aplikazio berera iristen dira, beraz deskargak bitan ager daitezke.",
+	"core.plain.unconfirmedSend": "HolyArrs-ek ezin du jakin deskarga bat iritsi den. Egiaztatu deskarga-kudeatzailea.",
 	"core.plain.peopleCheck": "Ezin da multimedia-zerbitzariaren erabiltzaile-zerrenda irakurri, beraz han kendutako pertsonak ez dira hemen desaktibatzen.",
 	"core.plain.pluginImportCheck": "Plugin batek ezin izan du deskarga amaitu bat egiaztatu, beraz egiaztatu gabe inportatu da.",
 	"core.plain.deleted": "ezabatua",

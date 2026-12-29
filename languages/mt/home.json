@@ -278,6 +278,8 @@
 	"home.noneForSources": "nieqes għal dak li jsibu l-indexers tiegħek",
 	"home.addedTwice": "miżjud darbtejn",
 	"home.addedTwiceMany": "miżjuda darbtejn",
+	"home.sendToCheck": "għandu bagħta x'tiċċekkja",
+	"home.sendToCheckMany": "għandhom bagħtiet x'tiċċekkja",
 	"home.notSetUpYet": "Għadu mhux ikkonfigurat",
 	"home.setUpToAdd": "Lesti l-konfigurazzjoni biex iżżid {name}",
 	"home.comingThisWeek": "Ġejjin din il-ġimgħa",

@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "សោត្រូវបានបដិសេធ",
 	"requests.outcome.why.broken": "ខូច",
 	"requests.outcome.why.botCheck": "ត្រូវបានរារាំងដោយការពិនិត្យបូតរបស់គេហទំព័រ",
+	"requests.outcome.why.siteList": "កំពុងរង់ចាំបញ្ជីគេហទំព័រ",
 	"requests.outcome.why.siteBan": "បដិសេធអាសយដ្ឋានរបស់ HolyArrs",
 	"requests.outcome.why.paused": "ត្រូវបានផ្អាក",
 	"requests.kidMark.title": "អ្នកនេះមានដែនកំណត់អាយុ",

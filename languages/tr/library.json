@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} zaten var",
 	"library.tidy.whyTwo": "İki dosya {path} adını alırdı",
 	"library.tidy.whyHasMovie": "{path} klasöründe zaten bir film var",
+	"library.tidy.whyNoMovie": "Fragman, örnek ya da ekstra gibi görünüyor ve filmi burada başıboş bir dosya değil",
 	"library.tidy.unmatched": "Dosya adında yıl yok, olduğu gibi bırakıldı: {n}",
 	"library.tidy.move": "Dosyaları taşı",
 	"library.tidy.cancel": "İptal",

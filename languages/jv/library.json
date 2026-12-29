@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "{path} wis ana ing kana",
 	"library.tidy.whyTwo": "Ana rong file sing bakal éntuk jeneng {path}",
 	"library.tidy.whyHasMovie": "Folder {path} wis ana filmé",
+	"library.tidy.whyNoMovie": "Katoné trailer, conto utawa tambahan, lan filmé ora ana ing kéné minangka file lepas",
 	"library.tidy.unmatched": "Ora ana taun ing jeneng filé, dijaraké kaya saiki: {n}",
 	"library.tidy.move": "Pindhahna file",
 	"library.tidy.cancel": "Batal",

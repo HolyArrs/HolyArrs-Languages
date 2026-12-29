@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} већ постоји",
 	"library.tidy.whyTwo": "Две датотеке би добиле име {path}",
 	"library.tidy.whyHasMovie": "Фасцикла {path} већ садржи филм",
+	"library.tidy.whyNoMovie": "Изгледа као трејлер, узорак или додатак, а његов филм овде није расута датотека",
 	"library.tidy.unmatched": "Без године у имену датотеке, остављено како јесте: {n}",
 	"library.tidy.move": "Премести датотеке",
 	"library.tidy.cancel": "Откажи",

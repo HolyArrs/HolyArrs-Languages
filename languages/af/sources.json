@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "1 uur gelede nagegaan",
 	"sources.sites.checkedRecently": "Minder as 'n uur gelede nagegaan",
 	"sources.sites.anyLanguage": "Enige",
+	"sources.sites.noList": "HolyArrs het nog nie die lys werwe nie. Kontroleer dat dit die internet kan bereik, en verfris dan.",
+	"sources.sites.noListRefresh": "Verfris lys",
 	"sources.sites.count": "{n} werwe",
 	"sources.sites.countOf": "{n} van {all} werwe"
 }

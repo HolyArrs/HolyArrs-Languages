@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "je odbio ključ",
 	"requests.outcome.why.broken": "ne radi",
 	"requests.outcome.why.botCheck": "blokirala ga je provjera robota stranice",
+	"requests.outcome.why.siteList": "čeka se popis stranica",
 	"requests.outcome.why.siteBan": "odbija adresu HolyArrsa",
 	"requests.outcome.why.paused": "je pauziran",
 	"requests.kidMark.title": "Ova osoba ima dobno ograničenje",

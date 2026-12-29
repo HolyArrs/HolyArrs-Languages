@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Kailangan nito ng sariling helper container. Dina-download ang musika mula sa mga link mo sa Spotify at YouTube at pinapanatiling tugma ang mga playlist.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby at Plex sa iisang Now Playing page, gaya ng Tautulli. Sino ang nanonood ng ano, kasama ang history at stats.",
 	"plugins.about.language-checker": "Tinatanggihan ang mga release na ayaw ng HolyArrs dahil kulang sa audio language, kaya naba-block ito para sa pelikula o episode at hahanap ulit.",
+	"plugins.about.media-toolbox": "Nagta-transcode ng video at inaayos ang audio at mga subtitle.",
 	"plugins.about.music-checks": "Sinusuri ang music mo: buong tumutugtog ang file, tugma ang bilang at haba ng track, tama ang mga recording tag, may AcoustID kung gusto. Kayang pigilan ang sirang download.",
 	"plugins.about.navidrome": "Sino ang nakikinig sa Navidrome ngayon, kasama ang listening history at ang huling 30 araw sa numero, sa iisang page.",
 	"plugins.about.postarr": "Mas magagandang poster at background para sa mga pelikula at palabas mo, may quality at rating badge, laging updated sa HolyArrs, Plex, Emby at Jellyfin.",

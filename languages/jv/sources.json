@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Dipriksa 1 jam kapungkur",
 	"sources.sites.checkedRecently": "Dipriksa kurang saka sejam kapungkur",
 	"sources.sites.anyLanguage": "Apa waé",
+	"sources.sites.noList": "HolyArrs durung entuk dhaptar situs. Priksa apa bisa nyambung menyang internet, banjur segerna.",
+	"sources.sites.noListRefresh": "Segerna dhaptar",
 	"sources.sites.count": "{n} situs",
 	"sources.sites.countOf": "{n} saka {all} situs"
 }

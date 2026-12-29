@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Ihlolwe kwiyure e-1 edlulileyo",
 	"sources.sites.checkedRecently": "Ihlolwe kwisithuba esingaphantsi kweyure",
 	"sources.sites.anyLanguage": "Naluphi na",
+	"sources.sites.noList": "I-HolyArrs ayikalufumani uluhlu lweesayithi. Hlola ukuba iyakwazi ukufikelela kwi-intanethi, uze uvuselele.",
+	"sources.sites.noListRefresh": "Vuselela uluhlu",
 	"sources.sites.count": "Iisayithi: {n}",
 	"sources.sites.countOf": "Iisayithi: {n} kwezi-{all}"
 }

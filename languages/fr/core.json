@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Certaines rangées sont désactivées sur cette installation.",
 	"core.plain.noDownloader": "Vos indexeurs trouvent des téléchargements qu'aucun de vos clients de téléchargement ne peut prendre, donc aucun ne peut être envoyé.",
 	"core.plain.sameDownloader": "Deux clients de téléchargement atteignent la même application, les téléchargements peuvent donc apparaître deux fois.",
+	"core.plain.unconfirmedSend": "HolyArrs ne peut pas savoir si un téléchargement est arrivé. Vérifiez le client de téléchargement.",
 	"core.plain.peopleCheck": "La liste d’utilisateurs du serveur multimédia est illisible, donc les personnes supprimées là-bas ne sont pas désactivées ici.",
 	"core.plain.pluginImportCheck": "Un plugin n'a pas pu vérifier un téléchargement terminé, il a donc été importé sans vérification.",
 	"core.plain.deleted": "supprimé",

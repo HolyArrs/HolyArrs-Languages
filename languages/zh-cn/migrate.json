@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "导入进度",
 	"migrate.youCanLeaveThis": "你可以离开此页面，导入会继续进行。",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs 以安全模式启动。请正常重启后再导入或撤销。<a>重启与关闭</a>",
-	"migrate.sourcesAndDownloadersArrive": "索引器和下载器导入后处于暂停状态。在你开启“可访问本地网络”之前，它们无法访问你的家庭网络。",
+	"migrate.sourcesAndDownloadersArrive": "索引器和下载器导入后处于暂停状态，直到你恢复它们。在你打开“访问本地网络”之前，索引器无法访问你的家庭网络。",
 	"migrate.keyOrPasswordTo": "之后有 {n} 个密钥或密码需要重新输入",
 	"migrate.keysAndPasswordsTo": "之后有 {n} 个密钥和密码需要重新输入",
 	"migrate.keysToAddAgain": "需要重新添加的密钥",

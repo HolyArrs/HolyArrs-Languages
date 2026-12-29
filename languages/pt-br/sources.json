@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Verificado há 1 hora",
 	"sources.sites.checkedRecently": "Verificado há menos de uma hora",
 	"sources.sites.anyLanguage": "Qualquer",
+	"sources.sites.noList": "O HolyArrs ainda não recebeu a lista de sites. Confira se ele consegue acessar a internet e depois atualize.",
+	"sources.sites.noListRefresh": "Atualizar lista",
 	"sources.sites.count": "{n} sites",
 	"sources.sites.countOf": "{n} de {all} sites"
 }

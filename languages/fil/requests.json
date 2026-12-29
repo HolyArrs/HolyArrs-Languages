@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "ay tinanggihan ang key",
 	"requests.outcome.why.broken": "ay sira",
 	"requests.outcome.why.botCheck": "ay hinarang ng bot check ng site",
+	"requests.outcome.why.siteList": "naghihintay sa listahan ng mga site",
 	"requests.outcome.why.siteBan": "ay tumatanggi sa address ng HolyArrs",
 	"requests.outcome.why.paused": "ay na-pause",
 	"requests.kidMark.title": "May limitasyon sa edad ang taong ito",

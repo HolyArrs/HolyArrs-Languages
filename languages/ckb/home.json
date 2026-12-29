@@ -278,6 +278,8 @@
 	"home.noneForSources": "بۆ ئەوەی ئیندێکسەرەکانت دەیدۆزنەوە نییە",
 	"home.addedTwice": "دوو جار زیاد کراوە",
 	"home.addedTwiceMany": "دوو جار زیاد کراون",
+	"home.sendToCheck": "ناردنێکی هەیە بۆ پشکنین",
+	"home.sendToCheckMany": "ناردنیان هەیە بۆ پشکنین",
 	"home.notSetUpYet": "هێشتا ڕێک نەخراوە",
 	"home.setUpToAdd": "ڕێکخستنی سەرەتایی تەواو بکە بۆ زیادکردنی {name}",
 	"home.comingThisWeek": "ئەم هەفتەیە دێن",

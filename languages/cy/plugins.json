@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Mae angen ei gynhwysydd cynorthwyol ei hun arno. Mae'n lawrlwytho'r gerddoriaeth o'ch dolenni Spotify a YouTube ac yn cadw rhestrau chwarae yn gyson.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby a Plex ar un dudalen yn chwarae nawr, yn null Tautulli. Pwy sy'n gwylio beth, ynghyd â hanes ac ystadegau.",
 	"plugins.about.language-checker": "Yn gwrthod datganiadau nad yw HolyArrs yn eu derbyn am fod iaith sain ar goll: cânt eu rhwystro i'r ffilm neu bennod honno a chwilir eto.",
+	"plugins.about.media-toolbox": "Yn trawsgodio fideo ac yn tacluso sain ac isdeitlau.",
 	"plugins.about.music-checks": "Yn gwirio'ch cerddoriaeth: pob ffeil yn chwarae i'r diwedd, nifer a hyd traciau'n cyfateb, tagiau recordio'n cytuno, AcoustID dewisol. Gall atal lawrlwythiadau gwael cyn mewnforio.",
 	"plugins.about.navidrome": "Pwy sy'n gwrando ar Navidrome ar hyn o bryd, ynghyd â'r hanes gwrando a'r 30 diwrnod diwethaf mewn rhifau, ar un dudalen.",
 	"plugins.about.postarr": "Posteri a chefndiroedd gwell i'ch ffilmiau a'ch cyfresi, gyda bathodynnau ansawdd a sgôr, yn gyfredol yn HolyArrs, Plex, Emby a Jellyfin.",

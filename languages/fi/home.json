@@ -278,6 +278,8 @@
 	"home.noneForSources": "puuttuu siitä, mitä indeksoijasi löytävät",
 	"home.addedTwice": "on lisätty kahdesti",
 	"home.addedTwiceMany": "on lisätty kahdesti",
+	"home.sendToCheck": "sisältää tarkistettavan lähetyksen",
+	"home.sendToCheckMany": "sisältävät tarkistettavia lähetyksiä",
 	"home.notSetUpYet": "Ei vielä määritetty",
 	"home.setUpToAdd": "Viimeistele käyttöönotto lisätäksesi {name}",
 	"home.comingThisWeek": "Tulossa tällä viikolla",

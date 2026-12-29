@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Iċċekkjat siegħa ilu",
 	"sources.sites.checkedRecently": "Iċċekkjat inqas minn siegħa ilu",
 	"sources.sites.anyLanguage": "Kwalunkwe",
+	"sources.sites.noList": "HolyArrs għad m'għandux il-lista tas-siti. Iċċekkja li jista' jilħaq l-internet, imbagħad ġedded.",
+	"sources.sites.noListRefresh": "Ġedded il-lista",
 	"sources.sites.count": "Siti: {n}",
 	"sources.sites.countOf": "Siti: {n} minn {all}"
 }

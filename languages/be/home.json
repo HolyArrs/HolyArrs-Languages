@@ -278,6 +278,8 @@
 	"home.noneForSources": "няма для таго, што знаходзяць вашы індэксатары",
 	"home.addedTwice": "дададзены двойчы",
 	"home.addedTwiceMany": "дададзены двойчы",
+	"home.sendToCheck": "мае адпраўку, якую трэба праверыць",
+	"home.sendToCheckMany": "мае адпраўкі, якія трэба праверыць",
 	"home.notSetUpYet": "Яшчэ не наладжана",
 	"home.setUpToAdd": "Завяршыце наладку, каб дадаць {name}",
 	"home.comingThisWeek": "Навінкі тыдня",

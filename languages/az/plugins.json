@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Öz köməkçi konteynerinə ehtiyac duyur. Spotify və YouTube keçidlərinizdəki musiqini yükləyir və pleylistləri uyğun saxlayır.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby və Plex bir \"indi oynayır\" səhifəsində, Tautulli üslubunda. Kim nəyə baxır, üstəgəl tarixçə və statistika.",
 	"plugins.about.language-checker": "Səs dili çatışmadığı üçün HolyArrs-ın qəbul etmədiyi buraxılışları rədd edir: həmin film və ya bölüm üçün bloklanır və yenidən axtarılır.",
+	"plugins.about.media-toolbox": "Videonu başqa formata çevirir, səsi və altyazıları səliqəyə salır.",
 	"plugins.about.music-checks": "Musiqinizi yoxlayır: hər fayl sona qədər oxunur, trek sayı və uzunluqları albomla uyğundur, yazı teqləri düz gəlir, istəyə görə AcoustID. Pis endirmələri idxaldan əvvəl dayandıra bilir.",
 	"plugins.about.navidrome": "Hazırda Navidrome-da kim dinləyir, üstəgəl dinləmə tarixçəsi və son 30 gün rəqəmlərlə, bir səhifədə.",
 	"plugins.about.postarr": "Film və seriallarınız üçün daha yaxşı posterlər və arxa fonlar, keyfiyyət və reytinq nişanları ilə. HolyArrs, Plex, Emby və Jellyfin-də həmişə yeni.",

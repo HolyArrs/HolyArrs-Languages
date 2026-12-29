@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} isivele ikhona",
 	"library.tidy.whyTwo": "Amafayela amabili angathola igama elithi {path}",
 	"library.tidy.whyHasMovie": "Ifolda {path} isivele inemuvi phakathi",
+	"library.tidy.whyNoMovie": "Kubukeka njenge-trailer, isampuli noma okwengeziwe, futhi i-movie yakho ayilona ifayela elixegayo lapha",
 	"library.tidy.unmatched": "Akukho nyaka egameni lefayela, ashiywe enjalo: {n}",
 	"library.tidy.move": "Hambisa amafayela",
 	"library.tidy.cancel": "Khansela",

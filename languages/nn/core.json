@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Nokre rader er slåtte av i denne installasjonen.",
 	"core.plain.noDownloader": "Indekserarane dine finn nedlastingar som ingen av nedlastarane dine kan ta imot, så ingen av dei kan sendast.",
 	"core.plain.sameDownloader": "To nedlastarar brukar den same nedlastingsappen, så nedlastingar kan bli viste to gonger.",
+	"core.plain.unconfirmedSend": "HolyArrs veit ikkje om ei nedlasting kom fram. Sjekk nedlastaren.",
 	"core.plain.peopleCheck": "Kan ikkje lese brukarlista på medietenaren, så personar som er fjerna der, blir ikkje slåtte av her.",
 	"core.plain.pluginImportCheck": "Eit programtillegg kunne ikkje sjekke ei ferdig nedlasting, så ho blei importert utan sjekk.",
 	"core.plain.deleted": "sletta",

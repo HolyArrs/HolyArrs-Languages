@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} już istnieje",
 	"library.tidy.whyTwo": "Dwa pliki dostałyby nazwę {path}",
 	"library.tidy.whyHasMovie": "Folder {path} zawiera już film",
+	"library.tidy.whyNoMovie": "Wygląda na zwiastun, próbkę lub dodatek, a film, do którego należy, nie leży tu jako luźny plik",
 	"library.tidy.unmatched": "Brak roku w nazwie pliku, zostawione bez zmian: {n}",
 	"library.tidy.move": "Przenieś pliki",
 	"library.tidy.cancel": "Anuluj",

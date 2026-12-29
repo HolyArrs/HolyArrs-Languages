@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Diperiksa 1 jam yang lalu",
 	"sources.sites.checkedRecently": "Diperiksa kurang dari satu jam yang lalu",
 	"sources.sites.anyLanguage": "Apa saja",
+	"sources.sites.noList": "HolyArrs belum mendapat daftar situs. Pastikan bisa menjangkau internet, lalu segarkan.",
+	"sources.sites.noListRefresh": "Segarkan daftar",
 	"sources.sites.count": "{n} situs",
 	"sources.sites.countOf": "{n} dari {all} situs"
 }

@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "{path} аллакай ҳаст",
 	"library.tidy.whyTwo": "Ду файл як ном мегиранд: {path}",
 	"library.tidy.whyHasMovie": "Дар ҷузвдони {path} аллакай филм ҳаст",
+	"library.tidy.whyNoMovie": "Ба трейлер, намуна ё маводи иловагӣ монанд аст ва филми он дар ин ҷо файли алоҳида нест",
 	"library.tidy.unmatched": "Дар номи файл сол нест, бетағйир мемонанд: {n}",
 	"library.tidy.move": "Кӯчонидани файлҳо",
 	"library.tidy.cancel": "Бекор кардан",

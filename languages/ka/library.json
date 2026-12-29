@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} უკვე არსებობს",
 	"library.tidy.whyTwo": "ორი ფაილი მიიღებდა სახელს {path}",
 	"library.tidy.whyHasMovie": "საქაღალდეში {path} უკვე არის ფილმი",
+	"library.tidy.whyNoMovie": "ჰგავს თრეილერს, ნიმუშს ან დამატებით მასალას, და მისი ფილმი აქ საქაღალდის გარეშე დარჩენილი ფაილი არ არის",
 	"library.tidy.unmatched": "ფაილის სახელში წელი არ არის, ისე დარჩა: {n}",
 	"library.tidy.move": "ფაილების გადატანა",
 	"library.tidy.cancel": "გაუქმება",

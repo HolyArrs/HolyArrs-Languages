@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "atslēga tika atteikta",
 	"requests.outcome.why.broken": "ir bojāts",
 	"requests.outcome.why.botCheck": "vietnes robotu pārbaude to bloķēja",
+	"requests.outcome.why.siteList": "gaida vietņu sarakstu",
 	"requests.outcome.why.siteBan": "noraida HolyArrs adresi",
 	"requests.outcome.why.paused": "tika apturēts",
 	"requests.kidMark.title": "Šim cilvēkam ir vecuma ierobežojums",

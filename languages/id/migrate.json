@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Kemajuan impor",
 	"migrate.youCanLeaveThis": "Kamu boleh meninggalkan halaman ini. Impor tetap berjalan.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs dimulai dalam mode aman. Mulai ulang secara normal untuk mengimpor atau membatalkan. <a>Mulai Ulang & Matikan</a>",
-	"migrate.sourcesAndDownloadersArrive": "Indexer dan Pengunduh tiba dalam keadaan dijeda. Mereka tidak bisa menjangkau jaringan rumahmu sampai kamu menyalakan Boleh menjangkau jaringan lokal.",
+	"migrate.sourcesAndDownloadersArrive": "Indexer dan Pengunduh tiba dalam keadaan dijeda sampai kamu melanjutkannya. Indexer tidak bisa menjangkau jaringan rumahmu sampai kamu menyalakan \"Jangkau jaringan lokal\".",
 	"migrate.keyOrPasswordTo": "{n} kunci atau kata sandi untuk diketik lagi setelahnya",
 	"migrate.keysAndPasswordsTo": "{n} kunci dan kata sandi untuk diketik lagi setelahnya",
 	"migrate.keysToAddAgain": "Kunci untuk ditambahkan lagi",

@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Dul chun cinn na hiompórtála",
 	"migrate.youCanLeaveThis": "Is féidir leat an leathanach seo a fhágáil. Leanfaidh an iompórtáil ar aghaidh.",
 	"migrate.holyarrsStartedInSafe2": "Thosaigh HolyArrs sa mhód slán. Atosaigh é mar is gnách chun iompórtáil nó aisiompú. <a>Atosú agus múchadh</a>",
-	"migrate.sourcesAndDownloadersArrive": "Bíonn innéacsóirí agus íoslódálaithe ar sos nuair a thagann siad isteach. Ní féidir leo do líonra baile a shroicheadh go dtí go gcuirfidh tú “Rochtain ar an líonra áitiúil” ar siúl.",
+	"migrate.sourcesAndDownloadersArrive": "Tagann innéacsóirí agus íoslódálaithe isteach ar sos go dtí go leanfaidh tú ar aghaidh leo. Ní féidir le hinnéacsóirí do líonra baile a shroicheadh go dtí go gcuirfidh tú “Rochtain ar an líonra áitiúil” ar siúl.",
 	"migrate.keyOrPasswordTo": "{n} eochair nó pasfhocal le clóscríobh arís ina dhiaidh sin",
 	"migrate.keysAndPasswordsTo": "Eochracha agus pasfhocail le clóscríobh arís ina dhiaidh sin: {n}",
 	"migrate.keysToAddAgain": "Eochracha le cur leis arís",

@@ -278,6 +278,8 @@
 	"home.noneForSources": "zinazokosekana kwa kile Indeksa zako hupata",
 	"home.addedTwice": "kimeongezwa mara mbili",
 	"home.addedTwiceMany": "vimeongezwa mara mbili",
+	"home.sendToCheck": "ina utumaji wa kukagua",
+	"home.sendToCheckMany": "zina utumaji wa kukagua",
 	"home.notSetUpYet": "Bado haijawekwa",
 	"home.setUpToAdd": "Maliza usanidi ili kuongeza {name}",
 	"home.comingThisWeek": "Vinakuja wiki hii",

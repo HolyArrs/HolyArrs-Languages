@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} gibt es schon",
 	"library.tidy.whyTwo": "Zwei Dateien bekämen den Namen {path}",
 	"library.tidy.whyHasMovie": "Im Ordner {path} liegt schon ein Film",
+	"library.tidy.whyNoMovie": "Sieht nach Trailer, Sample oder Extra aus, und der Film dazu liegt hier nicht als lose Datei",
 	"library.tidy.unmatched": "Kein Jahr im Dateinamen, bleiben wie sie sind: {n}",
 	"library.tidy.move": "Dateien verschieben",
 	"library.tidy.cancel": "Abbrechen",

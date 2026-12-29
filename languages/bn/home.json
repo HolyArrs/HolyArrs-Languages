@@ -278,6 +278,8 @@
 	"home.noneForSources": "আপনার ইনডেক্সার যা খুঁজে পায় তার জন্য নেই",
 	"home.addedTwice": "দুবার যোগ করা",
 	"home.addedTwiceMany": "দুবার যোগ করা",
+	"home.sendToCheck": "যাচাই বাকি থাকা একটি পাঠানো আছে",
+	"home.sendToCheckMany": "যাচাই বাকি থাকা কিছু পাঠানো আছে",
 	"home.notSetUpYet": "এখনও সেট আপ হয়নি",
 	"home.setUpToAdd": "{name} যোগ করতে সেটআপ শেষ করুন",
 	"home.comingThisWeek": "এই সপ্তাহে আসছে",

@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "адхіліў ключ",
 	"requests.outcome.why.broken": "зламаны",
 	"requests.outcome.why.botCheck": "быў заблакіраваны праверкай сайта на ботаў",
+	"requests.outcome.why.siteList": "чаканне спіса сайтаў",
 	"requests.outcome.why.siteBan": "не прымае адрас HolyArrs",
 	"requests.outcome.why.paused": "быў прыпынены",
 	"requests.kidMark.title": "У гэтага чалавека ёсць узроставае абмежаванне",

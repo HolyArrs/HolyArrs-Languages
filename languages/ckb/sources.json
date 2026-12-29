@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "1 کاتژمێر لەمەوبەر پشکنرا",
 	"sources.sites.checkedRecently": "کەمتر لە کاتژمێرێک لەمەوبەر پشکنرا",
 	"sources.sites.anyLanguage": "هەر کامێک",
+	"sources.sites.noList": "HolyArrs هێشتا لیستی ماڵپەڕەکانی وەرنەگرتووە. دڵنیا بە کە دەتوانێت بگاتە ئینتەرنێت، پاشان تازەی بکەرەوە.",
+	"sources.sites.noListRefresh": "تازەکردنەوەی لیست",
 	"sources.sites.count": "{n} ماڵپەڕ",
 	"sources.sites.countOf": "{n} لە {all} ماڵپەڕ"
 }

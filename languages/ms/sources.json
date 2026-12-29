@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Disemak 1 jam lalu",
 	"sources.sites.checkedRecently": "Disemak kurang daripada sejam lalu",
 	"sources.sites.anyLanguage": "Mana-mana",
+	"sources.sites.noList": "HolyArrs belum mendapat senarai laman. Semak bahawa ia boleh mencapai internet, kemudian muat semula.",
+	"sources.sites.noListRefresh": "Muat semula senarai",
 	"sources.sites.count": "{n} laman",
 	"sources.sites.countOf": "{n} daripada {all} laman"
 }

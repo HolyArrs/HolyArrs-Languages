@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Treng sin eigen hjelpecontainer. Lastar ned musikken frå Spotify- og YouTube-lenkjene dine og held spelelistene i takt.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby og Plex på éi side som viser kva som blir spelt no, i Tautulli-stil. Kven som ser kva, pluss historikk og statistikk.",
 	"plugins.about.language-checker": "Avviser utgivingar som HolyArrs ikkje godtek fordi eit lydspråk manglar. Dei blir blokkerte for den filmen eller episoden, og HolyArrs søkjer på nytt.",
+	"plugins.about.media-toolbox": "Konverterer video og ryddar i lyd og undertekstar.",
 	"plugins.about.music-checks": "Sjekkar musikken din: at kvar fil kan spelast til slutten, at talet på spor og lengdene stemmer med albumet, at opptakstaggane er rette, og AcoustID-treff om du vil. Kan stoppe dårlege nedlastingar før import.",
 	"plugins.about.navidrome": "Kven som lyttar på Navidrome akkurat no, pluss lyttehistorikken og dei siste 30 dagane i tal, på éi side.",
 	"plugins.about.postarr": "Betre plakatar og bakgrunnar til filmane og seriane dine, med merke for kvalitet og vurdering, alltid oppdaterte i HolyArrs, Plex, Emby og Jellyfin.",

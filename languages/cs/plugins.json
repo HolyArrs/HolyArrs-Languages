@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "Potřebuje vlastní pomocný kontejner. Stahuje hudbu z vašich odkazů na Spotify a YouTube a udržuje playlisty v souladu.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby a Plex na jedné stránce právě přehrávaného ve stylu Tautulli. Kdo se na co dívá, plus historie a statistiky.",
 	"plugins.about.language-checker": "Odmítá vydání, která HolyArrs nepřijme kvůli chybějícímu jazyku zvuku: zablokují se pro daný film či epizodu a hledá se znovu.",
+	"plugins.about.media-toolbox": "Překóduje video, uspořádá zvuk a titulky.",
 	"plugins.about.music-checks": "Kontroluje hudbu: každý soubor hraje do konce, počet a délky skladeb sedí s albem, tagy nahrávek souhlasí, volitelně AcoustID. Umí zastavit vadná stažení před importem.",
 	"plugins.about.navidrome": "Kdo právě poslouchá na Navidrome, plus historie poslechu a posledních 30 dní v číslech, na jedné stránce.",
 	"plugins.about.postarr": "Lepší plakáty a pozadí pro vaše filmy a seriály, s odznaky kvality a hodnocení, stále aktuální v HolyArrs, Plex, Emby a Jellyfin.",

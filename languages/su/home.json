@@ -278,6 +278,8 @@
 	"home.noneForSources": "can aya pikeun nu kapanggih ku indexer anjeun",
 	"home.addedTwice": "ditambahkeun dua kali",
 	"home.addedTwiceMany": "ditambahkeun dua kali",
+	"home.sendToCheck": "boga kiriman nu kudu dipariksa",
+	"home.sendToCheckMany": "boga kiriman-kiriman nu kudu dipariksa",
 	"home.notSetUpYet": "Can disetél",
 	"home.setUpToAdd": "Réngsékeun setélan awal pikeun nambahkeun {name}",
 	"home.comingThisWeek": "Datang minggu ieu",

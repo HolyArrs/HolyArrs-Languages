@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "បានពិនិត្យ 1 ម៉ោងមុន",
 	"sources.sites.checkedRecently": "បានពិនិត្យតិចជាងមួយម៉ោងមុន",
 	"sources.sites.anyLanguage": "ណាមួយ",
+	"sources.sites.noList": "HolyArrs មិនទាន់ទទួលបានបញ្ជីគេហទំព័រនៅឡើយទេ។ ពិនិត្យថាវាអាចភ្ជាប់អ៊ីនធឺណិតបាន រួចផ្ទុកឡើងវិញ។",
+	"sources.sites.noListRefresh": "ផ្ទុកបញ្ជីឡើងវិញ",
 	"sources.sites.count": "{n} គេហទំព័រ",
 	"sources.sites.countOf": "{n} ក្នុងចំណោម {all} គេហទំព័រ"
 }

@@ -278,6 +278,8 @@
 	"home.noneForSources": "kulang para sa nahahanap ng mga Indexer mo",
 	"home.addedTwice": "ay dalawang beses idinagdag",
 	"home.addedTwiceMany": "ay dalawang beses idinagdag",
+	"home.sendToCheck": "may padalang susuriin",
+	"home.sendToCheckMany": "may mga padalang susuriin",
 	"home.notSetUpYet": "Hindi pa naka-set up",
 	"home.setUpToAdd": "Tapusin ang setup para idagdag ang {name}",
 	"home.comingThisWeek": "Darating ngayong linggo",

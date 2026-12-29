@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} sudah wujud",
 	"library.tidy.whyTwo": "Dua fail akan mendapat nama {path}",
 	"library.tidy.whyHasMovie": "Folder {path} sudah ada filem",
+	"library.tidy.whyNoMovie": "Nampak seperti treler, sampel atau ekstra, dan filemnya bukan fail berselerak di sini",
 	"library.tidy.unmatched": "Tiada tahun dalam nama fail, dibiarkan seperti asal: {n}",
 	"library.tidy.move": "Alihkan fail",
 	"library.tidy.cancel": "Batal",

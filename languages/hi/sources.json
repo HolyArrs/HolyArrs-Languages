@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "1 घंटा पहले जाँचा गया",
 	"sources.sites.checkedRecently": "एक घंटे से कम समय पहले जाँचा गया",
 	"sources.sites.anyLanguage": "कोई भी",
+	"sources.sites.noList": "HolyArrs को अभी तक साइटों की सूची नहीं मिली। जांचें कि वह इंटरनेट तक पहुंच सकता है, फिर रीफ़्रेश करें।",
+	"sources.sites.noListRefresh": "सूची रीफ़्रेश करें",
 	"sources.sites.count": "{n} साइटें",
 	"sources.sites.countOf": "{all} में से {n} साइटें"
 }

@@ -278,6 +278,8 @@
 	"home.noneForSources": "indeksleyicilerinizin bulduğu şeyler için eksik",
 	"home.addedTwice": "iki kez eklendi",
 	"home.addedTwiceMany": "iki kez eklendi",
+	"home.sendToCheck": "için denetlenecek bir gönderim var",
+	"home.sendToCheckMany": "için denetlenecek gönderimler var",
 	"home.notSetUpYet": "Henüz ayarlanmadı",
 	"home.setUpToAdd": "{name} eklemek için kurulumu bitirin",
 	"home.comingThisWeek": "Bu hafta geliyor",

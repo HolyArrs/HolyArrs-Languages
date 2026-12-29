@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} вече съществува",
 	"library.tidy.whyTwo": "Два файла биха получили името {path}",
 	"library.tidy.whyHasMovie": "Папката {path} вече съдържа филм",
+	"library.tidy.whyNoMovie": "Прилича на трейлър, мостра или допълнение, а филмът му тук не е свободен файл",
 	"library.tidy.unmatched": "Без година в името на файла, оставени както са: {n}",
 	"library.tidy.move": "Премести файловете",
 	"library.tidy.cancel": "Отказ",

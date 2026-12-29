@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Iuj vicoj estas malŝaltitaj en ĉi tiu instalaĵo.",
 	"core.plain.noDownloader": "Viaj indeksiloj trovas elŝutojn, kiujn neniu el viaj elŝutiloj povas akcepti, do neniu povas esti sendita.",
 	"core.plain.sameDownloader": "Du elŝutiloj atingas la saman elŝutan aplikaĵon, do elŝutoj povas aperi duoble.",
+	"core.plain.unconfirmedSend": "HolyArrs ne povas scii, ĉu elŝuto alvenis. Kontrolu la elŝutilon.",
 	"core.plain.peopleCheck": "Ne eblas legi la uzantoliston de la aŭdvida servilo, do la kontoj de homoj forigitaj tie ne malŝaltiĝas ĉi tie.",
 	"core.plain.pluginImportCheck": "Kromprogramo ne povis kontroli finitan elŝuton, do ĝi estis importita sen kontrolo.",
 	"core.plain.deleted": "forviŝita",

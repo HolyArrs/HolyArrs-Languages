@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Invoervordering",
 	"migrate.youCanLeaveThis": "Jy kan hierdie bladsy verlaat. Die invoer gaan aan.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs het in veilige modus begin. Herbegin dit normaal om in te voer of ongedaan te maak. <a>Herbegin en skakel af</a>",
-	"migrate.sourcesAndDownloadersArrive": "Indekseerders en Aflaaiers kom gepouseer aan. Hulle kan nie jou tuisnetwerk bereik totdat jy Mag die plaaslike netwerk bereik aanskakel nie.",
+	"migrate.sourcesAndDownloadersArrive": "Indekseerders en Aflaaiers kom gepouseer aan totdat jy hulle hervat. Indekseerders kan nie jou tuisnetwerk bereik voordat jy \"Bereik die plaaslike netwerk\" aanskakel nie.",
 	"migrate.keyOrPasswordTo": "{n} sleutel of wagwoord om daarna weer in te tik",
 	"migrate.keysAndPasswordsTo": "{n} sleutels en wagwoorde om daarna weer in te tik",
 	"migrate.keysToAddAgain": "Sleutels om weer by te voeg",

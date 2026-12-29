@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "전용 도우미 컨테이너가 필요합니다. Spotify와 YouTube 링크에서 음악을 내려받고 재생목록을 원본과 똑같이 유지합니다.",
 	"plugins.about.jemplex": "Jemplex: Jellyfin, Emby, Plex를 하나의 재생 중 페이지에서, Tautulli 스타일로. 누가 무엇을 보는지, 기록과 통계까지.",
 	"plugins.about.language-checker": "오디오 언어가 없어 HolyArrs가 거부하는 릴리스를 걸러냅니다. 해당 영화나 에피소드에서 차단 목록에 올리고 다시 검색합니다.",
+	"plugins.about.media-toolbox": "영상을 변환하고 오디오와 자막을 정리합니다.",
 	"plugins.about.music-checks": "음악을 검사합니다: 모든 파일이 끝까지 재생되는지, 트랙 수와 길이가 앨범과 일치하는지, 녹음 태그가 맞는지 확인하며, AcoustID는 선택. 불량 다운로드를 막을 수 있습니다.",
 	"plugins.about.navidrome": "지금 Navidrome에서 누가 듣고 있는지, 청취 기록과 최근 30일 통계까지 한 페이지에서.",
 	"plugins.about.postarr": "영화와 시리즈를 위한 더 멋진 포스터와 배경. 화질과 평점 배지가 붙고, HolyArrs, Plex, Emby, Jellyfin에서 항상 최신으로 유지됩니다.",

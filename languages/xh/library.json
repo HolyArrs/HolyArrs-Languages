@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "{path} sele ikhona",
 	"library.tidy.whyTwo": "Iifayile ezimbini ziya kufumana igama elifanayo: {path}",
 	"library.tidy.whyHasMovie": "Ifolda {path} sele inemuvi",
+	"library.tidy.whyNoMovie": "Ibonakala iyitreyila, isampuli okanye into eyongezelelweyo, kwaye imuvi yayo ayiyofayile ingekho kwifolda yayo apha",
 	"library.tidy.unmatched": "Akukho nyaka egameni lefayile, ziyekwe zinjalo: {n}",
 	"library.tidy.move": "Shenxisa iifayile",
 	"library.tidy.cancel": "Rhoxisa",

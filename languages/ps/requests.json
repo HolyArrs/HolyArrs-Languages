@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "کیلي یې ونه منله",
 	"requests.outcome.why.broken": "مات دی",
 	"requests.outcome.why.botCheck": "د سایټ د بوټ ازموینې له خوا بند شو",
+	"requests.outcome.why.siteList": "د سایټونو لېست ته انتظار",
 	"requests.outcome.why.siteBan": "د HolyArrs پته نه مني",
 	"requests.outcome.why.paused": "ودرول شوی و",
 	"requests.kidMark.title": "دا کس د عمر حد لري",

@@ -278,6 +278,8 @@
 	"home.noneForSources": "ناقصة لما تجده مفهرساتك",
 	"home.addedTwice": "مضاف مرتين",
 	"home.addedTwiceMany": "مضافة مرتين",
+	"home.sendToCheck": "لديه إرسال يحتاج إلى فحص",
+	"home.sendToCheckMany": "لديه إرسالات تحتاج إلى فحص",
 	"home.notSetUpYet": "لم يُعدّ بعد",
 	"home.setUpToAdd": "أكمل الإعداد لإضافة {name}",
 	"home.comingThisWeek": "قادم هذا الأسبوع",

@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Progress ng import",
 	"migrate.youCanLeaveThis": "Puwede kang umalis sa pahinang ito. Magpapatuloy ang import.",
 	"migrate.holyarrsStartedInSafe2": "Nagsimula ang HolyArrs sa safe mode. I-restart ito nang normal para mag-import o mag-undo. <a>I-restart at I-shut Down</a>",
-	"migrate.sourcesAndDownloadersArrive": "Dumarating na naka-pause ang mga Indexer at Downloader. Hindi nila maaabot ang home network mo hangga't hindi mo ini-on ang Puwedeng maabot ang local network.",
+	"migrate.sourcesAndDownloadersArrive": "Dumarating na naka-pause ang mga Indexer at Downloader hanggang ituloy mo sila. Hindi maabot ng mga Indexer ang home network mo hangga't hindi mo ino-on ang “Abutin ang local network”.",
 	"migrate.keyOrPasswordTo": "{n} key o password na ita-type ulit pagkatapos",
 	"migrate.keysAndPasswordsTo": "{n} key at password na ita-type ulit pagkatapos",
 	"migrate.keysToAddAgain": "Mga key na idadagdag ulit",

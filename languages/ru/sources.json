@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Проверено 1 час назад",
 	"sources.sites.checkedRecently": "Проверено меньше часа назад",
 	"sources.sites.anyLanguage": "Любой",
+	"sources.sites.noList": "HolyArrs ещё не получил список сайтов. Проверьте, есть ли у него доступ в интернет, затем обновите.",
+	"sources.sites.noListRefresh": "Обновить список",
 	"sources.sites.count": "Сайтов: {n}",
 	"sources.sites.countOf": "Сайтов: {n} из {all}"
 }

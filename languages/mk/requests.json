@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "го одби клучот",
 	"requests.outcome.why.broken": "е расипан",
 	"requests.outcome.why.botCheck": "беше блокиран од проверката за ботови на страницата",
+	"requests.outcome.why.siteList": "се чека списокот со сајтови",
 	"requests.outcome.why.siteBan": "ја одбива адресата на HolyArrs",
 	"requests.outcome.why.paused": "беше паузиран",
 	"requests.kidMark.title": "Оваа личност има старосна граница",

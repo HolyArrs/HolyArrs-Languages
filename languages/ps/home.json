@@ -278,6 +278,8 @@
 	"home.noneForSources": "د هغه څه لپاره ورک دی چې ستاسو انډېکسرونه یې مومي",
 	"home.addedTwice": "دوه ځله زیات شوی",
 	"home.addedTwiceMany": "دوه ځله زیات شوي",
+	"home.sendToCheck": "د کتلو لپاره یو لېږل لري",
+	"home.sendToCheckMany": "د کتلو لپاره لېږل لري",
 	"home.notSetUpYet": "لا تنظیم شوی نه دی",
 	"home.setUpToAdd": "د {name} زیاتولو لپاره تنظیم بشپړ کړئ",
 	"home.comingThisWeek": "پدې اونۍ کې راځي",

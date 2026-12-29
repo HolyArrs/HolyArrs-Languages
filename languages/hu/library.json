@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} már létezik",
 	"library.tidy.whyTwo": "Két fájl kapná a(z) {path} nevet",
 	"library.tidy.whyHasMovie": "A(z) {path} mappában már van film",
+	"library.tidy.whyNoMovie": "Előzetesnek, mintának vagy extrának tűnik, és a filmje itt nincs különálló fájlként",
 	"library.tidy.unmatched": "Nincs évszám a fájlnévben, változatlanul maradnak: {n}",
 	"library.tidy.move": "Fájlok áthelyezése",
 	"library.tidy.cancel": "Mégse",

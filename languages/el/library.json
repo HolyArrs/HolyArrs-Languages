@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "Το {path} υπάρχει ήδη",
 	"library.tidy.whyTwo": "Δύο αρχεία θα έπαιρναν το όνομα {path}",
 	"library.tidy.whyHasMovie": "Ο φάκελος {path} έχει ήδη ταινία",
+	"library.tidy.whyNoMovie": "Μοιάζει με τρέιλερ, δείγμα ή επιπλέον υλικό, και η ταινία του δεν υπάρχει εδώ ως ελεύθερο αρχείο",
 	"library.tidy.unmatched": "Χωρίς έτος στο όνομα αρχείου, μένουν ως έχουν: {n}",
 	"library.tidy.move": "Μετακίνηση αρχείων",
 	"library.tidy.cancel": "Ακύρωση",

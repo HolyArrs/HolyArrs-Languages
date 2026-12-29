@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "το κλειδί απορρίφθηκε",
 	"requests.outcome.why.broken": "είναι χαλασμένο",
 	"requests.outcome.why.botCheck": "αποκλείστηκε από τον έλεγχο bot του ιστότοπου",
+	"requests.outcome.why.siteList": "σε αναμονή της λίστας ιστότοπων",
 	"requests.outcome.why.siteBan": "απορρίπτει τη διεύθυνση του HolyArrs",
 	"requests.outcome.why.paused": "τέθηκε σε παύση",
 	"requests.kidMark.title": "Αυτό το άτομο έχει ηλικιακό όριο",

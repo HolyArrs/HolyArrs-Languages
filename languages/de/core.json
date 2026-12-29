@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Einige Reihen sind in dieser Installation aus.",
 	"core.plain.noDownloader": "Deine Indexer finden Downloads, die kein eingerichteter Downloader annehmen kann, daher kann keiner gesendet werden.",
 	"core.plain.sameDownloader": "Zwei Downloader erreichen dieselbe Download-App, daher können Downloads doppelt erscheinen.",
+	"core.plain.unconfirmedSend": "HolyArrs kann nicht erkennen, ob ein Download angekommen ist. Prüfe den Downloader.",
 	"core.plain.peopleCheck": "Die Benutzerliste des Medienservers ist nicht lesbar, daher werden dort entfernte Personen hier nicht ausgeschaltet.",
 	"core.plain.pluginImportCheck": "Ein Plugin konnte einen fertigen Download nicht prüfen, daher wurde er ungeprüft importiert.",
 	"core.plain.deleted": "gelöscht",

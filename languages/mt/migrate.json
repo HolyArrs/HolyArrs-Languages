@@ -197,7 +197,7 @@
 	"migrate.moveProgress": "Progress tal-importazzjoni",
 	"migrate.youCanLeaveThis": "Tista' tħalli din il-paġna. L-importazzjoni tkompli.",
 	"migrate.holyarrsStartedInSafe2": "HolyArrs beda fil-modalità sigura. Irristartjah b'mod normali biex timporta jew treġġa' lura. <a>Irristartja u itfi</a>",
-	"migrate.sourcesAndDownloadersArrive": "L-indexers u d-downloaders jaslu sospiżi. Ma jistgħux jilħqu n-netwerk tad-dar tiegħek sa ma tixgħel “Aċċess għan-netwerk lokali”.",
+	"migrate.sourcesAndDownloadersArrive": "Indexers u Downloaders jaslu sospiżi sakemm tkomplihom. Indexers ma jistgħux jilħqu n-netwerk tad-dar tiegħek sakemm tixgħel \"Aċċess għan-netwerk lokali\".",
 	"migrate.keyOrPasswordTo": "{n} ċavetta jew password li trid terġa' tikteb wara",
 	"migrate.keysAndPasswordsTo": "Ċwievet u passwords li trid terġa' tikteb wara: {n}",
 	"migrate.keysToAddAgain": "Ċwievet li trid terġa' żżid",

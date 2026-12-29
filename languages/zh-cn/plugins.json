@@ -113,6 +113,7 @@
 	"plugins.about.hymnarr": "需要单独的辅助容器。从你的 Spotify 和 YouTube 链接下载音乐，并让播放列表保持同步。",
 	"plugins.about.jemplex": "Jemplex：将 Jellyfin、Emby 和 Plex 汇集到一个正在播放页面，类似 Tautulli。谁在看什么，另有历史和统计。",
 	"plugins.about.language-checker": "拒绝 HolyArrs 因缺少音频语言而不接受的版本，将其在该电影或剧集中加入黑名单并重新搜索。",
+	"plugins.about.media-toolbox": "转码视频，整理音频和字幕。",
 	"plugins.about.music-checks": "检查你的音乐：每个文件都能完整播放，曲目数和时长与专辑一致，录音标签正确，可选 AcoustID 匹配。可在导入前拦下有问题的下载。",
 	"plugins.about.navidrome": "谁正在用 Navidrome 听歌，另有收听历史和最近 30 天的数据，都在一个页面上。",
 	"plugins.about.postarr": "为你的电影和剧集换上更好看的海报和背景，带有画质和评分徽章，并在 HolyArrs、Plex、Emby 和 Jellyfin 中保持最新。",

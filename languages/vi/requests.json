@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "đã bị từ chối khóa",
 	"requests.outcome.why.broken": "bị hỏng",
 	"requests.outcome.why.botCheck": "đã bị kiểm tra bot của trang chặn",
+	"requests.outcome.why.siteList": "đang chờ danh sách trang",
 	"requests.outcome.why.siteBan": "từ chối địa chỉ của HolyArrs",
 	"requests.outcome.why.paused": "đã bị tạm dừng",
 	"requests.kidMark.title": "Người này có giới hạn độ tuổi",

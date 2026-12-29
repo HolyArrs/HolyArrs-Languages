@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "በዚህ ጭነት ላይ አንዳንድ ረድፎች ጠፍተዋል።",
 	"core.plain.noDownloader": "ኢንዴክሰሮችዎ ያዘጋጁት ማንኛውም አውራጅ ሊቀበላቸው የማይችሉ ውርዶችን ያገኛሉ፣ ስለዚህ አንዱም ሊላክ አይችልም።",
 	"core.plain.sameDownloader": "ሁለት አውራጆች አንድ ዓይነት የማውረጃ መተግበሪያ ይደርሳሉ፣ ስለዚህ ማውረዶች ሁለት ጊዜ ሊታዩ ይችላሉ።",
+	"core.plain.unconfirmedSend": "HolyArrs ማውረዱ መድረሱን ማወቅ አልቻለም። አውራጁን ይፈትሹ።",
 	"core.plain.peopleCheck": "የሚዲያ አገልጋዩ የተጠቃሚ ዝርዝር ሊነበብ አይችልም፣ ስለዚህ እዚያ የተወገዱ ሰዎች እዚህ አልጠፉም።",
 	"core.plain.pluginImportCheck": "አንድ ተሰኪ የተጠናቀቀ ማውረድን መፈተሽ አልቻለም፣ ስለዚህ ሳይፈተሽ ገብቷል።",
 	"core.plain.deleted": "ተሰርዟል",

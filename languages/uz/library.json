@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} allaqachon bor",
 	"library.tidy.whyTwo": "Ikki fayl {path} nomini olardi",
 	"library.tidy.whyHasMovie": "{path} jildida allaqachon film bor",
+	"library.tidy.whyNoMovie": "Treyler, namuna yoki qo‘shimcha materialga o‘xshaydi, filmi esa bu yerda alohida fayl emas",
 	"library.tidy.unmatched": "Fayl nomida yil yo‘q, o‘z holicha qoldi: {n}",
 	"library.tidy.move": "Fayllarni ko‘chirish",
 	"library.tidy.cancel": "Bekor qilish",

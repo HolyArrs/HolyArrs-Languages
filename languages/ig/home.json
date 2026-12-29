@@ -278,6 +278,8 @@
 	"home.noneForSources": "adịghị maka ihe indeksa gị na-achọta",
 	"home.addedTwice": "e tinyere ya ugboro abụọ",
 	"home.addedTwiceMany": "e tinyere ha ugboro abụọ",
+	"home.sendToCheck": "nwere nziga a ga-enyocha",
+	"home.sendToCheckMany": "nwere nziga dị iche iche a ga-enyocha",
 	"home.notSetUpYet": "Ahazibeghị ya",
 	"home.setUpToAdd": "Mechaa nhazi mbụ ka i tinye {name}",
 	"home.comingThisWeek": "Na-abịa n'izu a",

@@ -278,6 +278,8 @@
 	"home.noneForSources": "आपके इंडेक्सर जो ढूँढते हैं उसके लिए नहीं है",
 	"home.addedTwice": "दो बार जोड़ा गया है",
 	"home.addedTwiceMany": "दो बार जोड़े गए हैं",
+	"home.sendToCheck": "में जांचने के लिए एक भेजा गया डाउनलोड है",
+	"home.sendToCheckMany": "में जांचने के लिए भेजे गए डाउनलोड हैं",
 	"home.notSetUpYet": "अभी सेट अप नहीं हुआ",
 	"home.setUpToAdd": "{name} जोड़ने के लिए सेटअप पूरा करें",
 	"home.comingThisWeek": "इस हफ़्ते आ रहा है",

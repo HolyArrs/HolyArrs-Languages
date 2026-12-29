@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} on jo olemassa",
 	"library.tidy.whyTwo": "Kaksi tiedostoa saisi nimen {path}",
 	"library.tidy.whyHasMovie": "Kansiossa {path} on jo elokuva",
+	"library.tidy.whyNoMovie": "Näyttää trailerilta, näytteeltä tai lisämateriaalilta, eikä sen elokuva ole täällä irtotiedostona",
 	"library.tidy.unmatched": "Tiedostonimessä ei ole vuotta, jätetty ennalleen: {n}",
 	"library.tidy.move": "Siirrä tiedostot",
 	"library.tidy.cancel": "Peruuta",

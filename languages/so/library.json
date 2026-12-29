@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "{path} hore ayuu halkaas ugu jiraa",
 	"library.tidy.whyTwo": "Laba fayl ayaa yeelan lahaa magaca {path}",
 	"library.tidy.whyHasMovie": "Galka {path} hore ayaa filim ugu jiraa",
+	"library.tidy.whyNoMovie": "Waxay u egtahay trailer, tusaale ama wax dheeraad ah, filimkeeduna halkan kuma jiro fayl gooni ah",
 	"library.tidy.unmatched": "Magaca faylka sannad kuma jiro, sidoodii ayaa loo daayay: {n}",
 	"library.tidy.move": "Wareeji faylasha",
 	"library.tidy.cancel": "Baaji",

@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "มี {path} อยู่แล้ว",
 	"library.tidy.whyTwo": "ไฟล์สองไฟล์จะได้ชื่อ {path}",
 	"library.tidy.whyHasMovie": "โฟลเดอร์ {path} มีภาพยนตร์อยู่แล้ว",
+	"library.tidy.whyNoMovie": "ดูเหมือนตัวอย่างหนัง ไฟล์แซมเปิล หรือส่วนเสริม และภาพยนตร์ของมันไม่ได้เป็นไฟล์เดี่ยวอยู่ที่นี่",
 	"library.tidy.unmatched": "ไม่มีปีในชื่อไฟล์ ปล่อยไว้ตามเดิม: {n}",
 	"library.tidy.move": "ย้ายไฟล์",
 	"library.tidy.cancel": "ยกเลิก",

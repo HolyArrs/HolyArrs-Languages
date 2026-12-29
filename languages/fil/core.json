@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Naka-off ang ilang row sa installation na ito.",
 	"core.plain.noDownloader": "Nakakahanap ang mga Indexer mo ng download na walang Downloader mong kayang tumanggap, kaya walang maipapadala.",
 	"core.plain.sameDownloader": "Dalawang Downloader ang umaabot sa iisang download app, kaya puwedeng dalawang beses lumabas ang mga download.",
+	"core.plain.unconfirmedSend": "Hindi matukoy ng HolyArrs kung dumating ang isang download. Tingnan ang Downloader.",
 	"core.plain.peopleCheck": "Hindi mabasa ang listahan ng user ng media server, kaya hindi pinapatay dito ang mga inalis doon.",
 	"core.plain.pluginImportCheck": "Hindi nasuri ng isang plugin ang isang tapos nang download, kaya na-import ito nang hindi nasusuri.",
 	"core.plain.deleted": "binura",

@@ -278,6 +278,8 @@
 	"home.noneForSources": "აკლია იმისთვის, რასაც თქვენი ინდექსერები პოულობენ",
 	"home.addedTwice": "ორჯერაა დამატებული",
 	"home.addedTwiceMany": "ორჯერაა დამატებული",
+	"home.sendToCheck": "აქვს შესამოწმებელი გაგზავნა",
+	"home.sendToCheckMany": "აქვთ შესამოწმებელი გაგზავნები",
 	"home.notSetUpYet": "ჯერ არ არის დაყენებული",
 	"home.setUpToAdd": "დაასრულეთ დაყენება, რომ დაამატოთ {name}",
 	"home.comingThisWeek": "მოდის ამ კვირაში",

@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Eminye imiqolo ivaliwe kolu fakelo.",
 	"core.plain.noDownloader": "Ii-indexer zakho zifumana iidawunlowudi ezingenakuthathwa nasisiphi na isidawunlowudi osisetileyo, ngoko akukho nanye enokuthunyelwa.",
 	"core.plain.sameDownloader": "Izidawunlowudi ezibini zifikelela kwi-app yokudawunlowuda efanayo, ngoko iidawunlowudi zisenokubonakala kabini.",
+	"core.plain.unconfirmedSend": "I-HolyArrs ayikwazi ukutsho ukuba idawunlowudi ifikile na. Hlola isidawunlowudi.",
 	"core.plain.peopleCheck": "Uluhlu lwabasebenzisi lweseva yemidiya alufundeki, ngoko ii-akhawunti zabantu abasuswe apho azivalwa apha.",
 	"core.plain.pluginImportCheck": "Enye iplagini ayikwazanga ukuhlola idawunlowudi egqityiweyo, ngoko idawunlowudi ingeniswe ingahlolwanga.",
 	"core.plain.deleted": "i-akhawunti icinyiwe",

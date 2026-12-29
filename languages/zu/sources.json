@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Kuhlolwe ehoreni eli-1 eledlule",
 	"sources.sites.checkedRecently": "Kuhlolwe esikhathini esingaphansi kwehora esidlule",
 	"sources.sites.anyLanguage": "Noma yiluphi",
+	"sources.sites.noList": "I-HolyArrs ayikalutholi uhlu lwamasayithi. Hlola ukuthi iyakwazi ukufinyelela i-inthanethi, bese uvuselela.",
+	"sources.sites.noListRefresh": "Vuselela uhlu",
 	"sources.sites.count": "Amasayithi angu-{n}",
 	"sources.sites.countOf": "Amasayithi angu-{n} kwangu-{all}"
 }

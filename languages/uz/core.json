@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Bu oʻrnatishda baʼzi qatorlar oʻchirilgan.",
 	"core.plain.noDownloader": "Indekserlaringiz siz sozlagan hech bir Yuklovchi qabul qila olmaydigan yuklamalarni topmoqda, shuning uchun hech biri yuborilmaydi.",
 	"core.plain.sameDownloader": "Ikki Yuklagich bitta yuklab olish ilovasiga ulanadi, shuning uchun yuklamalar ikki marta koʻrinishi mumkin.",
+	"core.plain.unconfirmedSend": "HolyArrs yuklama yetib kelgan-kelmaganini aniqlay olmaydi. Yuklovchini tekshiring.",
 	"core.plain.peopleCheck": "Media serverning foydalanuvchilar roʻyxatini oʻqib boʻlmayapti, shuning uchun u yerda olib tashlangan odamlar bu yerda oʻchirilmaydi.",
 	"core.plain.pluginImportCheck": "Plagin tugagan yuklamani tekshira olmadi, shuning uchun u tekshirilmasdan import qilindi.",
 	"core.plain.deleted": "oʻchirilgan",

@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "koncina ditolak",
 	"requests.outcome.why.broken": "ruksak",
 	"requests.outcome.why.botCheck": "diblokir ku pamariksaan bot di situsna",
+	"requests.outcome.why.siteList": "nungguan daptar situs",
 	"requests.outcome.why.siteBan": "nolak alamat HolyArrs",
 	"requests.outcome.why.paused": "keur dijeda",
 	"requests.kidMark.title": "Jalma ieu boga wates umur",

@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} មានរួចហើយ",
 	"library.tidy.whyTwo": "ឯកសារពីរនឹងមានឈ្មោះ {path}",
 	"library.tidy.whyHasMovie": "ថត {path} មានភាពយន្តនៅក្នុងរួចហើយ",
+	"library.tidy.whyNoMovie": "មើលទៅដូចជាវីដេអូណែនាំ គំរូ ឬផ្នែកបន្ថែម ហើយភាពយន្តរបស់វាមិនមែនជាឯកសាររាយនៅទីនេះទេ",
 	"library.tidy.unmatched": "គ្មានឆ្នាំក្នុងឈ្មោះឯកសារ ទុកនៅដដែល៖ {n}",
 	"library.tidy.move": "ផ្លាស់ទីឯកសារ",
 	"library.tidy.cancel": "បោះបង់",

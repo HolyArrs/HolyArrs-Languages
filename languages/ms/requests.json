@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "kunci ditolak",
 	"requests.outcome.why.broken": "rosak",
 	"requests.outcome.why.botCheck": "disekat oleh semakan bot laman itu",
+	"requests.outcome.why.siteList": "menunggu senarai laman",
 	"requests.outcome.why.siteBan": "menolak alamat HolyArrs",
 	"requests.outcome.why.paused": "dijeda",
 	"requests.kidMark.title": "Orang ini mempunyai had umur",

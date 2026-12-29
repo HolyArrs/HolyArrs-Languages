@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Nekatere vrstice so v tej namestitvi izklopljene.",
 	"core.plain.noDownloader": "Vaši indekserji najdejo prenose, ki jih noben nastavljen prenašalnik ne more sprejeti, zato nobenega ni mogoče poslati.",
 	"core.plain.sameDownloader": "Dva prenašalnika dosežeta isto aplikacijo za prenose, zato so lahko prenosi prikazani dvakrat.",
+	"core.plain.unconfirmedSend": "HolyArrs ne more ugotoviti, ali je prenos prispel. Preveri prenašalnik.",
 	"core.plain.peopleCheck": "Seznama uporabnikov medijskega strežnika ni mogoče prebrati, zato osebe, odstranjene tam, tukaj niso izklopljene.",
 	"core.plain.pluginImportCheck": "Vtičnik ni mogel preveriti končanega prenosa, zato je bil uvožen nepreverjen.",
 	"core.plain.deleted": "izbrisano",

@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Đã kiểm tra 1 giờ trước",
 	"sources.sites.checkedRecently": "Đã kiểm tra chưa đầy một giờ trước",
 	"sources.sites.anyLanguage": "Bất kỳ",
+	"sources.sites.noList": "HolyArrs chưa lấy được danh sách trang. Hãy kiểm tra xem nó có vào được internet không, rồi làm mới.",
+	"sources.sites.noListRefresh": "Làm mới danh sách",
 	"sources.sites.count": "{n} trang",
 	"sources.sites.countOf": "{n} / {all} trang"
 }

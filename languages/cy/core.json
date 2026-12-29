@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Mae rhai rhesi i ffwrdd ar y gosodiad hwn.",
 	"core.plain.noDownloader": "Mae eich Mynegeiwyr yn dod o hyd i lawrlwythiadau na all unrhyw Lawrlwythwr rydych wedi'i osod eu cymryd, felly ni ellir anfon dim.",
 	"core.plain.sameDownloader": "Mae dau Lawrlwythwr yn cyrraedd yr un ap lawrlwytho, felly gall lawrlwythiadau ymddangos ddwywaith.",
+	"core.plain.unconfirmedSend": "Ni all HolyArrs ddweud a gyrhaeddodd lawrlwythiad. Gwiriwch y Lawrlwythwr.",
 	"core.plain.peopleCheck": "Does dim modd darllen rhestr defnyddwyr y gweinydd cyfryngau, felly dydy pobl a dynnwyd yno ddim yn cael eu diffodd yma.",
 	"core.plain.pluginImportCheck": "Methodd ategyn â gwirio lawrlwythiad gorffenedig, felly cafodd ei fewnforio heb ei wirio.",
 	"core.plain.deleted": "wedi'i ddileu",

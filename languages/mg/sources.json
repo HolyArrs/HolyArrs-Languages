@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Voamarina 1 ora lasa izay",
 	"sources.sites.checkedRecently": "Voamarina latsaky ny iray ora lasa izay",
 	"sources.sites.anyLanguage": "Izay misy",
+	"sources.sites.noList": "Mbola tsy azon'ny HolyArrs ny lisitry ny tranonkala. Hamarino raha mahazo internet izy, dia alao indray.",
+	"sources.sites.noListRefresh": "Alao indray ny lisitra",
 	"sources.sites.count": "tranonkala {n}",
 	"sources.sites.countOf": "tranonkala {n} amin'ny {all}"
 }

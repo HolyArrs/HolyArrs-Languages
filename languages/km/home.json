@@ -278,6 +278,8 @@
 	"home.noneForSources": "បាត់សម្រាប់អ្វីដែលអ៊ីនដិចស័ររបស់អ្នករកឃើញ",
 	"home.addedTwice": "ត្រូវបានបន្ថែមពីរដង",
 	"home.addedTwiceMany": "ត្រូវបានបន្ថែមពីរដង",
+	"home.sendToCheck": "មានការផ្ញើមួយត្រូវពិនិត្យ",
+	"home.sendToCheckMany": "មានការផ្ញើត្រូវពិនិត្យ",
 	"home.notSetUpYet": "មិនទាន់រៀបចំ",
 	"home.setUpToAdd": "បញ្ចប់ការរៀបចំដើម្បីបន្ថែម {name}",
 	"home.comingThisWeek": "នឹងមកដល់សប្ដាហ៍នេះ",

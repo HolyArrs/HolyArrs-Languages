@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Sumar raðir eru slökktar í þessari uppsetningu.",
 	"core.plain.noDownloader": "Indexerarnir þínir finna niðurhöl sem enginn niðurhalari þinn getur tekið við, svo ekkert er hægt að senda.",
 	"core.plain.sameDownloader": "Tveir niðurhalarar ná í sama niðurhalsforrit, svo niðurhöl geta birst tvisvar.",
+	"core.plain.unconfirmedSend": "HolyArrs getur ekki sagt hvort niðurhal barst. Athugaðu niðurhalarann.",
 	"core.plain.peopleCheck": "Ekki er hægt að lesa notendalista miðlaþjónsins, svo ekki er slökkt hér á þeim sem voru fjarlægðir þar.",
 	"core.plain.pluginImportCheck": "Viðbót gat ekki athugað lokið niðurhal, svo það var flutt inn óathugað.",
 	"core.plain.deleted": "eytt",

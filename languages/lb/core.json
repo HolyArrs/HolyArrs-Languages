@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "E puer Reie sinn an dëser Installatioun aus.",
 	"core.plain.noDownloader": "Deng Indexere fannen Downloads, déi keen Downloader, deen s de ageriicht hues, unhuele kann. Dofir ka keen dovu geschéckt ginn.",
 	"core.plain.sameDownloader": "Zwee Downloaderen erreechen déi selwecht Download-App, dofir kënnen Downloads duebel optauchen.",
+	"core.plain.unconfirmedSend": "HolyArrs kann net soen, ob en Download ukomm ass. Kuck den Downloader no.",
 	"core.plain.peopleCheck": "D'Benotzerlëscht vum Medieserver kann net gelies ginn, dofir gi Leit, déi do ewechgeholl goufen, hei net desaktivéiert.",
 	"core.plain.pluginImportCheck": "E Plugin konnt e fäerdegen Download net kontrolléieren, dofir gouf en onkontrolléiert importéiert.",
 	"core.plain.deleted": "geläscht",

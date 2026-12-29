@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} دمخه هلته دی",
 	"library.tidy.whyTwo": "دوه فایلونه به د {path} نوم ترلاسه کړي",
 	"library.tidy.whyHasMovie": "فولډر {path} دمخه یو فلم لري",
+	"library.tidy.whyNoMovie": "د ټریلر، نمونې یا اضافي په څېر ښکاري، او فلم یې دلته له فولډر بهر د فایل په توګه نشته",
 	"library.tidy.unmatched": "د فایل په نوم کې کال نشته، همداسې پرېښودل شول: {n}",
 	"library.tidy.move": "فایلونه وخوځوئ",
 	"library.tidy.cancel": "لغوه",

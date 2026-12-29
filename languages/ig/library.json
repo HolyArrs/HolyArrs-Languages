@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "{path} dịlarị ebe ahụ",
 	"library.tidy.whyTwo": "Faịlụ abụọ ga-enweta aha {path}",
 	"library.tidy.whyHasMovie": "Folda {path} enweelarị ihe nkiri na ya",
+	"library.tidy.whyNoMovie": "Ọ dị ka trela, ihe nlele ma ọ bụ vidiyo mgbakwunye, ihe nkiri ya anọghịkwa ebe a dị ka faịlụ na-enweghị folda nke ya",
 	"library.tidy.unmatched": "Ndị na-enweghị afọ n'aha faịlụ, a hapụrụ ha otu ha dị: {n}",
 	"library.tidy.move": "Bugharịa faịlụ",
 	"library.tidy.cancel": "Kagbuo",

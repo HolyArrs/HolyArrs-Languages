@@ -218,6 +218,7 @@
 	"requests.outcome.why.keyRefused": "kò gba kọ́kọ́rọ́ náà",
 	"requests.outcome.why.broken": "ti bàjẹ́",
 	"requests.outcome.why.botCheck": "ni àyẹ̀wò bot ìkànnì náà dí lọ́nà",
+	"requests.outcome.why.siteList": "ó ń retí àtòkọ ìkànnì",
 	"requests.outcome.why.siteBan": "kò gba àdírẹ́ẹ̀sì HolyArrs",
 	"requests.outcome.why.paused": "dúró ná",
 	"requests.kidMark.title": "Ẹni yìí ní gbèdéke ọjọ́ orí",

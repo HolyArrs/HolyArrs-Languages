@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} že obstaja",
 	"library.tidy.whyTwo": "Dve datoteki bi dobili ime {path}",
 	"library.tidy.whyHasMovie": "V mapi {path} je že film",
+	"library.tidy.whyNoMovie": "Videti je kot napovednik, vzorec ali dodatek, njegovega filma pa tukaj ni med posameznimi datotekami",
 	"library.tidy.unmatched": "Brez letnice v imenu datoteke, ostanejo, kot so: {n}",
 	"library.tidy.move": "Premakni datoteke",
 	"library.tidy.cancel": "Prekliči",

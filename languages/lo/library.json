@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "ມີ {path} ຢູ່ບ່ອນນັ້ນແລ້ວ",
 	"library.tidy.whyTwo": "2 ໄຟລ໌ຈະໄດ້ຊື່ດຽວກັນ {path}",
 	"library.tidy.whyHasMovie": "ໂຟນເດີ {path} ມີຮູບເງົາຢູ່ແລ້ວ",
+	"library.tidy.whyNoMovie": "ເບິ່ງຄືເທຣເລີ, ຕົວຢ່າງ ຫຼື ສິ່ງເພີ່ມເຕີມ, ແລະ ຮູບເງົາຂອງມັນບໍ່ໄດ້ເປັນໄຟລ໌ດ່ຽວຢູ່ບ່ອນນີ້",
 	"library.tidy.unmatched": "ບໍ່ມີປີໃນຊື່ໄຟລ໌, ປະໄວ້ຄືເກົ່າ: {n}",
 	"library.tidy.move": "ຍ້າຍໄຟລ໌",
 	"library.tidy.cancel": "ຍົກເລີກ",

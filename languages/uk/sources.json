@@ -155,6 +155,8 @@
 	"sources.sites.checkedHour": "Перевірено 1 годину тому",
 	"sources.sites.checkedRecently": "Перевірено менше години тому",
 	"sources.sites.anyLanguage": "Будь-яка",
+	"sources.sites.noList": "HolyArrs ще не отримав список сайтів. Перевір, чи він має доступ до інтернету, а потім онови.",
+	"sources.sites.noListRefresh": "Оновити список",
 	"sources.sites.count": "Сайтів: {n}",
 	"sources.sites.countOf": "Сайтів: {n} із {all}"
 }

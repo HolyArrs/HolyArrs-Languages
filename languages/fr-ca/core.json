@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Certaines lignes sont désactivées sur cette installation.",
 	"core.plain.noDownloader": "Vos indexeurs trouvent des téléchargements qu'aucun de vos téléchargeurs ne peut prendre, donc aucun ne peut être envoyé.",
 	"core.plain.sameDownloader": "Deux Téléchargeurs joignent la même appli de téléchargement, donc des téléchargements peuvent apparaître en double.",
+	"core.plain.unconfirmedSend": "HolyArrs ne peut pas savoir si un téléchargement est arrivé. Vérifiez le téléchargeur.",
 	"core.plain.peopleCheck": "La liste d'utilisateurs du serveur multimédia est illisible, donc les personnes retirées là-bas ne sont pas désactivées ici.",
 	"core.plain.pluginImportCheck": "Un plugiciel n'a pas pu vérifier un téléchargement terminé, donc il a été importé sans vérification.",
 	"core.plain.deleted": "supprimé",

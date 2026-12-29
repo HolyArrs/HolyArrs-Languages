@@ -496,6 +496,7 @@
 	"library.tidy.whyExists": "Efa misy ny {path}",
 	"library.tidy.whyTwo": "Rakitra roa no hahazo ny anarana {path}",
 	"library.tidy.whyHasMovie": "Efa misy sarimihetsika ao amin'ny lahatahiry {path}",
+	"library.tidy.whyNoMovie": "Toa santionany, sombiny fanandramana na fanampiny izy, ary ny sarimihetsiny dia tsy rakitra miparitaka eto",
 	"library.tidy.unmatched": "Tsy misy taona ny anaran'ny rakitra, ka tsy kitihina: {n}",
 	"library.tidy.move": "Afindrao ny rakitra",
 	"library.tidy.cancel": "Foano",

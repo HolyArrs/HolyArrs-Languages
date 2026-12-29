@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Nogle rækker er slået fra på denne installation.",
 	"core.plain.noDownloader": "Dine indekserere finder downloads, som ingen opsat downloader kan tage, så ingen kan sendes.",
 	"core.plain.sameDownloader": "To Downloadere når den samme download-app, så downloads kan blive vist to gange.",
+	"core.plain.unconfirmedSend": "HolyArrs kan ikke se, om en download nåede frem. Tjek downloaderen.",
 	"core.plain.peopleCheck": "Medieserverens brugerliste kan ikke læses, så personer fjernet der slås ikke fra her.",
 	"core.plain.pluginImportCheck": "Et plugin kunne ikke tjekke en færdig download, så den blev importeret uden tjek.",
 	"core.plain.deleted": "slettet",

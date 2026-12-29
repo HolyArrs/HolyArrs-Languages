@@ -136,6 +136,7 @@
 	"core.api.sourceOff": "Disa rreshta janë të çaktivizuar në këtë instalim.",
 	"core.plain.noDownloader": "Indeksuesit e tu gjejnë shkarkime që asnjë shkarkues i konfiguruar nuk mund t'i marrë, ndaj asnjë nuk mund të dërgohet.",
 	"core.plain.sameDownloader": "Dy Shkarkues lidhen me të njëjtin aplikacion shkarkimi, ndaj shkarkimet mund të shfaqen dy herë.",
+	"core.plain.unconfirmedSend": "HolyArrs nuk mund ta dallojë nëse një shkarkim mbërriti. Kontrollo Shkarkuesin.",
 	"core.plain.peopleCheck": "Lista e përdoruesve të serverit të medias nuk mund të lexohet, ndaj njerëzit e hequr atje nuk çaktivizohen këtu.",
 	"core.plain.pluginImportCheck": "Një shtojcë nuk mundi të kontrollonte një shkarkim të përfunduar, ndaj u importua pa kontroll.",
 	"core.plain.deleted": "fshirë",

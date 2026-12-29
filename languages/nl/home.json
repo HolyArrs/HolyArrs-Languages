@@ -278,6 +278,8 @@
 	"home.noneForSources": "ontbreekt voor wat je indexers vinden",
 	"home.addedTwice": "is twee keer toegevoegd",
 	"home.addedTwiceMany": "zijn twee keer toegevoegd",
+	"home.sendToCheck": "heeft een verzending om te controleren",
+	"home.sendToCheckMany": "hebben verzendingen om te controleren",
 	"home.notSetUpYet": "Nog niet ingesteld",
 	"home.setUpToAdd": "Rond de installatie af om {name} toe te voegen",
 	"home.comingThisWeek": "Deze week",

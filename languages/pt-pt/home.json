@@ -278,6 +278,8 @@
 	"home.noneForSources": "em falta para o que os seus indexadores encontram",
 	"home.addedTwice": "está adicionado duas vezes",
 	"home.addedTwiceMany": "estão adicionados duas vezes",
+	"home.sendToCheck": "tem um envio para verificar",
+	"home.sendToCheckMany": "têm envios para verificar",
 	"home.notSetUpYet": "Ainda não configurado",
 	"home.setUpToAdd": "Conclua a configuração para adicionar {name}",
 	"home.comingThisWeek": "Chega esta semana",

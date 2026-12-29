@@ -490,6 +490,7 @@
 	"library.tidy.whyExists": "{path} ஏற்கனவே உள்ளது",
 	"library.tidy.whyTwo": "இரண்டு கோப்புகளுக்கு {path} என்ற பெயர் கிடைக்கும்",
 	"library.tidy.whyHasMovie": "{path} கோப்புறையில் ஏற்கனவே ஒரு திரைப்படம் உள்ளது",
+	"library.tidy.whyNoMovie": "இது டிரெய்லர், மாதிரி அல்லது கூடுதல் பகுதி போலத் தெரிகிறது; அதன் திரைப்படம் இங்கு தனிக் கோப்பாக இல்லை",
 	"library.tidy.unmatched": "கோப்புப் பெயரில் ஆண்டு இல்லை, அப்படியே விடப்பட்டவை: {n}",
 	"library.tidy.move": "கோப்புகளை நகர்த்து",
 	"library.tidy.cancel": "ரத்துசெய்",
