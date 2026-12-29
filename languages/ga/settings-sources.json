@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID úsáideora",
 	"settings.sources.siteUserHint": "Oscail do phróifíl ar an suíomh. Is é d'ID úsáideora an uimhir i seoladh an leathanaigh.",
 	"settings.sources.siteLoginLabel": "Logáil isteach le",
-	"settings.sources.siteLoginPasskey": "ID úsáideora + passkey (RSS, molta)",
 	"settings.sources.siteLoginCookie": "Fianán brabhsálaí (mar Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Ainm úsáideora agus pasfhocal",
 	"settings.sources.siteNameLabel": "Ainm úsáideora",

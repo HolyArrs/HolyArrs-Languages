@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "ਪਲੱਗਇਨ ਦੇ ਕੰਮ ਕਰਦਿਆਂ ਫਾਈਲਾਂ ਬਦਲ ਗਈਆਂ",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes ਡਾਊਨਲੋਡਰ ਦੀਆਂ ਆਪਣੀਆਂ ਆਈਟਮ ਆਈਡੀ ਹਨ",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes ਨੂੰ 1 ਤੋਂ 1000 ਆਈਟਮ ਆਈਡੀ ਚਾਹੀਦੀਆਂ ਹਨ",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs ਇਹ ਡਾਊਨਲੋਡਰ ਬਦਲ ਸਕਦਾ ਹੈ: ਇਸ ਦੀ ਥਾਂ ਜੌਬ ਹਟਾਓ",
 	"server.downloads.only-finished-or-failed-jobs-can": "ਸਿਰਫ਼ ਮੁਕੰਮਲ ਜਾਂ ਫ਼ੇਲ੍ਹ ਹੋਏ ਜੌਬ ਲੁਕਾਏ ਜਾ ਸਕਦੇ ਹਨ; {item} ਹਾਲੇ ਚੱਲ ਰਿਹਾ ਹੈ",
 	"server.downloads.the-downloader-does-not-list": "ਡਾਊਨਲੋਡਰ {item} ਨੂੰ ਸੂਚੀਬੱਧ ਨਹੀਂ ਕਰਦਾ",
 	"server.downloads.could-not-pause-the-old-torrent": "{name} ਵਿੱਚ ਪੁਰਾਣਾ ਟੋਰੈਂਟ ਰੋਕਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ: {error}",

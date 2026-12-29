@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "একটি প্লাগইন কাজ করার সময় ফাইলগুলো বদলে গেছে",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes হলো ডাউনলোডারের নিজস্ব আইটেম আইডি",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes-এর জন্য ১ থেকে ১০০০টি আইটেম আইডি লাগে",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs এই ডাউনলোডার বদলাতে পারে: বদলে কাজগুলো সরান",
 	"server.downloads.only-finished-or-failed-jobs-can": "শুধু শেষ হওয়া বা ব্যর্থ কাজ লুকানো যায়; {item} এখনও চলছে",
 	"server.downloads.the-downloader-does-not-list": "ডাউনলোডার {item} তালিকাভুক্ত করে না",
 	"server.downloads.could-not-pause-the-old-torrent": "{name}-এ পুরনো টরেন্ট থামানো যায়নি: {error}",

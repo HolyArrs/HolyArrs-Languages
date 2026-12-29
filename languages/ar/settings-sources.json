@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "معرّف المستخدم",
 	"settings.sources.siteUserHint": "افتح ملفك الشخصي على الموقع. معرّف المستخدم هو الرقم الظاهر في عنوان الصفحة.",
 	"settings.sources.siteLoginLabel": "تسجيل الدخول بـ",
-	"settings.sources.siteLoginPasskey": "معرّف المستخدم + passkey (RSS، موصى به)",
 	"settings.sources.siteLoginCookie": "ملف تعريف ارتباط المتصفح (مثل Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "اسم المستخدم وكلمة المرور",
 	"settings.sources.siteNameLabel": "اسم المستخدم",

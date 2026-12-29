@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "Käyttäjätunnus (numero)",
 	"settings.sources.siteUserHint": "Avaa profiilisi sivustolla. Käyttäjänumerosi on sivun osoitteessa näkyvä numero.",
 	"settings.sources.siteLoginLabel": "Kirjaudu käyttäen",
-	"settings.sources.siteLoginPasskey": "Käyttäjätunnus + passkey (RSS, suositeltu)",
 	"settings.sources.siteLoginCookie": "Selaimen eväste (kuten Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Käyttäjänimi ja salasana",
 	"settings.sources.siteNameLabel": "Käyttäjänimi",

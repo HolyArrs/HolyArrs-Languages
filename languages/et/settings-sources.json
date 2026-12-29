@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "Kasutaja ID",
 	"settings.sources.siteUserHint": "Ava saidil oma profiil. Sinu kasutaja ID on number lehe aadressis.",
 	"settings.sources.siteLoginLabel": "Logi sisse",
-	"settings.sources.siteLoginPasskey": "Kasutaja ID + passkey (RSS, soovitatud)",
 	"settings.sources.siteLoginCookie": "Brauseri küpsis (nagu Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Kasutajanimi ja parool",
 	"settings.sources.siteNameLabel": "Kasutajanimi",

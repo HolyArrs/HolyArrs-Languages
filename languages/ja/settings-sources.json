@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ユーザー ID",
 	"settings.sources.siteUserHint": "サイトでご自身のプロフィールを開いてください。ページのアドレスに含まれる数字がユーザー ID です。",
 	"settings.sources.siteLoginLabel": "サインイン方法",
-	"settings.sources.siteLoginPasskey": "ユーザーID + passkey（RSS、推奨）",
 	"settings.sources.siteLoginCookie": "ブラウザーのCookie（Prowlarr/Jackettと同じ）",
 	"settings.sources.siteLoginPassword": "ユーザー名とパスワード",
 	"settings.sources.siteNameLabel": "ユーザー名",

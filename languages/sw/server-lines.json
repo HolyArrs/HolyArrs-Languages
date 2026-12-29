@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "faili zilibadilika wakati programu jalizi ilikuwa ikizifanyia kazi",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes ni vitambulisho vya vipengee vya Kipakuaji chenyewe",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes inahitaji vitambulisho 1 hadi 1000 vya vipengee",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs inaweza kubadilisha Kipakuaji hiki: ondoa kazi badala yake",
 	"server.downloads.only-finished-or-failed-jobs-can": "ni kazi zilizokamilika au zilizofeli pekee zinazoweza kufichwa; {item} bado inaendelea",
 	"server.downloads.the-downloader-does-not-list": "Kipakuaji hakiorodheshi {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Imeshindwa kusitisha torrent ya zamani katika {name}: {error}",

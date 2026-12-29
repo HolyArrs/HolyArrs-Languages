@@ -2948,7 +2948,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "প্লাগিন এটাই ফাইলবোৰৰ ওপৰত কাম কৰি থাকোঁতে সেইবোৰ সলনি হ’ল",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes হৈছে ডাউনল’ডাৰৰ নিজৰ বস্তুৰ ID",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes ত 1 ৰ পৰা 1000 টা বস্তুৰ ID লাগে",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs এপে এই ডাউনল’ডাৰটো সলনি কৰিব পাৰে: তাৰ সলনি কামবোৰ আঁতৰাওক",
 	"server.downloads.only-finished-or-failed-jobs-can": "কেৱল সম্পূৰ্ণ হোৱা বা ব্যৰ্থ হোৱা কামহে লুকুৱাব পাৰি; {item} এতিয়াও চলি আছে",
 	"server.downloads.the-downloader-does-not-list": "ডাউনল’ডাৰৰ তালিকাত {item} নাই",
 	"server.accounts.the-callback-address-must-be-an": "কলবেক ঠিকনাটো https:// ঠিকনা হ’ব লাগিব; HolyArrs https:// ৰ জৰিয়তে খোলক",

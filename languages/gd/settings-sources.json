@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID cleachdaiche",
 	"settings.sources.siteUserHint": "Fosgail a’ phròifil agad air an làrach. ’S e an t-ID cleachdaiche agad an àireamh ann an seòladh na duilleige.",
 	"settings.sources.siteLoginLabel": "Clàraich a-steach le",
-	"settings.sources.siteLoginPasskey": "ID cleachdaiche + passkey (RSS, molta)",
 	"settings.sources.siteLoginCookie": "Briosgaid a’ bhrabhsair (mar Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Ainm-cleachdaiche is facal-faire",
 	"settings.sources.siteNameLabel": "Ainm-cleachdaiche",

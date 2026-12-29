@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID defnyddiwr",
 	"settings.sources.siteUserHint": "Agorwch eich proffil ar y safle. Eich ID defnyddiwr yw'r rhif yng nghyfeiriad y dudalen.",
 	"settings.sources.siteLoginLabel": "Mewngofnodi gyda",
-	"settings.sources.siteLoginPasskey": "ID defnyddiwr + passkey (RSS, argymhellir)",
 	"settings.sources.siteLoginCookie": "Cwci porwr (fel Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Enw defnyddiwr a chyfrinair",
 	"settings.sources.siteNameLabel": "Enw defnyddiwr",

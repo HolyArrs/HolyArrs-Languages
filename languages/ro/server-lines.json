@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "fișierele s-au schimbat în timp ce un plugin lucra la ele",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes sunt ID-urile proprii ale elementelor programului de descărcare",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes are nevoie de 1 până la 1000 de ID-uri de elemente",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs poate modifica acest program de descărcare: elimină în schimb sarcinile",
 	"server.downloads.only-finished-or-failed-jobs-can": "pot fi ascunse doar sarcinile terminate sau eșuate; {item} încă rulează",
 	"server.downloads.the-downloader-does-not-list": "programul de descărcare nu listează {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Nu s-a putut pune pe pauză torrentul vechi din {name}: {error}",

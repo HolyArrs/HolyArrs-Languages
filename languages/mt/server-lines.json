@@ -2949,7 +2949,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "il-fajls inbidlu waqt li plugin kien qed jaħdem fuqhom",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes huma l-IDs li d-downloader stess jagħti lill-entrati tiegħu",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes jeħtieġ minn 1 sa 1000 ID ta' entrati",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs jista' jibdel dan id-downloader: neħħi d-downloads minflok",
 	"server.downloads.only-finished-or-failed-jobs-can": "jistgħu jinħbew biss downloads li spiċċaw jew fallew; {item} għadu għaddej",
 	"server.downloads.the-downloader-does-not-list": "id-downloader m'għandux {item} fil-lista",
 	"server.accounts.the-callback-address-must-be-an": "l-indirizz tal-callback irid ikun indirizz https://; iftaħ HolyArrs b'https://",

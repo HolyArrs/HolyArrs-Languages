@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "Naudotojo ID",
 	"settings.sources.siteUserHint": "Atidaryk savo profilį svetainėje. Tavo naudotojo ID yra skaičius puslapio adrese.",
 	"settings.sources.siteLoginLabel": "Prisijungti naudojant",
-	"settings.sources.siteLoginPasskey": "Naudotojo ID + passkey (RSS, rekomenduojama)",
 	"settings.sources.siteLoginCookie": "Naršyklės slapukas (kaip Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Naudotojo vardas ir slaptažodis",
 	"settings.sources.siteNameLabel": "Naudotojo vardas",

@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "failai pasikeitė, kol su jais dirbo papildinys",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes yra paties atsisiuntėjo elementų ID",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes reikia nuo 1 iki 1000 elementų ID",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs gali keisti šį atsisiuntėją: vietoj to pašalinkite užduotis",
 	"server.downloads.only-finished-or-failed-jobs-can": "paslėpti galima tik baigtas arba nepavykusias užduotis; {item} dar vykdoma",
 	"server.downloads.the-downloader-does-not-list": "atsisiuntėjas neišvardija {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Nepavyko pristabdyti seno torento programoje {name}: {error}",

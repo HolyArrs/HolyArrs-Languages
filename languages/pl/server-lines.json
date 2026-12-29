@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "pliki zmieniły się, gdy wtyczka na nich pracowała",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes to własne identyfikatory elementów downloadera",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes wymaga od 1 do 1000 identyfikatorów elementów",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs może zmieniać ten downloader: zamiast tego usuń zadania",
 	"server.downloads.only-finished-or-failed-jobs-can": "ukryć można tylko zakończone lub nieudane zadania; {item} nadal trwa",
 	"server.downloads.the-downloader-does-not-list": "downloader nie wyświetla {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Nie udało się wstrzymać starego torrenta w {name}: {error}",

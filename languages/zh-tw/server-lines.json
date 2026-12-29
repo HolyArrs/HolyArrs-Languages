@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "外掛處理檔案時，檔案發生了變更",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes 是下載器自己的項目 ID",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes 需要 1 到 1000 個項目 ID",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs 可以變更此下載器：請改為移除這些任務",
 	"server.downloads.only-finished-or-failed-jobs-can": "只有已完成或失敗的任務才能隱藏；{item} 仍在執行",
 	"server.downloads.the-downloader-does-not-list": "下載器中沒有列出 {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "無法暫停 {name} 中的舊種子：{error}",

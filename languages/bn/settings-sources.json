@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ইউজার আইডি",
 	"settings.sources.siteUserHint": "সাইটে আপনার প্রোফাইল খুলুন। পেজের ঠিকানায় থাকা সংখ্যাটিই আপনার ইউজার আইডি।",
 	"settings.sources.siteLoginLabel": "যেভাবে সাইন ইন",
-	"settings.sources.siteLoginPasskey": "ইউজার ID + passkey (RSS, প্রস্তাবিত)",
 	"settings.sources.siteLoginCookie": "ব্রাউজার কুকি (Prowlarr/Jackett-এর মতো)",
 	"settings.sources.siteLoginPassword": "ইউজারনেম ও পাসওয়ার্ড",
 	"settings.sources.siteNameLabel": "ইউজারনেম",

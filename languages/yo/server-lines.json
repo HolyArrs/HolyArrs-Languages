@@ -2949,7 +2949,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "àwọn fáìlì náà yí padà nígbà tí plugin kan ń ṣiṣẹ́ lórí wọn",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes jẹ́ àwọn ID tí áàpù ìgbàsílẹ̀ náà fúnra rẹ̀ fún àwọn nǹkan rẹ̀",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes nílò ID 1 sí 1000",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs ní ìyọ̀nda láti ṣe ìyípadà nínú áàpù ìgbàsílẹ̀ yìí: yọ àwọn iṣẹ́ náà kúrò dípò",
 	"server.downloads.only-finished-or-failed-jobs-can": "àwọn iṣẹ́ tó ti parí tàbí tó kùnà nìkan ni a lè bò mọ́lẹ̀; {item} ṣì ń lọ lọ́wọ́",
 	"server.downloads.the-downloader-does-not-list": "{item} kò sí lórí àtòkọ áàpù ìgbàsílẹ̀ náà",
 	"server.accounts.the-callback-address-must-be-an": "àdírẹ́ẹ̀sì callback gbọ́dọ̀ jẹ́ àdírẹ́ẹ̀sì https://; ṣí HolyArrs lórí https://",

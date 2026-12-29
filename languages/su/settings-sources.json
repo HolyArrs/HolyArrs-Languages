@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID pamaké",
 	"settings.sources.siteUserHint": "Buka profil anjeun di situsna. ID pamaké anjeun nyaéta angka dina alamat kacana.",
 	"settings.sources.siteLoginLabel": "Asup maké",
-	"settings.sources.siteLoginPasskey": "ID pamaké + passkey (RSS, disarankeun)",
 	"settings.sources.siteLoginCookie": "Cookie browser (saperti Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Ngaran pamaké jeung kecap sandi",
 	"settings.sources.siteNameLabel": "Ngaran pamaké",

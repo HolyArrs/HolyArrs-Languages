@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "file berubah saat plugin sedang mengerjakannya",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes adalah ID item milik Pengunduh sendiri",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes memerlukan 1 sampai 1000 ID item",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs boleh mengubah Pengunduh ini: hapus tugasnya saja",
 	"server.downloads.only-finished-or-failed-jobs-can": "hanya tugas yang selesai atau gagal yang bisa disembunyikan; {item} masih berjalan",
 	"server.downloads.the-downloader-does-not-list": "Pengunduh tidak mencantumkan {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Tidak dapat menjeda torrent lama di {name}: {error}",

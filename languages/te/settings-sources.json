@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "యూజర్ ID",
 	"settings.sources.siteUserHint": "సైట్‌లో మీ ప్రొఫైల్ తెరవండి. పేజీ చిరునామాలోని సంఖ్యే మీ user id.",
 	"settings.sources.siteLoginLabel": "దీనితో సైన్ ఇన్",
-	"settings.sources.siteLoginPasskey": "యూజర్ ID + passkey (RSS, సిఫార్సు)",
 	"settings.sources.siteLoginCookie": "బ్రౌజర్ కుకీ (Prowlarr/Jackett లాగా)",
 	"settings.sources.siteLoginPassword": "యూజర్ పేరు మరియు పాస్‌వర్డ్",
 	"settings.sources.siteNameLabel": "యూజర్ పేరు",

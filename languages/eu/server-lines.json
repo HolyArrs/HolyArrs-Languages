@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "fitxategiak aldatu egin dira plugin batek haiekin lanean ari zen bitartean",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes deskarga-kudeatzailearen elementu-ID propioak dira",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes-ek 1etik 1000ra elementu-ID behar ditu",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs-ek deskarga-kudeatzaile hau alda dezake: kendu lanak horren ordez",
 	"server.downloads.only-finished-or-failed-jobs-can": "amaitutako edo huts egindako lanak bakarrik ezkuta daitezke; {item} oraindik martxan dago",
 	"server.downloads.the-downloader-does-not-list": "deskarga-kudeatzaileak ez du {item} zerrendatzen",
 	"server.downloads.could-not-pause-the-old-torrent": "Ezin izan da torrent zaharra pausatu hemen: {name}: {error}",

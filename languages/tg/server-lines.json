@@ -2949,7 +2949,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "ҳангоми кори плагин файлҳо тағйир ёфтанд",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes шиносаҳои худи боргирандаанд",
 	"server.downloads.hashes-needs-1-to-1000-item": "дар hashes бояд аз 1 то 1000 шиноса бошад",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs метавонад ин боргирандаро тағйир диҳад: ба ҷойи ин боргириҳоро хориҷ кунед",
 	"server.downloads.only-finished-or-failed-jobs-can": "танҳо боргириҳои анҷомёфта ё нокомро пинҳон кардан мумкин аст; {item} ҳанӯз иҷро мешавад",
 	"server.downloads.the-downloader-does-not-list": "дар рӯйхати боргиранда {item} нест",
 	"server.accounts.the-callback-address-must-be-an": "нишонии бозгашт бояд нишонии https:// бошад; HolyArrs бояд бо https:// кушода шавад",

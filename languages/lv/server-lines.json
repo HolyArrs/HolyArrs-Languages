@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "faili mainījās, kamēr spraudnis ar tiem strādāja",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes ir paša lejupielādētāja vienumu ID",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes nepieciešami no 1 līdz 1000 vienumu ID",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs drīkst mainīt šo lejupielādētāju: tā vietā noņemiet darbus",
 	"server.downloads.only-finished-or-failed-jobs-can": "paslēpt var tikai pabeigtus vai neizdevušos darbus; {item} vēl darbojas",
 	"server.downloads.the-downloader-does-not-list": "lejupielādētājs neuzskaita {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Neizdevās apturēt veco torrentu: {name}: {error}",

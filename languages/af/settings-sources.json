@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "Gebruiker-ID",
 	"settings.sources.siteUserHint": "Maak jou profiel op die werf oop. Jou gebruiker-id is die getal in die bladsy se adres.",
 	"settings.sources.siteLoginLabel": "Meld aan met",
-	"settings.sources.siteLoginPasskey": "Gebruiker-ID + passkey (RSS, aanbeveel)",
 	"settings.sources.siteLoginCookie": "Blaaier-koekie (soos Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Gebruikersnaam en wagwoord",
 	"settings.sources.siteNameLabel": "Gebruikersnaam",

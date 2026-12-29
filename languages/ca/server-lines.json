@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "els fitxers han canviat mentre un connector hi treballava",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes són els identificadors d'element propis del gestor de baixades",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes necessita d'1 a 1000 identificadors d'element",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs pot canviar aquest gestor de baixades: elimina'n les tasques",
 	"server.downloads.only-finished-or-failed-jobs-can": "només es poden amagar les tasques acabades o fallides; {item} encara s'executa",
 	"server.downloads.the-downloader-does-not-list": "el gestor de baixades no llista {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "No s'ha pogut posar en pausa el torrent antic a {name}: {error}",

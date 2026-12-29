@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "plugin အလုပ်လုပ်နေစဉ် ဖိုင်များ ပြောင်းလဲသွားသည်",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes သည် Downloader ၏ ကိုယ်ပိုင် အရာ ID များဖြစ်သည်",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes အတွက် အရာ ID ၁ မှ ၁၀၀၀ အထိ လိုအပ်သည်",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs က ဤ Downloader ကို ပြောင်းလဲနိုင်သည်- အစား အလုပ်များကို ဖယ်ရှားပါ",
 	"server.downloads.only-finished-or-failed-jobs-can": "ပြီးစီးသော သို့မဟုတ် မအောင်မြင်သော အလုပ်များကိုသာ ဖျောက်နိုင်သည်၊ {item} ကို ဆက်လည်ပတ်နေသည်",
 	"server.downloads.the-downloader-does-not-list": "Downloader သည် {item} ကို စာရင်းမပြုပါ",
 	"server.downloads.could-not-pause-the-old-torrent": "{name} ရှိ torrent အဟောင်းကို ခေတ္တရပ်၍ မရပါ: {error}",

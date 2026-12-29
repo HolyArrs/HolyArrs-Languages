@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "પ્લગઇન કામ કરતું હતું ત્યારે ફાઇલો બદલાઈ ગઈ",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes એ ડાઉનલોડરની પોતાની આઇટમ ID છે",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes ને 1 થી 1000 આઇટમ ID જોઈએ",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs આ ડાઉનલોડર બદલી શકે છે: તેના બદલે જૉબ દૂર કરો",
 	"server.downloads.only-finished-or-failed-jobs-can": "ફક્ત પૂર્ણ થયેલા અથવા નિષ્ફળ જૉબ છુપાવી શકાય છે; {item} હજુ ચાલુ છે",
 	"server.downloads.the-downloader-does-not-list": "ડાઉનલોડર {item} ને સૂચિબદ્ધ કરતું નથી",
 	"server.downloads.could-not-pause-the-old-torrent": "{name}માં જૂનું ટોરેન્ટ થોભાવી શકાયું નહીં: {error}",

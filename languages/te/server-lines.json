@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "ప్లగిన్ పని చేస్తున్నప్పుడు ఫైల్‌లు మారాయి",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes అనేవి డౌన్‌లోడర్ సొంత ఐటెమ్ ఐడీలు",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes కి 1 నుండి 1000 ఐటెమ్ ఐడీలు కావాలి",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs ఈ డౌన్‌లోడర్‌ను మార్చగలదు: బదులుగా జాబ్‌లను తీసివేయండి",
 	"server.downloads.only-finished-or-failed-jobs-can": "పూర్తయిన లేదా విఫలమైన జాబ్‌లను మాత్రమే దాచగలరు; {item} ఇంకా నడుస్తోంది",
 	"server.downloads.the-downloader-does-not-list": "డౌన్‌లోడర్ {item} ను జాబితా చేయదు",
 	"server.downloads.could-not-pause-the-old-torrent": "{name}లో పాత torrentను పాజ్ చేయలేకపోయాం: {error}",

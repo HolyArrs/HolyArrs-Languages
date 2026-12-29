@@ -2949,7 +2949,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "ໄຟລ໌ປ່ຽນໄປຕອນປລັກອິນກຳລັງເຮັດວຽກກັບໄຟລ໌ນັ້ນ",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes ແມ່ນ id ລາຍການຂອງແອັບດາວໂຫຼດເອງ",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes ຕ້ອງມີ id ລາຍການ 1 ເຖິງ 1000 ອັນ",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs ປ່ຽນແປງແອັບດາວໂຫຼດນີ້ໄດ້: ໃຫ້ເອົາວຽກອອກແທນ",
 	"server.downloads.only-finished-or-failed-jobs-can": "ເຊື່ອງໄດ້ສະເພາະວຽກທີ່ສຳເລັດແລ້ວ ຫຼື ບໍ່ສຳເລັດ; {item} ຍັງເຮັດວຽກຢູ່",
 	"server.downloads.the-downloader-does-not-list": "ບໍ່ມີ {item} ໃນລາຍການຂອງແອັບດາວໂຫຼດ",
 	"server.accounts.the-callback-address-must-be-an": "ທີ່ຢູ່ callback ຕ້ອງເປັນທີ່ຢູ່ https://; ເປີດ HolyArrs ຜ່ານ https://",

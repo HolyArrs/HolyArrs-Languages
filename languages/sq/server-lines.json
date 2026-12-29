@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "skedarët ndryshuan ndërsa një shtojcë po punonte me ta",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes janë ID-të e elementeve të vetë Shkarkuesit",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes kërkon 1 deri në 1000 ID elementesh",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs mund ta ndryshojë këtë Shkarkues: hiq detyrat në vend të kësaj",
 	"server.downloads.only-finished-or-failed-jobs-can": "fshihen vetëm detyrat e përfunduara ose të dështuara; {item} ende po punon",
 	"server.downloads.the-downloader-does-not-list": "Shkarkuesi nuk e liston {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Torrenti i vjetër te {name} nuk u vendos dot në pauzë: {error}",

@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID ya mtumiaji",
 	"settings.sources.siteUserHint": "Fungua wasifu wako kwenye tovuti. ID yako ya mtumiaji ni namba iliyo kwenye anwani ya ukurasa.",
 	"settings.sources.siteLoginLabel": "Ingia kwa",
-	"settings.sources.siteLoginPasskey": "ID ya mtumiaji + passkey (RSS, inapendekezwa)",
 	"settings.sources.siteLoginCookie": "Kuki ya kivinjari (kama Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Jina la mtumiaji na nenosiri",
 	"settings.sources.siteNameLabel": "Jina la mtumiaji",

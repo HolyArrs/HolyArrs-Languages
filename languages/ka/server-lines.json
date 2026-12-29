@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "ფაილები შეიცვალა, სანამ მათზე პლაგინი მუშაობდა",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes ჩამომტვირთავის საკუთარი ელემენტების ID-ებია",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes-ს სჭირდება 1-დან 1000-მდე ელემენტის ID",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs-ს შეუძლია ამ ჩამომტვირთავის შეცვლა: ამის ნაცვლად მოაშორეთ დავალებები",
 	"server.downloads.only-finished-or-failed-jobs-can": "დამალვა შეიძლება მხოლოდ დასრულებული ან ჩავარდნილი დავალებების; {item} ჯერ კიდევ მუშაობს",
 	"server.downloads.the-downloader-does-not-list": "ჩამომტვირთავი {item}-ს არ ჩამოთვლის",
 	"server.downloads.could-not-pause-the-old-torrent": "{name}-ში ძველი ტორენტის შეჩერება ვერ მოხერხდა: {error}",

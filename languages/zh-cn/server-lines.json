@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "插件处理文件时文件发生了变化",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes 是下载器自己的条目 ID",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes 需要 1 到 1000 个条目 ID",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs 可以更改此下载器：请改为移除这些任务",
 	"server.downloads.only-finished-or-failed-jobs-can": "只有已完成或失败的任务才能隐藏；{item} 仍在运行",
 	"server.downloads.the-downloader-does-not-list": "下载器中没有列出 {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "无法暂停 {name} 中的旧种子：{error}",

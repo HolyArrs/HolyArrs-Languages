@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "ፕለጊን በሚሠራባቸው ጊዜ ፋይሎቹ ተቀይረዋል",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes የአውራጁ የራሱ የንጥል መታወቂያዎች ናቸው",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes ከ1 እስከ 1000 የንጥል መታወቂያዎች ያስፈልገዋል",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs ይህን አውራጅ ሊለውጥ ይችላል፡ በምትኩ ሥራዎቹን ያስወግዱ",
 	"server.downloads.only-finished-or-failed-jobs-can": "የተጠናቀቁ ወይም ያልተሳኩ ሥራዎች ብቻ ሊደበቁ ይችላሉ፤ {item} አሁንም እየሰራ ነው",
 	"server.downloads.the-downloader-does-not-list": "አውራጁ {item} አይዘረዝርም",
 	"server.downloads.could-not-pause-the-old-torrent": "በ{name} ውስጥ ያለውን የድሮ torrent ማቆም አልተቻለም፦ {error}",

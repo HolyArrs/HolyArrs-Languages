@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID de usuário",
 	"settings.sources.siteUserHint": "Abra o seu perfil no site. O seu ID de usuário é o número que aparece no endereço da página.",
 	"settings.sources.siteLoginLabel": "Entrar com",
-	"settings.sources.siteLoginPasskey": "ID de usuário + passkey (RSS, recomendado)",
 	"settings.sources.siteLoginCookie": "Cookie do navegador (como Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Nome de usuário e senha",
 	"settings.sources.siteNameLabel": "Nome de usuário",

@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID pengguna",
 	"settings.sources.siteUserHint": "Buka profil anda di laman itu. ID pengguna anda ialah nombor dalam alamat halaman tersebut.",
 	"settings.sources.siteLoginLabel": "Log masuk dengan",
-	"settings.sources.siteLoginPasskey": "ID pengguna + passkey (RSS, disyorkan)",
 	"settings.sources.siteLoginCookie": "Kuki pelayar (seperti Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Nama pengguna dan kata laluan",
 	"settings.sources.siteNameLabel": "Nama pengguna",

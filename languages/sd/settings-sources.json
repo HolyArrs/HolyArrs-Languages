@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "يوزر ID",
 	"settings.sources.siteUserHint": "سائيٽ تي پنهنجو پروفائيل کوليو. توهان جو يوزر ID صفحي جي پتي ۾ لکيل نمبر آهي.",
 	"settings.sources.siteLoginLabel": "سائن اِن جو طريقو",
-	"settings.sources.siteLoginPasskey": "يوزر ID + passkey (RSS، سفارش ٿيل)",
 	"settings.sources.siteLoginCookie": "برائوزر ڪوڪي (Prowlarr/Jackett وانگر)",
 	"settings.sources.siteLoginPassword": "يوزر نيم ۽ پاسورڊ",
 	"settings.sources.siteNameLabel": "يوزر نيم",

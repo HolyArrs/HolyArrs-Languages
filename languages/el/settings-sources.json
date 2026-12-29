@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "Αναγνωριστικό χρήστη",
 	"settings.sources.siteUserHint": "Ανοίξτε το προφίλ σας στον ιστότοπο. Το αναγνωριστικό χρήστη είναι ο αριθμός στη διεύθυνση της σελίδας.",
 	"settings.sources.siteLoginLabel": "Σύνδεση με",
-	"settings.sources.siteLoginPasskey": "ID χρήστη + passkey (RSS, προτείνεται)",
 	"settings.sources.siteLoginCookie": "Cookie προγράμματος περιήγησης (όπως Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Όνομα χρήστη και κωδικός",
 	"settings.sources.siteNameLabel": "Όνομα χρήστη",

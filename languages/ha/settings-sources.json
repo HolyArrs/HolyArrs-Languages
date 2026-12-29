@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID na mai amfani",
 	"settings.sources.siteUserHint": "Ku buɗe furofayil ɗinku a shafin. ID ɗinku shi ne lambar da ke cikin adireshin shafin.",
 	"settings.sources.siteLoginLabel": "Shiga da",
-	"settings.sources.siteLoginPasskey": "ID na mai amfani + passkey (RSS, shi ya fi dacewa)",
 	"settings.sources.siteLoginCookie": "Cookie na burauza (kamar Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Sunan mai amfani da kalmar sirri",
 	"settings.sources.siteNameLabel": "Sunan mai amfani",

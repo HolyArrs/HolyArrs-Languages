@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "Erabiltzaile IDa",
 	"settings.sources.siteUserHint": "Ireki zure profila gunean. Zure erabiltzaile IDa orriaren helbideko zenbakia da.",
 	"settings.sources.siteLoginLabel": "Hasi saioa honekin",
-	"settings.sources.siteLoginPasskey": "Erabiltzaile IDa + passkey (RSS, gomendatua)",
 	"settings.sources.siteLoginCookie": "Nabigatzailearen cookiea (Prowlarr/Jackett bezala)",
 	"settings.sources.siteLoginPassword": "Erabiltzaile-izena eta pasahitza",
 	"settings.sources.siteNameLabel": "Erabiltzaile-izena",

@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "I-ID yomsebenzisi",
 	"settings.sources.siteUserHint": "Vula iprofayile yakho kwisayithi. I-ID yakho yomsebenzisi linani elikwidilesi yephepha.",
 	"settings.sources.siteLoginLabel": "Ngena usebenzisa",
-	"settings.sources.siteLoginPasskey": "I-ID yomsebenzisi + i-passkey (RSS, kuyacetyiswa)",
 	"settings.sources.siteLoginCookie": "I-cookie yebhrawuza (njenge-Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Igama lomsebenzisi nephaswedi",
 	"settings.sources.siteNameLabel": "Igama lomsebenzisi",

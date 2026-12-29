@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ಬಳಕೆದಾರ ID",
 	"settings.sources.siteUserHint": "ಸೈಟ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ತೆರೆಯಿರಿ. ಪುಟದ ವಿಳಾಸದಲ್ಲಿರುವ ಸಂಖ್ಯೆಯೇ ನಿಮ್ಮ ಬಳಕೆದಾರ id.",
 	"settings.sources.siteLoginLabel": "ಇದರಿಂದ ಸೈನ್ ಇನ್",
-	"settings.sources.siteLoginPasskey": "ಬಳಕೆದಾರ ID + ಪಾಸ್‌ಕೀ (RSS, ಶಿಫಾರಸು)",
 	"settings.sources.siteLoginCookie": "ಬ್ರೌಸರ್ ಕುಕೀ (Prowlarr/Jackett ನಂತೆ)",
 	"settings.sources.siteLoginPassword": "ಬಳಕೆದಾರ ಹೆಸರು ಮತ್ತು ಪಾಸ್‌ವರ್ಡ್",
 	"settings.sources.siteNameLabel": "ಬಳಕೆದಾರ ಹೆಸರು",

@@ -2949,7 +2949,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "d'Fichieren hu sech geännert, wärend e Plugin dru geschafft huet",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes sinn déi eegen Element-IDe vum Downloader",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes brauch 1 bis 1000 Element-IDen",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs däerf dësen Downloader änneren: Huel léiwer d'Downloads ewech",
 	"server.downloads.only-finished-or-failed-jobs-can": "nëmme fäerdeg oder feelgeschloen Downloads kënne verstoppt ginn; {item} leeft nach",
 	"server.downloads.the-downloader-does-not-list": "den Downloader huet {item} net op senger Lëscht",
 	"server.accounts.the-callback-address-must-be-an": "d'Callback-Adress muss eng https://-Adress sinn; maach HolyArrs iwwer https:// op",

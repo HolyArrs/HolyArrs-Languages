@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "Notandanúmer",
 	"settings.sources.siteUserHint": "Opnaðu prófílinn þinn á síðunni. Notandanúmerið þitt er talan í vistfangi síðunnar.",
 	"settings.sources.siteLoginLabel": "Skrá inn með",
-	"settings.sources.siteLoginPasskey": "Notandaauðkenni + passkey (RSS, mælt með)",
 	"settings.sources.siteLoginCookie": "Vafrakaka (eins og Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Notandanafn og lykilorð",
 	"settings.sources.siteNameLabel": "Notandanafn",

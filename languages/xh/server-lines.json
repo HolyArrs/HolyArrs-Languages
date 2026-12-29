@@ -2949,7 +2949,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "iifayile zitshintshile ngelixa iplagini ibisebenza kuzo",
 	"server.downloads.hashes-are-the-downloader-s-own": "i-hashes zii-ID zezinto zesidawunlowudi ngokwaso",
 	"server.downloads.hashes-needs-1-to-1000-item": "i-hashes ifuna ii-ID zezinto ezi-1 ukuya kwezi-1000",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "I-HolyArrs ingasitshintsha esi sidawunlowudi: endaweni yoko susa iidawunlowudi",
 	"server.downloads.only-finished-or-failed-jobs-can": "kungafihlwa kuphela iidawunlowudi ezigqityiweyo okanye ezingaphumelelanga; {item} isaqhuba",
 	"server.downloads.the-downloader-does-not-list": "isidawunlowudi asiyidwelisi {item}",
 	"server.accounts.the-callback-address-must-be-an": "idilesi ye-callback kufuneka ibe yidilesi ye-https://; vula i-HolyArrs nge-https://",

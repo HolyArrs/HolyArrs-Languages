@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "Рақами корбар (ID)",
 	"settings.sources.siteUserHint": "Профили худро дар сомона кушоед. Рақами корбар дар нишонии саҳифа истодааст.",
 	"settings.sources.siteLoginLabel": "Ворид шудан бо",
-	"settings.sources.siteLoginPasskey": "Рақами корбар + passkey (RSS, тавсия мешавад)",
 	"settings.sources.siteLoginCookie": "Cookie аз браузер (мисли Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Номи корбар ва ниҳонвожа",
 	"settings.sources.siteNameLabel": "Номи корбар",

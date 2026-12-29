@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "skránum var breytt meðan viðbót vann með þær",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes eru eigin atriðisauðkenni niðurhalarans",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes þarf 1 til 1000 atriðisauðkenni",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs má breyta þessum niðurhalara: fjarlægðu frekar verkin",
 	"server.downloads.only-finished-or-failed-jobs-can": "aðeins er hægt að fela lokið eða misheppnuð verk; {item} er enn í gangi",
 	"server.downloads.the-downloader-does-not-list": "niðurhalarinn skráir ekki {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Ekki tókst að setja gamla torrentið í bið í {name}: {error}",

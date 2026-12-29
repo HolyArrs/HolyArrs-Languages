@@ -2949,7 +2949,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "fichye yo chanje pandan yon plugin t ap travay sou yo",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes se pwòp ID eleman aplikasyon telechajman an",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes bezwen 1 rive 1000 ID eleman",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs gen dwa chanje aplikasyon telechajman sa a: pito ou retire telechajman yo",
 	"server.downloads.only-finished-or-failed-jobs-can": "ou ka kache sèlman telechajman ki fini oswa ki echwe; {item} an mach toujou",
 	"server.downloads.the-downloader-does-not-list": "aplikasyon telechajman an pa gen {item} nan lis li",
 	"server.accounts.the-callback-address-must-be-an": "adrès retou a dwe yon adrès https://; ouvri HolyArrs ak https://",

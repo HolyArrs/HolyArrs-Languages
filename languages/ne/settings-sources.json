@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "प्रयोगकर्ता ID",
 	"settings.sources.siteUserHint": "साइटमा आफ्नो प्रोफाइल खोल्नुहोस्। पेजको ठेगानामा भएको संख्या नै तपाईंको user id हो।",
 	"settings.sources.siteLoginLabel": "यसबाट साइन इन",
-	"settings.sources.siteLoginPasskey": "प्रयोगकर्ता ID + passkey (RSS, सिफारिस गरिएको)",
 	"settings.sources.siteLoginCookie": "ब्राउजर कुकी (Prowlarr/Jackett जस्तै)",
 	"settings.sources.siteLoginPassword": "प्रयोगकर्ता नाम र पासवर्ड",
 	"settings.sources.siteNameLabel": "प्रयोगकर्ता नाम",

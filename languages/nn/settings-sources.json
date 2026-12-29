@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "Brukar-ID",
 	"settings.sources.siteUserHint": "Opne profilen din på sida. Brukar-ID-en din er talet i adressa.",
 	"settings.sources.siteLoginLabel": "Logg inn med",
-	"settings.sources.siteLoginPasskey": "Brukar-ID + passkey (RSS, tilrådd)",
 	"settings.sources.siteLoginCookie": "Informasjonskapsel frå nettlesaren (som Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Brukarnamn og passord",
 	"settings.sources.siteNameLabel": "Brukarnamn",

@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "tiedostot muuttuivat, kun lisäosa työskenteli niiden parissa",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes ovat lataajan omat kohteiden tunnisteet",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes tarvitsee 1–1000 kohteen tunnistetta",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs voi muuttaa tätä lataajaa: poista työt sen sijaan",
 	"server.downloads.only-finished-or-failed-jobs-can": "vain päättyneet tai epäonnistuneet työt voi piilottaa; {item} on vielä käynnissä",
 	"server.downloads.the-downloader-does-not-list": "lataaja ei listaa kohdetta {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Vanhaa torrenttia ei voitu keskeyttää kohteessa {name}: {error}",

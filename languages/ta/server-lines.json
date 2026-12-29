@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "ஒரு செருகுநிரல் செயல்பட்டபோது கோப்புகள் மாறின",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes என்பவை பதிவிறக்கியின் சொந்த உருப்படி அடையாளங்கள்",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes க்கு 1 முதல் 1000 உருப்படி அடையாளங்கள் தேவை",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs இந்தப் பதிவிறக்கியை மாற்றலாம்: அதற்குப் பதிலாக வேலைகளை நீக்குங்கள்",
 	"server.downloads.only-finished-or-failed-jobs-can": "முடிந்த அல்லது தோல்வியடைந்த வேலைகளை மட்டுமே மறைக்க முடியும்; {item} இன்னும் இயங்குகிறது",
 	"server.downloads.the-downloader-does-not-list": "பதிவிறக்கி {item} ஐப் பட்டியலிடவில்லை",
 	"server.downloads.could-not-pause-the-old-torrent": "{name} இல் பழைய டொரண்டை இடைநிறுத்த முடியவில்லை: {error}",

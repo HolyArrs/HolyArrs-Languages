@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "Aqoonsiga isticmaalaha",
 	"settings.sources.siteUserHint": "Boggaas ka fur borofaylkaaga. Aqoonsigaaga isticmaale waa lambarka ku jira ciwaanka bogga.",
 	"settings.sources.siteLoginLabel": "Ku soo gal",
-	"settings.sources.siteLoginPasskey": "Aqoonsiga isticmaalaha + passkey (RSS, lagu taliyay)",
 	"settings.sources.siteLoginCookie": "Cookie-ga biraawsarka (sida Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Magaca isticmaalaha iyo erayga sirta ah",
 	"settings.sources.siteNameLabel": "Magaca isticmaalaha",

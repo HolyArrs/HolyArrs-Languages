@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID de utilizator",
 	"settings.sources.siteUserHint": "Deschide-ți profilul pe site. ID-ul tău de utilizator este numărul din adresa paginii.",
 	"settings.sources.siteLoginLabel": "Conectare cu",
-	"settings.sources.siteLoginPasskey": "ID utilizator + passkey (RSS, recomandat)",
 	"settings.sources.siteLoginCookie": "Cookie din browser (ca Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Nume de utilizator și parolă",
 	"settings.sources.siteNameLabel": "Nume de utilizator",

@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "datoteke so se spremenile, medtem ko je z njimi delal vtičnik",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes so lastni ID-ji elementov prenašalnika",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes potrebuje od 1 do 1000 ID-jev elementov",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs lahko spreminja ta prenašalnik: namesto tega odstranite opravila",
 	"server.downloads.only-finished-or-failed-jobs-can": "skrijete lahko samo končana ali neuspela opravila; {item} še teče",
 	"server.downloads.the-downloader-does-not-list": "prenašalnik ne navaja {item}",
 	"server.downloads.could-not-pause-the-old-torrent": "Starega torrenta v {name} ni bilo mogoče ustaviti: {error}",

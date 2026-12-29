@@ -102,7 +102,6 @@
 	"settings.sources.siteUserLabel": "ID на корисник",
 	"settings.sources.siteUserHint": "Отвори го својот профил на сајтот. Твојот ID е бројот во адресата на страницата.",
 	"settings.sources.siteLoginLabel": "Најава со",
-	"settings.sources.siteLoginPasskey": "ID на корисник + passkey (RSS, препорачано)",
 	"settings.sources.siteLoginCookie": "Колаче од прелистувач (како Prowlarr/Jackett)",
 	"settings.sources.siteLoginPassword": "Корисничко име и лозинка",
 	"settings.sources.siteNameLabel": "Корисничко име",

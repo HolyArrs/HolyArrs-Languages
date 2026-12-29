@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "plagin fayllar üzərində işləyərkən onlar dəyişdi",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes Yükləyicinin öz element ID-ləridir",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes 1-dən 1000-dək element ID-si tələb edir",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs bu Yükləyicini dəyişə bilər: əvəzində tapşırıqları silin",
 	"server.downloads.only-finished-or-failed-jobs-can": "yalnız bitmiş və ya uğursuz tapşırıqları gizlətmək olar; {item} hələ işləyir",
 	"server.downloads.the-downloader-does-not-list": "Yükləyici {item} elementini göstərmir",
 	"server.downloads.could-not-pause-the-old-torrent": "{name} daxilində köhnə torrenti dayandırmaq mümkün olmadı: {error}",

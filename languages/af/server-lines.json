@@ -3004,7 +3004,6 @@
 	"server.importer.the-files-changed-while-a-plugin": "die lêers het verander terwyl 'n inprop daaraan gewerk het",
 	"server.downloads.hashes-are-the-downloader-s-own": "hashes is die Aflaaier se eie item-ID's",
 	"server.downloads.hashes-needs-1-to-1000-item": "hashes het 1 tot 1000 item-ID's nodig",
-	"server.downloads.holyarrs-may-change-this-downloader-remove": "HolyArrs mag hierdie Aflaaier verander: verwyder eerder die take",
 	"server.downloads.only-finished-or-failed-jobs-can": "net voltooide of mislukte take kan versteek word; {item} loop nog",
 	"server.downloads.the-downloader-does-not-list": "die Aflaaier lys nie {item} nie",
 	"server.downloads.could-not-pause-the-old-torrent": "Kon nie die ou torrent in {name} pouseer nie: {error}",
