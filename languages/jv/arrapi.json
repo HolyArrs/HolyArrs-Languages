@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Tutup",
 	"arrapi.seerr.deleteFiles": "Idinana aplikasi iki mbusak file",
 	"arrapi.seerr.deleteFilesHint": "Seerr nyimpen kunci minangka tèks biyasa. Jarna nonaktif kajaba yèn butuh.",
-	"arrapi.keys.signIn": "Mlebu nganggo tembung sandi sampéyan kanggo ngelola kunci API.",
 	"arrapi.keys.makeFail": "Ora bisa nggawé kunci",
 	"arrapi.keys.revokeConfirm": "Cabut kunci API “{label}”? Apa waé sing nganggo kunci iki ora bisa mlaku manèh.",
 	"arrapi.keys.revoked": "Kunci API wis dicabut",

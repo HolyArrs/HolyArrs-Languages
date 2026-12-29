@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "மூடு",
 	"arrapi.seerr.deleteFiles": "இந்த ஆப்கள் கோப்புகளை நீக்க அனுமதி",
 	"arrapi.seerr.deleteFilesHint": "Seerr விசைகளை வெற்று உரையாகச் சேமிக்கிறது. தேவைப்பட்டாலன்றி அணைத்தே வையுங்கள்.",
-	"arrapi.keys.signIn": "API விசைகளை நிர்வகிக்க உங்கள் கடவுச்சொல்லுடன் உள்நுழையுங்கள்.",
 	"arrapi.keys.makeFail": "விசையை உருவாக்க முடியவில்லை",
 	"arrapi.keys.revokeConfirm": "API விசை \"{label}\" ஐ ரத்துசெய்யவா? அதைப் பயன்படுத்தும் எதுவும் வேலை செய்யாது.",
 	"arrapi.keys.revoked": "API விசை ரத்துசெய்யப்பட்டது",

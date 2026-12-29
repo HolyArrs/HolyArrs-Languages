@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "приклучоците не се поставени во оваа верзија",
 	"server.accounts.finish-setup-on-the-home-network": "Прво завршете го поставувањето на домашната мрежа.",
 	"server.accounts.api-key-changed": "API клучот {label} е сменет",
-	"server.accounts.only-the-owner-and-admins-may-2": "само сопственикот и администраторите може да менуваат клуч, најавени",
 	"server.metadata.your-router-or-vpn-is-sending": "Вашиот рутер или VPN го праќа HolyArrs на лажна адреса (198.18.x.x). Ова обично доаѓа од Clash или Surge. Додајте го {host} во неговата директна листа.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Вашиот рутер или VPN го праќа HolyArrs на лажна адреса (198.18.x.x). Ова обично доаѓа од Clash или Surge. Додајте го {host} во неговата директна листа. Ако не помогне, поставете HOLYARRS_ALLOW_FAKEIP=1 и рестартирајте го HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "испратете {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

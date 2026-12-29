@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Sulje",
 	"arrapi.seerr.deleteFiles": "Salli näiden sovellusten poistaa tiedostoja",
 	"arrapi.seerr.deleteFilesHint": "Seerr tallentaa avaimet selkotekstinä. Jätä pois päältä, ellei tarvita.",
-	"arrapi.keys.signIn": "Kirjaudu salasanallasi hallitaksesi API-avaimia.",
 	"arrapi.keys.makeFail": "Avaimen luonti ei onnistunut",
 	"arrapi.keys.revokeConfirm": "Perutaanko API-avain \"{label}\"? Kaikki sitä käyttävä lakkaa toimimasta.",
 	"arrapi.keys.revoked": "API-avain peruttu",

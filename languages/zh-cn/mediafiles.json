@@ -406,7 +406,6 @@
 	"mediafiles.poster.notKept": "未持续追踪",
 	"mediafiles.poster.open": "打开",
 	"mediafiles.toolbar.label": "媒体库视图",
-	"mediafiles.toolbar.shelf": "显示电影、剧集或音乐。当前：{now}",
 	"mediafiles.toolbar.rows": "列表",
 	"mediafiles.toolbar.banners": "横幅",
 	"mediafiles.toolbar.posters": "海报",

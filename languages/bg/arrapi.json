@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Затваряне",
 	"arrapi.seerr.deleteFiles": "Позволяване на тези приложения да трият файлове",
 	"arrapi.seerr.deleteFilesHint": "Seerr пази ключовете като обикновен текст. Оставете изключено, ако не е нужно.",
-	"arrapi.keys.signIn": "Влезте с паролата си, за да управлявате API ключовете.",
 	"arrapi.keys.makeFail": "Ключът не можа да се създаде",
 	"arrapi.keys.revokeConfirm": "Да се отмени ли API ключът „{label}“? Всичко, което го ползва, спира да работи.",
 	"arrapi.keys.revoked": "API ключът е отменен",

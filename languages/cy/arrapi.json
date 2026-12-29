@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Cau",
 	"arrapi.seerr.deleteFiles": "Gadael i'r apiau hyn ddileu ffeiliau",
 	"arrapi.seerr.deleteFilesHint": "Mae Seerr yn cadw allweddi mewn testun plaen. Gadewch i ffwrdd oni bai bod angen.",
-	"arrapi.keys.signIn": "Mewngofnodwch â'ch cyfrinair i reoli allweddi API.",
 	"arrapi.keys.makeFail": "Methu gwneud allwedd",
 	"arrapi.keys.revokeConfirm": "Dirymu'r allwedd API \"{label}\"? Bydd unrhyw beth sy'n ei defnyddio yn peidio â gweithio.",
 	"arrapi.keys.revoked": "Allwedd API wedi'i dirymu",

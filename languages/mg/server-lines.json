@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "tsy voafaritra ao amin'ity versiona ity ny plugin",
 	"server.accounts.finish-setup-on-the-home-network": "Vitao ao amin'ny tambajotra ao an-trano aloha ny fametrahana voalohany.",
 	"server.accounts.api-key-changed": "Novaina ny fanalahidy API {label}",
-	"server.accounts.only-the-owner-and-admins-may-2": "ny tompony sy ny mpitantana tafiditra ihany no mahazo manova fanalahidy",
 	"server.metadata.your-router-or-vpn-is-sending": "Mandefa ny HolyArrs any amin'ny adiresy sandoka (198.18.x.x) ny router na VPN anao. Avy amin'ny Clash na Surge matetika izany. Ampio ao amin'ny lisitra mivantana ao aminy ny {host}.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Mandefa ny HolyArrs any amin'ny adiresy sandoka (198.18.x.x) ny router na VPN anao. Avy amin'ny Clash na Surge matetika izany. Ampio ao amin'ny lisitra mivantana ao aminy ny {host}. Raha tsy mahavaha izany, ataovy HOLYARRS_ALLOW_FAKEIP=1 dia atombohy indray ny HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "alefaso {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

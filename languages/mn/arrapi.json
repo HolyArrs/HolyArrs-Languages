@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Хаах",
 	"arrapi.seerr.deleteFiles": "Эдгээр апп-д файл устгахыг зөвшөөрөх",
 	"arrapi.seerr.deleteFilesHint": "Seerr түлхүүрийг энгийн текстээр хадгалдаг. Шаардлагагүй бол унтраалттай үлдээнэ үү.",
-	"arrapi.keys.signIn": "API түлхүүр удирдахын тулд нууц үгээрээ нэвтэрнэ үү.",
 	"arrapi.keys.makeFail": "Түлхүүр үүсгэж чадсангүй",
 	"arrapi.keys.revokeConfirm": "\"{label}\" API түлхүүрийг цуцлах уу? Үүнийг ашиглаж буй бүх зүйл ажиллахаа болино.",
 	"arrapi.keys.revoked": "API түлхүүр цуцлагдлаа",

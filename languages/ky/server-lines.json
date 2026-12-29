@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "бул версияда плагиндер жөндөлгөн эмес",
 	"server.accounts.finish-setup-on-the-home-network": "Адегенде баштапкы жөндөөнү үй тармагынан бүтүрүңүз.",
 	"server.accounts.api-key-changed": "{label} API ачкычы өзгөртүлдү",
-	"server.accounts.only-the-owner-and-admins-may-2": "ачкычты ээси жана админдер гана, аккаунтуна кирип туруп өзгөртө алат",
 	"server.metadata.your-router-or-vpn-is-sending": "Роутериңиз же VPN HolyArrs колдонмосун жасалма дарекке (198.18.x.x) жөнөтүп жатат. Көбүнчө муну Clash же Surge кылат. {host} дарегин анын түз туташуулар тизмесине кошуңуз.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Роутериңиз же VPN HolyArrs колдонмосун жасалма дарекке (198.18.x.x) жөнөтүп жатат. Көбүнчө муну Clash же Surge кылат. {host} дарегин анын түз туташуулар тизмесине кошуңуз. Бул жардам бербесе, HOLYARRS_ALLOW_FAKEIP=1 деп коюп, HolyArrs колдонмосун кайра иштетиңиз.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "{\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false} жөнөтүңүз",

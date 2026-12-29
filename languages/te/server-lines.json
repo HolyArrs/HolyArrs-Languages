@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "ఈ బిల్డ్‌లో ప్లగిన్‌లు సెటప్ కాలేదు",
 	"server.accounts.finish-setup-on-the-home-network": "ముందుగా హోమ్ నెట్‌వర్క్‌లో సెటప్ పూర్తి చేయండి.",
 	"server.accounts.api-key-changed": "API కీ {label} మార్చబడింది",
-	"server.accounts.only-the-owner-and-admins-may-2": "సైన్ ఇన్ అయిన యజమాని, అడ్మిన్‌లు మాత్రమే కీని మార్చగలరు",
 	"server.metadata.your-router-or-vpn-is-sending": "మీ రౌటర్ లేదా VPN HolyArrsను నకిలీ చిరునామాకు (198.18.x.x) పంపుతోంది. ఇది సాధారణంగా Clash లేదా Surge వల్ల వస్తుంది. దాని direct జాబితాలో {host} జోడించండి.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "మీ రౌటర్ లేదా VPN HolyArrsను నకిలీ చిరునామాకు (198.18.x.x) పంపుతోంది. ఇది సాధారణంగా Clash లేదా Surge వల్ల వస్తుంది. దాని direct జాబితాలో {host} జోడించండి. అది సహాయపడకపోతే, HOLYARRS_ALLOW_FAKEIP=1 సెట్ చేసి HolyArrsను రీస్టార్ట్ చేయండి.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "{\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false} పంపండి",

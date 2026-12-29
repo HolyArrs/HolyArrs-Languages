@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "ဤ build တွင် plugin များ မသတ်မှတ်ထားပါ",
 	"server.accounts.finish-setup-on-the-home-network": "အိမ်ကွန်ရက်ပေါ်တွင် setup ကို အရင်ပြီးအောင်လုပ်ပါ။",
 	"server.accounts.api-key-changed": "API key {label} ပြောင်းပြီး",
-	"server.accounts.only-the-owner-and-admins-may-2": "ပိုင်ရှင်နှင့် admin များသာ ဝင်ထားပြီး key ကို ပြောင်းနိုင်သည်",
 	"server.metadata.your-router-or-vpn-is-sending": "သင့် router သို့မဟုတ် VPN က HolyArrs ကို လိပ်စာအတု (198.18.x.x) သို့ ပို့နေသည်။ ၎င်းသည် များသောအားဖြင့် Clash သို့မဟုတ် Surge မှ လာသည်။ {host} ကို ၎င်း၏ direct စာရင်းထဲ ထည့်ပါ။",
 	"server.metadata.your-router-or-vpn-is-sending-2": "သင့် router သို့မဟုတ် VPN က HolyArrs ကို လိပ်စာအတု (198.18.x.x) သို့ ပို့နေသည်။ ၎င်းသည် များသောအားဖြင့် Clash သို့မဟုတ် Surge မှ လာသည်။ {host} ကို ၎င်း၏ direct စာရင်းထဲ ထည့်ပါ။ မရပါက HOLYARRS_ALLOW_FAKEIP=1 သတ်မှတ်ပြီး HolyArrs ကို ပြန်စပါ။",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "{\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false} ပို့ပါ",

@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "بندول",
 	"arrapi.seerr.deleteFiles": "دې اپونو ته د فایلونو د ړنګولو اجازه ورکړئ",
 	"arrapi.seerr.deleteFilesHint": "Seerr کیلي په ساده متن ساتي. بند یې پرېږدئ مګر دا چې اړتیا وي.",
-	"arrapi.keys.signIn": "د API کیلي د سمبالولو لپاره په خپل پټنوم ننوځئ.",
 	"arrapi.keys.makeFail": "کیلي جوړه نه شوه",
 	"arrapi.keys.revokeConfirm": "د API کیلي \"{label}\" لغوه کړئ؟ هر څه چې یې کاروي کار به پرېږدي.",
 	"arrapi.keys.revoked": "API کیلي لغوه شوه",

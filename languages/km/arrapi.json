@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "បិទ",
 	"arrapi.seerr.deleteFiles": "អនុញ្ញាតឲ្យកម្មវិធីទាំងនេះលុបឯកសារ",
 	"arrapi.seerr.deleteFilesHint": "Seerr រក្សាទុក key ជាអត្ថបទធម្មតា។ ទុកបិទ លុះត្រាតែត្រូវការ។",
-	"arrapi.keys.signIn": "ចូលដោយពាក្យសម្ងាត់របស់អ្នក ដើម្បីគ្រប់គ្រង API keys។",
 	"arrapi.keys.makeFail": "មិនអាចបង្កើត key បានទេ",
 	"arrapi.keys.revokeConfirm": "ដកហូត API key \"{label}\"? អ្វីដែលប្រើវានឹងឈប់ដំណើរការ។",
 	"arrapi.keys.revoked": "បានដកហូត API key",

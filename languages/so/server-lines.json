@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "noocan plugin-no looma diyaarin",
 	"server.accounts.finish-setup-on-the-home-network": "Marka hore diyaarinta ku dhammaystir shabakadda guriga.",
 	"server.accounts.api-key-changed": "Furaha API {label} waa la beddelay",
-	"server.accounts.only-the-owner-and-admins-may-2": "milkiilaha iyo maamulayaasha soo galay oo keliya ayaa beddeli kara fure",
 	"server.metadata.your-router-or-vpn-is-sending": "Router-kaaga ama VPN-kaaga ayaa HolyArrs u diraya ciwaan been ah (198.18.x.x). Inta badan waxaa sababa Clash ama Surge. Ku dar {host} liiskiisa tooska ah.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Router-kaaga ama VPN-kaaga ayaa HolyArrs u diraya ciwaan been ah (198.18.x.x). Inta badan waxaa sababa Clash ama Surge. Ku dar {host} liiskiisa tooska ah. Haddii taasi wax tari waydo, deji HOLYARRS_ALLOW_FAKEIP=1 oo dib u bilow HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "dir {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

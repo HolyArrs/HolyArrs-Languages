@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "ഈ ബിൽഡിൽ പ്ലഗിനുകൾ സജ്ജമല്ല",
 	"server.accounts.finish-setup-on-the-home-network": "ആദ്യം ഹോം നെറ്റ്‌വർക്കിൽ സെറ്റപ്പ് പൂർത്തിയാക്കുക.",
 	"server.accounts.api-key-changed": "API key {label} മാറ്റി",
-	"server.accounts.only-the-owner-and-admins-may-2": "സൈൻ ഇൻ ചെയ്ത ഉടമയ്ക്കും അഡ്മിനുകൾക്കും മാത്രമേ key മാറ്റാനാകൂ",
 	"server.metadata.your-router-or-vpn-is-sending": "നിങ്ങളുടെ റൂട്ടറോ VPN-ഓ HolyArrs-നെ ഒരു വ്യാജ വിലാസത്തിലേക്ക് (198.18.x.x) അയയ്ക്കുന്നു. ഇത് സാധാരണ Clash അല്ലെങ്കിൽ Surge-ൽ നിന്നാണ്. {host} അതിന്റെ direct ലിസ്റ്റിൽ ചേർക്കുക.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "നിങ്ങളുടെ റൂട്ടറോ VPN-ഓ HolyArrs-നെ ഒരു വ്യാജ വിലാസത്തിലേക്ക് (198.18.x.x) അയയ്ക്കുന്നു. ഇത് സാധാരണ Clash അല്ലെങ്കിൽ Surge-ൽ നിന്നാണ്. {host} അതിന്റെ direct ലിസ്റ്റിൽ ചേർക്കുക. അത് സഹായിച്ചില്ലെങ്കിൽ, HOLYARRS_ALLOW_FAKEIP=1 സജ്ജമാക്കി HolyArrs റീസ്റ്റാർട്ട് ചെയ്യുക.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "{\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false} അയയ്ക്കുക",

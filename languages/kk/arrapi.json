@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Жабу",
 	"arrapi.seerr.deleteFiles": "Бұл қолданбаларға файлдарды жоюға рұқсат беру",
 	"arrapi.seerr.deleteFilesHint": "Seerr кілттерді ашық мәтінмен сақтайды. Қажет болмаса, өшірулі қалдырыңыз.",
-	"arrapi.keys.signIn": "API кілттерін басқару үшін құпиясөзіңізбен кіріңіз.",
 	"arrapi.keys.makeFail": "Кілт жасау мүмкін болмады",
 	"arrapi.keys.revokeConfirm": "\"{label}\" API кілтін кері қайтарасыз ба? Оны қолданатын барлығы жұмыс істемей қалады.",
 	"arrapi.keys.revoked": "API кілті кері қайтарылды",

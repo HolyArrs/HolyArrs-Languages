@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Stäng",
 	"arrapi.seerr.deleteFiles": "Låt de här apparna radera filer",
 	"arrapi.seerr.deleteFilesHint": "Seerr lagrar nycklar i klartext. Låt vara av om det inte behövs.",
-	"arrapi.keys.signIn": "Logga in med ditt lösenord för att hantera API-nycklar.",
 	"arrapi.keys.makeFail": "Det gick inte att skapa nyckeln",
 	"arrapi.keys.revokeConfirm": "Återkalla API-nyckeln \"{label}\"? Allt som använder den slutar fungera.",
 	"arrapi.keys.revoked": "API-nyckeln återkallades",

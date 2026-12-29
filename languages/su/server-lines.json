@@ -1393,7 +1393,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "plugin can disetél dina build ieu",
 	"server.accounts.finish-setup-on-the-home-network": "Réngsékeun heula setélan awal dina jaringan imah.",
 	"server.accounts.api-key-changed": "Konci API {label} geus dirobah",
-	"server.accounts.only-the-owner-and-admins-may-2": "ngan pamilik jeung admin nu bisa ngarobah konci, bari asup",
 	"server.metadata.your-router-or-vpn-is-sending": "Router atawa VPN anjeun ngirim HolyArrs ka alamat palsu (198.18.x.x). Biasana ieu ti Clash atawa Surge. Tambahkeun {host} kana daptar direct-na.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Router atawa VPN anjeun ngirim HolyArrs ka alamat palsu (198.18.x.x). Biasana ieu ti Clash atawa Surge. Tambahkeun {host} kana daptar direct-na. Mun teu mantuan, setél HOLYARRS_ALLOW_FAKEIP=1 tuluy mimitian deui HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "kirim {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

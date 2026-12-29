@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Funga",
 	"arrapi.seerr.deleteFiles": "Ruhusu programu hizi zifute faili",
 	"arrapi.seerr.deleteFilesHint": "Seerr huhifadhi funguo kwa maandishi wazi. Acha imezimwa isipohitajika.",
-	"arrapi.keys.signIn": "Ingia kwa nenosiri lako ili kusimamia funguo za API.",
 	"arrapi.keys.makeFail": "Imeshindwa kutengeneza ufunguo",
 	"arrapi.keys.revokeConfirm": "Batilisha ufunguo wa API \"{label}\"? Chochote kinachoutumia kitaacha kufanya kazi.",
 	"arrapi.keys.revoked": "Ufunguo wa API umebatilishwa",

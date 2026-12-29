@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Dùin",
 	"arrapi.seerr.deleteFiles": "Leig leis na h-aplacaidean seo faidhlichean a sguabadh às",
 	"arrapi.seerr.deleteFilesHint": "Cumaidh Seerr iuchraichean ann an teacsa lom. Fàg seo dheth mura h-eil feum air.",
-	"arrapi.keys.signIn": "Clàraich a-steach leis an fhacal-fhaire agad gus iuchraichean API a stiùireadh.",
 	"arrapi.keys.makeFail": "Cha deach an iuchair a chruthachadh",
 	"arrapi.keys.revokeConfirm": "A bheil thu airson an iuchair API “{label}” a chùl-ghairm? Sguiridh rud sam bith a chleachdas i a dh’obrachadh.",
 	"arrapi.keys.revoked": "Chaidh an iuchair API a chùl-ghairm",

@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Sluiten",
 	"arrapi.seerr.deleteFiles": "Deze apps bestanden laten verwijderen",
 	"arrapi.seerr.deleteFilesHint": "Seerr bewaart sleutels als platte tekst. Laat uit tenzij nodig.",
-	"arrapi.keys.signIn": "Meld je aan met je wachtwoord om API-sleutels te beheren.",
 	"arrapi.keys.makeFail": "Sleutel maken mislukt",
 	"arrapi.keys.revokeConfirm": "De API-sleutel \"{label}\" intrekken? Alles wat hem gebruikt, werkt dan niet meer.",
 	"arrapi.keys.revoked": "API-sleutel ingetrokken",

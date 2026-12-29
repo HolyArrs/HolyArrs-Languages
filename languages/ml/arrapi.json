@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "അടയ്ക്കുക",
 	"arrapi.seerr.deleteFiles": "ഈ ആപ്പുകൾക്ക് ഫയലുകൾ ഇല്ലാതാക്കാൻ അനുവദിക്കുക",
 	"arrapi.seerr.deleteFilesHint": "Seerr കീകൾ പ്ലെയിൻ ടെക്സ്റ്റിൽ സൂക്ഷിക്കുന്നു. ആവശ്യമില്ലെങ്കിൽ ഓഫാക്കി വയ്ക്കുക.",
-	"arrapi.keys.signIn": "API കീകൾ നിയന്ത്രിക്കാൻ പാസ്‌വേഡ് ഉപയോഗിച്ച് സൈൻ ഇൻ ചെയ്യുക.",
 	"arrapi.keys.makeFail": "കീ ഉണ്ടാക്കാനായില്ല",
 	"arrapi.keys.revokeConfirm": "\"{label}\" API കീ റദ്ദാക്കണോ? അത് ഉപയോഗിക്കുന്നതെല്ലാം പ്രവർത്തിക്കാതാകും.",
 	"arrapi.keys.revoked": "API കീ റദ്ദാക്കി",

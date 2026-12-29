@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "a kò ṣètò plugin nínú ẹ̀yà HolyArrs yìí",
 	"server.accounts.finish-setup-on-the-home-network": "Kọ́kọ́ parí ìgbékalẹ̀ lórí nẹ́tíwọ́ọ̀kì ilé.",
 	"server.accounts.api-key-changed": "A ti yí kọ́kọ́rọ́ API {label} padà",
-	"server.accounts.only-the-owner-and-admins-may-2": "onínǹkan àti àwọn alábòójútó tó ti wọlé nìkan ló lè yí kọ́kọ́rọ́ padà",
 	"server.metadata.your-router-or-vpn-is-sending": "Router tàbí VPN rẹ ń darí HolyArrs sí àdírẹ́ẹ̀sì ayédèrú (198.18.x.x). Clash tàbí Surge ló sábà máa ń fa èyí. Fi {host} kún àtòkọ direct rẹ̀.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Router tàbí VPN rẹ ń darí HolyArrs sí àdírẹ́ẹ̀sì ayédèrú (198.18.x.x). Clash tàbí Surge ló sábà máa ń fa èyí. Fi {host} kún àtòkọ direct rẹ̀. Tí ìyẹn kò bá ràn ọ́ lọ́wọ́, yan HOLYARRS_ALLOW_FAKEIP=1, kí o sì tún HolyArrs bẹ̀rẹ̀.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "fi {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false} ránṣẹ́",

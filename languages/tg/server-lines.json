@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "дар ин версия плагинҳо танзим нашудаанд",
 	"server.accounts.finish-setup-on-the-home-network": "Аввал танзими аввалияро дар шабакаи хонагӣ анҷом диҳед.",
 	"server.accounts.api-key-changed": "Калиди API иваз карда шуд: {label}",
-	"server.accounts.only-the-owner-and-admins-may-2": "калидро танҳо соҳиб ва администраторҳо пас аз ворид шудан иваз карда метавонанд",
 	"server.metadata.your-router-or-vpn-is-sending": "Роутер ё VPN барои HolyArrs нишонии қалбакӣ (198.18.x.x) медиҳад. Ин одатан аз Clash ё Surge аст. {host} бояд ба рӯйхати пайвастҳои мустақими он илова шавад.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Роутер ё VPN барои HolyArrs нишонии қалбакӣ (198.18.x.x) медиҳад. Ин одатан аз Clash ё Surge аст. {host} бояд ба рӯйхати пайвастҳои мустақими он илова шавад. Агар ин кӯмак накунад, HOLYARRS_ALLOW_FAKEIP=1 гузоред ва барномаро бозоғозӣ кунед.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "чунин фиристед: {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

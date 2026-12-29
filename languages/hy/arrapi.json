@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Փակել",
 	"arrapi.seerr.deleteFiles": "Թույլ տալ այս հավելվածներին ջնջել ֆայլեր",
 	"arrapi.seerr.deleteFilesHint": "Seerr-ը բանալիները պահում է պարզ տեքստով։ Թողեք անջատված, եթե պետք չէ։",
-	"arrapi.keys.signIn": "Մուտք գործեք ձեր գաղտնաբառով՝ API բանալիները կառավարելու համար։",
 	"arrapi.keys.makeFail": "Չհաջողվեց ստեղծել բանալի",
 	"arrapi.keys.revokeConfirm": "Չեղարկե՞լ «{label}» API բանալին։ Այն օգտագործող ամեն ինչ կդադարի աշխատել։",
 	"arrapi.keys.revoked": "API բանալին չեղարկված է",

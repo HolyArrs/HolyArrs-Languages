@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Bezárás",
 	"arrapi.seerr.deleteFiles": "Ezek az alkalmazások törölhessenek fájlokat",
 	"arrapi.seerr.deleteFilesHint": "A Seerr egyszerű szövegként tárolja a kulcsokat. Hagyja kikapcsolva, ha nem szükséges.",
-	"arrapi.keys.signIn": "Az API-kulcsok kezeléséhez jelentkezzen be a jelszavával.",
 	"arrapi.keys.makeFail": "A kulcsot nem sikerült létrehozni",
 	"arrapi.keys.revokeConfirm": "Visszavonja a(z) „{label}” API-kulcsot? Minden, ami használja, leáll.",
 	"arrapi.keys.revoked": "API-kulcs visszavonva",

@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Жабуу",
 	"arrapi.seerr.deleteFiles": "Бул колдонмолорго файлдарды жок кылууга уруксат берүү",
 	"arrapi.seerr.deleteFilesHint": "Seerr ачкычтарды ачык текст түрүндө сактайт. Керек болбосо, өчүк калтырыңыз.",
-	"arrapi.keys.signIn": "API ачкычтарын башкаруу үчүн сырсөзүңүз менен кириңиз.",
 	"arrapi.keys.makeFail": "Ачкыч түзүлбөй калды",
 	"arrapi.keys.revokeConfirm": "«{label}» API ачкычы жокко чыгарылсынбы? Аны колдонгондордун баары иштебей калат.",
 	"arrapi.keys.revoked": "API ачкычы жокко чыгарылды",

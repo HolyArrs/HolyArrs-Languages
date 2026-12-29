@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "بند کریں",
 	"arrapi.seerr.deleteFiles": "ان ایپس کو فائلیں حذف کرنے دیں",
 	"arrapi.seerr.deleteFilesHint": "Seerr keys سادہ متن میں رکھتا ہے۔ ضرورت نہ ہو تو بند رکھیں۔",
-	"arrapi.keys.signIn": "API keys سنبھالنے کے لیے اپنے پاس ورڈ سے سائن اِن کریں۔",
 	"arrapi.keys.makeFail": "key نہیں بن سکی",
 	"arrapi.keys.revokeConfirm": "API key \"{label}\" منسوخ کریں؟ جو بھی اسے استعمال کرتا ہے وہ کام کرنا بند کر دے گا۔",
 	"arrapi.keys.revoked": "API key منسوخ ہو گئی",

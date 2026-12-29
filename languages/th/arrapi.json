@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "ปิด",
 	"arrapi.seerr.deleteFiles": "ให้แอปเหล่านี้ลบไฟล์ได้",
 	"arrapi.seerr.deleteFilesHint": "Seerr เก็บคีย์เป็นข้อความธรรมดา ปิดไว้เว้นแต่จำเป็น",
-	"arrapi.keys.signIn": "เข้าสู่ระบบด้วยรหัสผ่านเพื่อจัดการคีย์ API",
 	"arrapi.keys.makeFail": "สร้างคีย์ไม่สำเร็จ",
 	"arrapi.keys.revokeConfirm": "เพิกถอนคีย์ API \"{label}\" ไหม สิ่งที่ใช้คีย์นี้อยู่จะหยุดทำงาน",
 	"arrapi.keys.revoked": "เพิกถอนคีย์ API แล้ว",

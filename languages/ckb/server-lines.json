@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "پێوەکراوەکان لەم وەشانەی ئەپەکەدا ڕێک نەخراون",
 	"server.accounts.finish-setup-on-the-home-network": "سەرەتا ڕێکخستنی سەرەتایی لە تۆڕی ماڵەوە تەواو بکە.",
 	"server.accounts.api-key-changed": "کلیلی API گۆڕدرا: {label}",
-	"server.accounts.only-the-owner-and-admins-may-2": "تەنیا خاوەن و بەڕێوەبەران دەتوانن کلیلێک بگۆڕن، دوای چوونەژوورەوە",
 	"server.metadata.your-router-or-vpn-is-sending": "ڕاوتەرەکەت یان VPN، HolyArrs بۆ ناونیشانێکی ساختە (198.18.x.x) دەنێرێت. زۆرجار ئەمە لە Clash یان Surge دێت. {host} بۆ لیستی ڕاستەوخۆی (direct) زیاد بکە.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "ڕاوتەرەکەت یان VPN، HolyArrs بۆ ناونیشانێکی ساختە (198.18.x.x) دەنێرێت. زۆرجار ئەمە لە Clash یان Surge دێت. {host} بۆ لیستی ڕاستەوخۆی (direct) زیاد بکە. ئەگەر سوودی نەبوو، HOLYARRS_ALLOW_FAKEIP=1 دابنێ و دووبارە HolyArrs دەست پێ بکەرەوە.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "ئەمە بنێرە: {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Pa dé",
 	"arrapi.seerr.deleteFiles": "Jẹ́ kí àwọn áàpù yìí lè pa fáìlì rẹ́",
 	"arrapi.seerr.deleteFilesHint": "Seerr ń tọ́jú kọ́kọ́rọ́ láìsí ìpàrokò. Fi í sílẹ̀ ní pípa àyàfi tí o bá nílò rẹ̀.",
-	"arrapi.keys.signIn": "Fi ọ̀rọ̀ ìgbaniwọlé rẹ wọlé láti ṣàkóso àwọn kọ́kọ́rọ́ API.",
 	"arrapi.keys.makeFail": "A kò lè ṣe kọ́kọ́rọ́ náà",
 	"arrapi.keys.revokeConfirm": "Gba àṣẹ kọ́kọ́rọ́ API “{label}” padà? Ohunkóhun tó ń lò ó kò ní ṣiṣẹ́ mọ́.",
 	"arrapi.keys.revoked": "A ti gba àṣẹ kọ́kọ́rọ́ API padà",

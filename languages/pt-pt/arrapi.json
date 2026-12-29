@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Fechar",
 	"arrapi.seerr.deleteFiles": "Deixar estas apps apagarem ficheiros",
 	"arrapi.seerr.deleteFilesHint": "O Seerr guarda as chaves em texto simples. Deixe desativado, a menos que precise.",
-	"arrapi.keys.signIn": "Entre com a sua palavra-passe para gerir as chaves de API.",
 	"arrapi.keys.makeFail": "Não foi possível criar a chave",
 	"arrapi.keys.revokeConfirm": "Revogar a chave de API \"{label}\"? Tudo que a usa para de funcionar.",
 	"arrapi.keys.revoked": "Chave de API revogada",

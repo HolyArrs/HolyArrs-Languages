@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "මෙම නිමැවුමේ ප්ලගින සකසා නැත",
 	"server.accounts.finish-setup-on-the-home-network": "පළමුව නිවසේ ජාලයේදී පිහිටුවීම අවසන් කරන්න.",
 	"server.accounts.api-key-changed": "API යතුර {label} වෙනස් කළා",
-	"server.accounts.only-the-owner-and-admins-may-2": "යතුරක් වෙනස් කළ හැක්කේ පිවිසි හිමිකරුට සහ පරිපාලකයන්ට පමණි",
 	"server.metadata.your-router-or-vpn-is-sending": "ඔබේ router හෝ VPN එක HolyArrs ව ව්‍යාජ ලිපිනයකට (198.18.x.x) යවයි. මෙය සාමාන්‍යයෙන් Clash හෝ Surge වෙතින් එයි. එහි direct ලැයිස්තුවට {host} එක් කරන්න.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "ඔබේ router හෝ VPN එක HolyArrs ව ව්‍යාජ ලිපිනයකට (198.18.x.x) යවයි. මෙය සාමාන්‍යයෙන් Clash හෝ Surge වෙතින් එයි. එහි direct ලැයිස්තුවට {host} එක් කරන්න. එයින් උදව් නොවේ නම්, HOLYARRS_ALLOW_FAKEIP=1 සකසා HolyArrs යළි ආරම්භ කරන්න.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "යවන්න {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

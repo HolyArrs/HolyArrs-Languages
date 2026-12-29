@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "إغلاق",
 	"arrapi.seerr.deleteFiles": "اسمح لهذه التطبيقات بحذف الملفات",
 	"arrapi.seerr.deleteFilesHint": "يخزّن Seerr المفاتيح كنص عادي. اتركه متوقفًا ما لم تحتج إليه.",
-	"arrapi.keys.signIn": "سجّل الدخول بكلمة مرورك لإدارة مفاتيح API.",
 	"arrapi.keys.makeFail": "تعذّر إنشاء المفتاح",
 	"arrapi.keys.revokeConfirm": "إلغاء مفتاح API \"{label}\"؟ يتوقف كل ما يستخدمه عن العمل.",
 	"arrapi.keys.revoked": "تم إلغاء مفتاح API",

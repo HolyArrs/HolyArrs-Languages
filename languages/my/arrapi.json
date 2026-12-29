@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "ပိတ်ရန်",
 	"arrapi.seerr.deleteFiles": "ဤအက်ပ်များကို ဖိုင်ဖျက်ခွင့်ပြုရန်",
 	"arrapi.seerr.deleteFilesHint": "Seerr သည် key များကို ရိုးရိုးစာသားဖြင့် သိမ်းသည်။ မလိုအပ်လျှင် ပိတ်ထားပါ။",
-	"arrapi.keys.signIn": "API key များ စီမံရန် သင့်စကားဝှက်ဖြင့် ဝင်ပါ။",
 	"arrapi.keys.makeFail": "key လုပ်၍ မရပါ",
 	"arrapi.keys.revokeConfirm": "API key \"{label}\" ကို ရုပ်သိမ်းမလား? ၎င်းကို သုံးသည့်အရာအားလုံး အလုပ်မလုပ်တော့ပါ။",
 	"arrapi.keys.revoked": "API key ရုပ်သိမ်းပြီး",

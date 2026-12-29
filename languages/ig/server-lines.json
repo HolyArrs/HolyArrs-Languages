@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "a hazighị plọgịn n'ụdị a nke HolyArrs",
 	"server.accounts.finish-setup-on-the-home-network": "Buru ụzọ mechaa nhazi mbụ na netwọk ụlọ.",
 	"server.accounts.api-key-changed": "A gbanwere igodo API {label}",
-	"server.accounts.only-the-owner-and-admins-may-2": "naanị onye nwe ya na ndị nchịkwa nwere ike ịgbanwe igodo, mgbe ha banyere",
 	"server.metadata.your-router-or-vpn-is-sending": "Rawụta ma ọ bụ VPN gị na-eduga HolyArrs n'adreesị adịgboroja (198.18.x.x). Nke a na-esikarị na Clash ma ọ bụ Surge. Tinye {host} na ndepụta njikọ ozugbo ya.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Rawụta ma ọ bụ VPN gị na-eduga HolyArrs n'adreesị adịgboroja (198.18.x.x). Nke a na-esikarị na Clash ma ọ bụ Surge. Tinye {host} na ndepụta njikọ ozugbo ya. Ọ bụrụ na nke ahụ enyereghị aka, tọọ HOLYARRS_ALLOW_FAKEIP=1 ma malitegharịa HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "ziga {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

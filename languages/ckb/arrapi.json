@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "داخستن",
 	"arrapi.seerr.deleteFiles": "ڕێگە بدە ئەم ئەپانە پەڕگە بسڕنەوە",
 	"arrapi.seerr.deleteFilesHint": "Seerr کلیلەکان وەک دەقی سادە هەڵدەگرێت. ئەگەر پێویست نییە، با ناچالاک بێت.",
-	"arrapi.keys.signIn": "بۆ بەڕێوەبردنی کلیلەکانی API بە وشەی تێپەڕەکەت بچۆ ژوورەوە.",
 	"arrapi.keys.makeFail": "کلیلەکە دروست نەکرا",
 	"arrapi.keys.revokeConfirm": "کلیلی API «{label}» پووچەڵ بکرێتەوە؟ هەرچی بەکاری بهێنێت لە کار دەکەوێت.",
 	"arrapi.keys.revoked": "کلیلی API پووچەڵ کرایەوە",

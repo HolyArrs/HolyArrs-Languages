@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "बंद करें",
 	"arrapi.seerr.deleteFiles": "इन ऐप को फ़ाइलें हटाने दें",
 	"arrapi.seerr.deleteFilesHint": "Seerr कुंजियां सादे टेक्स्ट में रखता है। ज़रूरत न हो तो बंद रखें।",
-	"arrapi.keys.signIn": "API कुंजियां मैनेज करने के लिए अपने पासवर्ड से साइन इन करें।",
 	"arrapi.keys.makeFail": "कुंजी नहीं बन सकी",
 	"arrapi.keys.revokeConfirm": "API कुंजी \"{label}\" रद्द करें? इसे इस्तेमाल करने वाली हर चीज़ काम करना बंद कर देगी।",
 	"arrapi.keys.revoked": "API कुंजी रद्द हुई",

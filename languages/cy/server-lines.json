@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "nid yw ategion wedi'u sefydlu yn y fersiwn hon",
 	"server.accounts.finish-setup-on-the-home-network": "Gorffennwch y gosod ar y rhwydwaith cartref yn gyntaf.",
 	"server.accounts.api-key-changed": "Newidiwyd allwedd API {label}",
-	"server.accounts.only-the-owner-and-admins-may-2": "dim ond y perchennog a gweinyddwyr all newid allwedd, wedi mewngofnodi",
 	"server.metadata.your-router-or-vpn-is-sending": "Mae eich llwybrydd neu VPN yn anfon HolyArrs i gyfeiriad ffug (198.18.x.x). Daw hyn fel arfer o Clash neu Surge. Ychwanegwch {host} at ei restr uniongyrchol.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Mae eich llwybrydd neu VPN yn anfon HolyArrs i gyfeiriad ffug (198.18.x.x). Daw hyn fel arfer o Clash neu Surge. Ychwanegwch {host} at ei restr uniongyrchol. Os nad yw hynny'n helpu, gosodwch HOLYARRS_ALLOW_FAKEIP=1 ac ailgychwynnwch HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "anfonwch {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

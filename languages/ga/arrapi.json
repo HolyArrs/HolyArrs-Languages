@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Dún",
 	"arrapi.seerr.deleteFiles": "Lig do na haipeanna seo comhaid a scriosadh",
 	"arrapi.seerr.deleteFilesHint": "Stórálann Seerr eochracha mar ghnáth-théacs. Fág múchta é seo mura bhfuil gá leis.",
-	"arrapi.keys.signIn": "Logáil isteach le do phasfhocal chun eochracha API a bhainistiú.",
 	"arrapi.keys.makeFail": "Níorbh fhéidir an eochair a chruthú",
 	"arrapi.keys.revokeConfirm": "An mian leat an eochair API “{label}” a chúlghairm? Stopfaidh aon rud a úsáideann í ag obair.",
 	"arrapi.keys.revoked": "Cúlghaireadh an eochair API",

@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "bu buildda plaginlar sozlanmagan",
 	"server.accounts.finish-setup-on-the-home-network": "Avval sozlashni uy tarmog‘ida yakunlang.",
 	"server.accounts.api-key-changed": "{label} API kaliti o‘zgartirildi",
-	"server.accounts.only-the-owner-and-admins-may-2": "kalitni faqat ega va adminlar tizimga kirgan holda o‘zgartira oladi",
 	"server.metadata.your-router-or-vpn-is-sending": "Routeringiz yoki VPN HolyArrs ni soxta manzilga (198.18.x.x) yo‘naltirmoqda. Bu odatda Clash yoki Surge dan bo‘ladi. {host} ni uning to‘g‘ridan-to‘g‘ri ro‘yxatiga qo‘shing.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Routeringiz yoki VPN HolyArrs ni soxta manzilga (198.18.x.x) yo‘naltirmoqda. Bu odatda Clash yoki Surge dan bo‘ladi. {host} ni uning to‘g‘ridan-to‘g‘ri ro‘yxatiga qo‘shing. Yordam bermasa, HOLYARRS_ALLOW_FAKEIP=1 ni o‘rnating va HolyArrs ni qayta ishga tushiring.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "{\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false} yuboring",

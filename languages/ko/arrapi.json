@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "닫기",
 	"arrapi.seerr.deleteFiles": "이 앱들이 파일을 삭제하도록 허용",
 	"arrapi.seerr.deleteFilesHint": "Seerr는 키를 일반 텍스트로 저장합니다. 필요하지 않으면 꺼 두세요.",
-	"arrapi.keys.signIn": "API 키를 관리하려면 비밀번호로 로그인하세요.",
 	"arrapi.keys.makeFail": "키를 만들 수 없습니다",
 	"arrapi.keys.revokeConfirm": "API 키 \"{label}\"을(를) 폐기할까요? 이 키를 쓰는 항목은 작동을 멈춥니다.",
 	"arrapi.keys.revoked": "API 키를 폐기했습니다",

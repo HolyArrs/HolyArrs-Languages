@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "níl forlíontáin socraithe sa leagan seo",
 	"server.accounts.finish-setup-on-the-home-network": "Críochnaigh an socrú tosaigh ar an líonra baile ar dtús.",
 	"server.accounts.api-key-changed": "Athraíodh an eochair API {label}",
-	"server.accounts.only-the-owner-and-admins-may-2": "is iad an t-úinéir agus na riarthóirí amháin atá in ann eochair a athrú, agus iad logáilte isteach",
 	"server.metadata.your-router-or-vpn-is-sending": "Tá do ródaire nó do VPN ag seoladh HolyArrs chuig seoladh bréige (198.18.x.x). Is ó Clash nó Surge a thagann sé seo de ghnáth. Cuir {host} lena liosta díreach.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Tá do ródaire nó VPN ag seoladh HolyArrs chuig seoladh bréige (198.18.x.x). Is ó Clash nó Surge a thagann sé seo de ghnáth. Cuir {host} lena liosta díreach. Mura gcabhraíonn sé sin, socraigh HOLYARRS_ALLOW_FAKEIP=1 agus atosaigh HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "seol {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

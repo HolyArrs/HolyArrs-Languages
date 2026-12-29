@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "ਇਸ ਬਿਲਡ ਵਿੱਚ ਪਲੱਗਇਨ ਸੈੱਟ ਨਹੀਂ ਹਨ",
 	"server.accounts.finish-setup-on-the-home-network": "ਪਹਿਲਾਂ ਘਰੇਲੂ ਨੈੱਟਵਰਕ 'ਤੇ ਸੈੱਟਅੱਪ ਪੂਰਾ ਕਰੋ।",
 	"server.accounts.api-key-changed": "API ਕੁੰਜੀ {label} ਬਦਲੀ ਗਈ",
-	"server.accounts.only-the-owner-and-admins-may-2": "ਸਿਰਫ਼ ਮਾਲਕ ਅਤੇ ਐਡਮਿਨ ਸਾਈਨ ਇਨ ਕਰਕੇ ਕੁੰਜੀ ਬਦਲ ਸਕਦੇ ਹਨ",
 	"server.metadata.your-router-or-vpn-is-sending": "ਤੁਹਾਡਾ ਰਾਊਟਰ ਜਾਂ VPN HolyArrs ਨੂੰ ਨਕਲੀ ਪਤੇ (198.18.x.x) 'ਤੇ ਭੇਜ ਰਿਹਾ ਹੈ। ਇਹ ਆਮ ਤੌਰ 'ਤੇ Clash ਜਾਂ Surge ਤੋਂ ਆਉਂਦਾ ਹੈ। {host} ਨੂੰ ਇਸ ਦੀ direct ਸੂਚੀ ਵਿੱਚ ਜੋੜੋ।",
 	"server.metadata.your-router-or-vpn-is-sending-2": "ਤੁਹਾਡਾ ਰਾਊਟਰ ਜਾਂ VPN HolyArrs ਨੂੰ ਨਕਲੀ ਪਤੇ (198.18.x.x) 'ਤੇ ਭੇਜ ਰਿਹਾ ਹੈ। ਇਹ ਆਮ ਤੌਰ 'ਤੇ Clash ਜਾਂ Surge ਤੋਂ ਆਉਂਦਾ ਹੈ। {host} ਨੂੰ ਇਸ ਦੀ direct ਸੂਚੀ ਵਿੱਚ ਜੋੜੋ। ਜੇ ਇਸ ਨਾਲ ਫ਼ਰਕ ਨਾ ਪਵੇ, ਤਾਂ HOLYARRS_ALLOW_FAKEIP=1 ਰੱਖੋ ਅਤੇ HolyArrs ਰੀਸਟਾਰਟ ਕਰੋ।",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "ਭੇਜੋ {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

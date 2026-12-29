@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "დახურვა",
 	"arrapi.seerr.deleteFiles": "ამ აპებს ფაილების წაშლის ნებართვა",
 	"arrapi.seerr.deleteFilesHint": "Seerr გასაღებებს უბრალო ტექსტად ინახავს. დატოვეთ გამორთული, თუ საჭირო არ არის.",
-	"arrapi.keys.signIn": "API გასაღებების სამართავად შედით პაროლით.",
 	"arrapi.keys.makeFail": "გასაღების შექმნა ვერ მოხერხდა",
 	"arrapi.keys.revokeConfirm": "გავაუქმოთ API გასაღები \"{label}\"? ყველაფერი, რაც მას იყენებს, აღარ იმუშავებს.",
 	"arrapi.keys.revoked": "API გასაღები გაუქმდა",

@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Zapri",
 	"arrapi.seerr.deleteFiles": "Dovoli tem aplikacijam brisanje datotek",
 	"arrapi.seerr.deleteFilesHint": "Seerr shranjuje ključe kot navadno besedilo. Pusti izklopljeno, razen če je potrebno.",
-	"arrapi.keys.signIn": "Za upravljanje ključev API se prijavi z geslom.",
 	"arrapi.keys.makeFail": "Ključa ni bilo mogoče ustvariti",
 	"arrapi.keys.revokeConfirm": "Prekličem ključ API \"{label}\"? Vse, kar ga uporablja, preneha delovati.",
 	"arrapi.keys.revoked": "Ključ API preklican",

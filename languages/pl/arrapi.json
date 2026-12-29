@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Zamknij",
 	"arrapi.seerr.deleteFiles": "Pozwól tym aplikacjom usuwać pliki",
 	"arrapi.seerr.deleteFilesHint": "Seerr przechowuje klucze jawnym tekstem. Zostaw wyłączone, chyba że to konieczne.",
-	"arrapi.keys.signIn": "Zaloguj się hasłem, aby zarządzać kluczami API.",
 	"arrapi.keys.makeFail": "Nie udało się utworzyć klucza",
 	"arrapi.keys.revokeConfirm": "Unieważnić klucz API „{label}”? Wszystko, co go używa, przestanie działać.",
 	"arrapi.keys.revoked": "Klucz API unieważniony",

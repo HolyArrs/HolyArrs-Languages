@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "በዚህ ግንባታ ውስጥ ተሰኪዎች አልተዘጋጁም",
 	"server.accounts.finish-setup-on-the-home-network": "መጀመሪያ በቤት አውታረ መረብ ላይ ማዋቀሩን ይጨርሱ።",
 	"server.accounts.api-key-changed": "የAPI ቁልፍ {label} ተቀይሯል",
-	"server.accounts.only-the-owner-and-admins-may-2": "ቁልፍን መቀየር የሚችሉት ባለቤቱ እና አስተዳዳሪዎች ብቻ ናቸው፣ ገብተው",
 	"server.metadata.your-router-or-vpn-is-sending": "ራውተርዎ ወይም VPNዎ HolyArrsን ወደ ሐሰተኛ አድራሻ (198.18.x.x) እየላከ ነው። ይህ ብዙውን ጊዜ ከClash ወይም Surge ይመጣል። {host}ን በቀጥታ ዝርዝሩ ላይ ያክሉ።",
 	"server.metadata.your-router-or-vpn-is-sending-2": "ራውተርዎ ወይም VPNዎ HolyArrsን ወደ ሐሰተኛ አድራሻ (198.18.x.x) እየላከ ነው። ይህ ብዙውን ጊዜ ከClash ወይም Surge ይመጣል። {host}ን በቀጥታ ዝርዝሩ ላይ ያክሉ። ካልረዳ፣ HOLYARRS_ALLOW_FAKEIP=1 ያዘጋጁ እና HolyArrsን ዳግም ያስጀምሩ።",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "{\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false} ይላኩ",

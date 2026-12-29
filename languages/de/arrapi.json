@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Schließen",
 	"arrapi.seerr.deleteFiles": "Diesen Apps das Löschen von Dateien erlauben",
 	"arrapi.seerr.deleteFilesHint": "Seerr speichert Schlüssel im Klartext. Lass es aus, wenn du es nicht brauchst.",
-	"arrapi.keys.signIn": "Melde dich mit deinem Passwort an, um API-Schlüssel zu verwalten.",
 	"arrapi.keys.makeFail": "Schlüssel konnte nicht erstellt werden",
 	"arrapi.keys.revokeConfirm": "Den API-Schlüssel „{label}“ widerrufen? Alles, was ihn nutzt, funktioniert dann nicht mehr.",
 	"arrapi.keys.revoked": "API-Schlüssel widerrufen",

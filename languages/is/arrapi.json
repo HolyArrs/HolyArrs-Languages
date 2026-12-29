@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Loka",
 	"arrapi.seerr.deleteFiles": "Leyfa þessum forritum að eyða skrám",
 	"arrapi.seerr.deleteFilesHint": "Seerr geymir lykla sem hreinan texta. Hafðu slökkt nema þörf sé á.",
-	"arrapi.keys.signIn": "Skráðu þig inn með lykilorðinu þínu til að stjórna API-lyklum.",
 	"arrapi.keys.makeFail": "Ekki tókst að búa til lykil",
 	"arrapi.keys.revokeConfirm": "Afturkalla API-lykilinn „{label}“? Allt sem notar hann hættir að virka.",
 	"arrapi.keys.revoked": "API-lykill afturkallaður",

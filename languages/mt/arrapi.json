@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Agħlaq",
 	"arrapi.seerr.deleteFiles": "Ħalli dawn l-apps iħassru l-fajls",
 	"arrapi.seerr.deleteFilesHint": "Seerr iżomm iċ-ċwievet bħala test sempliċi. Ħallih mitfi sakemm ma jkollokx bżonnu.",
-	"arrapi.keys.signIn": "Idħol bil-password tiegħek biex timmaniġġja ċ-ċwievet API.",
 	"arrapi.keys.makeFail": "Ma setax joħloq iċ-ċavetta",
 	"arrapi.keys.revokeConfirm": "Tirrevoka ċ-ċavetta API “{label}”? Kulma jużaha ma jibqax jaħdem.",
 	"arrapi.keys.revoked": "Iċ-ċavetta API ġiet irrevokata",

@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "બંધ કરો",
 	"arrapi.seerr.deleteFiles": "આ એપને ફાઇલો કાઢી નાખવા દો",
 	"arrapi.seerr.deleteFilesHint": "Seerr keys સાદા લખાણમાં રાખે છે. જરૂર ન હોય તો બંધ રાખો.",
-	"arrapi.keys.signIn": "API keys સંભાળવા તમારા પાસવર્ડથી સાઇન ઇન કરો.",
 	"arrapi.keys.makeFail": "Key બની નહીં",
 	"arrapi.keys.revokeConfirm": "API key \"{label}\" રદ કરવી છે? તેને વાપરતું બધું કામ કરતું બંધ થશે.",
 	"arrapi.keys.revoked": "API key રદ થઈ",

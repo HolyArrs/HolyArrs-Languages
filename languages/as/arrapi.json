@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "বন্ধ কৰক",
 	"arrapi.seerr.deleteFiles": "এই এপবোৰক ফাইল মচিবলৈ দিয়ক",
 	"arrapi.seerr.deleteFilesHint": "Seerr এপে কীবোৰ সাধাৰণ টেক্সট হিচাপে ৰাখে। প্ৰয়োজন নহ’লে অফ ৰাখক।",
-	"arrapi.keys.signIn": "API কী পৰিচালনা কৰিবলৈ আপোনাৰ পাছৱৰ্ডেৰে ছাইন ইন কৰক।",
 	"arrapi.keys.makeFail": "কী বনাব পৰা নগ’ল",
 	"arrapi.keys.revokeConfirm": "“{label}” API কীটো প্ৰত্যাহাৰ কৰিবনে? ইয়াক ব্যৱহাৰ কৰা সকলোবোৰে কাম কৰিবলৈ এৰিব।",
 	"arrapi.keys.revoked": "API কী প্ৰত্যাহাৰ কৰা হ’ল",

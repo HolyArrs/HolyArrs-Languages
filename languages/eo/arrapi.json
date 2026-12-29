@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Fermi",
 	"arrapi.seerr.deleteFiles": "Permesi al ĉi tiuj aplikaĵoj forviŝi dosierojn",
 	"arrapi.seerr.deleteFilesHint": "Seerr konservas ŝlosilojn kiel simplan tekston. Lasu malŝaltita, krom se vi bezonas ĝin.",
-	"arrapi.keys.signIn": "Ensalutu per via pasvorto por administri API-ŝlosilojn.",
 	"arrapi.keys.makeFail": "Ne eblis krei la ŝlosilon",
 	"arrapi.keys.revokeConfirm": "Ĉu senvalidigi la API-ŝlosilon “{label}”? Ĉio, kio uzas ĝin, ĉesos funkcii.",
 	"arrapi.keys.revoked": "API-ŝlosilo senvalidigita",

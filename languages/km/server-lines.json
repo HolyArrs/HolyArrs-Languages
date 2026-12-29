@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "កម្មវិធីជំនួយមិនត្រូវបានរៀបចំក្នុងកំណែនេះទេ",
 	"server.accounts.finish-setup-on-the-home-network": "បញ្ចប់ការរៀបចំនៅលើបណ្ដាញផ្ទះជាមុនសិន។",
 	"server.accounts.api-key-changed": "បានប្ដូរ API key {label}",
-	"server.accounts.only-the-owner-and-admins-may-2": "មានតែម្ចាស់ និងអ្នកគ្រប់គ្រងប៉ុណ្ណោះអាចប្ដូរ key ដោយបានចូល",
 	"server.metadata.your-router-or-vpn-is-sending": "រ៉ោតទ័រ ឬ VPN របស់អ្នកកំពុងបញ្ជូន HolyArrs ទៅអាសយដ្ឋានក្លែងក្លាយ (198.18.x.x)។ ជាធម្មតាវាមកពី Clash ឬ Surge។ បន្ថែម {host} ទៅបញ្ជីផ្ទាល់របស់វា។",
 	"server.metadata.your-router-or-vpn-is-sending-2": "រ៉ោតទ័រ ឬ VPN របស់អ្នកកំពុងបញ្ជូន HolyArrs ទៅអាសយដ្ឋានក្លែងក្លាយ (198.18.x.x)។ ជាធម្មតាវាមកពី Clash ឬ Surge។ បន្ថែម {host} ទៅបញ្ជីផ្ទាល់របស់វា។ បើមិនជួយទេ កំណត់ HOLYARRS_ALLOW_FAKEIP=1 ហើយចាប់ផ្ដើម HolyArrs ឡើងវិញ។",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "ផ្ញើ {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

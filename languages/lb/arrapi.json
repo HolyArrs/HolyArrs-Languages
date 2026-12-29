@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Zoumaachen",
 	"arrapi.seerr.deleteFiles": "Dësen Appen erlaben, Fichieren ze läschen",
 	"arrapi.seerr.deleteFilesHint": "Seerr späichert Schlësselen als einfachen Text. Looss dat aus, wann s de et net brauchs.",
-	"arrapi.keys.signIn": "Logg dech mat dengem Passwuert an, fir API-Schlësselen ze geréieren.",
 	"arrapi.keys.makeFail": "Konnt de Schlëssel net uleeën",
 	"arrapi.keys.revokeConfirm": "Den API-Schlëssel „{label}“ zeréckzéien? Alles, wat e benotzt, funktionéiert dann net méi.",
 	"arrapi.keys.revoked": "API-Schlëssel zeréckgezunn",

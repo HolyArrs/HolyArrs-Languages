@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Затвори",
 	"arrapi.seerr.deleteFiles": "Дозволи овим апликацијама да бришу датотеке",
 	"arrapi.seerr.deleteFilesHint": "Seerr чува кључеве као обичан текст. Остави искључено осим ако је потребно.",
-	"arrapi.keys.signIn": "Пријави се лозинком да управљаш API кључевима.",
 	"arrapi.keys.makeFail": "Кључ није направљен",
 	"arrapi.keys.revokeConfirm": "Опозвати API кључ „{label}“? Све што га користи престаје да ради.",
 	"arrapi.keys.revoked": "API кључ је опозван",

@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Fermer",
 	"arrapi.seerr.deleteFiles": "Laisser ces applications supprimer des fichiers",
 	"arrapi.seerr.deleteFilesHint": "Seerr stocke les clés en clair. Laissez désactivé sauf besoin.",
-	"arrapi.keys.signIn": "Connectez-vous avec votre mot de passe pour gérer les clés API.",
 	"arrapi.keys.makeFail": "Impossible de créer la clé",
 	"arrapi.keys.revokeConfirm": "Révoquer la clé API « {label} » ? Tout ce qui l'utilise cesse de fonctionner.",
 	"arrapi.keys.revoked": "Clé API révoquée",

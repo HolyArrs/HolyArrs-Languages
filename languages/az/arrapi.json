@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Bağla",
 	"arrapi.seerr.deleteFiles": "Bu tətbiqlərə faylları silməyə icazə ver",
 	"arrapi.seerr.deleteFilesHint": "Seerr açarları açıq mətnlə saxlayır. Lazım deyilsə, bağlı saxlayın.",
-	"arrapi.keys.signIn": "API açarlarını idarə etmək üçün parolunuzla daxil olun.",
 	"arrapi.keys.makeFail": "Açar yaratmaq alınmadı",
 	"arrapi.keys.revokeConfirm": "\"{label}\" API açarı ləğv edilsin? Onu istifadə edən hər şey işləməyəcək.",
 	"arrapi.keys.revoked": "API açarı ləğv edildi",

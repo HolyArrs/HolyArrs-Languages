@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Bigire",
 	"arrapi.seerr.deleteFiles": "Bila ev sepan bikaribin dosyeyan jê bibin",
 	"arrapi.seerr.deleteFilesHint": "Seerr kilîtan wek nivîsa sade tomar dike. Heke ne pêwîst be, neçalak bihêle.",
-	"arrapi.keys.signIn": "Ji bo birêvebirina kilîtên API bi şîfreya xwe têkeve.",
 	"arrapi.keys.makeFail": "Kilît nehat çêkirin",
 	"arrapi.keys.revokeConfirm": "Kilîta API “{label}” bê vekişandin? Her tiştê ku wê bi kar tîne êdî naxebite.",
 	"arrapi.keys.revoked": "Kilîta API hat vekişandin",

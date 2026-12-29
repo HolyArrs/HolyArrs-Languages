@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "बंद करा",
 	"arrapi.seerr.deleteFiles": "या अ‍ॅप्सना फाइल्स हटवू द्या",
 	"arrapi.seerr.deleteFilesHint": "Seerr की साध्या मजकुरात ठेवतो. गरज नसल्यास बंद ठेवा.",
-	"arrapi.keys.signIn": "API की व्यवस्थापित करण्यासाठी तुमच्या पासवर्डने साइन इन करा.",
 	"arrapi.keys.makeFail": "की बनवता आली नाही",
 	"arrapi.keys.revokeConfirm": "API की \"{label}\" रद्द करायची? ती वापरणारे सर्व काही चालणे बंद होईल.",
 	"arrapi.keys.revoked": "API की रद्द केली",

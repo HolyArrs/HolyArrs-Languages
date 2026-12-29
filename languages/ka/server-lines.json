@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "ამ ვერსიაში პლაგინები არ არის დაყენებული",
 	"server.accounts.finish-setup-on-the-home-network": "ჯერ დაასრულეთ დაყენება სახლის ქსელში.",
 	"server.accounts.api-key-changed": "API გასაღები {label} შეიცვალა",
-	"server.accounts.only-the-owner-and-admins-may-2": "გასაღების შეცვლა მხოლოდ მფლობელს და ადმინებს შეუძლიათ, შესულებს",
 	"server.metadata.your-router-or-vpn-is-sending": "თქვენი როუტერი ან VPN HolyArrs-ს ყალბ მისამართზე (198.18.x.x) აგზავნის. ეს ჩვეულებრივ Clash-ის ან Surge-ის ბრალია. დაამატეთ {host} მის პირდაპირ სიაში.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "თქვენი როუტერი ან VPN HolyArrs-ს ყალბ მისამართზე (198.18.x.x) აგზავნის. ეს ჩვეულებრივ Clash-ის ან Surge-ის ბრალია. დაამატეთ {host} მის პირდაპირ სიაში. თუ არ უშველის, დააყენეთ HOLYARRS_ALLOW_FAKEIP=1 და გადატვირთეთ HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "გაგზავნეთ {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

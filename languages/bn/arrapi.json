@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "বন্ধ করুন",
 	"arrapi.seerr.deleteFiles": "এই অ্যাপগুলোকে ফাইল মুছতে দিন",
 	"arrapi.seerr.deleteFilesHint": "Seerr কী সাধারণ টেক্সটে রাখে। দরকার না হলে বন্ধ রাখুন।",
-	"arrapi.keys.signIn": "API কী পরিচালনা করতে পাসওয়ার্ড দিয়ে সাইন ইন করুন।",
 	"arrapi.keys.makeFail": "কী বানানো যায়নি",
 	"arrapi.keys.revokeConfirm": "API কী “{label}” বাতিল করবেন? যা কিছু এটি ব্যবহার করছে সব কাজ করা বন্ধ করবে।",
 	"arrapi.keys.revoked": "API কী বাতিল হয়েছে",

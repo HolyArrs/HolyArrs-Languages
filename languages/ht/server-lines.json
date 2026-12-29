@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "plugin yo pa konfigire nan vèsyon HolyArrs sa a",
 	"server.accounts.finish-setup-on-the-home-network": "Fini konfigirasyon an sou rezo lakay ou anvan.",
 	"server.accounts.api-key-changed": "Fin chanje kle API {label}",
-	"server.accounts.only-the-owner-and-admins-may-2": "se pwopriyetè a ak administratè yo sèlman ki ka chanje yon kle, lè yo konekte",
 	"server.metadata.your-router-or-vpn-is-sending": "Routè ou oswa VPN ou voye HolyArrs sou yon fo adrès (198.18.x.x). Dabitid, sa soti nan Clash oswa Surge. Ajoute {host} nan lis dirèk li.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Routè ou oswa VPN ou voye HolyArrs sou yon fo adrès (198.18.x.x). Dabitid, sa soti nan Clash oswa Surge. Ajoute {host} nan lis dirèk li. Si sa pa ede, mete HOLYARRS_ALLOW_FAKEIP=1 epi redemare HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "voye {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Yopish",
 	"arrapi.seerr.deleteFiles": "Bu ilovalarga fayllarni o‘chirishga ruxsat berish",
 	"arrapi.seerr.deleteFilesHint": "Seerr kalitlarni oddiy matnda saqlaydi. Kerak bo‘lmasa, o‘chiq qoldiring.",
-	"arrapi.keys.signIn": "API kalitlarini boshqarish uchun parolingiz bilan kiring.",
 	"arrapi.keys.makeFail": "Kalit yaratib bo‘lmadi",
 	"arrapi.keys.revokeConfirm": "\"{label}\" API kaliti bekor qilinsinmi? Uni ishlatayotgan hamma narsa ishlamay qoladi.",
 	"arrapi.keys.revoked": "API kaliti bekor qilindi",

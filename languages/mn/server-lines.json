@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "энэ хувилбарт залгаас тохируулагдаагүй",
 	"server.accounts.finish-setup-on-the-home-network": "Эхлээд гэрийн сүлжээнд тохиргоогоо дуусгана уу.",
 	"server.accounts.api-key-changed": "API түлхүүр {label} өөрчлөгдсөн",
-	"server.accounts.only-the-owner-and-admins-may-2": "зөвхөн эзэмшигч ба админууд нэвтэрч байж түлхүүр өөрчилнө",
 	"server.metadata.your-router-or-vpn-is-sending": "Таны рутер эсвэл VPN HolyArrs-ийг хуурамч хаяг (198.18.x.x) руу илгээж байна. Энэ ихэвчлэн Clash эсвэл Surge-ээс болдог. {host}-г түүний шууд жагсаалтад нэмнэ үү.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Таны рутер эсвэл VPN HolyArrs-ийг хуурамч хаяг (198.18.x.x) руу илгээж байна. Энэ ихэвчлэн Clash эсвэл Surge-ээс болдог. {host}-г түүний шууд жагсаалтад нэмнэ үү. Тус болохгүй бол HOLYARRS_ALLOW_FAKEIP=1 тохируулаад HolyArrs-ийг дахин ачаална уу.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "{\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false} илгээнэ үү",

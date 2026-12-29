@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "programu-jalizi hazijawekwa kwenye toleo hili",
 	"server.accounts.finish-setup-on-the-home-network": "Maliza usanidi kwenye mtandao wa nyumbani kwanza.",
 	"server.accounts.api-key-changed": "Ufunguo wa API {label} umebadilishwa",
-	"server.accounts.only-the-owner-and-admins-may-2": "ni mmiliki na wasimamizi pekee wanaoweza kubadilisha ufunguo, wakiwa wameingia",
 	"server.metadata.your-router-or-vpn-is-sending": "Router au VPN yako inapeleka HolyArrs kwenye anwani bandia (198.18.x.x). Kwa kawaida hii hutoka kwa Clash au Surge. Ongeza {host} kwenye orodha yake ya moja kwa moja.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Router au VPN yako inapeleka HolyArrs kwenye anwani bandia (198.18.x.x). Kwa kawaida hii hutoka kwa Clash au Surge. Ongeza {host} kwenye orodha yake ya moja kwa moja. Ikiwa hilo halisaidii, weka HOLYARRS_ALLOW_FAKEIP=1 na uwashe upya HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "tuma {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

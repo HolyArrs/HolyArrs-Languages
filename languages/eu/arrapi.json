@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Itxi",
 	"arrapi.seerr.deleteFiles": "Utzi aplikazio hauei fitxategiak ezabatzen",
 	"arrapi.seerr.deleteFilesHint": "Seerr-ek gakoak testu arruntean gordetzen ditu. Utzi desaktibatuta beharrezkoa ez bada.",
-	"arrapi.keys.signIn": "Hasi saioa pasahitzarekin API gakoak kudeatzeko.",
 	"arrapi.keys.makeFail": "Ezin izan da gakoa sortu",
 	"arrapi.keys.revokeConfirm": "Baliogabetu \"{label}\" API gakoa? Hura erabiltzen duen guztiak funtzionatzeari utziko dio.",
 	"arrapi.keys.revoked": "API gakoa baliogabetu da",

@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "бұл жинақта плагиндер бапталмаған",
 	"server.accounts.finish-setup-on-the-home-network": "Алдымен баптауды үй желісінде аяқтаңыз.",
 	"server.accounts.api-key-changed": "{label} API кілті өзгертілді",
-	"server.accounts.only-the-owner-and-admins-may-2": "кілтті тек кірген иесі мен әкімшілер өзгерте алады",
 	"server.metadata.your-router-or-vpn-is-sending": "Роутеріңіз немесе VPN HolyArrs-ты жалған мекенжайға (198.18.x.x) жіберуде. Бұл көбіне Clash немесе Surge-тен болады. {host} хостын оның тікелей тізіміне қосыңыз.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Роутеріңіз немесе VPN HolyArrs-ты жалған мекенжайға (198.18.x.x) жіберуде. Бұл көбіне Clash немесе Surge-тен болады. {host} хостын оның тікелей тізіміне қосыңыз. Көмектеспесе, HOLYARRS_ALLOW_FAKEIP=1 орнатып, HolyArrs-ты қайта іске қосыңыз.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "{\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false} жіберіңіз",

@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Закрыть",
 	"arrapi.seerr.deleteFiles": "Разрешить этим приложениям удалять файлы",
 	"arrapi.seerr.deleteFilesHint": "Seerr хранит ключи открытым текстом. Не включайте без необходимости.",
-	"arrapi.keys.signIn": "Войдите со своим паролем, чтобы управлять ключами API.",
 	"arrapi.keys.makeFail": "Не удалось создать ключ",
 	"arrapi.keys.revokeConfirm": "Отозвать ключ API «{label}»? Всё, что его использует, перестанет работать.",
 	"arrapi.keys.revoked": "Ключ API отозван",

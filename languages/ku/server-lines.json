@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "plugin di vê guhertoyê de nehatine sazkirin",
 	"server.accounts.finish-setup-on-the-home-network": "Pêşî sazkirinê li ser tora malê biqedîne.",
 	"server.accounts.api-key-changed": "Kilîta API {label} hat guhertin",
-	"server.accounts.only-the-owner-and-admins-may-2": "tenê xwedî û rêvebir, dema ku têketî bin, dikarin kilîtekê biguherînin",
 	"server.metadata.your-router-or-vpn-is-sending": "Router an VPNa te HolyArrs dişîne navnîşaneke sexte (198.18.x.x). Ev bi piranî ji Clash an Surge tê. {host} li lîsteya wê ya girêdana rasterast zêde bike.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Router an VPNa te HolyArrs dişîne navnîşaneke sexte (198.18.x.x). Ev bi piranî ji Clash an Surge tê. {host} li lîsteya wê ya girêdana rasterast zêde bike. Heke ev alîkarî neke, HOLYARRS_ALLOW_FAKEIP=1 deyne û HolyArrs ji nû ve veke.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "vê bişîne: {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

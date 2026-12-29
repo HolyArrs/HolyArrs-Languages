@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Tutup",
 	"arrapi.seerr.deleteFiles": "Izinkan aplikasi ini menghapus file",
 	"arrapi.seerr.deleteFilesHint": "Seerr menyimpan kunci sebagai teks biasa. Biarkan mati kecuali perlu.",
-	"arrapi.keys.signIn": "Masuk dengan kata sandimu untuk mengelola kunci API.",
 	"arrapi.keys.makeFail": "Tidak bisa membuat kunci",
 	"arrapi.keys.revokeConfirm": "Cabut kunci API \"{label}\"? Apa pun yang memakainya berhenti berfungsi.",
 	"arrapi.keys.revoked": "Kunci API dicabut",

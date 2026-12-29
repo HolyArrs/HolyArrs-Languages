@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Mechie",
 	"arrapi.seerr.deleteFiles": "Kwe ka ngwa ndị a hichapụ faịlụ",
 	"arrapi.seerr.deleteFilesHint": "Seerr na-echekwa igodo n'ederede nkịtị. Hapụ ya agbanyụrụ belụsọ ma ọ dị mkpa.",
-	"arrapi.keys.signIn": "Jiri paswọọdụ gị banye ka i jikwaa igodo API.",
 	"arrapi.keys.makeFail": "E nweghị ike imepụta igodo",
 	"arrapi.keys.revokeConfirm": "Ị chọrọ ịkagbu ikike igodo API “{label}”? Ihe ọ bụla na-eji ya ga-akwụsị ịrụ ọrụ.",
 	"arrapi.keys.revoked": "A kagburu ikike igodo API",

@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Isira",
 	"arrapi.seerr.deleteFiles": "Tugoti kini nga mga app nga mo-delete ug mga file",
 	"arrapi.seerr.deleteFilesHint": "Gitipigan sa Seerr ang mga key isip yano nga text. Pasagdi nga naka-off gawas kon gikinahanglan.",
-	"arrapi.keys.signIn": "Pag-sign in gamit ang imong password aron madumala ang mga API key.",
 	"arrapi.keys.makeFail": "Wala mahimo ang key",
 	"arrapi.keys.revokeConfirm": "Bawion ang API key nga \"{label}\"? Dili na mogana ang bisan unsang naggamit niini.",
 	"arrapi.keys.revoked": "Gibawi ang API key",

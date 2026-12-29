@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Tutup",
 	"arrapi.seerr.deleteFiles": "Idinan aplikasi ieu ngahapus berkas",
 	"arrapi.seerr.deleteFilesHint": "Seerr nyimpen konci dina wangun téks biasa. Ulah dihurungkeun iwal mun perlu.",
-	"arrapi.keys.signIn": "Asup maké kecap sandi anjeun pikeun ngokolakeun konci API.",
 	"arrapi.keys.makeFail": "Gagal nyieun konci",
 	"arrapi.keys.revokeConfirm": "Cabut konci API “{label}”? Nu maké konci ieu moal bisa jalan deui.",
 	"arrapi.keys.revoked": "Konci API geus dicabut",

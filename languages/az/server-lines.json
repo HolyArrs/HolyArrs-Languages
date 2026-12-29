@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "bu versiyada pluginlər qurulmayıb",
 	"server.accounts.finish-setup-on-the-home-network": "Əvvəlcə quraşdırmanı ev şəbəkəsində bitirin.",
 	"server.accounts.api-key-changed": "API açarı {label} dəyişdirildi",
-	"server.accounts.only-the-owner-and-admins-may-2": "açarı yalnız daxil olmuş sahib və adminlər dəyişə bilər",
 	"server.metadata.your-router-or-vpn-is-sending": "Routeriniz və ya VPN HolyArrs-ı saxta ünvana (198.18.x.x) yönləndirir. Bu adətən Clash və ya Surge-dən gəlir. {host} ünvanını onun birbaşa siyahısına əlavə edin.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Routeriniz və ya VPN HolyArrs-ı saxta ünvana (198.18.x.x) yönləndirir. Bu adətən Clash və ya Surge-dən gəlir. {host} ünvanını onun birbaşa siyahısına əlavə edin. Kömək etməsə, HOLYARRS_ALLOW_FAKEIP=1 təyin edin və HolyArrs-ı yenidən başladın.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "göndərin: {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

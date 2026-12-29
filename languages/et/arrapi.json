@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Sulge",
 	"arrapi.seerr.deleteFiles": "Luba neil rakendustel faile kustutada",
 	"arrapi.seerr.deleteFilesHint": "Seerr hoiab võtmeid lihttekstina. Jäta välja, kui pole vaja.",
-	"arrapi.keys.signIn": "API võtmete haldamiseks logi sisse oma parooliga.",
 	"arrapi.keys.makeFail": "Võtme loomine ebaõnnestus",
 	"arrapi.keys.revokeConfirm": "Kas tühistada API võti \"{label}\"? Kõik, mis seda kasutab, lakkab töötamast.",
 	"arrapi.keys.revoked": "API võti tühistatud",

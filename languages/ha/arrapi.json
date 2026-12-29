@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Rufe",
 	"arrapi.seerr.deleteFiles": "Bar waɗannan manhajojin su goge fayiloli",
 	"arrapi.seerr.deleteFilesHint": "Seerr na adana mabuɗai a rubutu na fili. Ku bar shi a kashe sai dai idan ana buƙata.",
-	"arrapi.keys.signIn": "Ku shiga da kalmar sirrinku don sarrafa mabuɗan API.",
 	"arrapi.keys.makeFail": "An kasa yin mabuɗi",
 	"arrapi.keys.revokeConfirm": "A janye mabuɗin API “{label}”? Duk abin da ke amfani da shi zai daina aiki.",
 	"arrapi.keys.revoked": "An janye mabuɗin API",

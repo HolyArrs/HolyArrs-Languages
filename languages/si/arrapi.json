@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "වසන්න",
 	"arrapi.seerr.deleteFiles": "මෙම යෙදුම්වලට ගොනු මකා දැමීමට ඉඩ දෙන්න",
 	"arrapi.seerr.deleteFilesHint": "Seerr යතුරු සරල පෙළින් ගබඩා කරයි. අවශ්‍ය නොවේ නම් අක්‍රියව තබන්න.",
-	"arrapi.keys.signIn": "API යතුරු කළමනාකරණයට ඔබේ මුරපදයෙන් පුරනය වන්න.",
 	"arrapi.keys.makeFail": "යතුර සෑදිය නොහැකි විය",
 	"arrapi.keys.revokeConfirm": "\"{label}\" API යතුර අවලංගු කරන්නද? එය භාවිත කරන ඕනෑම දෙයක් ක්‍රියා කිරීම නවතී.",
 	"arrapi.keys.revoked": "API යතුර අවලංගු කළා",

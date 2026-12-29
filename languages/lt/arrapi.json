@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Uždaryti",
 	"arrapi.seerr.deleteFiles": "Leisti šioms programoms trinti failus",
 	"arrapi.seerr.deleteFilesHint": "Seerr raktus laiko paprastu tekstu. Palikite išjungta, nebent reikia.",
-	"arrapi.keys.signIn": "Prisijunkite su slaptažodžiu, kad galėtumėte tvarkyti API raktus.",
 	"arrapi.keys.makeFail": "Nepavyko sukurti rakto",
 	"arrapi.keys.revokeConfirm": "Atšaukti API raktą „{label}“? Viskas, kas jį naudoja, nustos veikti.",
 	"arrapi.keys.revoked": "API raktas atšauktas",

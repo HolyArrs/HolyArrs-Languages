@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "మూసివేయండి",
 	"arrapi.seerr.deleteFiles": "ఈ యాప్‌లు ఫైల్‌లను తొలగించనివ్వండి",
 	"arrapi.seerr.deleteFilesHint": "Seerr కీలను సాదా టెక్స్ట్‌గా ఉంచుతుంది. అవసరమైతే తప్ప ఆఫ్‌లో ఉంచండి.",
-	"arrapi.keys.signIn": "API కీలను నిర్వహించడానికి మీ పాస్‌వర్డ్‌తో సైన్ ఇన్ చేయండి.",
 	"arrapi.keys.makeFail": "కీ చేయలేకపోయాం",
 	"arrapi.keys.revokeConfirm": "\"{label}\" API కీని రద్దు చేయాలా? దాన్ని వాడేవేవీ ఇక పనిచేయవు.",
 	"arrapi.keys.revoked": "API కీ రద్దయింది",

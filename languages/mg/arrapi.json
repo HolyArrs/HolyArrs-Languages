@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Akatony",
 	"arrapi.seerr.deleteFiles": "Avelao hamafa rakitra ireo rindranasa ireo",
 	"arrapi.seerr.deleteFilesHint": "Mitahiry fanalahidy amin'ny soratra tsotra ny Seerr. Aza ampandehanina raha tsy ilaina.",
-	"arrapi.keys.signIn": "Midira amin'ny tenimiafinao raha hitantana ny fanalahidy API.",
 	"arrapi.keys.makeFail": "Tsy azo noforonina ny fanalahidy",
 	"arrapi.keys.revokeConfirm": "Hofoanana ve ny fanalahidy API “{label}”? Tsy handeha intsony izay mampiasa azy.",
 	"arrapi.keys.revoked": "Nofoanana ny fanalahidy API",

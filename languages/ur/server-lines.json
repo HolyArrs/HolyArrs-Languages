@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "اس بلڈ میں پلگ اِنز سیٹ نہیں",
 	"server.accounts.finish-setup-on-the-home-network": "پہلے گھریلو نیٹ ورک پر سیٹ اپ مکمل کریں۔",
 	"server.accounts.api-key-changed": "API کلید {label} بدلی گئی",
-	"server.accounts.only-the-owner-and-admins-may-2": "صرف مالک اور ایڈمن سائن ان ہو کر کلید بدل سکتے ہیں",
 	"server.metadata.your-router-or-vpn-is-sending": "آپ کا راؤٹر یا VPN HolyArrs کو ایک جعلی پتے (198.18.x.x) پر بھیج رہا ہے۔ یہ عام طور پر Clash یا Surge سے ہوتا ہے۔ {host} کو اس کی direct فہرست میں شامل کریں۔",
 	"server.metadata.your-router-or-vpn-is-sending-2": "آپ کا راؤٹر یا VPN HolyArrs کو ایک جعلی پتے (198.18.x.x) پر بھیج رہا ہے۔ یہ عام طور پر Clash یا Surge سے ہوتا ہے۔ {host} کو اس کی direct فہرست میں شامل کریں۔ اگر اس سے مدد نہ ملے تو HOLYARRS_ALLOW_FAKEIP=1 رکھیں اور HolyArrs ری اسٹارٹ کریں۔",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "بھیجیں {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

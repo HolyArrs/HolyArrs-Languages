@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "programtillegg er ikkje sette opp i denne versjonen",
 	"server.accounts.finish-setup-on-the-home-network": "Gjer ferdig oppsettet på heimenettverket først.",
 	"server.accounts.api-key-changed": "API-nøkkelen {label} er endra",
-	"server.accounts.only-the-owner-and-admins-may-2": "berre eigaren og adminane kan endre ein nøkkel, og dei må vere logga inn",
 	"server.metadata.your-router-or-vpn-is-sending": "Ruteren eller VPN-en din sender HolyArrs til ei falsk adresse (198.18.x.x). Det kjem som regel frå Clash eller Surge. Legg til {host} i lista over direkte adresser der.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Ruteren eller VPN-en din sender HolyArrs til ei falsk adresse (198.18.x.x). Det kjem som regel av Clash eller Surge. Legg {host} til i lista over direkte adresser der. Hjelper ikkje det, set HOLYARRS_ALLOW_FAKEIP=1 og start HolyArrs på nytt.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "send {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

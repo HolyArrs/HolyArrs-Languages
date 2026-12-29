@@ -406,7 +406,6 @@
 	"mediafiles.poster.notKept": "Nincs naprakészen tartva",
 	"mediafiles.poster.open": "Megnyitás",
 	"mediafiles.toolbar.label": "Médiatár-nézet",
-	"mediafiles.toolbar.shelf": "Filmek, Sorozatok vagy Zene megjelenítése. Most: {now}",
 	"mediafiles.toolbar.rows": "Sorok",
 	"mediafiles.toolbar.banners": "Szalagok",
 	"mediafiles.toolbar.posters": "Plakátok",

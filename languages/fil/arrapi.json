@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Isara",
 	"arrapi.seerr.deleteFiles": "Hayaang mag-delete ng file ang mga app na ito",
 	"arrapi.seerr.deleteFilesHint": "Nagtatago ang Seerr ng mga key bilang plain text. Iwang naka-off maliban kung kailangan.",
-	"arrapi.keys.signIn": "Mag-sign in gamit ang password mo para mapamahalaan ang mga API key.",
 	"arrapi.keys.makeFail": "Hindi nakagawa ng key",
 	"arrapi.keys.revokeConfirm": "I-revoke ang API key na \"{label}\"? Titigil sa paggana ang anumang gumagamit nito.",
 	"arrapi.keys.revoked": "Na-revoke ang API key",

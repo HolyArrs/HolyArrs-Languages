@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "ama-plugin awasethiwe kule nguqulo",
 	"server.accounts.finish-setup-on-the-home-network": "Qeda ukusetha kunethiwekhi yasekhaya kuqala.",
 	"server.accounts.api-key-changed": "Ukhiye we-API {label} ushintshiwe",
-	"server.accounts.only-the-owner-and-admins-may-2": "umnikazi nabaphathi kuphela abangashintsha ukhiye, bengenile",
 	"server.metadata.your-router-or-vpn-is-sending": "I-router yakho noma i-VPN ithumela i-HolyArrs ekhelini lomgunyathi (198.18.x.x). Lokhu kuvamise ukuvela ku-Clash noma ku-Surge. Engeza {host} ohlwini lwayo oluqondile.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "I-router yakho noma i-VPN ithumela i-HolyArrs ekhelini lomgunyathi (198.18.x.x). Lokhu kuvamise ukuvela ku-Clash noma ku-Surge. Engeza {host} ohlwini lwayo oluqondile. Uma lokho kungasizi, setha HOLYARRS_ALLOW_FAKEIP=1 bese uqala kabusha i-HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "thumela {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "у гэтай зборцы плагіны не наладжаны",
 	"server.accounts.finish-setup-on-the-home-network": "Спачатку скончыце наладку ў хатняй сетцы.",
 	"server.accounts.api-key-changed": "Зменены ключ API {label}",
-	"server.accounts.only-the-owner-and-admins-may-2": "змяняць ключ могуць толькі ўладальнік і адміністратары пасля ўваходу",
 	"server.metadata.your-router-or-vpn-is-sending": "Ваш маршрутызатар або VPN накіроўвае HolyArrs на падроблены адрас (198.18.x.x). Звычайна гэта робіць Clash або Surge. Дадайце {host} у спіс прамых злучэнняў гэтай праграмы.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Ваш маршрутызатар або VPN накіроўвае HolyArrs на падроблены адрас (198.18.x.x). Звычайна гэта робіць Clash або Surge. Дадайце {host} у спіс прамых злучэнняў гэтай праграмы. Калі гэта не дапаможа, задайце HOLYARRS_ALLOW_FAKEIP=1 і перазапусціце HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "адпраўце {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

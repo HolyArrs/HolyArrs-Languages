@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "Plugins sinn an dësem Build net ageriicht",
 	"server.accounts.finish-setup-on-the-home-network": "Schléiss d'Ariichtung fir d'éischt am Netzwierk doheem of.",
 	"server.accounts.api-key-changed": "API-Schlëssel {label} geännert",
-	"server.accounts.only-the-owner-and-admins-may-2": "nëmmen de Proprietär an d'Adminen däerfen e Schlëssel änneren, a si mussen ageloggt sinn",
 	"server.metadata.your-router-or-vpn-is-sending": "Däi Router oder VPN schéckt HolyArrs op eng falsch Adress (198.18.x.x). Dat kënnt meeschtens vu Clash oder Surge. Setz {host} do op d'Lëscht vun den direkte Verbindungen.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Däi Router oder VPN schéckt HolyArrs op eng falsch Adress (198.18.x.x). Dat kënnt meeschtens vu Clash oder Surge. Setz {host} do op d'Lëscht vun den direkte Verbindungen. Wann dat net hëlleft, setz HOLYARRS_ALLOW_FAKEIP=1 a start HolyArrs nei.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "schéck {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

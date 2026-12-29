@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Vala",
 	"arrapi.seerr.deleteFiles": "Vumela ezi app zicime iifayile",
 	"arrapi.seerr.deleteFilesHint": "I-Seerr igcina izitshixo njengombhalo ongafihlwanga. Yiyeke ivaliwe ngaphandle kokuba uyayifuna.",
-	"arrapi.keys.signIn": "Ngena ngephaswedi yakho ukuze ulawule izitshixo ze-API.",
 	"arrapi.keys.makeFail": "Akukwazekanga ukwenza isitshixo",
 	"arrapi.keys.revokeConfirm": "Phelisa isitshixo se-API “{label}”? Nantoni na esisebenzisayo iyayeka ukusebenza.",
 	"arrapi.keys.revoked": "Isitshixo se-API siphelisiwe",

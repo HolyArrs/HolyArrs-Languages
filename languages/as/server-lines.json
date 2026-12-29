@@ -1393,7 +1393,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "এই বিল্ডত প্লাগিন ছেট আপ কৰা নাই",
 	"server.accounts.finish-setup-on-the-home-network": "প্ৰথমে ঘৰৰ নেটৱৰ্কত ছেটআপ সম্পূৰ্ণ কৰক।",
 	"server.accounts.api-key-changed": "API কী {label} সলনি কৰা হ’ল",
-	"server.accounts.only-the-owner-and-admins-may-2": "কেৱল গৰাকী আৰু এডমিনসকলেহে ছাইন ইন কৰি কী এটা সলনি কৰিব পাৰে",
 	"server.metadata.your-router-or-vpn-is-sending": "আপোনাৰ ৰাউটাৰ বা VPN এ HolyArrs এপক এটা ভুৱা ঠিকনালৈ (198.18.x.x) পঠিয়াই আছে। ই সাধাৰণতে Clash বা Surge এপৰ পৰা হয়। ইয়াৰ ডাইৰেক্ট তালিকাত এইটো যোগ কৰক: {host}।",
 	"server.metadata.your-router-or-vpn-is-sending-2": "আপোনাৰ ৰাউটাৰ বা VPN এ HolyArrs এপক এটা ভুৱা ঠিকনালৈ (198.18.x.x) পঠিয়াই আছে। ই সাধাৰণতে Clash বা Surge এপৰ পৰা হয়। ইয়াৰ ডাইৰেক্ট তালিকাত এইটো যোগ কৰক: {host}। তাতো কাম নহ’লে HOLYARRS_ALLOW_FAKEIP=1 ছেট কৰি HolyArrs ৰিষ্টাৰ্ট কৰক।",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "পঠিয়াওক: {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

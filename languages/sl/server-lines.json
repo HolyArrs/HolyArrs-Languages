@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "vtičniki v tej različici niso nastavljeni",
 	"server.accounts.finish-setup-on-the-home-network": "Najprej dokončaj nastavitev v domačem omrežju.",
 	"server.accounts.api-key-changed": "Ključ API {label} spremenjen",
-	"server.accounts.only-the-owner-and-admins-may-2": "ključ lahko spremenijo samo prijavljeni lastnik in skrbniki",
 	"server.metadata.your-router-or-vpn-is-sending": "Tvoj usmerjevalnik ali VPN pošilja HolyArrs na lažen naslov (198.18.x.x). To običajno povzroča Clash ali Surge. Dodaj {host} na njegov seznam za neposredno povezavo.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Tvoj usmerjevalnik ali VPN pošilja HolyArrs na lažen naslov (198.18.x.x). To običajno povzroča Clash ali Surge. Dodaj {host} na njegov seznam za neposredno povezavo. Če to ne pomaga, nastavi HOLYARRS_ALLOW_FAKEIP=1 in znova zaženi HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "pošlji {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

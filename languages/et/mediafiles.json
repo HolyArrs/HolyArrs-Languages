@@ -406,7 +406,6 @@
 	"mediafiles.poster.notKept": "Ei hoita ajakohasena",
 	"mediafiles.poster.open": "Ava",
 	"mediafiles.toolbar.label": "Meediakogu vaade",
-	"mediafiles.toolbar.shelf": "Näita filme, telesarju või muusikat. Praegu: {now}",
 	"mediafiles.toolbar.rows": "Read",
 	"mediafiles.toolbar.banners": "Bännerid",
 	"mediafiles.toolbar.posters": "Plakatid",

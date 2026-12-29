@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "هن بلڊ ۾ پلگ اِن سيٽ اپ ٿيل ناهن",
 	"server.accounts.finish-setup-on-the-home-network": "پهرين گھر جي نيٽ ورڪ تي سيٽ اپ مڪمل ڪريو.",
 	"server.accounts.api-key-changed": "API چاٻي {label} بدلائي وئي",
-	"server.accounts.only-the-owner-and-admins-may-2": "چاٻي رڳو مالڪ ۽ ايڊمن سائن اِن ٿيڻ کان پوءِ بدلائي سگھن ٿا",
 	"server.metadata.your-router-or-vpn-is-sending": "توهان جو رائوٽر يا VPN HolyArrs کي هڪ جعلي پتي (198.18.x.x) ڏانهن موڪلي رهيو آهي. ائين گھڻو ڪري Clash يا Surge سبب ٿئي ٿو. {host} کي ان جي direct فهرست ۾ شامل ڪريو.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "توهان جو رائوٽر يا VPN HolyArrs کي هڪ جعلي پتي (198.18.x.x) ڏانهن موڪلي رهيو آهي. ائين گھڻو ڪري Clash يا Surge سبب ٿئي ٿو. {host} کي ان جي direct فهرست ۾ شامل ڪريو. جيڪڏهن ان سان ڪم نه ٿئي، ته HOLYARRS_ALLOW_FAKEIP=1 مقرر ڪريو ۽ HolyArrs کي ري اسٽارٽ ڪريو.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "موڪليو {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

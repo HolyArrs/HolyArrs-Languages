@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Închide",
 	"arrapi.seerr.deleteFiles": "Lasă aceste aplicații să șteargă fișiere",
 	"arrapi.seerr.deleteFilesHint": "Seerr păstrează cheile în text simplu. Lasă oprit dacă nu e nevoie.",
-	"arrapi.keys.signIn": "Autentifică-te cu parola ta ca să gestionezi cheile API.",
 	"arrapi.keys.makeFail": "Nu s-a putut crea cheia",
 	"arrapi.keys.revokeConfirm": "Revoci cheia API „{label}”? Tot ce o folosește nu va mai funcționa.",
 	"arrapi.keys.revoked": "Cheia API a fost revocată",

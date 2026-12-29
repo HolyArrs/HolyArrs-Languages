@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "关闭",
 	"arrapi.seerr.deleteFiles": "允许这些应用删除文件",
 	"arrapi.seerr.deleteFilesHint": "Seerr 以明文保存密钥。非必要请保持关闭。",
-	"arrapi.keys.signIn": "请使用密码登录以管理 API 密钥。",
 	"arrapi.keys.makeFail": "无法创建密钥",
 	"arrapi.keys.revokeConfirm": "吊销 API 密钥“{label}”？使用它的一切都会失效。",
 	"arrapi.keys.revoked": "API 密钥已吊销",

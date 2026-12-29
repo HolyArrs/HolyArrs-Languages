@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "閉じる",
 	"arrapi.seerr.deleteFiles": "これらのアプリにファイルの削除を許可",
 	"arrapi.seerr.deleteFilesHint": "Seerr はキーを平文で保存します。必要な場合以外はオフのままにしてください。",
-	"arrapi.keys.signIn": "API キーを管理するには、パスワードでサインインしてください。",
 	"arrapi.keys.makeFail": "キーを作成できませんでした",
 	"arrapi.keys.revokeConfirm": "API キー「{label}」を無効にしますか?それを使っているものはすべて動かなくなります。",
 	"arrapi.keys.revoked": "API キーを無効にしました",

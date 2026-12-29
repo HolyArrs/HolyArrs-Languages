@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Vala",
 	"arrapi.seerr.deleteFiles": "Vumela lezi zinhlelo ukuthi zisuse amafayela",
 	"arrapi.seerr.deleteFilesHint": "I-Seerr igcina okhiye njengombhalo ovamile. Shiya kuvaliwe ngaphandle uma kudingeka.",
-	"arrapi.keys.signIn": "Ngena ngephasiwedi yakho ukuze uphathe okhiye be-API.",
 	"arrapi.keys.makeFail": "Akukwazanga ukwenza ukhiye",
 	"arrapi.keys.revokeConfirm": "Hoxisa ukhiye we-API \"{label}\"? Noma yini ewusebenzisayo iyeka ukusebenza.",
 	"arrapi.keys.revoked": "Ukhiye we-API uhoxisiwe",

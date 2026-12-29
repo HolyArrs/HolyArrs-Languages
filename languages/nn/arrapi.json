@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Lukk",
 	"arrapi.seerr.deleteFiles": "La desse appane slette filer",
 	"arrapi.seerr.deleteFilesHint": "Seerr lagrar nøklar som rein tekst. La det vere av viss du ikkje treng det.",
-	"arrapi.keys.signIn": "Logg inn med passordet ditt for å administrere API-nøklar.",
 	"arrapi.keys.makeFail": "Kunne ikkje lage nøkkelen",
 	"arrapi.keys.revokeConfirm": "Trekkje tilbake API-nøkkelen «{label}»? Alt som brukar han, sluttar å verke.",
 	"arrapi.keys.revoked": "API-nøkkelen er trekt tilbake",

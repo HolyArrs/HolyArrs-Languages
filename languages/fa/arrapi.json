@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "بستن",
 	"arrapi.seerr.deleteFiles": "اجازه بده این برنامه‌ها فایل پاک کنند",
 	"arrapi.seerr.deleteFilesHint": "Seerr کلیدها را به‌صورت متن ساده نگه می‌دارد. اگر لازم نیست خاموش بگذار.",
-	"arrapi.keys.signIn": "برای مدیریت کلیدهای API با رمز عبورت وارد شو.",
 	"arrapi.keys.makeFail": "کلید ساخته نشد",
 	"arrapi.keys.revokeConfirm": "کلید API «{label}» باطل شود؟ هر چیزی که از آن استفاده می‌کند از کار می‌افتد.",
 	"arrapi.keys.revoked": "کلید API باطل شد",

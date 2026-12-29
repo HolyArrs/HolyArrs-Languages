@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "ປິດ",
 	"arrapi.seerr.deleteFiles": "ໃຫ້ແອັບເຫຼົ່ານີ້ລຶບໄຟລ໌ໄດ້",
 	"arrapi.seerr.deleteFilesHint": "Seerr ເກັບກະແຈເປັນຂໍ້ຄວາມທຳມະດາ. ປິດໄວ້ຖ້າບໍ່ຈຳເປັນ.",
-	"arrapi.keys.signIn": "ເຂົ້າສູ່ລະບົບດ້ວຍລະຫັດຜ່ານຂອງທ່ານ ເພື່ອຈັດການກະແຈ API.",
 	"arrapi.keys.makeFail": "ສ້າງກະແຈບໍ່ສຳເລັດ",
 	"arrapi.keys.revokeConfirm": "ຖອນຄືນກະແຈ API “{label}” ບໍ? ທຸກຢ່າງທີ່ໃຊ້ກະແຈນີ້ຈະໃຊ້ບໍ່ໄດ້ອີກ.",
 	"arrapi.keys.revoked": "ຖອນຄືນກະແຈ API ແລ້ວ",

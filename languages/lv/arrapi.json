@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Aizvērt",
 	"arrapi.seerr.deleteFiles": "Ļaut šīm lietotnēm dzēst failus",
 	"arrapi.seerr.deleteFilesHint": "Seerr glabā atslēgas vienkāršā tekstā. Atstāj izslēgtu, ja nav vajadzīgs.",
-	"arrapi.keys.signIn": "Lai pārvaldītu API atslēgas, piesakies ar savu paroli.",
 	"arrapi.keys.makeFail": "Neizdevās izveidot atslēgu",
 	"arrapi.keys.revokeConfirm": "Atsaukt API atslēgu „{label}”? Viss, kas to izmanto, pārstās darboties.",
 	"arrapi.keys.revoked": "API atslēga atsaukta",

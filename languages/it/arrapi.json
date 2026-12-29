@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Chiudi",
 	"arrapi.seerr.deleteFiles": "Lascia che queste app eliminino i file",
 	"arrapi.seerr.deleteFilesHint": "Seerr salva le chiavi in chiaro. Lascia spento se non serve.",
-	"arrapi.keys.signIn": "Accedi con la tua password per gestire le chiavi API.",
 	"arrapi.keys.makeFail": "Non sono riuscito a creare la chiave",
 	"arrapi.keys.revokeConfirm": "Revocare la chiave API \"{label}\"? Tutto ciò che la usa smette di funzionare.",
 	"arrapi.keys.revoked": "Chiave API revocata",

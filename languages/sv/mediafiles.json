@@ -406,7 +406,6 @@
 	"mediafiles.poster.notKept": "Hålls inte uppdaterad",
 	"mediafiles.poster.open": "Öppna",
 	"mediafiles.toolbar.label": "Biblioteksvy",
-	"mediafiles.toolbar.shelf": "Visa Filmer, Serier eller Musik. Nu: {now}",
 	"mediafiles.toolbar.rows": "Rader",
 	"mediafiles.toolbar.banners": "Bannrar",
 	"mediafiles.toolbar.posters": "Affischer",

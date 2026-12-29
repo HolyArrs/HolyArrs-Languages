@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "ਬੰਦ ਕਰੋ",
 	"arrapi.seerr.deleteFiles": "ਇਨ੍ਹਾਂ ਐਪਾਂ ਨੂੰ ਫਾਈਲਾਂ ਮਿਟਾਉਣ ਦਿਓ",
 	"arrapi.seerr.deleteFilesHint": "Seerr ਕੁੰਜੀਆਂ ਸਾਦੇ ਟੈਕਸਟ ਵਿੱਚ ਰੱਖਦਾ ਹੈ। ਲੋੜ ਨਾ ਹੋਵੇ ਤਾਂ ਬੰਦ ਰੱਖੋ।",
-	"arrapi.keys.signIn": "API ਕੁੰਜੀਆਂ ਸੰਭਾਲਣ ਲਈ ਆਪਣੇ ਪਾਸਵਰਡ ਨਾਲ ਸਾਈਨ ਇਨ ਕਰੋ।",
 	"arrapi.keys.makeFail": "ਕੁੰਜੀ ਬਣ ਨਹੀਂ ਸਕੀ",
 	"arrapi.keys.revokeConfirm": "API ਕੁੰਜੀ \"{label}\" ਰੱਦ ਕਰਨੀ ਹੈ? ਇਸ ਨੂੰ ਵਰਤਣ ਵਾਲੀ ਹਰ ਚੀਜ਼ ਕੰਮ ਕਰਨਾ ਬੰਦ ਕਰ ਦੇਵੇਗੀ।",
 	"arrapi.keys.revoked": "API ਕੁੰਜੀ ਰੱਦ ਕੀਤੀ",

@@ -406,7 +406,6 @@
 	"mediafiles.poster.notKept": "Ei pidetä ajan tasalla",
 	"mediafiles.poster.open": "Avaa",
 	"mediafiles.toolbar.label": "Kirjastonäkymä",
-	"mediafiles.toolbar.shelf": "Näytä Elokuvat, TV-sarjat tai Musiikki. Nyt: {now}",
 	"mediafiles.toolbar.rows": "Rivit",
 	"mediafiles.toolbar.banners": "Bannerit",
 	"mediafiles.toolbar.posters": "Julisteet",

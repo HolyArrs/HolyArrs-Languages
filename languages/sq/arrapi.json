@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Mbyll",
 	"arrapi.seerr.deleteFiles": "Lejo këto aplikacione të fshijnë skedarë",
 	"arrapi.seerr.deleteFilesHint": "Seerr i ruan çelësat si tekst të thjeshtë. Lëre fikur nëse nuk duhet.",
-	"arrapi.keys.signIn": "Hyr me fjalëkalimin tënd për të menaxhuar çelësat API.",
 	"arrapi.keys.makeFail": "Çelësi nuk u krijua dot",
 	"arrapi.keys.revokeConfirm": "Të anulohet çelësi API \"{label}\"? Çdo gjë që e përdor nuk punon më.",
 	"arrapi.keys.revoked": "Çelësi API u anulua",

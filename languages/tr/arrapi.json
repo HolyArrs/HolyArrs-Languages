@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Kapat",
 	"arrapi.seerr.deleteFiles": "Bu uygulamalar dosya silebilsin",
 	"arrapi.seerr.deleteFilesHint": "Seerr anahtarları düz metin olarak saklar. Gerekmedikçe kapalı bırak.",
-	"arrapi.keys.signIn": "API anahtarlarını yönetmek için parolanla giriş yap.",
 	"arrapi.keys.makeFail": "Anahtar oluşturulamadı",
 	"arrapi.keys.revokeConfirm": "\"{label}\" API anahtarı iptal edilsin mi? Onu kullanan her şey çalışmaz hale gelir.",
 	"arrapi.keys.revoked": "API anahtarı iptal edildi",

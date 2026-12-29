@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "סגירה",
 	"arrapi.seerr.deleteFiles": "לאפשר לאפליקציות האלה למחוק קבצים",
 	"arrapi.seerr.deleteFilesHint": "Seerr שומר מפתחות כטקסט רגיל. השאר כבוי אלא אם צריך.",
-	"arrapi.keys.signIn": "התחבר עם הסיסמה שלך כדי לנהל מפתחות API.",
 	"arrapi.keys.makeFail": "לא ניתן ליצור מפתח",
 	"arrapi.keys.revokeConfirm": "לבטל את מפתח ה־API “{label}”? כל מה שמשתמש בו יפסיק לעבוד.",
 	"arrapi.keys.revoked": "מפתח ה־API בוטל",

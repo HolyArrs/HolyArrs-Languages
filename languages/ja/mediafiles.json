@@ -406,7 +406,6 @@
 	"mediafiles.poster.notKept": "最新には保っていません",
 	"mediafiles.poster.open": "開く",
 	"mediafiles.toolbar.label": "ライブラリの表示",
-	"mediafiles.toolbar.shelf": "映画、TV 番組、音楽を表示。現在: {now}",
 	"mediafiles.toolbar.rows": "行",
 	"mediafiles.toolbar.banners": "バナー",
 	"mediafiles.toolbar.posters": "ポスター",

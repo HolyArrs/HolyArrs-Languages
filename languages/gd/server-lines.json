@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "chan eil plugain air an suidheachadh san tionndadh seo",
 	"server.accounts.finish-setup-on-the-home-network": "Crìochnaich an suidheachadh air lìonra na dachaigh an toiseach.",
 	"server.accounts.api-key-changed": "Chaidh an iuchair API {label} atharrachadh",
-	"server.accounts.only-the-owner-and-admins-may-2": "chan fhaod ach an sealbhadair is na rianairean iuchair atharrachadh, is iad air clàradh a-steach",
 	"server.metadata.your-router-or-vpn-is-sending": "Tha an rùtair no an VPN agad a’ cur HolyArrs gu seòladh brèige (198.18.x.x). Thig seo o Clash no Surge mar as trice. Cuir {host} ris an liosta “direct” aige.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Tha an rùtair no an VPN agad a’ cur HolyArrs gu seòladh brèige (198.18.x.x). Thig seo o Clash no Surge mar as trice. Cuir {host} ris an liosta “direct” aige. Mura cuidich sin, suidhich HOLYARRS_ALLOW_FAKEIP=1 is ath-thòisich HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "cuir {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

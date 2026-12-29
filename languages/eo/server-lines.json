@@ -1394,7 +1394,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "kromprogramoj ne estas pretigitaj en ĉi tiu programversio",
 	"server.accounts.finish-setup-on-the-home-network": "Unue finu la unuan agordadon en la hejma reto.",
 	"server.accounts.api-key-changed": "API-ŝlosilo {label} ŝanĝita",
-	"server.accounts.only-the-owner-and-admins-may-2": "nur la posedanto kaj administrantoj rajtas ŝanĝi ŝlosilon, kaj nur ensalutintaj",
 	"server.metadata.your-router-or-vpn-is-sending": "Via enkursigilo aŭ VPN sendas HolyArrs al falsa adreso (198.18.x.x). Kutime tio venas de Clash aŭ Surge. Aldonu “{host}” al ĝia listo de rektaj konektoj.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Via enkursigilo aŭ VPN sendas HolyArrs al falsa adreso (198.18.x.x). Kutime tio venas de Clash aŭ Surge. Aldonu “{host}” al ĝia listo de rektaj konektoj. Se tio ne helpas, agordu HOLYARRS_ALLOW_FAKEIP=1 kaj restartigu HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "sendu {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Fèmen",
 	"arrapi.seerr.deleteFiles": "Pèmèt aplikasyon sa yo efase fichye",
 	"arrapi.seerr.deleteFilesHint": "Seerr anrejistre kle yo an tèks klè. Pa aktive sa si ou pa bezwen li.",
-	"arrapi.keys.signIn": "Konekte ak modpas ou pou jere kle API yo.",
 	"arrapi.keys.makeFail": "Pa t ka kreye kle a",
 	"arrapi.keys.revokeConfirm": "Koupe aksè kle API “{label}”? Tout sa ki sèvi ak li ap sispann mache.",
 	"arrapi.keys.revoked": "Fin koupe aksè kle API a",

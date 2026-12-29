@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Пӯшидан",
 	"arrapi.seerr.deleteFiles": "Ба ин барномаҳо иҷозат додан, ки файлҳоро нест кунанд",
 	"arrapi.seerr.deleteFilesHint": "Seerr калидҳоро бе рамзгузорӣ нигоҳ медорад. Агар лозим набошад, хомӯш гузоред.",
-	"arrapi.keys.signIn": "Барои идораи калидҳои API бо ниҳонвожаи худ ворид шавед.",
 	"arrapi.keys.makeFail": "Калид сохта нашуд",
 	"arrapi.keys.revokeConfirm": "Калиди API «{label}» бозпас гирифта шавад? Ҳар чи онро истифода мебарад, аз кор мемонад.",
 	"arrapi.keys.revoked": "Калиди API бозпас гирифта шуд",

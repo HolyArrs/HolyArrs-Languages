@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Maak toe",
 	"arrapi.seerr.deleteFiles": "Laat hierdie apps lêers uitvee",
 	"arrapi.seerr.deleteFilesHint": "Seerr stoor sleutels as gewone teks. Laat af tensy nodig.",
-	"arrapi.keys.signIn": "Meld aan met jou wagwoord om API-sleutels te bestuur.",
 	"arrapi.keys.makeFail": "Kon nie sleutel maak nie",
 	"arrapi.keys.revokeConfirm": "Herroep die API-sleutel \"{label}\"? Enigiets wat dit gebruik, hou op werk.",
 	"arrapi.keys.revoked": "API-sleutel herroep",

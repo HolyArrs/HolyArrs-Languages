@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "os complementos non están configurados nesta versión",
 	"server.accounts.finish-setup-on-the-home-network": "Remata primeiro a configuración na rede doméstica.",
 	"server.accounts.api-key-changed": "Clave API {label} cambiada",
-	"server.accounts.only-the-owner-and-admins-may-2": "só o propietario e os administradores poden cambiar unha clave, coa sesión iniciada",
 	"server.metadata.your-router-or-vpn-is-sending": "O teu router ou VPN está a enviar HolyArrs a un enderezo falso (198.18.x.x). Isto adoita vir de Clash ou Surge. Engade {host} á súa lista directa.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "O teu router ou VPN está a enviar HolyArrs a un enderezo falso (198.18.x.x). Isto adoita vir de Clash ou Surge. Engade {host} á súa lista directa. Se iso non axuda, pon HOLYARRS_ALLOW_FAKEIP=1 e reinicia HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "envía {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

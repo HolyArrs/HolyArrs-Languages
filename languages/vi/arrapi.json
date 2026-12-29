@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Đóng",
 	"arrapi.seerr.deleteFiles": "Cho phép các ứng dụng này xóa tệp",
 	"arrapi.seerr.deleteFilesHint": "Seerr lưu khóa dưới dạng văn bản thường. Hãy để tắt trừ khi cần.",
-	"arrapi.keys.signIn": "Hãy đăng nhập bằng mật khẩu để quản lý khóa API.",
 	"arrapi.keys.makeFail": "Không thể tạo khóa",
 	"arrapi.keys.revokeConfirm": "Thu hồi khóa API \"{label}\"? Mọi thứ đang dùng nó sẽ ngừng hoạt động.",
 	"arrapi.keys.revoked": "Đã thu hồi khóa API",

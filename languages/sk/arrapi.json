@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Zavrieť",
 	"arrapi.seerr.deleteFiles": "Povoliť týmto aplikáciám mazať súbory",
 	"arrapi.seerr.deleteFilesHint": "Seerr ukladá kľúče v čistom texte. Nechajte vypnuté, ak to nepotrebujete.",
-	"arrapi.keys.signIn": "Na správu kľúčov API sa prihláste heslom.",
 	"arrapi.keys.makeFail": "Kľúč sa nepodarilo vytvoriť",
 	"arrapi.keys.revokeConfirm": "Odvolať kľúč API „{label}“? Všetko, čo ho používa, prestane fungovať.",
 	"arrapi.keys.revoked": "Kľúč API odvolaný",

@@ -1450,7 +1450,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "pluginak ez daude konfiguratuta konpilazio honetan",
 	"server.accounts.finish-setup-on-the-home-network": "Amaitu konfigurazioa etxeko sarean lehenik.",
 	"server.accounts.api-key-changed": "{label} API gakoa aldatuta",
-	"server.accounts.only-the-owner-and-admins-may-2": "jabeak eta administratzaileek bakarrik alda dezakete gako bat, saioa hasita",
 	"server.metadata.your-router-or-vpn-is-sending": "Zure bideratzailea edo VPNa HolyArrs helbide faltsu batera bidaltzen ari da (198.18.x.x). Normalean Clash edo Surgetik dator. Gehitu {host} bere zerrenda zuzenera.",
 	"server.metadata.your-router-or-vpn-is-sending-2": "Zure bideratzailea edo VPNa HolyArrs helbide faltsu batera bidaltzen ari da (198.18.x.x). Normalean Clash edo Surgetik dator. Gehitu {host} bere zerrenda zuzenera. Horrek laguntzen ez badu, ezarri HOLYARRS_ALLOW_FAKEIP=1 eta berrabiarazi HolyArrs.",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "bidali {\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false}",

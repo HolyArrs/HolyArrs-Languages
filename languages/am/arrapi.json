@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "ዝጋ",
 	"arrapi.seerr.deleteFiles": "እነዚህ መተግበሪያዎች ፋይሎችን እንዲሰርዙ ፍቀድ",
 	"arrapi.seerr.deleteFilesHint": "Seerr ቁልፎችን በግልጽ ጽሑፍ ያስቀምጣል። ካላስፈለገ ጠፍቶ ይቆይ።",
-	"arrapi.keys.signIn": "API ቁልፎችን ለማስተዳደር በይለፍ ቃልዎ ይግቡ።",
 	"arrapi.keys.makeFail": "ቁልፍ መፍጠር አልተቻለም",
 	"arrapi.keys.revokeConfirm": "የAPI ቁልፉን \"{label}\" ይሰርዙ? የሚጠቀመው ሁሉ መሥራት ያቆማል።",
 	"arrapi.keys.revoked": "የAPI ቁልፉ ተሰርዟል",

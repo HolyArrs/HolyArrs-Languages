@@ -35,7 +35,6 @@
 	"arrapi.seerr.close": "Xir",
 	"arrapi.seerr.deleteFiles": "Ababkan u oggolow inay faylal tirtiraan",
 	"arrapi.seerr.deleteFilesHint": "Seerr furayaasha wuxuu u kaydiyaa qoraal furan. Ha daarin haddii aan loo baahnayn.",
-	"arrapi.keys.signIn": "Ku soo gal eraygaaga sirta ah si aad u maamusho furayaasha API.",
 	"arrapi.keys.makeFail": "Fure lama samayn karin",
 	"arrapi.keys.revokeConfirm": "Furaha API “{label}” ma la buriyaa? Wax kasta oo isticmaala way joogsanayaan.",
 	"arrapi.keys.revoked": "Furaha API waa la buriyay",

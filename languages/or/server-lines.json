@@ -1393,7 +1393,6 @@
 	"server.plugins.plugins-are-not-set-up-in": "ଏହି ବିଲ୍ଡରେ ପ୍ଲଗଇନ ସେଟ ଅପ ହୋଇନାହିଁ",
 	"server.accounts.finish-setup-on-the-home-network": "ପ୍ରଥମେ ଘର ନେଟୱାର୍କରେ ସେଟଅପ ଶେଷ କରନ୍ତୁ।",
 	"server.accounts.api-key-changed": "API କୀ {label} ବଦଳାଗଲା",
-	"server.accounts.only-the-owner-and-admins-may-2": "କେବଳ ମାଲିକ ଓ ଆଡମିନମାନେ, ସାଇନ-ଇନ କରି, କୀ ବଦଳାଇ ପାରିବେ",
 	"server.metadata.your-router-or-vpn-is-sending": "ଆପଣଙ୍କ ରାଉଟର କିମ୍ବା VPN HolyArrs ଆପକୁ ଏକ ନକଲି ଠିକଣାକୁ (198.18.x.x) ପଠାଉଛି। ଏହା ସାଧାରଣତଃ Clash କିମ୍ବା Surge ଯୋଗୁଁ ହୁଏ। {host} ଠିକଣାକୁ ତାହାର ସିଧା ସଂଯୋଗ ତାଲିକାରେ ଯୋଗ କରନ୍ତୁ।",
 	"server.metadata.your-router-or-vpn-is-sending-2": "ଆପଣଙ୍କ ରାଉଟର କିମ୍ବା VPN HolyArrs ଆପକୁ ଏକ ନକଲି ଠିକଣାକୁ (198.18.x.x) ପଠାଉଛି। ଏହା ସାଧାରଣତଃ Clash କିମ୍ବା Surge ଯୋଗୁଁ ହୁଏ। {host} ଠିକଣାକୁ ତାହାର ସିଧା ସଂଯୋଗ ତାଲିକାରେ ଯୋଗ କରନ୍ତୁ। ସେଥିରେ କାମ ନ ହେଲେ HOLYARRS_ALLOW_FAKEIP=1 ସେଟ କରି HolyArrs ରିଷ୍ଟାର୍ଟ କରନ୍ତୁ।",
 	"server.mediaservers.send-enabled-true-label-holyarrs-askers": "{\"enabled\": true, \"label\": \"holyarrs\", \"askers\": false} ପଠାନ୍ତୁ",
