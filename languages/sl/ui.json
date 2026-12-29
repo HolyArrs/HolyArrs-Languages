@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Prenosi",
 	"ui.settingsGroups.naming": "Datoteke in mape",
 	"ui.settingsGroups.metadata": "Podrobnosti",
-	"ui.settingsGroups.danger": "Nevarno"
+	"ui.settingsGroups.danger": "Nevarno",
+	"ui.form.saveFailed": "Ni bilo mogoče shraniti {name}",
+	"ui.form.removeFailed": "Ni bilo mogoče odstraniti {name}"
 }

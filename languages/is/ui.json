@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Niðurhöl",
 	"ui.settingsGroups.naming": "Skrár og möppur",
 	"ui.settingsGroups.metadata": "Upplýsingar",
-	"ui.settingsGroups.danger": "Hætta"
+	"ui.settingsGroups.danger": "Hætta",
+	"ui.form.saveFailed": "Ekki tókst að vista {name}",
+	"ui.form.removeFailed": "Ekki tókst að fjarlægja {name}"
 }

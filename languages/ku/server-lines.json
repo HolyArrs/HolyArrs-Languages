@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; tu dosye nayê veguhestin an navguhertin",
 	"server.migrate.its-library-folder-is-not-on-2": "peldanka wê ya Pirtûkxaneyê {library} li ser vê serverê tune ye, û li vir peldankeke Pirtûkxaneyê ya {folderkind} tune ku lê bê zêdekirin; yekê zêde bike û dîsa têxe",
 	"server.migrate.nothing-is-added-to-it-looks": "tiştek li {folder} nayê zêdekirin: xuya ye ku dîska wê an peldanka wê ya parvekirî ne girêdayî ye. Heke peldank bi vî awayî rast be, wê zêde bike an jî di Mîheng › Pirtûkxane de Vê dîskê bi kar bîne hilbijêre, paşê dîsa bîne hundir",
-	"server.migrate.it-looks-like-the-drive-or": "xuya ye ku dîsk an peldanka parvekirî ya {library} ne girêdayî ye; gava hat girêdan, kopiya 4K li ser rûpela sernavê zêde bike"
+	"server.migrate.it-looks-like-the-drive-or": "xuya ye ku dîsk an peldanka parvekirî ya {library} ne girêdayî ye; gava hat girêdan, kopiya 4K li ser rûpela sernavê zêde bike",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "dev ji şandinê hat berdan; berî ku weşaneke din hilbijêrî, sepana daxistinê kontrol bike",
+	"server.sources.automatic-downloads-are-off": "daxistinên otomatîk girtî ne",
+	"server.sources.no-torrent-downloader-is-set-up": "tu sepana daxistinê ya torrentê nehatiye sazkirin",
+	"server.sources.no-usenet-downloader-is-set-up": "tu sepana daxistinê ya Usenetê nehatiye sazkirin",
+	"server.sources.the-search-stopped-before-it-finished": "lêgerîn berî ku biqede rawestiya",
+	"server.importer.the-movie-is-in-files-and-2": "fîlm di {n} dosyeyan de ye, û HolyArrs ji bo fîlmekî dosyeyekê diparêze"
 }

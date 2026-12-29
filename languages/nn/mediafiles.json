@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "Det finst allereie ei trailerfil",
 	"mediafiles.trailer.none": "Fann ingen trailer for denne tittelen",
 	"mediafiles.trailer.failed": "Kunne ikkje laste ned traileren. Prøv igjen seinare.",
-	"mediafiles.trailer.couldNot": "Kunne ikkje starte nedlastinga"
+	"mediafiles.trailer.couldNot": "Kunne ikkje starte nedlastinga",
+	"mediafiles.rename.soundMoves": "Lydfil {from}: → {to}",
+	"mediafiles.rename.soundStays": "Lydfil {from}: blir verande, {why}",
+	"mediafiles.rename.soundFollows": "Lydfil {from}: følgjer med som {to}"
 }

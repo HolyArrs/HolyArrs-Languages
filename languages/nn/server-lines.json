@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; inga fil blir flytta eller får nytt namn",
 	"server.migrate.its-library-folder-is-not-on-2": "bibliotekmappa {library} finst ikkje på denne tenaren, og det er inga bibliotekmappe for {folderkind} her å leggje henne til i; legg til ei og importer på nytt",
 	"server.migrate.nothing-is-added-to-it-looks": "ingenting blir lagt til i {folder}: det ser ut til at disken eller den delte mappa ikkje er montert. Om mappa er rett slik ho er, legg henne til eller vel Bruk denne disken i Innstillingar › Bibliotek, og importer på nytt",
-	"server.migrate.it-looks-like-the-drive-or": "det ser ut til at disken eller den delte mappa til {library} ikkje er montert. Når ho er det, legg til 4K-kopien på tittelsida"
+	"server.migrate.it-looks-like-the-drive-or": "det ser ut til at disken eller den delte mappa til {library} ikkje er montert. Når ho er det, legg til 4K-kopien på tittelsida",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "sendinga blei avbroten; sjå over nedlastaren før du vel ei anna utgiving",
+	"server.sources.automatic-downloads-are-off": "automatiske nedlastingar er slått av",
+	"server.sources.no-torrent-downloader-is-set-up": "ingen torrent-nedlastar er sett opp",
+	"server.sources.no-usenet-downloader-is-set-up": "ingen Usenet-nedlastar er sett opp",
+	"server.sources.the-search-stopped-before-it-finished": "søket stoppa før det var ferdig",
+	"server.importer.the-movie-is-in-files-and-2": "filmen ligg i {n} filer, og HolyArrs har éi fil per film"
 }

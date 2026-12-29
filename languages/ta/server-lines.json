@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; எந்தக் கோப்பும் நகர்த்தப்படாது, பெயர் மாற்றப்படாது",
 	"server.migrate.its-library-folder-is-not-on-2": "அதன் நூலகக் கோப்புறை {library} இந்தச் சேவையகத்தில் இல்லை; அதைச் சேர்க்க இங்கு {folderkind} நூலகக் கோப்புறையும் இல்லை; ஒன்றைச் சேர்த்து மீண்டும் இறக்குமதி செய்யுங்கள்",
 	"server.migrate.nothing-is-added-to-it-looks": "{folder} இல் எதுவும் சேர்க்கப்படவில்லை: அதன் இயக்கி அல்லது பகிர்வு இணைக்கப்படவில்லை போலத் தெரிகிறது. கோப்புறை இப்படியே சரி என்றால், அதைச் சேர்க்கவும் அல்லது அமைப்புகள் › நூலகங்கள் பகுதியில் «இந்த டிரைவைப் பயன்படுத்து» என்பதைத் தேர்ந்தெடுத்து, பிறகு மீண்டும் இறக்குமதி செய்யவும்",
-	"server.migrate.it-looks-like-the-drive-or": "{library} இன் இயக்கி அல்லது பகிர்வு இணைக்கப்படவில்லை போலத் தெரிகிறது; அது இணைக்கப்பட்டதும், தலைப்புப் பக்கத்தில் 4K நகலைச் சேர்க்கவும்"
+	"server.migrate.it-looks-like-the-drive-or": "{library} இன் இயக்கி அல்லது பகிர்வு இணைக்கப்படவில்லை போலத் தெரிகிறது; அது இணைக்கப்பட்டதும், தலைப்புப் பக்கத்தில் 4K நகலைச் சேர்க்கவும்",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "அனுப்புதல் கைவிடப்பட்டது; வேறு வெளியீட்டைத் தேர்ந்தெடுக்கும் முன் பதிவிறக்கியைச் சரிபாருங்கள்",
+	"server.sources.automatic-downloads-are-off": "தானியங்கிப் பதிவிறக்கங்கள் அணைக்கப்பட்டுள்ளன",
+	"server.sources.no-torrent-downloader-is-set-up": "torrent பதிவிறக்கி எதுவும் அமைக்கப்படவில்லை",
+	"server.sources.no-usenet-downloader-is-set-up": "Usenet பதிவிறக்கி எதுவும் அமைக்கப்படவில்லை",
+	"server.sources.the-search-stopped-before-it-finished": "தேடல் முடிவதற்கு முன்பே நின்றுவிட்டது",
+	"server.importer.the-movie-is-in-files-and-2": "திரைப்படம் {n} கோப்புகளாக உள்ளது, HolyArrs ஒரு திரைப்படத்துக்கு ஒரு கோப்பை மட்டுமே வைத்திருக்கும்"
 }

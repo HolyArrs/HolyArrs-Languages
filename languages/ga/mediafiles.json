@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "Tá comhad tréiléir ann cheana",
 	"mediafiles.trailer.none": "Níor aimsíodh aon tréiléar don teideal seo",
 	"mediafiles.trailer.failed": "Níorbh fhéidir é a íoslódáil. Triail arís ar ball.",
-	"mediafiles.trailer.couldNot": "Níorbh fhéidir an íoslódáil a thosú"
+	"mediafiles.trailer.couldNot": "Níorbh fhéidir an íoslódáil a thosú",
+	"mediafiles.rename.soundMoves": "Comhad fuaime {from}: → {to}",
+	"mediafiles.rename.soundStays": "Comhad fuaime {from}: fanann sé, {why}",
+	"mediafiles.rename.soundFollows": "Comhad fuaime {from}: leanann sé mar {to}"
 }

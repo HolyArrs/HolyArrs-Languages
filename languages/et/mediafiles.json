@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Nüüd seotud: {name}",
 	"mediafiles.match.doneBody.movie": "Nimeta failid ümber annab failidele uue nime",
 	"mediafiles.match.doneBody.show": "Sobiva episoodita failid on loetletud vahekaardil Meediakogu",
-	"mediafiles.match.doneBody.artist": "Selle faile paigutatakse uutele albumitele"
+	"mediafiles.match.doneBody.artist": "Selle faile paigutatakse uutele albumitele",
+	"mediafiles.rename.soundMoves": "Helifail {from}: → {to}",
+	"mediafiles.rename.soundStays": "Helifail {from}: jääb paigale, {why}",
+	"mediafiles.rename.soundFollows": "Helifail {from}: tuleb kaasa nimega {to}"
 }

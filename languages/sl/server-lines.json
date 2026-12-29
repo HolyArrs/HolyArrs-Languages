@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; nobena datoteka se ne premakne ali preimenuje",
 	"server.migrate.its-library-folder-is-not-on-2": "njegove mape Knjižnice {library} ni na tem strežniku in tu ni mape Knjižnice vrste {folderkind}, kamor bi ga dodali; dodajte jo in znova uvozite",
 	"server.migrate.nothing-is-added-to-it-looks": "v {folder} se nič ne doda: videti je, da njen pogon ali skupna mapa ni priklopljena. Če je mapa pravilna takšna, kot je, jo dodaj ali v Nastavitve › Knjižnice izberi Uporabi ta pogon, nato znova uvozi",
-	"server.migrate.it-looks-like-the-drive-or": "videti je, da pogon ali skupna mapa knjižnice {library} ni priklopljena; ko bo, dodaj kopijo 4K na strani naslova"
+	"server.migrate.it-looks-like-the-drive-or": "videti je, da pogon ali skupna mapa knjižnice {library} ni priklopljena; ko bo, dodaj kopijo 4K na strani naslova",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "pošiljanje opuščeno; preden izbereš drugo izdajo, preveri prenašalnik",
+	"server.sources.automatic-downloads-are-off": "samodejni prenosi so izklopljeni",
+	"server.sources.no-torrent-downloader-is-set-up": "noben prenašalnik za torrente ni nastavljen",
+	"server.sources.no-usenet-downloader-is-set-up": "noben prenašalnik za Usenet ni nastavljen",
+	"server.sources.the-search-stopped-before-it-finished": "iskanje se je ustavilo, preden se je končalo",
+	"server.importer.the-movie-is-in-files-and-2": "film je razdeljen na datoteke ({n}), HolyArrs pa za en film hrani eno datoteko"
 }

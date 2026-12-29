@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "డౌన్‌లోడ్‌లు",
 	"ui.settingsGroups.naming": "ఫైల్‌లు మరియు ఫోల్డర్‌లు",
 	"ui.settingsGroups.metadata": "వివరాలు",
-	"ui.settingsGroups.danger": "ప్రమాదకరం"
+	"ui.settingsGroups.danger": "ప్రమాదకరం",
+	"ui.form.saveFailed": "{name} సేవ్ చేయలేకపోయాం",
+	"ui.form.removeFailed": "{name} తీసివేయలేకపోయాం"
 }

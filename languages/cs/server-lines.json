@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; žádný soubor se nepřesune ani nepřejmenuje",
 	"server.migrate.its-library-folder-is-not-on-2": "jeho složka Knihovny {library} na tomto serveru není a není tu žádná složka Knihovny typu {folderkind}, kam ho přidat; nějakou přidejte a importujte znovu",
 	"server.migrate.nothing-is-added-to-it-looks": "do {folder} se nic nepřidává: vypadá to, že její disk nebo sdílená složka nejsou připojené. Pokud je složka správná tak, jak je, přidejte ji nebo v Nastavení › Knihovny zvolte Použít tento disk a pak importujte znovu",
-	"server.migrate.it-looks-like-the-drive-or": "vypadá to, že disk nebo sdílená složka knihovny {library} nejsou připojené; až budou, přidejte 4K kopii na stránce titulu"
+	"server.migrate.it-looks-like-the-drive-or": "vypadá to, že disk nebo sdílená složka knihovny {library} nejsou připojené; až budou, přidejte 4K kopii na stránce titulu",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "odeslání bylo opuštěno; než vyberete jiný release, zkontrolujte Stahovač",
+	"server.sources.automatic-downloads-are-off": "automatické stahování je vypnuté",
+	"server.sources.no-torrent-downloader-is-set-up": "není nastaven žádný torrentový Stahovač",
+	"server.sources.no-usenet-downloader-is-set-up": "není nastaven žádný Usenet Stahovač",
+	"server.sources.the-search-stopped-before-it-finished": "hledání se zastavilo dřív, než skončilo",
+	"server.importer.the-movie-is-in-files-and-2": "film je rozdělený do více souborů ({n}), ale HolyArrs uchovává pro film jeden soubor"
 }

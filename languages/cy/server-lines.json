@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ni chaiff unrhyw ffeil ei symud na'i hailenwi",
 	"server.migrate.its-library-folder-is-not-on-2": "nid yw ei ffolder Llyfrgell {library} ar y gweinydd hwn, ac nid oes ffolder Llyfrgell {folderkind} yma i'w ychwanegu ato; ychwanegwch un a mewnforiwch eto",
 	"server.migrate.nothing-is-added-to-it-looks": "ni ychwanegir dim at {folder}: mae'n edrych fel nad yw ei gyriant neu gyfran wedi'i osod. Os yw'r ffolder yn gywir fel y mae, ychwanegwch hi neu dewiswch Defnyddio'r gyriant hwn yn Gosodiadau › Llyfrgelloedd, yna mewnforiwch eto",
-	"server.migrate.it-looks-like-the-drive-or": "mae'n edrych fel nad yw gyriant neu gyfran {library} wedi'i osod; unwaith y bydd, ychwanegwch y copi 4K ar dudalen y teitl"
+	"server.migrate.it-looks-like-the-drive-or": "mae'n edrych fel nad yw gyriant neu gyfran {library} wedi'i osod; unwaith y bydd, ychwanegwch y copi 4K ar dudalen y teitl",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "rhoddwyd y gorau i anfon; archwiliwch y Lawrlwythwr cyn dewis Rhyddhad arall",
+	"server.sources.automatic-downloads-are-off": "mae lawrlwytho awtomatig wedi'i ddiffodd",
+	"server.sources.no-torrent-downloader-is-set-up": "does dim Lawrlwythwr torrent wedi'i osod",
+	"server.sources.no-usenet-downloader-is-set-up": "does dim Lawrlwythwr Usenet wedi'i osod",
+	"server.sources.the-search-stopped-before-it-finished": "stopiodd y chwiliad cyn iddo orffen",
+	"server.importer.the-movie-is-in-files-and-2": "mae'r ffilm mewn {n} ffeil, ac mae HolyArrs yn cadw un ffeil ar gyfer ffilm"
 }

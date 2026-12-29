@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "आता {name} शी जुळवले आहे",
 	"mediafiles.match.doneBody.movie": "फाइलची नावे बदला वापरल्यास त्याच्या फाइल्सना नवीन नाव मिळते",
 	"mediafiles.match.doneBody.show": "जुळणारा भाग नसलेल्या फाइल्स लायब्ररी टॅबमध्ये दिसतात",
-	"mediafiles.match.doneBody.artist": "त्याच्या फाइल्स नवीन अल्बममध्ये ठेवल्या जात आहेत"
+	"mediafiles.match.doneBody.artist": "त्याच्या फाइल्स नवीन अल्बममध्ये ठेवल्या जात आहेत",
+	"mediafiles.rename.soundMoves": "ध्वनी फाइल {from}: → {to}",
+	"mediafiles.rename.soundStays": "ध्वनी फाइल {from}: आहे तिथेच राहते, {why}",
+	"mediafiles.rename.soundFollows": "ध्वनी फाइल {from}: {to} या नावाने सोबत जाते"
 }

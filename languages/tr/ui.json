@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "İndirmeler",
 	"ui.settingsGroups.naming": "Dosyalar ve klasörler",
 	"ui.settingsGroups.metadata": "Ayrıntılar",
-	"ui.settingsGroups.danger": "Tehlikeli"
+	"ui.settingsGroups.danger": "Tehlikeli",
+	"ui.form.saveFailed": "{name} kaydedilemedi",
+	"ui.form.removeFailed": "{name} kaldırılamadı"
 }

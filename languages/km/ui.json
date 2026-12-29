@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "ការទាញយក",
 	"ui.settingsGroups.naming": "ឯកសារ និងថត",
 	"ui.settingsGroups.metadata": "លម្អិត",
-	"ui.settingsGroups.danger": "គ្រោះថ្នាក់"
+	"ui.settingsGroups.danger": "គ្រោះថ្នាក់",
+	"ui.form.saveFailed": "មិនអាចរក្សាទុក {name} បានទេ",
+	"ui.form.removeFailed": "មិនអាចដក {name} ចេញបានទេ"
 }

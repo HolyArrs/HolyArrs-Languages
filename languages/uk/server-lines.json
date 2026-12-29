@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; жоден файл не переміщується й не перейменовується",
 	"server.migrate.its-library-folder-is-not-on-2": "його теки бібліотеки {library} немає на цьому сервері, і тут немає теки бібліотеки типу {folderkind}, щоб додати його туди; додайте її та імпортуйте ще раз",
 	"server.migrate.nothing-is-added-to-it-looks": "до {folder} нічого не додається: схоже, її диск або мережевий ресурс не змонтовано. Якщо тека правильна такою, як є, додайте її або виберіть «Використати цей диск» у розділі Налаштування › Бібліотеки, а потім імпортуйте ще раз",
-	"server.migrate.it-looks-like-the-drive-or": "схоже, диск або мережевий ресурс бібліотеки {library} не змонтовано; коли його буде змонтовано, додайте копію 4K на сторінці тайтлу"
+	"server.migrate.it-looks-like-the-drive-or": "схоже, диск або мережевий ресурс бібліотеки {library} не змонтовано; коли його буде змонтовано, додайте копію 4K на сторінці тайтлу",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "надсилання скасовано; перевір завантажувач, перш ніж вибирати інший реліз",
+	"server.sources.automatic-downloads-are-off": "автоматичні завантаження вимкнено",
+	"server.sources.no-torrent-downloader-is-set-up": "не налаштовано жодного torrent-завантажувача",
+	"server.sources.no-usenet-downloader-is-set-up": "не налаштовано жодного Usenet-завантажувача",
+	"server.sources.the-search-stopped-before-it-finished": "пошук зупинився, не завершившись",
+	"server.importer.the-movie-is-in-files-and-2": "фільм складається з кількох файлів ({n}), а HolyArrs зберігає для фільму один файл"
 }

@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Íoslódálacha",
 	"ui.settingsGroups.naming": "Comhaid agus fillteáin",
 	"ui.settingsGroups.metadata": "Mionsonraí",
-	"ui.settingsGroups.danger": "Contúirt"
+	"ui.settingsGroups.danger": "Contúirt",
+	"ui.form.saveFailed": "Níorbh fhéidir {name} a shábháil",
+	"ui.form.removeFailed": "Níorbh fhéidir {name} a bhaint"
 }

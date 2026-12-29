@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; joks failas neperkeliamas ir nepervadinamas",
 	"server.migrate.its-library-folder-is-not-on-2": "jo Bibliotekos aplanko {library} šiame serveryje nėra, ir čia nėra {folderkind} Bibliotekos aplanko, į kurį jį pridėti; pridėkite ir importuokite iš naujo",
 	"server.migrate.nothing-is-added-to-it-looks": "į {folder} nieko nepridedama: panašu, kad jo diskas ar bendrinamas aplankas neprijungtas. Jei aplankas teisingas toks, koks yra, pridėkite jį arba pasirinkite „Naudoti šį diską“ skiltyje Nustatymai › Bibliotekos, tada importuokite dar kartą",
-	"server.migrate.it-looks-like-the-drive-or": "panašu, kad {library} diskas ar bendrinamas aplankas neprijungtas; kai jis bus prijungtas, pridėkite 4K kopiją kūrinio puslapyje"
+	"server.migrate.it-looks-like-the-drive-or": "panašu, kad {library} diskas ar bendrinamas aplankas neprijungtas; kai jis bus prijungtas, pridėkite 4K kopiją kūrinio puslapyje",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "siuntimo atsisakyta; prieš rinkdamiesi kitą Leidimą patikrinkite Atsisiuntėją",
+	"server.sources.automatic-downloads-are-off": "automatiniai atsisiuntimai išjungti",
+	"server.sources.no-torrent-downloader-is-set-up": "nenustatytas joks torrent Atsisiuntėjas",
+	"server.sources.no-usenet-downloader-is-set-up": "nenustatytas joks Usenet Atsisiuntėjas",
+	"server.sources.the-search-stopped-before-it-finished": "paieška sustojo nepasibaigusi",
+	"server.importer.the-movie-is-in-files-and-2": "filmas išskaidytas į kelis failus ({n}), o HolyArrs vienam filmui laiko vieną failą"
 }

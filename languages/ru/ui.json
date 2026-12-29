@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Загрузки",
 	"ui.settingsGroups.naming": "Файлы и папки",
 	"ui.settingsGroups.metadata": "Сведения",
-	"ui.settingsGroups.danger": "Опасная зона"
+	"ui.settingsGroups.danger": "Опасная зона",
+	"ui.form.saveFailed": "Не удалось сохранить {name}",
+	"ui.form.removeFailed": "Не удалось убрать {name}"
 }

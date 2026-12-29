@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Downloads",
 	"ui.settingsGroups.naming": "Fajls u fowlders",
 	"ui.settingsGroups.metadata": "Dettalji",
-	"ui.settingsGroups.danger": "Periklu"
+	"ui.settingsGroups.danger": "Periklu",
+	"ui.form.saveFailed": "Ma setax jiġi ssejvjat {name}",
+	"ui.form.removeFailed": "Ma setax jitneħħa {name}"
 }

@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; nessun file viene spostato o rinominato",
 	"server.migrate.its-library-folder-is-not-on-2": "la sua cartella della Libreria {library} non è su questo server, e qui non c'è una cartella della Libreria per {folderkind} a cui aggiungerlo; aggiungine una e importa di nuovo",
 	"server.migrate.nothing-is-added-to-it-looks": "non viene aggiunto nulla a {folder}: sembra che il suo disco o condivisione non sia montato. Se la cartella va bene così com'è, aggiungila o seleziona Usa questo disco in Impostazioni › Librerie, poi importa di nuovo",
-	"server.migrate.it-looks-like-the-drive-or": "sembra che il disco o la condivisione di {library} non sia montato; quando lo sarà, aggiungi la copia 4K nella pagina del titolo"
+	"server.migrate.it-looks-like-the-drive-or": "sembra che il disco o la condivisione di {library} non sia montato; quando lo sarà, aggiungi la copia 4K nella pagina del titolo",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "invio abbandonato; controlla il downloader prima di scegliere un'altra release",
+	"server.sources.automatic-downloads-are-off": "i download automatici sono disattivati",
+	"server.sources.no-torrent-downloader-is-set-up": "nessun downloader torrent è configurato",
+	"server.sources.no-usenet-downloader-is-set-up": "nessun downloader Usenet è configurato",
+	"server.sources.the-search-stopped-before-it-finished": "la ricerca si è fermata prima di finire",
+	"server.importer.the-movie-is-in-files-and-2": "il film è diviso in {n} file, e HolyArrs tiene un solo file per film"
 }

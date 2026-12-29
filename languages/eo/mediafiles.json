@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "Dosiero de filmanonco jam estas tie",
 	"mediafiles.trailer.none": "Neniu filmanonco trovita por ĉi tiu titolo",
 	"mediafiles.trailer.failed": "Ne eblis elŝuti ĝin. Reprovu poste.",
-	"mediafiles.trailer.couldNot": "Ne eblis komenci la elŝuton"
+	"mediafiles.trailer.couldNot": "Ne eblis komenci la elŝuton",
+	"mediafiles.rename.soundMoves": "Sondosiero {from}: → {to}",
+	"mediafiles.rename.soundStays": "Sondosiero {from}: restas, {why}",
+	"mediafiles.rename.soundFollows": "Sondosiero {from}: sekvas kiel {to}"
 }

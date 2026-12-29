@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Ìgbàsílẹ̀",
 	"ui.settingsGroups.naming": "Fáìlì àti fódà",
 	"ui.settingsGroups.metadata": "Àlàyé",
-	"ui.settingsGroups.danger": "Ewu"
+	"ui.settingsGroups.danger": "Ewu",
+	"ui.form.saveFailed": "Kò ṣeé ṣe láti fi {name} pamọ́",
+	"ui.form.removeFailed": "Kò ṣeé ṣe láti yọ {name} kúrò"
 }

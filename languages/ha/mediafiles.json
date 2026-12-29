@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "Akwai fayil ɗin trailer a wurin tuni",
 	"mediafiles.trailer.none": "Ba a samu trailer na wannan take ba",
 	"mediafiles.trailer.failed": "An kasa sauke shi. Ku sake gwadawa daga baya.",
-	"mediafiles.trailer.couldNot": "An kasa fara saukewa"
+	"mediafiles.trailer.couldNot": "An kasa fara saukewa",
+	"mediafiles.rename.soundMoves": "Fayil ɗin sauti {from}: → {to}",
+	"mediafiles.rename.soundStays": "Fayil ɗin sauti {from}: yana nan inda yake, {why}",
+	"mediafiles.rename.soundFollows": "Fayil ɗin sauti {from}: zai bi a matsayin {to}"
 }

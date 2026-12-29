@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "දැන් {name} සමඟ ගළපා ඇත",
 	"mediafiles.match.doneBody.movie": "ගොනු නැවත නම් කරන්න එහි ගොනු වලට නව නම දෙයි",
 	"mediafiles.match.doneBody.show": "ගැළපෙන කථාංගයක් නැති ගොනු පුස්තකාල ටැබයේ ලැයිස්තුගත වේ",
-	"mediafiles.match.doneBody.artist": "එහි ගොනු නව ඇල්බම වල තබමින් පවතී"
+	"mediafiles.match.doneBody.artist": "එහි ගොනු නව ඇල්බම වල තබමින් පවතී",
+	"mediafiles.rename.soundMoves": "ශබ්ද ගොනුව {from}: → {to}",
+	"mediafiles.rename.soundStays": "ශබ්ද ගොනුව {from}: තිබෙන තැනම රැඳේ, {why}",
+	"mediafiles.rename.soundFollows": "ශබ්ද ගොනුව {from}: {to} ලෙස සමඟ යයි"
 }

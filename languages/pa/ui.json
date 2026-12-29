@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "ਡਾਊਨਲੋਡ",
 	"ui.settingsGroups.naming": "ਫਾਈਲਾਂ ਅਤੇ ਫੋਲਡਰ",
 	"ui.settingsGroups.metadata": "ਵੇਰਵੇ",
-	"ui.settingsGroups.danger": "ਖ਼ਤਰਾ"
+	"ui.settingsGroups.danger": "ਖ਼ਤਰਾ",
+	"ui.form.saveFailed": "{name} ਸੇਵ ਨਹੀਂ ਹੋ ਸਕਿਆ",
+	"ui.form.removeFailed": "{name} ਹਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਿਆ"
 }

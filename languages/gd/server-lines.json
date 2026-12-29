@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; cha tèid faidhle sam bith a ghluasad no ath-ainmeachadh",
 	"server.migrate.its-library-folder-is-not-on-2": "chan eil am pasgan Leabharlainn aige {library} air an fhrithealaiche seo, agus chan eil pasgan Leabharlainn {folderkind} an seo ris an cuirear e; cuir fear ris is ion-phortaich a-rithist",
 	"server.migrate.nothing-is-added-to-it-looks": "cha chuirear dad ri {folder}: tha coltas nach eil an draibh no am pasgan co-roinnte aige air a mhunntachadh. Ma tha am pasgan ceart mar a tha e, cuir ris e no tagh Cleachd an draibh seo ann an Roghainnean › Leabharlannan, agus ion-phortaich a-rithist",
-	"server.migrate.it-looks-like-the-drive-or": "tha coltas nach eil draibh no pasgan co-roinnte {library} air a mhunntachadh; nuair a bhios, cuir an leth-bhreac 4K ris air duilleag an tiotail"
+	"server.migrate.it-looks-like-the-drive-or": "tha coltas nach eil draibh no pasgan co-roinnte {library} air a mhunntachadh; nuair a bhios, cuir an leth-bhreac 4K ris air duilleag an tiotail",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "chaidh an cur a thrèigsinn; thoir sùil air an aplacaid luchdaidh mus tagh thu sgaoileadh eile",
+	"server.sources.automatic-downloads-are-off": "tha luchdadh a-nuas fèin-obrachail dheth",
+	"server.sources.no-torrent-downloader-is-set-up": "chan eil aplacaid luchdaidh torrent air a suidheachadh",
+	"server.sources.no-usenet-downloader-is-set-up": "chan eil aplacaid luchdaidh Usenet air a suidheachadh",
+	"server.sources.the-search-stopped-before-it-finished": "stad an lorg mus do chrìochnaich e",
+	"server.importer.the-movie-is-in-files-and-2": "tha am film ann an {n} faidhlichean, agus cumaidh HolyArrs aon fhaidhle airson film"
 }

@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Sekarang dicocokkan ke {name}",
 	"mediafiles.match.doneBody.movie": "Ganti nama file memberi file-nya nama baru",
 	"mediafiles.match.doneBody.show": "File tanpa episode yang cocok tercantum di tab Pustaka",
-	"mediafiles.match.doneBody.artist": "File-nya sedang ditempatkan di album yang baru"
+	"mediafiles.match.doneBody.artist": "File-nya sedang ditempatkan di album yang baru",
+	"mediafiles.rename.soundMoves": "File suara {from}: → {to}",
+	"mediafiles.rename.soundStays": "File suara {from}: tetap, {why}",
+	"mediafiles.rename.soundFollows": "File suara {from}: ikut sebagai {to}"
 }

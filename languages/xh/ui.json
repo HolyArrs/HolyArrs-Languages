@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Iidawunlowudi",
 	"ui.settingsGroups.naming": "Iifayile neefolda",
 	"ui.settingsGroups.metadata": "Iinkcukacha",
-	"ui.settingsGroups.danger": "Ingozi"
+	"ui.settingsGroups.danger": "Ingozi",
+	"ui.form.saveFailed": "Ayikwazanga ukugcina i-{name}",
+	"ui.form.removeFailed": "Ayikwazanga ukususa i-{name}"
 }

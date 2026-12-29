@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; mitään tiedostoa ei siirretä tai nimetä uudelleen",
 	"server.migrate.its-library-folder-is-not-on-2": "kirjastokansiota {library} ei ole tällä palvelimella, eikä täällä ole kirjastokansiota tyypille {folderkind}, johon sen voisi lisätä; lisää sellainen ja tuo uudelleen",
 	"server.migrate.nothing-is-added-to-it-looks": "kansioon {folder} ei lisätä mitään: näyttää siltä, että sen asemaa tai jakoa ei ole liitetty. Jos kansio on oikein sellaisenaan, lisää se tai valitse Käytä tätä asemaa kohdassa Asetukset › Kirjastot ja tuo sitten uudelleen",
-	"server.migrate.it-looks-like-the-drive-or": "näyttää siltä, että kirjaston {library} asemaa tai jakoa ei ole liitetty; kun se on liitetty, lisää 4K-kopio nimikkeen sivulla"
+	"server.migrate.it-looks-like-the-drive-or": "näyttää siltä, että kirjaston {library} asemaa tai jakoa ei ole liitetty; kun se on liitetty, lisää 4K-kopio nimikkeen sivulla",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "lähetys hylätty; tarkista lataaja ennen kuin valitset toisen julkaisun",
+	"server.sources.automatic-downloads-are-off": "automaattiset lataukset ovat pois päältä",
+	"server.sources.no-torrent-downloader-is-set-up": "yhtään torrent-lataajaa ei ole määritetty",
+	"server.sources.no-usenet-downloader-is-set-up": "yhtään Usenet-lataajaa ei ole määritetty",
+	"server.sources.the-search-stopped-before-it-finished": "haku keskeytyi ennen kuin se ehti valmistua",
+	"server.importer.the-movie-is-in-files-and-2": "elokuva on {n} tiedostossa, ja HolyArrs säilyttää yhden tiedoston elokuvaa kohden"
 }

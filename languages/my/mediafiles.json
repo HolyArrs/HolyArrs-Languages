@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "ယခု {name} နှင့် တွဲထားသည်",
 	"mediafiles.match.doneBody.movie": "ဖိုင်များ အမည်ပြောင်းရန် က ၎င်း၏ဖိုင်များကို အမည်သစ် ပေးမည်",
 	"mediafiles.match.doneBody.show": "ကိုက်ညီသော အပိုင်းမရှိသည့် ဖိုင်များကို စာကြည့်တိုက် တဘ်တွင် ဖော်ပြထားသည်",
-	"mediafiles.match.doneBody.artist": "၎င်း၏ဖိုင်များကို အယ်လ်ဘမ်အသစ်များတွင် ထားနေသည်"
+	"mediafiles.match.doneBody.artist": "၎င်း၏ဖိုင်များကို အယ်လ်ဘမ်အသစ်များတွင် ထားနေသည်",
+	"mediafiles.rename.soundMoves": "အသံဖိုင် {from}: → {to}",
+	"mediafiles.rename.soundStays": "အသံဖိုင် {from}: မပြောင်းဘဲ ရှိနေမည်၊ {why}",
+	"mediafiles.rename.soundFollows": "အသံဖိုင် {from}: {to} အဖြစ် လိုက်ပါပြောင်းမည်"
 }

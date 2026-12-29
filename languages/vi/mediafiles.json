@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Nay khớp với {name}",
 	"mediafiles.match.doneBody.movie": "Đổi tên tệp sẽ đặt tên mới cho các tệp của phim",
 	"mediafiles.match.doneBody.show": "Các tệp không khớp tập nào được liệt kê trong thẻ Thư viện",
-	"mediafiles.match.doneBody.artist": "Các tệp đang được xếp vào album mới"
+	"mediafiles.match.doneBody.artist": "Các tệp đang được xếp vào album mới",
+	"mediafiles.rename.soundMoves": "Tệp âm thanh {from}: → {to}",
+	"mediafiles.rename.soundStays": "Tệp âm thanh {from}: giữ nguyên, {why}",
+	"mediafiles.rename.soundFollows": "Tệp âm thanh {from}: đi theo với tên {to}"
 }

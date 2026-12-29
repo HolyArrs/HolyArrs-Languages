@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ora ana file sing dipindhah utawa diganti jenengé",
 	"server.migrate.its-library-folder-is-not-on-2": "folder Pustakané {library} ora ana ing server iki, lan ora ana folder Pustaka {folderkind} ing kéné kanggo nambahaké; tambahna siji lan impor manèh",
 	"server.migrate.nothing-is-added-to-it-looks": "ora ana sing ditambahake menyang {folder}: ketoke drive utawa folder jaringane durung di-mount. Yen foldere wis bener kaya ngono, tambahna utawa pilih Anggo disk iki ing Setèlan › Pustaka, banjur impor manèh",
-	"server.migrate.it-looks-like-the-drive-or": "ketoke drive utawa folder jaringan {library} durung di-mount; sawise di-mount, tambahna salinan 4K ing kaca judhul"
+	"server.migrate.it-looks-like-the-drive-or": "ketoke drive utawa folder jaringan {library} durung di-mount; sawise di-mount, tambahna salinan 4K ing kaca judhul",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "kiriman dibatalaké; priksa pangundhuh sadurungé milih rilisan liya",
+	"server.sources.automatic-downloads-are-off": "undhuhan otomatis dipatèni",
+	"server.sources.no-torrent-downloader-is-set-up": "durung ana pangundhuh torrent sing disetél",
+	"server.sources.no-usenet-downloader-is-set-up": "durung ana pangundhuh Usenet sing disetél",
+	"server.sources.the-search-stopped-before-it-finished": "panggolèkan mandheg sadurungé rampung",
+	"server.importer.the-movie-is-in-files-and-2": "film iki ana ing {n} filé, lan HolyArrs nyimpen siji filé kanggo siji film"
 }

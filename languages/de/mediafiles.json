@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Jetzt {name} zugeordnet",
 	"mediafiles.match.doneBody.movie": "Dateien umbenennen gibt den Dateien den neuen Namen",
 	"mediafiles.match.doneBody.show": "Dateien ohne passende Folge stehen im Tab Bibliothek",
-	"mediafiles.match.doneBody.artist": "Die Dateien werden in die neuen Alben eingeordnet"
+	"mediafiles.match.doneBody.artist": "Die Dateien werden in die neuen Alben eingeordnet",
+	"mediafiles.rename.soundMoves": "Tondatei {from}: → {to}",
+	"mediafiles.rename.soundStays": "Tondatei {from}: bleibt, {why}",
+	"mediafiles.rename.soundFollows": "Tondatei {from}: zieht als {to} mit"
 }

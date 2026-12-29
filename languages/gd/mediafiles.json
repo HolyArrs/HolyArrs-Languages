@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "Tha faidhle trèileir ann mu thràth",
 	"mediafiles.trailer.none": "Cha deach trèilear a lorg airson an tiotail seo",
 	"mediafiles.trailer.failed": "Cha deach a luchdadh a-nuas. Feuch ris a-rithist an ceann greis.",
-	"mediafiles.trailer.couldNot": "Cha deach an luchdadh a-nuas a thòiseachadh"
+	"mediafiles.trailer.couldNot": "Cha deach an luchdadh a-nuas a thòiseachadh",
+	"mediafiles.rename.soundMoves": "Faidhle fuaime {from}: → {to}",
+	"mediafiles.rename.soundStays": "Faidhle fuaime {from}: fanaidh e, {why}",
+	"mediafiles.rename.soundFollows": "Faidhle fuaime {from}: leanaidh e mar {to}"
 }

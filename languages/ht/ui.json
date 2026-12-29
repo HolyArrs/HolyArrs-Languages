@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Telechajman",
 	"ui.settingsGroups.naming": "Fichye ak dosye",
 	"ui.settingsGroups.metadata": "Detay",
-	"ui.settingsGroups.danger": "Danje"
+	"ui.settingsGroups.danger": "Danje",
+	"ui.form.saveFailed": "Nou pa t ka anrejistre {name}",
+	"ui.form.removeFailed": "Nou pa t ka retire {name}"
 }

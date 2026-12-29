@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "Berkas trailer geus aya",
 	"mediafiles.trailer.none": "Teu aya trailer pikeun judul ieu",
 	"mediafiles.trailer.failed": "Gagal diundeur. Coba deui engké.",
-	"mediafiles.trailer.couldNot": "Gagal ngamimitian undeuran"
+	"mediafiles.trailer.couldNot": "Gagal ngamimitian undeuran",
+	"mediafiles.rename.soundMoves": "Berkas sora {from}: → {to}",
+	"mediafiles.rename.soundStays": "Berkas sora {from}: tetep, {why}",
+	"mediafiles.rename.soundFollows": "Berkas sora {from}: nuturkeun jadi {to}"
 }

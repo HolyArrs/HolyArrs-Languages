@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}· κανένα αρχείο δεν μετακινείται ούτε μετονομάζεται",
 	"server.migrate.its-library-folder-is-not-on-2": "ο φάκελος βιβλιοθήκης {library} δεν υπάρχει σε αυτόν τον διακομιστή και δεν υπάρχει εδώ φάκελος βιβλιοθήκης για {folderkind} όπου να προστεθεί· προσθέστε έναν και εισαγάγετε ξανά",
 	"server.migrate.nothing-is-added-to-it-looks": "δεν προστίθεται τίποτα στο {folder}: φαίνεται ότι ο δίσκος ή ο κοινόχρηστος φάκελός του δεν είναι προσαρτημένος. Αν ο φάκελος είναι σωστός όπως είναι, προσθέστε τον ή επιλέξτε Χρήση αυτού του δίσκου στις Ρυθμίσεις › Βιβλιοθήκες και μετά κάντε ξανά εισαγωγή",
-	"server.migrate.it-looks-like-the-drive-or": "φαίνεται ότι ο δίσκος ή ο κοινόχρηστος φάκελος του {library} δεν είναι προσαρτημένος· μόλις προσαρτηθεί, προσθέστε το αντίγραφο 4K στη σελίδα του τίτλου"
+	"server.migrate.it-looks-like-the-drive-or": "φαίνεται ότι ο δίσκος ή ο κοινόχρηστος φάκελος του {library} δεν είναι προσαρτημένος· μόλις προσαρτηθεί, προσθέστε το αντίγραφο 4K στη σελίδα του τίτλου",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "η αποστολή εγκαταλείφθηκε· ελέγξτε το πρόγραμμα λήψης πριν επιλέξετε άλλη κυκλοφορία",
+	"server.sources.automatic-downloads-are-off": "οι αυτόματες λήψεις είναι απενεργοποιημένες",
+	"server.sources.no-torrent-downloader-is-set-up": "δεν έχει ρυθμιστεί πρόγραμμα λήψης torrent",
+	"server.sources.no-usenet-downloader-is-set-up": "δεν έχει ρυθμιστεί πρόγραμμα λήψης Usenet",
+	"server.sources.the-search-stopped-before-it-finished": "η αναζήτηση σταμάτησε πριν ολοκληρωθεί",
+	"server.importer.the-movie-is-in-files-and-2": "η ταινία βρίσκεται σε {n} αρχεία, και το HolyArrs κρατά ένα αρχείο για κάθε ταινία"
 }

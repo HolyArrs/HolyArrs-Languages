@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "Efa misy rakitra santionany ao",
 	"mediafiles.trailer.none": "Tsy misy santionany hita ho an'ity lohateny ity",
 	"mediafiles.trailer.failed": "Tsy azo nosintonina. Andramo indray any aoriana.",
-	"mediafiles.trailer.couldNot": "Tsy nanomboka ny fisintonana"
+	"mediafiles.trailer.couldNot": "Tsy nanomboka ny fisintonana",
+	"mediafiles.rename.soundMoves": "Rakitra feo {from}: → {to}",
+	"mediafiles.rename.soundStays": "Rakitra feo {from}: tsy afindra, {why}",
+	"mediafiles.rename.soundFollows": "Rakitra feo {from}: manaraka ho {to}"
 }

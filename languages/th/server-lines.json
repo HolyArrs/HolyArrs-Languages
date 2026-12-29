@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d} จะไม่มีการย้ายหรือเปลี่ยนชื่อไฟล์ใด",
 	"server.migrate.its-library-folder-is-not-on-2": "โฟลเดอร์ไลบรารี {library} ของรายการนี้ไม่อยู่บนเซิร์ฟเวอร์นี้ และไม่มีโฟลเดอร์ไลบรารี {folderkind} ที่นี่ให้เพิ่มเข้าไป ให้เพิ่มหนึ่งโฟลเดอร์แล้วนำเข้าอีกครั้ง",
 	"server.migrate.nothing-is-added-to-it-looks": "จะไม่มีการเพิ่มอะไรใน {folder} เพราะดูเหมือนว่าไดรฟ์หรือแชร์ของโฟลเดอร์ยังไม่ได้เมานต์ หากโฟลเดอร์ถูกต้องตามที่เป็นอยู่ ให้เพิ่มโฟลเดอร์ หรือเลือก ใช้ไดรฟ์นี้ ใน การตั้งค่า › คลัง แล้วนำเข้าอีกครั้ง",
-	"server.migrate.it-looks-like-the-drive-or": "ดูเหมือนว่าไดรฟ์หรือแชร์ของ {library} ยังไม่ได้เมานต์ เมื่อเมานต์แล้ว ให้เพิ่มสำเนา 4K ที่หน้าของเรื่องนั้น"
+	"server.migrate.it-looks-like-the-drive-or": "ดูเหมือนว่าไดรฟ์หรือแชร์ของ {library} ยังไม่ได้เมานต์ เมื่อเมานต์แล้ว ให้เพิ่มสำเนา 4K ที่หน้าของเรื่องนั้น",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "ยกเลิกการส่งแล้ว ตรวจดูตัวดาวน์โหลดก่อนเลือกรีลีสอื่น",
+	"server.sources.automatic-downloads-are-off": "การดาวน์โหลดอัตโนมัติปิดอยู่",
+	"server.sources.no-torrent-downloader-is-set-up": "ยังไม่ได้ตั้งค่าตัวดาวน์โหลด torrent",
+	"server.sources.no-usenet-downloader-is-set-up": "ยังไม่ได้ตั้งค่าตัวดาวน์โหลด Usenet",
+	"server.sources.the-search-stopped-before-it-finished": "การค้นหาหยุดก่อนจะเสร็จ",
+	"server.importer.the-movie-is-in-files-and-2": "ภาพยนตร์นี้แบ่งเป็น {n} ไฟล์ แต่ HolyArrs เก็บภาพยนตร์ละหนึ่งไฟล์"
 }

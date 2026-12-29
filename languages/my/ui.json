@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "ဒေါင်းလုဒ်များ",
 	"ui.settingsGroups.naming": "ဖိုင်နှင့် ဖိုင်တွဲများ",
 	"ui.settingsGroups.metadata": "အသေးစိတ်",
-	"ui.settingsGroups.danger": "အန္တရာယ်"
+	"ui.settingsGroups.danger": "အန္တရာယ်",
+	"ui.form.saveFailed": "{name} ကို သိမ်း၍ မရပါ",
+	"ui.form.removeFailed": "{name} ကို ဖယ်ရှား၍ မရပါ"
 }

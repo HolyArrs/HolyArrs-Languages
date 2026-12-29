@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "التنزيلات",
 	"ui.settingsGroups.naming": "الملفات والمجلدات",
 	"ui.settingsGroups.metadata": "التفاصيل",
-	"ui.settingsGroups.danger": "منطقة الخطر"
+	"ui.settingsGroups.danger": "منطقة الخطر",
+	"ui.form.saveFailed": "تعذّر حفظ {name}",
+	"ui.form.removeFailed": "تعذّرت إزالة {name}"
 }

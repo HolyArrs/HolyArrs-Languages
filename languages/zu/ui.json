@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Okulandiwe",
 	"ui.settingsGroups.naming": "Amafayela namafolda",
 	"ui.settingsGroups.metadata": "Imininingwane",
-	"ui.settingsGroups.danger": "Ingozi"
+	"ui.settingsGroups.danger": "Ingozi",
+	"ui.form.saveFailed": "Ayikwazanga ukulondoloza i-{name}",
+	"ui.form.removeFailed": "Ayikwazanga ukususa i-{name}"
 }

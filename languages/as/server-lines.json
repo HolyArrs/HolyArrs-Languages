@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; কোনো ফাইল স্থানান্তৰ বা নাম সলনি কৰা নহয়",
 	"server.migrate.its-library-folder-is-not-on-2": "ইয়াৰ লাইব্ৰেৰী ফোল্ডাৰ {library} এই ছাৰ্ভাৰত নাই, আৰু ইয়াক যোগ কৰিবলৈ ইয়াত কোনো {folderkind} লাইব্ৰেৰী ফোল্ডাৰো নাই; এটা যোগ কৰি পুনৰ ইম্প’ৰ্ট কৰক",
 	"server.migrate.nothing-is-added-to-it-looks": "{folder}-ত একো যোগ কৰা নহয়: ইয়াৰ ড্ৰাইভ বা শ্বেয়াৰ মাউণ্ট কৰা হোৱা নাই যেন লাগিছে। ফোল্ডাৰটো যেনেকৈ আছে তেনেকৈ ঠিক থাকিলে, সেইটো যোগ কৰক বা ছেটিংছ › লাইব্ৰেৰীসমূহত «এই ড্ৰাইভখন ব্যৱহাৰ কৰক» বাছনি কৰক, তাৰ পিছত পুনৰ ইম্প’ৰ্ট কৰক",
-	"server.migrate.it-looks-like-the-drive-or": "{library}-ৰ ড্ৰাইভ বা শ্বেয়াৰ মাউণ্ট কৰা হোৱা নাই যেন লাগিছে; মাউণ্ট হোৱাৰ পিছত শিৰোনামৰ পৃষ্ঠাত 4K কপি যোগ কৰক"
+	"server.migrate.it-looks-like-the-drive-or": "{library}-ৰ ড্ৰাইভ বা শ্বেয়াৰ মাউণ্ট কৰা হোৱা নাই যেন লাগিছে; মাউণ্ট হোৱাৰ পিছত শিৰোনামৰ পৃষ্ঠাত 4K কপি যোগ কৰক",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "পঠিওৱাটো বাদ দিয়া হ’ল; আন ৰিলিজ বাছনি কৰাৰ আগতে ডাউনল’ডাৰটো পৰীক্ষা কৰক",
+	"server.sources.automatic-downloads-are-off": "স্বয়ংক্ৰিয় ডাউনল’ড বন্ধ আছে",
+	"server.sources.no-torrent-downloader-is-set-up": "কোনো torrent ডাউনল’ডাৰ ছেট আপ কৰা নাই",
+	"server.sources.no-usenet-downloader-is-set-up": "কোনো Usenet ডাউনল’ডাৰ ছেট আপ কৰা নাই",
+	"server.sources.the-search-stopped-before-it-finished": "সন্ধান শেষ হোৱাৰ আগতেই বন্ধ হৈ গ’ল",
+	"server.importer.the-movie-is-in-files-and-2": "চিনেমাখন {n} টা ফাইলত আছে, আৰু HolyArrs এ এখন চিনেমাৰ বাবে এটা ফাইল ৰাখে"
 }

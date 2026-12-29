@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; không tệp nào bị di chuyển hay đổi tên",
 	"server.migrate.its-library-folder-is-not-on-2": "thư mục thư viện {library} của nó không có trên máy chủ này, và ở đây không có thư mục thư viện {folderkind} để thêm vào; hãy thêm một thư mục rồi nhập lại",
 	"server.migrate.nothing-is-added-to-it-looks": "không có gì được thêm vào {folder}: có vẻ ổ đĩa hoặc thư mục chia sẻ của nó chưa được gắn. Nếu thư mục đã đúng như hiện tại, hãy thêm nó hoặc chọn Dùng ổ đĩa này trong Cài đặt › Thư viện, rồi nhập lại",
-	"server.migrate.it-looks-like-the-drive-or": "có vẻ ổ đĩa hoặc thư mục chia sẻ của {library} chưa được gắn; khi đã gắn, hãy thêm bản sao 4K ở trang của tựa đó"
+	"server.migrate.it-looks-like-the-drive-or": "có vẻ ổ đĩa hoặc thư mục chia sẻ của {library} chưa được gắn; khi đã gắn, hãy thêm bản sao 4K ở trang của tựa đó",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "đã bỏ việc gửi; hãy kiểm tra Trình tải trước khi chọn Bản phát hành khác",
+	"server.sources.automatic-downloads-are-off": "tải tự động đang tắt",
+	"server.sources.no-torrent-downloader-is-set-up": "chưa thiết lập Trình tải torrent nào",
+	"server.sources.no-usenet-downloader-is-set-up": "chưa thiết lập Trình tải Usenet nào",
+	"server.sources.the-search-stopped-before-it-finished": "việc tìm kiếm đã dừng trước khi hoàn tất",
+	"server.importer.the-movie-is-in-files-and-2": "phim nằm trong {n} tệp, còn HolyArrs chỉ giữ một tệp cho mỗi phim"
 }

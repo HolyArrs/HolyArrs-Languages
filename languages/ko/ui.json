@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "다운로드",
 	"ui.settingsGroups.naming": "파일과 폴더",
 	"ui.settingsGroups.metadata": "상세 정보",
-	"ui.settingsGroups.danger": "위험"
+	"ui.settingsGroups.danger": "위험",
+	"ui.form.saveFailed": "{name}을(를) 저장하지 못했습니다",
+	"ui.form.removeFailed": "{name}을(를) 제거하지 못했습니다"
 }

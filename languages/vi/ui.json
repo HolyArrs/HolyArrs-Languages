@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Tải xuống",
 	"ui.settingsGroups.naming": "Tệp và thư mục",
 	"ui.settingsGroups.metadata": "Chi tiết",
-	"ui.settingsGroups.danger": "Nguy hiểm"
+	"ui.settingsGroups.danger": "Nguy hiểm",
+	"ui.form.saveFailed": "Không lưu được {name}",
+	"ui.form.removeFailed": "Không xóa được {name}"
 }

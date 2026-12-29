@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Боргириҳо",
 	"ui.settingsGroups.naming": "Файлҳо ва ҷузвдонҳо",
 	"ui.settingsGroups.metadata": "Тафсилот",
-	"ui.settingsGroups.danger": "Хатар"
+	"ui.settingsGroups.danger": "Хатар",
+	"ui.form.saveFailed": "{name} нигоҳ дошта нашуд",
+	"ui.form.removeFailed": "{name} хориҷ карда нашуд"
 }

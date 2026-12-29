@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Татаалт",
 	"ui.settingsGroups.naming": "Файл ба хавтас",
 	"ui.settingsGroups.metadata": "Дэлгэрэнгүй",
-	"ui.settingsGroups.danger": "Аюултай"
+	"ui.settingsGroups.danger": "Аюултай",
+	"ui.form.saveFailed": "{name}-г хадгалж чадсангүй",
+	"ui.form.removeFailed": "{name}-г хасаж чадсангүй"
 }

@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "এটা ট্ৰেইলাৰ ফাইল আগৰে পৰা আছে",
 	"mediafiles.trailer.none": "এই টাইটেলটোৰ বাবে কোনো ট্ৰেইলাৰ পোৱা নগ’ল",
 	"mediafiles.trailer.failed": "ডাউনল’ড কৰিব পৰা নগ’ল। পাছত আকৌ চেষ্টা কৰক।",
-	"mediafiles.trailer.couldNot": "ডাউনল’ড আৰম্ভ কৰিব পৰা নগ’ল"
+	"mediafiles.trailer.couldNot": "ডাউনল’ড আৰম্ভ কৰিব পৰা নগ’ল",
+	"mediafiles.rename.soundMoves": "ছাউণ্ড ফাইল {from}: → {to}",
+	"mediafiles.rename.soundStays": "ছাউণ্ড ফাইল {from}: যেনেকৈ আছে তেনেকৈ থাকিব, {why}",
+	"mediafiles.rename.soundFollows": "ছাউণ্ড ফাইল {from}: {to} নামেৰে লগতে যাব"
 }

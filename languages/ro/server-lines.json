@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; niciun fișier nu este mutat sau redenumit",
 	"server.migrate.its-library-folder-is-not-on-2": "folderul său din Bibliotecă {library} nu este pe acest server și nu există aici un folder de Bibliotecă pentru {folderkind} în care să fie adăugat; adaugă unul și importă din nou",
 	"server.migrate.nothing-is-added-to-it-looks": "nu se adaugă nimic în {folder}: se pare că discul sau partajarea lui nu e montată. Dacă dosarul e corect așa cum e, adaugă-l sau alege „Folosește această unitate” în Setări › Biblioteci, apoi importă din nou",
-	"server.migrate.it-looks-like-the-drive-or": "se pare că discul sau partajarea pentru {library} nu e montată; după ce e montată, adaugă copia 4K pe pagina titlului"
+	"server.migrate.it-looks-like-the-drive-or": "se pare că discul sau partajarea pentru {library} nu e montată; după ce e montată, adaugă copia 4K pe pagina titlului",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "trimitere abandonată; verifică programul de descărcare înainte de a alege altă Lansare",
+	"server.sources.automatic-downloads-are-off": "descărcările automate sunt oprite",
+	"server.sources.no-torrent-downloader-is-set-up": "nu este configurat niciun program de descărcare torrent",
+	"server.sources.no-usenet-downloader-is-set-up": "nu este configurat niciun program de descărcare Usenet",
+	"server.sources.the-search-stopped-before-it-finished": "căutarea s-a oprit înainte de a se termina",
+	"server.importer.the-movie-is-in-files-and-2": "filmul este în {n} fișiere, iar HolyArrs păstrează un singur fișier pentru un film"
 }

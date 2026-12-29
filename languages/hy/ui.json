@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Ներբեռնումներ",
 	"ui.settingsGroups.naming": "Ֆայլեր և թղթապանակներ",
 	"ui.settingsGroups.metadata": "Մանրամասներ",
-	"ui.settingsGroups.danger": "Վտանգ"
+	"ui.settingsGroups.danger": "Վտանգ",
+	"ui.form.saveFailed": "Չհաջողվեց պահել {name}",
+	"ui.form.removeFailed": "Չհաջողվեց հեռացնել {name}"
 }

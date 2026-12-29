@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; żaden plik nie jest przenoszony ani nie zmienia nazwy",
 	"server.migrate.its-library-folder-is-not-on-2": "jego folderu biblioteki {library} nie ma na tym serwerze i nie ma tu folderu biblioteki typu {folderkind}, do którego można go dodać; dodaj taki folder i zaimportuj ponownie",
 	"server.migrate.nothing-is-added-to-it-looks": "nic nie jest dodawane do {folder}: wygląda na to, że jego dysk lub udział nie jest zamontowany. Jeśli folder jest poprawny taki, jaki jest, dodaj go lub wybierz „Użyj tego dysku” w Ustawienia › Biblioteki, a potem zaimportuj ponownie",
-	"server.migrate.it-looks-like-the-drive-or": "wygląda na to, że dysk lub udział {library} nie jest zamontowany; gdy już będzie, dodaj kopię 4K na stronie tytułu"
+	"server.migrate.it-looks-like-the-drive-or": "wygląda na to, że dysk lub udział {library} nie jest zamontowany; gdy już będzie, dodaj kopię 4K na stronie tytułu",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "wysyłanie porzucone; sprawdź Downloader, zanim wybierzesz inny release",
+	"server.sources.automatic-downloads-are-off": "automatyczne pobieranie jest wyłączone",
+	"server.sources.no-torrent-downloader-is-set-up": "nie skonfigurowano żadnego Downloadera torrentów",
+	"server.sources.no-usenet-downloader-is-set-up": "nie skonfigurowano żadnego Downloadera Usenet",
+	"server.sources.the-search-stopped-before-it-finished": "wyszukiwanie zatrzymało się przed zakończeniem",
+	"server.importer.the-movie-is-in-files-and-2": "film jest w {n} plikach, a HolyArrs trzyma jeden plik na film"
 }

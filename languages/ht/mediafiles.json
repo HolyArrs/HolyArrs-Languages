@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "Gen yon fichye bann anons ki la deja",
 	"mediafiles.trailer.none": "Pa jwenn bann anons pou tit sa a",
 	"mediafiles.trailer.failed": "Pa t ka telechaje li. Eseye ankò pita.",
-	"mediafiles.trailer.couldNot": "Pa t ka kòmanse telechajman an"
+	"mediafiles.trailer.couldNot": "Pa t ka kòmanse telechajman an",
+	"mediafiles.rename.soundMoves": "Fichye son {from}: → {to}",
+	"mediafiles.rename.soundStays": "Fichye son {from}: ap rete, {why}",
+	"mediafiles.rename.soundFollows": "Fichye son {from}: ap swiv kòm {to}"
 }

@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}؛ هیچ پەڕگەیەک ناگوازرێتەوە و ناوی ناگۆڕدرێت",
 	"server.migrate.its-library-folder-is-not-on-2": "بوخچەی کتێبخانەکەی {library} لەم سێرڤەرەدا نییە، و لێرە بوخچەی کتێبخانەی {folderkind} نییە تا بۆی زیاد بکرێت؛ دانەیەک زیاد بکە و دووبارە هاوردە بکە",
 	"server.migrate.nothing-is-added-to-it-looks": "هیچ شتێک بۆ {folder} زیاد ناکرێت: وا دیارە دیسک یان بوخچە هاوبەشەکەی مۆنت نەکراوە. ئەگەر بوخچەکە هەر بەو شێوەیە دروستە، زیادی بکە یان لە ڕێکخستنەکان › کتێبخانەکان «بەکارهێنانی ئەم دیسکە» هەڵبژێرە، پاشان دووبارە هاوردە بکە",
-	"server.migrate.it-looks-like-the-drive-or": "وا دیارە دیسک یان بوخچەی هاوبەشی {library} مۆنت نەکراوە؛ کاتێک مۆنت کرا، کۆپی 4K لە پەڕەی ناونیشان زیاد بکە"
+	"server.migrate.it-looks-like-the-drive-or": "وا دیارە دیسک یان بوخچەی هاوبەشی {library} مۆنت نەکراوە؛ کاتێک مۆنت کرا، کۆپی 4K لە پەڕەی ناونیشان زیاد بکە",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "ناردن وازی لێ هێنرا؛ پێش هەڵبژاردنی ڕیلیزێکی تر ئەپی داگرتنەکە بپشکنە",
+	"server.sources.automatic-downloads-are-off": "داگرتنی خۆکار کوژاوەتەوە",
+	"server.sources.no-torrent-downloader-is-set-up": "هیچ ئەپی داگرتنی torrent ڕێکنەخراوە",
+	"server.sources.no-usenet-downloader-is-set-up": "هیچ ئەپی داگرتنی Usenet ڕێکنەخراوە",
+	"server.sources.the-search-stopped-before-it-finished": "گەڕانەکە پێش تەواوبوون وەستا",
+	"server.importer.the-movie-is-in-files-and-2": "فیلمەکە لە {n} پەڕگەدایە، و HolyArrs بۆ هەر فیلمێک یەک پەڕگە دەهێڵێتەوە"
 }

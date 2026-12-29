@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "הורדות",
 	"ui.settingsGroups.naming": "קבצים ותיקיות",
 	"ui.settingsGroups.metadata": "פרטים",
-	"ui.settingsGroups.danger": "סכנה"
+	"ui.settingsGroups.danger": "סכנה",
+	"ui.form.saveFailed": "לא ניתן היה לשמור את {name}",
+	"ui.form.removeFailed": "לא ניתן היה להסיר את {name}"
 }

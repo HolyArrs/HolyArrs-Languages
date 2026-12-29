@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "داگرتنەکان",
 	"ui.settingsGroups.naming": "پەڕگە و بوخچەکان",
 	"ui.settingsGroups.metadata": "وردەکاری",
-	"ui.settingsGroups.danger": "مەترسی"
+	"ui.settingsGroups.danger": "مەترسی",
+	"ui.form.saveFailed": "نەتوانرا {name} پاشەکەوت بکرێت",
+	"ui.form.removeFailed": "نەتوانرا {name} لاببرێت"
 }

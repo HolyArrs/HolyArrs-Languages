@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "Dosyeyeke fragmanê jixwe li wir e",
 	"mediafiles.trailer.none": "Ji bo vê berhemê fragman nehat dîtin",
 	"mediafiles.trailer.failed": "Nehat daxistin. Paşê dîsa biceribîne.",
-	"mediafiles.trailer.couldNot": "Daxistin dest pê nekir"
+	"mediafiles.trailer.couldNot": "Daxistin dest pê nekir",
+	"mediafiles.rename.soundMoves": "Dosyeya deng {from}: → {to}",
+	"mediafiles.rename.soundStays": "Dosyeya deng {from}: dimîne, {why}",
+	"mediafiles.rename.soundFollows": "Dosyeya deng {from}: wek {to} li pey tê"
 }

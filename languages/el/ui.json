@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Λήψεις",
 	"ui.settingsGroups.naming": "Αρχεία και φάκελοι",
 	"ui.settingsGroups.metadata": "Λεπτομέρειες",
-	"ui.settingsGroups.danger": "Επικίνδυνη ζώνη"
+	"ui.settingsGroups.danger": "Επικίνδυνη ζώνη",
+	"ui.form.saveFailed": "Δεν ήταν δυνατή η αποθήκευση: {name}",
+	"ui.form.removeFailed": "Δεν ήταν δυνατή η αφαίρεση: {name}"
 }

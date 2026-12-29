@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ҳеҷ файл кӯчонида ё номаш иваз намешавад",
 	"server.migrate.its-library-folder-is-not-on-2": "ҷузвдони Медиатекаи он {library} дар ин сервер нест ва дар ин ҷо ҷузвдони Медиатекаи {folderkind} низ нест, ки ба он илова шавад; якеро илова кунед ва аз нав ворид кунед",
 	"server.migrate.nothing-is-added-to-it-looks": "ба {folder} чизе илова намешавад: чунин менамояд, ки диск ё ҷузвдони шабакавии он пайваст нест. Агар ҷузвдон ҳамин тавр, ки ҳаст, дуруст бошад, онро илова кунед ё дар Танзимот › Медиатекаҳо «Истифодаи ин диск»-ро интихоб кунед, сипас аз нав ворид кунед",
-	"server.migrate.it-looks-like-the-drive-or": "чунин менамояд, ки диск ё ҷузвдони шабакавии {library} пайваст нест; пас аз пайваст шуданаш, нусхаи 4K-ро дар саҳифаи унвон илова кунед"
+	"server.migrate.it-looks-like-the-drive-or": "чунин менамояд, ки диск ё ҷузвдони шабакавии {library} пайваст нест; пас аз пайваст шуданаш, нусхаи 4K-ро дар саҳифаи унвон илова кунед",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "фиристодан қатъ шуд; пеш аз интихоби релизи дигар боргирандаро санҷед",
+	"server.sources.automatic-downloads-are-off": "боргирии худкор хомӯш аст",
+	"server.sources.no-torrent-downloader-is-set-up": "ягон боргирандаи torrent танзим нашудааст",
+	"server.sources.no-usenet-downloader-is-set-up": "ягон боргирандаи Usenet танзим нашудааст",
+	"server.sources.the-search-stopped-before-it-finished": "ҷустуҷӯ пеш аз анҷом ёфтан қатъ шуд",
+	"server.importer.the-movie-is-in-files-and-2": "филм дар {n} файл аст, ва HolyArrs барои як филм як файл нигоҳ медорад"
 }

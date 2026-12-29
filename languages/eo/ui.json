@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Elŝutoj",
 	"ui.settingsGroups.naming": "Dosieroj kaj dosierujoj",
 	"ui.settingsGroups.metadata": "Detaloj",
-	"ui.settingsGroups.danger": "Danĝero"
+	"ui.settingsGroups.danger": "Danĝero",
+	"ui.form.saveFailed": "Ne eblis konservi: {name}",
+	"ui.form.removeFailed": "Ne eblis forigi: {name}"
 }

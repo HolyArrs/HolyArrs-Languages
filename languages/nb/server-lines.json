@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ingen fil flyttes eller får nytt navn",
 	"server.migrate.its-library-folder-is-not-on-2": "bibliotekmappen {library} finnes ikke på denne serveren, og det er ingen bibliotekmappe for {folderkind} her å legge den til i; legg til en og importer på nytt",
 	"server.migrate.nothing-is-added-to-it-looks": "ingenting legges til i {folder}: det ser ut til at stasjonen eller delingen ikke er montert. Hvis mappen er riktig slik den er, legg den til eller velg «Bruk denne disken» i Innstillinger › Biblioteker, og importer på nytt",
-	"server.migrate.it-looks-like-the-drive-or": "det ser ut til at stasjonen eller delingen til {library} ikke er montert; når den er det, legg til 4K-kopien på tittelsiden"
+	"server.migrate.it-looks-like-the-drive-or": "det ser ut til at stasjonen eller delingen til {library} ikke er montert; når den er det, legg til 4K-kopien på tittelsiden",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "sendingen er oppgitt; sjekk nedlasteren før du velger en annen utgivelse",
+	"server.sources.automatic-downloads-are-off": "automatiske nedlastinger er av",
+	"server.sources.no-torrent-downloader-is-set-up": "ingen torrent-nedlaster er satt opp",
+	"server.sources.no-usenet-downloader-is-set-up": "ingen Usenet-nedlaster er satt opp",
+	"server.sources.the-search-stopped-before-it-finished": "søket stoppet før det var ferdig",
+	"server.importer.the-movie-is-in-files-and-2": "filmen er fordelt på {n} filer, og HolyArrs har én fil per film"
 }

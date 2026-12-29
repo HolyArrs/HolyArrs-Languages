@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "이제 {name}에 연결됨",
 	"mediafiles.match.doneBody.movie": "파일 이름 바꾸기를 하면 파일에 새 이름이 적용됩니다",
 	"mediafiles.match.doneBody.show": "맞는 에피소드가 없는 파일은 라이브러리 탭에 표시됩니다",
-	"mediafiles.match.doneBody.artist": "파일을 새 앨범에 배치하는 중입니다"
+	"mediafiles.match.doneBody.artist": "파일을 새 앨범에 배치하는 중입니다",
+	"mediafiles.rename.soundMoves": "음성 파일 {from}: → {to}",
+	"mediafiles.rename.soundStays": "음성 파일 {from}: 그대로 유지, {why}",
+	"mediafiles.rename.soundFollows": "음성 파일 {from}: {to}(으)로 함께 변경"
 }

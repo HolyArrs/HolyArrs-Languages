@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "Файл трэйлера ўжо ёсць",
 	"mediafiles.trailer.none": "Для гэтага твора трэйлер не знойдзены",
 	"mediafiles.trailer.failed": "Не ўдалося спампаваць. Паспрабуйце пазней.",
-	"mediafiles.trailer.couldNot": "Не ўдалося пачаць спампоўванне"
+	"mediafiles.trailer.couldNot": "Не ўдалося пачаць спампоўванне",
+	"mediafiles.rename.soundMoves": "Гукавы файл {from}: → {to}",
+	"mediafiles.rename.soundStays": "Гукавы файл {from}: застаецца, {why}",
+	"mediafiles.rename.soundFollows": "Гукавы файл {from}: ідзе следам як {to}"
 }

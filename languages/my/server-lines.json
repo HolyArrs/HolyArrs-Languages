@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}၊ မည်သည့်ဖိုင်ကိုမျှ မရွှေ့ဘဲ အမည်မပြောင်းပါ",
 	"server.migrate.its-library-folder-is-not-on-2": "၎င်း၏ Library ဖိုင်တွဲ {library} သည် ဤဆာဗာတွင် မရှိပါ၊ ထည့်ရန် {folderkind} Library ဖိုင်တွဲလည်း ဤနေရာတွင် မရှိပါ၊ တစ်ခုထည့်ပြီး ထပ်သွင်းပါ",
 	"server.migrate.nothing-is-added-to-it-looks": "{folder} ထဲသို့ ဘာမျှ မထည့်ပါ: ၎င်း၏ drive သို့မဟုတ် share ကို mount မထားပုံရသည်။ ဖိုင်တွဲသည် ယခုအတိုင်း မှန်ကန်ပါက ထည့်ပါ သို့မဟုတ် ဆက်တင်များ › စာကြည့်တိုက်များ တွင် «ဤဒရိုက်ကို သုံးရန်» ကို ရွေးပြီးနောက် ထပ်မံ import လုပ်ပါ",
-	"server.migrate.it-looks-like-the-drive-or": "{library} ၏ drive သို့မဟုတ် share ကို mount မထားပုံရသည်; mount ပြီးသည့်အခါ ခေါင်းစဉ်စာမျက်နှာတွင် 4K မိတ္တူကို ထည့်ပါ"
+	"server.migrate.it-looks-like-the-drive-or": "{library} ၏ drive သို့မဟုတ် share ကို mount မထားပုံရသည်; mount ပြီးသည့်အခါ ခေါင်းစဉ်စာမျက်နှာတွင် 4K မိတ္တူကို ထည့်ပါ",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "ပို့ခြင်းကို စွန့်လွှတ်လိုက်သည်; အခြား Release ကို မရွေးမီ Downloader ကို စစ်ဆေးပါ",
+	"server.sources.automatic-downloads-are-off": "အလိုအလျောက် ဒေါင်းလုဒ် ပိတ်ထားသည်",
+	"server.sources.no-torrent-downloader-is-set-up": "torrent Downloader တစ်ခုမှ သတ်မှတ်မထားပါ",
+	"server.sources.no-usenet-downloader-is-set-up": "Usenet Downloader တစ်ခုမှ သတ်မှတ်မထားပါ",
+	"server.sources.the-search-stopped-before-it-finished": "ရှာဖွေမှု မပြီးဆုံးမီ ရပ်သွားသည်",
+	"server.importer.the-movie-is-in-files-and-2": "ရုပ်ရှင်သည် ဖိုင် {n} ခုတွင် ရှိနေသော်လည်း HolyArrs သည် ရုပ်ရှင်တစ်ကားအတွက် ဖိုင်တစ်ခုသာ ထားပါသည်"
 }

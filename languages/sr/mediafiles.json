@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Сада је упарено са {name}",
 	"mediafiles.match.doneBody.movie": "„Преименуј датотеке“ даје његовим датотекама нови назив",
 	"mediafiles.match.doneBody.show": "Датотеке без одговарајуће епизоде наведене су на картици Библиотека",
-	"mediafiles.match.doneBody.artist": "Његове датотеке се распоређују на нове албуме"
+	"mediafiles.match.doneBody.artist": "Његове датотеке се распоређују на нове албуме",
+	"mediafiles.rename.soundMoves": "Звучна датотека {from}: → {to}",
+	"mediafiles.rename.soundStays": "Звучна датотека {from}: остаје, {why}",
+	"mediafiles.rename.soundFollows": "Звучна датотека {from}: иде заједно као {to}"
 }

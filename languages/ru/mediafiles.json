@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Теперь сопоставлено с {name}",
 	"mediafiles.match.doneBody.movie": "«Переименовать файлы» даст его файлам новое имя",
 	"mediafiles.match.doneBody.show": "Файлы без подходящей серии перечислены на вкладке «Медиатека»",
-	"mediafiles.match.doneBody.artist": "Его файлы распределяются по новым альбомам"
+	"mediafiles.match.doneBody.artist": "Его файлы распределяются по новым альбомам",
+	"mediafiles.rename.soundMoves": "Звуковой файл {from}: → {to}",
+	"mediafiles.rename.soundStays": "Звуковой файл {from}: остаётся на месте, {why}",
+	"mediafiles.rename.soundFollows": "Звуковой файл {from}: переносится следом как {to}"
 }

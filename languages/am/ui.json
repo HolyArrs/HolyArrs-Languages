@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "ውርዶች",
 	"ui.settingsGroups.naming": "ፋይሎች እና አቃፊዎች",
 	"ui.settingsGroups.metadata": "ዝርዝሮች",
-	"ui.settingsGroups.danger": "አደጋ"
+	"ui.settingsGroups.danger": "አደጋ",
+	"ui.form.saveFailed": "{name}ን ማስቀመጥ አልተቻለም",
+	"ui.form.removeFailed": "{name}ን ማስወገድ አልተቻለም"
 }

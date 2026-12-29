@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; कोणतीही फाइल हलवली किंवा तिचे नाव बदलले जात नाही",
 	"server.migrate.its-library-folder-is-not-on-2": "त्याचे लायब्ररी फोल्डर {library} या सर्व्हरवर नाही, आणि ते जोडण्यासाठी येथे {folderkind} लायब्ररी फोल्डरही नाही; एक जोडा आणि पुन्हा आयात करा",
 	"server.migrate.nothing-is-added-to-it-looks": "{folder} मध्ये काहीही जोडले जात नाही: त्याचा ड्राइव्ह किंवा शेअर माउंट नाही असे दिसते. फोल्डर आहे तसाच योग्य असल्यास, तो जोडा किंवा सेटिंग्ज › लायब्ररी मध्ये हा ड्राइव्ह वापरा निवडा आणि मग पुन्हा आयात करा",
-	"server.migrate.it-looks-like-the-drive-or": "{library} चा ड्राइव्ह किंवा शेअर माउंट नाही असे दिसते; तो माउंट झाल्यावर शीर्षकाच्या पानावर 4K प्रत जोडा"
+	"server.migrate.it-looks-like-the-drive-or": "{library} चा ड्राइव्ह किंवा शेअर माउंट नाही असे दिसते; तो माउंट झाल्यावर शीर्षकाच्या पानावर 4K प्रत जोडा",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "पाठवणे सोडून दिले; दुसरा रिलीज निवडण्यापूर्वी डाउनलोडर तपासा",
+	"server.sources.automatic-downloads-are-off": "आपोआप डाउनलोड बंद आहेत",
+	"server.sources.no-torrent-downloader-is-set-up": "कोणताही torrent डाउनलोडर सेट केलेला नाही",
+	"server.sources.no-usenet-downloader-is-set-up": "कोणताही Usenet डाउनलोडर सेट केलेला नाही",
+	"server.sources.the-search-stopped-before-it-finished": "शोध पूर्ण होण्यापूर्वीच थांबला",
+	"server.importer.the-movie-is-in-files-and-2": "चित्रपट {n} फाइलमध्ये आहे, पण HolyArrs एका चित्रपटासाठी एकच फाइल ठेवते"
 }

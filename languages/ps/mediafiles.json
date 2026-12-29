@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "اوس له {name} سره سمون لري",
 	"mediafiles.match.doneBody.movie": "«د فایلونو نوم بدل کړئ» یې فایلونو ته نوی نوم ورکوي",
 	"mediafiles.match.doneBody.show": "هغه فایلونه چې سمه برخه نه لري د کتابتون په ټب کې لیست شوي",
-	"mediafiles.match.doneBody.artist": "فایلونه یې په نويو البومونو کې ځای پر ځای کېږي"
+	"mediafiles.match.doneBody.artist": "فایلونه یې په نويو البومونو کې ځای پر ځای کېږي",
+	"mediafiles.rename.soundMoves": "غږیز فایل {from}: → {to}",
+	"mediafiles.rename.soundStays": "غږیز فایل {from}: پاتې کېږي، {why}",
+	"mediafiles.rename.soundFollows": "غږیز فایل {from}: د {to} په نوم ورسره ځي"
 }

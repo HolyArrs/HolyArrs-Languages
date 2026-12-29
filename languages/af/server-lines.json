@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; geen lêer word geskuif of hernoem nie",
 	"server.migrate.its-library-folder-is-not-on-2": "sy Biblioteekvouer {library} is nie op hierdie bediener nie, en hier is geen {folderkind}-Biblioteekvouer om dit by te voeg nie; voeg een by en voer weer in",
 	"server.migrate.nothing-is-added-to-it-looks": "niks word by {folder} gevoeg nie: dit lyk of die skyf of deelvouer daarvan nie gekoppel is nie. As die vouer reg is soos dit is, voeg dit by of kies Gebruik hierdie skyf in Instellings › Biblioteke, en voer dan weer in",
-	"server.migrate.it-looks-like-the-drive-or": "dit lyk of die skyf of deelvouer van {library} nie gekoppel is nie; sodra dit is, voeg die 4K-kopie op die titelbladsy by"
+	"server.migrate.it-looks-like-the-drive-or": "dit lyk of die skyf of deelvouer van {library} nie gekoppel is nie; sodra dit is, voeg die 4K-kopie op die titelbladsy by",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "versending laat vaar; ondersoek die Aflaaier voordat jy 'n ander Vrystelling kies",
+	"server.sources.automatic-downloads-are-off": "outomatiese aflaaie is af",
+	"server.sources.no-torrent-downloader-is-set-up": "geen torrent-Aflaaier is opgestel nie",
+	"server.sources.no-usenet-downloader-is-set-up": "geen Usenet-Aflaaier is opgestel nie",
+	"server.sources.the-search-stopped-before-it-finished": "die soektog het gestop voordat dit klaar was",
+	"server.importer.the-movie-is-in-files-and-2": "die fliek is in {n} lêers, en HolyArrs hou een lêer vir 'n fliek"
 }

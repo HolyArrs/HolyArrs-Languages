@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Lejupielādes",
 	"ui.settingsGroups.naming": "Faili un mapes",
 	"ui.settingsGroups.metadata": "Detaļas",
-	"ui.settingsGroups.danger": "Bīstami"
+	"ui.settingsGroups.danger": "Bīstami",
+	"ui.form.saveFailed": "Neizdevās saglabāt: {name}",
+	"ui.form.removeFailed": "Neizdevās noņemt: {name}"
 }

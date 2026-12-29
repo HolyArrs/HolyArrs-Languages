@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Kini dipadankan dengan {name}",
 	"mediafiles.match.doneBody.movie": "Namakan semula fail memberikan nama baharu kepada failnya",
 	"mediafiles.match.doneBody.show": "Fail tanpa episod yang sepadan disenaraikan dalam tab Pustaka",
-	"mediafiles.match.doneBody.artist": "Failnya sedang diletakkan dalam album baharu"
+	"mediafiles.match.doneBody.artist": "Failnya sedang diletakkan dalam album baharu",
+	"mediafiles.rename.soundMoves": "Fail bunyi {from}: → {to}",
+	"mediafiles.rename.soundStays": "Fail bunyi {from}: kekal, {why}",
+	"mediafiles.rename.soundFollows": "Fail bunyi {from}: turut dipindahkan sebagai {to}"
 }

@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "پێشتر پەڕگەیەکی تریلەر لەوێ هەیە",
 	"mediafiles.trailer.none": "هیچ تریلەرێک بۆ ئەم بەرهەمە نەدۆزرایەوە",
 	"mediafiles.trailer.failed": "دانەگیرا. دواتر دووبارە هەوڵ بدەرەوە.",
-	"mediafiles.trailer.couldNot": "داگرتنەکە دەستی پێ نەکرد"
+	"mediafiles.trailer.couldNot": "داگرتنەکە دەستی پێ نەکرد",
+	"mediafiles.rename.soundMoves": "پەڕگەی دەنگ {from}: ← {to}",
+	"mediafiles.rename.soundStays": "پەڕگەی دەنگ {from}: دەمێنێتەوە، {why}",
+	"mediafiles.rename.soundFollows": "پەڕگەی دەنگ {from}: بە ناوی {to} دوای دەکەوێت"
 }

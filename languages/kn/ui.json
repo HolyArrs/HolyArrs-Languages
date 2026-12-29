@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "ಡೌನ್‌ಲೋಡ್‌ಗಳು",
 	"ui.settingsGroups.naming": "ಫೈಲ್‌ಗಳು ಮತ್ತು ಫೋಲ್ಡರ್‌ಗಳು",
 	"ui.settingsGroups.metadata": "ವಿವರಗಳು",
-	"ui.settingsGroups.danger": "ಅಪಾಯ"
+	"ui.settingsGroups.danger": "ಅಪಾಯ",
+	"ui.form.saveFailed": "{name} ಉಳಿಸಲಾಗಲಿಲ್ಲ",
+	"ui.form.removeFailed": "{name} ತೆಗೆದುಹಾಕಲಾಗಲಿಲ್ಲ"
 }

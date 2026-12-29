@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "下载",
 	"ui.settingsGroups.naming": "文件和文件夹",
 	"ui.settingsGroups.metadata": "详情",
-	"ui.settingsGroups.danger": "危险操作"
+	"ui.settingsGroups.danger": "危险操作",
+	"ui.form.saveFailed": "无法保存 {name}",
+	"ui.form.removeFailed": "无法移除 {name}"
 }

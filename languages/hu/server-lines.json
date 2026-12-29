@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; egyetlen fájl sem lesz áthelyezve vagy átnevezve",
 	"server.migrate.its-library-folder-is-not-on-2": "a Médiatár-mappája ({library}) nincs ezen a szerveren, és nincs itt {folderkind} Médiatár-mappa, amelyhez hozzáadható lenne; adjon hozzá egyet, és importálja újra",
 	"server.migrate.nothing-is-added-to-it-looks": "semmi sem kerül a(z) {folder} mappába: úgy tűnik, hogy a meghajtója vagy megosztása nincs csatolva. Ha a mappa így helyes, adja hozzá, vagy válassza az „Ez a meghajtó legyen” lehetőséget a Beállítások › Médiatárak menüben, majd importáljon újra",
-	"server.migrate.it-looks-like-the-drive-or": "úgy tűnik, hogy a(z) {library} meghajtója vagy megosztása nincs csatolva; ha már csatolva van, adja hozzá a 4K másolatot a cím oldalán"
+	"server.migrate.it-looks-like-the-drive-or": "úgy tűnik, hogy a(z) {library} meghajtója vagy megosztása nincs csatolva; ha már csatolva van, adja hozzá a 4K másolatot a cím oldalán",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "a küldés feladva; nézd meg a Letöltőt, mielőtt másik Release-t választasz",
+	"server.sources.automatic-downloads-are-off": "az automatikus letöltések ki vannak kapcsolva",
+	"server.sources.no-torrent-downloader-is-set-up": "nincs beállítva torrent Letöltő",
+	"server.sources.no-usenet-downloader-is-set-up": "nincs beállítva Usenet Letöltő",
+	"server.sources.the-search-stopped-before-it-finished": "a keresés leállt, mielőtt befejeződött volna",
+	"server.importer.the-movie-is-in-files-and-2": "a film {n} fájlban van, a HolyArrs pedig egy filmhez egy fájlt tart meg"
 }

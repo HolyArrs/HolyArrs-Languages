@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Descargas",
 	"ui.settingsGroups.naming": "Archivos y carpetas",
 	"ui.settingsGroups.metadata": "Detalles",
-	"ui.settingsGroups.danger": "Peligro"
+	"ui.settingsGroups.danger": "Peligro",
+	"ui.form.saveFailed": "No se pudo guardar {name}",
+	"ui.form.removeFailed": "No se pudo quitar {name}"
 }

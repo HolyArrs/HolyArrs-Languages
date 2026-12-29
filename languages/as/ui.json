@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "ডাউনল’ড",
 	"ui.settingsGroups.naming": "ফাইল আৰু ফোল্ডাৰ",
 	"ui.settingsGroups.metadata": "সবিশেষ",
-	"ui.settingsGroups.danger": "বিপদ"
+	"ui.settingsGroups.danger": "বিপদ",
+	"ui.form.saveFailed": "{name} ছেভ কৰিব পৰা নগ’ল",
+	"ui.form.removeFailed": "{name} আঁতৰাব পৰা নগ’ল"
 }

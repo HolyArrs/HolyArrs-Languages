@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Завантаження",
 	"ui.settingsGroups.naming": "Файли й теки",
 	"ui.settingsGroups.metadata": "Подробиці",
-	"ui.settingsGroups.danger": "Небезпека"
+	"ui.settingsGroups.danger": "Небезпека",
+	"ui.form.saveFailed": "Не вдалося зберегти {name}",
+	"ui.form.removeFailed": "Не вдалося видалити {name}"
 }

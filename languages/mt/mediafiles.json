@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "Diġà hemm fajl tat-trailer",
 	"mediafiles.trailer.none": "Ma nstab l-ebda trailer għal dan it-titlu",
 	"mediafiles.trailer.failed": "Ma setax iniżżlu. Erġa' pprova aktar tard.",
-	"mediafiles.trailer.couldNot": "Ma setax jibda d-download"
+	"mediafiles.trailer.couldNot": "Ma setax jibda d-download",
+	"mediafiles.rename.soundMoves": "Fajl tal-ħoss {from}: → {to}",
+	"mediafiles.rename.soundStays": "Fajl tal-ħoss {from}: jibqa' fejn hu, {why}",
+	"mediafiles.rename.soundFollows": "Fajl tal-ħoss {from}: jimxi magħhom bħala {to}"
 }

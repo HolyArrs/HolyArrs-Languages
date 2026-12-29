@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "এখন {name}-এর সাথে মেলানো",
 	"mediafiles.match.doneBody.movie": "ফাইলের নাম বদলান দিলে এর ফাইলগুলো নতুন নাম পায়",
 	"mediafiles.match.doneBody.show": "যে ফাইলের সাথে কোনো এপিসোড মেলে না সেগুলো লাইব্রেরি ট্যাবে থাকে",
-	"mediafiles.match.doneBody.artist": "এর ফাইলগুলো নতুন অ্যালবামে রাখা হচ্ছে"
+	"mediafiles.match.doneBody.artist": "এর ফাইলগুলো নতুন অ্যালবামে রাখা হচ্ছে",
+	"mediafiles.rename.soundMoves": "সাউন্ড ফাইল {from}: → {to}",
+	"mediafiles.rename.soundStays": "সাউন্ড ফাইল {from}: যেমন আছে থাকবে, {why}",
+	"mediafiles.rename.soundFollows": "সাউন্ড ফাইল {from}: {to} নামে সঙ্গে যাবে"
 }

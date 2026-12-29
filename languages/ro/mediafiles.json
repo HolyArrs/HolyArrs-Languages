@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Acum potrivit cu {name}",
 	"mediafiles.match.doneBody.movie": "Redenumește fișierele le dă fișierelor noul nume",
 	"mediafiles.match.doneBody.show": "Fișierele fără un episod potrivit apar în fila Bibliotecă",
-	"mediafiles.match.doneBody.artist": "Fișierele lui sunt puse pe albumele noi"
+	"mediafiles.match.doneBody.artist": "Fișierele lui sunt puse pe albumele noi",
+	"mediafiles.rename.soundMoves": "Fișier de sunet {from}: → {to}",
+	"mediafiles.rename.soundStays": "Fișier de sunet {from}: rămâne pe loc, {why}",
+	"mediafiles.rename.soundFollows": "Fișier de sunet {from}: merge împreună ca {to}"
 }

@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Naka-match na ngayon sa {name}",
 	"mediafiles.match.doneBody.movie": "Ibinibigay ng Palitan ang pangalan ng mga file ang bagong pangalan sa mga file nito",
 	"mediafiles.match.doneBody.show": "Nakalista sa tab na Library ang mga file na walang tumutugmang episode",
-	"mediafiles.match.doneBody.artist": "Inilalagay na ang mga file nito sa mga bagong album"
+	"mediafiles.match.doneBody.artist": "Inilalagay na ang mga file nito sa mga bagong album",
+	"mediafiles.rename.soundMoves": "File ng tunog {from}: → {to}",
+	"mediafiles.rename.soundStays": "Sound file {from}: mananatili, {why}",
+	"mediafiles.rename.soundFollows": "Sound file {from}: susunod bilang {to}"
 }

@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Dabar susieta su {name}",
 	"mediafiles.match.doneBody.movie": "Pervardyti failus suteiks failams naują pavadinimą",
 	"mediafiles.match.doneBody.show": "Failai be atitinkančio epizodo išvardyti skirtuke Biblioteka",
-	"mediafiles.match.doneBody.artist": "Jo failai priskiriami naujiems albumams"
+	"mediafiles.match.doneBody.artist": "Jo failai priskiriami naujiems albumams",
+	"mediafiles.rename.soundMoves": "Garso failas {from}: → {to}",
+	"mediafiles.rename.soundStays": "Garso failas {from}: lieka, {why}",
+	"mediafiles.rename.soundFollows": "Garso failas {from}: keliauja kartu kaip {to}"
 }

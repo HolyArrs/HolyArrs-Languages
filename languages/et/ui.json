@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Allalaadimised",
 	"ui.settingsGroups.naming": "Failid ja kaustad",
 	"ui.settingsGroups.metadata": "Üksikasjad",
-	"ui.settingsGroups.danger": "Oht"
+	"ui.settingsGroups.danger": "Oht",
+	"ui.form.saveFailed": "{name} salvestamine ei õnnestunud",
+	"ui.form.removeFailed": "{name} eemaldamine ei õnnestunud"
 }

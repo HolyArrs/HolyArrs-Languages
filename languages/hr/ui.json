@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Preuzimanja",
 	"ui.settingsGroups.naming": "Datoteke i mape",
 	"ui.settingsGroups.metadata": "Pojedinosti",
-	"ui.settingsGroups.danger": "Opasno"
+	"ui.settingsGroups.danger": "Opasno",
+	"ui.form.saveFailed": "Spremanje nije uspjelo: {name}",
+	"ui.form.removeFailed": "Uklanjanje nije uspjelo: {name}"
 }

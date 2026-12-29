@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Unduhan",
 	"ui.settingsGroups.naming": "File dan folder",
 	"ui.settingsGroups.metadata": "Detail",
-	"ui.settingsGroups.danger": "Bahaya"
+	"ui.settingsGroups.danger": "Bahaya",
+	"ui.form.saveFailed": "Tidak bisa menyimpan {name}",
+	"ui.form.removeFailed": "Tidak bisa menghapus {name}"
 }

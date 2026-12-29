@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "ડાઉનલોડ",
 	"ui.settingsGroups.naming": "ફાઇલો અને ફોલ્ડર",
 	"ui.settingsGroups.metadata": "વિગતો",
-	"ui.settingsGroups.danger": "જોખમ"
+	"ui.settingsGroups.danger": "જોખમ",
+	"ui.form.saveFailed": "{name} સાચવી શકાયું નહીં",
+	"ui.form.removeFailed": "{name} દૂર કરી શકાયું નહીં"
 }

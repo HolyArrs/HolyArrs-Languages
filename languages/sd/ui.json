@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "ڊائون لوڊ",
 	"ui.settingsGroups.naming": "فائيلون ۽ فولڊر",
 	"ui.settingsGroups.metadata": "تفصيل",
-	"ui.settingsGroups.danger": "خطرو"
+	"ui.settingsGroups.danger": "خطرو",
+	"ui.form.saveFailed": "{name} محفوظ نه ٿي سگھيو",
+	"ui.form.removeFailed": "{name} هٽائي نه سگھيو"
 }

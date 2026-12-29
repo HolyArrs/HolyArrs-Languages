@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Téléchargements",
 	"ui.settingsGroups.naming": "Fichiers et dossiers",
 	"ui.settingsGroups.metadata": "Détails",
-	"ui.settingsGroups.danger": "Zone dangereuse"
+	"ui.settingsGroups.danger": "Zone dangereuse",
+	"ui.form.saveFailed": "Impossible d'enregistrer {name}",
+	"ui.form.removeFailed": "Impossible de retirer {name}"
 }

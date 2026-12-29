@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Maintenant associé à {name}",
 	"mediafiles.match.doneBody.movie": "Renommer les fichiers donne le nouveau nom à ses fichiers",
 	"mediafiles.match.doneBody.show": "Les fichiers sans épisode correspondant sont listés dans l'onglet Bibliothèque",
-	"mediafiles.match.doneBody.artist": "Ses fichiers sont en train d'être placés dans les nouveaux albums"
+	"mediafiles.match.doneBody.artist": "Ses fichiers sont en train d'être placés dans les nouveaux albums",
+	"mediafiles.rename.soundMoves": "Fichier audio {from} : → {to}",
+	"mediafiles.rename.soundStays": "Fichier audio {from} : reste en place, {why}",
+	"mediafiles.rename.soundFollows": "Fichier audio {from} : suit sous le nom {to}"
 }

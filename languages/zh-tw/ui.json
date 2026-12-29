@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "下載",
 	"ui.settingsGroups.naming": "檔案與資料夾",
 	"ui.settingsGroups.metadata": "詳細資料",
-	"ui.settingsGroups.danger": "危險操作"
+	"ui.settingsGroups.danger": "危險操作",
+	"ui.form.saveFailed": "無法儲存 {name}",
+	"ui.form.removeFailed": "無法移除 {name}"
 }

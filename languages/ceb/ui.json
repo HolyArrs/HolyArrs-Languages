@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Mga download",
 	"ui.settingsGroups.naming": "Mga file ug folder",
 	"ui.settingsGroups.metadata": "Mga detalye",
-	"ui.settingsGroups.danger": "Delikado"
+	"ui.settingsGroups.danger": "Delikado",
+	"ui.form.saveFailed": "Dili ma-save ang {name}",
+	"ui.form.removeFailed": "Dili matangtang ang {name}"
 }

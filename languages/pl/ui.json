@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Pobrania",
 	"ui.settingsGroups.naming": "Pliki i foldery",
 	"ui.settingsGroups.metadata": "Szczegóły",
-	"ui.settingsGroups.danger": "Strefa ryzyka"
+	"ui.settingsGroups.danger": "Strefa ryzyka",
+	"ui.form.saveFailed": "Nie udało się zapisać: {name}",
+	"ui.form.removeFailed": "Nie udało się usunąć: {name}"
 }

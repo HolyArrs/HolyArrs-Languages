@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Downloads",
 	"ui.settingsGroups.naming": "Fichieren an Dossieren",
 	"ui.settingsGroups.metadata": "Detailer",
-	"ui.settingsGroups.danger": "Gefor"
+	"ui.settingsGroups.danger": "Gefor",
+	"ui.form.saveFailed": "{name} konnt net gespäichert ginn",
+	"ui.form.removeFailed": "{name} konnt net ewechgeholl ginn"
 }

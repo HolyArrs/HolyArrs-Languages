@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ಯಾವುದೇ ಫೈಲ್ ಸರಿಸಲಾಗುವುದಿಲ್ಲ ಅಥವಾ ಮರುಹೆಸರಿಸಲಾಗುವುದಿಲ್ಲ",
 	"server.migrate.its-library-folder-is-not-on-2": "ಅದರ ಲೈಬ್ರರಿ ಫೋಲ್ಡರ್ {library} ಈ ಸರ್ವರ್‌ನಲ್ಲಿ ಇಲ್ಲ, ಮತ್ತು ಅದನ್ನು ಸೇರಿಸಲು ಇಲ್ಲಿ {folderkind} ಲೈಬ್ರರಿ ಫೋಲ್ಡರ್ ಇಲ್ಲ; ಒಂದನ್ನು ಸೇರಿಸಿ ಮತ್ತೆ ಆಮದು ಮಾಡಿ",
 	"server.migrate.nothing-is-added-to-it-looks": "{folder} ಗೆ ಏನನ್ನೂ ಸೇರಿಸಲಾಗುವುದಿಲ್ಲ: ಅದರ ಡ್ರೈವ್ ಅಥವಾ ಶೇರ್ ಮೌಂಟ್ ಆಗಿಲ್ಲ ಎಂದು ತೋರುತ್ತದೆ. ಫೋಲ್ಡರ್ ಈಗಿರುವಂತೆಯೇ ಸರಿಯಾಗಿದ್ದರೆ, ಅದನ್ನು ಸೇರಿಸಿ ಅಥವಾ ಸೆಟ್ಟಿಂಗ್‌ಗಳು › ಲೈಬ್ರರಿಗಳು ನಲ್ಲಿ ಈ ಡ್ರೈವ್ ಬಳಸಿ ಆಯ್ಕೆಮಾಡಿ, ನಂತರ ಮತ್ತೆ ಆಮದು ಮಾಡಿ",
-	"server.migrate.it-looks-like-the-drive-or": "{library} ನ ಡ್ರೈವ್ ಅಥವಾ ಶೇರ್ ಮೌಂಟ್ ಆಗಿಲ್ಲ ಎಂದು ತೋರುತ್ತದೆ; ಮೌಂಟ್ ಆದ ನಂತರ, ಶೀರ್ಷಿಕೆ ಪುಟದಲ್ಲಿ 4K ಪ್ರತಿಯನ್ನು ಸೇರಿಸಿ"
+	"server.migrate.it-looks-like-the-drive-or": "{library} ನ ಡ್ರೈವ್ ಅಥವಾ ಶೇರ್ ಮೌಂಟ್ ಆಗಿಲ್ಲ ಎಂದು ತೋರುತ್ತದೆ; ಮೌಂಟ್ ಆದ ನಂತರ, ಶೀರ್ಷಿಕೆ ಪುಟದಲ್ಲಿ 4K ಪ್ರತಿಯನ್ನು ಸೇರಿಸಿ",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "ಕಳುಹಿಸುವುದನ್ನು ಕೈಬಿಡಲಾಗಿದೆ; ಇನ್ನೊಂದು ರಿಲೀಸ್ ಆಯ್ಕೆ ಮಾಡುವ ಮೊದಲು ಡೌನ್‌ಲೋಡರ್ ಪರಿಶೀಲಿಸಿ",
+	"server.sources.automatic-downloads-are-off": "ಸ್ವಯಂಚಾಲಿತ ಡೌನ್‌ಲೋಡ್‌ಗಳು ಆಫ್ ಆಗಿವೆ",
+	"server.sources.no-torrent-downloader-is-set-up": "ಯಾವುದೇ ಟೊರೆಂಟ್ ಡೌನ್‌ಲೋಡರ್ ಹೊಂದಿಸಿಲ್ಲ",
+	"server.sources.no-usenet-downloader-is-set-up": "ಯಾವುದೇ Usenet ಡೌನ್‌ಲೋಡರ್ ಹೊಂದಿಸಿಲ್ಲ",
+	"server.sources.the-search-stopped-before-it-finished": "ಹುಡುಕಾಟ ಮುಗಿಯುವ ಮೊದಲೇ ನಿಂತಿತು",
+	"server.importer.the-movie-is-in-files-and-2": "ಚಲನಚಿತ್ರವು {n} ಫೈಲ್‌ಗಳಲ್ಲಿದೆ, ಮತ್ತು HolyArrs ಒಂದು ಚಲನಚಿತ್ರಕ್ಕೆ ಒಂದೇ ಫೈಲ್ ಇರಿಸುತ್ತದೆ"
 }

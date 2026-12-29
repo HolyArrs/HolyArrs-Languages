@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Vipakuliwa",
 	"ui.settingsGroups.naming": "Faili na folda",
 	"ui.settingsGroups.metadata": "Maelezo",
-	"ui.settingsGroups.danger": "Hatari"
+	"ui.settingsGroups.danger": "Hatari",
+	"ui.form.saveFailed": "Imeshindwa kuhifadhi {name}",
+	"ui.form.removeFailed": "Imeshindwa kuondoa {name}"
 }

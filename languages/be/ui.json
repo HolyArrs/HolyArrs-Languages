@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Спампоўкі",
 	"ui.settingsGroups.naming": "Файлы і папкі",
 	"ui.settingsGroups.metadata": "Падрабязнасці",
-	"ui.settingsGroups.danger": "Небяспека"
+	"ui.settingsGroups.danger": "Небяспека",
+	"ui.form.saveFailed": "Не ўдалося захаваць {name}",
+	"ui.form.removeFailed": "Не ўдалося прыбраць {name}"
 }

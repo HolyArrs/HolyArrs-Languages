@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Mbudata",
 	"ui.settingsGroups.naming": "Faịlụ na folda",
 	"ui.settingsGroups.metadata": "Nkọwa",
-	"ui.settingsGroups.danger": "Ihe ize ndụ"
+	"ui.settingsGroups.danger": "Ihe ize ndụ",
+	"ui.form.saveFailed": "Enweghị ike ịchekwa {name}",
+	"ui.form.removeFailed": "Enweghị ike iwepụ {name}"
 }

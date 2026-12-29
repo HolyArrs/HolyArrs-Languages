@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Daxistin",
 	"ui.settingsGroups.naming": "Dosye û peldank",
 	"ui.settingsGroups.metadata": "Hûrgilî",
-	"ui.settingsGroups.danger": "Xeter"
+	"ui.settingsGroups.danger": "Xeter",
+	"ui.form.saveFailed": "{name} nehat tomarkirin",
+	"ui.form.removeFailed": "{name} nehat rakirin"
 }

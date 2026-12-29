@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}፤ ምንም ፋይል አይንቀሳቀስም ወይም ስሙ አይቀየርም",
 	"server.migrate.its-library-folder-is-not-on-2": "የቤተ-መጽሐፍት አቃፊው {library} በዚህ አገልጋይ ላይ የለም፣ እሱን የሚጨመርበት የ{folderkind} ቤተ-መጽሐፍት አቃፊም እዚህ የለም፤ አንድ ጨምረው እንደገና ያስገቡ",
 	"server.migrate.nothing-is-added-to-it-looks": "ወደ {folder} ምንም አይታከልም፦ ድራይቩ ወይም ማጋሪያው ያልተጫነ ይመስላል። አቃፊው እንዳለ ትክክል ከሆነ ያክሉት ወይም በቅንብሮች › ቤተ መጻሕፍት ውስጥ ይህን ድራይቭ ተጠቀም የሚለውን ይምረጡ፣ ከዚያ እንደገና ያስገቡ",
-	"server.migrate.it-looks-like-the-drive-or": "የ{library} ድራይቭ ወይም ማጋሪያ ያልተጫነ ይመስላል፤ ከተጫነ በኋላ የ4K ቅጂውን በርዕሱ ገጽ ላይ ያክሉ"
+	"server.migrate.it-looks-like-the-drive-or": "የ{library} ድራይቭ ወይም ማጋሪያ ያልተጫነ ይመስላል፤ ከተጫነ በኋላ የ4K ቅጂውን በርዕሱ ገጽ ላይ ያክሉ",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "መላኩ ተትቷል፤ ሌላ ልቀት ከመምረጥዎ በፊት አውራጁን ይመርምሩ",
+	"server.sources.automatic-downloads-are-off": "ራስ-ሰር ማውረዶች ጠፍተዋል",
+	"server.sources.no-torrent-downloader-is-set-up": "ምንም የtorrent አውራጅ አልተዘጋጀም",
+	"server.sources.no-usenet-downloader-is-set-up": "ምንም የUsenet አውራጅ አልተዘጋጀም",
+	"server.sources.the-search-stopped-before-it-finished": "ፍለጋው ሳይጨርስ ቆሟል",
+	"server.importer.the-movie-is-in-files-and-2": "ፊልሙ በ{n} ፋይሎች ውስጥ ነው፤ HolyArrs ደግሞ ለአንድ ፊልም አንድ ፋይል ያስቀምጣል"
 }

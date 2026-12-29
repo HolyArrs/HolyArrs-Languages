@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Endi {name} bilan moslangan",
 	"mediafiles.match.doneBody.movie": "Fayllarni qayta nomlash uning fayllariga yangi nom beradi",
 	"mediafiles.match.doneBody.show": "Mos qismi yo‘q fayllar Kutubxona varag‘ida ko‘rsatiladi",
-	"mediafiles.match.doneBody.artist": "Uning fayllari yangi albomlarga joylanmoqda"
+	"mediafiles.match.doneBody.artist": "Uning fayllari yangi albomlarga joylanmoqda",
+	"mediafiles.rename.soundMoves": "Ovoz fayli {from}: → {to}",
+	"mediafiles.rename.soundStays": "Ovoz fayli {from}: joyida qoladi, {why}",
+	"mediafiles.rename.soundFollows": "Ovoz fayli {from}: {to} nomi bilan birga ko‘chadi"
 }

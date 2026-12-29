@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ọ dịghị faịlụ a na-ebugharị ma ọ bụ gbanwee aha ya",
 	"server.migrate.its-library-folder-is-not-on-2": "folda Ọba ya {library} anọghị na sava a, ọ dịghịkwa folda Ọba {folderkind} dị ebe a a ga-etinye ya; tinye otu ma webata ọzọ",
 	"server.migrate.nothing-is-added-to-it-looks": "ọ dịghị ihe a na-etinye na {folder}: o yiri ka ejikọghị diski ya ma ọ bụ folda netwọk ya. Ọ bụrụ na folda ahụ ziri ezi otu ọ dị, tinye ya ma ọ bụ họrọ Jiri diski a na Ntọala › Ọba, wee bubata ọzọ",
-	"server.migrate.it-looks-like-the-drive-or": "o yiri ka ejikọghị diski ma ọ bụ folda netwọk nke {library}; ozugbo ejikọrọ ya, tinye kọpị 4K na peeji aha ahụ"
+	"server.migrate.it-looks-like-the-drive-or": "o yiri ka ejikọghị diski ma ọ bụ folda netwọk nke {library}; ozugbo ejikọrọ ya, tinye kọpị 4K na peeji aha ahụ",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "ahapụrụ izipu; lelee ngwa mbudata tupu ịhọrọ rilisi ọzọ",
+	"server.sources.automatic-downloads-are-off": "agbanyụrụ mbudata akpaaka",
+	"server.sources.no-torrent-downloader-is-set-up": "edobeghị ngwa mbudata torrent ọ bụla",
+	"server.sources.no-usenet-downloader-is-set-up": "edobeghị ngwa mbudata Usenet ọ bụla",
+	"server.sources.the-search-stopped-before-it-finished": "ọchụchọ ahụ kwụsịrị tupu ya agwụ",
+	"server.importer.the-movie-is-in-files-and-2": "ihe nkiri ahụ dị na faịlụ {n}, ma HolyArrs na-edebe otu faịlụ maka otu ihe nkiri"
 }

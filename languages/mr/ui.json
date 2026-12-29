@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "डाउनलोड",
 	"ui.settingsGroups.naming": "फाइल आणि फोल्डर",
 	"ui.settingsGroups.metadata": "तपशील",
-	"ui.settingsGroups.danger": "धोका"
+	"ui.settingsGroups.danger": "धोका",
+	"ui.form.saveFailed": "{name} जतन करता आले नाही",
+	"ui.form.removeFailed": "{name} काढता आले नाही"
 }

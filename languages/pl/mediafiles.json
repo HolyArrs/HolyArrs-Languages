@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "Teraz dopasowano do {name}",
 	"mediafiles.match.doneBody.movie": "Zmiana nazw plików nada jego plikom nową nazwę",
 	"mediafiles.match.doneBody.show": "Pliki bez pasującego odcinka są wymienione w karcie Biblioteka",
-	"mediafiles.match.doneBody.artist": "Jego pliki są przypisywane do nowych albumów"
+	"mediafiles.match.doneBody.artist": "Jego pliki są przypisywane do nowych albumów",
+	"mediafiles.rename.soundMoves": "Plik dźwiękowy {from}: → {to}",
+	"mediafiles.rename.soundStays": "Plik dźwiękowy {from}: zostaje, {why}",
+	"mediafiles.rename.soundFollows": "Plik dźwiękowy {from}: idzie razem jako {to}"
 }

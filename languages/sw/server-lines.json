@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; hakuna faili inayohamishwa wala kubadilishwa jina",
 	"server.migrate.its-library-folder-is-not-on-2": "folda yake ya Maktaba {library} haiko kwenye seva hii, na hakuna folda ya Maktaba ya {folderkind} hapa ya kuiongezea; ongeza moja kisha uingize tena",
 	"server.migrate.nothing-is-added-to-it-looks": "hakuna kinachoongezwa kwenye {folder}: inaonekana diski au folda yake ya pamoja haijaunganishwa. Ikiwa folda iko sawa kama ilivyo, iongeze au uchague Tumia diski hii katika Mipangilio › Maktaba, kisha uingize tena",
-	"server.migrate.it-looks-like-the-drive-or": "inaonekana diski au folda ya pamoja ya {library} haijaunganishwa; ikishaunganishwa, ongeza nakala ya 4K kwenye ukurasa wa kichwa"
+	"server.migrate.it-looks-like-the-drive-or": "inaonekana diski au folda ya pamoja ya {library} haijaunganishwa; ikishaunganishwa, ongeza nakala ya 4K kwenye ukurasa wa kichwa",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "utumaji umeachwa; kagua Kipakuaji kabla ya kuchagua Toleo lingine",
+	"server.sources.automatic-downloads-are-off": "upakuaji wa kiotomatiki umezimwa",
+	"server.sources.no-torrent-downloader-is-set-up": "hakuna Kipakuaji cha torrent kilichowekwa",
+	"server.sources.no-usenet-downloader-is-set-up": "hakuna Kipakuaji cha Usenet kilichowekwa",
+	"server.sources.the-search-stopped-before-it-finished": "utafutaji ulisimama kabla ya kukamilika",
+	"server.importer.the-movie-is-in-files-and-2": "filamu iko katika faili {n}, na HolyArrs huhifadhi faili moja kwa kila filamu"
 }

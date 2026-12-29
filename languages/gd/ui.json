@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Luchdaidhean a-nuas",
 	"ui.settingsGroups.naming": "Faidhlichean is pasganan",
 	"ui.settingsGroups.metadata": "Mion-fhiosrachadh",
-	"ui.settingsGroups.danger": "Cunnart"
+	"ui.settingsGroups.danger": "Cunnart",
+	"ui.form.saveFailed": "Cha b’ urrainn dhuinn {name} a shàbhaladh",
+	"ui.form.removeFailed": "Cha b’ urrainn dhuinn {name} a thoirt air falbh"
 }

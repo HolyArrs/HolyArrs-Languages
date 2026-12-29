@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}؛ هېڅ فایل نه لېږدول کېږي او نه یې نوم بدلېږي",
 	"server.migrate.its-library-folder-is-not-on-2": "د دې د کتابتون فولډر {library} په دې سرور کې نشته، او دلته داسې {folderkind} کتابتون فولډر نشته چې ورزیات یې کړئ؛ یو ورزیات کړئ او بیا وارد یې کړئ",
 	"server.migrate.nothing-is-added-to-it-looks": "{folder} ته هېڅ نه ورزیاتېږي: داسې ښکاري چې ډرایو یا شریک فولډر یې نه دی نښلول شوی. که فولډر همداسې سم وي، ورزیات یې کړئ یا په تنظیمات › کتابتونونه کې دا ډرایو وکاروئ وټاکئ، بیا یې له سره راوړئ",
-	"server.migrate.it-looks-like-the-drive-or": "داسې ښکاري چې د {library} ډرایو یا شریک فولډر نه دی نښلول شوی؛ کله چې ونښلول شي، د سرلیک په پاڼه کې د 4K کاپي ورزیاته کړئ"
+	"server.migrate.it-looks-like-the-drive-or": "داسې ښکاري چې د {library} ډرایو یا شریک فولډر نه دی نښلول شوی؛ کله چې ونښلول شي، د سرلیک په پاڼه کې د 4K کاپي ورزیاته کړئ",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "لېږل پرېښودل شول؛ د بلې خپرونې له ټاکلو مخکې ډاونلوډر وګورئ",
+	"server.sources.automatic-downloads-are-off": "اتومات ډاونلوډونه بند دي",
+	"server.sources.no-torrent-downloader-is-set-up": "د ټورنټ هېڅ ډاونلوډر نه دی جوړ شوی",
+	"server.sources.no-usenet-downloader-is-set-up": "د Usenet هېڅ ډاونلوډر نه دی جوړ شوی",
+	"server.sources.the-search-stopped-before-it-finished": "لټون له بشپړېدو مخکې ودرېد",
+	"server.importer.the-movie-is-in-files-and-2": "فلم په {n} فایلونو کې دی، او HolyArrs د یو فلم لپاره یو فایل ساتي"
 }

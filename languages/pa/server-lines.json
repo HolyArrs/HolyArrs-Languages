@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ਕੋਈ ਫ਼ਾਈਲ ਨਾ ਹਿਲਾਈ ਜਾਂਦੀ ਹੈ, ਨਾ ਨਾਂ ਬਦਲਿਆ ਜਾਂਦਾ ਹੈ",
 	"server.migrate.its-library-folder-is-not-on-2": "ਇਸ ਦਾ ਲਾਇਬ੍ਰੇਰੀ ਫੋਲਡਰ {library} ਇਸ ਸਰਵਰ 'ਤੇ ਨਹੀਂ ਹੈ, ਅਤੇ ਇਸ ਨੂੰ ਜੋੜਨ ਲਈ ਇੱਥੇ ਕੋਈ {folderkind} ਲਾਇਬ੍ਰੇਰੀ ਫੋਲਡਰ ਨਹੀਂ; ਇੱਕ ਜੋੜੋ ਅਤੇ ਦੁਬਾਰਾ ਇੰਪੋਰਟ ਕਰੋ",
 	"server.migrate.nothing-is-added-to-it-looks": "{folder} ਵਿੱਚ ਕੁਝ ਨਹੀਂ ਜੋੜਿਆ ਜਾਂਦਾ: ਲੱਗਦਾ ਹੈ ਕਿ ਇਸਦੀ ਡਰਾਈਵ ਜਾਂ ਸ਼ੇਅਰ ਮਾਊਂਟ ਨਹੀਂ ਹੈ। ਜੇ ਫੋਲਡਰ ਜਿਵੇਂ ਹੈ ਉਵੇਂ ਹੀ ਠੀਕ ਹੈ, ਤਾਂ ਇਸਨੂੰ ਜੋੜੋ ਜਾਂ ਸੈਟਿੰਗਾਂ › ਲਾਇਬ੍ਰੇਰੀਆਂ ਵਿੱਚ ਇਹ ਡਰਾਈਵ ਵਰਤੋ ਚੁਣੋ, ਫਿਰ ਦੁਬਾਰਾ ਇੰਪੋਰਟ ਕਰੋ",
-	"server.migrate.it-looks-like-the-drive-or": "ਲੱਗਦਾ ਹੈ ਕਿ {library} ਦੀ ਡਰਾਈਵ ਜਾਂ ਸ਼ੇਅਰ ਮਾਊਂਟ ਨਹੀਂ ਹੈ; ਮਾਊਂਟ ਹੋਣ 'ਤੇ ਟਾਈਟਲ ਸਫ਼ੇ 'ਤੇ 4K ਕਾਪੀ ਜੋੜੋ"
+	"server.migrate.it-looks-like-the-drive-or": "ਲੱਗਦਾ ਹੈ ਕਿ {library} ਦੀ ਡਰਾਈਵ ਜਾਂ ਸ਼ੇਅਰ ਮਾਊਂਟ ਨਹੀਂ ਹੈ; ਮਾਊਂਟ ਹੋਣ 'ਤੇ ਟਾਈਟਲ ਸਫ਼ੇ 'ਤੇ 4K ਕਾਪੀ ਜੋੜੋ",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "ਭੇਜਣਾ ਛੱਡ ਦਿੱਤਾ ਗਿਆ; ਕੋਈ ਹੋਰ ਰਿਲੀਜ਼ ਚੁਣਨ ਤੋਂ ਪਹਿਲਾਂ ਡਾਊਨਲੋਡਰ ਦੀ ਜਾਂਚ ਕਰੋ",
+	"server.sources.automatic-downloads-are-off": "ਆਪਣੇ-ਆਪ ਡਾਊਨਲੋਡ ਬੰਦ ਹਨ",
+	"server.sources.no-torrent-downloader-is-set-up": "ਕੋਈ ਟੋਰੈਂਟ ਡਾਊਨਲੋਡਰ ਸੈੱਟਅੱਪ ਨਹੀਂ ਹੈ",
+	"server.sources.no-usenet-downloader-is-set-up": "ਕੋਈ Usenet ਡਾਊਨਲੋਡਰ ਸੈੱਟਅੱਪ ਨਹੀਂ ਹੈ",
+	"server.sources.the-search-stopped-before-it-finished": "ਖੋਜ ਪੂਰੀ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਰੁਕ ਗਈ",
+	"server.importer.the-movie-is-in-files-and-2": "ਫ਼ਿਲਮ {n} ਫ਼ਾਈਲਾਂ ਵਿੱਚ ਹੈ, ਅਤੇ HolyArrs ਇੱਕ ਫ਼ਿਲਮ ਲਈ ਇੱਕ ਫ਼ਾਈਲ ਰੱਖਦਾ ਹੈ"
 }

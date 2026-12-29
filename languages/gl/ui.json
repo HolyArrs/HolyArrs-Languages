@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Descargas",
 	"ui.settingsGroups.naming": "Ficheiros e cartafoles",
 	"ui.settingsGroups.metadata": "Detalles",
-	"ui.settingsGroups.danger": "Perigo"
+	"ui.settingsGroups.danger": "Perigo",
+	"ui.form.saveFailed": "Non se puido gardar {name}",
+	"ui.form.removeFailed": "Non se puido quitar {name}"
 }

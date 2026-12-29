@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "Трейлердин файлы мурунтан эле бар",
 	"mediafiles.trailer.none": "Бул чыгармага трейлер табылган жок",
 	"mediafiles.trailer.failed": "Жүктөлүп алынбай калды. Кийинчерээк кайра аракет кылыңыз.",
-	"mediafiles.trailer.couldNot": "Жүктөп алуу башталбай калды"
+	"mediafiles.trailer.couldNot": "Жүктөп алуу башталбай калды",
+	"mediafiles.rename.soundMoves": "Үн файлы {from}: → {to}",
+	"mediafiles.rename.soundStays": "Үн файлы {from}: өз ордунда калат, {why}",
+	"mediafiles.rename.soundFollows": "Үн файлы {from}: {to} аты менен кошо жылат"
 }

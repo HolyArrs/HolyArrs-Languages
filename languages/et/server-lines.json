@@ -3185,5 +3185,11 @@
 	"server.migrate.no-file-is-moved-or-renamed": "{d}; ühtegi faili ei teisaldata ega nimetata ümber",
 	"server.migrate.its-library-folder-is-not-on-2": "teegikausta {library} selles serveris pole ja siin pole teegikausta tüübile {folderkind}, kuhu seda lisada; lisa üks ja impordi uuesti",
 	"server.migrate.nothing-is-added-to-it-looks": "kausta {folder} ei lisata midagi: tundub, et selle ketas või jagatud kaust on ühendamata. Kui kaust on sellisena õige, lisage see või valige Seaded › Meediakogud all Kasuta seda ketast ja importige seejärel uuesti",
-	"server.migrate.it-looks-like-the-drive-or": "tundub, et meediakogu {library} ketas või jagatud kaust on ühendamata; kui see on ühendatud, lisage 4K koopia pealkirja lehel"
+	"server.migrate.it-looks-like-the-drive-or": "tundub, et meediakogu {library} ketas või jagatud kaust on ühendamata; kui see on ühendatud, lisage 4K koopia pealkirja lehel",
+	"server.downloads.send-abandoned-inspect-the-downloader-before": "saatmine katkestati; enne teise väljalaske valimist kontrolli allalaadijat",
+	"server.sources.automatic-downloads-are-off": "automaatsed allalaadimised on välja lülitatud",
+	"server.sources.no-torrent-downloader-is-set-up": "ühtegi torrent-allalaadijat pole seadistatud",
+	"server.sources.no-usenet-downloader-is-set-up": "ühtegi Usenet-allalaadijat pole seadistatud",
+	"server.sources.the-search-stopped-before-it-finished": "otsing peatus enne lõpuni jõudmist",
+	"server.importer.the-movie-is-in-files-and-2": "film on {n} failis, aga HolyArrs hoiab filmi kohta ühte faili"
 }

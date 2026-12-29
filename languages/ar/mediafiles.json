@@ -882,5 +882,8 @@
 	"mediafiles.match.done": "صار مطابقًا لـ {name}",
 	"mediafiles.match.doneBody.movie": "إعادة تسمية الملفات تعطي ملفاته الاسم الجديد",
 	"mediafiles.match.doneBody.show": "الملفات التي لا حلقة مطابقة لها مذكورة في تبويب المكتبة",
-	"mediafiles.match.doneBody.artist": "يجري وضع ملفاته في الألبومات الجديدة"
+	"mediafiles.match.doneBody.artist": "يجري وضع ملفاته في الألبومات الجديدة",
+	"mediafiles.rename.soundMoves": "ملف الصوت {from}: ← {to}",
+	"mediafiles.rename.soundStays": "ملف الصوت {from}: يبقى كما هو، {why}",
+	"mediafiles.rename.soundFollows": "ملف الصوت {from}: يتبع باسم {to}"
 }

@@ -882,5 +882,8 @@
 	"mediafiles.trailer.present": "Файли трейлер аллакай он ҷо ҳаст",
 	"mediafiles.trailer.none": "Барои ин асар трейлер ёфт нашуд",
 	"mediafiles.trailer.failed": "Боргирӣ карда нашуд. Баъдтар аз нав кӯшиш кунед.",
-	"mediafiles.trailer.couldNot": "Боргирӣ оғоз нашуд"
+	"mediafiles.trailer.couldNot": "Боргирӣ оғоз нашуд",
+	"mediafiles.rename.soundMoves": "Файли садо {from}: → {to}",
+	"mediafiles.rename.soundStays": "Файли садо {from}: боқӣ мемонад, {why}",
+	"mediafiles.rename.soundFollows": "Файли садо {from}: бо номи {to} ҳамроҳ мегузарад"
 }

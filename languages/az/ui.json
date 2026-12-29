@@ -280,5 +280,7 @@
 	"ui.settingsGroups.downloads": "Endirmələr",
 	"ui.settingsGroups.naming": "Fayllar və qovluqlar",
 	"ui.settingsGroups.metadata": "Təfərrüatlar",
-	"ui.settingsGroups.danger": "Təhlükə"
+	"ui.settingsGroups.danger": "Təhlükə",
+	"ui.form.saveFailed": "{name} saxlanıla bilmədi",
+	"ui.form.removeFailed": "{name} silinə bilmədi"
 }
