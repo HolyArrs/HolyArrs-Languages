@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} ເປີດໃຊ້ຢູ່",
 	"settings.alerts.emailLead": "ເຊີບເວີອີເມລທີ່ HolyArrs ໃຊ້ສົ່ງການແຈ້ງເຕືອນທາງອີເມລ.",
 	"settings.alerts.everyPlace": "ສຳລັບທຸກບ່ອນ",
-	"settings.alerts.secPort": "{name} (ພອດ {port})"
+	"settings.alerts.secPort": "{name} (ພອດ {port})",
+	"settings.alerts.removed": "ລຶບ {name} ອອກແລ້ວ"
 }

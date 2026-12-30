@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "aynı",
 	"health.ip.differentWord": "farklı",
 	"health.ip.vpnOn": "İndirmeler HolyArrs'tan farklı bir adresten geçiyor. VPN'in açık görünüyor.",
-	"health.ip.showsOnce": "İndirici trackerlara veya eşlere ulaştığında görünür."
+	"health.ip.showsOnce": "İndirici trackerlara veya eşlere ulaştığında görünür.",
+	"health.sections.disksFailed": "Depolama yüklenemedi."
 }

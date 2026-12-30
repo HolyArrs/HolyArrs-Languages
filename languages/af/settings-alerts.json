@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} is aan",
 	"settings.alerts.emailLead": "Die e-posbedieners wat HolyArrs gebruik om Waarskuwings per e-pos te stuur.",
 	"settings.alerts.everyPlace": "Vir elke plek",
-	"settings.alerts.secPort": "{name} (poort {port})"
+	"settings.alerts.secPort": "{name} (poort {port})",
+	"settings.alerts.removed": "{name} verwyder"
 }

@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "ຍັງບໍ່ໄດ້ຕັ້ງຄ່າແອັບດາວໂຫຼດ torrent",
 	"server.sources.no-usenet-downloader-is-set-up": "ຍັງບໍ່ໄດ້ຕັ້ງຄ່າແອັບດາວໂຫຼດ Usenet",
 	"server.sources.the-search-stopped-before-it-finished": "ການຊອກຫາຢຸດກ່ອນຈະສຳເລັດ",
-	"server.importer.the-movie-is-in-files-and-2": "ຮູບເງົານີ້ແຍກເປັນ {n} ໄຟລ໌, ແຕ່ HolyArrs ເກັບໄຟລ໌ດຽວຕໍ່ຮູບເງົາ"
+	"server.importer.the-movie-is-in-files-and-2": "ຮູບເງົານີ້ແຍກເປັນ {n} ໄຟລ໌, ແຕ່ HolyArrs ເກັບໄຟລ໌ດຽວຕໍ່ຮູບເງົາ",
+	"server.health.library-folder-hardlinks-from-downloads-could": "ໂຟນເດີຄັງ {name}: ທົດສອບ hardlink ຈາກການດາວໂຫຼດບໍ່ໄດ້, ດັ່ງນັ້ນການນຳເຂົ້າອາດຖືກສຳເນົາ ({d})"
 }

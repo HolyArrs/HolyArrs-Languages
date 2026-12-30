@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "WeTrakr-Merkliste wird gelesen",
 	"accounts.sso.callbackHttp": "Die Anmeldung funktioniert nicht mit einer http://-Callback-Adresse. Öffne HolyArrs unter seiner https://-Adresse (zum Beispiel hinter einem Reverse-Proxy) und kopiere die Callback-Adresse dann noch einmal.",
 	"accounts.theme.hub.resetDone": "{name} ist wieder im Original",
-	"accounts.theme.hub.listFailed": "Die Themenliste konnte nicht gelesen werden"
+	"accounts.theme.hub.listFailed": "Die Themenliste konnte nicht gelesen werden",
+	"accounts.sso.askEmail": "Auch nach der E-Mail-Adresse fragen",
+	"accounts.sso.askEmailHint": "Trägt die E-Mail-Adresse in „Mein Konto“ bei Personen ein, die keine haben. Erlaube zuerst bei deinem Anbieter den E-Mail-Scope für HolyArrs. Ohne ihn lehnen manche Anbieter jede Anmeldung per Single Sign-on ab, und Personen ohne Passwort können sich erst wieder anmelden, wenn du dies ausschaltest.",
+	"accounts.account.searchFollows": "Gefolgte Titel filtern",
+	"accounts.account.noFollowMatch": "Nichts passt.",
+	"accounts.account.showAllFollows": "Alle zeigen ({count})",
+	"accounts.account.showFewerFollows": "Weniger anzeigen"
 }

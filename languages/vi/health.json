@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "giống nhau",
 	"health.ip.differentWord": "khác nhau",
 	"health.ip.vpnOn": "Lượt tải đi qua địa chỉ khác với HolyArrs. VPN của bạn có vẻ đang bật.",
-	"health.ip.showsOnce": "Sẽ hiện khi Trình tải kết nối được với tracker hoặc peer."
+	"health.ip.showsOnce": "Sẽ hiện khi Trình tải kết nối được với tracker hoặc peer.",
+	"health.sections.disksFailed": "Không thể tải bộ nhớ lưu trữ."
 }

@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} hurung",
 	"settings.alerts.emailLead": "Server email nu dipaké HolyArrs pikeun ngirim béwara ku email.",
 	"settings.alerts.everyPlace": "Pikeun unggal tujuan",
-	"settings.alerts.secPort": "{name} (port {port})"
+	"settings.alerts.secPort": "{name} (port {port})",
+	"settings.alerts.removed": "{name} geus dipiceun"
 }

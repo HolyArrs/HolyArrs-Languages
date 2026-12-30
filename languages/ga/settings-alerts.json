@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "Tá {name} ar siúl",
 	"settings.alerts.emailLead": "Na freastalaithe ríomhphoist a úsáideann HolyArrs chun foláirimh a sheoladh trí ríomhphost.",
 	"settings.alerts.everyPlace": "Do gach áit",
-	"settings.alerts.secPort": "{name} (port {port})"
+	"settings.alerts.secPort": "{name} (port {port})",
+	"settings.alerts.removed": "Baineadh {name}"
 }

@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "WeTrakr খোলক",
 	"accounts.wetrakr.reading": "WeTrakr চাবলগীয়াৰ তালিকা পঢ়ি থকা হৈছে",
 	"accounts.theme.hub.resetDone": "{name} মূল ৰূপলৈ উভতি গ’ল",
-	"accounts.theme.hub.listFailed": "থীমৰ তালিকাখন পঢ়িব পৰা নগ’ল"
+	"accounts.theme.hub.listFailed": "থীমৰ তালিকাখন পঢ়িব পৰা নগ’ল",
+	"accounts.sso.askEmail": "ইমেইলটোও বিচাৰক",
+	"accounts.sso.askEmailHint": "যিসকলৰ ইমেইল নাই তেওঁলোকৰ বাবে মোৰ একাউণ্টত ইমেইল ভৰাই দিয়ে। প্ৰথমে আপোনাৰ প্ৰদানকাৰীত HolyArrs ৰ বাবে ইমেইল scope অনুমতি দিয়ক। সেইটো নহ’লে কিছুমান প্ৰদানকাৰীয়ে প্ৰতিটো একক ছাইন ইন নাকচ কৰে, আৰু আপুনি এইটো বন্ধ নকৰালৈকে পাছৱৰ্ড নথকা লোকে ছাইন ইন কৰিব নোৱাৰে।",
+	"accounts.account.searchFollows": "অনুসৰণ কৰা শিৰোনামবোৰ ফিল্টাৰ কৰক",
+	"accounts.account.noFollowMatch": "একো মিলা নাই।",
+	"accounts.account.showAllFollows": "সকলো দেখুৱাওক ({count})",
+	"accounts.account.showFewerFollows": "কম দেখুৱাওক"
 }

@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} yoqildi",
 	"settings.alerts.emailLead": "HolyArrs xabarlarni elektron pochta orqali yuborish uchun ishlatadigan pochta serverlari.",
 	"settings.alerts.everyPlace": "Har bir joy uchun",
-	"settings.alerts.secPort": "{name} ({port}-port)"
+	"settings.alerts.secPort": "{name} ({port}-port)",
+	"settings.alerts.removed": "{name} olib tashlandi"
 }

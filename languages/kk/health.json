@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "бірдей",
 	"health.ip.differentWord": "басқа",
 	"health.ip.vpnOn": "Жүктеулер HolyArrs мекенжайынан бөлек мекенжай арқылы өтеді. VPN қосулы сияқты.",
-	"health.ip.showsOnce": "Жүктеуші трекерлерге не пирлерге жеткенде көрсетіледі."
+	"health.ip.showsOnce": "Жүктеуші трекерлерге не пирлерге жеткенде көрсетіледі.",
+	"health.sections.disksFailed": "Жадты жүктеу мүмкін болмады."
 }

@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "nije postavljen nijedan torrent preuzimatelj",
 	"server.sources.no-usenet-downloader-is-set-up": "nije postavljen nijedan Usenet preuzimatelj",
 	"server.sources.the-search-stopped-before-it-finished": "pretraga je stala prije nego što je dovršena",
-	"server.importer.the-movie-is-in-files-and-2": "film je u više datoteka ({n}), a HolyArrs za film čuva jednu datoteku"
+	"server.importer.the-movie-is-in-files-and-2": "film je u više datoteka ({n}), a HolyArrs za film čuva jednu datoteku",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Mapa biblioteke {name}: tvrde poveznice iz preuzimanja nisu se mogle ispitati, pa se uvozi možda kopiraju ({d})"
 }

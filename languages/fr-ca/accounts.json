@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Lecture de la liste de suivi WeTrakr",
 	"accounts.sso.callbackHttp": "La connexion ne fonctionnera pas avec un rappel en http://. Ouvrez HolyArrs à son adresse https:// (par exemple derrière un reverse proxy), puis copiez de nouveau le rappel.",
 	"accounts.theme.hub.resetDone": "{name} est revenu à l'original",
-	"accounts.theme.hub.listFailed": "Impossible de lire la liste des thèmes"
+	"accounts.theme.hub.listFailed": "Impossible de lire la liste des thèmes",
+	"accounts.sso.askEmail": "Demander aussi le courriel",
+	"accounts.sso.askEmailHint": "Remplit le courriel dans Mon compte pour les personnes qui n'en ont pas. Autorisez d'abord la portée email pour HolyArrs chez votre fournisseur. Sans elle, certains fournisseurs refusent toute authentification unique, et les personnes sans mot de passe ne pourront pas se connecter tant que vous n'aurez pas désactivé cette option.",
+	"accounts.account.searchFollows": "Filtrer les titres suivis",
+	"accounts.account.noFollowMatch": "Aucun résultat.",
+	"accounts.account.showAllFollows": "Tout afficher ({count})",
+	"accounts.account.showFewerFollows": "Afficher moins"
 }

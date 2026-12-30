@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} aktif",
 	"settings.alerts.emailLead": "Sèvè imèl HolyArrs itilize pou voye alèt pa imèl.",
 	"settings.alerts.everyPlace": "Pou tout kote",
-	"settings.alerts.secPort": "{name} (pò {port})"
+	"settings.alerts.secPort": "{name} (pò {port})",
+	"settings.alerts.removed": "{name} retire"
 }

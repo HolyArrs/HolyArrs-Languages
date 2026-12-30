@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Email",
 	"core.settings.email.about": "Serveri i postës për njoftime dhe ftesa",
 	"core.settings.homeExplore.label": "Kreu dhe Eksploro",
-	"core.settings.homeExplore.about": "Çfarë sheh së pari dhe cilat rreshta shfaqen"
+	"core.settings.homeExplore.about": "Çfarë sheh së pari dhe cilat rreshta shfaqen",
+	"core.format.hardlinksNotChecked": "Hardlink-et nuk u kontrolluan dot"
 }

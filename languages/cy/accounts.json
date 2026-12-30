@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Yn darllen rhestr wylio WeTrakr",
 	"accounts.sso.callbackHttp": "Fydd Mewngofnodi ddim yn gweithio gyda chyfeiriad galw'n ôl http://. Agorwch HolyArrs ar ei gyfeiriad https:// (er enghraifft y tu ôl i reverse proxy), yna copïwch y cyfeiriad galw'n ôl eto.",
 	"accounts.theme.hub.resetDone": "Mae {name} yn ôl i'r gwreiddiol",
-	"accounts.theme.hub.listFailed": "Methu darllen rhestr y themâu"
+	"accounts.theme.hub.listFailed": "Methu darllen rhestr y themâu",
+	"accounts.sso.askEmail": "Gofyn am yr e-bost hefyd",
+	"accounts.sso.askEmailHint": "Yn llenwi'r e-bost yn Fy nghyfrif i bobl sydd heb un. Yn gyntaf, caniatewch y sgôp email i HolyArrs yn eich darparwr. Hebddo, mae rhai darparwyr yn gwrthod pob mewngofnodi sengl, ac ni all pobl heb gyfrinair fewngofnodi nes i chi ddiffodd hwn.",
+	"accounts.account.searchFollows": "Hidlo teitlau rydych yn eu dilyn",
+	"accounts.account.noFollowMatch": "Does dim yn cyfateb.",
+	"accounts.account.showAllFollows": "Dangos y cyfan ({count})",
+	"accounts.account.showFewerFollows": "Dangos llai"
 }

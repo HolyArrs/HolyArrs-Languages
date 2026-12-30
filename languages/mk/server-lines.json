@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "не е поставен torrent Преземач",
 	"server.sources.no-usenet-downloader-is-set-up": "не е поставен Usenet Преземач",
 	"server.sources.the-search-stopped-before-it-finished": "пребарувањето запре пред да заврши",
-	"server.importer.the-movie-is-in-files-and-2": "филмот е поделен на {n} датотеки, а HolyArrs чува една датотека за филм"
+	"server.importer.the-movie-is-in-files-and-2": "филмот е поделен на {n} датотеки, а HolyArrs чува една датотека за филм",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Папка на Библиотеката {name}: hardlink врските од преземањата не можеа да се тестираат, па увозите можеби се копираат ({d})"
 }

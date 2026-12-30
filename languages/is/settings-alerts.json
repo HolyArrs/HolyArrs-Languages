@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "Kveikt er á {name}",
 	"settings.alerts.emailLead": "Póstþjónarnir sem HolyArrs notar til að senda tilkynningar með tölvupósti.",
 	"settings.alerts.everyPlace": "Fyrir hvern stað",
-	"settings.alerts.secPort": "{name} (gátt {port})"
+	"settings.alerts.secPort": "{name} (gátt {port})",
+	"settings.alerts.removed": "{name} fjarlægt"
 }

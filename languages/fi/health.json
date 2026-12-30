@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "sama",
 	"health.ip.differentWord": "eri",
 	"health.ip.vpnOn": "Lataukset kulkevat eri osoitteen kautta kuin HolyArrs. VPN näyttää olevan päällä.",
-	"health.ip.showsOnce": "Näkyy, kun lataaja tavoittaa seurantapalvelimet tai vertaiset."
+	"health.ip.showsOnce": "Näkyy, kun lataaja tavoittaa seurantapalvelimet tai vertaiset.",
+	"health.sections.disksFailed": "Tallennustilaa ei voitu ladata."
 }

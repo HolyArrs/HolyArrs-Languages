@@ -182,5 +182,6 @@
 	"core.settings.email.label": "I-imeyili",
 	"core.settings.email.about": "Iseva yeposi yezexwayiso nezimemo",
 	"core.settings.homeExplore.label": "Ikhaya nokuHlola",
-	"core.settings.homeExplore.about": "Okubona kuqala, nemigqa ekhonjiswayo"
+	"core.settings.homeExplore.about": "Okubona kuqala, nemigqa ekhonjiswayo",
+	"core.format.hardlinksNotChecked": "Akukwazanga ukuhlola ama-hardlink"
 }

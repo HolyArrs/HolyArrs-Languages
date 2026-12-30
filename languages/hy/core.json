@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Էլ. փոստ",
 	"core.settings.email.about": "Փոստի սերվեր ծանուցումների և հրավերների համար",
 	"core.settings.homeExplore.label": "Գլխավոր և Բացահայտել",
-	"core.settings.homeExplore.about": "Ինչ եք տեսնում առաջինը և որ տողերն են երևում"
+	"core.settings.homeExplore.about": "Ինչ եք տեսնում առաջինը և որ տողերն են երևում",
+	"core.format.hardlinksNotChecked": "Չհաջողվեց ստուգել hardlink-երը"
 }

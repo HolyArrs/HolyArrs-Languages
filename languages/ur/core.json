@@ -182,5 +182,6 @@
 	"core.settings.email.label": "ای میل",
 	"core.settings.email.about": "الرٹس اور دعوتوں کے لیے میل سرور",
 	"core.settings.homeExplore.label": "ہوم اور ایکسپلور",
-	"core.settings.homeExplore.about": "آپ پہلے کیا دیکھتے ہیں، اور کون سی قطاریں دکھتی ہیں"
+	"core.settings.homeExplore.about": "آپ پہلے کیا دیکھتے ہیں، اور کون سی قطاریں دکھتی ہیں",
+	"core.format.hardlinksNotChecked": "ہارڈ لنکس چیک نہیں ہو سکے"
 }

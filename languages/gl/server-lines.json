@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "non hai ningún Descargador torrent configurado",
 	"server.sources.no-usenet-downloader-is-set-up": "non hai ningún Descargador Usenet configurado",
 	"server.sources.the-search-stopped-before-it-finished": "a busca detívose antes de rematar",
-	"server.importer.the-movie-is-in-files-and-2": "a película está en {n} ficheiros, e HolyArrs conserva un só ficheiro por película"
+	"server.importer.the-movie-is-in-files-and-2": "a película está en {n} ficheiros, e HolyArrs conserva un só ficheiro por película",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Cartafol da biblioteca {name}: non se puideron probar as ligazóns duras desde as descargas, así que pode que as importacións se copien ({d})"
 }

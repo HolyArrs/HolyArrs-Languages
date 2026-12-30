@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "той самы",
 	"health.ip.differentWord": "іншы",
 	"health.ip.vpnOn": "Спампоўкі ідуць праз іншы адрас, чым HolyArrs. Падобна, ваш VPN уключаны.",
-	"health.ip.showsOnce": "З'явіцца, калі спампоўвальнік злучыцца з трэкерамі або пірамі."
+	"health.ip.showsOnce": "З'явіцца, калі спампоўвальнік злучыцца з трэкерамі або пірамі.",
+	"health.sections.disksFailed": "Не ўдалося загрузіць сховішча."
 }

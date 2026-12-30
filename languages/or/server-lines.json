@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "କୌଣସି ଟରେଣ୍ଟ ଡାଉନଲୋଡ ଆପ ସେଟ ଅପ ହୋଇନାହିଁ",
 	"server.sources.no-usenet-downloader-is-set-up": "କୌଣସି Usenet ଡାଉନଲୋଡ ଆପ ସେଟ ଅପ ହୋଇନାହିଁ",
 	"server.sources.the-search-stopped-before-it-finished": "ଖୋଜା ଶେଷ ହେବା ପୂର୍ବରୁ ବନ୍ଦ ହୋଇଗଲା",
-	"server.importer.the-movie-is-in-files-and-2": "ଫିଲ୍ମଟି {n}ଟି ଫାଇଲରେ ଅଛି, ଏବଂ HolyArrs ଗୋଟିଏ ଫିଲ୍ମ ପାଇଁ ଗୋଟିଏ ଫାଇଲ ରଖେ"
+	"server.importer.the-movie-is-in-files-and-2": "ଫିଲ୍ମଟି {n}ଟି ଫାଇଲରେ ଅଛି, ଏବଂ HolyArrs ଗୋଟିଏ ଫିଲ୍ମ ପାଇଁ ଗୋଟିଏ ଫାଇଲ ରଖେ",
+	"server.health.library-folder-hardlinks-from-downloads-could": "ଲାଇବ୍ରେରୀ ଫୋଲ୍ଡର {name}: ଡାଉନଲୋଡରୁ ହାର୍ଡଲିଙ୍କ ପରୀକ୍ଷା ହୋଇପାରିଲା ନାହିଁ, ତେଣୁ ଇମ୍ପୋର୍ଟ କପି ହୋଇପାରେ ({d})"
 }

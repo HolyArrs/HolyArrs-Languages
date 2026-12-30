@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "לא הוגדר מוריד טורנט",
 	"server.sources.no-usenet-downloader-is-set-up": "לא הוגדר מוריד Usenet",
 	"server.sources.the-search-stopped-before-it-finished": "החיפוש נעצר לפני שהסתיים",
-	"server.importer.the-movie-is-in-files-and-2": "הסרט נמצא ב-{n} קבצים, ו-HolyArrs שומר קובץ אחד לסרט"
+	"server.importer.the-movie-is-in-files-and-2": "הסרט נמצא ב-{n} קבצים, ו-HolyArrs שומר קובץ אחד לסרט",
+	"server.health.library-folder-hardlinks-from-downloads-could": "תיקיית הספרייה {name}: לא ניתן היה לבדוק קישורים קשיחים מההורדות, ולכן ייתכן שקבצים מיובאים יועתקו ({d})"
 }

@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "WeTrakr ikusteko zerrenda irakurtzen",
 	"accounts.sso.callbackHttp": "Saio-hasierak ez du funtzionatuko http:// itzulera-helbide batekin. Ireki HolyArrs bere https:// helbidean (adibidez, alderantzizko proxy baten atzean), eta kopiatu berriro itzulera-helbidea.",
 	"accounts.theme.hub.resetDone": "{name} jatorrizkora itzuli da",
-	"accounts.theme.hub.listFailed": "Ezin izan da gaien zerrenda irakurri"
+	"accounts.theme.hub.listFailed": "Ezin izan da gaien zerrenda irakurri",
+	"accounts.sso.askEmail": "Eskatu e-posta ere",
+	"accounts.sso.askEmailHint": "E-postarik ez dutenei e-posta betetzen die Nire kontua atalean. Lehenik, baimendu email scope-a HolyArrs-entzat zure hornitzailean. Hori gabe, hornitzaile batzuek saio-hasiera bakar guztiak ukatzen dituzte, eta pasahitzik ez dutenek ezin dute saioa hasi hau desaktibatu arte.",
+	"accounts.account.searchFollows": "Iragazi jarraitutako izenburuak",
+	"accounts.account.noFollowMatch": "Ez dago bat datorrenik.",
+	"accounts.account.showAllFollows": "Erakutsi denak ({count})",
+	"accounts.account.showFewerFollows": "Erakutsi gutxiago"
 }

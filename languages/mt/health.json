@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "l-istess",
 	"health.ip.differentWord": "differenti",
 	"health.ip.vpnOn": "Id-downloads jgħaddu minn indirizz differenti minn dak ta' HolyArrs. Il-VPN tiegħek tidher mixgħula.",
-	"health.ip.showsOnce": "Jidher meta d-downloader jilħaq trackers jew peers."
+	"health.ip.showsOnce": "Jidher meta d-downloader jilħaq trackers jew peers.",
+	"health.sections.disksFailed": "Il-ħażna ma setgħetx titgħabba."
 }

@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "正在读取 WeTrakr 观看清单",
 	"accounts.sso.callbackHttp": "使用 http:// 回调地址无法登录。请通过 https:// 地址打开 HolyArrs（例如放在反向代理后面），然后重新复制回调地址。",
 	"accounts.theme.hub.resetDone": "{name} 已恢复原样",
-	"accounts.theme.hub.listFailed": "无法读取主题列表"
+	"accounts.theme.hub.listFailed": "无法读取主题列表",
+	"accounts.sso.askEmail": "同时获取邮箱",
+	"accounts.sso.askEmailHint": "为没有邮箱的人填写“我的账户”中的邮箱。请先在提供方为 HolyArrs 允许 email 范围。否则，有些提供方会拒绝所有单点登录，没有密码的人在你关闭此项之前将无法登录。",
+	"accounts.account.searchFollows": "筛选关注的影视",
+	"accounts.account.noFollowMatch": "没有匹配项。",
+	"accounts.account.showAllFollows": "显示全部（{count}）",
+	"accounts.account.showFewerFollows": "收起"
 }

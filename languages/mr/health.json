@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "तोच",
 	"health.ip.differentWord": "वेगळा",
 	"health.ip.vpnOn": "डाउनलोड HolyArrs पेक्षा वेगळ्या पत्त्यावरून होतात. तुमचा VPN चालू दिसतो.",
-	"health.ip.showsOnce": "डाउनलोडर ट्रॅकर किंवा पीअरपर्यंत पोहोचला की दिसते."
+	"health.ip.showsOnce": "डाउनलोडर ट्रॅकर किंवा पीअरपर्यंत पोहोचला की दिसते.",
+	"health.sections.disksFailed": "स्टोरेज लोड करता आले नाही."
 }

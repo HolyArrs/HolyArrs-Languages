@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "nav iestatīts neviens torrent Lejupielādētājs",
 	"server.sources.no-usenet-downloader-is-set-up": "nav iestatīts neviens Usenet Lejupielādētājs",
 	"server.sources.the-search-stopped-before-it-finished": "meklēšana apstājās, pirms tā bija pabeigta",
-	"server.importer.the-movie-is-in-files-and-2": "filma ir sadalīta vairākos failos ({n}), bet HolyArrs vienai filmai glabā vienu failu"
+	"server.importer.the-movie-is-in-files-and-2": "filma ir sadalīta vairākos failos ({n}), bet HolyArrs vienai filmai glabā vienu failu",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Bibliotēkas mape {name}: neizdevās pārbaudīt cietās saites no lejupielādēm, tāpēc importējot faili var tikt kopēti ({d})"
 }

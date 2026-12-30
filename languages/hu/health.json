@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "azonos",
 	"health.ip.differentWord": "eltérő",
 	"health.ip.vpnOn": "A letöltések más címen mennek, mint a HolyArrs. A VPN bekapcsoltnak tűnik.",
-	"health.ip.showsOnce": "Akkor jelenik meg, amikor a Letöltő eléri a trackereket vagy a peereket."
+	"health.ip.showsOnce": "Akkor jelenik meg, amikor a Letöltő eléri a trackereket vagy a peereket.",
+	"health.sections.disksFailed": "A tárhelyet nem sikerült betölteni."
 }

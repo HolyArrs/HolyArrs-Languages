@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Imel",
 	"core.settings.email.about": "Sabar imel don faɗakarwa da gayyata",
 	"core.settings.homeExplore.label": "Shafin farko da Gano",
-	"core.settings.homeExplore.about": "Abin da kuke fara gani, da layukan da ake nunawa"
+	"core.settings.homeExplore.about": "Abin da kuke fara gani, da layukan da ake nunawa",
+	"core.format.hardlinksNotChecked": "An kasa duba hardlink"
 }

@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "padha",
 	"health.ip.differentWord": "béda",
 	"health.ip.vpnOn": "Undhuhan liwat alamat sing béda karo HolyArrs. VPN sampéyan katoné aktif.",
-	"health.ip.showsOnce": "Bakal katon yèn pangundhuh wis nyambung menyang tracker utawa peer."
+	"health.ip.showsOnce": "Bakal katon yèn pangundhuh wis nyambung menyang tracker utawa peer.",
+	"health.sections.disksFailed": "Ora bisa ngemot panyimpenan."
 }

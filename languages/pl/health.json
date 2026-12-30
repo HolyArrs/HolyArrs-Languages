@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "taki sam",
 	"health.ip.differentWord": "inny",
 	"health.ip.vpnOn": "Pobieranie idzie przez inny adres niż HolyArrs. Wygląda na to, że VPN działa.",
-	"health.ip.showsOnce": "Pojawi się, gdy Downloader połączy się z trackerami lub peerami."
+	"health.ip.showsOnce": "Pojawi się, gdy Downloader połączy się z trackerami lub peerami.",
+	"health.sections.disksFailed": "Nie udało się wczytać pamięci."
 }

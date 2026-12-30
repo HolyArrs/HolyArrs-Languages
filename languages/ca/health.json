@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "la mateixa",
 	"health.ip.differentWord": "diferent",
 	"health.ip.vpnOn": "Les baixades surten per una adreça diferent de la d'HolyArrs. La teva VPN sembla activa.",
-	"health.ip.showsOnce": "Es mostra quan el gestor de baixades arriba a trackers o peers."
+	"health.ip.showsOnce": "Es mostra quan el gestor de baixades arriba a trackers o peers.",
+	"health.sections.disksFailed": "No s'ha pogut carregar l'emmagatzematge."
 }

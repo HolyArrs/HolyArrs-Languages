@@ -182,5 +182,6 @@
 	"core.settings.email.label": "邮件",
 	"core.settings.email.about": "用于提醒和邀请的邮件服务器",
 	"core.settings.homeExplore.label": "首页与探索",
-	"core.settings.homeExplore.about": "你首先看到的内容，以及显示哪些行"
+	"core.settings.homeExplore.about": "你首先看到的内容，以及显示哪些行",
+	"core.format.hardlinksNotChecked": "无法检查硬链接"
 }

@@ -182,5 +182,6 @@
 	"core.settings.email.label": "ಇಮೇಲ್",
 	"core.settings.email.about": "ಎಚ್ಚರಿಕೆಗಳು ಮತ್ತು ಆಹ್ವಾನಗಳಿಗಾಗಿ ಮೇಲ್ ಸರ್ವರ್",
 	"core.settings.homeExplore.label": "ಮುಖಪುಟ ಮತ್ತು ಅನ್ವೇಷಣೆ",
-	"core.settings.homeExplore.about": "ನೀವು ಮೊದಲು ಏನು ನೋಡುತ್ತೀರಿ ಮತ್ತು ಯಾವ ಸಾಲುಗಳು ತೋರುತ್ತವೆ"
+	"core.settings.homeExplore.about": "ನೀವು ಮೊದಲು ಏನು ನೋಡುತ್ತೀರಿ ಮತ್ತು ಯಾವ ಸಾಲುಗಳು ತೋರುತ್ತವೆ",
+	"core.format.hardlinksNotChecked": "ಹಾರ್ಡ್‌ಲಿಂಕ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಲು ಆಗಲಿಲ್ಲ"
 }

@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-mail",
 	"core.settings.email.about": "Mailserver til underretninger og invitationer",
 	"core.settings.homeExplore.label": "Hjem og Udforsk",
-	"core.settings.homeExplore.about": "Hvad du ser først, og hvilke rækker der vises"
+	"core.settings.homeExplore.about": "Hvad du ser først, og hvilke rækker der vises",
+	"core.format.hardlinksNotChecked": "Kunne ikke tjekke hardlinks"
 }

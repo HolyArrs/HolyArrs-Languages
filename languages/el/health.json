@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "ίδια",
 	"health.ip.differentWord": "διαφορετική",
 	"health.ip.vpnOn": "Οι λήψεις περνούν από διαφορετική διεύθυνση από το HolyArrs. Το VPN σας φαίνεται ενεργό.",
-	"health.ip.showsOnce": "Εμφανίζεται όταν το Πρόγραμμα λήψης φτάσει σε trackers ή peers."
+	"health.ip.showsOnce": "Εμφανίζεται όταν το Πρόγραμμα λήψης φτάσει σε trackers ή peers.",
+	"health.sections.disksFailed": "Δεν ήταν δυνατή η φόρτωση του αποθηκευτικού χώρου."
 }

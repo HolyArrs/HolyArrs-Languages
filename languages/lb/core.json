@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-Mail",
 	"core.settings.email.about": "Mailserver fir Meldungen an Invitatiounen",
 	"core.settings.homeExplore.label": "Startsäit & Entdecken",
-	"core.settings.homeExplore.about": "Wat s de fir d'éischt gesäis a wéi eng Reie gewise ginn"
+	"core.settings.homeExplore.about": "Wat s de fir d'éischt gesäis a wéi eng Reie gewise ginn",
+	"core.format.hardlinksNotChecked": "Hardlinks konnten net gepréift ginn"
 }

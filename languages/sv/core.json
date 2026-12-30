@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-post",
 	"core.settings.email.about": "E-postserver för aviseringar och inbjudningar",
 	"core.settings.homeExplore.label": "Hem och Utforska",
-	"core.settings.homeExplore.about": "Vad du ser först och vilka rader som visas"
+	"core.settings.homeExplore.about": "Vad du ser först och vilka rader som visas",
+	"core.format.hardlinksNotChecked": "Kunde inte kontrollera hårda länkar"
 }

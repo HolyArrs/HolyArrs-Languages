@@ -182,5 +182,6 @@
 	"core.settings.email.label": "ఈమెయిల్",
 	"core.settings.email.about": "హెచ్చరికలు, ఆహ్వానాల కోసం మెయిల్ సర్వర్",
 	"core.settings.homeExplore.label": "హోమ్ & అన్వేషణ",
-	"core.settings.homeExplore.about": "మీరు మొదట చూసేది, ఏ వరుసలు కనిపిస్తాయి"
+	"core.settings.homeExplore.about": "మీరు మొదట చూసేది, ఏ వరుసలు కనిపిస్తాయి",
+	"core.format.hardlinksNotChecked": "హార్డ్‌లింక్‌లను తనిఖీ చేయలేకపోయాం"
 }

@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "Oscail WeTrakr",
 	"accounts.wetrakr.reading": "Liosta féachana WeTrakr á léamh",
 	"accounts.theme.hub.resetDone": "Tá {name} ar ais mar a bhí ar dtús",
-	"accounts.theme.hub.listFailed": "Níorbh fhéidir liosta na dtéamaí a léamh"
+	"accounts.theme.hub.listFailed": "Níorbh fhéidir liosta na dtéamaí a léamh",
+	"accounts.sso.askEmail": "Iarr an ríomhphost freisin",
+	"accounts.sso.askEmailHint": "Líonann sé an ríomhphost i Mo chuntas do dhaoine nach bhfuil ceann acu. Ceadaigh an scóip email do HolyArrs ag do sholáthraí ar dtús. Gan í, diúltaíonn soláthraithe áirithe do gach logáil isteach aonair, agus ní féidir le daoine gan phasfhocal logáil isteach go dtí go múchfaidh tú é seo.",
+	"accounts.account.searchFollows": "Scag na teidil a leanann tú",
+	"accounts.account.noFollowMatch": "Níl aon rud ag teacht leis.",
+	"accounts.account.showAllFollows": "Taispeáin gach ceann ({count})",
+	"accounts.account.showFewerFollows": "Taispeáin níos lú"
 }

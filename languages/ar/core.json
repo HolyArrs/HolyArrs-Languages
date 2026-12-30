@@ -182,5 +182,6 @@
 	"core.settings.email.label": "البريد الإلكتروني",
 	"core.settings.email.about": "خادم البريد للتنبيهات والدعوات",
 	"core.settings.homeExplore.label": "الرئيسية والاستكشاف",
-	"core.settings.homeExplore.about": "ما تراه أولًا وأي الصفوف تظهر"
+	"core.settings.homeExplore.about": "ما تراه أولًا وأي الصفوف تظهر",
+	"core.format.hardlinksNotChecked": "تعذّر التحقق من الروابط الثابتة"
 }

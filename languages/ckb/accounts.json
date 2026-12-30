@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "کردنەوەی WeTrakr",
 	"accounts.wetrakr.reading": "لیستی بینینی WeTrakr دەخوێنرێتەوە",
 	"accounts.theme.hub.resetDone": "{name} گەڕێنرایەوە بۆ شێوە ڕەسەنەکەی",
-	"accounts.theme.hub.listFailed": "لیستی ڕووکارەکان نەخوێنرایەوە"
+	"accounts.theme.hub.listFailed": "لیستی ڕووکارەکان نەخوێنرایەوە",
+	"accounts.sso.askEmail": "داوای ئیمەیڵیش بکە",
+	"accounts.sso.askEmailHint": "ئیمەیڵەکە لە «هەژمارەکەم» پڕ دەکاتەوە بۆ ئەو کەسانەی ئیمەیڵیان نییە. سەرەتا لای دابینکەرەکەت ڕێگە بە scopeی email بۆ HolyArrs بدە. بەبێ ئەوە هەندێک دابینکەر هەموو چوونەژوورەوەیەکی یەکگرتوو ڕەت دەکەنەوە، و ئەو کەسانەی وشەی تێپەڕیان نییە ناتوانن بچنە ژوورەوە تا ئەمە نەکوژێنیتەوە.",
+	"accounts.account.searchFollows": "ناونیشانە فۆڵۆکراوەکان پاڵێوە",
+	"accounts.account.noFollowMatch": "هیچ شتێک ناگونجێت.",
+	"accounts.account.showAllFollows": "هەمووی پیشان بدە ({count})",
+	"accounts.account.showFewerFollows": "کەمتر پیشان بدە"
 }

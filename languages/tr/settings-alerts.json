@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} açık",
 	"settings.alerts.emailLead": "HolyArrs'ın uyarıları e-postayla göndermek için kullandığı posta sunucuları.",
 	"settings.alerts.everyPlace": "Her yer için",
-	"settings.alerts.secPort": "{name} (port {port})"
+	"settings.alerts.secPort": "{name} (port {port})",
+	"settings.alerts.removed": "{name} kaldırıldı"
 }

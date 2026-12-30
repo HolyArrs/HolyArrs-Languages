@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-post",
 	"core.settings.email.about": "E-posti server teavituste ja kutsete jaoks",
 	"core.settings.homeExplore.label": "Avaleht ja Avasta",
-	"core.settings.homeExplore.about": "Mida näed esimesena ja millised read on nähtaval"
+	"core.settings.homeExplore.about": "Mida näed esimesena ja millised read on nähtaval",
+	"core.format.hardlinksNotChecked": "Püsilinke ei õnnestunud kontrollida"
 }

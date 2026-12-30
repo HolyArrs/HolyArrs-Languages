@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "ยังไม่ได้ตั้งค่าตัวดาวน์โหลด torrent",
 	"server.sources.no-usenet-downloader-is-set-up": "ยังไม่ได้ตั้งค่าตัวดาวน์โหลด Usenet",
 	"server.sources.the-search-stopped-before-it-finished": "การค้นหาหยุดก่อนจะเสร็จ",
-	"server.importer.the-movie-is-in-files-and-2": "ภาพยนตร์นี้แบ่งเป็น {n} ไฟล์ แต่ HolyArrs เก็บภาพยนตร์ละหนึ่งไฟล์"
+	"server.importer.the-movie-is-in-files-and-2": "ภาพยนตร์นี้แบ่งเป็น {n} ไฟล์ แต่ HolyArrs เก็บภาพยนตร์ละหนึ่งไฟล์",
+	"server.health.library-folder-hardlinks-from-downloads-could": "โฟลเดอร์คลัง {name}: ทดสอบฮาร์ดลิงก์จากดาวน์โหลดไม่ได้ การนำเข้าจึงอาจเป็นการคัดลอก ({d})"
 }

@@ -182,5 +182,6 @@
 	"core.settings.email.label": "ইমেইল",
 	"core.settings.email.about": "এলাৰ্ট আৰু আমন্ত্ৰণৰ বাবে মেইল ছাৰ্ভাৰ",
 	"core.settings.homeExplore.label": "হ’ম আৰু অন্বেষণ",
-	"core.settings.homeExplore.about": "প্ৰথমে কি দেখিব, আৰু কোনবোৰ শাৰী থাকিব"
+	"core.settings.homeExplore.about": "প্ৰথমে কি দেখিব, আৰু কোনবোৰ শাৰী থাকিব",
+	"core.format.hardlinksNotChecked": "হাৰ্ডলিংক পৰীক্ষা কৰিব পৰা নগ’ল"
 }

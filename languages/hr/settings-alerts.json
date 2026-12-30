@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} je uključena",
 	"settings.alerts.emailLead": "Poslužitelji e-pošte kojima HolyArrs šalje obavijesti e-poštom.",
 	"settings.alerts.everyPlace": "Za svako mjesto",
-	"settings.alerts.secPort": "{name} (port {port})"
+	"settings.alerts.secPort": "{name} (port {port})",
+	"settings.alerts.removed": "Uklonjeno: {name}"
 }

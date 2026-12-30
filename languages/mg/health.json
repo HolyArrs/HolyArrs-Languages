@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "mitovy",
 	"health.ip.differentWord": "tsy mitovy",
 	"health.ip.vpnOn": "Mandalo adiresy hafa noho ny an'ny HolyArrs ny fisintonana. Toa mandeha ny VPN anao.",
-	"health.ip.showsOnce": "Hiseho izy rehefa mifandray amin'ny tracker na mpiara-mizara ny mpisintona."
+	"health.ip.showsOnce": "Hiseho izy rehefa mifandray amin'ny tracker na mpiara-mizara ny mpisintona.",
+	"health.sections.disksFailed": "Tsy azo nampidirina ny toeram-pitehirizana."
 }

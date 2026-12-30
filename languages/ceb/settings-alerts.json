@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "Naka-on na ang {name}",
 	"settings.alerts.emailLead": "Ang mga mail server nga gigamit sa HolyArrs sa pagpadala ug mga alert pinaagi sa email.",
 	"settings.alerts.everyPlace": "Para sa tanang padad-an",
-	"settings.alerts.secPort": "{name} (port {port})"
+	"settings.alerts.secPort": "{name} (port {port})",
+	"settings.alerts.removed": "Gitangtang ang {name}"
 }

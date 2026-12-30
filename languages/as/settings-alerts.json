@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} অন কৰা হ’ল",
 	"settings.alerts.emailLead": "HolyArrs এপে ইমেইলত এলাৰ্ট পঠিয়াবলৈ ব্যৱহাৰ কৰা মেইল ছাৰ্ভাৰ।",
 	"settings.alerts.everyPlace": "প্ৰতিটো ঠাইৰ বাবে",
-	"settings.alerts.secPort": "{name} (প’ৰ্ট {port})"
+	"settings.alerts.secPort": "{name} (প’ৰ্ট {port})",
+	"settings.alerts.removed": "{name} আঁতৰোৱা হ’ল"
 }

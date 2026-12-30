@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "Кушодани WeTrakr",
 	"accounts.wetrakr.reading": "Рӯйхати тамошои WeTrakr хонда мешавад",
 	"accounts.theme.hub.resetDone": "{name} ба ҳолати аслӣ баргашт",
-	"accounts.theme.hub.listFailed": "Рӯйхати мавзуъҳо хонда нашуд"
+	"accounts.theme.hub.listFailed": "Рӯйхати мавзуъҳо хонда нашуд",
+	"accounts.sso.askEmail": "Почтаи электрониро низ пурсед",
+	"accounts.sso.askEmailHint": "Барои одамоне, ки почтаи электронӣ надоранд, онро дар Ҳисоби ман пур мекунад. Аввал дар провайдери худ доираи email-ро барои HolyArrs иҷозат диҳед. Бе он баъзе провайдерҳо ҳар як вуруди ягонаро рад мекунанд ва одамони бе ниҳонвожа то вақте ки инро хомӯш накунед, ворид шуда наметавонанд.",
+	"accounts.account.searchFollows": "Филтри унвонҳои пайгиришаванда",
+	"accounts.account.noFollowMatch": "Ҳеҷ чиз мувофиқ нест.",
+	"accounts.account.showAllFollows": "Ҳамаро нишон диҳед ({count})",
+	"accounts.account.showFewerFollows": "Камтар нишон диҳед"
 }

@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "hech qanday torrent Yuklovchi sozlanmagan",
 	"server.sources.no-usenet-downloader-is-set-up": "hech qanday Usenet Yuklovchi sozlanmagan",
 	"server.sources.the-search-stopped-before-it-finished": "qidiruv tugamasdan to‘xtab qoldi",
-	"server.importer.the-movie-is-in-files-and-2": "film {n} ta faylda, HolyArrs esa bitta film uchun bitta fayl saqlaydi"
+	"server.importer.the-movie-is-in-files-and-2": "film {n} ta faylda, HolyArrs esa bitta film uchun bitta fayl saqlaydi",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Kutubxona jildi {name}: yuklab olinganlardan qattiq havolalarni sinab bo‘lmadi, shuning uchun importda fayllar nusxalanishi mumkin ({d})"
 }

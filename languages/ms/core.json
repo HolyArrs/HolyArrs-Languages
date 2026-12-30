@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-mel",
 	"core.settings.email.about": "Pelayan mel untuk makluman dan jemputan",
 	"core.settings.homeExplore.label": "Utama & Teroka",
-	"core.settings.homeExplore.about": "Apa yang anda lihat dahulu, dan baris mana yang dipaparkan"
+	"core.settings.homeExplore.about": "Apa yang anda lihat dahulu, dan baris mana yang dipaparkan",
+	"core.format.hardlinksNotChecked": "Tidak dapat menyemak hardlink"
 }

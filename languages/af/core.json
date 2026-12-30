@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-pos",
 	"core.settings.email.about": "E-posbediener vir waarskuwings en uitnodigings",
 	"core.settings.homeExplore.label": "Tuis en Verken",
-	"core.settings.homeExplore.about": "Wat jy eerste sien, en watter rye wys"
+	"core.settings.homeExplore.about": "Wat jy eerste sien, en watter rye wys",
+	"core.format.hardlinksNotChecked": "Kon nie hardlinks nagaan nie"
 }

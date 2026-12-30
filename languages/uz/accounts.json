@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "WeTrakr ko‘rish ro‘yxati o‘qilmoqda",
 	"accounts.sso.callbackHttp": "http:// callback bilan kirish ishlamaydi. HolyArrs'ni https:// manzilida oching (masalan, reverse proxy orqasida), so‘ng callback'ni qayta nusxalang.",
 	"accounts.theme.hub.resetDone": "{name} asl holiga qaytdi",
-	"accounts.theme.hub.listFailed": "Mavzular ro‘yxatini o‘qib bo‘lmadi"
+	"accounts.theme.hub.listFailed": "Mavzular ro‘yxatini o‘qib bo‘lmadi",
+	"accounts.sso.askEmail": "Email ham so‘ralsin",
+	"accounts.sso.askEmailHint": "Emaili yo‘q odamlar uchun Mening hisobim bo‘limidagi emailni to‘ldiradi. Avval provayderingizda HolyArrs uchun email doirasiga ruxsat bering. Busiz ba’zi provayderlar har qanday yagona kirishni rad etadi va paroli yo‘q odamlar buni o‘chirmaguningizcha kira olmaydi.",
+	"accounts.account.searchFollows": "Kuzatilayotgan nomlarni saralash",
+	"accounts.account.noFollowMatch": "Hech narsa mos kelmadi.",
+	"accounts.account.showAllFollows": "Hammasini ko‘rsatish ({count})",
+	"accounts.account.showFewerFollows": "Kamroq ko‘rsatish"
 }

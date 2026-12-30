@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "nessun downloader torrent è configurato",
 	"server.sources.no-usenet-downloader-is-set-up": "nessun downloader Usenet è configurato",
 	"server.sources.the-search-stopped-before-it-finished": "la ricerca si è fermata prima di finire",
-	"server.importer.the-movie-is-in-files-and-2": "il film è diviso in {n} file, e HolyArrs tiene un solo file per film"
+	"server.importer.the-movie-is-in-files-and-2": "il film è diviso in {n} file, e HolyArrs tiene un solo file per film",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Cartella della Libreria {name}: non è stato possibile provare gli hardlink dai download, quindi le importazioni potrebbero essere copiate ({d})"
 }

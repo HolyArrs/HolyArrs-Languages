@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} įjungtas",
 	"settings.alerts.emailLead": "Pašto serveriai, per kuriuos HolyArrs siunčia Pranešimus el. paštu.",
 	"settings.alerts.everyPlace": "Kiekvienai vietai",
-	"settings.alerts.secPort": "{name} (prievadas {port})"
+	"settings.alerts.secPort": "{name} (prievadas {port})",
+	"settings.alerts.removed": "Pašalinta: {name}"
 }

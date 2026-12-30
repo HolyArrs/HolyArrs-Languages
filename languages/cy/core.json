@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-bost",
 	"core.settings.email.about": "Gweinydd e-bost ar gyfer rhybuddion a gwahoddiadau",
 	"core.settings.homeExplore.label": "Cartref ac Archwilio",
-	"core.settings.homeExplore.about": "Beth welwch chi gyntaf, a pha resi sy'n dangos"
+	"core.settings.homeExplore.about": "Beth welwch chi gyntaf, a pha resi sy'n dangos",
+	"core.format.hardlinksNotChecked": "Methu gwirio hardlinks"
 }

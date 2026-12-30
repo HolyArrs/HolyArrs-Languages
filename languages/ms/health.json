@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "sama",
 	"health.ip.differentWord": "berbeza",
 	"health.ip.vpnOn": "Muat turun melalui alamat yang berbeza daripada HolyArrs. VPN anda nampaknya hidup.",
-	"health.ip.showsOnce": "Muncul setelah Pemuat turun mencapai penjejak atau rakan."
+	"health.ip.showsOnce": "Muncul setelah Pemuat turun mencapai penjejak atau rakan.",
+	"health.sections.disksFailed": "Tidak dapat memuatkan storan."
 }

@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-pošta",
 	"core.settings.email.about": "Poslužitelj e-pošte za obavijesti i pozivnice",
 	"core.settings.homeExplore.label": "Početna i Istraži",
-	"core.settings.homeExplore.about": "Što vidiš prvo i koji se redovi prikazuju"
+	"core.settings.homeExplore.about": "Što vidiš prvo i koji se redovi prikazuju",
+	"core.format.hardlinksNotChecked": "Nije bilo moguće provjeriti tvrde poveznice"
 }

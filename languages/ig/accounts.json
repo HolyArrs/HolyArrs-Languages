@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "Mepee WeTrakr",
 	"accounts.wetrakr.reading": "Na-agụ ndepụta nlele WeTrakr",
 	"accounts.theme.hub.resetDone": "{name} alaghachila n'otu ọ dị na mbụ",
-	"accounts.theme.hub.listFailed": "E nweghị ike ịgụ ndepụta ejiji"
+	"accounts.theme.hub.listFailed": "E nweghị ike ịgụ ndepụta ejiji",
+	"accounts.sso.askEmail": "Rịọkwa email",
+	"accounts.sso.askEmailHint": "Ọ na-ejupụta email na Akaụntụ m maka ndị na-enweghị nke ọ bụla. Buru ụzọ kwe ka HolyArrs nweta scope email ahụ n'ebe onye na-enye mbanye gị. Na-enweghị ya, ụfọdụ ndị na-enye mbanye na-ajụ otu mbanye maka ngwa niile ọ bụla, ndị na-enweghị paswọọdụ agaghịkwa abanye ruo mgbe ị gbanyụrụ nke a.",
+	"accounts.account.searchFollows": "Nyochaa aha ndị ị na-eso",
+	"accounts.account.noFollowMatch": "Ọ dịghị ihe dabara.",
+	"accounts.account.showAllFollows": "Gosi ha niile ({count})",
+	"accounts.account.showFewerFollows": "Gosi ole na ole"
 }

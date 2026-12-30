@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "正在讀取 WeTrakr 待看清單",
 	"accounts.sso.callbackHttp": "使用 http:// 回呼位址無法登入。請透過 https:// 位址開啟 HolyArrs（例如放在反向代理後面），然後重新複製回呼位址。",
 	"accounts.theme.hub.resetDone": "{name} 已恢復原樣",
-	"accounts.theme.hub.listFailed": "無法讀取主題清單"
+	"accounts.theme.hub.listFailed": "無法讀取主題清單",
+	"accounts.sso.askEmail": "同時取得電子郵件信箱",
+	"accounts.sso.askEmailHint": "為沒有電子郵件信箱的人填入「我的帳號」中的信箱。請先在提供方為 HolyArrs 允許 email 範圍。否則，有些提供方會拒絕所有單一登入，沒有密碼的人在你關閉此項之前將無法登入。",
+	"accounts.account.searchFollows": "篩選追蹤的影視",
+	"accounts.account.noFollowMatch": "沒有符合的項目。",
+	"accounts.account.showAllFollows": "顯示全部（{count}）",
+	"accounts.account.showFewerFollows": "顯示較少"
 }

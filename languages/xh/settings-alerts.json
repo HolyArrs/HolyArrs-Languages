@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} ivuliwe",
 	"settings.alerts.emailLead": "Iiseva ze-imeyile i-HolyArrs ezisebenzisayo ukuthumela izaziso nge-imeyile.",
 	"settings.alerts.everyPlace": "Zazo zonke iindawo",
-	"settings.alerts.secPort": "{name} (iphothi {port})"
+	"settings.alerts.secPort": "{name} (iphothi {port})",
+	"settings.alerts.removed": "{name} isusiwe"
 }

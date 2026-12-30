@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "Buka WeTrakr",
 	"accounts.wetrakr.reading": "Keur maca daptar lalajo WeTrakr",
 	"accounts.theme.hub.resetDone": "{name} geus balik ka asalna",
-	"accounts.theme.hub.listFailed": "Gagal maca daptar téma"
+	"accounts.theme.hub.listFailed": "Gagal maca daptar téma",
+	"accounts.sso.askEmail": "Ménta surélék ogé",
+	"accounts.sso.askEmailHint": "Ngeusian surélék di Akun kuring pikeun jalma nu teu boga. Pék idinan heula scope email pikeun HolyArrs di panyadia anjeun. Tanpa éta, sababaraha panyadia nolak unggal SSO, sarta jalma nu teu boga kecap sandi moal bisa asup nepi ka anjeun mareuman ieu.",
+	"accounts.account.searchFollows": "Saring judul nu dituturkeun",
+	"accounts.account.noFollowMatch": "Euweuh nu cocog.",
+	"accounts.account.showAllFollows": "Témbongkeun kabéh ({count})",
+	"accounts.account.showFewerFollows": "Témbongkeun saeutik"
 }

@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Post-d",
 	"core.settings.email.about": "Frithealaiche puist airson bhrathan is chuiridhean",
 	"core.settings.homeExplore.label": "Dachaigh is Rùraich",
-	"core.settings.homeExplore.about": "Na chì thu an toiseach, is dè na ràghan a nochdas"
+	"core.settings.homeExplore.about": "Na chì thu an toiseach, is dè na ràghan a nochdas",
+	"core.format.hardlinksNotChecked": "Cha b’ urrainn dhuinn na ceanglaichean cruaidh a dhearbhadh"
 }

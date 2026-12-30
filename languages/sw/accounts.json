@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Inasoma orodha ya kutazama ya WeTrakr",
 	"accounts.sso.callbackHttp": "Kuingia hakutafanya kazi na callback ya http://. Fungua HolyArrs kwenye anwani yake ya https:// (kwa mfano nyuma ya reverse proxy), kisha nakili callback tena.",
 	"accounts.theme.hub.resetDone": "{name} imerudi kuwa ya awali",
-	"accounts.theme.hub.listFailed": "Imeshindwa kusoma orodha ya mandhari"
+	"accounts.theme.hub.listFailed": "Imeshindwa kusoma orodha ya mandhari",
+	"accounts.sso.askEmail": "Omba barua pepe pia",
+	"accounts.sso.askEmailHint": "Hujaza barua pepe katika Akaunti yangu kwa watu wasio nayo. Kwanza ruhusu wigo wa email wa HolyArrs kwa mtoa huduma wako. Bila hivyo, baadhi ya watoa huduma hukataa kila kuingia mara moja, na watu wasio na nenosiri hawawezi kuingia hadi uzime chaguo hili.",
+	"accounts.account.searchFollows": "Chuja mada unazofuatilia",
+	"accounts.account.noFollowMatch": "Hakuna kinacholingana.",
+	"accounts.account.showAllFollows": "Onyesha zote ({count})",
+	"accounts.account.showFewerFollows": "Onyesha chache"
 }

@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "walang naka-set up na torrent Downloader",
 	"server.sources.no-usenet-downloader-is-set-up": "walang naka-set up na Usenet Downloader",
 	"server.sources.the-search-stopped-before-it-finished": "huminto ang paghahanap bago ito natapos",
-	"server.importer.the-movie-is-in-files-and-2": "nasa {n} file ang pelikula, at isang file lang ang itinatago ng HolyArrs para sa isang pelikula"
+	"server.importer.the-movie-is-in-files-and-2": "nasa {n} file ang pelikula, at isang file lang ang itinatago ng HolyArrs para sa isang pelikula",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Folder ng library na {name}: hindi nasubukan ang mga hardlink mula sa mga download, kaya maaaring kopyahin ang mga import ({d})"
 }

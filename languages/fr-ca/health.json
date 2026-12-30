@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "identique",
 	"health.ip.differentWord": "différente",
 	"health.ip.vpnOn": "Les téléchargements passent par une autre adresse que HolyArrs. Votre VPN semble activé.",
-	"health.ip.showsOnce": "S'affiche dès que le Téléchargeur joint des trackers ou des pairs."
+	"health.ip.showsOnce": "S'affiche dès que le Téléchargeur joint des trackers ou des pairs.",
+	"health.sections.disksFailed": "Impossible de charger le stockage."
 }

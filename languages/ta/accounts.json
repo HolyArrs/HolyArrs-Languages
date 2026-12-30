@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "WeTrakr பார்வைப் பட்டியலைப் படிக்கிறது",
 	"accounts.sso.callbackHttp": "http:// கால்பேக்குடன் உள்நுழைவு வேலை செய்யாது. HolyArrs ஐ அதன் https:// முகவரியில் (எடுத்துக்காட்டாக ரிவர்ஸ் ப்ராக்ஸிக்குப் பின்) திறந்து, கால்பேக்கை மீண்டும் நகலெடுக்கவும்.",
 	"accounts.theme.hub.resetDone": "{name} மீண்டும் அசல் நிலைக்கு வந்தது",
-	"accounts.theme.hub.listFailed": "தீம் பட்டியலைப் படிக்க முடியவில்லை"
+	"accounts.theme.hub.listFailed": "தீம் பட்டியலைப் படிக்க முடியவில்லை",
+	"accounts.sso.askEmail": "மின்னஞ்சலையும் கேள்",
+	"accounts.sso.askEmailHint": "மின்னஞ்சல் இல்லாதவர்களுக்கு எனது கணக்கில் மின்னஞ்சலை நிரப்புகிறது. முதலில் உங்கள் வழங்குநரிடம் HolyArrs-க்கு email ஸ்கோப்பை அனுமதிக்கவும். அது இல்லாவிட்டால் சில வழங்குநர்கள் ஒவ்வொரு ஒற்றை உள்நுழைவையும் மறுப்பார்கள், நீங்கள் இதை முடக்கும் வரை கடவுச்சொல் இல்லாதவர்களால் உள்நுழைய முடியாது.",
+	"accounts.account.searchFollows": "பின்தொடரும் தலைப்புகளை வடிகட்டு",
+	"accounts.account.noFollowMatch": "எதுவும் பொருந்தவில்லை.",
+	"accounts.account.showAllFollows": "அனைத்தையும் காட்டு ({count})",
+	"accounts.account.showFewerFollows": "குறைவாகக் காட்டு"
 }

@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "torrent డౌన్‌లోడర్ ఏదీ సెటప్ చేయలేదు",
 	"server.sources.no-usenet-downloader-is-set-up": "Usenet డౌన్‌లోడర్ ఏదీ సెటప్ చేయలేదు",
 	"server.sources.the-search-stopped-before-it-finished": "శోధన పూర్తికాకముందే ఆగిపోయింది",
-	"server.importer.the-movie-is-in-files-and-2": "సినిమా {n} ఫైల్‌లలో ఉంది, HolyArrs ఒక సినిమాకు ఒకే ఫైల్ ఉంచుతుంది"
+	"server.importer.the-movie-is-in-files-and-2": "సినిమా {n} ఫైల్‌లలో ఉంది, HolyArrs ఒక సినిమాకు ఒకే ఫైల్ ఉంచుతుంది",
+	"server.health.library-folder-hardlinks-from-downloads-could": "లైబ్రరీ ఫోల్డర్ {name}: డౌన్‌లోడ్‌ల నుండి హార్డ్‌లింక్‌లను పరీక్షించలేకపోయాం, కాబట్టి ఇంపోర్ట్‌లు కాపీ కావచ్చు ({d})"
 }

@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Sähköposti",
 	"core.settings.email.about": "Sähköpostipalvelin ilmoituksille ja kutsuille",
 	"core.settings.homeExplore.label": "Koti ja Tutki",
-	"core.settings.homeExplore.about": "Mitä näet ensin ja mitkä rivit näkyvät"
+	"core.settings.homeExplore.about": "Mitä näet ensin ja mitkä rivit näkyvät",
+	"core.format.hardlinksNotChecked": "Kovia linkkejä ei voitu tarkistaa"
 }

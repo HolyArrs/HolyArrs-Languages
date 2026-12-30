@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Membaca daftar tontonan WeTrakr",
 	"accounts.sso.callbackHttp": "Masuk tidak akan berfungsi dengan callback http://. Buka HolyArrs di alamat https://-nya (misalnya di balik reverse proxy), lalu salin callback lagi.",
 	"accounts.theme.hub.resetDone": "{name} kembali ke aslinya",
-	"accounts.theme.hub.listFailed": "Tidak bisa membaca daftar tema"
+	"accounts.theme.hub.listFailed": "Tidak bisa membaca daftar tema",
+	"accounts.sso.askEmail": "Minta email juga",
+	"accounts.sso.askEmailHint": "Mengisi email di Akunku untuk orang yang belum punya. Izinkan dulu scope email untuk HolyArrs di penyedia Anda. Tanpa itu, sebagian penyedia menolak setiap single sign-on, dan orang tanpa kata sandi tidak bisa masuk sampai Anda mematikan ini.",
+	"accounts.account.searchFollows": "Saring judul yang diikuti",
+	"accounts.account.noFollowMatch": "Tidak ada yang cocok.",
+	"accounts.account.showAllFollows": "Tampilkan semua ({count})",
+	"accounts.account.showFewerFollows": "Tampilkan lebih sedikit"
 }

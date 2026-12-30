@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "Ṣí WeTrakr",
 	"accounts.wetrakr.reading": "Ó ń ka àtòkọ ìwòran WeTrakr",
 	"accounts.theme.hub.resetDone": "{name} ti padà sí ti ìpilẹ̀ṣẹ̀",
-	"accounts.theme.hub.listFailed": "A kò lè ka àtòkọ ọ̀ṣọ́"
+	"accounts.theme.hub.listFailed": "A kò lè ka àtòkọ ọ̀ṣọ́",
+	"accounts.sso.askEmail": "Béèrè ímeèlì náà pẹ̀lú",
+	"accounts.sso.askEmailHint": "Ó ń kọ ímeèlì sínú Àkọọ́lẹ̀ mi fún àwọn tí kò ní. Kọ́kọ́ gba scope email láàyè fún HolyArrs lọ́dọ̀ olùpèsè rẹ. Láìsí i, àwọn olùpèsè kan máa ń kọ gbogbo ìwọlé ẹ̀ẹ̀kan, àwọn tí kò ní ọ̀rọ̀ ìgbaniwọlé kò sì lè wọlé títí tí o fi pa èyí.",
+	"accounts.account.searchFollows": "Ṣẹ́ àwọn àkọlé tí o ń tẹ̀lé",
+	"accounts.account.noFollowMatch": "Kò sí ohun tó bá a mu.",
+	"accounts.account.showAllFollows": "Fi gbogbo rẹ̀ hàn ({count})",
+	"accounts.account.showFewerFollows": "Fi díẹ̀ hàn"
 }

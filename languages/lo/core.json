@@ -182,5 +182,6 @@
 	"core.settings.email.label": "ອີເມລ",
 	"core.settings.email.about": "ເຊີບເວີອີເມລສຳລັບການແຈ້ງເຕືອນ ແລະ ຄຳເຊີນ",
 	"core.settings.homeExplore.label": "ໜ້າຫຼັກ ແລະ ສຳຫຼວດ",
-	"core.settings.homeExplore.about": "ສິ່ງທີ່ທ່ານເຫັນກ່ອນ ແລະ ແຖວທີ່ສະແດງ"
+	"core.settings.homeExplore.about": "ສິ່ງທີ່ທ່ານເຫັນກ່ອນ ແລະ ແຖວທີ່ສະແດງ",
+	"core.format.hardlinksNotChecked": "ກວດສອບ hardlink ບໍ່ໄດ້"
 }

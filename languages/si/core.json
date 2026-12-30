@@ -182,5 +182,6 @@
 	"core.settings.email.label": "ඊමේල්",
 	"core.settings.email.about": "ඇඟවීම් සහ ආරාධනා සඳහා තැපැල් සේවාදායකය",
 	"core.settings.homeExplore.label": "මුල් පිටුව සහ ගවේෂණය",
-	"core.settings.homeExplore.about": "ඔබ මුලින්ම දකින දේ සහ පෙන්වන පේළි"
+	"core.settings.homeExplore.about": "ඔබ මුලින්ම දකින දේ සහ පෙන්වන පේළි",
+	"core.format.hardlinksNotChecked": "දෘඪ සබැඳි පරීක්ෂා කළ නොහැකි විය"
 }

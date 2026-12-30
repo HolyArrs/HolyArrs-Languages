@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "WeTrakr کوليو",
 	"accounts.wetrakr.reading": "WeTrakr واچ لسٽ پڙهي پئي وڃي",
 	"accounts.theme.hub.resetDone": "{name} کي واپس اصل حالت ۾ آندو ويو",
-	"accounts.theme.hub.listFailed": "ٿيم فهرست پڙهي نه سگھجي"
+	"accounts.theme.hub.listFailed": "ٿيم فهرست پڙهي نه سگھجي",
+	"accounts.sso.askEmail": "اي ميل به گھرو",
+	"accounts.sso.askEmailHint": "جن ماڻهن وٽ اي ميل ناهي، تن لاءِ منهنجو اڪائونٽ ۾ اي ميل ڀري ٿو. پهرين پنهنجي پرووائيڊر وٽ HolyArrs لاءِ email اسڪوپ جي اجازت ڏيو. ان کان سواءِ ڪجھ پرووائيڊر هر سنگل سائن آن رد ڪن ٿا، ۽ بنا پاسورڊ وارا ماڻهو تيستائين سائن اِن نٿا ڪري سگھن جيستائين توهان اهو بند نه ڪريو.",
+	"accounts.account.searchFollows": "فالو ڪيل ٽائيٽل فلٽر ڪريو",
+	"accounts.account.noFollowMatch": "ڪا به شيءِ نٿي ملي.",
+	"accounts.account.showAllFollows": "سڀ ڏيکاريو ({count})",
+	"accounts.account.showFewerFollows": "گھٽ ڏيکاريو"
 }

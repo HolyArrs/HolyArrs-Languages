@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "ساڳيو",
 	"health.ip.differentWord": "مختلف",
 	"health.ip.vpnOn": "ڊائون لوڊ HolyArrs کان مختلف پتي ذريعي وڃن ٿا. لڳي ٿو ته توهان جو VPN آن آهي.",
-	"health.ip.showsOnce": "تڏهن نظر ايندو جڏهن ڊائون لوڊر ٽريڪرن يا پيئرن تائين پهچندو."
+	"health.ip.showsOnce": "تڏهن نظر ايندو جڏهن ڊائون لوڊر ٽريڪرن يا پيئرن تائين پهچندو.",
+	"health.sections.disksFailed": "اسٽوريج لوڊ نه ٿي سگھي."
 }

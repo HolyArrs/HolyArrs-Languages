@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "Уключана: {name}",
 	"settings.alerts.emailLead": "Паштовыя серверы, праз якія HolyArrs адпраўляе апавяшчэнні па эл. пошце.",
 	"settings.alerts.everyPlace": "Для ўсіх месцаў",
-	"settings.alerts.secPort": "{name} (порт {port})"
+	"settings.alerts.secPort": "{name} (порт {port})",
+	"settings.alerts.removed": "{name} выдалена"
 }

@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Po lexohet lista WeTrakr",
 	"accounts.sso.callbackHttp": "Hyrja nuk do të funksionojë me një callback http://. Hape HolyArrs në adresën e tij https:// (për shembull pas një reverse proxy), pastaj kopjo përsëri callback-un.",
 	"accounts.theme.hub.resetDone": "{name} u kthye te origjinali",
-	"accounts.theme.hub.listFailed": "Lista e temave nuk u lexua dot"
+	"accounts.theme.hub.listFailed": "Lista e temave nuk u lexua dot",
+	"accounts.sso.askEmail": "Kërko edhe email-in",
+	"accounts.sso.askEmailHint": "Plotëson email-in te Llogaria ime për personat që nuk kanë. Fillimisht lejo te ofruesi fushëveprimin email për HolyArrs. Pa të, disa ofrues refuzojnë çdo hyrje të njëfishtë dhe personat pa fjalëkalim nuk mund të hyjnë derisa ta çaktivizosh këtë.",
+	"accounts.account.searchFollows": "Filtro titujt që ndjek",
+	"accounts.account.noFollowMatch": "Asgjë nuk përputhet.",
+	"accounts.account.showAllFollows": "Shfaqi të gjitha ({count})",
+	"accounts.account.showFewerFollows": "Shfaq më pak"
 }

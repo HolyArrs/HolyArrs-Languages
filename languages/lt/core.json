@@ -182,5 +182,6 @@
 	"core.settings.email.label": "El. paštas",
 	"core.settings.email.about": "Pašto serveris įspėjimams ir kvietimams",
 	"core.settings.homeExplore.label": "Pradžia ir naršymas",
-	"core.settings.homeExplore.about": "Ką matote pirmiausia ir kurios eilutės rodomos"
+	"core.settings.homeExplore.about": "Ką matote pirmiausia ir kurios eilutės rodomos",
+	"core.format.hardlinksNotChecked": "Nepavyko patikrinti kietųjų nuorodų"
 }

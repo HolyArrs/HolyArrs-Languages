@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "ba a saita Manhajar saukewa ta torrent ba",
 	"server.sources.no-usenet-downloader-is-set-up": "ba a saita Manhajar saukewa ta Usenet ba",
 	"server.sources.the-search-stopped-before-it-finished": "binciken ya tsaya kafin ya ƙare",
-	"server.importer.the-movie-is-in-files-and-2": "fim ɗin yana cikin fayiloli {n}, kuma HolyArrs tana ajiye fayil ɗaya ne ga kowane fim"
+	"server.importer.the-movie-is-in-files-and-2": "fim ɗin yana cikin fayiloli {n}, kuma HolyArrs tana ajiye fayil ɗaya ne ga kowane fim",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Babban fayil na ɗakin karatu {name}: an kasa gwada hardlink daga abubuwan da aka sauke, don haka ana iya kwafe abubuwan da ake shigo da su ({d})"
 }

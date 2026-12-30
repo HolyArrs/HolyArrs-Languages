@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "enginn torrent-niðurhalari er uppsettur",
 	"server.sources.no-usenet-downloader-is-set-up": "enginn Usenet-niðurhalari er uppsettur",
 	"server.sources.the-search-stopped-before-it-finished": "leitin stöðvaðist áður en henni lauk",
-	"server.importer.the-movie-is-in-files-and-2": "kvikmyndin er í {n} skrám en HolyArrs geymir eina skrá fyrir hverja kvikmynd"
+	"server.importer.the-movie-is-in-files-and-2": "kvikmyndin er í {n} skrám en HolyArrs geymir eina skrá fyrir hverja kvikmynd",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Safnmappa {name}: ekki tókst að prófa harða tengla úr niðurhali og því getur innflutningur orðið að afritun ({d})"
 }

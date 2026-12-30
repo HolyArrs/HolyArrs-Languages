@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "mar an gcéanna",
 	"health.ip.differentWord": "difriúil",
 	"health.ip.vpnOn": "Téann íoslódálacha trí sheoladh eile seachas seoladh HolyArrs. Is cosúil go bhfuil do VPN ar siúl.",
-	"health.ip.showsOnce": "Taispeánfar é nuair a shroichfidh an t-íoslódálaí rianairí nó piaraí."
+	"health.ip.showsOnce": "Taispeánfar é nuair a shroichfidh an t-íoslódálaí rianairí nó piaraí.",
+	"health.sections.disksFailed": "Níorbh fhéidir an stóras a lódáil."
 }

@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "Buɗe WeTrakr",
 	"accounts.wetrakr.reading": "Ana karanta jerin kallo na WeTrakr",
 	"accounts.theme.hub.resetDone": "Jigon {name} ya koma na asali",
-	"accounts.theme.hub.listFailed": "An kasa karanta jerin jigogi"
+	"accounts.theme.hub.listFailed": "An kasa karanta jerin jigogi",
+	"accounts.sso.askEmail": "A nemi imel ɗin ma",
+	"accounts.sso.askEmailHint": "Yana cika imel a Asusuna ga mutanen da ba su da shi. Da farko ku ba HolyArrs izinin email scope a wurin mai ba da shigarku. In babu shi, wasu masu ba da shiga suna ƙin kowace shiga sau ɗaya, kuma mutanen da ba su da kalmar sirri ba za su iya shiga ba sai kun kashe wannan.",
+	"accounts.account.searchFollows": "Tace taken da ake bi",
+	"accounts.account.noFollowMatch": "Babu abin da ya dace.",
+	"accounts.account.showAllFollows": "Nuna duka ({count})",
+	"accounts.account.showFewerFollows": "Nuna kaɗan"
 }

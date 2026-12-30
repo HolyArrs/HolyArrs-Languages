@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Четене на списъка за гледане в WeTrakr",
 	"accounts.sso.callbackHttp": "Входът няма да работи с http:// callback адрес. Отворете HolyArrs на неговия https:// адрес (например зад обратен прокси), после копирайте callback адреса отново.",
 	"accounts.theme.hub.resetDone": "{name} отново е в оригиналния си вид",
-	"accounts.theme.hub.listFailed": "Списъкът с теми не можа да се прочете"
+	"accounts.theme.hub.listFailed": "Списъкът с теми не можа да се прочете",
+	"accounts.sso.askEmail": "Да се иска и имейлът",
+	"accounts.sso.askEmailHint": "Попълва имейла в „Моят акаунт“ за хората, които нямат такъв. Първо разрешете обхвата email за HolyArrs при вашия доставчик. Без това някои доставчици отказват всеки единен вход и хората без парола не могат да влязат, докато не изключите това.",
+	"accounts.account.searchFollows": "Филтриране на следваните заглавия",
+	"accounts.account.noFollowMatch": "Нищо не съвпада.",
+	"accounts.account.showAllFollows": "Показване на всички ({count})",
+	"accounts.account.showFewerFollows": "Покажи по-малко"
 }

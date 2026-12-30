@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "торрент Жүктеушісі бапталмаған",
 	"server.sources.no-usenet-downloader-is-set-up": "Usenet Жүктеушісі бапталмаған",
 	"server.sources.the-search-stopped-before-it-finished": "іздеу аяқталмай тоқтап қалды",
-	"server.importer.the-movie-is-in-files-and-2": "фильм {n} файлда, ал HolyArrs бір фильм үшін бір файл сақтайды"
+	"server.importer.the-movie-is-in-files-and-2": "фильм {n} файлда, ал HolyArrs бір фильм үшін бір файл сақтайды",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Кітапхана қалтасы {name}: жүктеулерден hardlink жасауды тексеру мүмкін болмады, сондықтан импорт кезінде файлдар көшірілуі мүмкін ({d})"
 }

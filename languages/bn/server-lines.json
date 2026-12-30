@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "কোনো torrent ডাউনলোডার সেট আপ করা নেই",
 	"server.sources.no-usenet-downloader-is-set-up": "কোনো Usenet ডাউনলোডার সেট আপ করা নেই",
 	"server.sources.the-search-stopped-before-it-finished": "সার্চ শেষ হওয়ার আগেই থেমে গেছে",
-	"server.importer.the-movie-is-in-files-and-2": "সিনেমাটি {n}টি ফাইলে আছে, আর HolyArrs একটি সিনেমার জন্য একটি ফাইল রাখে"
+	"server.importer.the-movie-is-in-files-and-2": "সিনেমাটি {n}টি ফাইলে আছে, আর HolyArrs একটি সিনেমার জন্য একটি ফাইল রাখে",
+	"server.health.library-folder-hardlinks-from-downloads-could": "লাইব্রেরি ফোল্ডার {name}: ডাউনলোড থেকে হার্ডলিংক পরীক্ষা করা যায়নি, তাই ইমপোর্ট করা ফাইল কপি হতে পারে ({d})"
 }

@@ -182,5 +182,6 @@
 	"core.settings.email.label": "ਈਮੇਲ",
 	"core.settings.email.about": "ਅਲਰਟਾਂ ਅਤੇ ਸੱਦਿਆਂ ਲਈ ਮੇਲ ਸਰਵਰ",
 	"core.settings.homeExplore.label": "ਹੋਮ ਅਤੇ ਖੋਜ-ਪੜਤਾਲ",
-	"core.settings.homeExplore.about": "ਤੁਸੀਂ ਪਹਿਲਾਂ ਕੀ ਦੇਖਦੇ ਹੋ, ਅਤੇ ਕਿਹੜੀਆਂ ਕਤਾਰਾਂ ਦਿਖਦੀਆਂ ਹਨ"
+	"core.settings.homeExplore.about": "ਤੁਸੀਂ ਪਹਿਲਾਂ ਕੀ ਦੇਖਦੇ ਹੋ, ਅਤੇ ਕਿਹੜੀਆਂ ਕਤਾਰਾਂ ਦਿਖਦੀਆਂ ਹਨ",
+	"core.format.hardlinksNotChecked": "ਹਾਰਡਲਿੰਕ ਜਾਂਚੇ ਨਹੀਂ ਜਾ ਸਕੇ"
 }

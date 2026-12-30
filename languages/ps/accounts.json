@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "د WeTrakr د کتلو لیست لوستل کیږي",
 	"accounts.sso.callbackHttp": "د http:// callback سره ننوتل نه کار کوي. HolyArrs د https:// پتې په ترڅ کې پرانیزئ (د بېلګې په توګه د reverse proxy تر شا) او بیا callback کاپي کړئ.",
 	"accounts.theme.hub.resetDone": "{name} بېرته اصلي حالت ته راغلی",
-	"accounts.theme.hub.listFailed": "د تیم لیست ونه لوستل شو"
+	"accounts.theme.hub.listFailed": "د تیم لیست ونه لوستل شو",
+	"accounts.sso.askEmail": "برېښنالیک هم وغواړئ",
+	"accounts.sso.askEmailHint": "د هغو کسانو لپاره چې برېښنالیک نه لري، په زما حساب کې برېښنالیک ډکوي. لومړی په خپل چمتو کوونکي کې د HolyArrs لپاره د email ساحې اجازه ورکړئ. له دې پرته ځینې چمتو کوونکي هر یو ځل ننوتل ردوي، او بې پټنومه کسان تر هغې نه شي ننوتلی چې تاسو دا بند کړئ.",
+	"accounts.account.searchFollows": "تعقیب شوي سرلیکونه فلټر کړئ",
+	"accounts.account.noFollowMatch": "هېڅ شی سمون نه خوري.",
+	"accounts.account.showAllFollows": "ټول وښایاست ({count})",
+	"accounts.account.showFewerFollows": "لږ وښایاست"
 }

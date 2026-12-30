@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "tu sepana daxistinê ya torrentê nehatiye sazkirin",
 	"server.sources.no-usenet-downloader-is-set-up": "tu sepana daxistinê ya Usenetê nehatiye sazkirin",
 	"server.sources.the-search-stopped-before-it-finished": "lêgerîn berî ku biqede rawestiya",
-	"server.importer.the-movie-is-in-files-and-2": "fîlm di {n} dosyeyan de ye, û HolyArrs ji bo fîlmekî dosyeyekê diparêze"
+	"server.importer.the-movie-is-in-files-and-2": "fîlm di {n} dosyeyan de ye, û HolyArrs ji bo fîlmekî dosyeyekê diparêze",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Peldanka pirtûkxaneyê {name}: hardlinkên ji daxistinan nehatin ceribandin, lewma dibe ku importkirin werin kopîkirin ({d})"
 }

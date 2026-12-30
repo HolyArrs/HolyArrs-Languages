@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-pošta",
 	"core.settings.email.about": "Server pošte za obavijesti i pozivnice",
 	"core.settings.homeExplore.label": "Početna i Istraži",
-	"core.settings.homeExplore.about": "Šta prvo vidiš i koji se redovi prikazuju"
+	"core.settings.homeExplore.about": "Šta prvo vidiš i koji se redovi prikazuju",
+	"core.format.hardlinksNotChecked": "Hardlinkove nije bilo moguće provjeriti"
 }

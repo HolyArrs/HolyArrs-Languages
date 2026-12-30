@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-mail",
 	"core.settings.email.about": "Server di posta per avvisi e inviti",
 	"core.settings.homeExplore.label": "Home ed Esplora",
-	"core.settings.homeExplore.about": "Cosa vedi per primo e quali righe compaiono"
+	"core.settings.homeExplore.about": "Cosa vedi per primo e quali righe compaiono",
+	"core.format.hardlinksNotChecked": "Impossibile controllare gli hardlink"
 }

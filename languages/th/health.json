@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "เหมือนกัน",
 	"health.ip.differentWord": "ต่างกัน",
 	"health.ip.vpnOn": "การดาวน์โหลดออกผ่านที่อยู่คนละที่กับ HolyArrs ดูเหมือน VPN ของคุณเปิดอยู่",
-	"health.ip.showsOnce": "จะแสดงเมื่อตัวดาวน์โหลดติดต่อแทร็กเกอร์หรือเพียร์ได้"
+	"health.ip.showsOnce": "จะแสดงเมื่อตัวดาวน์โหลดติดต่อแทร็กเกอร์หรือเพียร์ได้",
+	"health.sections.disksFailed": "โหลดพื้นที่เก็บข้อมูลไม่ได้"
 }

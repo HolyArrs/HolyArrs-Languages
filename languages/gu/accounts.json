@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "WeTrakr વૉચલિસ્ટ વાંચી રહ્યું છે",
 	"accounts.sso.callbackHttp": "http:// કૉલબેક સાથે સાઇન ઇન કામ નહીં કરે. HolyArrs ને તેના https:// સરનામે ખોલો (દા.ત. reverse proxy પાછળ), પછી કૉલબેક ફરી કૉપી કરો.",
 	"accounts.theme.hub.resetDone": "{name} ફરી મૂળ રૂપમાં છે",
-	"accounts.theme.hub.listFailed": "થીમની યાદી વાંચી શકાઈ નહીં"
+	"accounts.theme.hub.listFailed": "થીમની યાદી વાંચી શકાઈ નહીં",
+	"accounts.sso.askEmail": "ઇમેઇલ પણ માંગો",
+	"accounts.sso.askEmailHint": "જેમની પાસે ઇમેઇલ નથી તેમના માટે મારું એકાઉન્ટમાં ઇમેઇલ ભરે છે. પહેલાં તમારા પ્રદાતા પર HolyArrs માટે email સ્કોપની મંજૂરી આપો. તેના વિના કેટલાક પ્રદાતાઓ દરેક સિંગલ સાઇન-ઓન નકારે છે, અને તમે આ બંધ ન કરો ત્યાં સુધી પાસવર્ડ વગરના લોકો સાઇન ઇન કરી શકતા નથી.",
+	"accounts.account.searchFollows": "ફોલો કરેલા ટાઇટલ ફિલ્ટર કરો",
+	"accounts.account.noFollowMatch": "કંઈ મેળ ખાતું નથી.",
+	"accounts.account.showAllFollows": "બધું બતાવો ({count})",
+	"accounts.account.showFewerFollows": "ઓછું બતાવો"
 }

@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} är på",
 	"settings.alerts.emailLead": "E-postservrarna som HolyArrs använder för att skicka aviseringar via e-post.",
 	"settings.alerts.everyPlace": "För varje plats",
-	"settings.alerts.secPort": "{name} (port {port})"
+	"settings.alerts.secPort": "{name} (port {port})",
+	"settings.alerts.removed": "{name} borttagen"
 }

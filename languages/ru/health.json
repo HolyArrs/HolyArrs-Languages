@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "тот же",
 	"health.ip.differentWord": "другой",
 	"health.ip.vpnOn": "Загрузки идут с другого адреса, чем HolyArrs. Похоже, ваш VPN включён.",
-	"health.ip.showsOnce": "Появится, когда Загрузчик свяжется с трекерами или пирами."
+	"health.ip.showsOnce": "Появится, когда Загрузчик свяжется с трекерами или пирами.",
+	"health.sections.disksFailed": "Не удалось загрузить хранилище."
 }

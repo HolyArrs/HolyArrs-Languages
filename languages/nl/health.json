@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "hetzelfde",
 	"health.ip.differentWord": "anders",
 	"health.ip.vpnOn": "Downloads gaan via een ander adres dan HolyArrs. Je VPN lijkt aan te staan.",
-	"health.ip.showsOnce": "Verschijnt zodra de Downloader trackers of peers bereikt."
+	"health.ip.showsOnce": "Verschijnt zodra de Downloader trackers of peers bereikt.",
+	"health.sections.disksFailed": "Opslag kon niet worden geladen."
 }

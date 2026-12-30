@@ -182,5 +182,6 @@
 	"core.settings.email.label": "ईमेल",
 	"core.settings.email.about": "अलर्ट और न्योतों के लिए मेल सर्वर",
 	"core.settings.homeExplore.label": "होम और एक्सप्लोर",
-	"core.settings.homeExplore.about": "आप पहले क्या देखते हैं, और कौन-सी पंक्तियाँ दिखें"
+	"core.settings.homeExplore.about": "आप पहले क्या देखते हैं, और कौन-सी पंक्तियाँ दिखें",
+	"core.format.hardlinksNotChecked": "हार्डलिंक जांचे नहीं जा सके"
 }

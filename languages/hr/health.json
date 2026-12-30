@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "ista",
 	"health.ip.differentWord": "drukčija",
 	"health.ip.vpnOn": "Preuzimanja idu preko druge adrese nego HolyArrs. Čini se da je VPN uključen.",
-	"health.ip.showsOnce": "Prikazuje se kad Preuzimatelj dođe do trackera ili peerova."
+	"health.ip.showsOnce": "Prikazuje se kad Preuzimatelj dođe do trackera ili peerova.",
+	"health.sections.disksFailed": "Pohrana se nije mogla učitati."
 }

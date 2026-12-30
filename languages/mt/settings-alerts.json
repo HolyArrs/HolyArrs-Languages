@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} hu mixgħul",
 	"settings.alerts.emailLead": "Is-servers tal-email li juża HolyArrs biex jibgħat l-avviżi bl-email.",
 	"settings.alerts.everyPlace": "Għal kull post",
-	"settings.alerts.secPort": "{name} (port {port})"
+	"settings.alerts.secPort": "{name} (port {port})",
+	"settings.alerts.removed": "{name} tneħħa"
 }

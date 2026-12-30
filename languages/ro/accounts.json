@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Se citește lista de vizionare WeTrakr",
 	"accounts.sso.callbackHttp": "Autentificarea nu merge cu un callback http://. Deschide HolyArrs la adresa lui https:// (de exemplu în spatele unui reverse proxy), apoi copiază din nou callback-ul.",
 	"accounts.theme.hub.resetDone": "{name} a revenit la original",
-	"accounts.theme.hub.listFailed": "Lista temelor nu a putut fi citită"
+	"accounts.theme.hub.listFailed": "Lista temelor nu a putut fi citită",
+	"accounts.sso.askEmail": "Cere și e-mailul",
+	"accounts.sso.askEmailHint": "Completează e-mailul în Contul meu pentru cei care nu au unul. Mai întâi permite la furnizor domeniul email pentru HolyArrs. Fără el, unii furnizori refuză orice autentificare unică, iar persoanele fără parolă nu se pot autentifica până nu dezactivezi opțiunea.",
+	"accounts.account.searchFollows": "Filtrează titlurile urmărite",
+	"accounts.account.noFollowMatch": "Nimic nu se potrivește.",
+	"accounts.account.showAllFollows": "Arată toate ({count})",
+	"accounts.account.showFewerFollows": "Arată mai puține"
 }

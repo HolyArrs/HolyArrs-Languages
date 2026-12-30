@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Ел. пошта",
 	"core.settings.email.about": "Поштовий сервер для сповіщень і запрошень",
 	"core.settings.homeExplore.label": "Головна й огляд",
-	"core.settings.homeExplore.about": "Що ти бачиш першим і які ряди показуються"
+	"core.settings.homeExplore.about": "Що ти бачиш першим і які ряди показуються",
+	"core.format.hardlinksNotChecked": "Не вдалося перевірити жорсткі посилання"
 }

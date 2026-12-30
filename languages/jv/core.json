@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Email",
 	"core.settings.email.about": "Server email kanggo pepéling lan undhangan",
 	"core.settings.homeExplore.label": "Beranda & Jlajah",
-	"core.settings.homeExplore.about": "Sing katon dhisik dhéwé, lan baris endi sing dituduhaké"
+	"core.settings.homeExplore.about": "Sing katon dhisik dhéwé, lan baris endi sing dituduhaké",
+	"core.format.hardlinksNotChecked": "Ora bisa mriksa hardlink"
 }

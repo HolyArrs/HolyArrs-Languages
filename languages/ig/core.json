@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Ozi-e",
 	"core.settings.email.about": "Sava ozi-e maka ọkwa na ọkpụkpọ oku",
 	"core.settings.homeExplore.label": "Mbido na Chọgharịa",
-	"core.settings.homeExplore.about": "Ihe ị na-ebu ụzọ ahụ, na ahịrị ndị na-apụta"
+	"core.settings.homeExplore.about": "Ihe ị na-ebu ụzọ ahụ, na ahịrị ndị na-apụta",
+	"core.format.hardlinksNotChecked": "Enweghị ike ịlele hardlink"
 }

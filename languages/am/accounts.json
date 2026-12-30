@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "የWeTrakr የመመልከቻ ዝርዝር በመነበብ ላይ",
 	"accounts.sso.callbackHttp": "ከhttp:// መመለሻ አድራሻ ጋር መግባት አይሰራም። HolyArrsን በhttps:// አድራሻው ይክፈቱ (ለምሳሌ ከreverse proxy ጀርባ)፣ ከዚያ የመመለሻ አድራሻውን እንደገና ይቅዱ።",
 	"accounts.theme.hub.resetDone": "{name} ወደ መጀመሪያው ተመልሷል",
-	"accounts.theme.hub.listFailed": "የገጽታ ዝርዝሩን ማንበብ አልተቻለም"
+	"accounts.theme.hub.listFailed": "የገጽታ ዝርዝሩን ማንበብ አልተቻለም",
+	"accounts.sso.askEmail": "ኢሜይሉንም ጠይቅ",
+	"accounts.sso.askEmailHint": "ኢሜይል ለሌላቸው ሰዎች በየእኔ መለያ ውስጥ ኢሜይሉን ይሞላል። በመጀመሪያ በአቅራቢዎ ዘንድ ለHolyArrs የኢሜይል scope ይፍቀዱ። ያለዚያ አንዳንድ አቅራቢዎች እያንዳንዱን ነጠላ መግቢያ ይከለክላሉ፤ የይለፍ ቃል የሌላቸው ሰዎችም ይህን እስኪያጠፉ ድረስ መግባት አይችሉም።",
+	"accounts.account.searchFollows": "የሚከተሏቸውን ርዕሶች አጣራ",
+	"accounts.account.noFollowMatch": "የሚዛመድ የለም።",
+	"accounts.account.showAllFollows": "ሁሉንም አሳይ ({count})",
+	"accounts.account.showFewerFollows": "ያነሰ አሳይ"
 }

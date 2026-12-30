@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Kufundwa uhlu lokubuka lwe-WeTrakr",
 	"accounts.sso.callbackHttp": "Ukungena ngeke kusebenze nge-callback ye-http://. Vula i-HolyArrs ku-address yayo ye-https:// (isibonelo ngemuva kwe-reverse proxy), bese ukopisha i-callback futhi.",
 	"accounts.theme.hub.resetDone": "I-{name} ibuyele kweyoqobo",
-	"accounts.theme.hub.listFailed": "Ayikwazanga ukufunda uhlu lwezindikimba"
+	"accounts.theme.hub.listFailed": "Ayikwazanga ukufunda uhlu lwezindikimba",
+	"accounts.sso.askEmail": "Cela ne-imeyili",
+	"accounts.sso.askEmailHint": "Igcwalisa i-imeyili ku-Akhawunti yami yabantu abangenayo. Qala uvumele i-scope ye-email ye-HolyArrs kumhlinzeki wakho. Ngaphandle kwayo, abanye abahlinzeki benqaba konke ukungena okukodwa, futhi abantu abangenayo iphasiwedi abakwazi ukungena uze ukuvale lokhu.",
+	"accounts.account.searchFollows": "Hlunga izihloko ozilandelayo",
+	"accounts.account.noFollowMatch": "Akukho okufanayo.",
+	"accounts.account.showAllFollows": "Bonisa konke ({count})",
+	"accounts.account.showFewerFollows": "Bonisa okuncane"
 }

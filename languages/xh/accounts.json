@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "Vula i-WeTrakr",
 	"accounts.wetrakr.reading": "Kufundwa uluhlu lokubukela lwe-WeTrakr",
 	"accounts.theme.hub.resetDone": "{name} ibuyele kokwantlandlolo",
-	"accounts.theme.hub.listFailed": "Akukwazekanga ukufunda uluhlu lwemixholo"
+	"accounts.theme.hub.listFailed": "Akukwazekanga ukufunda uluhlu lwemixholo",
+	"accounts.sso.askEmail": "Cela ne-imeyile",
+	"accounts.sso.askEmailHint": "Izalisa i-imeyile kwiAkhawunti yam yabantu abangenayo. Qala uvumele i-scope ye-email ye-HolyArrs kumnikezeli wakho. Ngaphandle kwayo, abanye abanikezeli bayala konke ukungena kanye, kwaye abantu abangenayo iphaswedi abakwazi ukungena de uyicime le nto.",
+	"accounts.account.searchFollows": "Hluza izihloko ozilandelayo",
+	"accounts.account.noFollowMatch": "Akukho nto ingqinelanayo.",
+	"accounts.account.showAllFollows": "Bonisa zonke ({count})",
+	"accounts.account.showFewerFollows": "Bonisa ezimbalwa"
 }

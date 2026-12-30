@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "d'selwecht",
 	"health.ip.differentWord": "anescht",
 	"health.ip.vpnOn": "D'Downloads lafen iwwer eng aner Adress wéi HolyArrs. Däi VPN schéngt un ze sinn.",
-	"health.ip.showsOnce": "Erschéngt, soubal den Downloader Trackeren oder Peers erreecht."
+	"health.ip.showsOnce": "Erschéngt, soubal den Downloader Trackeren oder Peers erreecht.",
+	"health.sections.disksFailed": "De Späicher konnt net geluede ginn."
 }

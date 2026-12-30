@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "pa gen okenn aplikasyon telechajman torrent ki konfigire",
 	"server.sources.no-usenet-downloader-is-set-up": "pa gen okenn aplikasyon telechajman Usenet ki konfigire",
 	"server.sources.the-search-stopped-before-it-finished": "rechèch la kanpe anvan li fini",
-	"server.importer.the-movie-is-in-files-and-2": "fim nan nan {n} fichye, epi HolyArrs kenbe yon sèl fichye pou yon fim"
+	"server.importer.the-movie-is-in-files-and-2": "fim nan nan {n} fichye, epi HolyArrs kenbe yon sèl fichye pou yon fim",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Katab bibliyotèk {name}: pa t ka teste hardlink ki soti nan telechajman yo, kidonk enpòtasyon yo ka kopye ({d})"
 }

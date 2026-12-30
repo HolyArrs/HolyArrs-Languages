@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "menm",
 	"health.ip.differentWord": "diferan",
 	"health.ip.vpnOn": "Telechajman yo pase sou yon lòt adrès pase HolyArrs. VPN ou sanble aktif.",
-	"health.ip.showsOnce": "Li parèt lè aplikasyon telechajman an kontakte tracker oswa peer."
+	"health.ip.showsOnce": "Li parèt lè aplikasyon telechajman an kontakte tracker oswa peer.",
+	"health.sections.disksFailed": "Pa t ka chaje depo a."
 }

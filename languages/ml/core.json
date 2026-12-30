@@ -182,5 +182,6 @@
 	"core.settings.email.label": "ഇമെയിൽ",
 	"core.settings.email.about": "അലേർട്ടുകൾക്കും ക്ഷണങ്ങൾക്കുമുള്ള മെയിൽ സെർവർ",
 	"core.settings.homeExplore.label": "ഹോമും എക്സ്പ്ലോറും",
-	"core.settings.homeExplore.about": "ആദ്യം കാണുന്നതും ഏതൊക്കെ നിരകൾ കാണിക്കണമെന്നും"
+	"core.settings.homeExplore.about": "ആദ്യം കാണുന്നതും ഏതൊക്കെ നിരകൾ കാണിക്കണമെന്നും",
+	"core.format.hardlinksNotChecked": "ഹാർഡ്‌ലിങ്കുകൾ പരിശോധിക്കാനായില്ല"
 }

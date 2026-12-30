@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Nolasa WeTrakr skatīšanās sarakstu",
 	"accounts.sso.callbackHttp": "Pierakstīšanās nedarbosies ar http:// atzvanu. Atveriet HolyArrs tā https:// adresē (piemēram, aiz reversā starpniekservera) un nokopējiet atzvanu vēlreiz.",
 	"accounts.theme.hub.resetDone": "{name} ir atjaunots uz oriģinālu",
-	"accounts.theme.hub.listFailed": "Neizdevās nolasīt dizainu sarakstu"
+	"accounts.theme.hub.listFailed": "Neizdevās nolasīt dizainu sarakstu",
+	"accounts.sso.askEmail": "Prasīt arī e-pastu",
+	"accounts.sso.askEmailHint": "Aizpilda e-pastu sadaļā Mans konts tiem, kam tā nav. Vispirms pie sava nodrošinātāja atļauj HolyArrs email tvērumu. Bez tā daži nodrošinātāji noraida katru vienoto pieteikšanos, un cilvēki bez paroles nevar pieteikties, kamēr to neizslēdz.",
+	"accounts.account.searchFollows": "Filtrēt sekotos nosaukumus",
+	"accounts.account.noFollowMatch": "Nekas neatbilst.",
+	"accounts.account.showAllFollows": "Rādīt visu ({count})",
+	"accounts.account.showFewerFollows": "Rādīt mazāk"
 }

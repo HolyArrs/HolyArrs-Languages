@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} on päällä",
 	"settings.alerts.emailLead": "Sähköpostipalvelimet, joilla HolyArrs lähettää ilmoituksia sähköpostitse.",
 	"settings.alerts.everyPlace": "Jokaiselle paikalle",
-	"settings.alerts.secPort": "{name} (portti {port})"
+	"settings.alerts.secPort": "{name} (portti {port})",
+	"settings.alerts.removed": "{name} poistettu"
 }

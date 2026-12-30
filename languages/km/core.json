@@ -182,5 +182,6 @@
 	"core.settings.email.label": "អ៊ីមែល",
 	"core.settings.email.about": "ម៉ាស៊ីនមេសំបុត្រសម្រាប់ការជូនដំណឹង និងការអញ្ជើញ",
 	"core.settings.homeExplore.label": "ទំព័រដើម និងរុករក",
-	"core.settings.homeExplore.about": "អ្វីដែលអ្នកឃើញមុនគេ និងជួរណាដែលបង្ហាញ"
+	"core.settings.homeExplore.about": "អ្វីដែលអ្នកឃើញមុនគេ និងជួរណាដែលបង្ហាញ",
+	"core.format.hardlinksNotChecked": "មិនអាចពិនិត្យ hardlink បានទេ"
 }

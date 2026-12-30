@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "sama",
 	"health.ip.differentWord": "annað",
 	"health.ip.vpnOn": "Niðurhöl fara um annað vistfang en HolyArrs. VPN virðist vera virkt.",
-	"health.ip.showsOnce": "Birtist þegar niðurhalarinn nær í rekjara eða jafningja."
+	"health.ip.showsOnce": "Birtist þegar niðurhalarinn nær í rekjara eða jafningja.",
+	"health.sections.disksFailed": "Ekki tókst að hlaða geymslu."
 }

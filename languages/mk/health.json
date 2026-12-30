@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "иста",
 	"health.ip.differentWord": "различна",
 	"health.ip.vpnOn": "Преземањата одат преку различна адреса од HolyArrs. Изгледа дека вашиот VPN е вклучен.",
-	"health.ip.showsOnce": "Се прикажува кога Преземачот ќе дојде до тракери или пири."
+	"health.ip.showsOnce": "Се прикажува кога Преземачот ќе дојде до тракери или пири.",
+	"health.sections.disksFailed": "Складиштето не може да се вчита."
 }

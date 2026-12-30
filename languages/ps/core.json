@@ -182,5 +182,6 @@
 	"core.settings.email.label": "برېښنالیک",
 	"core.settings.email.about": "د خبرتیاوو او بلنو لپاره برېښنالیک سرور",
 	"core.settings.homeExplore.label": "کور او لټون",
-	"core.settings.homeExplore.about": "څه چې لومړی وینئ، او کوم قطارونه ښکاري"
+	"core.settings.homeExplore.about": "څه چې لومړی وینئ، او کوم قطارونه ښکاري",
+	"core.format.hardlinksNotChecked": "هارډلینکونه ونه کتل شول"
 }

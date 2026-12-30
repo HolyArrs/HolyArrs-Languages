@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "זהה",
 	"health.ip.differentWord": "שונה",
 	"health.ip.vpnOn": "ההורדות עוברות דרך כתובת שונה מזו של HolyArrs. נראה שה-VPN שלך פועל.",
-	"health.ip.showsOnce": "יוצג אחרי שהמוריד יגיע לטראקרים או לעמיתים."
+	"health.ip.showsOnce": "יוצג אחרי שהמוריד יגיע לטראקרים או לעמיתים.",
+	"health.sections.disksFailed": "לא ניתן היה לטעון את האחסון."
 }

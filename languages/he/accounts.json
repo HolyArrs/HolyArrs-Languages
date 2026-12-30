@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "קורא את רשימת הצפייה ב־WeTrakr",
 	"accounts.sso.callbackHttp": "הכניסה לא תעבוד עם callback בכתובת http://. פתחו את HolyArrs בכתובת https:// שלו (למשל מאחורי reverse proxy) והעתיקו שוב את ה-callback.",
 	"accounts.theme.hub.resetDone": "{name} חזרה למקור",
-	"accounts.theme.hub.listFailed": "לא ניתן לקרוא את רשימת ערכות הנושא"
+	"accounts.theme.hub.listFailed": "לא ניתן לקרוא את רשימת ערכות הנושא",
+	"accounts.sso.askEmail": "בקש גם את האימייל",
+	"accounts.sso.askEmailHint": "ממלא את האימייל ב\"החשבון שלי\" לאנשים שאין להם. קודם אפשר אצל הספק שלך את ההרשאה (scope) email עבור HolyArrs. בלעדיה, חלק מהספקים מסרבים לכל התחברות יחידה, ואנשים בלי סיסמה לא יוכלו להתחבר עד שתכבה את האפשרות הזו.",
+	"accounts.account.searchFollows": "סינון כותרים במעקב",
+	"accounts.account.noFollowMatch": "שום דבר לא מתאים.",
+	"accounts.account.showAllFollows": "הצגת הכול ({count})",
+	"accounts.account.showFewerFollows": "הצגת פחות"
 }

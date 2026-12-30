@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Läser WeTrakr-bevakningslistan",
 	"accounts.sso.callbackHttp": "Inloggningen fungerar inte med en http://-callback. Öppna HolyArrs på dess https://-adress (till exempel bakom en reverse proxy) och kopiera sedan callbacken igen.",
 	"accounts.theme.hub.resetDone": "{name} är tillbaka till originalet",
-	"accounts.theme.hub.listFailed": "Kunde inte läsa temalistan"
+	"accounts.theme.hub.listFailed": "Kunde inte läsa temalistan",
+	"accounts.sso.askEmail": "Fråga även efter e-postadressen",
+	"accounts.sso.askEmailHint": "Fyller i e-postadressen i Mitt konto för personer som saknar en. Tillåt först scopet email för HolyArrs hos din leverantör. Utan det nekar vissa leverantörer varje enkel inloggning, och personer utan lösenord kan inte logga in förrän du stänger av det här.",
+	"accounts.account.searchFollows": "Filtrera följda titlar",
+	"accounts.account.noFollowMatch": "Inget matchar.",
+	"accounts.account.showAllFollows": "Visa alla ({count})",
+	"accounts.account.showFewerFollows": "Visa färre"
 }

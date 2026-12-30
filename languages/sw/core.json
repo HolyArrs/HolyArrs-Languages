@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Barua pepe",
 	"core.settings.email.about": "Seva ya barua kwa arifa na mialiko",
 	"core.settings.homeExplore.label": "Nyumbani na Gundua",
-	"core.settings.homeExplore.about": "Unachoona kwanza, na safu zipi zinaonyeshwa"
+	"core.settings.homeExplore.about": "Unachoona kwanza, na safu zipi zinaonyeshwa",
+	"core.format.hardlinksNotChecked": "Imeshindwa kukagua hardlink"
 }

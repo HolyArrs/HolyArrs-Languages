@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-pasts",
 	"core.settings.email.about": "Pasta serveris brīdinājumiem un ielūgumiem",
 	"core.settings.homeExplore.label": "Sākums un izpēte",
-	"core.settings.homeExplore.about": "Ko redzat vispirms un kuras rindas rāda"
+	"core.settings.homeExplore.about": "Ko redzat vispirms un kuras rindas rāda",
+	"core.format.hardlinksNotChecked": "Neizdevās pārbaudīt cietās saites"
 }

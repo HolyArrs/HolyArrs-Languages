@@ -182,5 +182,6 @@
 	"core.settings.email.label": "மின்னஞ்சல்",
 	"core.settings.email.about": "எச்சரிக்கைகள் மற்றும் அழைப்புகளுக்கான அஞ்சல் சர்வர்",
 	"core.settings.homeExplore.label": "முகப்பும் ஆராய்வும்",
-	"core.settings.homeExplore.about": "முதலில் நீங்கள் பார்ப்பது, எந்த வரிசைகள் தெரியும்"
+	"core.settings.homeExplore.about": "முதலில் நீங்கள் பார்ப்பது, எந்த வரிசைகள் தெரியும்",
+	"core.format.hardlinksNotChecked": "ஹார்ட்லிங்க்குகளைச் சரிபார்க்க முடியவில்லை"
 }

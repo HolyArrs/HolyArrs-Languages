@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Эл. почта",
 	"core.settings.email.about": "Почтовый сервер для оповещений и приглашений",
 	"core.settings.homeExplore.label": "Главная и обзор",
-	"core.settings.homeExplore.about": "Что вы видите первым и какие ряды показываются"
+	"core.settings.homeExplore.about": "Что вы видите первым и какие ряды показываются",
+	"core.format.hardlinksNotChecked": "Не удалось проверить жёсткие ссылки"
 }

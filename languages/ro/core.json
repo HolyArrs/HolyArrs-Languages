@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-mail",
 	"core.settings.email.about": "Server de e-mail pentru alerte și invitații",
 	"core.settings.homeExplore.label": "Acasă și Explorează",
-	"core.settings.homeExplore.about": "Ce vezi mai întâi și ce rânduri apar"
+	"core.settings.homeExplore.about": "Ce vezi mai întâi și ce rânduri apar",
+	"core.format.hardlinksNotChecked": "Nu s-au putut verifica hardlinkurile"
 }

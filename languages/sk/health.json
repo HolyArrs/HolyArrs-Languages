@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "rovnaká",
 	"health.ip.differentWord": "iná",
 	"health.ip.vpnOn": "Sťahovanie ide cez inú adresu ako HolyArrs. Zdá sa, že VPN je zapnutá.",
-	"health.ip.showsOnce": "Zobrazí sa, keď sa Sťahovač spojí s trackermi alebo peermi."
+	"health.ip.showsOnce": "Zobrazí sa, keď sa Sťahovač spojí s trackermi alebo peermi.",
+	"health.sections.disksFailed": "Úložisko sa nepodarilo načítať."
 }

@@ -182,5 +182,6 @@
 	"core.settings.email.label": "ઇમેઇલ",
 	"core.settings.email.about": "ચેતવણીઓ અને આમંત્રણો માટે મેઇલ સર્વર",
 	"core.settings.homeExplore.label": "હોમ અને એક્સપ્લોર",
-	"core.settings.homeExplore.about": "તમે પહેલાં શું જુઓ છો, અને કઈ હરોળ દેખાય"
+	"core.settings.homeExplore.about": "તમે પહેલાં શું જુઓ છો, અને કઈ હરોળ દેખાય",
+	"core.format.hardlinksNotChecked": "હાર્ડલિંક તપાસી શકાયા નહીં"
 }

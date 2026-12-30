@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "nenustatytas joks torrent Atsisiuntėjas",
 	"server.sources.no-usenet-downloader-is-set-up": "nenustatytas joks Usenet Atsisiuntėjas",
 	"server.sources.the-search-stopped-before-it-finished": "paieška sustojo nepasibaigusi",
-	"server.importer.the-movie-is-in-files-and-2": "filmas išskaidytas į kelis failus ({n}), o HolyArrs vienam filmui laiko vieną failą"
+	"server.importer.the-movie-is-in-files-and-2": "filmas išskaidytas į kelis failus ({n}), o HolyArrs vienam filmui laiko vieną failą",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Bibliotekos aplankas {name}: nepavyko patikrinti kietųjų nuorodų iš atsisiuntimų, todėl importuojant failai gali būti kopijuojami ({d})"
 }

@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Читання списку перегляду WeTrakr",
 	"accounts.sso.callbackHttp": "Вхід не працюватиме з callback-адресою на http://. Відкрийте HolyArrs за адресою https:// (наприклад, за зворотним проксі) і скопіюйте callback-адресу ще раз.",
 	"accounts.theme.hub.resetDone": "{name} знову в початковому вигляді",
-	"accounts.theme.hub.listFailed": "Не вдалося прочитати список тем"
+	"accounts.theme.hub.listFailed": "Не вдалося прочитати список тем",
+	"accounts.sso.askEmail": "Запитувати також пошту",
+	"accounts.sso.askEmailHint": "Заповнює пошту в розділі «Мій обліковий запис» тим, у кого її немає. Спочатку дозволь у провайдера область email для HolyArrs. Без цього деякі провайдери відхиляють кожен єдиний вхід, а люди без пароля не зможуть увійти, доки ти це не вимкнеш.",
+	"accounts.account.searchFollows": "Фільтр відстежуваних назв",
+	"accounts.account.noFollowMatch": "Нічого не збігається.",
+	"accounts.account.showAllFollows": "Показати всі ({count})",
+	"accounts.account.showFewerFollows": "Показати менше"
 }

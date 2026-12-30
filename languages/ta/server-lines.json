@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "torrent பதிவிறக்கி எதுவும் அமைக்கப்படவில்லை",
 	"server.sources.no-usenet-downloader-is-set-up": "Usenet பதிவிறக்கி எதுவும் அமைக்கப்படவில்லை",
 	"server.sources.the-search-stopped-before-it-finished": "தேடல் முடிவதற்கு முன்பே நின்றுவிட்டது",
-	"server.importer.the-movie-is-in-files-and-2": "திரைப்படம் {n} கோப்புகளாக உள்ளது, HolyArrs ஒரு திரைப்படத்துக்கு ஒரு கோப்பை மட்டுமே வைத்திருக்கும்"
+	"server.importer.the-movie-is-in-files-and-2": "திரைப்படம் {n} கோப்புகளாக உள்ளது, HolyArrs ஒரு திரைப்படத்துக்கு ஒரு கோப்பை மட்டுமே வைத்திருக்கும்",
+	"server.health.library-folder-hardlinks-from-downloads-could": "நூலகக் கோப்புறை {name}: பதிவிறக்கங்களிலிருந்து ஹார்ட்லிங்க்குகளைச் சோதிக்க முடியவில்லை, எனவே இறக்குமதிகள் நகலெடுக்கப்படலாம் ({d})"
 }

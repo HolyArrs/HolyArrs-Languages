@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-mail",
 	"core.settings.email.about": "Serveur de messagerie pour les alertes et les invitations",
 	"core.settings.homeExplore.label": "Accueil et Explorer",
-	"core.settings.homeExplore.about": "Ce que vous voyez d'abord, et quelles rangées s'affichent"
+	"core.settings.homeExplore.about": "Ce que vous voyez d'abord, et quelles rangées s'affichent",
+	"core.format.hardlinksNotChecked": "Impossible de vérifier les liens physiques"
 }

@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} ဖွင့်ထားသည်",
 	"settings.alerts.emailLead": "HolyArrs က Alert များကို အီးမေးလ်ဖြင့် ပို့ရန် သုံးသော မေးလ်ဆာဗာများ။",
 	"settings.alerts.everyPlace": "နေရာတိုင်းအတွက်",
-	"settings.alerts.secPort": "{name} (port {port})"
+	"settings.alerts.secPort": "{name} (port {port})",
+	"settings.alerts.removed": "{name} ကို ဖယ်ရှားပြီ"
 }

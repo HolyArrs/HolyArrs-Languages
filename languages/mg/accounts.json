@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "Sokafy ny WeTrakr",
 	"accounts.wetrakr.reading": "Eo am-pamakiana ny lisitra hojerena WeTrakr",
 	"accounts.theme.hub.resetDone": "Niverina amin'ny endriny voalohany ny {name}",
-	"accounts.theme.hub.listFailed": "Tsy azo novakina ny lisitry ny tema"
+	"accounts.theme.hub.listFailed": "Tsy azo novakina ny lisitry ny tema",
+	"accounts.sso.askEmail": "Angataho koa ny mailaka",
+	"accounts.sso.askEmailHint": "Mameno ny mailaka ao amin'ny Kaontiko ho an'ireo tsy manana. Avelao aloha ny scope email ho an'ny HolyArrs ao amin'ny mpamatsy anao. Raha tsy izany dia mandà ny fidirana tokana rehetra ny mpamatsy sasany, ary tsy afaka miditra ny olona tsy manana tenimiafina mandra-pamonoanao an'ity.",
+	"accounts.account.searchFollows": "Sivano ny lohateny arahina",
+	"accounts.account.noFollowMatch": "Tsy misy mifanaraka.",
+	"accounts.account.showAllFollows": "Asehoy daholo ({count})",
+	"accounts.account.showFewerFollows": "Asehoy vitsivitsy kokoa"
 }

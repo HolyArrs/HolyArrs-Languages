@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "相同",
 	"health.ip.differentWord": "不同",
 	"health.ip.vpnOn": "下载走的地址与 HolyArrs 不同。你的 VPN 看起来已开启。",
-	"health.ip.showsOnce": "下载器连上 Tracker 或节点后才会显示。"
+	"health.ip.showsOnce": "下载器连上 Tracker 或节点后才会显示。",
+	"health.sections.disksFailed": "无法加载存储信息。"
 }

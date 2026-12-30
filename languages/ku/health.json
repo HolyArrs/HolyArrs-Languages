@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "heman",
 	"health.ip.differentWord": "cuda",
 	"health.ip.vpnOn": "Daxistin bi navnîşaneke cuda ji ya HolyArrs diçin. VPN a te çalak xuya dike.",
-	"health.ip.showsOnce": "Dema ku sepana daxistinê bigihîje trackeran an peeran xuya dibe."
+	"health.ip.showsOnce": "Dema ku sepana daxistinê bigihîje trackeran an peeran xuya dibe.",
+	"health.sections.disksFailed": "Embar nehat barkirin."
 }

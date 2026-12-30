@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "WeTrakr-kijklijst lezen",
 	"accounts.sso.callbackHttp": "Inloggen werkt niet met een http://-callback. Open HolyArrs op het https://-adres (bijvoorbeeld achter een reverse proxy) en kopieer de callback opnieuw.",
 	"accounts.theme.hub.resetDone": "{name} is weer het origineel",
-	"accounts.theme.hub.listFailed": "Kon de themalijst niet lezen"
+	"accounts.theme.hub.listFailed": "Kon de themalijst niet lezen",
+	"accounts.sso.askEmail": "Ook om het e-mailadres vragen",
+	"accounts.sso.askEmailHint": "Vult het e-mailadres in Mijn account in voor mensen die er geen hebben. Sta eerst de scope email voor HolyArrs toe bij je provider. Zonder die scope weigeren sommige providers elke single sign-on, en mensen zonder wachtwoord kunnen zich niet aanmelden totdat je dit uitschakelt.",
+	"accounts.account.searchFollows": "Gevolgde titels filteren",
+	"accounts.account.noFollowMatch": "Niets komt overeen.",
+	"accounts.account.showAllFollows": "Alles tonen ({count})",
+	"accounts.account.showFewerFollows": "Minder tonen"
 }

@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "torrent ഡൗൺലോഡർ ഒന്നും സജ്ജീകരിച്ചിട്ടില്ല",
 	"server.sources.no-usenet-downloader-is-set-up": "Usenet ഡൗൺലോഡർ ഒന്നും സജ്ജീകരിച്ചിട്ടില്ല",
 	"server.sources.the-search-stopped-before-it-finished": "തിരയൽ പൂർത്തിയാകുന്നതിന് മുമ്പ് നിന്നു",
-	"server.importer.the-movie-is-in-files-and-2": "സിനിമ {n} ഫയലുകളിലായാണ്, എന്നാൽ HolyArrs ഒരു സിനിമയ്ക്ക് ഒരു ഫയലേ സൂക്ഷിക്കൂ"
+	"server.importer.the-movie-is-in-files-and-2": "സിനിമ {n} ഫയലുകളിലായാണ്, എന്നാൽ HolyArrs ഒരു സിനിമയ്ക്ക് ഒരു ഫയലേ സൂക്ഷിക്കൂ",
+	"server.health.library-folder-hardlinks-from-downloads-could": "ലൈബ്രറി ഫോൾഡർ {name}: ഡൗൺലോഡുകളിൽ നിന്നുള്ള ഹാർഡ്‌ലിങ്കുകൾ പരീക്ഷിക്കാനായില്ല, അതിനാൽ ഇമ്പോർട്ടുകൾ പകർത്തപ്പെട്ടേക്കാം ({d})"
 }

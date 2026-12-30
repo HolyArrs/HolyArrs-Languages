@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Skaitomas WeTrakr norimų žiūrėti sąrašas",
 	"accounts.sso.callbackHttp": "Prisijungimas neveiks su http:// atgaliniu adresu. Atidarykite HolyArrs jo https:// adresu (pavyzdžiui, už atvirkštinio tarpinio serverio) ir nukopijuokite atgalinį adresą iš naujo.",
 	"accounts.theme.hub.resetDone": "{name} vėl kaip originalas",
-	"accounts.theme.hub.listFailed": "Nepavyko nuskaityti temų sąrašo"
+	"accounts.theme.hub.listFailed": "Nepavyko nuskaityti temų sąrašo",
+	"accounts.sso.askEmail": "Prašyti ir el. pašto",
+	"accounts.sso.askEmailHint": "Įrašo el. paštą skiltyje Mano paskyra tiems, kurie jo neturi. Pirmiausia savo teikėjo nustatymuose leiskite HolyArrs naudoti email sritį. Be jos kai kurie teikėjai atmeta kiekvieną vienkartinį prisijungimą, o žmonės be slaptažodžio negali prisijungti, kol to neišjungsite.",
+	"accounts.account.searchFollows": "Filtruoti sekamus pavadinimus",
+	"accounts.account.noFollowMatch": "Nieko neatitinka.",
+	"accounts.account.showAllFollows": "Rodyti viską ({count})",
+	"accounts.account.showFewerFollows": "Rodyti mažiau"
 }

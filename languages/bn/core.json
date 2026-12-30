@@ -182,5 +182,6 @@
 	"core.settings.email.label": "ইমেইল",
 	"core.settings.email.about": "অ্যালার্ট ও আমন্ত্রণের জন্য মেইল সার্ভার",
 	"core.settings.homeExplore.label": "হোম ও এক্সপ্লোর",
-	"core.settings.homeExplore.about": "প্রথমে কী দেখবেন আর কোন সারি দেখাবে"
+	"core.settings.homeExplore.about": "প্রথমে কী দেখবেন আর কোন সারি দেখাবে",
+	"core.format.hardlinksNotChecked": "হার্ডলিংক যাচাই করা যায়নি"
 }

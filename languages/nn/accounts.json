@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "Opne WeTrakr",
 	"accounts.wetrakr.reading": "Les WeTrakr-ønskelista",
 	"accounts.theme.hub.resetDone": "{name} er tilbake til originalen",
-	"accounts.theme.hub.listFailed": "Kunne ikkje lese temalista"
+	"accounts.theme.hub.listFailed": "Kunne ikkje lese temalista",
+	"accounts.sso.askEmail": "Be om e-postadressa òg",
+	"accounts.sso.askEmailHint": "Fyller inn e-postadressa i Min konto for folk som ikkje har nokon. Tillat først e-postomfanget (email) for HolyArrs hos leverandøren din. Utan det nektar nokre leverandørar kvar einaste felles innlogging, og folk utan passord kan ikkje logge inn før du slår dette av.",
+	"accounts.account.searchFollows": "Filtrer titlar du følgjer",
+	"accounts.account.noFollowMatch": "Ingen treff.",
+	"accounts.account.showAllFollows": "Vis alle ({count})",
+	"accounts.account.showFewerFollows": "Vis færre"
 }

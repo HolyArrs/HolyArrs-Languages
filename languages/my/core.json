@@ -182,5 +182,6 @@
 	"core.settings.email.label": "အီးမေးလ်",
 	"core.settings.email.about": "သတိပေးချက်များနှင့် ဖိတ်ကြားချက်များအတွက် မေးလ်ဆာဗာ",
 	"core.settings.homeExplore.label": "ပင်မနှင့် စူးစမ်းရန်",
-	"core.settings.homeExplore.about": "အရင်ဆုံး ဘာမြင်ရမလဲ၊ ဘယ်အတန်းများ ပြမလဲ"
+	"core.settings.homeExplore.about": "အရင်ဆုံး ဘာမြင်ရမလဲ၊ ဘယ်အတန်းများ ပြမလဲ",
+	"core.format.hardlinksNotChecked": "hardlink များကို စစ်ဆေး၍ မရပါ"
 }

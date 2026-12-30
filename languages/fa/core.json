@@ -182,5 +182,6 @@
 	"core.settings.email.label": "ایمیل",
 	"core.settings.email.about": "سرور ایمیل برای هشدارها و دعوت‌ها",
 	"core.settings.homeExplore.label": "خانه و کاوش",
-	"core.settings.homeExplore.about": "اول چه می‌بینی و کدام ردیف‌ها نشان داده شوند"
+	"core.settings.homeExplore.about": "اول چه می‌بینی و کدام ردیف‌ها نشان داده شوند",
+	"core.format.hardlinksNotChecked": "پیوندهای سخت بررسی نشد"
 }

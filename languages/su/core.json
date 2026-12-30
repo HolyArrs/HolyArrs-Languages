@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Email",
 	"core.settings.email.about": "Server email pikeun béwara jeung ondangan",
 	"core.settings.homeExplore.label": "Tepas & Langlang",
-	"core.settings.homeExplore.about": "Naon nu katingali pangheulana, jeung baris mana nu ditémbongkeun"
+	"core.settings.homeExplore.about": "Naon nu katingali pangheulana, jeung baris mana nu ditémbongkeun",
+	"core.format.hardlinksNotChecked": "Hardlink teu bisa dipariksa"
 }

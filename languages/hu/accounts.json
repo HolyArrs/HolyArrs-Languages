@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "WeTrakr figyelőlista beolvasása",
 	"accounts.sso.callbackHttp": "A bejelentkezés nem fog működni http:// visszahívási címmel. Nyissa meg a HolyArrs-t a https:// címén (például reverse proxy mögött), majd másolja ki újra a visszahívási címet.",
 	"accounts.theme.hub.resetDone": "{name} visszaállt az eredetire",
-	"accounts.theme.hub.listFailed": "A témalistát nem sikerült beolvasni"
+	"accounts.theme.hub.listFailed": "A témalistát nem sikerült beolvasni",
+	"accounts.sso.askEmail": "Az e-mail-címet is kérje",
+	"accounts.sso.askEmailHint": "Kitölti az e-mail-címet a Saját fiók oldalon azoknál, akiknek nincs. Előbb engedélyezze az email hatókört a HolyArrs számára a szolgáltatónál. Enélkül egyes szolgáltatók minden egyszeri bejelentkezést elutasítanak, és a jelszó nélküli személyek nem tudnak bejelentkezni, amíg ezt ki nem kapcsolja.",
+	"accounts.account.searchFollows": "Követett címek szűrése",
+	"accounts.account.noFollowMatch": "Nincs találat.",
+	"accounts.account.showAllFollows": "Mind megjelenítése ({count})",
+	"accounts.account.showFewerFollows": "Kevesebb megjelenítése"
 }

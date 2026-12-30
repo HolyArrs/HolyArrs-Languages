@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Ríomhphost",
 	"core.settings.email.about": "Freastalaí ríomhphoist le haghaidh foláireamh agus cuirí",
 	"core.settings.homeExplore.label": "Baile agus Taiscéal",
-	"core.settings.homeExplore.about": "Cad a fheiceann tú ar dtús, agus cé na rónna a thaispeántar"
+	"core.settings.homeExplore.about": "Cad a fheiceann tú ar dtús, agus cé na rónna a thaispeántar",
+	"core.format.hardlinksNotChecked": "Níorbh fhéidir na naisc chrua a sheiceáil"
 }

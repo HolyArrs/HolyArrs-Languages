@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-post",
 	"core.settings.email.about": "E-posttenar for varsel og invitasjonar",
 	"core.settings.homeExplore.label": "Heim og Utforsk",
-	"core.settings.homeExplore.about": "Kva du ser først, og kva rader som er med"
+	"core.settings.homeExplore.about": "Kva du ser først, og kva rader som er med",
+	"core.format.hardlinksNotChecked": "Kunne ikkje sjekke harde lenkjer"
 }

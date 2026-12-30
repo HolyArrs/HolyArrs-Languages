@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "nu este configurat niciun program de descărcare torrent",
 	"server.sources.no-usenet-downloader-is-set-up": "nu este configurat niciun program de descărcare Usenet",
 	"server.sources.the-search-stopped-before-it-finished": "căutarea s-a oprit înainte de a se termina",
-	"server.importer.the-movie-is-in-files-and-2": "filmul este în {n} fișiere, iar HolyArrs păstrează un singur fișier pentru un film"
+	"server.importer.the-movie-is-in-files-and-2": "filmul este în {n} fișiere, iar HolyArrs păstrează un singur fișier pentru un film",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Folderul de bibliotecă {name}: hardlinkurile din descărcări nu au putut fi testate, așa că importurile pot fi copiate ({d})"
 }

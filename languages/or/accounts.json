@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "WeTrakr ଖୋଲନ୍ତୁ",
 	"accounts.wetrakr.reading": "WeTrakr ୱାଚଲିଷ୍ଟ ପଢ଼ାଯାଉଛି",
 	"accounts.theme.hub.resetDone": "{name} ମୂଳ ରୂପକୁ ଫେରିଲା",
-	"accounts.theme.hub.listFailed": "ଥିମ ତାଲିକା ପଢ଼ି ହେଲା ନାହିଁ"
+	"accounts.theme.hub.listFailed": "ଥିମ ତାଲିକା ପଢ଼ି ହେଲା ନାହିଁ",
+	"accounts.sso.askEmail": "ଇମେଲ ମଧ୍ୟ ମାଗନ୍ତୁ",
+	"accounts.sso.askEmailHint": "ଯେଉଁମାନଙ୍କର ଇମେଲ ନାହିଁ, ସେମାନଙ୍କ “ମୋ ଆକାଉଣ୍ଟ”ରେ ଇମେଲ ଭରି ଦିଏ। ପ୍ରଥମେ ଆପଣଙ୍କ ପ୍ରୋଭାଇଡରରେ HolyArrs ପାଇଁ ଇମେଲ ସ୍କୋପ ଅନୁମତି ଦିଅନ୍ତୁ। ତାହା ନଥିଲେ କିଛି ପ୍ରୋଭାଇଡର ପ୍ରତ୍ୟେକ ସିଙ୍ଗଲ ସାଇନ-ଅନକୁ ମନା କରନ୍ତି, ଏବଂ ପାସୱାର୍ଡ ନଥିବା ଲୋକେ ଆପଣ ଏହାକୁ ବନ୍ଦ ନକରିବା ପର୍ଯ୍ୟନ୍ତ ସାଇନ-ଇନ କରିପାରିବେ ନାହିଁ।",
+	"accounts.account.searchFollows": "ଫଲୋ କରୁଥିବା ଟାଇଟଲ ଫିଲ୍ଟର କରନ୍ତୁ",
+	"accounts.account.noFollowMatch": "କିଛି ମେଳ ହେଲା ନାହିଁ।",
+	"accounts.account.showAllFollows": "ସବୁ ଦେଖାନ୍ତୁ ({count})",
+	"accounts.account.showFewerFollows": "କମ ଦେଖାନ୍ତୁ"
 }

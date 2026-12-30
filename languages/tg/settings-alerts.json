@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} фаъол аст",
 	"settings.alerts.emailLead": "Серверҳои почта, ки HolyArrs тавассути онҳо огоҳиҳоро ба почта мефиристад.",
 	"settings.alerts.everyPlace": "Барои ҳар ҷой",
-	"settings.alerts.secPort": "{name} (порти {port})"
+	"settings.alerts.secPort": "{name} (порти {port})",
+	"settings.alerts.removed": "{name} хориҷ шуд"
 }

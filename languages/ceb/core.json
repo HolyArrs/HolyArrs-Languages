@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Email",
 	"core.settings.email.about": "Mail server para sa mga alert ug imbitasyon",
 	"core.settings.homeExplore.label": "Home ug Explore",
-	"core.settings.homeExplore.about": "Unsay una nimong makita, ug unsang mga laray ang ipakita"
+	"core.settings.homeExplore.about": "Unsay una nimong makita, ug unsang mga laray ang ipakita",
+	"core.format.hardlinksNotChecked": "Wala masusi ang mga hardlink"
 }

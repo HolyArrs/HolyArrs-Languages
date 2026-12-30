@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Эл. пошта",
 	"core.settings.email.about": "Ескертулер мен шақыруларға арналған пошта сервері",
 	"core.settings.homeExplore.label": "Басты бет және шолу",
-	"core.settings.homeExplore.about": "Алдымен не көресіз және қай жолдар көрсетіледі"
+	"core.settings.homeExplore.about": "Алдымен не көресіз және қай жолдар көрсетіледі",
+	"core.format.hardlinksNotChecked": "Hardlink тексеру мүмкін болмады"
 }

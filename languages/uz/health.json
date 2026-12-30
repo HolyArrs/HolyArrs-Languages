@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "bir xil",
 	"health.ip.differentWord": "boshqa",
 	"health.ip.vpnOn": "Yuklamalar HolyArrs’dan boshqa manzil orqali o‘tadi. VPN’ingiz yoqilganga o‘xshaydi.",
-	"health.ip.showsOnce": "Yuklovchi trekerlar yoki peerlarga ulangach ko‘rinadi."
+	"health.ip.showsOnce": "Yuklovchi trekerlar yoki peerlarga ulangach ko‘rinadi.",
+	"health.sections.disksFailed": "Xotirani yuklab bo‘lmadi."
 }

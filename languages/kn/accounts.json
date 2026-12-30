@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "WeTrakr ವೀಕ್ಷಣಾ ಪಟ್ಟಿಯನ್ನು ಓದಲಾಗುತ್ತಿದೆ",
 	"accounts.sso.callbackHttp": "http:// ಕಾಲ್‌ಬ್ಯಾಕ್‌ನೊಂದಿಗೆ ಸೈನ್ ಇನ್ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ. HolyArrs ಅನ್ನು ಅದರ https:// ವಿಳಾಸದಲ್ಲಿ ತೆರೆಯಿರಿ (ಉದಾಹರಣೆಗೆ reverse proxy ಹಿಂದೆ), ನಂತರ ಕಾಲ್‌ಬ್ಯಾಕ್ ಅನ್ನು ಮತ್ತೆ ನಕಲಿಸಿ.",
 	"accounts.theme.hub.resetDone": "{name} ಮತ್ತೆ ಮೂಲ ರೂಪಕ್ಕೆ ಮರಳಿದೆ",
-	"accounts.theme.hub.listFailed": "ಥೀಮ್ ಪಟ್ಟಿಯನ್ನು ಓದಲು ಆಗಲಿಲ್ಲ"
+	"accounts.theme.hub.listFailed": "ಥೀಮ್ ಪಟ್ಟಿಯನ್ನು ಓದಲು ಆಗಲಿಲ್ಲ",
+	"accounts.sso.askEmail": "ಇಮೇಲ್ ಅನ್ನೂ ಕೇಳಿ",
+	"accounts.sso.askEmailHint": "ಇಮೇಲ್ ಇಲ್ಲದವರಿಗೆ ನನ್ನ ಖಾತೆಯಲ್ಲಿ ಇಮೇಲ್ ಅನ್ನು ತುಂಬುತ್ತದೆ. ಮೊದಲು ನಿಮ್ಮ ಪ್ರೊವೈಡರ್‌ನಲ್ಲಿ HolyArrs ಗೆ email ಸ್ಕೋಪ್ ಅನುಮತಿಸಿ. ಅದು ಇಲ್ಲದಿದ್ದರೆ, ಕೆಲವು ಪ್ರೊವೈಡರ್‌ಗಳು ಪ್ರತಿಯೊಂದು ಸಿಂಗಲ್ ಸೈನ್-ಆನ್ ಅನ್ನು ನಿರಾಕರಿಸುತ್ತವೆ, ಮತ್ತು ನೀವು ಇದನ್ನು ಆಫ್ ಮಾಡುವವರೆಗೆ ಪಾಸ್‌ವರ್ಡ್ ಇಲ್ಲದವರು ಸೈನ್ ಇನ್ ಮಾಡಲಾಗುವುದಿಲ್ಲ.",
+	"accounts.account.searchFollows": "ಫಾಲೋ ಮಾಡಿದ ಶೀರ್ಷಿಕೆಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ",
+	"accounts.account.noFollowMatch": "ಏನೂ ಹೊಂದುವುದಿಲ್ಲ.",
+	"accounts.account.showAllFollows": "ಎಲ್ಲಾ ತೋರಿಸಿ ({count})",
+	"accounts.account.showFewerFollows": "ಕಡಿಮೆ ತೋರಿಸಿ"
 }

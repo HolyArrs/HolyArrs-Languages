@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} je zapnuté",
 	"settings.alerts.emailLead": "Poštovní servery, přes které HolyArrs posílá Upozornění e-mailem.",
 	"settings.alerts.everyPlace": "Pro každé místo",
-	"settings.alerts.secPort": "{name} (port {port})"
+	"settings.alerts.secPort": "{name} (port {port})",
+	"settings.alerts.removed": "{name} odebráno"
 }

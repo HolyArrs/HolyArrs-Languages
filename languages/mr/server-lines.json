@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "कोणताही torrent डाउनलोडर सेट केलेला नाही",
 	"server.sources.no-usenet-downloader-is-set-up": "कोणताही Usenet डाउनलोडर सेट केलेला नाही",
 	"server.sources.the-search-stopped-before-it-finished": "शोध पूर्ण होण्यापूर्वीच थांबला",
-	"server.importer.the-movie-is-in-files-and-2": "चित्रपट {n} फाइलमध्ये आहे, पण HolyArrs एका चित्रपटासाठी एकच फाइल ठेवते"
+	"server.importer.the-movie-is-in-files-and-2": "चित्रपट {n} फाइलमध्ये आहे, पण HolyArrs एका चित्रपटासाठी एकच फाइल ठेवते",
+	"server.health.library-folder-hardlinks-from-downloads-could": "लायब्ररी फोल्डर {name}: डाउनलोडमधून हार्डलिंक तपासता आल्या नाहीत, त्यामुळे इम्पोर्ट कॉपी होऊ शकतात ({d})"
 }

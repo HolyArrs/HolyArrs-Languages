@@ -182,5 +182,6 @@
 	"core.settings.email.label": "אימייל",
 	"core.settings.email.about": "שרת דואר להתראות ולהזמנות",
 	"core.settings.homeExplore.label": "בית וגילוי",
-	"core.settings.homeExplore.about": "מה רואים קודם, ואילו שורות מוצגות"
+	"core.settings.homeExplore.about": "מה רואים קודם, ואילו שורות מוצגות",
+	"core.format.hardlinksNotChecked": "לא ניתן היה לבדוק קישורים קשיחים"
 }

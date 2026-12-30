@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Mailaka",
 	"core.settings.email.about": "Lohamilina mailaka ho an'ny fampilazana sy ny fanasana",
 	"core.settings.homeExplore.label": "Fandraisana sy Fitsidihana",
-	"core.settings.homeExplore.about": "Izay hitanao voalohany, sy ny andalana aseho"
+	"core.settings.homeExplore.about": "Izay hitanao voalohany, sy ny andalana aseho",
+	"core.format.hardlinksNotChecked": "Tsy voamarina ny hardlink"
 }

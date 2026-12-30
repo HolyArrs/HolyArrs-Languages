@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Имейл",
 	"core.settings.email.about": "Пощенски сървър за известия и покани",
 	"core.settings.homeExplore.label": "Начало и Разгледай",
-	"core.settings.homeExplore.about": "Какво виждате първо и кои редове се показват"
+	"core.settings.homeExplore.about": "Какво виждате първо и кои редове се показват",
+	"core.format.hardlinksNotChecked": "Твърдите връзки не можаха да се проверят"
 }

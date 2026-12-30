@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "هیچ دانلودر تورنتی راه‌اندازی نشده است",
 	"server.sources.no-usenet-downloader-is-set-up": "هیچ دانلودر Usenet راه‌اندازی نشده است",
 	"server.sources.the-search-stopped-before-it-finished": "جستجو پیش از تمام شدن متوقف شد",
-	"server.importer.the-movie-is-in-files-and-2": "فیلم در {n} فایل است و HolyArrs برای هر فیلم یک فایل نگه می‌دارد"
+	"server.importer.the-movie-is-in-files-and-2": "فیلم در {n} فایل است و HolyArrs برای هر فیلم یک فایل نگه می‌دارد",
+	"server.health.library-folder-hardlinks-from-downloads-could": "پوشه کتابخانه {name}: آزمایش پیوند سخت از دانلودها ممکن نشد، پس ممکن است فایل‌های واردشده کپی شوند ({d})"
 }

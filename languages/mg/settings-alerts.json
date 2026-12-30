@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "Mandeha ny {name}",
 	"settings.alerts.emailLead": "Ny lohamilina mailaka ampiasain'ny HolyArrs handefasana ny fampilazana amin'ny mailaka.",
 	"settings.alerts.everyPlace": "Ho an'ny toerana rehetra",
-	"settings.alerts.secPort": "{name} (port {port})"
+	"settings.alerts.secPort": "{name} (port {port})",
+	"settings.alerts.removed": "Nesorina i {name}"
 }

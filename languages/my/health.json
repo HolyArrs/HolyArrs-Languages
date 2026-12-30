@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "တူညီ",
 	"health.ip.differentWord": "မတူ",
 	"health.ip.vpnOn": "ဒေါင်းလုဒ်များသည် HolyArrs နှင့် မတူသော လိပ်စာမှ သွားနေသည်။ သင့် VPN ဖွင့်ထားပုံရသည်။",
-	"health.ip.showsOnce": "Downloader က tracker သို့မဟုတ် peer များထံ ရောက်ပြီးမှ ပြမည်။"
+	"health.ip.showsOnce": "Downloader က tracker သို့မဟုတ် peer များထံ ရောက်ပြီးမှ ပြမည်။",
+	"health.sections.disksFailed": "သိုလှောင်ခန်းကို ဖွင့်၍ မရပါ။"
 }

@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "није подешен ниједан торент преузимач",
 	"server.sources.no-usenet-downloader-is-set-up": "није подешен ниједан Usenet преузимач",
 	"server.sources.the-search-stopped-before-it-finished": "претрага је стала пре него што се завршила",
-	"server.importer.the-movie-is-in-files-and-2": "филм је подељен у датотеке ({n}), а HolyArrs чува једну датотеку по филму"
+	"server.importer.the-movie-is-in-files-and-2": "филм је подељен у датотеке ({n}), а HolyArrs чува једну датотеку по филму",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Фасцикла библиотеке {name}: чврсте везе из преузимања нису могле да се тестирају, па се увози можда копирају ({d})"
 }

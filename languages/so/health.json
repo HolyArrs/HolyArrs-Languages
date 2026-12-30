@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "isku mid",
 	"health.ip.differentWord": "kala duwan",
 	"health.ip.vpnOn": "Soo dejintu waxay martaa ciwaan ka duwan kan HolyArrs. VPN-kaagu wuxuu u muuqdaa inuu daaran yahay.",
-	"health.ip.showsOnce": "Wuxuu soo muuqanayaa marka soo-dejiyuhu gaaro tracker-ro ama peer-ro."
+	"health.ip.showsOnce": "Wuxuu soo muuqanayaa marka soo-dejiyuhu gaaro tracker-ro ama peer-ro.",
+	"health.sections.disksFailed": "Kaydka lama soo rari karin."
 }

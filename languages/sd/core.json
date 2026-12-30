@@ -182,5 +182,6 @@
 	"core.settings.email.label": "اي ميل",
 	"core.settings.email.about": "الرٽن ۽ دعوتن لاءِ ميل سرور",
 	"core.settings.homeExplore.label": "هوم ۽ دريافت ڪريو",
-	"core.settings.homeExplore.about": "توهان کي پهرين ڇا نظر اچي، ۽ ڪهڙيون لائينون ڏيکارجن"
+	"core.settings.homeExplore.about": "توهان کي پهرين ڇا نظر اچي، ۽ ڪهڙيون لائينون ڏيکارجن",
+	"core.format.hardlinksNotChecked": "هارڊ لنڪ چيڪ نه ٿي سگھيا"
 }

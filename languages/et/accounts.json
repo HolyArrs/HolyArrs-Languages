@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "WeTrakri vaatamisnimekirja lugemine",
 	"accounts.sso.callbackHttp": "Sisselogimine ei tööta http:// tagasikutsumise aadressiga. Ava HolyArrs selle https:// aadressil (näiteks reverse proxy taga) ja kopeeri tagasikutsumise aadress uuesti.",
 	"accounts.theme.hub.resetDone": "{name} on taas algkujul",
-	"accounts.theme.hub.listFailed": "Teemade loendit ei saanud lugeda"
+	"accounts.theme.hub.listFailed": "Teemade loendit ei saanud lugeda",
+	"accounts.sso.askEmail": "Küsi ka e-posti aadressi",
+	"accounts.sso.askEmailHint": "Täidab e-posti aadressi vaates Minu konto inimestel, kellel seda pole. Luba kõigepealt oma pakkuja juures HolyArrsile email-skoop. Ilma selleta keelduvad mõned pakkujad igast ühtsest sisselogimisest ja paroolita inimesed ei saa sisse logida enne, kui selle välja lülitad.",
+	"accounts.account.searchFollows": "Filtreeri jälgitavaid pealkirju",
+	"accounts.account.noFollowMatch": "Midagi ei sobi.",
+	"accounts.account.showAllFollows": "Näita kõiki ({count})",
+	"accounts.account.showFewerFollows": "Näita vähem"
 }

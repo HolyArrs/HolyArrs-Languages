@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "WeTrakr izleme listesi okunuyor",
 	"accounts.sso.callbackHttp": "Oturum açma http:// geri çağrısıyla çalışmaz. HolyArrs'ı https:// adresinden açın (örneğin bir ters proxy arkasında), sonra geri çağrı adresini yeniden kopyalayın.",
 	"accounts.theme.hub.resetDone": "{name} özgün hâline döndü",
-	"accounts.theme.hub.listFailed": "Tema listesi okunamadı"
+	"accounts.theme.hub.listFailed": "Tema listesi okunamadı",
+	"accounts.sso.askEmail": "E-posta adresini de iste",
+	"accounts.sso.askEmailHint": "E-postası olmayanların Hesabım bölümündeki e-posta adresini doldurur. Önce sağlayıcında HolyArrs için email kapsamına izin ver. Bu olmadan bazı sağlayıcılar her tek oturum açmayı reddeder ve parolası olmayanlar sen bunu kapatana kadar giriş yapamaz.",
+	"accounts.account.searchFollows": "Takip edilen yapımları filtrele",
+	"accounts.account.noFollowMatch": "Eşleşen bir şey yok.",
+	"accounts.account.showAllFollows": "Tümünü göster ({count})",
+	"accounts.account.showFewerFollows": "Daha az göster"
 }

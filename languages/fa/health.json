@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "یکسان",
 	"health.ip.differentWord": "متفاوت",
 	"health.ip.vpnOn": "دانلودها از نشانی‌ای غیر از نشانی HolyArrs رد می‌شوند. به نظر می‌رسد VPN روشن است.",
-	"health.ip.showsOnce": "وقتی دانلودر به ردیاب‌ها یا peerها برسد نمایش داده می‌شود."
+	"health.ip.showsOnce": "وقتی دانلودر به ردیاب‌ها یا peerها برسد نمایش داده می‌شود.",
+	"health.sections.disksFailed": "فضای ذخیره‌سازی بارگیری نشد."
 }

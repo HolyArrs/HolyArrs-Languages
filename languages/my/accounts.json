@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "WeTrakr ကြည့်ရန်စာရင်းကို ဖတ်နေသည်",
 	"accounts.sso.callbackHttp": "http:// callback နှင့် sign-in အလုပ်မလုပ်ပါ။ HolyArrs ကို ၎င်း၏ https:// လိပ်စာဖြင့် (ဥပမာ reverse proxy နောက်ကွယ်တွင်) ဖွင့်ပြီး callback ကို ထပ်မံကူးယူပါ။",
 	"accounts.theme.hub.resetDone": "{name} ကို မူရင်းအတိုင်း ပြန်ထားပြီး",
-	"accounts.theme.hub.listFailed": "အပြင်အဆင်စာရင်းကို ဖတ်၍ မရပါ"
+	"accounts.theme.hub.listFailed": "အပြင်အဆင်စာရင်းကို ဖတ်၍ မရပါ",
+	"accounts.sso.askEmail": "အီးမေးလ်ကိုပါ တောင်းရန်",
+	"accounts.sso.askEmailHint": "အီးမေးလ် မရှိသူများအတွက် ကျွန်ုပ်၏ အကောင့် တွင် အီးမေးလ် ဖြည့်ပေးသည်။ ပထမဦးစွာ သင့် provider တွင် HolyArrs အတွက် email scope ကို ခွင့်ပြုပါ။ ၎င်းမရှိလျှင် အချို့ provider များသည် တစ်ခါတည်း ဝင်ရောက်မှု တိုင်းကို ငြင်းပယ်ပြီး စကားဝှက် မရှိသူများသည် ဤအရာကို ပိတ်သည်အထိ ဝင်ရောက်၍ မရပါ။",
+	"accounts.account.searchFollows": "Follow လုပ်ထားသော ခေါင်းစဉ်များကို စစ်ထုတ်ရန်",
+	"accounts.account.noFollowMatch": "ဘာမှ မကိုက်ညီပါ။",
+	"accounts.account.showAllFollows": "အားလုံး ပြရန် ({count})",
+	"accounts.account.showFewerFollows": "နည်းနည်းသာ ပြရန်"
 }

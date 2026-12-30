@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "WeTrakr واچ لسٹ پڑھی جا رہی ہے",
 	"accounts.sso.callbackHttp": "http:// کال بیک کے ساتھ سائن اِن کام نہیں کرے گا۔ HolyArrs کو اس کے https:// ایڈریس پر کھولیں (مثلاً ریورس پراکسی کے پیچھے)، پھر کال بیک دوبارہ کاپی کریں۔",
 	"accounts.theme.hub.resetDone": "{name} اصل حالت میں واپس آ گئی",
-	"accounts.theme.hub.listFailed": "تھیم فہرست پڑھی نہیں جا سکی"
+	"accounts.theme.hub.listFailed": "تھیم فہرست پڑھی نہیں جا سکی",
+	"accounts.sso.askEmail": "ای میل بھی مانگیں",
+	"accounts.sso.askEmailHint": "جن لوگوں کے پاس ای میل نہیں، ان کے لیے میرا اکاؤنٹ میں ای میل بھر دیتا ہے۔ پہلے اپنے پرووائیڈر پر HolyArrs کے لیے email اسکوپ کی اجازت دیں۔ اس کے بغیر کچھ پرووائیڈر ہر سنگل سائن آن رد کر دیتے ہیں، اور بغیر پاس ورڈ والے لوگ تب تک سائن اِن نہیں کر سکتے جب تک آپ اسے بند نہ کریں۔",
+	"accounts.account.searchFollows": "فالو کیے گئے ٹائٹل فلٹر کریں",
+	"accounts.account.noFollowMatch": "کچھ بھی نہیں ملا۔",
+	"accounts.account.showAllFollows": "سب دکھائیں ({count})",
+	"accounts.account.showFewerFollows": "کم دکھائیں"
 }

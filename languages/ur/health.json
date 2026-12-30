@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "ایک جیسا",
 	"health.ip.differentWord": "مختلف",
 	"health.ip.vpnOn": "ڈاؤن لوڈز HolyArrs سے مختلف پتے سے گزرتے ہیں۔ لگتا ہے آپ کا VPN آن ہے۔",
-	"health.ip.showsOnce": "ڈاؤن لوڈر کے ٹریکرز یا پیئرز تک پہنچنے پر دکھائی دے گا۔"
+	"health.ip.showsOnce": "ڈاؤن لوڈر کے ٹریکرز یا پیئرز تک پہنچنے پر دکھائی دے گا۔",
+	"health.sections.disksFailed": "اسٹوریج لوڈ نہیں ہو سکی۔"
 }

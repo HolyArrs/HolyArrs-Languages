@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "ເປີດ WeTrakr",
 	"accounts.wetrakr.reading": "ກຳລັງອ່ານລາຍຊື່ຢາກເບິ່ງ WeTrakr",
 	"accounts.theme.hub.resetDone": "{name} ກັບເປັນແບບເດີມແລ້ວ",
-	"accounts.theme.hub.listFailed": "ອ່ານລາຍຊື່ຮູບແບບສີສັນບໍ່ສຳເລັດ"
+	"accounts.theme.hub.listFailed": "ອ່ານລາຍຊື່ຮູບແບບສີສັນບໍ່ສຳເລັດ",
+	"accounts.sso.askEmail": "ຂໍອີເມລນຳ",
+	"accounts.sso.askEmailHint": "ຕື່ມອີເມລໃນ ບັນຊີຂອງຂ້ອຍ ໃຫ້ຄົນທີ່ຍັງບໍ່ມີ. ໃຫ້ອະນຸຍາດ scope email ສຳລັບ HolyArrs ຢູ່ຜູ້ໃຫ້ບໍລິການຂອງທ່ານກ່ອນ. ຖ້າບໍ່ມີ, ຜູ້ໃຫ້ບໍລິການບາງແຫ່ງຈະປະຕິເສດການເຂົ້າສູ່ລະບົບຄັ້ງດຽວທຸກຄັ້ງ ແລະ ຄົນທີ່ບໍ່ມີລະຫັດຜ່ານຈະເຂົ້າສູ່ລະບົບບໍ່ໄດ້ຈົນກວ່າທ່ານຈະປິດຕົວເລືອກນີ້.",
+	"accounts.account.searchFollows": "ກັ່ນຕອງເລື່ອງທີ່ຕິດຕາມ",
+	"accounts.account.noFollowMatch": "ບໍ່ມີຫຍັງກົງກັນ.",
+	"accounts.account.showAllFollows": "ສະແດງທັງໝົດ ({count})",
+	"accounts.account.showFewerFollows": "ສະແດງໜ້ອຍລົງ"
 }

@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "WeTrakr үзэх жагсаалтыг уншиж байна",
 	"accounts.sso.callbackHttp": "http:// callback-тай бол нэвтрэх ажиллахгүй. HolyArrs-ыг https:// хаягаар нь (жишээ нь reverse proxy-ийн ард) нээгээд callback-ийг дахин хуулна уу.",
 	"accounts.theme.hub.resetDone": "{name} эх хэлбэртээ орлоо",
-	"accounts.theme.hub.listFailed": "Загварын жагсаалтыг уншиж чадсангүй"
+	"accounts.theme.hub.listFailed": "Загварын жагсаалтыг уншиж чадсангүй",
+	"accounts.sso.askEmail": "Имэйлийг мөн асуух",
+	"accounts.sso.askEmailHint": "Имэйлгүй хүмүүсийн «Миний бүртгэл» хэсэгт имэйлийг бөглөнө. Эхлээд үйлчилгээ үзүүлэгч дээрээ HolyArrs-д email scope-ийг зөвшөөрнө үү. Үүнгүйгээр зарим үйлчилгээ үзүүлэгч нэг удаагийн нэвтрэлт бүрийг татгалздаг бөгөөд нууц үггүй хүмүүс үүнийг унтраах хүртэл нэвтэрч чадахгүй.",
+	"accounts.account.searchFollows": "Дагаж буй гарчгуудыг шүүх",
+	"accounts.account.noFollowMatch": "Юу ч таарахгүй.",
+	"accounts.account.showAllFollows": "Бүгдийг харуулах ({count})",
+	"accounts.account.showFewerFollows": "Цөөнийг харуулах"
 }
