@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Posta",
 	"core.settings.email.about": "Abisu eta gonbidapenetarako posta-zerbitzaria",
 	"core.settings.homeExplore.label": "Hasiera eta Arakatu",
-	"core.settings.homeExplore.about": "Lehenik zer ikusten duzun, eta zein errenkada agertzen diren"
+	"core.settings.homeExplore.about": "Lehenik zer ikusten duzun, eta zein errenkada agertzen diren",
+	"core.format.hardlinksNotChecked": "Ezin izan dira hardlinkak egiaztatu"
 }

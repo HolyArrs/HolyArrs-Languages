@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "WeTrakr veke",
 	"accounts.wetrakr.reading": "Lîsteya temaşeyê ya WeTrakr tê xwendin",
 	"accounts.theme.hub.resetDone": "{name} vegeriya ya orîjînal",
-	"accounts.theme.hub.listFailed": "Lîsteya temayan nehat xwendin"
+	"accounts.theme.hub.listFailed": "Lîsteya temayan nehat xwendin",
+	"accounts.sso.askEmail": "E-nameyê jî bixwaze",
+	"accounts.sso.askEmailHint": "Ji bo kesên ku e-nameya wan tune ye, e-nameyê di Hesabê min de tijî dike. Pêşî li cem pêşkêşkarê xwe destûrê bide scope ya email ji bo HolyArrs. Bêyî vê, hin pêşkêşkar her têketina yekane red dikin, û kesên bê şîfre nikarin têkevin heta ku tu vê vemirînî.",
+	"accounts.account.searchFollows": "Sernavên şopandî parzûn bike",
+	"accounts.account.noFollowMatch": "Tiştek li hev nayê.",
+	"accounts.account.showAllFollows": "Hemûyan nîşan bide ({count})",
+	"accounts.account.showFewerFollows": "Kêmtir nîşan bide"
 }

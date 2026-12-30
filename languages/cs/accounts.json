@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Čtení seznamu ke zhlédnutí na WeTrakru",
 	"accounts.sso.callbackHttp": "Přihlášení nebude fungovat s adresou zpětného volání http://. Otevřete HolyArrs na jeho adrese https:// (například za reverzní proxy) a adresu zpětného volání zkopírujte znovu.",
 	"accounts.theme.hub.resetDone": "Obnoven originál: {name}",
-	"accounts.theme.hub.listFailed": "Seznam motivů se nepodařilo načíst"
+	"accounts.theme.hub.listFailed": "Seznam motivů se nepodařilo načíst",
+	"accounts.sso.askEmail": "Žádat také o e-mail",
+	"accounts.sso.askEmailHint": "Vyplní e-mail v části Můj účet lidem, kteří žádný nemají. Nejdřív u svého poskytovatele povolte pro HolyArrs rozsah email. Bez něj někteří poskytovatelé odmítnou každé jednotné přihlášení a lidé bez hesla se nepřihlásí, dokud tuto volbu nevypnete.",
+	"accounts.account.searchFollows": "Filtrovat sledované tituly",
+	"accounts.account.noFollowMatch": "Nic neodpovídá.",
+	"accounts.account.showAllFollows": "Zobrazit vše ({count})",
+	"accounts.account.showFewerFollows": "Zobrazit méně"
 }

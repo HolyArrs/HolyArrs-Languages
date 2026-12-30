@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Correo",
 	"core.settings.email.about": "Servidor de correo para avisos e invitaciones",
 	"core.settings.homeExplore.label": "Inicio y Explorar",
-	"core.settings.homeExplore.about": "Lo que ves primero y qué filas se muestran"
+	"core.settings.homeExplore.about": "Lo que ves primero y qué filas se muestran",
+	"core.format.hardlinksNotChecked": "No se pudieron comprobar los enlaces duros"
 }

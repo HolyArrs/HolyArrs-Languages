@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "Iftaħ WeTrakr",
 	"accounts.wetrakr.reading": "Qed jaqra l-watchlist ta' WeTrakr",
 	"accounts.theme.hub.resetDone": "{name}: lura għall-oriġinal",
-	"accounts.theme.hub.listFailed": "Ma setax jaqra l-lista tat-temi"
+	"accounts.theme.hub.listFailed": "Ma setax jaqra l-lista tat-temi",
+	"accounts.sso.askEmail": "Itlob l-email ukoll",
+	"accounts.sso.askEmailHint": "Timla l-email f'Il-kont tiegħi għan-nies li m'għandhom l-ebda waħda. L-ewwel ippermetti l-iscope email għal HolyArrs għand il-fornitur tiegħek. Mingħajru, xi fornituri jirrifjutaw kull dħul uniku, u nies mingħajr password ma jistgħux jidħlu sakemm titfi din.",
+	"accounts.account.searchFollows": "Iffiltra t-titli li qed issegwi",
+	"accounts.account.noFollowMatch": "Xejn ma jaqbel.",
+	"accounts.account.showAllFollows": "Uri kollox ({count})",
+	"accounts.account.showFewerFollows": "Uri inqas"
 }

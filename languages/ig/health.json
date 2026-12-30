@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "otu ihe ahụ",
 	"health.ip.differentWord": "dị iche",
 	"health.ip.vpnOn": "Mbudata na-esi n'adreesị dị iche na nke HolyArrs. O yiri ka VPN gị na-arụ ọrụ.",
-	"health.ip.showsOnce": "Ọ ga-apụta mgbe ngwa mbudata ruru traka ma ọ bụ ndị ibe."
+	"health.ip.showsOnce": "Ọ ga-apụta mgbe ngwa mbudata ruru traka ma ọ bụ ndị ibe.",
+	"health.sections.disksFailed": "Enweghị ike ibunye ebe nchekwa."
 }

@@ -182,5 +182,6 @@
 	"core.settings.email.label": "ელფოსტა",
 	"core.settings.email.about": "საფოსტო სერვერი შეტყობინებებისა და მოწვევებისთვის",
 	"core.settings.homeExplore.label": "მთავარი და აღმოჩენა",
-	"core.settings.homeExplore.about": "რას ხედავთ პირველად და რომელი რიგები ჩანს"
+	"core.settings.homeExplore.about": "რას ხედავთ პირველად და რომელი რიგები ჩანს",
+	"core.format.hardlinksNotChecked": "hardlink-ების შემოწმება ვერ მოხერხდა"
 }

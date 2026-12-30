@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "در حال خواندن فهرست تماشای WeTrakr",
 	"accounts.sso.callbackHttp": "ورود با آدرس callback از نوع http:// کار نمی‌کند. HolyArrs را با آدرس https:// آن باز کنید (مثلاً پشت یک reverse proxy)، بعد آدرس callback را دوباره کپی کنید.",
 	"accounts.theme.hub.resetDone": "{name} به حالت اصلی برگشت",
-	"accounts.theme.hub.listFailed": "خواندن فهرست پوسته‌ها ممکن نشد"
+	"accounts.theme.hub.listFailed": "خواندن فهرست پوسته‌ها ممکن نشد",
+	"accounts.sso.askEmail": "ایمیل را هم درخواست کن",
+	"accounts.sso.askEmailHint": "برای افرادی که ایمیل ندارند، ایمیل را در «حساب من» پر می‌کند. اول در ارائه‌دهنده‌ات scope ایمیل (email) را برای HolyArrs مجاز کن. بدون آن، بعضی ارائه‌دهنده‌ها همه ورودهای یکپارچه را رد می‌کنند و افراد بدون رمز عبور تا وقتی این را خاموش نکنی نمی‌توانند وارد شوند.",
+	"accounts.account.searchFollows": "فیلتر عنوان‌های دنبال‌شده",
+	"accounts.account.noFollowMatch": "چیزی مطابقت ندارد.",
+	"accounts.account.showAllFollows": "نمایش همه ({count})",
+	"accounts.account.showFewerFollows": "نمایش کمتر"
 }

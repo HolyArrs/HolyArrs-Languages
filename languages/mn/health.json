@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "ижил",
 	"health.ip.differentWord": "өөр",
 	"health.ip.vpnOn": "Татан авалт HolyArrs-аас өөр хаягаар дамжиж байна. Таны VPN асаалттай бололтой.",
-	"health.ip.showsOnce": "Татагч трекер эсвэл пийрүүдэд хүрмэгц харагдана."
+	"health.ip.showsOnce": "Татагч трекер эсвэл пийрүүдэд хүрмэгц харагдана.",
+	"health.sections.disksFailed": "Хадгалах санг ачаалж чадсангүй."
 }

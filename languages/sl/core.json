@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-pošta",
 	"core.settings.email.about": "Poštni strežnik za opozorila in povabila",
 	"core.settings.homeExplore.label": "Domov in Razišči",
-	"core.settings.homeExplore.about": "Kaj vidite najprej in katere vrstice so prikazane"
+	"core.settings.homeExplore.about": "Kaj vidite najprej in katere vrstice so prikazane",
+	"core.format.hardlinksNotChecked": "Trdih povezav ni bilo mogoče preveriti"
 }

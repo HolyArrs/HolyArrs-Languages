@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} er på",
 	"settings.alerts.emailLead": "E-posttenarane HolyArrs brukar til å sende varsel på e-post.",
 	"settings.alerts.everyPlace": "For alle stader",
-	"settings.alerts.secPort": "{name} (port {port})"
+	"settings.alerts.secPort": "{name} (port {port})",
+	"settings.alerts.removed": "{name} fjerna"
 }

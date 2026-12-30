@@ -182,5 +182,6 @@
 	"core.settings.email.label": "メール",
 	"core.settings.email.about": "通知と招待に使うメールサーバー",
 	"core.settings.homeExplore.label": "ホームと探索",
-	"core.settings.homeExplore.about": "最初に表示するものと、表示する行"
+	"core.settings.homeExplore.about": "最初に表示するものと、表示する行",
+	"core.format.hardlinksNotChecked": "ハードリンクを確認できませんでした"
 }

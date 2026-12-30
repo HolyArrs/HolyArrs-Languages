@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "WeTrakr-ի դիտելու ցանկը կարդացվում է",
 	"accounts.sso.callbackHttp": "Մուտքը չի աշխատի http:// callback-ով։ Բացեք HolyArrs-ը իր https:// հասցեով (օրինակ՝ reverse proxy-ի հետևում) և նորից պատճենեք callback-ը։",
 	"accounts.theme.hub.resetDone": "{name} թեման վերադարձավ սկզբնական տեսքին",
-	"accounts.theme.hub.listFailed": "Չհաջողվեց կարդալ թեմաների ցանկը"
+	"accounts.theme.hub.listFailed": "Չհաջողվեց կարդալ թեմաների ցանկը",
+	"accounts.sso.askEmail": "Խնդրել նաև էլ. փոստը",
+	"accounts.sso.askEmailHint": "Լրացնում է էլ. փոստը «Իմ հաշիվը» բաժնում նրանց համար, ովքեր այն չունեն։ Նախ ձեր մատակարարի մոտ թույլատրեք email scope-ը HolyArrs-ի համար։ Առանց դրա որոշ մատակարարներ մերժում են ամեն միասնական մուտք, և գաղտնաբառ չունեցող մարդիկ չեն կարող մուտք գործել, քանի դեռ չեք անջատել սա։",
+	"accounts.account.searchFollows": "Զտել հետևվող վերնագրերը",
+	"accounts.account.noFollowMatch": "Ոչինչ չի համընկնում։",
+	"accounts.account.showAllFollows": "Ցույց տալ բոլորը ({count})",
+	"accounts.account.showFewerFollows": "Ցույց տալ ավելի քիչ"
 }

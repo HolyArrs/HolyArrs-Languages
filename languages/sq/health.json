@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "e njëjtë",
 	"health.ip.differentWord": "e ndryshme",
 	"health.ip.vpnOn": "Shkarkimet kalojnë përmes një adrese tjetër nga HolyArrs. VPN-ja jote duket aktive.",
-	"health.ip.showsOnce": "Shfaqet kur Shkarkuesi arrin te tracker-at ose peer-at."
+	"health.ip.showsOnce": "Shfaqet kur Shkarkuesi arrin te tracker-at ose peer-at.",
+	"health.sections.disksFailed": "Hapësira ruajtëse nuk u ngarkua dot."
 }

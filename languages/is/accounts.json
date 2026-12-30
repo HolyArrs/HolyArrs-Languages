@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Les WeTrakr áhorfslista",
 	"accounts.sso.callbackHttp": "Innskráning virkar ekki með http:// callback. Opnaðu HolyArrs á https:// vistfanginu (til dæmis á bak við reverse proxy) og afritaðu callback aftur.",
 	"accounts.theme.hub.resetDone": "{name} er aftur eins og upprunalega",
-	"accounts.theme.hub.listFailed": "Ekki tókst að lesa þemalistann"
+	"accounts.theme.hub.listFailed": "Ekki tókst að lesa þemalistann",
+	"accounts.sso.askEmail": "Biðja líka um netfangið",
+	"accounts.sso.askEmailHint": "Fyllir út netfangið í Minn aðgangur hjá þeim sem hafa ekkert. Leyfðu fyrst email-umfangið fyrir HolyArrs hjá þjónustunni þinni. Án þess hafna sumar þjónustur hverri einustu einskráningu og fólk án lykilorðs getur ekki skráð sig inn fyrr en þú slekkur á þessu.",
+	"accounts.account.searchFollows": "Sía titla sem fylgst er með",
+	"accounts.account.noFollowMatch": "Ekkert passar.",
+	"accounts.account.showAllFollows": "Sýna allt ({count})",
+	"accounts.account.showFewerFollows": "Sýna færri"
 }

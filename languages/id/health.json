@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "sama",
 	"health.ip.differentWord": "berbeda",
 	"health.ip.vpnOn": "Unduhan lewat alamat yang berbeda dari HolyArrs. VPN Anda tampaknya aktif.",
-	"health.ip.showsOnce": "Muncul setelah Pengunduh menjangkau tracker atau peer."
+	"health.ip.showsOnce": "Muncul setelah Pengunduh menjangkau tracker atau peer.",
+	"health.sections.disksFailed": "Tidak bisa memuat penyimpanan."
 }

@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "hakuna Kipakuaji cha torrent kilichowekwa",
 	"server.sources.no-usenet-downloader-is-set-up": "hakuna Kipakuaji cha Usenet kilichowekwa",
 	"server.sources.the-search-stopped-before-it-finished": "utafutaji ulisimama kabla ya kukamilika",
-	"server.importer.the-movie-is-in-files-and-2": "filamu iko katika faili {n}, na HolyArrs huhifadhi faili moja kwa kila filamu"
+	"server.importer.the-movie-is-in-files-and-2": "filamu iko katika faili {n}, na HolyArrs huhifadhi faili moja kwa kila filamu",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Folda ya maktaba {name}: hardlink kutoka kwenye vipakuliwa hazikuweza kujaribiwa, kwa hivyo uingizaji unaweza kunakiliwa ({d})"
 }

@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "WeTrakr വാച്ച്‌ലിസ്റ്റ് വായിക്കുന്നു",
 	"accounts.sso.callbackHttp": "http:// കോൾബാക്ക് ഉപയോഗിച്ച് സൈൻ-ഇൻ പ്രവർത്തിക്കില്ല. HolyArrs അതിന്റെ https:// വിലാസത്തിൽ (ഉദാഹരണത്തിന് റിവേഴ്സ് പ്രോക്സിക്ക് പിന്നിൽ) തുറന്ന് കോൾബാക്ക് വീണ്ടും കോപ്പി ചെയ്യുക.",
 	"accounts.theme.hub.resetDone": "{name} പഴയ യഥാർത്ഥ രൂപത്തിലേക്ക് മടങ്ങി",
-	"accounts.theme.hub.listFailed": "തീം പട്ടിക വായിക്കാനായില്ല"
+	"accounts.theme.hub.listFailed": "തീം പട്ടിക വായിക്കാനായില്ല",
+	"accounts.sso.askEmail": "ഇമെയിലും ചോദിക്കുക",
+	"accounts.sso.askEmailHint": "ഇമെയിൽ ഇല്ലാത്തവർക്ക് എന്റെ അക്കൗണ്ടിൽ ഇമെയിൽ പൂരിപ്പിക്കും. ആദ്യം നിങ്ങളുടെ പ്രൊവൈഡറിൽ HolyArrs-ന് email സ്കോപ്പ് അനുവദിക്കുക. അതില്ലെങ്കിൽ ചില പ്രൊവൈഡർമാർ എല്ലാ സിംഗിൾ സൈൻ-ഓണും നിരസിക്കും, നിങ്ങൾ ഇത് ഓഫ് ചെയ്യുന്നതുവരെ പാസ്‌വേഡ് ഇല്ലാത്തവർക്ക് സൈൻ ഇൻ ചെയ്യാനാകില്ല.",
+	"accounts.account.searchFollows": "ഫോളോ ചെയ്യുന്ന ടൈറ്റിലുകൾ ഫിൽട്ടർ ചെയ്യുക",
+	"accounts.account.noFollowMatch": "ഒന്നും പൊരുത്തപ്പെടുന്നില്ല.",
+	"accounts.account.showAllFollows": "എല്ലാം കാണിക്കുക ({count})",
+	"accounts.account.showFewerFollows": "കുറച്ച് കാണിക്കുക"
 }

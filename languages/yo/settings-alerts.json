@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} wà ní títàn",
 	"settings.alerts.emailLead": "Àwọn sáfà í-meèlì tí HolyArrs ń lò láti fi ìtanilólobó ránṣẹ́ nípasẹ̀ í-meèlì.",
 	"settings.alerts.everyPlace": "Fún gbogbo ibi",
-	"settings.alerts.secPort": "{name} (pọ́ọ̀tù {port})"
+	"settings.alerts.secPort": "{name} (pọ́ọ̀tù {port})",
+	"settings.alerts.removed": "A ti yọ {name} kúrò"
 }

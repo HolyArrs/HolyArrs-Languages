@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Leyendo la lista de seguimiento de WeTrakr",
 	"accounts.sso.callbackHttp": "El inicio de sesión no funcionará con una dirección de retorno http://. Abre HolyArrs en su dirección https:// (por ejemplo, detrás de un proxy inverso) y vuelve a copiar la dirección de retorno.",
 	"accounts.theme.hub.resetDone": "{name} vuelve a ser el original",
-	"accounts.theme.hub.listFailed": "No se pudo leer la lista de temas"
+	"accounts.theme.hub.listFailed": "No se pudo leer la lista de temas",
+	"accounts.sso.askEmail": "Pedir también el correo",
+	"accounts.sso.askEmailHint": "Completa el correo en Mi cuenta a quienes no tienen uno. Primero permite el scope email para HolyArrs en tu proveedor. Sin él, algunos proveedores rechazan todos los inicios de sesión únicos, y las personas sin contraseña no podrán iniciar sesión hasta que desactives esta opción.",
+	"accounts.account.searchFollows": "Filtrar títulos seguidos",
+	"accounts.account.noFollowMatch": "Nada coincide.",
+	"accounts.account.showAllFollows": "Ver todo ({count})",
+	"accounts.account.showFewerFollows": "Ver menos"
 }

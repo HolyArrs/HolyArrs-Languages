@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "iyafana",
 	"health.ip.differentWord": "yahlukile",
 	"health.ip.vpnOn": "Iidawunlowudi zidlula kwidilesi eyahlukileyo kuleyo ye-HolyArrs. I-VPN yakho ibonakala ivuliwe.",
-	"health.ip.showsOnce": "Ivela xa isidawunlowudi sifikelele kwii-tracker okanye kwii-peer."
+	"health.ip.showsOnce": "Ivela xa isidawunlowudi sifikelele kwii-tracker okanye kwii-peer.",
+	"health.sections.disksFailed": "Akukwazekanga ukulayisha indawo yokugcina."
 }

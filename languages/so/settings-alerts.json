@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} waa la daaray",
 	"settings.alerts.emailLead": "Server-rada iimaylka ee HolyArrs u isticmaalo inuu wargelinta iimayl ku diro.",
 	"settings.alerts.everyPlace": "Meel kasta oo loo diro",
-	"settings.alerts.secPort": "{name} (port {port})"
+	"settings.alerts.secPort": "{name} (port {port})",
+	"settings.alerts.removed": "{name} waa la saaray"
 }

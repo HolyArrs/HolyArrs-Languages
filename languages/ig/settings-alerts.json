@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "A gbanyere {name}",
 	"settings.alerts.emailLead": "Sava ozi-e HolyArrs ji eziga ọkwa.",
 	"settings.alerts.everyPlace": "Maka ebe niile",
-	"settings.alerts.secPort": "{name} (pọọtụ {port})"
+	"settings.alerts.secPort": "{name} (pọọtụ {port})",
+	"settings.alerts.removed": "E wepụrụ {name}"
 }

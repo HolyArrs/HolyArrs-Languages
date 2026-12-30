@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "co-ionann",
 	"health.ip.differentWord": "eadar-dhealaichte",
 	"health.ip.vpnOn": "Thèid luchdaidhean a-nuas tro sheòladh eile seach seòladh HolyArrs. Tha coltas gu bheil an VPN agad air.",
-	"health.ip.showsOnce": "Nochdaidh e nuair a ruigeas an aplacaid luchdaidh tracaran no com-pàirtichean."
+	"health.ip.showsOnce": "Nochdaidh e nuair a ruigeas an aplacaid luchdaidh tracaran no com-pàirtichean.",
+	"health.sections.disksFailed": "Cha b’ urrainn dhuinn an stòras a luchdadh."
 }

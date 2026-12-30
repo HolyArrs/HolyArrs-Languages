@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Lendo a lista para assistir do WeTrakr",
 	"accounts.sso.callbackHttp": "O login não funciona com um callback http://. Abra o HolyArrs no endereço https:// (por exemplo, atrás de um proxy reverso) e copie o callback de novo.",
 	"accounts.theme.hub.resetDone": "{name} voltou ao original",
-	"accounts.theme.hub.listFailed": "Não foi possível ler a lista de temas"
+	"accounts.theme.hub.listFailed": "Não foi possível ler a lista de temas",
+	"accounts.sso.askEmail": "Pedir também o e-mail",
+	"accounts.sso.askEmailHint": "Preenche o e-mail em Minha conta para quem não tem nenhum. Antes, libere o escopo email para o HolyArrs no seu provedor. Sem isso, alguns provedores recusam todo login único, e quem não tem senha não consegue entrar até você desativar esta opção.",
+	"accounts.account.searchFollows": "Filtrar títulos seguidos",
+	"accounts.account.noFollowMatch": "Nada corresponde.",
+	"accounts.account.showAllFollows": "Mostrar todos ({count})",
+	"accounts.account.showFewerFollows": "Mostrar menos"
 }

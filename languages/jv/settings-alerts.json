@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} aktif",
 	"settings.alerts.emailLead": "Server email sing dianggo HolyArrs kanggo ngirim pepéling liwat email.",
 	"settings.alerts.everyPlace": "Kanggo saben tujuan",
-	"settings.alerts.secPort": "{name} (port {port})"
+	"settings.alerts.secPort": "{name} (port {port})",
+	"settings.alerts.removed": "{name} dibusak"
 }

@@ -182,5 +182,6 @@
 	"core.settings.email.label": "อีเมล",
 	"core.settings.email.about": "เมลเซิร์ฟเวอร์สำหรับการแจ้งเตือนและคำเชิญ",
 	"core.settings.homeExplore.label": "หน้าแรกและสำรวจ",
-	"core.settings.homeExplore.about": "สิ่งที่คุณเห็นก่อน และแถวที่แสดง"
+	"core.settings.homeExplore.about": "สิ่งที่คุณเห็นก่อน และแถวที่แสดง",
+	"core.format.hardlinksNotChecked": "ตรวจสอบฮาร์ดลิงก์ไม่ได้"
 }

@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "awekho uMlandi we-torrent osethiwe",
 	"server.sources.no-usenet-downloader-is-set-up": "awekho uMlandi we-Usenet osethiwe",
 	"server.sources.the-search-stopped-before-it-finished": "ukusesha kume ngaphambi kokuqeda",
-	"server.importer.the-movie-is-in-files-and-2": "imuvi isemafayeleni angu-{n}, futhi i-HolyArrs igcina ifayela elilodwa ngemuvi"
+	"server.importer.the-movie-is-in-files-and-2": "imuvi isemafayeleni angu-{n}, futhi i-HolyArrs igcina ifayela elilodwa ngemuvi",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Ifolda yomtapo {name}: ama-hardlink avela kokudawunilodiwe akakwazanga ukuhlolwa, ngakho okungenisiwe kungase kukopishwe ({d})"
 }

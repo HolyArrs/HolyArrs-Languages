@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "Malfermi WeTrakr",
 	"accounts.wetrakr.reading": "Legas la spektoliston de WeTrakr",
 	"accounts.theme.hub.resetDone": "{name} denove havas sian originalan formon",
-	"accounts.theme.hub.listFailed": "Ne eblis legi la etosliston"
+	"accounts.theme.hub.listFailed": "Ne eblis legi la etosliston",
+	"accounts.sso.askEmail": "Peti ankaŭ la retpoŝtadreson",
+	"accounts.sso.askEmailHint": "Enmetas la retpoŝtadreson en Mia konto por homoj, kiuj ne havas ĝin. Unue permesu la amplekson email por HolyArrs ĉe via provizanto. Sen ĝi kelkaj provizantoj rifuzas ĉiun unuiĝintan ensaluton, kaj homoj sen pasvorto ne povas ensaluti ĝis vi malŝaltos ĉi tion.",
+	"accounts.account.searchFollows": "Filtri sekvatajn titolojn",
+	"accounts.account.noFollowMatch": "Nenio kongruas.",
+	"accounts.account.showAllFollows": "Montri ĉiujn ({count})",
+	"accounts.account.showFewerFollows": "Montri malpli"
 }

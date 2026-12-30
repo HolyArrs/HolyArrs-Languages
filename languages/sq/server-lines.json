@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "nuk është konfiguruar asnjë Shkarkues torrent",
 	"server.sources.no-usenet-downloader-is-set-up": "nuk është konfiguruar asnjë Shkarkues Usenet",
 	"server.sources.the-search-stopped-before-it-finished": "kërkimi u ndal para se të përfundonte",
-	"server.importer.the-movie-is-in-files-and-2": "filmi është në {n} skedarë, dhe HolyArrs mban një skedar për çdo film"
+	"server.importer.the-movie-is-in-files-and-2": "filmi është në {n} skedarë, dhe HolyArrs mban një skedar për çdo film",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Dosja e bibliotekës {name}: hardlink-et nga shkarkimet nuk u testuan dot, prandaj importet mund të kopjohen ({d})"
 }

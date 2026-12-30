@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "aceeași",
 	"health.ip.differentWord": "diferită",
 	"health.ip.vpnOn": "Descărcările trec printr-o altă adresă decât HolyArrs. VPN-ul tău pare pornit.",
-	"health.ip.showsOnce": "Apare după ce programul de descărcare ajunge la trackere sau la peeri."
+	"health.ip.showsOnce": "Apare după ce programul de descărcare ajunge la trackere sau la peeri.",
+	"health.sections.disksFailed": "Nu s-a putut încărca stocarea."
 }

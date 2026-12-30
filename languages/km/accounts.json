@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "កំពុងអានបញ្ជីចង់មើល WeTrakr",
 	"accounts.sso.callbackHttp": "ការចូលនឹងមិនដំណើរការជាមួយ callback http:// ទេ។ សូមបើក HolyArrs នៅអាសយដ្ឋាន https:// របស់វា (ឧទាហរណ៍ នៅពីក្រោយ reverse proxy) រួចចម្លង callback ម្តងទៀត។",
 	"accounts.theme.hub.resetDone": "{name} បានត្រឡប់ទៅដូចដើមវិញ",
-	"accounts.theme.hub.listFailed": "មិនអាចអានបញ្ជីរចនាប័ទ្មបានទេ"
+	"accounts.theme.hub.listFailed": "មិនអាចអានបញ្ជីរចនាប័ទ្មបានទេ",
+	"accounts.sso.askEmail": "ស្នើសុំអ៊ីមែលផងដែរ",
+	"accounts.sso.askEmailHint": "បំពេញអ៊ីមែលក្នុង គណនីរបស់ខ្ញុំ សម្រាប់អ្នកដែលមិនទាន់មាន។ សូមអនុញ្ញាត scope email សម្រាប់ HolyArrs នៅអ្នកផ្ដល់របស់អ្នកជាមុនសិន។ បើគ្មានវាទេ អ្នកផ្ដល់ខ្លះបដិសេធការចូលតែមួយដងគ្រប់ពេល ហើយអ្នកដែលគ្មានពាក្យសម្ងាត់មិនអាចចូលបានទេ រហូតដល់អ្នកបិទជម្រើសនេះ។",
+	"accounts.account.searchFollows": "ត្រងចំណងជើងដែលបានតាមដាន",
+	"accounts.account.noFollowMatch": "គ្មានអ្វីត្រូវគ្នាទេ។",
+	"accounts.account.showAllFollows": "បង្ហាញទាំងអស់ ({count})",
+	"accounts.account.showFewerFollows": "បង្ហាញតិចជាងនេះ"
 }

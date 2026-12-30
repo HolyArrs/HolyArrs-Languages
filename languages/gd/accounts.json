@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "Fosgail WeTrakr",
 	"accounts.wetrakr.reading": "A’ leughadh liosta-choimhid WeTrakr",
 	"accounts.theme.hub.resetDone": "Tha {name} air ais mar a bha e an toiseach",
-	"accounts.theme.hub.listFailed": "Cha deach liosta nan ùrlaran a leughadh"
+	"accounts.theme.hub.listFailed": "Cha deach liosta nan ùrlaran a leughadh",
+	"accounts.sso.askEmail": "Iarr am post-d cuideachd",
+	"accounts.sso.askEmailHint": "Lìonaidh seo am post-d ann an An cunntas agam do dhaoine aig nach eil fear. Ceadaich an sgòp email do HolyArrs aig an t-solaraiche agad an toiseach. Às aonais, diùltaidh cuid de sholaraichean a h-uile clàradh a-steach singilte, agus chan urrainn do dhaoine gun fhacal-faire clàradh a-steach gus an cuir thu seo dheth.",
+	"accounts.account.searchFollows": "Criathraich na tiotalan a leanas tu",
+	"accounts.account.noFollowMatch": "Chan eil dad a’ freagairt.",
+	"accounts.account.showAllFollows": "Seall na h-uile ({count})",
+	"accounts.account.showFewerFollows": "Seall nas lugha"
 }

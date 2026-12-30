@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "Адкрыць WeTrakr",
 	"accounts.wetrakr.reading": "Чытаецца спіс для прагляду WeTrakr",
 	"accounts.theme.hub.resetDone": "Вернуты пачатковы выгляд: {name}",
-	"accounts.theme.hub.listFailed": "Не ўдалося прачытаць спіс тэм"
+	"accounts.theme.hub.listFailed": "Не ўдалося прачытаць спіс тэм",
+	"accounts.sso.askEmail": "Запытваць таксама электронную пошту",
+	"accounts.sso.askEmailHint": "Запаўняе электронную пошту ў «Мой уліковы запіс» тым, у каго яе няма. Спачатку дазвольце для HolyArrs вобласць доступу email у свайго правайдара. Без гэтага некаторыя правайдары адхіляюць любы адзіны ўваход, і людзі без пароля не змогуць увайсці, пакуль вы гэта не выключыце.",
+	"accounts.account.searchFollows": "Фільтраваць адсочваныя назвы",
+	"accounts.account.noFollowMatch": "Нічога не знойдзена.",
+	"accounts.account.showAllFollows": "Паказаць усе ({count})",
+	"accounts.account.showFewerFollows": "Паказаць менш"
 }

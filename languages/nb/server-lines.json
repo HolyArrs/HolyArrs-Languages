@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "ingen torrent-nedlaster er satt opp",
 	"server.sources.no-usenet-downloader-is-set-up": "ingen Usenet-nedlaster er satt opp",
 	"server.sources.the-search-stopped-before-it-finished": "søket stoppet før det var ferdig",
-	"server.importer.the-movie-is-in-files-and-2": "filmen er fordelt på {n} filer, og HolyArrs har én fil per film"
+	"server.importer.the-movie-is-in-files-and-2": "filmen er fordelt på {n} filer, og HolyArrs har én fil per film",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Bibliotekmappe {name}: hardlinker fra nedlastinger kunne ikke testes, så importer kan bli kopiert ({d})"
 }

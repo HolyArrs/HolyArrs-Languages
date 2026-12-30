@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "একে",
 	"health.ip.differentWord": "বেলেগ",
 	"health.ip.vpnOn": "ডাউনল’ডবোৰ HolyArrs এপৰ পৰা বেলেগ ঠিকনাৰে যায়। আপোনাৰ VPN অন থকা যেন লাগিছে।",
-	"health.ip.showsOnce": "ডাউনল’ডাৰে ট্ৰেকাৰ বা পিয়েৰৰ সৈতে সংযোগ কৰিলে দেখা যাব।"
+	"health.ip.showsOnce": "ডাউনল’ডাৰে ট্ৰেকাৰ বা পিয়েৰৰ সৈতে সংযোগ কৰিলে দেখা যাব।",
+	"health.sections.disksFailed": "ষ্ট’ৰেজ ল’ড কৰিব পৰা নগ’ল।"
 }

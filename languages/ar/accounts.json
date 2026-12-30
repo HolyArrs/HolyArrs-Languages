@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "جارٍ قراءة قائمة مشاهدة WeTrakr",
 	"accounts.sso.callbackHttp": "لن يعمل تسجيل الدخول مع عنوان رد اتصال يبدأ بـ http://. افتح HolyArrs على عنوانه https:// (مثلًا خلف وكيل عكسي)، ثم انسخ عنوان رد الاتصال من جديد.",
 	"accounts.theme.hub.resetDone": "عاد {name} إلى الأصل",
-	"accounts.theme.hub.listFailed": "تعذّرت قراءة قائمة السمات"
+	"accounts.theme.hub.listFailed": "تعذّرت قراءة قائمة السمات",
+	"accounts.sso.askEmail": "اطلب البريد الإلكتروني أيضًا",
+	"accounts.sso.askEmailHint": "يملأ البريد الإلكتروني في «حسابي» لمن ليس لديهم بريد. اسمح أولًا بنطاق البريد الإلكتروني (email scope) لـ HolyArrs لدى مزوّدك. بدون ذلك ترفض بعض المزوّدات كل تسجيل دخول موحّد، ولن يتمكن من لا يملك كلمة مرور من تسجيل الدخول حتى توقف هذا الخيار.",
+	"accounts.account.searchFollows": "تصفية العناوين المتابَعة",
+	"accounts.account.noFollowMatch": "لا شيء مطابق.",
+	"accounts.account.showAllFollows": "اعرض الكل ({count})",
+	"accounts.account.showFewerFollows": "عرض أقل"
 }

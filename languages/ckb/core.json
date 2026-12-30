@@ -182,5 +182,6 @@
 	"core.settings.email.label": "ئیمەیڵ",
 	"core.settings.email.about": "سێرڤەری ئیمەیڵ بۆ ئاگاداری و بانگێشت",
 	"core.settings.homeExplore.label": "سەرەتا و دۆزینەوە",
-	"core.settings.homeExplore.about": "یەکەم شت چی دەبینیت و کام ڕیزەکان پیشان دەدرێن"
+	"core.settings.homeExplore.about": "یەکەم شت چی دەبینیت و کام ڕیزەکان پیشان دەدرێن",
+	"core.format.hardlinksNotChecked": "نەتوانرا hardlink بپشکنرێت"
 }

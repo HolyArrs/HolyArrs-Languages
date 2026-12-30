@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "S'està llegint la llista de WeTrakr",
 	"accounts.sso.callbackHttp": "L'inici de sessió no funcionarà amb una adreça de retorn http://. Obre HolyArrs a la seva adreça https:// (per exemple, darrere d'un proxy invers) i torna a copiar l'adreça de retorn.",
 	"accounts.theme.hub.resetDone": "{name} torna a ser l'original",
-	"accounts.theme.hub.listFailed": "No s'ha pogut llegir la llista de temes"
+	"accounts.theme.hub.listFailed": "No s'ha pogut llegir la llista de temes",
+	"accounts.sso.askEmail": "Demana també el correu electrònic",
+	"accounts.sso.askEmailHint": "Omple el correu a El meu compte per a les persones que no en tenen. Primer permet l'àmbit email per a HolyArrs al teu proveïdor. Sense això, alguns proveïdors rebutgen tots els inicis de sessió únics, i les persones sense contrasenya no poden iniciar la sessió fins que ho desactivis.",
+	"accounts.account.searchFollows": "Filtra els títols seguits",
+	"accounts.account.noFollowMatch": "No coincideix res.",
+	"accounts.account.showAllFollows": "Mostra-ho tot ({count})",
+	"accounts.account.showFewerFollows": "Mostra'n menys"
 }

@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "heç bir torrent Yükləyicisi qurulmayıb",
 	"server.sources.no-usenet-downloader-is-set-up": "heç bir Usenet Yükləyicisi qurulmayıb",
 	"server.sources.the-search-stopped-before-it-finished": "axtarış bitməmiş dayandı",
-	"server.importer.the-movie-is-in-files-and-2": "film {n} fayldadır, HolyArrs isə bir film üçün bir fayl saxlayır"
+	"server.importer.the-movie-is-in-files-and-2": "film {n} fayldadır, HolyArrs isə bir film üçün bir fayl saxlayır",
+	"server.health.library-folder-hardlinks-from-downloads-could": "{name} kitabxana qovluğu: yükləmələrdən hardlink-lər sınanmadı, ona görə idxal edilənlər kopyalana bilər ({d})"
 }

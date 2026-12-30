@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Imèl",
 	"core.settings.email.about": "Sèvè imèl pou alèt ak envitasyon",
 	"core.settings.homeExplore.label": "Akèy ak Eksplore",
-	"core.settings.homeExplore.about": "Sa ou wè an premye, ak ki ranje ki parèt"
+	"core.settings.homeExplore.about": "Sa ou wè an premye, ak ki ranje ki parèt",
+	"core.format.hardlinksNotChecked": "Pa t ka tcheke hardlink yo"
 }

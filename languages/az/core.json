@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-poçt",
 	"core.settings.email.about": "Bildirişlər və dəvətlər üçün poçt serveri",
 	"core.settings.homeExplore.label": "Ana səhifə və Kəşf et",
-	"core.settings.homeExplore.about": "İlk nə görürsünüz və hansı sıralar göstərilir"
+	"core.settings.homeExplore.about": "İlk nə görürsünüz və hansı sıralar göstərilir",
+	"core.format.hardlinksNotChecked": "Hardlink-lər yoxlana bilmədi"
 }

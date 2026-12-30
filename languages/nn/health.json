@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "same",
 	"health.ip.differentWord": "ei anna",
 	"health.ip.vpnOn": "Nedlastingar går gjennom ei anna adresse enn HolyArrs. VPN-en din ser ut til å vere på.",
-	"health.ip.showsOnce": "Kjem fram når nedlastaren får kontakt med trackerar eller deltakarar."
+	"health.ip.showsOnce": "Kjem fram når nedlastaren får kontakt med trackerar eller deltakarar.",
+	"health.sections.disksFailed": "Kunne ikkje laste lagringa."
 }

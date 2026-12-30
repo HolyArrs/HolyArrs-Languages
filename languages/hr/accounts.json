@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Čitanje WeTrakr popisa za gledanje",
 	"accounts.sso.callbackHttp": "Prijava neće raditi s povratnim pozivom na http://. Otvorite HolyArrs na njegovoj https:// adresi (na primjer iza reverse proxyja), a zatim ponovno kopirajte povratni poziv.",
 	"accounts.theme.hub.resetDone": "{name} je opet u izvornom obliku",
-	"accounts.theme.hub.listFailed": "Popis tema nije se mogao pročitati"
+	"accounts.theme.hub.listFailed": "Popis tema nije se mogao pročitati",
+	"accounts.sso.askEmail": "Zatraži i e-poštu",
+	"accounts.sso.askEmailHint": "Popunjava e-poštu u odjeljku Moj račun osobama koje je nemaju. Najprije kod pružatelja dopusti opseg email za HolyArrs. Bez toga neki pružatelji odbijaju svaku jedinstvenu prijavu, a osobe bez lozinke ne mogu se prijaviti dok ovo ne isključiš.",
+	"accounts.account.searchFollows": "Filtriraj praćene naslove",
+	"accounts.account.noFollowMatch": "Ništa ne odgovara.",
+	"accounts.account.showAllFollows": "Prikaži sve ({count})",
+	"accounts.account.showFewerFollows": "Prikaži manje"
 }

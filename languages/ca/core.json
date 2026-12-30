@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Correu",
 	"core.settings.email.about": "Servidor de correu per a avisos i invitacions",
 	"core.settings.homeExplore.label": "Inici i Explora",
-	"core.settings.homeExplore.about": "Què veus primer i quines files es mostren"
+	"core.settings.homeExplore.about": "Què veus primer i quines files es mostren",
+	"core.format.hardlinksNotChecked": "No s'han pogut comprovar els enllaços durs"
 }

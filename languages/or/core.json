@@ -182,5 +182,6 @@
 	"core.settings.email.label": "ଇମେଲ",
 	"core.settings.email.about": "ଆଲର୍ଟ ଓ ଆମନ୍ତ୍ରଣ ପାଇଁ ମେଲ ସର୍ଭର",
 	"core.settings.homeExplore.label": "ହୋମ ଓ ଏକ୍ସପ୍ଲୋର",
-	"core.settings.homeExplore.about": "ଆପଣ ପ୍ରଥମେ କ’ଣ ଦେଖିବେ, ଏବଂ କେଉଁ ପଂକ୍ତି ଦେଖାଯିବ"
+	"core.settings.homeExplore.about": "ଆପଣ ପ୍ରଥମେ କ’ଣ ଦେଖିବେ, ଏବଂ କେଉଁ ପଂକ୍ତି ଦେଖାଯିବ",
+	"core.format.hardlinksNotChecked": "ହାର୍ଡଲିଙ୍କ ଯାଞ୍ଚ ହୋଇପାରିଲା ନାହିଁ"
 }

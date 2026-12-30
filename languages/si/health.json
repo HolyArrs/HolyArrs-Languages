@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "එකමයි",
 	"health.ip.differentWord": "වෙනස්",
 	"health.ip.vpnOn": "බාගැනීම් යන්නේ HolyArrs හි ලිපිනයට වඩා වෙනස් ලිපිනයක් හරහායි. ඔබේ VPN සක්‍රිය බව පෙනේ.",
-	"health.ip.showsOnce": "Downloader ට්‍රැකර් හෝ peers වෙත ළඟා වූ පසු පෙන්වයි."
+	"health.ip.showsOnce": "Downloader ට්‍රැකර් හෝ peers වෙත ළඟා වූ පසු පෙන්වයි.",
+	"health.sections.disksFailed": "ගබඩාව පූරණය කළ නොහැකි විය."
 }

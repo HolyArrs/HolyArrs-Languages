@@ -182,5 +182,6 @@
 	"core.settings.email.label": "इमेल",
 	"core.settings.email.about": "सूचना र निम्तोका लागि मेल सर्भर",
 	"core.settings.homeExplore.label": "गृह र अन्वेषण",
-	"core.settings.homeExplore.about": "तपाईंले पहिले के देख्नुहुन्छ, र कुन पङ्क्तिहरू देखिन्छन्"
+	"core.settings.homeExplore.about": "तपाईंले पहिले के देख्नुहुन्छ, र कुन पङ्क्तिहरू देखिन्छन्",
+	"core.format.hardlinksNotChecked": "हार्डलिङ्क जाँच गर्न सकिएन"
 }

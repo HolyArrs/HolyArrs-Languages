@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "Ablihi ang WeTrakr",
 	"accounts.wetrakr.reading": "Ginabasa ang WeTrakr watchlist",
 	"accounts.theme.hub.resetDone": "Mibalik na sa orihinal ang {name}",
-	"accounts.theme.hub.listFailed": "Wala mabasa ang listahan sa theme"
+	"accounts.theme.hub.listFailed": "Wala mabasa ang listahan sa theme",
+	"accounts.sso.askEmail": "Pangayoa usab ang email",
+	"accounts.sso.askEmailHint": "Pun-on ang email sa Akong account para sa mga tawo nga walay email. Tugoti una ang email scope para sa HolyArrs sa imong provider. Kung wala kini, ang ubang provider mobalibad sa matag single sign-on, ug ang mga tawo nga walay password dili maka-sign in hangtod imo kining palongon.",
+	"accounts.account.searchFollows": "Salaa ang mga gi-follow nga titulo",
+	"accounts.account.noFollowMatch": "Walay mitakdo.",
+	"accounts.account.showAllFollows": "Ipakita tanan ({count})",
+	"accounts.account.showFewerFollows": "Ipakita ang mas gamay"
 }

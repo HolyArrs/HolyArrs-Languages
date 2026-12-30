@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Elektron pochta",
 	"core.settings.email.about": "Ogohlantirishlar va taklifnomalar uchun pochta serveri",
 	"core.settings.homeExplore.label": "Bosh sahifa va Kashfiyot",
-	"core.settings.homeExplore.about": "Avval nimani koʻrasiz va qaysi qatorlar chiqadi"
+	"core.settings.homeExplore.about": "Avval nimani koʻrasiz va qaysi qatorlar chiqadi",
+	"core.format.hardlinksNotChecked": "Qattiq havolalarni tekshirib bo‘lmadi"
 }

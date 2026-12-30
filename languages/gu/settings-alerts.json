@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} ચાલુ છે",
 	"settings.alerts.emailLead": "HolyArrs ઇમેઇલથી Alerts મોકલવા જે મેઇલ સર્વર વાપરે છે.",
 	"settings.alerts.everyPlace": "દરેક જગ્યા માટે",
-	"settings.alerts.secPort": "{name} (પોર્ટ {port})"
+	"settings.alerts.secPort": "{name} (પોર્ટ {port})",
+	"settings.alerts.removed": "{name} દૂર કર્યું"
 }

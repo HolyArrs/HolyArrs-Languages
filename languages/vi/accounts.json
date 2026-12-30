@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Đang đọc danh sách xem WeTrakr",
 	"accounts.sso.callbackHttp": "Đăng nhập sẽ không hoạt động với callback http://. Hãy mở HolyArrs ở địa chỉ https:// (ví dụ sau reverse proxy), rồi sao chép lại callback.",
 	"accounts.theme.hub.resetDone": "{name} đã trở về bản gốc",
-	"accounts.theme.hub.listFailed": "Không đọc được danh sách chủ đề"
+	"accounts.theme.hub.listFailed": "Không đọc được danh sách chủ đề",
+	"accounts.sso.askEmail": "Yêu cầu cả email",
+	"accounts.sso.askEmailHint": "Điền email trong Tài khoản của tôi cho những người chưa có. Trước hết hãy cho phép phạm vi email cho HolyArrs ở nhà cung cấp của bạn. Nếu không, một số nhà cung cấp sẽ từ chối mọi lần đăng nhập một lần, và người không có mật khẩu sẽ không đăng nhập được cho đến khi bạn tắt tùy chọn này.",
+	"accounts.account.searchFollows": "Lọc tựa đang theo dõi",
+	"accounts.account.noFollowMatch": "Không có gì khớp.",
+	"accounts.account.showAllFollows": "Hiện tất cả ({count})",
+	"accounts.account.showFewerFollows": "Hiện ít hơn"
 }

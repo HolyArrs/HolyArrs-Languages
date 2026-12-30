@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Luetaan WeTrakr-katselulistaa",
 	"accounts.sso.callbackHttp": "Kirjautuminen ei toimi http://-paluuosoitteella. Avaa HolyArrs sen https://-osoitteessa (esimerkiksi reverse proxyn takana) ja kopioi paluuosoite uudelleen.",
 	"accounts.theme.hub.resetDone": "{name} on palautettu alkuperäiseksi",
-	"accounts.theme.hub.listFailed": "Teemaluetteloa ei voitu lukea"
+	"accounts.theme.hub.listFailed": "Teemaluetteloa ei voitu lukea",
+	"accounts.sso.askEmail": "Pyydä myös sähköpostiosoite",
+	"accounts.sso.askEmailHint": "Täyttää sähköpostiosoitteen kohtaan Oma tili niille, joilla sitä ei ole. Salli ensin email-laajuus HolyArrsille palveluntarjoajallasi. Ilman sitä jotkin palveluntarjoajat hylkäävät jokaisen kertakirjautumisen, eivätkä salasanattomat ihmiset voi kirjautua, ennen kuin poistat tämän käytöstä.",
+	"accounts.account.searchFollows": "Suodata seurattuja nimikkeitä",
+	"accounts.account.noFollowMatch": "Mikään ei täsmää.",
+	"accounts.account.showAllFollows": "Näytä kaikki ({count})",
+	"accounts.account.showFewerFollows": "Näytä vähemmän"
 }

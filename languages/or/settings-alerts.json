@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} ଚାଲୁ ଅଛି",
 	"settings.alerts.emailLead": "ଇମେଲରେ ଆଲର୍ଟ ପଠାଇବାକୁ HolyArrs ବ୍ୟବହାର କରୁଥିବା ମେଲ ସର୍ଭର।",
 	"settings.alerts.everyPlace": "ସବୁ ସ୍ଥାନ ପାଇଁ",
-	"settings.alerts.secPort": "{name} (ପୋର୍ଟ {port})"
+	"settings.alerts.secPort": "{name} (ପୋର୍ଟ {port})",
+	"settings.alerts.removed": "{name} କାଢ଼ି ଦିଆଗଲା"
 }

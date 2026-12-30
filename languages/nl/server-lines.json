@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "er is geen torrent-downloader ingesteld",
 	"server.sources.no-usenet-downloader-is-set-up": "er is geen Usenet-downloader ingesteld",
 	"server.sources.the-search-stopped-before-it-finished": "de zoekopdracht stopte voordat die klaar was",
-	"server.importer.the-movie-is-in-files-and-2": "de film staat in {n} bestanden, en HolyArrs bewaart één bestand per film"
+	"server.importer.the-movie-is-in-files-and-2": "de film staat in {n} bestanden, en HolyArrs bewaart één bestand per film",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Bibliotheekmap {name}: hardlinks vanuit downloads konden niet worden getest, dus imports worden mogelijk gekopieerd ({d})"
 }

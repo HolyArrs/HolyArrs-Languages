@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "ягон боргирандаи torrent танзим нашудааст",
 	"server.sources.no-usenet-downloader-is-set-up": "ягон боргирандаи Usenet танзим нашудааст",
 	"server.sources.the-search-stopped-before-it-finished": "ҷустуҷӯ пеш аз анҷом ёфтан қатъ шуд",
-	"server.importer.the-movie-is-in-files-and-2": "филм дар {n} файл аст, ва HolyArrs барои як филм як файл нигоҳ медорад"
+	"server.importer.the-movie-is-in-files-and-2": "филм дар {n} файл аст, ва HolyArrs барои як филм як файл нигоҳ медорад",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Ҷузвдони китобхона {name}: пайвандҳои сахт аз боргириҳо санҷида нашуданд, бинобар ин ҳангоми воридот файлҳо метавонанд нусхабардорӣ шаванд ({d})"
 }

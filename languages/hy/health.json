@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "նույնն է",
 	"health.ip.differentWord": "տարբեր է",
 	"health.ip.vpnOn": "Ներբեռնումներն անցնում են HolyArrs-ից տարբեր հասցեով։ Կարծես ձեր VPN-ը միացված է։",
-	"health.ip.showsOnce": "Կցուցադրվի, երբ Ներբեռնիչը հասնի թրեքերներին կամ փիրերին։"
+	"health.ip.showsOnce": "Կցուցադրվի, երբ Ներբեռնիչը հասնի թրեքերներին կամ փիրերին։",
+	"health.sections.disksFailed": "Չհաջողվեց բեռնել պահոցը։"
 }

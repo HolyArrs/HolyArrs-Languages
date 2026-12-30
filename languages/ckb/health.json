@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "وەک یەک",
 	"health.ip.differentWord": "جیاواز",
 	"health.ip.vpnOn": "داگرتنەکان بە ناونیشانێکی جیاواز لە ناونیشانی HolyArrs دەڕۆن. وا دیارە VPN چالاکە.",
-	"health.ip.showsOnce": "کاتێک ئەپی داگرتنەکە دەگاتە تراکەر یان هاوبەشەکان دەردەکەوێت."
+	"health.ip.showsOnce": "کاتێک ئەپی داگرتنەکە دەگاتە تراکەر یان هاوبەشەکان دەردەکەوێت.",
+	"health.sections.disksFailed": "نەتوانرا کۆگا بار بکرێت."
 }

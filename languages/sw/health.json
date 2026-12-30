@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "sawa",
 	"health.ip.differentWord": "tofauti",
 	"health.ip.vpnOn": "Vipakuliwa hupitia anwani tofauti na ya HolyArrs. VPN yako inaonekana imewashwa.",
-	"health.ip.showsOnce": "Inaonekana Kipakuaji kikifikia tracker au peers."
+	"health.ip.showsOnce": "Inaonekana Kipakuaji kikifikia tracker au peers.",
+	"health.sections.disksFailed": "Imeshindwa kupakia hifadhi."
 }

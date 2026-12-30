@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "نفسه",
 	"health.ip.differentWord": "مختلف",
 	"health.ip.vpnOn": "تمر التنزيلات عبر عنوان مختلف عن عنوان HolyArrs. يبدو أن VPN يعمل.",
-	"health.ip.showsOnce": "يظهر بعد أن يصل برنامج التنزيل إلى المتتبعات أو الأقران."
+	"health.ip.showsOnce": "يظهر بعد أن يصل برنامج التنزيل إلى المتتبعات أو الأقران.",
+	"health.sections.disksFailed": "تعذّر تحميل التخزين."
 }

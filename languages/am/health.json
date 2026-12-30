@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "ተመሳሳይ",
 	"health.ip.differentWord": "የተለየ",
 	"health.ip.vpnOn": "ውርዶች ከHolyArrs በተለየ አድራሻ ያልፋሉ። VPNዎ የበራ ይመስላል።",
-	"health.ip.showsOnce": "አውራጁ ትራከሮችን ወይም አቻዎችን ሲያገኝ ይታያል።"
+	"health.ip.showsOnce": "አውራጁ ትራከሮችን ወይም አቻዎችን ሲያገኝ ይታያል።",
+	"health.sections.disksFailed": "ማከማቻውን መጫን አልተቻለም።"
 }

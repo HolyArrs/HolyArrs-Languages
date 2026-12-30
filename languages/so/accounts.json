@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "Fur WeTrakr",
 	"accounts.wetrakr.reading": "Liiska daawashada WeTrakr waa la akhrinayaa",
 	"accounts.theme.hub.resetDone": "{name} waxaa lagu celiyay sidii asalka ahayd",
-	"accounts.theme.hub.listFailed": "Liiska nashqadaha lama akhrin karin"
+	"accounts.theme.hub.listFailed": "Liiska nashqadaha lama akhrin karin",
+	"accounts.sso.askEmail": "Sidoo kale weydii iimaylka",
+	"accounts.sso.askEmailHint": "Wuxuu iimaylka ku buuxiyaa Akoonkayga dadka aan lahayn. Marka hore ka oggolow adeeg-bixiyahaaga baaxadda email ee HolyArrs. La'aanteed, adeeg-bixiyeyaasha qaar way diidaan hal mar soo gal kasta, dadka aan erayga sirta ah lahaynna ma soo geli karaan ilaa aad tan damiso.",
+	"accounts.account.searchFollows": "Sifee cinwaannada aad la socoto",
+	"accounts.account.noFollowMatch": "Waxba kuma habboona.",
+	"accounts.account.showAllFollows": "Dhammaan tus ({count})",
+	"accounts.account.showFewerFollows": "Wax yar tus"
 }

@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "níl aon íoslódálaí torrent socraithe",
 	"server.sources.no-usenet-downloader-is-set-up": "níl aon íoslódálaí Usenet socraithe",
 	"server.sources.the-search-stopped-before-it-finished": "stop an cuardach sular críochnaíodh é",
-	"server.importer.the-movie-is-in-files-and-2": "tá an scannán i {n} comhad, agus ní choinníonn HolyArrs ach comhad amháin do scannán"
+	"server.importer.the-movie-is-in-files-and-2": "tá an scannán i {n} comhad, agus ní choinníonn HolyArrs ach comhad amháin do scannán",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Fillteán leabharlainne {name}: níorbh fhéidir naisc chrua ó na híoslódálacha a thástáil, mar sin d'fhéadfaí na hiompórtálacha a chóipeáil ({d})"
 }

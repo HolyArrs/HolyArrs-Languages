@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "ಯಾವುದೇ ಟೊರೆಂಟ್ ಡೌನ್‌ಲೋಡರ್ ಹೊಂದಿಸಿಲ್ಲ",
 	"server.sources.no-usenet-downloader-is-set-up": "ಯಾವುದೇ Usenet ಡೌನ್‌ಲೋಡರ್ ಹೊಂದಿಸಿಲ್ಲ",
 	"server.sources.the-search-stopped-before-it-finished": "ಹುಡುಕಾಟ ಮುಗಿಯುವ ಮೊದಲೇ ನಿಂತಿತು",
-	"server.importer.the-movie-is-in-files-and-2": "ಚಲನಚಿತ್ರವು {n} ಫೈಲ್‌ಗಳಲ್ಲಿದೆ, ಮತ್ತು HolyArrs ಒಂದು ಚಲನಚಿತ್ರಕ್ಕೆ ಒಂದೇ ಫೈಲ್ ಇರಿಸುತ್ತದೆ"
+	"server.importer.the-movie-is-in-files-and-2": "ಚಲನಚಿತ್ರವು {n} ಫೈಲ್‌ಗಳಲ್ಲಿದೆ, ಮತ್ತು HolyArrs ಒಂದು ಚಲನಚಿತ್ರಕ್ಕೆ ಒಂದೇ ಫೈಲ್ ಇರಿಸುತ್ತದೆ",
+	"server.health.library-folder-hardlinks-from-downloads-could": "ಲೈಬ್ರರಿ ಫೋಲ್ಡರ್ {name}: ಡೌನ್‌ಲೋಡ್‌ಗಳಿಂದ ಹಾರ್ಡ್‌ಲಿಂಕ್‌ಗಳನ್ನು ಪರೀಕ್ಷಿಸಲು ಆಗಲಿಲ್ಲ, ಆದ್ದರಿಂದ ಇಂಪೋರ್ಟ್‌ಗಳು ನಕಲಾಗಬಹುದು ({d})"
 }

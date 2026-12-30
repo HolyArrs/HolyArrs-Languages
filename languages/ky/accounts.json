@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "WeTrakr сайтын ачуу",
 	"accounts.wetrakr.reading": "WeTrakr көрүү тизмеси окулууда",
 	"accounts.theme.hub.resetDone": "{name} кайрадан түпнуска түрүндө",
-	"accounts.theme.hub.listFailed": "Темалар тизмеси окулбай калды"
+	"accounts.theme.hub.listFailed": "Темалар тизмеси окулбай калды",
+	"accounts.sso.askEmail": "Email дарегин да суроо",
+	"accounts.sso.askEmailHint": "Email дареги жок адамдар үчүн аны «Менин аккаунтум» бөлүмүнө толтурат. Адегенде провайдериңизде HolyArrs үчүн email scope уруксатын бериңиз. Ансыз кээ бир провайдерлер ар бир бирдиктүү кирүүнү четке кагат, ал эми сырсөзү жок адамдар муну өчүрмөйүнчө кире албайт.",
+	"accounts.account.searchFollows": "Көзөмөлдөгү аталыштарды чыпкалоо",
+	"accounts.account.noFollowMatch": "Эч нерсе дал келбейт.",
+	"accounts.account.showAllFollows": "Баарын көрсөтүү ({count})",
+	"accounts.account.showFewerFollows": "Азыраак көрсөтүү"
 }

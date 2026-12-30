@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "ọ̀kan náà ni",
 	"health.ip.differentWord": "ó yàtọ̀",
 	"health.ip.vpnOn": "Àdírẹ́ẹ̀sì tí ìgbàsílẹ̀ ń gbà yàtọ̀ sí ti HolyArrs. Ó dà bíi pé VPN rẹ wà ní títàn.",
-	"health.ip.showsOnce": "Ó máa hàn nígbà tí áàpù ìgbàsílẹ̀ náà bá ti dé ọ̀dọ̀ tracker tàbí ojúgbà."
+	"health.ip.showsOnce": "Ó máa hàn nígbà tí áàpù ìgbàsílẹ̀ náà bá ti dé ọ̀dọ̀ tracker tàbí ojúgbà.",
+	"health.sections.disksFailed": "A kò lè ṣí ibi ìpamọ́."
 }

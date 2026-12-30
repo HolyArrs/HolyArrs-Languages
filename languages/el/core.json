@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Email",
 	"core.settings.email.about": "Διακομιστής αλληλογραφίας για ειδοποιήσεις και προσκλήσεις",
 	"core.settings.homeExplore.label": "Αρχική και Εξερεύνηση",
-	"core.settings.homeExplore.about": "Τι βλέπετε πρώτα και ποιες σειρές εμφανίζονται"
+	"core.settings.homeExplore.about": "Τι βλέπετε πρώτα και ποιες σειρές εμφανίζονται",
+	"core.format.hardlinksNotChecked": "Δεν ήταν δυνατός ο έλεγχος των σκληρών συνδέσμων"
 }

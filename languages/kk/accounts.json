@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "WeTrakr көру тізімі оқылуда",
 	"accounts.sso.callbackHttp": "http:// кері шақыруымен кіру жұмыс істемейді. HolyArrs-ты https:// мекенжайында ашыңыз (мысалы, reverse proxy артында), содан кейін кері шақыруды қайта көшіріңіз.",
 	"accounts.theme.hub.resetDone": "{name} бастапқы күйіне қайтарылды",
-	"accounts.theme.hub.listFailed": "Тақырыптар тізімін оқу мүмкін болмады"
+	"accounts.theme.hub.listFailed": "Тақырыптар тізімін оқу мүмкін болмады",
+	"accounts.sso.askEmail": "Email мекенжайын да сұрау",
+	"accounts.sso.askEmailHint": "Email мекенжайы жоқ адамдар үшін оны «Менің аккаунтым» бөліміне толтырады. Алдымен провайдеріңізде HolyArrs үшін email scope рұқсатын беріңіз. Онсыз кейбір провайдерлер әрбір бірыңғай кіруді қабылдамайды, ал құпиясөзі жоқ адамдар мұны өшірмейінше кіре алмайды.",
+	"accounts.account.searchFollows": "Бақыланатын атауларды сүзу",
+	"accounts.account.noFollowMatch": "Ештеңе сәйкес келмейді.",
+	"accounts.account.showAllFollows": "Барлығын көрсету ({count})",
+	"accounts.account.showFewerFollows": "Азырақ көрсету"
 }

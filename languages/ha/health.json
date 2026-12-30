@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "iri ɗaya",
 	"health.ip.differentWord": "ya bambanta",
 	"health.ip.vpnOn": "Saukewa na bi ta wani adireshi dabam da na HolyArrs. Da alama VPN ɗinku a kunne yake.",
-	"health.ip.showsOnce": "Zai fito idan manhajar saukewa ta haɗa da trackers ko peers."
+	"health.ip.showsOnce": "Zai fito idan manhajar saukewa ta haɗa da trackers ko peers.",
+	"health.sections.disksFailed": "An kasa loda ma'ajiya."
 }

@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "torrent Downloader တစ်ခုမှ သတ်မှတ်မထားပါ",
 	"server.sources.no-usenet-downloader-is-set-up": "Usenet Downloader တစ်ခုမှ သတ်မှတ်မထားပါ",
 	"server.sources.the-search-stopped-before-it-finished": "ရှာဖွေမှု မပြီးဆုံးမီ ရပ်သွားသည်",
-	"server.importer.the-movie-is-in-files-and-2": "ရုပ်ရှင်သည် ဖိုင် {n} ခုတွင် ရှိနေသော်လည်း HolyArrs သည် ရုပ်ရှင်တစ်ကားအတွက် ဖိုင်တစ်ခုသာ ထားပါသည်"
+	"server.importer.the-movie-is-in-files-and-2": "ရုပ်ရှင်သည် ဖိုင် {n} ခုတွင် ရှိနေသော်လည်း HolyArrs သည် ရုပ်ရှင်တစ်ကားအတွက် ဖိုင်တစ်ခုသာ ထားပါသည်",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Library ဖိုင်တွဲ {name}: ဒေါင်းလုဒ်များမှ hardlink ကို စမ်းသပ်၍ မရသဖြင့် import များကို ကူးယူနိုင်ပါသည် ({d})"
 }

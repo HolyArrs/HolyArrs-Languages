@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "не налаштовано жодного torrent-завантажувача",
 	"server.sources.no-usenet-downloader-is-set-up": "не налаштовано жодного Usenet-завантажувача",
 	"server.sources.the-search-stopped-before-it-finished": "пошук зупинився, не завершившись",
-	"server.importer.the-movie-is-in-files-and-2": "фільм складається з кількох файлів ({n}), а HolyArrs зберігає для фільму один файл"
+	"server.importer.the-movie-is-in-files-and-2": "фільм складається з кількох файлів ({n}), а HolyArrs зберігає для фільму один файл",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Тека бібліотеки {name}: не вдалося перевірити жорсткі посилання із завантажень, тому під час імпорту файли можуть копіюватися ({d})"
 }

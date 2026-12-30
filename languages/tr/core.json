@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-posta",
 	"core.settings.email.about": "Uyarılar ve davetler için posta sunucusu",
 	"core.settings.homeExplore.label": "Ana Sayfa ve Keşfet",
-	"core.settings.homeExplore.about": "İlk ne gördüğünüz ve hangi satırların gösterileceği"
+	"core.settings.homeExplore.about": "İlk ne gördüğünüz ve hangi satırların gösterileceği",
+	"core.format.hardlinksNotChecked": "Sabit bağlantılar denetlenemedi"
 }

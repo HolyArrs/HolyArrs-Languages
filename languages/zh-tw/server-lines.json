@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "尚未設定 torrent 下載器",
 	"server.sources.no-usenet-downloader-is-set-up": "尚未設定 Usenet 下載器",
 	"server.sources.the-search-stopped-before-it-finished": "搜尋在完成前就停止了",
-	"server.importer.the-movie-is-in-files-and-2": "這部電影分成了 {n} 個檔案，而 HolyArrs 每部電影只保留一個檔案"
+	"server.importer.the-movie-is-in-files-and-2": "這部電影分成了 {n} 個檔案，而 HolyArrs 每部電影只保留一個檔案",
+	"server.health.library-folder-hardlinks-from-downloads-could": "媒體庫資料夾 {name}：無法測試來自下載的硬連結，匯入時可能會複製檔案（{d}）"
 }

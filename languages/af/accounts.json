@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Lees WeTrakr-kyklys",
 	"accounts.sso.callbackHttp": "Aanmelding sal nie werk met 'n http://-terugroepadres nie. Maak HolyArrs oop by sy https://-adres (byvoorbeeld agter 'n reverse proxy) en kopieer dan die terugroepadres weer.",
 	"accounts.theme.hub.resetDone": "{name} is terug na die oorspronklike",
-	"accounts.theme.hub.listFailed": "Kon nie die temalys lees nie"
+	"accounts.theme.hub.listFailed": "Kon nie die temalys lees nie",
+	"accounts.sso.askEmail": "Vra ook vir die e-posadres",
+	"accounts.sso.askEmailHint": "Vul die e-posadres in My rekening in vir mense wat nie een het nie. Laat eers die e-pos-omvang (email scope) vir HolyArrs by jou verskaffer toe. Daarsonder weier sommige verskaffers elke enkelaanmelding, en mense sonder ’n wagwoord kan nie aanmeld voordat jy dit afskakel nie.",
+	"accounts.account.searchFollows": "Filtreer gevolgde titels",
+	"accounts.account.noFollowMatch": "Niks pas nie.",
+	"accounts.account.showAllFollows": "Wys alles ({count})",
+	"accounts.account.showFewerFollows": "Wys minder"
 }

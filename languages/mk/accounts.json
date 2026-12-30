@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Се чита листата за гледање на WeTrakr",
 	"accounts.sso.callbackHttp": "Најавата нема да работи со http:// повратен повик. Отворете го HolyArrs на неговата https:// адреса (на пример зад reverse proxy), па повторно копирајте го повратниот повик.",
 	"accounts.theme.hub.resetDone": "{name} повторно е во оригиналниот изглед",
-	"accounts.theme.hub.listFailed": "Списокот со теми не можеше да се прочита"
+	"accounts.theme.hub.listFailed": "Списокот со теми не можеше да се прочита",
+	"accounts.sso.askEmail": "Побарај ја и е-поштата",
+	"accounts.sso.askEmailHint": "Ја пополнува е-поштата во Мојата сметка за луѓето што немаат. Прво дозволете го email опсегот за HolyArrs кај вашиот давател. Без него некои даватели ја одбиваат секоја единствена најава, а луѓето без лозинка не можат да се најават додека не го исклучите ова.",
+	"accounts.account.searchFollows": "Филтрирај ги следените наслови",
+	"accounts.account.noFollowMatch": "Ништо не одговара.",
+	"accounts.account.showAllFollows": "Прикажи сè ({count})",
+	"accounts.account.showFewerFollows": "Прикажи помалку"
 }

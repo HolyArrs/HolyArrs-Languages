@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Эл. почта",
 	"core.settings.email.about": "Билдирмелер жана чакыруулар үчүн почта сервери",
 	"core.settings.homeExplore.label": "Башкы бет, табылгалар",
-	"core.settings.homeExplore.about": "Эмнени биринчи көрөсүз жана кайсы катарлар көрүнөт"
+	"core.settings.homeExplore.about": "Эмнени биринчи көрөсүз жана кайсы катарлар көрүнөт",
+	"core.format.hardlinksNotChecked": "Hardlink текшерилбей калды"
 }

@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-mail",
 	"core.settings.email.about": "Poštovní server pro upozornění a pozvánky",
 	"core.settings.homeExplore.label": "Domů a Objevovat",
-	"core.settings.homeExplore.about": "Co uvidíte jako první a které řady se zobrazí"
+	"core.settings.homeExplore.about": "Co uvidíte jako první a které řady se zobrazí",
+	"core.format.hardlinksNotChecked": "Pevné odkazy se nepodařilo ověřit"
 }

@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "ühtegi torrent-allalaadijat pole seadistatud",
 	"server.sources.no-usenet-downloader-is-set-up": "ühtegi Usenet-allalaadijat pole seadistatud",
 	"server.sources.the-search-stopped-before-it-finished": "otsing peatus enne lõpuni jõudmist",
-	"server.importer.the-movie-is-in-files-and-2": "film on {n} failis, aga HolyArrs hoiab filmi kohta ühte faili"
+	"server.importer.the-movie-is-in-files-and-2": "film on {n} failis, aga HolyArrs hoiab filmi kohta ühte faili",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Kogu kaust {name}: allalaadimistest tehtavaid püsilinke ei õnnestunud testida, seega võidakse imporditavad failid kopeerida ({d})"
 }

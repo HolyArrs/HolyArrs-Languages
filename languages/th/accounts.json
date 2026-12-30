@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "กำลังอ่านรายการที่อยากดูใน WeTrakr",
 	"accounts.sso.callbackHttp": "การลงชื่อเข้าใช้จะไม่ทำงานกับ callback แบบ http:// เปิด HolyArrs ที่ที่อยู่ https:// (เช่น หลัง reverse proxy) แล้วคัดลอก callback อีกครั้ง",
 	"accounts.theme.hub.resetDone": "{name} กลับเป็นแบบเดิมแล้ว",
-	"accounts.theme.hub.listFailed": "อ่านรายการธีมไม่ได้"
+	"accounts.theme.hub.listFailed": "อ่านรายการธีมไม่ได้",
+	"accounts.sso.askEmail": "ขออีเมลด้วย",
+	"accounts.sso.askEmailHint": "กรอกอีเมลในบัญชีของฉันให้ผู้ที่ยังไม่มีอีเมล ก่อนอื่นให้อนุญาตสโคป email สำหรับ HolyArrs ที่ผู้ให้บริการของคุณ หากไม่ทำ ผู้ให้บริการบางรายจะปฏิเสธการลงชื่อเข้าใช้ครั้งเดียวทุกครั้ง และผู้ที่ไม่มีรหัสผ่านจะเข้าสู่ระบบไม่ได้จนกว่าคุณจะปิดตัวเลือกนี้",
+	"accounts.account.searchFollows": "กรองเรื่องที่ติดตาม",
+	"accounts.account.noFollowMatch": "ไม่มีรายการที่ตรงกัน",
+	"accounts.account.showAllFollows": "แสดงทั้งหมด ({count})",
+	"accounts.account.showFewerFollows": "แสดงน้อยลง"
 }

@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "Aktibatuta: {name}",
 	"settings.alerts.emailLead": "HolyArrs-ek abisuak posta elektronikoz bidaltzeko erabiltzen dituen posta-zerbitzariak.",
 	"settings.alerts.everyPlace": "Leku bakoitzerako",
-	"settings.alerts.secPort": "{name} ({port} ataka)"
+	"settings.alerts.secPort": "{name} ({port} ataka)",
+	"settings.alerts.removed": "Kenduta: {name}"
 }

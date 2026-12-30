@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "o mesmo",
 	"health.ip.differentWord": "diferente",
 	"health.ip.vpnOn": "Os downloads saem por um endereço diferente do HolyArrs. A sua VPN parece estar ligada.",
-	"health.ip.showsOnce": "Aparece quando o gestor de downloads chega a trackers ou peers."
+	"health.ip.showsOnce": "Aparece quando o gestor de downloads chega a trackers ou peers.",
+	"health.sections.disksFailed": "Não foi possível carregar o armazenamento."
 }

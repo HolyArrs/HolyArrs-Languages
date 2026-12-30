@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "WeTrakr izləmə siyahısı oxunur",
 	"accounts.sso.callbackHttp": "Sistemə giriş http:// geri çağırış ünvanı ilə işləməyəcək. HolyArrs-ı https:// ünvanında açın (məsələn, reverse proxy arxasında), sonra geri çağırış ünvanını yenidən kopyalayın.",
 	"accounts.theme.hub.resetDone": "{name} ilkin halına qaytarıldı",
-	"accounts.theme.hub.listFailed": "Mövzu siyahısını oxumaq alınmadı"
+	"accounts.theme.hub.listFailed": "Mövzu siyahısını oxumaq alınmadı",
+	"accounts.sso.askEmail": "E-poçtu da istə",
+	"accounts.sso.askEmailHint": "E-poçtu olmayan şəxslər üçün Hesabım bölməsində e-poçtu doldurur. Əvvəlcə provayderinizdə HolyArrs üçün e-poçt scope-una icazə verin. Onsuz bəzi provayderlər hər vahid girişi rədd edir və siz bunu söndürənə qədər parolu olmayan şəxslər daxil ola bilmir.",
+	"accounts.account.searchFollows": "İzlənilən başlıqları süz",
+	"accounts.account.noFollowMatch": "Heç nə uyğun gəlmir.",
+	"accounts.account.showAllFollows": "Hamısını göstər ({count})",
+	"accounts.account.showFewerFollows": "Daha az göstər"
 }

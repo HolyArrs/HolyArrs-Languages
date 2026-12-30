@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "не наладжаны ніводзін torrent-Спампоўвальнік",
 	"server.sources.no-usenet-downloader-is-set-up": "не наладжаны ніводзін Usenet-Спампоўвальнік",
 	"server.sources.the-search-stopped-before-it-finished": "пошук спыніўся, не завяршыўшыся",
-	"server.importer.the-movie-is-in-files-and-2": "фільм складаецца з некалькіх файлаў ({n}), а HolyArrs захоўвае адзін файл на фільм"
+	"server.importer.the-movie-is-in-files-and-2": "фільм складаецца з некалькіх файлаў ({n}), а HolyArrs захоўвае адзін файл на фільм",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Папка бібліятэкі {name}: не ўдалося праверыць жорсткія спасылкі з загрузак, таму імпартаваныя файлы могуць капіявацца ({d})"
 }

@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "Tha {name} air",
 	"settings.alerts.emailLead": "Na frithealaichean puist-d a chleachdas HolyArrs gus brathan a chur air post-d.",
 	"settings.alerts.everyPlace": "Airson gach àite",
-	"settings.alerts.secPort": "{name} (port {port})"
+	"settings.alerts.secPort": "{name} (port {port})",
+	"settings.alerts.removed": "Chaidh {name} a thoirt air falbh"
 }

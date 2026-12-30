@@ -182,5 +182,6 @@
 	"core.settings.email.label": "이메일",
 	"core.settings.email.about": "알림과 초대용 메일 서버",
 	"core.settings.homeExplore.label": "홈 및 탐색",
-	"core.settings.homeExplore.about": "처음 보이는 화면과 표시할 행"
+	"core.settings.homeExplore.about": "처음 보이는 화면과 표시할 행",
+	"core.format.hardlinksNotChecked": "하드링크를 확인하지 못했습니다"
 }

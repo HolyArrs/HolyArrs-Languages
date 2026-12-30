@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "бирдей",
 	"health.ip.differentWord": "башка",
 	"health.ip.vpnOn": "Жүктөөлөр HolyArrs дарегинен башка дарек аркылуу өтөт. VPN күйүк окшойт.",
-	"health.ip.showsOnce": "Жүктөгүч трекерлерге же пирлерге туташканда көрүнөт."
+	"health.ip.showsOnce": "Жүктөгүч трекерлерге же пирлерге туташканда көрүнөт.",
+	"health.sections.disksFailed": "Сактагыч жүктөлбөй калды."
 }

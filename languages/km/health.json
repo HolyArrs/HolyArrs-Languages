@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "ដូចគ្នា",
 	"health.ip.differentWord": "ខុសគ្នា",
 	"health.ip.vpnOn": "ការទាញយកឆ្លងកាត់អាសយដ្ឋានខុសពី HolyArrs។ VPN របស់អ្នកហាក់ដូចជាបើក។",
-	"health.ip.showsOnce": "បង្ហាញនៅពេលកម្មវិធីទាញយកភ្ជាប់ដល់ tracker ឬ peer។"
+	"health.ip.showsOnce": "បង្ហាញនៅពេលកម្មវិធីទាញយកភ្ជាប់ដល់ tracker ឬ peer។",
+	"health.sections.disksFailed": "មិនអាចផ្ទុកទំហំផ្ទុកបានទេ។"
 }

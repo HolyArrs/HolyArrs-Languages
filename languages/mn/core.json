@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Имэйл",
 	"core.settings.email.about": "Сэрэмжлүүлэг ба урилгад зориулсан мэйл сервер",
 	"core.settings.homeExplore.label": "Нүүр ба Судлах",
-	"core.settings.homeExplore.about": "Юуг эхэлж харах, аль мөрүүд харагдах"
+	"core.settings.homeExplore.about": "Юуг эхэлж харах, аль мөрүүд харагдах",
+	"core.format.hardlinksNotChecked": "Hardlink шалгаж чадсангүй"
 }

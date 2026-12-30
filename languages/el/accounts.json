@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Ανάγνωση λίστας παρακολούθησης WeTrakr",
 	"accounts.sso.callbackHttp": "Η σύνδεση δεν θα λειτουργήσει με διεύθυνση callback http://. Ανοίξτε το HolyArrs στη διεύθυνσή του https:// (για παράδειγμα πίσω από reverse proxy) και αντιγράψτε ξανά τη διεύθυνση callback.",
 	"accounts.theme.hub.resetDone": "Το {name} επανήλθε στην αρχική του μορφή",
-	"accounts.theme.hub.listFailed": "Δεν ήταν δυνατή η ανάγνωση της λίστας θεμάτων"
+	"accounts.theme.hub.listFailed": "Δεν ήταν δυνατή η ανάγνωση της λίστας θεμάτων",
+	"accounts.sso.askEmail": "Να ζητείται και το email",
+	"accounts.sso.askEmailHint": "Συμπληρώνει το email στο «Ο λογαριασμός μου» για όσους δεν έχουν. Πρώτα επιτρέψτε το scope email για το HolyArrs στον πάροχό σας. Χωρίς αυτό, ορισμένοι πάροχοι απορρίπτουν κάθε ενιαία σύνδεση και όσοι δεν έχουν κωδικό δεν μπορούν να συνδεθούν μέχρι να το απενεργοποιήσετε.",
+	"accounts.account.searchFollows": "Φιλτράρισμα τίτλων που παρακολουθείτε",
+	"accounts.account.noFollowMatch": "Δεν ταιριάζει τίποτα.",
+	"accounts.account.showAllFollows": "Εμφάνιση όλων ({count})",
+	"accounts.account.showFewerFollows": "Λιγότερα"
 }

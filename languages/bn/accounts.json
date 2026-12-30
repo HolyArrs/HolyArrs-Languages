@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "WeTrakr ওয়াচলিস্ট পড়া হচ্ছে",
 	"accounts.sso.callbackHttp": "http:// কলব্যাক ঠিকানায় সাইন ইন কাজ করবে না। HolyArrs-কে এর https:// ঠিকানায় খুলুন (যেমন রিভার্স প্রক্সির পেছনে), তারপর কলব্যাক ঠিকানা আবার কপি করুন।",
 	"accounts.theme.hub.resetDone": "{name} আবার আসল রূপে ফিরেছে",
-	"accounts.theme.hub.listFailed": "থিমের তালিকা পড়া গেল না"
+	"accounts.theme.hub.listFailed": "থিমের তালিকা পড়া গেল না",
+	"accounts.sso.askEmail": "ইমেইলও চান",
+	"accounts.sso.askEmailHint": "যাদের ইমেইল নেই তাদের জন্য আমার অ্যাকাউন্টে ইমেইল পূরণ করে। প্রথমে আপনার প্রোভাইডারে HolyArrs-এর জন্য email স্কোপের অনুমতি দিন। এটি ছাড়া কিছু প্রোভাইডার প্রতিটি সিঙ্গল সাইন-অন প্রত্যাখ্যান করে, আর আপনি এটি বন্ধ না করা পর্যন্ত পাসওয়ার্ডহীন মানুষ সাইন ইন করতে পারবেন না।",
+	"accounts.account.searchFollows": "ফলো করা টাইটেল ফিল্টার করুন",
+	"accounts.account.noFollowMatch": "কিছু মেলেনি।",
+	"accounts.account.showAllFollows": "সব দেখান ({count})",
+	"accounts.account.showFewerFollows": "কম দেখান"
 }

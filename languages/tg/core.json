@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Почтаи электронӣ",
 	"core.settings.email.about": "Сервери почта барои огоҳиҳо ва даъватномаҳо",
 	"core.settings.homeExplore.label": "Саҳифаи асосӣ ва «Кашф»",
-	"core.settings.homeExplore.about": "Аввал чиро мебинед ва кадом қаторҳо нишон дода мешаванд"
+	"core.settings.homeExplore.about": "Аввал чиро мебинед ва кадом қаторҳо нишон дода мешаванд",
+	"core.format.hardlinksNotChecked": "Пайвандҳои сахт тафтиш нашуданд"
 }

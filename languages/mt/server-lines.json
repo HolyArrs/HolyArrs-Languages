@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "m'hemm l-ebda Downloader tat-torrent issettjat",
 	"server.sources.no-usenet-downloader-is-set-up": "m'hemm l-ebda Downloader tal-Usenet issettjat",
 	"server.sources.the-search-stopped-before-it-finished": "it-tfittxija waqfet qabel ma spiċċat",
-	"server.importer.the-movie-is-in-files-and-2": "il-film jinsab maqsum f'{n} fajls, u HolyArrs iżomm fajl wieħed għal kull film"
+	"server.importer.the-movie-is-in-files-and-2": "il-film jinsab maqsum f'{n} fajls, u HolyArrs iżomm fajl wieħed għal kull film",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Folder tal-librerija {name}: il-hardlinks mid-downloads ma setgħux jiġu ttestjati, għalhekk l-importazzjonijiet jistgħu jiġu kkupjati ({d})"
 }

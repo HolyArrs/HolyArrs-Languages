@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "toks pat",
 	"health.ip.differentWord": "kitoks",
 	"health.ip.vpnOn": "Atsisiuntimai eina kitu adresu nei HolyArrs. Panašu, kad VPN įjungtas.",
-	"health.ip.showsOnce": "Rodoma, kai atsisiuntėjas pasiekia sekiklius ar siuntėjus."
+	"health.ip.showsOnce": "Rodoma, kai atsisiuntėjas pasiekia sekiklius ar siuntėjus.",
+	"health.sections.disksFailed": "Nepavyko įkelti saugyklos."
 }

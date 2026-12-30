@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} күйүк",
 	"settings.alerts.emailLead": "HolyArrs билдирмелерди эл. почта менен жөнөтүү үчүн колдонгон почта серверлери.",
 	"settings.alerts.everyPlace": "Бардык жерлер үчүн",
-	"settings.alerts.secPort": "{name} ({port}-порт)"
+	"settings.alerts.secPort": "{name} ({port}-порт)",
+	"settings.alerts.removed": "{name} алынып салынды"
 }

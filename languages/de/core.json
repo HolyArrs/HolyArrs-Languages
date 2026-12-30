@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-Mail",
 	"core.settings.email.about": "Mailserver für Hinweise und Einladungen",
 	"core.settings.homeExplore.label": "Start & Entdecken",
-	"core.settings.homeExplore.about": "Was du zuerst siehst und welche Reihen erscheinen"
+	"core.settings.homeExplore.about": "Was du zuerst siehst und welche Reihen erscheinen",
+	"core.format.hardlinksNotChecked": "Hardlinks konnten nicht geprüft werden"
 }

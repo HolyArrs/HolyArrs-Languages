@@ -182,5 +182,6 @@
 	"core.settings.email.label": "ኢሜይል",
 	"core.settings.email.about": "ለማንቂያዎች እና ግብዣዎች የኢሜይል አገልጋይ",
 	"core.settings.homeExplore.label": "መነሻ እና ያስሱ",
-	"core.settings.homeExplore.about": "መጀመሪያ የሚያዩት እና የትኞቹ ረድፎች እንደሚታዩ"
+	"core.settings.homeExplore.about": "መጀመሪያ የሚያዩት እና የትኞቹ ረድፎች እንደሚታዩ",
+	"core.format.hardlinksNotChecked": "hardlink መፈተሽ አልተቻለም"
 }

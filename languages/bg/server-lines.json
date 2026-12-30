@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "не е настроена torrent програма за изтегляне",
 	"server.sources.no-usenet-downloader-is-set-up": "не е настроена Usenet програма за изтегляне",
 	"server.sources.the-search-stopped-before-it-finished": "търсенето спря, преди да приключи",
-	"server.importer.the-movie-is-in-files-and-2": "филмът е в {n} файла, а HolyArrs пази един файл за филм"
+	"server.importer.the-movie-is-in-files-and-2": "филмът е в {n} файла, а HolyArrs пази един файл за филм",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Папка на библиотеката {name}: твърдите връзки от изтеглянията не можаха да се тестват, затова внесените файлове може да се копират ({d})"
 }

@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "tiada Pemuat turun torrent disediakan",
 	"server.sources.no-usenet-downloader-is-set-up": "tiada Pemuat turun Usenet disediakan",
 	"server.sources.the-search-stopped-before-it-finished": "carian berhenti sebelum selesai",
-	"server.importer.the-movie-is-in-files-and-2": "filem ini berada dalam {n} fail, sedangkan HolyArrs menyimpan satu fail untuk satu filem"
+	"server.importer.the-movie-is-in-files-and-2": "filem ini berada dalam {n} fail, sedangkan HolyArrs menyimpan satu fail untuk satu filem",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Folder pustaka {name}: hardlink daripada muat turun tidak dapat diuji, jadi import mungkin disalin ({d})"
 }

@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "nie je nastavený žiadny torrentový sťahovač",
 	"server.sources.no-usenet-downloader-is-set-up": "nie je nastavený žiadny Usenet sťahovač",
 	"server.sources.the-search-stopped-before-it-finished": "hľadanie sa zastavilo pred dokončením",
-	"server.importer.the-movie-is-in-files-and-2": "film je v {n} súboroch a HolyArrs má pre jeden film jeden súbor"
+	"server.importer.the-movie-is-in-files-and-2": "film je v {n} súboroch a HolyArrs má pre jeden film jeden súbor",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Priečinok knižnice {name}: pevné odkazy zo sťahovaní sa nepodarilo otestovať, takže importy sa môžu kopírovať ({d})"
 }

@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "یو شان",
 	"health.ip.differentWord": "بېل",
 	"health.ip.vpnOn": "ډاونلوډونه د HolyArrs له پتې پرته له بلې پتې تېرېږي. ښکاري چې ستاسو VPN روښانه دی.",
-	"health.ip.showsOnce": "کله چې ډاونلوډر ټریکرونو یا پیرونو ته ورسېږي ښکاري."
+	"health.ip.showsOnce": "کله چې ډاونلوډر ټریکرونو یا پیرونو ته ورسېږي ښکاري.",
+	"health.sections.disksFailed": "زېرمه پورته نه شوه."
 }

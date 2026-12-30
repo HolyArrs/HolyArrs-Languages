@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "não há nenhum Gestor de downloads de torrent configurado",
 	"server.sources.no-usenet-downloader-is-set-up": "não há nenhum Gestor de downloads de Usenet configurado",
 	"server.sources.the-search-stopped-before-it-finished": "a pesquisa parou antes de terminar",
-	"server.importer.the-movie-is-in-files-and-2": "o filme está em {n} ficheiros, e o HolyArrs mantém um ficheiro por filme"
+	"server.importer.the-movie-is-in-files-and-2": "o filme está em {n} ficheiros, e o HolyArrs mantém um ficheiro por filme",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Pasta da biblioteca {name}: não foi possível testar hardlinks a partir das transferências, por isso as importações podem ser copiadas ({d})"
 }

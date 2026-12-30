@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "chan eil aplacaid luchdaidh torrent air a suidheachadh",
 	"server.sources.no-usenet-downloader-is-set-up": "chan eil aplacaid luchdaidh Usenet air a suidheachadh",
 	"server.sources.the-search-stopped-before-it-finished": "stad an lorg mus do chrìochnaich e",
-	"server.importer.the-movie-is-in-files-and-2": "tha am film ann an {n} faidhlichean, agus cumaidh HolyArrs aon fhaidhle airson film"
+	"server.importer.the-movie-is-in-files-and-2": "tha am film ann an {n} faidhlichean, agus cumaidh HolyArrs aon fhaidhle airson film",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Pasgan leabharlainn {name}: cha b’ urrainn dhuinn ceanglaichean cruaidh bho na luchdaidhean a-nuas a dhearbhadh, mar sin dh’fhaodte gun tèid na thèid ion-phortadh a chopaigeadh ({d})"
 }

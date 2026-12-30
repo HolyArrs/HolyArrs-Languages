@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "WeTrakr-ის სანახავი სიის კითხვა",
 	"accounts.sso.callbackHttp": "შესვლა არ იმუშავებს http:// callback-ით. გახსენით HolyArrs მისი https:// მისამართით (მაგალითად, reverse proxy-ს უკან) და callback ხელახლა დააკოპირეთ.",
 	"accounts.theme.hub.resetDone": "{name} საწყის სახეს დაუბრუნდა",
-	"accounts.theme.hub.listFailed": "თემების სია ვერ წაიკითხა"
+	"accounts.theme.hub.listFailed": "თემების სია ვერ წაიკითხა",
+	"accounts.sso.askEmail": "ელფოსტაც მოითხოვე",
+	"accounts.sso.askEmailHint": "ავსებს ელფოსტას „ჩემი ანგარიშის“ გვერდზე მათთვის, ვისაც არ აქვს. ჯერ თქვენს პროვაიდერთან დაუშვით email scope HolyArrs-ისთვის. ამის გარეშე ზოგი პროვაიდერი უარყოფს ყველა ერთიან შესვლას, ხოლო პაროლის არმქონე ადამიანები ვერ შევლენ, სანამ ამას არ გამორთავთ.",
+	"accounts.account.searchFollows": "გამოწერილი სათაურების გაფილტვრა",
+	"accounts.account.noFollowMatch": "არაფერი ემთხვევა.",
+	"accounts.account.showAllFollows": "ყველას ჩვენება ({count})",
+	"accounts.account.showFewerFollows": "ნაკლების ჩვენება"
 }

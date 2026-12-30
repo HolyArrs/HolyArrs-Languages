@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "eyni",
 	"health.ip.differentWord": "fərqli",
 	"health.ip.vpnOn": "Yükləmələr HolyArrs-dan fərqli ünvanla gedir. VPN-iniz işləyir görünür.",
-	"health.ip.showsOnce": "Yükləyici trekerlərə və ya iştirakçılara çatanda görünür."
+	"health.ip.showsOnce": "Yükləyici trekerlərə və ya iştirakçılara çatanda görünür.",
+	"health.sections.disksFailed": "Yaddaş yüklənmədi."
 }

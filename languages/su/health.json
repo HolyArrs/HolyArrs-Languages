@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "sarua",
 	"health.ip.differentWord": "béda",
 	"health.ip.vpnOn": "Undeuran ngaliwatan alamat nu béda jeung HolyArrs. VPN anjeun sigana hurung.",
-	"health.ip.showsOnce": "Némbonganana sanggeus pangundeur ngahubungi tracker atawa peer."
+	"health.ip.showsOnce": "Némbonganana sanggeus pangundeur ngahubungi tracker atawa peer.",
+	"health.sections.disksFailed": "Panyimpenan teu bisa dimuat."
 }

@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-name",
 	"core.settings.email.about": "Servera e-nameyê ji bo hişyarî û vexwendinan",
 	"core.settings.homeExplore.label": "Destpêk û Keşf bike",
-	"core.settings.homeExplore.about": "Tu pêşî çi dibînî, û kîjan rêz xuya dibin"
+	"core.settings.homeExplore.about": "Tu pêşî çi dibînî, û kîjan rêz xuya dibin",
+	"core.format.hardlinksNotChecked": "Hardlink nehatin kontrolkirin"
 }

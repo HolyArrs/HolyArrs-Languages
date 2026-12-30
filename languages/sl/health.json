@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "enak",
 	"health.ip.differentWord": "drugačen",
 	"health.ip.vpnOn": "Prenosi gredo prek drugega naslova kot HolyArrs. Videti je, da je tvoj VPN vklopljen.",
-	"health.ip.showsOnce": "Prikaže se, ko Prenašalnik doseže sledilnike ali vrstnike."
+	"health.ip.showsOnce": "Prikaže se, ko Prenašalnik doseže sledilnike ali vrstnike.",
+	"health.sections.disksFailed": "Shrambe ni bilo mogoče naložiti."
 }

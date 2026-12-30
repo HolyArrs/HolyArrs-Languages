@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "et ass keen Torrent-Downloader ageriicht",
 	"server.sources.no-usenet-downloader-is-set-up": "et ass keen Usenet-Downloader ageriicht",
 	"server.sources.the-search-stopped-before-it-finished": "d'Sich huet opgehalen, ier se fäerdeg war",
-	"server.importer.the-movie-is-in-files-and-2": "de Film ass op {n} Fichieren verdeelt, an HolyArrs hält ee Fichier pro Film"
+	"server.importer.the-movie-is-in-files-and-2": "de Film ass op {n} Fichieren verdeelt, an HolyArrs hält ee Fichier pro Film",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Bibliothéiksdossier {name}: Hardlinks vun Downloads konnten net getest ginn, dofir ginn Importer vläicht kopéiert ({d})"
 }

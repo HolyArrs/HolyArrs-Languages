@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} ist an",
 	"settings.alerts.emailLead": "Die Mailserver, über die HolyArrs Hinweise per E-Mail sendet.",
 	"settings.alerts.everyPlace": "Für jeden Ort",
-	"settings.alerts.secPort": "{name} (Port {port})"
+	"settings.alerts.secPort": "{name} (Port {port})",
+	"settings.alerts.removed": "{name} entfernt"
 }

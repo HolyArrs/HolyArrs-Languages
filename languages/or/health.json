@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "ସମାନ",
 	"health.ip.differentWord": "ଅଲଗା",
 	"health.ip.vpnOn": "ଡାଉନଲୋଡ HolyArrs ଠାରୁ ଅଲଗା ଠିକଣା ଦେଇ ଯାଉଛି। ଆପଣଙ୍କ VPN ଚାଲୁ ଥିବା ଭଳି ଲାଗୁଛି।",
-	"health.ip.showsOnce": "ଡାଉନଲୋଡ ଆପ ଟ୍ରାକର କିମ୍ବା ପିଅର ସହ ସଂଯୋଗ କଲେ ଦେଖାଯିବ।"
+	"health.ip.showsOnce": "ଡାଉନଲୋଡ ଆପ ଟ୍ରାକର କିମ୍ବା ପିଅର ସହ ସଂଯୋଗ କଲେ ଦେଖାଯିବ।",
+	"health.sections.disksFailed": "ଷ୍ଟୋରେଜ ଲୋଡ ହୋଇପାରିଲା ନାହିଁ।"
 }

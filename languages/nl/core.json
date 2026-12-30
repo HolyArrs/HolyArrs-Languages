@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-mail",
 	"core.settings.email.about": "Mailserver voor meldingen en uitnodigingen",
 	"core.settings.homeExplore.label": "Home & Ontdekken",
-	"core.settings.homeExplore.about": "Wat je eerst ziet en welke rijen verschijnen"
+	"core.settings.homeExplore.about": "Wat je eerst ziet en welke rijen verschijnen",
+	"core.format.hardlinksNotChecked": "Hardlinks konden niet worden gecontroleerd"
 }

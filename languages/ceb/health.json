@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "parehas",
 	"health.ip.differentWord": "lahi",
 	"health.ip.vpnOn": "Ang mga download moagi sa laing address, dili sa address sa HolyArrs. Morag naka-on ang imong VPN.",
-	"health.ip.showsOnce": "Makita kon makaabot na ang downloader sa mga tracker o peer."
+	"health.ip.showsOnce": "Makita kon makaabot na ang downloader sa mga tracker o peer.",
+	"health.sections.disksFailed": "Wala ma-load ang storage."
 }

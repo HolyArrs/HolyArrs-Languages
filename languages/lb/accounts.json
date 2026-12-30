@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "WeTrakr opmaachen",
 	"accounts.wetrakr.reading": "WeTrakr-Watchlist gëtt gelies",
 	"accounts.theme.hub.resetDone": "{name} ass erëm am Original",
-	"accounts.theme.hub.listFailed": "Konnt d'Designlëscht net liesen"
+	"accounts.theme.hub.listFailed": "Konnt d'Designlëscht net liesen",
+	"accounts.sso.askEmail": "Och no der E-Mail froen",
+	"accounts.sso.askEmailHint": "Fëllt d'E-Mail a Mäi Kont fir Leit aus, déi keng hunn. Erlaabt als éischt den email-Scope fir HolyArrs bei Ärem Ubidder. Ouni deen refuséieren e puer Ubidder all Single Sign-on, a Leit ouni Passwuert kënnen sech net aloggen, bis Dir dat hei ausschalt.",
+	"accounts.account.searchFollows": "Gefollegt Titele filteren",
+	"accounts.account.noFollowMatch": "Näischt passt.",
+	"accounts.account.showAllFollows": "All weisen ({count})",
+	"accounts.account.showFewerFollows": "Manner weisen"
 }

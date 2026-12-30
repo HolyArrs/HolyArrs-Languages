@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} menyala",
 	"settings.alerts.emailLead": "Server email yang dipakai HolyArrs untuk mengirim Peringatan lewat email.",
 	"settings.alerts.everyPlace": "Untuk setiap tempat",
-	"settings.alerts.secPort": "{name} (port {port})"
+	"settings.alerts.secPort": "{name} (port {port})",
+	"settings.alerts.removed": "{name} dihapus"
 }

@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "ຄືກັນ",
 	"health.ip.differentWord": "ຕ່າງກັນ",
 	"health.ip.vpnOn": "ດາວໂຫຼດໃຊ້ທີ່ຢູ່ຄົນລະອັນກັບ HolyArrs. ເບິ່ງຄືວ່າ VPN ຂອງທ່ານເປີດຢູ່.",
-	"health.ip.showsOnce": "ຈະສະແດງເມື່ອແອັບດາວໂຫຼດເຊື່ອມຕໍ່ກັບແທຣັກເກີ ຫຼື ຜູ້ເຊື່ອມຕໍ່."
+	"health.ip.showsOnce": "ຈະສະແດງເມື່ອແອັບດາວໂຫຼດເຊື່ອມຕໍ່ກັບແທຣັກເກີ ຫຼື ຜູ້ເຊື່ອມຕໍ່.",
+	"health.sections.disksFailed": "ໂຫຼດບ່ອນຈັດເກັບບໍ່ໄດ້."
 }

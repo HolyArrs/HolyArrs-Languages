@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "An kunna {name}",
 	"settings.alerts.emailLead": "Sabobin imel da HolyArrs ke amfani da su don aika faɗakarwa ta imel.",
 	"settings.alerts.everyPlace": "Don kowane wuri",
-	"settings.alerts.secPort": "{name} (port {port})"
+	"settings.alerts.secPort": "{name} (port {port})",
+	"settings.alerts.removed": "An cire {name}"
 }

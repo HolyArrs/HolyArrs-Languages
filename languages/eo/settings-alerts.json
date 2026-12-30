@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} estas ŝaltita",
 	"settings.alerts.emailLead": "La retpoŝtaj serviloj, per kiuj HolyArrs sendas atentigojn retpoŝte.",
 	"settings.alerts.everyPlace": "Por ĉiu loko",
-	"settings.alerts.secPort": "{name} (pordo {port})"
+	"settings.alerts.secPort": "{name} (pordo {port})",
+	"settings.alerts.removed": "{name} forigita"
 }

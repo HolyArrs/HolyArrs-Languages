@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-mail",
 	"core.settings.email.about": "Poštový server pre upozornenia a pozvánky",
 	"core.settings.homeExplore.label": "Domov a objavovanie",
-	"core.settings.homeExplore.about": "Čo uvidíte ako prvé a ktoré riadky sa zobrazia"
+	"core.settings.homeExplore.about": "Čo uvidíte ako prvé a ktoré riadky sa zobrazia",
+	"core.format.hardlinksNotChecked": "Pevné odkazy sa nepodarilo skontrolovať"
 }

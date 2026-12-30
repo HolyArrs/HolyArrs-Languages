@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "ਉਹੀ",
 	"health.ip.differentWord": "ਵੱਖਰਾ",
 	"health.ip.vpnOn": "ਡਾਊਨਲੋਡ HolyArrs ਤੋਂ ਵੱਖਰੇ ਪਤੇ ਰਾਹੀਂ ਜਾਂਦੇ ਹਨ। ਤੁਹਾਡਾ VPN ਚਾਲੂ ਲੱਗਦਾ ਹੈ।",
-	"health.ip.showsOnce": "ਡਾਊਨਲੋਡਰ ਦੇ ਟਰੈਕਰਾਂ ਜਾਂ ਪੀਅਰਾਂ ਤੱਕ ਪਹੁੰਚਣ 'ਤੇ ਦਿਸੇਗਾ।"
+	"health.ip.showsOnce": "ਡਾਊਨਲੋਡਰ ਦੇ ਟਰੈਕਰਾਂ ਜਾਂ ਪੀਅਰਾਂ ਤੱਕ ਪਹੁੰਚਣ 'ਤੇ ਦਿਸੇਗਾ।",
+	"health.sections.disksFailed": "ਸਟੋਰੇਜ ਲੋਡ ਨਹੀਂ ਹੋ ਸਕੀ।"
 }

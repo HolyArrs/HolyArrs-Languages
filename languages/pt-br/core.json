@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-mail",
 	"core.settings.email.about": "Servidor de e-mail para alertas e convites",
 	"core.settings.homeExplore.label": "Início e Explorar",
-	"core.settings.homeExplore.about": "O que você vê primeiro e quais fileiras aparecem"
+	"core.settings.homeExplore.about": "O que você vê primeiro e quais fileiras aparecem",
+	"core.format.hardlinksNotChecked": "Não foi possível verificar os hardlinks"
 }

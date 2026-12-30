@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "Soo-dejiye torrent lama dejin",
 	"server.sources.no-usenet-downloader-is-set-up": "Soo-dejiye Usenet lama dejin",
 	"server.sources.the-search-stopped-before-it-finished": "raadintu way joogsatay ka hor intaysan dhammaan",
-	"server.importer.the-movie-is-in-files-and-2": "filimku wuxuu ku jiraa {n} fayl, HolyArrs-na filimkiiba hal fayl ayuu hayaa"
+	"server.importer.the-movie-is-in-files-and-2": "filimku wuxuu ku jiraa {n} fayl, HolyArrs-na filimkiiba hal fayl ayuu hayaa",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Galka maktabadda {name}: hardlink-yada ka yimaada soo dejinta lama tijaabin karin, marka wax soo gelinta waa la koobiyeyn karaa ({d})"
 }

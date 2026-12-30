@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Email",
 	"core.settings.email.about": "Server email untuk peringatan dan undangan",
 	"core.settings.homeExplore.label": "Beranda & Jelajah",
-	"core.settings.homeExplore.about": "Yang kamu lihat pertama, dan baris mana yang tampil"
+	"core.settings.homeExplore.about": "Yang kamu lihat pertama, dan baris mana yang tampil",
+	"core.format.hardlinksNotChecked": "Tidak bisa memeriksa hardlink"
 }

@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "WeTrakr ウォッチリストを読み込み中",
 	"accounts.sso.callbackHttp": "http:// のコールバックではサインインできません。HolyArrs を https:// のアドレスで開き(例: リバースプロキシ経由)、コールバックをもう一度コピーしてください。",
 	"accounts.theme.hub.resetDone": "{name} を元に戻しました",
-	"accounts.theme.hub.listFailed": "テーマの一覧を読み取れませんでした"
+	"accounts.theme.hub.listFailed": "テーマの一覧を読み取れませんでした",
+	"accounts.sso.askEmail": "メールアドレスも要求する",
+	"accounts.sso.askEmailHint": "メールアドレスがないユーザーの「マイアカウント」にメールアドレスを入力します。先にプロバイダーで HolyArrs に email スコープを許可してください。許可がないと、一部のプロバイダーはすべてのシングルサインオンを拒否し、パスワードのないユーザーはこの設定をオフにするまでサインインできません。",
+	"accounts.account.searchFollows": "フォロー中の作品を絞り込む",
+	"accounts.account.noFollowMatch": "一致するものがありません。",
+	"accounts.account.showAllFollows": "すべて表示（{count}）",
+	"accounts.account.showFewerFollows": "表示を減らす"
 }

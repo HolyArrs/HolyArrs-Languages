@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Email",
 	"core.settings.email.about": "Server tal-email għall-avviżi u l-istediniet",
 	"core.settings.homeExplore.label": "Bidu u Esplora",
-	"core.settings.homeExplore.about": "X'tara l-ewwel, u liema ringieli jidhru"
+	"core.settings.homeExplore.about": "X'tara l-ewwel, u liema ringieli jidhru",
+	"core.format.hardlinksNotChecked": "Il-hardlinks ma setgħux jiġu ċċekkjati"
 }

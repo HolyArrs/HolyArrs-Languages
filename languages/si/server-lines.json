@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "ටොරන්ට් බාගන්නෙකු පිහිටුවා නැත",
 	"server.sources.no-usenet-downloader-is-set-up": "Usenet බාගන්නෙකු පිහිටුවා නැත",
 	"server.sources.the-search-stopped-before-it-finished": "සෙවීම අවසන් වීමට පෙර නතර විය",
-	"server.importer.the-movie-is-in-files-and-2": "චිත්‍රපටය ගොනු {n}ක ඇත, HolyArrs එක් චිත්‍රපටයකට එක් ගොනුවක් තබා ගනී"
+	"server.importer.the-movie-is-in-files-and-2": "චිත්‍රපටය ගොනු {n}ක ඇත, HolyArrs එක් චිත්‍රපටයකට එක් ගොනුවක් තබා ගනී",
+	"server.health.library-folder-hardlinks-from-downloads-could": "පුස්තකාල ෆෝල්ඩරය {name}: බාගැනීම් වලින් දෘඪ සබැඳි පරීක්ෂා කළ නොහැකි විය, එබැවින් ආයාත පිටපත් විය හැක ({d})"
 }

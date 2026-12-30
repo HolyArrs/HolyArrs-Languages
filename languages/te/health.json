@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "అదే",
 	"health.ip.differentWord": "వేరు",
 	"health.ip.vpnOn": "డౌన్‌లోడ్‌లు HolyArrs కంటే వేరే చిరునామా ద్వారా వెళ్తున్నాయి. మీ VPN ఆన్‌లో ఉన్నట్టుంది.",
-	"health.ip.showsOnce": "డౌన్‌లోడర్ ట్రాకర్‌లను లేదా పీర్‌లను చేరాక కనిపిస్తుంది."
+	"health.ip.showsOnce": "డౌన్‌లోడర్ ట్రాకర్‌లను లేదా పీర్‌లను చేరాక కనిపిస్తుంది.",
+	"health.sections.disksFailed": "స్టోరేజ్‌ను లోడ్ చేయలేకపోయాం."
 }

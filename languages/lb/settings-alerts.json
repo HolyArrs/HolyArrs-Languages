@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} ass un",
 	"settings.alerts.emailLead": "D'Mailserveren, mat deenen HolyArrs Meldunge per E-Mail schéckt.",
 	"settings.alerts.everyPlace": "Fir all Plaz",
-	"settings.alerts.secPort": "{name} (Port {port})"
+	"settings.alerts.secPort": "{name} (Port {port})",
+	"settings.alerts.removed": "{name} ewechgeholl"
 }

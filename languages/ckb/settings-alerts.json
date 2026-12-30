@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} چالاکە",
 	"settings.alerts.emailLead": "ئەو سێرڤەرانەی ئیمەیڵ کە HolyArrs بۆ ناردنی ئاگادارییەکان بە ئیمەیڵ بەکاریان دەهێنێت.",
 	"settings.alerts.everyPlace": "بۆ هەموو شوێنێک",
-	"settings.alerts.secPort": "{name} (پۆرتی {port})"
+	"settings.alerts.secPort": "{name} (پۆرتی {port})",
+	"settings.alerts.removed": "{name} لابرا"
 }

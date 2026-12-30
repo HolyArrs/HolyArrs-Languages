@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "Lettura della watchlist di WeTrakr",
 	"accounts.sso.callbackHttp": "L'accesso non funzionerà con un callback http://. Apri HolyArrs al suo indirizzo https:// (per esempio dietro un reverse proxy), poi copia di nuovo il callback.",
 	"accounts.theme.hub.resetDone": "{name} è tornato all'originale",
-	"accounts.theme.hub.listFailed": "Impossibile leggere l'elenco dei temi"
+	"accounts.theme.hub.listFailed": "Impossibile leggere l'elenco dei temi",
+	"accounts.sso.askEmail": "Chiedi anche l'email",
+	"accounts.sso.askEmailHint": "Compila l'email in Il mio account per chi non ne ha una. Prima autorizza l'ambito email per HolyArrs presso il tuo provider. Senza, alcuni provider rifiutano ogni accesso singolo e chi non ha una password non può accedere finché non disattivi questa opzione.",
+	"accounts.account.searchFollows": "Filtra i titoli seguiti",
+	"accounts.account.noFollowMatch": "Nessun risultato.",
+	"accounts.account.showAllFollows": "Mostra tutto ({count})",
+	"accounts.account.showFewerFollows": "Mostra meno"
 }

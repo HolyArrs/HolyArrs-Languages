@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "yhtään torrent-lataajaa ei ole määritetty",
 	"server.sources.no-usenet-downloader-is-set-up": "yhtään Usenet-lataajaa ei ole määritetty",
 	"server.sources.the-search-stopped-before-it-finished": "haku keskeytyi ennen kuin se ehti valmistua",
-	"server.importer.the-movie-is-in-files-and-2": "elokuva on {n} tiedostossa, ja HolyArrs säilyttää yhden tiedoston elokuvaa kohden"
+	"server.importer.the-movie-is-in-files-and-2": "elokuva on {n} tiedostossa, ja HolyArrs säilyttää yhden tiedoston elokuvaa kohden",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Kirjastokansio {name}: latauksista tehtäviä kovia linkkejä ei voitu testata, joten tuodut tiedostot saatetaan kopioida ({d})"
 }

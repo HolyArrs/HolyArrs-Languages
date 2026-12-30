@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Tölvupóstur",
 	"core.settings.email.about": "Póstþjónn fyrir viðvaranir og boð",
 	"core.settings.homeExplore.label": "Heim og Skoða",
-	"core.settings.homeExplore.about": "Hvað þú sérð fyrst og hvaða raðir birtast"
+	"core.settings.homeExplore.about": "Hvað þú sérð fyrst og hvaða raðir birtast",
+	"core.format.hardlinksNotChecked": "Ekki tókst að athuga harða tengla"
 }

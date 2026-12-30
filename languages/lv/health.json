@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "tā pati",
 	"health.ip.differentWord": "cita",
 	"health.ip.vpnOn": "Lejupielādes iet caur citu adresi nekā HolyArrs. Izskatās, ka VPN ir ieslēgts.",
-	"health.ip.showsOnce": "Parādās, kad lejupielādētājs sasniedz trakerus vai vienaudžus."
+	"health.ip.showsOnce": "Parādās, kad lejupielādētājs sasniedz trakerus vai vienaudžus.",
+	"health.sections.disksFailed": "Neizdevās ielādēt krātuvi."
 }

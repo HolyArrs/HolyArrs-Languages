@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Email",
 	"core.settings.email.about": "Mail server para sa mga alert at imbitasyon",
 	"core.settings.homeExplore.label": "Home at Explore",
-	"core.settings.homeExplore.about": "Ang una mong nakikita, at kung aling mga row ang lalabas"
+	"core.settings.homeExplore.about": "Ang una mong nakikita, at kung aling mga row ang lalabas",
+	"core.format.hardlinksNotChecked": "Hindi masuri ang mga hardlink"
 }

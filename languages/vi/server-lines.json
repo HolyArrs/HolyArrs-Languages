@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "chưa thiết lập Trình tải torrent nào",
 	"server.sources.no-usenet-downloader-is-set-up": "chưa thiết lập Trình tải Usenet nào",
 	"server.sources.the-search-stopped-before-it-finished": "việc tìm kiếm đã dừng trước khi hoàn tất",
-	"server.importer.the-movie-is-in-files-and-2": "phim nằm trong {n} tệp, còn HolyArrs chỉ giữ một tệp cho mỗi phim"
+	"server.importer.the-movie-is-in-files-and-2": "phim nằm trong {n} tệp, còn HolyArrs chỉ giữ một tệp cho mỗi phim",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Thư mục thư viện {name}: không thể thử liên kết cứng từ các tệp tải xuống, nên khi nhập tệp có thể bị sao chép ({d})"
 }

@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "Bukak WeTrakr",
 	"accounts.wetrakr.reading": "Lagi maca dhaptar tontonan WeTrakr",
 	"accounts.theme.hub.resetDone": "{name} wis bali kaya asliné",
-	"accounts.theme.hub.listFailed": "Ora bisa maca dhaptar tèma"
+	"accounts.theme.hub.listFailed": "Ora bisa maca dhaptar tèma",
+	"accounts.sso.askEmail": "Njaluk email uga",
+	"accounts.sso.askEmailHint": "Ngisi email ing Akunku kanggo wong sing durung duwé. Ijinaké dhisik scope email kanggo HolyArrs ing panyedhiyamu. Tanpa iku, sawetara panyedhiya nolak saben single sign-on, lan wong tanpa tembung sandi ora bisa mlebu nganti sampéyan mateni iki.",
+	"accounts.account.searchFollows": "Saring judhul sing dituti",
+	"accounts.account.noFollowMatch": "Ora ana sing cocog.",
+	"accounts.account.showAllFollows": "Tuduhna kabèh ({count})",
+	"accounts.account.showFewerFollows": "Tuduhna luwih sithik"
 }

@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "ingen torrentnedladdare är inställd",
 	"server.sources.no-usenet-downloader-is-set-up": "ingen Usenet-nedladdare är inställd",
 	"server.sources.the-search-stopped-before-it-finished": "sökningen avbröts innan den var klar",
-	"server.importer.the-movie-is-in-files-and-2": "filmen ligger i {n} filer, och HolyArrs behåller en fil per film"
+	"server.importer.the-movie-is-in-files-and-2": "filmen ligger i {n} filer, och HolyArrs behåller en fil per film",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Biblioteksmappen {name}: hårda länkar från nedladdningar kunde inte testas, så importer kan bli kopierade ({d})"
 }

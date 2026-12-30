@@ -983,5 +983,11 @@
 	"accounts.wetrakr.onSite": "Ouvri WeTrakr",
 	"accounts.wetrakr.reading": "Ap li lis pou gade WeTrakr ou",
 	"accounts.theme.hub.resetDone": "{name} tounen jan li te ye orijinalman",
-	"accounts.theme.hub.listFailed": "Pa t ka li lis tèm yo"
+	"accounts.theme.hub.listFailed": "Pa t ka li lis tèm yo",
+	"accounts.sso.askEmail": "Mande imel la tou",
+	"accounts.sso.askEmailHint": "Li ranpli imel la nan Kont mwen pou moun ki pa genyen youn. Anvan sa, pèmèt scope email la pou HolyArrs kay founisè ou a. San sa, gen founisè ki refize chak koneksyon inik, epi moun ki pa gen modpas pa ka konekte jiskaske ou fèmen sa.",
+	"accounts.account.searchFollows": "Filtre tit w ap swiv yo",
+	"accounts.account.noFollowMatch": "Pa gen anyen ki koresponn.",
+	"accounts.account.showAllFollows": "Montre tout ({count})",
+	"accounts.account.showFewerFollows": "Montre mwens"
 }

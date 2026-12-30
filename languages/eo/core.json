@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Retpoŝto",
 	"core.settings.email.about": "Retpoŝta servilo por atentigoj kaj invitoj",
 	"core.settings.homeExplore.label": "Ĉefpaĝo kaj Esplori",
-	"core.settings.homeExplore.about": "Kion vi vidas unue, kaj kiuj vicoj aperas"
+	"core.settings.homeExplore.about": "Kion vi vidas unue, kaj kiuj vicoj aperas",
+	"core.format.hardlinksNotChecked": "Ne eblis kontroli fiksajn ligilojn"
 }

@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Email",
 	"core.settings.email.about": "Máy chủ thư cho cảnh báo và lời mời",
 	"core.settings.homeExplore.label": "Trang chủ & Khám phá",
-	"core.settings.homeExplore.about": "Những gì bạn thấy trước, và hàng nào hiện"
+	"core.settings.homeExplore.about": "Những gì bạn thấy trước, và hàng nào hiện",
+	"core.format.hardlinksNotChecked": "Không thể kiểm tra liên kết cứng"
 }

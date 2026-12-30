@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Í-meèlì",
 	"core.settings.email.about": "Sáfà í-meèlì fún ìtanilólobó àti ìkésíni",
 	"core.settings.homeExplore.label": "Ìbẹ̀rẹ̀ & Ṣàwárí",
-	"core.settings.homeExplore.about": "Ohun tí o máa kọ́kọ́ rí, àti àwọn ìlà tó máa hàn"
+	"core.settings.homeExplore.about": "Ohun tí o máa kọ́kọ́ rí, àti àwọn ìlà tó máa hàn",
+	"core.format.hardlinksNotChecked": "A kò lè ṣàyẹ̀wò àwọn hardlink"
 }

@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} çalak e",
 	"settings.alerts.emailLead": "Serverên e-nameyê yên ku HolyArrs ji bo şandina hişyariyan bi e-nameyê bi kar tîne.",
 	"settings.alerts.everyPlace": "Ji bo her cihî",
-	"settings.alerts.secPort": "{name} (port {port})"
+	"settings.alerts.secPort": "{name} (port {port})",
+	"settings.alerts.removed": "{name} hat rakirin"
 }

@@ -182,5 +182,6 @@
 	"core.settings.email.label": "E-mail",
 	"core.settings.email.about": "Levelezőszerver az értesítésekhez és meghívókhoz",
 	"core.settings.homeExplore.label": "Kezdőlap és Felfedezés",
-	"core.settings.homeExplore.about": "Mit lát először, és mely sorok jelennek meg"
+	"core.settings.homeExplore.about": "Mit lát először, és mely sorok jelennek meg",
+	"core.format.hardlinksNotChecked": "A hardlinkeket nem sikerült ellenőrizni"
 }

@@ -106,5 +106,6 @@
 	"settings.alerts.turnedOn": "{name} آن آهي",
 	"settings.alerts.emailLead": "اهي ميل سرور جيڪي HolyArrs اي ميل ذريعي الرٽ موڪلڻ لاءِ استعمال ڪري ٿو.",
 	"settings.alerts.everyPlace": "هر هنڌ لاءِ",
-	"settings.alerts.secPort": "{name} (پورٽ {port})"
+	"settings.alerts.secPort": "{name} (پورٽ {port})",
+	"settings.alerts.removed": "{name} هٽايو ويو"
 }

@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "sama",
 	"health.ip.differentWord": "alia",
 	"health.ip.vpnOn": "Elŝutoj iras tra alia adreso ol HolyArrs. Via VPN ŝajnas ŝaltita.",
-	"health.ip.showsOnce": "Aperos, kiam la elŝutilo atingos spurilojn aŭ samtavolanojn."
+	"health.ip.showsOnce": "Aperos, kiam la elŝutilo atingos spurilojn aŭ samtavolanojn.",
+	"health.sections.disksFailed": "Ne eblis ŝargi la konservejon."
 }

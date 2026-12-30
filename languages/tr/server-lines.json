@@ -3191,5 +3191,6 @@
 	"server.sources.no-torrent-downloader-is-set-up": "kurulu bir torrent İndiricisi yok",
 	"server.sources.no-usenet-downloader-is-set-up": "kurulu bir Usenet İndiricisi yok",
 	"server.sources.the-search-stopped-before-it-finished": "arama bitmeden durdu",
-	"server.importer.the-movie-is-in-files-and-2": "film {n} dosya halinde, HolyArrs ise bir film için tek dosya tutar"
+	"server.importer.the-movie-is-in-files-and-2": "film {n} dosya halinde, HolyArrs ise bir film için tek dosya tutar",
+	"server.health.library-folder-hardlinks-from-downloads-could": "Kitaplık klasörü {name}: indirmelerden sabit bağlantılar sınanamadı, bu yüzden içe aktarmalar kopyalanabilir ({d})"
 }

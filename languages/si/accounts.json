@@ -983,5 +983,11 @@
 	"accounts.wetrakr.reading": "WeTrakr නැරඹුම් ලැයිස්තුව කියවමින්",
 	"accounts.sso.callbackHttp": "http:// callback සමඟ පිවිසීම ක්‍රියා නොකරයි. HolyArrs එහි https:// ලිපිනයෙන් (උදාහරණයක් ලෙස reverse proxy පිටුපස) විවෘත කර, callback නැවත පිටපත් කරන්න.",
 	"accounts.theme.hub.resetDone": "{name} නැවත මුල් ස්වරූපයට පැමිණියා",
-	"accounts.theme.hub.listFailed": "තේමා ලැයිස්තුව කියවිය නොහැකි විය"
+	"accounts.theme.hub.listFailed": "තේමා ලැයිස්තුව කියවිය නොහැකි විය",
+	"accounts.sso.askEmail": "ඊමේල් එකද ඉල්ලන්න",
+	"accounts.sso.askEmailHint": "ඊමේල් නැති අයට මගේ ගිණුම තුළ ඊමේල් එක පුරවයි. මුලින්ම ඔබේ සපයන්නා වෙත HolyArrs සඳහා email විෂය පථයට ඉඩ දෙන්න. එය නොමැතිව සමහර සපයන්නන් සෑම තනි පුරනයක්ම ප්‍රතික්ෂේප කරයි, ඔබ මෙය අක්‍රිය කරන තුරු මුරපදයක් නැති අයට පුරනය විය නොහැක.",
+	"accounts.account.searchFollows": "අනුගමනය කරන මාතෘකා පෙරන්න",
+	"accounts.account.noFollowMatch": "කිසිවක් නොගැළපේ.",
+	"accounts.account.showAllFollows": "සියල්ල පෙන්වන්න ({count})",
+	"accounts.account.showFewerFollows": "අඩුවෙන් පෙන්වන්න"
 }

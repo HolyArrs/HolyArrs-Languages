@@ -182,5 +182,6 @@
 	"core.settings.email.label": "Iimayl",
 	"core.settings.email.about": "Server-ka iimaylka ee wargelinnada iyo casuumaadaha",
 	"core.settings.homeExplore.label": "Hoyga iyo Sahami",
-	"core.settings.homeExplore.about": "Waxa aad marka hore aragto iyo tixaha la muujiyo"
+	"core.settings.homeExplore.about": "Waxa aad marka hore aragto iyo tixaha la muujiyo",
+	"core.format.hardlinksNotChecked": "Hardlink-yada lama hubin karin"
 }

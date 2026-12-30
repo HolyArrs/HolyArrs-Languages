@@ -374,5 +374,6 @@
 	"health.ip.sameWord": "dieselfde",
 	"health.ip.differentWord": "anders",
 	"health.ip.vpnOn": "Aflaaie gaan deur 'n ander adres as HolyArrs. Jou VPN lyk aan.",
-	"health.ip.showsOnce": "Wys sodra die Aflaaier trackers of porture bereik."
+	"health.ip.showsOnce": "Wys sodra die Aflaaier trackers of porture bereik.",
+	"health.sections.disksFailed": "Kon nie berging laai nie."
 }
