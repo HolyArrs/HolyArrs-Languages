@@ -487,5 +487,6 @@
 	"plugins.cat.tools": "Strumenti",
 	"plugins.download": "{n} download",
 	"plugins.offline": "La modalità offline è attiva",
-	"plugins.netLockCheckFailed": "HolyArrs non è riuscito a confermare il blocco di rete dei plugin, che limita ogni plugin ai siti web che elenca. Il controllo è fallito su questo sistema per un motivo che non ha saputo individuare. Il registro di HolyArrs indica il passaggio non riuscito."
+	"plugins.netLockCheckFailed": "HolyArrs non è riuscito a confermare il blocco di rete dei plugin, che limita ogni plugin ai siti web che elenca. Il controllo è fallito su questo sistema per un motivo che non ha saputo individuare. Il registro di HolyArrs indica il passaggio non riuscito.",
+	"plugins.about.integrity": "Trova i file video danneggiati, può controllare i download prima dell'importazione e ti aiuta a trovare una nuova copia."
 }

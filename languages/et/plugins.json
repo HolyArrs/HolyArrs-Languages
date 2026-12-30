@@ -487,5 +487,6 @@
 	"plugins.cat.tools": "Tööriistad",
 	"plugins.download": "{n} allalaadimine",
 	"plugins.offline": "Võrguühenduseta režiim on sees",
-	"plugins.netLockCheckFailed": "HolyArrs ei saanud kinnitada pluginate võrgulukku, mis piirab iga plugina oma loetletud veebisaitidega. Kontroll ebaõnnestus selles süsteemis põhjusel, mida ei õnnestunud tuvastada. HolyArrsi logis on nimetatud ebaõnnestunud samm."
+	"plugins.netLockCheckFailed": "HolyArrs ei saanud kinnitada pluginate võrgulukku, mis piirab iga plugina oma loetletud veebisaitidega. Kontroll ebaõnnestus selles süsteemis põhjusel, mida ei õnnestunud tuvastada. HolyArrsi logis on nimetatud ebaõnnestunud samm.",
+	"plugins.about.integrity": "Leiab rikutud videofailid, saab allalaadimisi enne importimist kontrollida ja aitab sul leida uue koopia."
 }

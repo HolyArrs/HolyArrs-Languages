@@ -487,5 +487,6 @@
 	"plugins.cat.tools": "Ferramentas",
 	"plugins.download": "{n} descarga",
 	"plugins.offline": "O modo sen conexión está activado",
-	"plugins.netLockCheckFailed": "HolyArrs non puido confirmar o bloqueo de rede dos plugins, que limita cada plugin aos sitios web que enumera. A comprobación fallou neste sistema por un motivo que non puido determinar. O rexistro de HolyArrs indica o paso que fallou."
+	"plugins.netLockCheckFailed": "HolyArrs non puido confirmar o bloqueo de rede dos plugins, que limita cada plugin aos sitios web que enumera. A comprobación fallou neste sistema por un motivo que non puido determinar. O rexistro de HolyArrs indica o paso que fallou.",
+	"plugins.about.integrity": "Atopa ficheiros de vídeo danados, pode comprobar as descargas antes de importalas e axúdache a atopar unha copia nova."
 }

@@ -487,5 +487,6 @@
 	"plugins.cat.sources": "Imithombo",
 	"plugins.cat.tools": "Izixhobo",
 	"plugins.download": "Idawunlowudi e-{n}",
-	"plugins.offline": "Imowudi yangaphandle kwe-intanethi ivuliwe"
+	"plugins.offline": "Imowudi yangaphandle kwe-intanethi ivuliwe",
+	"plugins.about.integrity": "Ifumana iifayile zevidiyo ezonakeleyo, ingakwazi ukukhangela okukhutshelweyo phambi kokukungenisa kwaye ikunceda ufumane ikopi entsha."
 }

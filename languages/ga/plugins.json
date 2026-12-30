@@ -487,5 +487,6 @@
 	"plugins.cat.sources": "Foinsí",
 	"plugins.cat.tools": "Uirlisí",
 	"plugins.download": "{n} íoslódáil",
-	"plugins.offline": "Tá an mód as líne ar siúl"
+	"plugins.offline": "Tá an mód as líne ar siúl",
+	"plugins.about.integrity": "Aimsíonn sé comhaid físeáin atá damáistithe, is féidir leis íoslódálacha a sheiceáil roimh iompórtáil agus cabhraíonn sé leat cóip nua a fháil."
 }

@@ -487,5 +487,6 @@
 	"plugins.cat.tools": "Eszközök",
 	"plugins.download": "{n} letöltés",
 	"plugins.offline": "Az offline mód be van kapcsolva",
-	"plugins.netLockCheckFailed": "A HolyArrs nem tudta megerősíteni a bővítmények hálózati zárját, amely minden bővítményt az általa felsorolt weboldalakra korlátoz. Az ellenőrzés ezen a rendszeren olyan okból hiúsult meg, amelyet nem tudott megállapítani. A HolyArrs naplója megnevezi a sikertelen lépést."
+	"plugins.netLockCheckFailed": "A HolyArrs nem tudta megerősíteni a bővítmények hálózati zárját, amely minden bővítményt az általa felsorolt weboldalakra korlátoz. Az ellenőrzés ezen a rendszeren olyan okból hiúsult meg, amelyet nem tudott megállapítani. A HolyArrs naplója megnevezi a sikertelen lépést.",
+	"plugins.about.integrity": "Megtalálja a sérült videófájlokat, importálás előtt ellenőrizni tudja a letöltéseket, és segít új példányt találni."
 }

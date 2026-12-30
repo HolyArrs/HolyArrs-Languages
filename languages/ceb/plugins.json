@@ -487,5 +487,6 @@
 	"plugins.cat.sources": "Mga tinubdan",
 	"plugins.cat.tools": "Mga tool",
 	"plugins.download": "{n} ka download",
-	"plugins.offline": "Naka-on ang offline mode"
+	"plugins.offline": "Naka-on ang offline mode",
+	"plugins.about.integrity": "Makakita sa mga guba nga video file, makasusi sa mga download sa dili pa i-import ug motabang kanimo pagpangita og bag-ong kopya."
 }

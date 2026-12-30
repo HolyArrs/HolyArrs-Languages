@@ -487,5 +487,6 @@
 	"plugins.cat.sources": "উৎস",
 	"plugins.cat.tools": "সঁজুলি",
 	"plugins.download": "{n} টা ডাউনল’ড",
-	"plugins.offline": "অফলাইন ম’ড অন আছে"
+	"plugins.offline": "অফলাইন ম’ড অন আছে",
+	"plugins.about.integrity": "নষ্ট ভিডিঅ’ ফাইল বিচাৰি উলিয়ায়, ইম্পৰ্টৰ আগতে ডাউনল’ড পৰীক্ষা কৰিব পাৰে আৰু নতুন কপি বিচৰাত সহায় কৰে।"
 }

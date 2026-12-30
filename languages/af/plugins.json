@@ -487,5 +487,6 @@
 	"plugins.cat.tools": "Gereedskap",
 	"plugins.download": "{n} aflaai",
 	"plugins.offline": "Vanlyn-modus is aan",
-	"plugins.netLockCheckFailed": "HolyArrs kon nie die plugin-netwerkslot bevestig nie, wat elke plugin beperk tot die webwerwe wat dit lys. Die toets het op hierdie stelsel misluk om 'n rede wat dit nie kon vasstel nie. Die HolyArrs-log noem die stap wat misluk het."
+	"plugins.netLockCheckFailed": "HolyArrs kon nie die plugin-netwerkslot bevestig nie, wat elke plugin beperk tot die webwerwe wat dit lys. Die toets het op hierdie stelsel misluk om 'n rede wat dit nie kon vasstel nie. Die HolyArrs-log noem die stap wat misluk het.",
+	"plugins.about.integrity": "Vind beskadigde videolêers, kan aflaaie nagaan voor invoer en help jou om 'n nuwe kopie te kry."
 }

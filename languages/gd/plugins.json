@@ -487,5 +487,6 @@
 	"plugins.cat.sources": "Tùsan",
 	"plugins.cat.tools": "Innealan",
 	"plugins.download": "{n} luchdadh a-nuas",
-	"plugins.offline": "Tha am modh far loidhne air"
+	"plugins.offline": "Tha am modh far loidhne air",
+	"plugins.about.integrity": "Lorgaidh e faidhlichean video millte, is urrainn dha luchdaidhean a-nuas a sgrùdadh mus tèid an ion-phortadh agus cuidichidh e thu gus leth-bhreac ùr a lorg."
 }

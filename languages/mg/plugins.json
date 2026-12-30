@@ -487,5 +487,6 @@
 	"plugins.cat.sources": "Loharano",
 	"plugins.cat.tools": "Fitaovana",
 	"plugins.download": "fisintonana {n}",
-	"plugins.offline": "Mandeha ny fomba tsy misy internet"
+	"plugins.offline": "Mandeha ny fomba tsy misy internet",
+	"plugins.about.integrity": "Mahita ny rakitra video simba, afaka manamarina ny zavatra nalaina alohan'ny hampidirana azy ary manampy anao hahita dika vaovao."
 }

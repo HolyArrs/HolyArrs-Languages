@@ -487,5 +487,6 @@
 	"plugins.cat.sources": "Tushe",
 	"plugins.cat.tools": "Kayan aiki",
 	"plugins.download": "An sauke sau {n}",
-	"plugins.offline": "Yanayin aiki ba intanet a kunne yake"
+	"plugins.offline": "Yanayin aiki ba intanet a kunne yake",
+	"plugins.about.integrity": "Yana gano fayilolin bidiyo da suka lalace, zai iya duba abubuwan da aka sauke kafin shigo da su, kuma yana taimaka muku samun sabon kwafi."
 }

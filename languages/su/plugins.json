@@ -487,5 +487,6 @@
 	"plugins.cat.sources": "Sumber",
 	"plugins.cat.tools": "Pakakas",
 	"plugins.download": "{n} kali diundeur",
-	"plugins.offline": "Mode offline hurung"
+	"plugins.offline": "Mode offline hurung",
+	"plugins.about.integrity": "Manggihan berkas vidéo nu ruksak, bisa mariksa undeuran saméméh diimpor sarta ngabantu anjeun néangan salinan anyar."
 }

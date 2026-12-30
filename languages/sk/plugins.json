@@ -487,5 +487,6 @@
 	"plugins.cat.tools": "Nástroje",
 	"plugins.download": "{n} stiahnutie",
 	"plugins.offline": "Režim offline je zapnutý",
-	"plugins.netLockCheckFailed": "HolyArrs nemohol potvrdiť sieťový zámok doplnkov, ktorý obmedzuje každý doplnok na weby, ktoré uvádza. Kontrola na tomto systéme zlyhala z dôvodu, ktorý sa nepodarilo určiť. Protokol HolyArrs uvádza krok, ktorý zlyhal."
+	"plugins.netLockCheckFailed": "HolyArrs nemohol potvrdiť sieťový zámok doplnkov, ktorý obmedzuje každý doplnok na weby, ktoré uvádza. Kontrola na tomto systéme zlyhala z dôvodu, ktorý sa nepodarilo určiť. Protokol HolyArrs uvádza krok, ktorý zlyhal.",
+	"plugins.about.integrity": "Nájde poškodené videosúbory, dokáže skontrolovať stiahnuté súbory pred importom a pomôže vám nájsť novú kópiu."
 }

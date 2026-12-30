@@ -487,5 +487,6 @@
 	"plugins.cat.sources": "ذريعا",
 	"plugins.cat.tools": "ٽول",
 	"plugins.download": "{n} ڊائون لوڊ",
-	"plugins.offline": "آف لائين موڊ آن آهي"
+	"plugins.offline": "آف لائين موڊ آن آهي",
+	"plugins.about.integrity": "خراب ٿيل وڊيو فائلون ڳولي ٿو، امپورٽ کان اڳ ڊائونلوڊ جانچي سگهي ٿو ۽ نئين ڪاپي ڳولڻ ۾ مدد ڪري ٿو."
 }

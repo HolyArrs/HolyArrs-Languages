@@ -487,5 +487,6 @@
 	"plugins.cat.sources": "Quellen",
 	"plugins.cat.tools": "Tools",
 	"plugins.download": "{n} Download",
-	"plugins.offline": "Den Offline-Modus ass un"
+	"plugins.offline": "Den Offline-Modus ass un",
+	"plugins.about.integrity": "Fënnt beschiedegt Videosdateien, kann Downloads virum Import iwwerpréiwen an hëlleft dir, eng nei Kopie ze fannen."
 }

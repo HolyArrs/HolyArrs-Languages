@@ -487,5 +487,6 @@
 	"plugins.cat.sources": "Àwọn orísun",
 	"plugins.cat.tools": "Irinṣẹ́",
 	"plugins.download": "Ìgbàsílẹ̀ {n}",
-	"plugins.offline": "Ipò àìlo íńtánẹ́ẹ̀tì wà ní títàn"
+	"plugins.offline": "Ipò àìlo íńtánẹ́ẹ̀tì wà ní títàn",
+	"plugins.about.integrity": "Ó ń ṣàwárí àwọn fáìlì fídíò tó ti bàjẹ́, ó lè yẹ àwọn ohun tí a gbà sílẹ̀ wò kí a tó kó wọn wọlé, ó sì ń ràn ọ́ lọ́wọ́ láti rí ẹ̀dà tuntun."
 }

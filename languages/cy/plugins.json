@@ -487,5 +487,6 @@
 	"plugins.cat.tools": "Offer",
 	"plugins.download": "{n} lawrlwythiad",
 	"plugins.offline": "Mae'r modd all-lein ymlaen",
-	"plugins.netLockCheckFailed": "Methodd HolyArrs â chadarnhau clo rhwydwaith yr ategion, sy'n cadw pob ategyn at y gwefannau y mae'n eu rhestru. Methodd y gwiriad ar y system hon am reswm na allai ei nodi. Mae log HolyArrs yn enwi'r cam a fethodd."
+	"plugins.netLockCheckFailed": "Methodd HolyArrs â chadarnhau clo rhwydwaith yr ategion, sy'n cadw pob ategyn at y gwefannau y mae'n eu rhestru. Methodd y gwiriad ar y system hon am reswm na allai ei nodi. Mae log HolyArrs yn enwi'r cam a fethodd.",
+	"plugins.about.integrity": "Yn canfod ffeiliau fideo sydd wedi'u difrodi, yn gallu gwirio lawrlwythiadau cyn eu mewnforio ac yn eich helpu i ddod o hyd i gopi newydd."
 }

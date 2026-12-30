@@ -487,5 +487,6 @@
 	"plugins.cat.tools": "Verkfæri",
 	"plugins.download": "{n} niðurhal",
 	"plugins.offline": "Ótengdur hamur er á",
-	"plugins.netLockCheckFailed": "HolyArrs gat ekki staðfest netlás viðbóta, sem takmarkar hverja viðbót við vefsvæðin sem hún tilgreinir. Athugunin mistókst á þessu kerfi af ástæðu sem ekki tókst að finna. Í HolyArrs-skránni kemur fram hvaða skref mistókst."
+	"plugins.netLockCheckFailed": "HolyArrs gat ekki staðfest netlás viðbóta, sem takmarkar hverja viðbót við vefsvæðin sem hún tilgreinir. Athugunin mistókst á þessu kerfi af ástæðu sem ekki tókst að finna. Í HolyArrs-skránni kemur fram hvaða skref mistókst.",
+	"plugins.about.integrity": "Finnur skemmdar myndbandsskrár, getur athugað niðurhal fyrir innflutning og hjálpar þér að finna nýtt eintak."
 }

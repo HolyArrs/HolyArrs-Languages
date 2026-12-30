@@ -487,5 +487,6 @@
 	"plugins.cat.sources": "Sorsi",
 	"plugins.cat.tools": "Għodod",
 	"plugins.download": "{n} download",
-	"plugins.offline": "Il-modalità offline hi mixgħula"
+	"plugins.offline": "Il-modalità offline hi mixgħula",
+	"plugins.about.integrity": "Isib fajls tal-vidjo bil-ħsara, jista' jiċċekkja d-downloads qabel l-importazzjoni u jgħinek issib kopja ġdida."
 }

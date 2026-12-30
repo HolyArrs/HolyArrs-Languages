@@ -487,5 +487,6 @@
 	"plugins.cat.sources": "ଉତ୍ସ",
 	"plugins.cat.tools": "ଟୁଲ",
 	"plugins.download": "{n} ଥର ଡାଉନଲୋଡ",
-	"plugins.offline": "ଅଫଲାଇନ ମୋଡ ଚାଲୁ ଅଛି"
+	"plugins.offline": "ଅଫଲାଇନ ମୋଡ ଚାଲୁ ଅଛି",
+	"plugins.about.integrity": "ଖରାପ ଭିଡିଓ ଫାଇଲ ଖୋଜି ବାହାର କରେ, ଇମ୍ପୋର୍ଟ ପୂର୍ବରୁ ଡାଉନଲୋଡ ଯାଞ୍ଚ କରିପାରେ ଏବଂ ନୂଆ କପି ଖୋଜିବାରେ ସାହାଯ୍ୟ କରେ।"
 }
