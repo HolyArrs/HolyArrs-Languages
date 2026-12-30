@@ -487,5 +487,6 @@
 	"plugins.cat.sources": "Ilaha",
 	"plugins.cat.tools": "Qalab",
 	"plugins.download": "Soo dejinta: {n}",
-	"plugins.offline": "Habka offline-ka waa daaran yahay"
+	"plugins.offline": "Habka offline-ka waa daaran yahay",
+	"plugins.about.integrity": "Wuxuu helaa faylasha fiidiyowga ee kharribmay, wuxuu hubin karaa waxyaabaha la soo dejiyey ka hor intaan la soo gelin, wuxuuna kaa caawiyaa inaad hesho nuqul cusub."
 }

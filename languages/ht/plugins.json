@@ -487,5 +487,6 @@
 	"plugins.cat.sources": "Sous",
 	"plugins.cat.tools": "Zouti",
 	"plugins.download": "{n} telechajman",
-	"plugins.offline": "Mòd san entènèt aktif"
+	"plugins.offline": "Mòd san entènèt aktif",
+	"plugins.about.integrity": "Jwenn fichye videyo ki domaje, ka tcheke telechajman yo anvan yo enpòte yo epi ede w jwenn yon nouvo kopi."
 }

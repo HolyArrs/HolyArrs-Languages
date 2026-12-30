@@ -487,5 +487,6 @@
 	"plugins.cat.tools": "Amathuluzi",
 	"plugins.download": "Ukulanda okungu-{n}",
 	"plugins.offline": "Imodi yangaphandle kwe-inthanethi ivuliwe",
-	"plugins.netLockCheckFailed": "I-HolyArrs ayikwazanga ukuqinisekisa ukukhiya kwenethiwekhi yama-plugin, okugcina i-plugin ngayinye kumawebhusayithi ayabhala. Ukuhlola kwehlulekile kule sistimu ngesizathu esingakwazanga ukukutholwa. Ilogi ye-HolyArrs ibiza isinyathelo esehlulekile."
+	"plugins.netLockCheckFailed": "I-HolyArrs ayikwazanga ukuqinisekisa ukukhiya kwenethiwekhi yama-plugin, okugcina i-plugin ngayinye kumawebhusayithi ayabhala. Ukuhlola kwehlulekile kule sistimu ngesizathu esingakwazanga ukukutholwa. Ilogi ye-HolyArrs ibiza isinyathelo esehlulekile.",
+	"plugins.about.integrity": "Ithola amafayela evidiyo alimele, ingahlola okudawunilodiwe ngaphambi kokukungenisa futhi ikusize uthole ikhophi entsha."
 }

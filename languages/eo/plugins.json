@@ -487,5 +487,6 @@
 	"plugins.cat.sources": "Fontoj",
 	"plugins.cat.tools": "Iloj",
 	"plugins.download": "{n} elŝuto",
-	"plugins.offline": "La senkonekta reĝimo estas ŝaltita"
+	"plugins.offline": "La senkonekta reĝimo estas ŝaltita",
+	"plugins.about.integrity": "Trovas difektitajn videodosierojn, povas kontroli elŝutojn antaŭ la enporto kaj helpas vin trovi novan kopion."
 }

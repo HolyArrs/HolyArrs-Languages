@@ -487,5 +487,6 @@
 	"plugins.cat.tools": "Werkzeuge",
 	"plugins.download": "{n} Download",
 	"plugins.offline": "Offline-Modus ist an",
-	"plugins.netLockCheckFailed": "HolyArrs konnte die Plugin-Netzwerksperre nicht bestätigen, die jedes Plugin auf die Websites beschränkt, die es auflistet. Die Prüfung ist auf diesem System aus einem nicht ermittelbaren Grund fehlgeschlagen. Das HolyArrs-Protokoll nennt den fehlgeschlagenen Schritt."
+	"plugins.netLockCheckFailed": "HolyArrs konnte die Plugin-Netzwerksperre nicht bestätigen, die jedes Plugin auf die Websites beschränkt, die es auflistet. Die Prüfung ist auf diesem System aus einem nicht ermittelbaren Grund fehlgeschlagen. Das HolyArrs-Protokoll nennt den fehlgeschlagenen Schritt.",
+	"plugins.about.integrity": "Findet beschädigte Videodateien, kann Downloads vor dem Import prüfen und hilft dir, eine neue Kopie zu finden."
 }

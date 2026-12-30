@@ -487,5 +487,6 @@
 	"plugins.cat.sources": "ແຫຼ່ງທີ່ມາ",
 	"plugins.cat.tools": "ເຄື່ອງມື",
 	"plugins.download": "ດາວໂຫຼດ {n} ຄັ້ງ",
-	"plugins.offline": "ໂໝດອອບລາຍເປີດຢູ່"
+	"plugins.offline": "ໂໝດອອບລາຍເປີດຢູ່",
+	"plugins.about.integrity": "ຊອກຫາໄຟລ໌ວິດີໂອທີ່ເສຍຫາຍ, ສາມາດກວດສອບການດາວໂຫຼດກ່ອນນຳເຂົ້າ ແລະ ຊ່ວຍທ່ານຊອກຫາສຳເນົາໃໝ່."
 }

@@ -487,5 +487,6 @@
 	"plugins.cat.tools": "Työkalut",
 	"plugins.download": "{n} lataus",
 	"plugins.offline": "Offline-tila on käytössä",
-	"plugins.netLockCheckFailed": "HolyArrs ei voinut vahvistaa lisäosien verkkolukkoa, joka rajoittaa jokaisen lisäosan sen luettelemiin verkkosivustoihin. Tarkistus epäonnistui tässä järjestelmässä syystä, jota ei saatu selville. HolyArrsin loki kertoo, mikä vaihe epäonnistui."
+	"plugins.netLockCheckFailed": "HolyArrs ei voinut vahvistaa lisäosien verkkolukkoa, joka rajoittaa jokaisen lisäosan sen luettelemiin verkkosivustoihin. Tarkistus epäonnistui tässä järjestelmässä syystä, jota ei saatu selville. HolyArrsin loki kertoo, mikä vaihe epäonnistui.",
+	"plugins.about.integrity": "Löytää vioittuneet videotiedostot, voi tarkistaa lataukset ennen tuontia ja auttaa löytämään uuden kopion."
 }

@@ -487,5 +487,6 @@
 	"plugins.cat.tools": "Alati",
 	"plugins.download": "{n} preuzimanje",
 	"plugins.offline": "Izvanmrežni način je uključen",
-	"plugins.netLockCheckFailed": "HolyArrs nije mogao potvrditi mrežnu bravu dodataka, koja svaki dodatak ograničava na web-stranice koje navede. Provjera nije uspjela na ovom sustavu zbog razloga koji nije mogao utvrditi. HolyArrs zapisnik navodi korak koji nije uspio."
+	"plugins.netLockCheckFailed": "HolyArrs nije mogao potvrditi mrežnu bravu dodataka, koja svaki dodatak ograničava na web-stranice koje navede. Provjera nije uspjela na ovom sustavu zbog razloga koji nije mogao utvrditi. HolyArrs zapisnik navodi korak koji nije uspio.",
+	"plugins.about.integrity": "Pronalazi oštećene video datoteke, može provjeriti preuzimanja prije uvoza i pomaže ti pronaći novu kopiju."
 }

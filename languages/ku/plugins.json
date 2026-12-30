@@ -487,5 +487,6 @@
 	"plugins.cat.sources": "Çavkanî",
 	"plugins.cat.tools": "Amûr",
 	"plugins.download": "{n} daxistin",
-	"plugins.offline": "Moda bê înternet çalak e"
+	"plugins.offline": "Moda bê înternet çalak e",
+	"plugins.about.integrity": "Pelên vîdyoyê yên xerabûyî dibîne, dikare daxistinan berî anîna hundir kontrol bike û alîkariya te dike ku kopiyeke nû bibînî."
 }

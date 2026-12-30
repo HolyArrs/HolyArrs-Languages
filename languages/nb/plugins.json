@@ -487,5 +487,6 @@
 	"plugins.cat.tools": "Verktøy",
 	"plugins.download": "{n} nedlasting",
 	"plugins.offline": "Frakoblet modus er på",
-	"plugins.netLockCheckFailed": "HolyArrs kunne ikke bekrefte nettverkslåsen for programtillegg, som begrenser hvert programtillegg til nettstedene det oppgir. Sjekken mislyktes på dette systemet av en årsak den ikke kunne fastslå. HolyArrs-loggen navngir trinnet som mislyktes."
+	"plugins.netLockCheckFailed": "HolyArrs kunne ikke bekrefte nettverkslåsen for programtillegg, som begrenser hvert programtillegg til nettstedene det oppgir. Sjekken mislyktes på dette systemet av en årsak den ikke kunne fastslå. HolyArrs-loggen navngir trinnet som mislyktes.",
+	"plugins.about.integrity": "Finner skadede videofiler, kan sjekke nedlastinger før import og hjelper deg med å finne en ny kopi."
 }

@@ -487,5 +487,6 @@
 	"plugins.cat.tools": "Įrankiai",
 	"plugins.download": "{n} atsisiuntimas",
 	"plugins.offline": "Neprisijungus režimas įjungtas",
-	"plugins.netLockCheckFailed": "HolyArrs nepavyko patvirtinti papildinių tinklo užrakto, kuris riboja kiekvieną papildinį jo nurodytomis svetainėmis. Patikra šioje sistemoje nepavyko dėl nenustatytos priežasties. HolyArrs žurnale nurodytas nepavykęs veiksmas."
+	"plugins.netLockCheckFailed": "HolyArrs nepavyko patvirtinti papildinių tinklo užrakto, kuris riboja kiekvieną papildinį jo nurodytomis svetainėmis. Patikra šioje sistemoje nepavyko dėl nenustatytos priežasties. HolyArrs žurnale nurodytas nepavykęs veiksmas.",
+	"plugins.about.integrity": "Randa sugadintus vaizdo failus, gali patikrinti atsisiuntimus prieš importuojant ir padeda rasti naują kopiją."
 }

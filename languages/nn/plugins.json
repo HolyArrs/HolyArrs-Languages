@@ -487,5 +487,6 @@
 	"plugins.cat.sources": "Kjelder",
 	"plugins.cat.tools": "Verktøy",
 	"plugins.download": "{n} nedlasting",
-	"plugins.offline": "Fråkopla modus er på"
+	"plugins.offline": "Fråkopla modus er på",
+	"plugins.about.integrity": "Finn skadde videofiler, kan sjekke nedlastingar før import og hjelper deg å finne ein ny kopi."
 }

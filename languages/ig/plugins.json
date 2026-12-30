@@ -487,5 +487,6 @@
 	"plugins.cat.sources": "Indeksa",
 	"plugins.cat.tools": "Ngwaọrụ",
 	"plugins.download": "Mbudata {n}",
-	"plugins.offline": "A gbanyere ọnọdụ enweghị ịntanetị"
+	"plugins.offline": "A gbanyere ọnọdụ enweghị ịntanetị",
+	"plugins.about.integrity": "Na-achọta faịlụ vidiyo mebiri emebi, nwere ike ịlele ihe ndị e budatara tupu e bubata ha, ma na-enyere gị aka ịchọta nnomi ọhụrụ."
 }

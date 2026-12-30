@@ -487,5 +487,6 @@
 	"plugins.cat.sources": "Sumber",
 	"plugins.cat.tools": "Alat",
 	"plugins.download": "{n} undhuhan",
-	"plugins.offline": "Mode offline aktif"
+	"plugins.offline": "Mode offline aktif",
+	"plugins.about.integrity": "Nemokaké berkas vidéo sing rusak, bisa mriksa undhuhan sadurungé diimpor lan ngréwangi sampéyan golèk salinan anyar."
 }
