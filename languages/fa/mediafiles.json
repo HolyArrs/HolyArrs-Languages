@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "فایل‌هایش دارند روی آلبوم‌های جدید قرار می‌گیرند",
 	"mediafiles.rename.soundMoves": "فایل صدا {from}: ← {to}",
 	"mediafiles.rename.soundStays": "فایل صدا {from}: سر جایش می‌ماند، {why}",
-	"mediafiles.rename.soundFollows": "فایل صدا {from}: همراه آن با نام {to} می‌آید"
+	"mediafiles.rename.soundFollows": "فایل صدا {from}: همراه آن با نام {to} می‌آید",
+	"mediafiles.save.failed": "فایل ذخیره نشد",
+	"mediafiles.save.missing": "فایل ذخیره نشد. ممکن است جابه‌جا یا حذف شده باشد، یا درایو آن وصل نباشد."
 }

@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "Cha deach an luchdadh a-nuas a thòiseachadh",
 	"mediafiles.rename.soundMoves": "Faidhle fuaime {from}: → {to}",
 	"mediafiles.rename.soundStays": "Faidhle fuaime {from}: fanaidh e, {why}",
-	"mediafiles.rename.soundFollows": "Faidhle fuaime {from}: leanaidh e mar {to}"
+	"mediafiles.rename.soundFollows": "Faidhle fuaime {from}: leanaidh e mar {to}",
+	"mediafiles.save.failed": "Cha deach am faidhle a shàbhaladh",
+	"mediafiles.save.missing": "Cha deach am faidhle a shàbhaladh. Dh’fhaoidte gun deach a ghluasad no a sguabadh às, no nach eil an draibh aige ceangailte."
 }

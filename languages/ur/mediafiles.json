@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "اس کی فائلیں نئے البمز پر رکھی جا رہی ہیں",
 	"mediafiles.rename.soundMoves": "ساؤنڈ فائل {from}: → {to}",
 	"mediafiles.rename.soundStays": "ساؤنڈ فائل {from}: وہیں رہے گی، {why}",
-	"mediafiles.rename.soundFollows": "ساؤنڈ فائل {from}: {to} کے نام سے ساتھ جائے گی"
+	"mediafiles.rename.soundFollows": "ساؤنڈ فائل {from}: {to} کے نام سے ساتھ جائے گی",
+	"mediafiles.save.failed": "فائل محفوظ نہیں ہو سکی",
+	"mediafiles.save.missing": "فائل محفوظ نہیں ہو سکی۔ ہو سکتا ہے اسے منتقل یا حذف کر دیا گیا ہو، یا اس کی ڈرائیو منسلک نہ ہو۔"
 }

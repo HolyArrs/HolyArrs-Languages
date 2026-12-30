@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "Dak li titfi, din il-persuna qatt ma tarah, lanqas fil-paġna Esplora, u ma tistax titolbu.",
 	"settings.users.accessMovies": "Films",
 	"settings.users.accessShows": "Sensiliet",
-	"settings.users.accessMusic": "Mużika"
+	"settings.users.accessMusic": "Mużika",
+	"settings.users.email": "Email",
+	"settings.users.emailHint": "Għall-messaġġi biss, bħal lest biex tarah. Il-persuna tarah f'Il-kont tiegħi u tista' tibdlu hemm.",
+	"settings.users.emailNotReady": "Għadu ma jintbagħat xejn: l-avviżi bl-email mhumiex ikkonfigurati. Diġà tista' żżid l-indirizz."
 }

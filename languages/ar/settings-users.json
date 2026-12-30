@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "الموسيقى",
 	"settings.users.ownerServerChoice": "يُحتسب للمالك",
 	"settings.users.ownerServerYours": "يملك {servers} ملفًا شخصيًا واحدًا وبلا حسابات للاختيار. ما يشغّله يُحتسب لك أصلًا، فلا يحتاج إلى ربط.",
-	"settings.users.ownerServerOthers": "يملك {servers} ملفًا شخصيًا واحدًا، وما يشغّله يُحتسب للمالك. لا يمكن ربطه بأي شخص آخر."
+	"settings.users.ownerServerOthers": "يملك {servers} ملفًا شخصيًا واحدًا، وما يشغّله يُحتسب للمالك. لا يمكن ربطه بأي شخص آخر.",
+	"settings.users.email": "البريد الإلكتروني",
+	"settings.users.emailHint": "للرسائل فقط، مثل جاهز للمشاهدة. يراه الشخص في حسابي ويمكنه تغييره من هناك.",
+	"settings.users.emailNotReady": "لا يُرسَل أي شيء بعد: تنبيهات البريد الإلكتروني غير مُعدّة. يمكنك إضافة العنوان من الآن."
 }

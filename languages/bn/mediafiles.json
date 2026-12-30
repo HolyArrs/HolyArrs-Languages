@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "এর ফাইলগুলো নতুন অ্যালবামে রাখা হচ্ছে",
 	"mediafiles.rename.soundMoves": "সাউন্ড ফাইল {from}: → {to}",
 	"mediafiles.rename.soundStays": "সাউন্ড ফাইল {from}: যেমন আছে থাকবে, {why}",
-	"mediafiles.rename.soundFollows": "সাউন্ড ফাইল {from}: {to} নামে সঙ্গে যাবে"
+	"mediafiles.rename.soundFollows": "সাউন্ড ফাইল {from}: {to} নামে সঙ্গে যাবে",
+	"mediafiles.save.failed": "ফাইলটি সেভ করা যায়নি",
+	"mediafiles.save.missing": "ফাইলটি সেভ করা যায়নি। হয়তো এটি সরানো বা মুছে ফেলা হয়েছে, অথবা এর ড্রাইভ সংযুক্ত নেই।"
 }

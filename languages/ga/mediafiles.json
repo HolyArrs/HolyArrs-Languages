@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "Níorbh fhéidir an íoslódáil a thosú",
 	"mediafiles.rename.soundMoves": "Comhad fuaime {from}: → {to}",
 	"mediafiles.rename.soundStays": "Comhad fuaime {from}: fanann sé, {why}",
-	"mediafiles.rename.soundFollows": "Comhad fuaime {from}: leanann sé mar {to}"
+	"mediafiles.rename.soundFollows": "Comhad fuaime {from}: leanann sé mar {to}",
+	"mediafiles.save.failed": "Níorbh fhéidir an comhad a shábháil",
+	"mediafiles.save.missing": "Níorbh fhéidir an comhad a shábháil. Seans gur bogadh nó gur scriosadh é, nó nach bhfuil a thiomántán ceangailte."
 }

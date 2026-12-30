@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "Агар хомӯш бошад, ин шахс онро ҳеҷ гоҳ намебинад, ҳатто дар «Кашф», ва дархост карда наметавонад.",
 	"settings.users.accessMovies": "Филмҳо",
 	"settings.users.accessShows": "Сериалҳо",
-	"settings.users.accessMusic": "Мусиқӣ"
+	"settings.users.accessMusic": "Мусиқӣ",
+	"settings.users.email": "Почтаи электронӣ",
+	"settings.users.emailHint": "Танҳо барои паёмҳо, масалан омодаи тамошо. Ин шахс онро дар Ҳисоби ман мебинад ва метавонад онро дар он ҷо иваз кунад.",
+	"settings.users.emailNotReady": "Ҳоло чизе фиристода намешавад: Огоҳиҳо тавассути почтаи электронӣ танзим нашудаанд. Шумо аллакай метавонед суроғаро илова кунед."
 }

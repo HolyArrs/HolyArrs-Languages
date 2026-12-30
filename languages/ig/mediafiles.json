@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "E nweghị ike ịmalite mbudata ahụ",
 	"mediafiles.rename.soundMoves": "Faịlụ ụda {from}: → {to}",
 	"mediafiles.rename.soundStays": "Faịlụ ụda {from}: na-anọgide, {why}",
-	"mediafiles.rename.soundFollows": "Faịlụ ụda {from}: na-eso dị ka {to}"
+	"mediafiles.rename.soundFollows": "Faịlụ ụda {from}: na-eso dị ka {to}",
+	"mediafiles.save.failed": "E nweghị ike ichekwa faịlụ ahụ",
+	"mediafiles.save.missing": "E nweghị ike ichekwa faịlụ ahụ. O nwere ike ịbụ na ebugharịrị ya ma ọ bụ hichapụ ya, ma ọ bụ na ejikọghị draịvụ ya."
 }

@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "Pa t ka kòmanse telechajman an",
 	"mediafiles.rename.soundMoves": "Fichye son {from}: → {to}",
 	"mediafiles.rename.soundStays": "Fichye son {from}: ap rete, {why}",
-	"mediafiles.rename.soundFollows": "Fichye son {from}: ap swiv kòm {to}"
+	"mediafiles.rename.soundFollows": "Fichye son {from}: ap swiv kòm {to}",
+	"mediafiles.save.failed": "Pa t ka anrejistre fichye a",
+	"mediafiles.save.missing": "Pa t ka anrejistre fichye a. Li ka gen tan deplase oswa efase, oswa disk li a pa konekte."
 }

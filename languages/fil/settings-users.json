@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Musika",
 	"settings.users.ownerServerChoice": "binibilang para sa owner",
 	"settings.users.ownerServerYours": "May isang profile ang {servers} at walang account na mapipili. Binibilang na para sa iyo ang pinapanood dito, kaya hindi na kailangan ng link.",
-	"settings.users.ownerServerOthers": "May isang profile ang {servers}, at ang pinapanood dito ay binibilang para sa owner. Hindi ito maaaring i-link sa iba."
+	"settings.users.ownerServerOthers": "May isang profile ang {servers}, at ang pinapanood dito ay binibilang para sa owner. Hindi ito maaaring i-link sa iba.",
+	"settings.users.email": "Email",
+	"settings.users.emailHint": "Para sa mga mensahe lang, gaya ng handa nang panoorin. Makikita ito ng tao sa Ang account ko at doon niya ito mababago.",
+	"settings.users.emailNotReady": "Wala pang ipinapadala: hindi naka-set up ang mga Email Alerto. Puwede mo nang idagdag ang address."
 }

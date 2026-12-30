@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Musiqi",
 	"settings.users.ownerServerChoice": "sahib üçün sayılır",
 	"settings.users.ownerServerYours": "{servers} serverində bir profil var, seçiləcək hesab yoxdur. Onun oynatdıqları artıq sizin üçün sayılır, ona görə bağlantı lazım deyil.",
-	"settings.users.ownerServerOthers": "{servers} serverində bir profil var, oynatdıqları sahib üçün sayılır. Onu başqasına bağlamaq olmaz."
+	"settings.users.ownerServerOthers": "{servers} serverində bir profil var, oynatdıqları sahib üçün sayılır. Onu başqasına bağlamaq olmaz.",
+	"settings.users.email": "E-poçt",
+	"settings.users.emailHint": "Yalnız mesajlar üçün, məsələn, İzləməyə hazırdır. Şəxs onu Hesabım bölməsində görür və orada dəyişə bilər.",
+	"settings.users.emailNotReady": "Hələ heç nə göndərilmir: e-poçt Bildirişləri qurulmayıb. Ünvanı indidən əlavə edə bilərsiniz."
 }

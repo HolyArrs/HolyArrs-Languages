@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "इसकी फ़ाइलें नए एल्बम में रखी जा रही हैं",
 	"mediafiles.rename.soundMoves": "साउंड फ़ाइल {from}: → {to}",
 	"mediafiles.rename.soundStays": "साउंड फ़ाइल {from}: वहीं रहेगी, {why}",
-	"mediafiles.rename.soundFollows": "साउंड फ़ाइल {from}: साथ में {to} बन जाएगी"
+	"mediafiles.rename.soundFollows": "साउंड फ़ाइल {from}: साथ में {to} बन जाएगी",
+	"mediafiles.save.failed": "फ़ाइल सेव नहीं हो सकी",
+	"mediafiles.save.missing": "फ़ाइल सेव नहीं हो सकी। हो सकता है उसे कहीं और ले जाया गया हो या हटा दिया गया हो, या उसकी ड्राइव कनेक्ट न हो।"
 }

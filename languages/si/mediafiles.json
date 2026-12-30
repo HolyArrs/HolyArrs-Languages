@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "එහි ගොනු නව ඇල්බම වල තබමින් පවතී",
 	"mediafiles.rename.soundMoves": "ශබ්ද ගොනුව {from}: → {to}",
 	"mediafiles.rename.soundStays": "ශබ්ද ගොනුව {from}: තිබෙන තැනම රැඳේ, {why}",
-	"mediafiles.rename.soundFollows": "ශබ්ද ගොනුව {from}: {to} ලෙස සමඟ යයි"
+	"mediafiles.rename.soundFollows": "ශබ්ද ගොනුව {from}: {to} ලෙස සමඟ යයි",
+	"mediafiles.save.failed": "ගොනුව සුරැකීමට නොහැකි විය",
+	"mediafiles.save.missing": "ගොනුව සුරැකීමට නොහැකි විය. එය ගෙන ගොස් හෝ මකා දමා තිබිය හැක, නැතහොත් එහි ධාවකය සම්බන්ධ වී නැත."
 }

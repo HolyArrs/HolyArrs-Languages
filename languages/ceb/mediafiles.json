@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "Wala masugdi ang download",
 	"mediafiles.rename.soundMoves": "File sa tingog {from}: → {to}",
 	"mediafiles.rename.soundStays": "File sa tingog {from}: magpabilin, {why}",
-	"mediafiles.rename.soundFollows": "File sa tingog {from}: mosunod isip {to}"
+	"mediafiles.rename.soundFollows": "File sa tingog {from}: mosunod isip {to}",
+	"mediafiles.save.failed": "Wala ma-save ang file",
+	"mediafiles.save.missing": "Wala ma-save ang file. Basin gibalhin o gitangtang na kini, o wala makonektar ang drive niini."
 }

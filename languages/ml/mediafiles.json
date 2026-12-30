@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "അതിന്റെ ഫയലുകൾ പുതിയ ആൽബങ്ങളിൽ വെച്ചുകൊണ്ടിരിക്കുന്നു",
 	"mediafiles.rename.soundMoves": "സൗണ്ട് ഫയൽ {from}: → {to}",
 	"mediafiles.rename.soundStays": "സൗണ്ട് ഫയൽ {from}: അവിടെത്തന്നെ തുടരും, {why}",
-	"mediafiles.rename.soundFollows": "സൗണ്ട് ഫയൽ {from}: {to} എന്ന പേരിൽ ഒപ്പം നീങ്ങും"
+	"mediafiles.rename.soundFollows": "സൗണ്ട് ഫയൽ {from}: {to} എന്ന പേരിൽ ഒപ്പം നീങ്ങും",
+	"mediafiles.save.failed": "ഫയൽ സേവ് ചെയ്യാനായില്ല",
+	"mediafiles.save.missing": "ഫയൽ സേവ് ചെയ്യാനായില്ല. അത് നീക്കുകയോ ഇല്ലാതാക്കുകയോ ചെയ്തിരിക്കാം, അല്ലെങ്കിൽ അതിന്റെ ഡ്രൈവ് കണക്റ്റ് ചെയ്തിട്ടില്ല."
 }

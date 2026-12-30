@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "ເມື່ອປິດ ຜູ້ໃຊ້ຄົນນີ້ຈະບໍ່ເຫັນເລີຍ ແມ່ນແຕ່ໃນໜ້າ ສຳຫຼວດ ແລະ ຂໍບໍ່ໄດ້.",
 	"settings.users.accessMovies": "ຮູບເງົາ",
 	"settings.users.accessShows": "ຊີຣີ",
-	"settings.users.accessMusic": "ເພງ"
+	"settings.users.accessMusic": "ເພງ",
+	"settings.users.email": "ອີເມລ",
+	"settings.users.emailHint": "ໃຊ້ສຳລັບຂໍ້ຄວາມເທົ່ານັ້ນ, ເຊັ່ນ ພ້ອມໃຫ້ເບິ່ງແລ້ວ. ບຸກຄົນນັ້ນຈະເຫັນມັນໃນ ບັນຊີຂອງຂ້ອຍ ແລະ ປ່ຽນໄດ້ຢູ່ທີ່ນັ້ນ.",
+	"settings.users.emailNotReady": "ຍັງບໍ່ມີການສົ່ງຫຍັງ: ຍັງບໍ່ໄດ້ຕັ້ງຄ່າການແຈ້ງເຕືອນທາງອີເມລ. ທ່ານເພີ່ມທີ່ຢູ່ໄວ້ກ່ອນໄດ້ເລີຍ."
 }

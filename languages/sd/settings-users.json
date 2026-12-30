@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "آف هجي ته هي ماڻهو ان کي ڪڏهن به نٿو ڏسي، “دريافت ڪريو” صفحي تي به نه، ۽ ان جي درخواست نٿو ڪري سگھي.",
 	"settings.users.accessMovies": "فلمون",
 	"settings.users.accessShows": "ٽي وي شو",
-	"settings.users.accessMusic": "موسيقي"
+	"settings.users.accessMusic": "موسيقي",
+	"settings.users.email": "اي ميل",
+	"settings.users.emailHint": "رڳو پيغامن لاءِ، جهڙوڪ ڏسڻ لاءِ تيار. اهو ماڻهو ان کي منهنجو اڪائونٽ ۾ ڏسي ٿو ۽ اتي بدلائي سگھي ٿو.",
+	"settings.users.emailNotReady": "اڃا ڪجهه به نه ٿو موڪليو وڃي: اي ميل الرٽ سيٽ اپ ٿيل ناهن. توهان هاڻي ئي پتو شامل ڪري سگھو ٿا."
 }

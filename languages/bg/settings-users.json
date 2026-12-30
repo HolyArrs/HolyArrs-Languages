@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Музика",
 	"settings.users.ownerServerChoice": "важи за собственика",
 	"settings.users.ownerServerYours": "{servers} има един профил и няма акаунти за избор. Каквото пуска, вече важи за вас, затова не се нуждае от връзка.",
-	"settings.users.ownerServerOthers": "{servers} има един профил и каквото пуска, важи за собственика. Не може да се свърже с никой друг."
+	"settings.users.ownerServerOthers": "{servers} има един профил и каквото пуска, важи за собственика. Не може да се свърже с никой друг.",
+	"settings.users.email": "Имейл",
+	"settings.users.emailHint": "Само за съобщения, като например „Готово за гледане“. Човекът го вижда в „Моят акаунт“ и може да го промени там.",
+	"settings.users.emailNotReady": "Засега нищо не се изпраща: известията по имейл не са настроени. Вече можете да добавите адреса."
 }

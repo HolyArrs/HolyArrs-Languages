@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Njegove datoteke se razporejajo v nove albume",
 	"mediafiles.rename.soundMoves": "Zvočna datoteka {from}: → {to}",
 	"mediafiles.rename.soundStays": "Zvočna datoteka {from}: ostane, {why}",
-	"mediafiles.rename.soundFollows": "Zvočna datoteka {from}: gre zraven kot {to}"
+	"mediafiles.rename.soundFollows": "Zvočna datoteka {from}: gre zraven kot {to}",
+	"mediafiles.save.failed": "Datoteke ni bilo mogoče shraniti",
+	"mediafiles.save.missing": "Datoteke ni bilo mogoče shraniti. Morda je bila premaknjena ali izbrisana ali pa njen pogon ni priključen."
 }

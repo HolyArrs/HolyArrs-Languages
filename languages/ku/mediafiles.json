@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "Daxistin dest pê nekir",
 	"mediafiles.rename.soundMoves": "Dosyeya deng {from}: → {to}",
 	"mediafiles.rename.soundStays": "Dosyeya deng {from}: dimîne, {why}",
-	"mediafiles.rename.soundFollows": "Dosyeya deng {from}: wek {to} li pey tê"
+	"mediafiles.rename.soundFollows": "Dosyeya deng {from}: wek {to} li pey tê",
+	"mediafiles.save.failed": "Pel nehat tomarkirin",
+	"mediafiles.save.missing": "Pel nehat tomarkirin. Dibe ku hatibe veguhastin an jêbirin, an jî ajokera wê ne girêdayî ye."
 }

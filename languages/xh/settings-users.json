@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "Xa iLayibrari ivaliwe, lo mntu soze ayibone, naxa ekwiphepha elithi “Phonononga”, kwaye akanakucela nto kuyo.",
 	"settings.users.accessMovies": "Iimuvi",
 	"settings.users.accessShows": "Iinkqubo ze-TV",
-	"settings.users.accessMusic": "Umculo"
+	"settings.users.accessMusic": "Umculo",
+	"settings.users.email": "I-imeyile",
+	"settings.users.emailHint": "Yeyemiyalezo kuphela, njengokuthi ikulungele ukubukelwa. Umntu uyibona kwiAkhawunti yam kwaye angayitshintsha apho.",
+	"settings.users.emailNotReady": "Akukho nto ithunyelwayo okwangoku: Izilumkiso ze-imeyile azikasetwa. Sele unako ukongeza idilesi."
 }

@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Inilalagay na ang mga file nito sa mga bagong album",
 	"mediafiles.rename.soundMoves": "File ng tunog {from}: → {to}",
 	"mediafiles.rename.soundStays": "Sound file {from}: mananatili, {why}",
-	"mediafiles.rename.soundFollows": "Sound file {from}: susunod bilang {to}"
+	"mediafiles.rename.soundFollows": "Sound file {from}: susunod bilang {to}",
+	"mediafiles.save.failed": "Hindi na-save ang file",
+	"mediafiles.save.missing": "Hindi na-save ang file. Maaaring nailipat o nabura ito, o hindi nakakonekta ang drive nito."
 }

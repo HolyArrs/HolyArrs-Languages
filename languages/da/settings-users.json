@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Musik",
 	"settings.users.ownerServerChoice": "tæller for ejeren",
 	"settings.users.ownerServerYours": "{servers} har én profil og ingen konti at vælge. Det, den afspiller, tæller allerede for dig, så der skal ikke noget link til.",
-	"settings.users.ownerServerOthers": "{servers} har én profil, og det, den afspiller, tæller for ejeren. Den kan ikke kobles til nogen anden."
+	"settings.users.ownerServerOthers": "{servers} har én profil, og det, den afspiller, tæller for ejeren. Den kan ikke kobles til nogen anden.",
+	"settings.users.email": "E-mail",
+	"settings.users.emailHint": "Kun til beskeder, f.eks. Klar til at se. Personen ser den under Min konto og kan ændre den der.",
+	"settings.users.emailNotReady": "Der sendes ikke noget endnu: underretninger via e-mail er ikke sat op. Du kan allerede tilføje adressen."
 }

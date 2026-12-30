@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Skedarët e tij po vendosen te albumet e reja",
 	"mediafiles.rename.soundMoves": "Skedari i zërit {from}: → {to}",
 	"mediafiles.rename.soundStays": "Skedari i zërit {from}: mbetet ku është, {why}",
-	"mediafiles.rename.soundFollows": "Skedari i zërit {from}: shkon bashkë si {to}"
+	"mediafiles.rename.soundFollows": "Skedari i zërit {from}: shkon bashkë si {to}",
+	"mediafiles.save.failed": "Skedari nuk u ruajt",
+	"mediafiles.save.missing": "Skedari nuk u ruajt. Mund të jetë zhvendosur ose fshirë, ose disku i tij nuk është i lidhur."
 }

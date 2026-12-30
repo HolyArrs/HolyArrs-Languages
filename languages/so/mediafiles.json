@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "Soo dejinta lama bilaabi karin",
 	"mediafiles.rename.soundMoves": "Faylka codka {from}: → {to}",
 	"mediafiles.rename.soundStays": "Faylka codka {from}: meeshiisa ayuu joogayaa, {why}",
-	"mediafiles.rename.soundFollows": "Faylka codka {from}: wuu raacayaa isagoo ah {to}"
+	"mediafiles.rename.soundFollows": "Faylka codka {from}: wuu raacayaa isagoo ah {to}",
+	"mediafiles.save.failed": "Faylka lama kaydin karin",
+	"mediafiles.save.missing": "Faylka lama kaydin karin. Waxaa laga yaabaa in la raray ama la tirtiray, ama darawalkiisa aanu ku xidhnayn."
 }

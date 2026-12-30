@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Tā faili tiek novietoti jaunajos albumos",
 	"mediafiles.rename.soundMoves": "Skaņas fails {from}: → {to}",
 	"mediafiles.rename.soundStays": "Skaņas fails {from}: paliek, {why}",
-	"mediafiles.rename.soundFollows": "Skaņas fails {from}: seko līdzi kā {to}"
+	"mediafiles.rename.soundFollows": "Skaņas fails {from}: seko līdzi kā {to}",
+	"mediafiles.save.failed": "Neizdevās saglabāt failu",
+	"mediafiles.save.missing": "Neizdevās saglabāt failu. Iespējams, tas ir pārvietots vai dzēsts, vai arī tā disks nav pievienots."
 }

@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "Ma setax jibda d-download",
 	"mediafiles.rename.soundMoves": "Fajl tal-ħoss {from}: → {to}",
 	"mediafiles.rename.soundStays": "Fajl tal-ħoss {from}: jibqa' fejn hu, {why}",
-	"mediafiles.rename.soundFollows": "Fajl tal-ħoss {from}: jimxi magħhom bħala {to}"
+	"mediafiles.rename.soundFollows": "Fajl tal-ħoss {from}: jimxi magħhom bħala {to}",
+	"mediafiles.save.failed": "Ma setax jiġi ssejvjat il-fajl",
+	"mediafiles.save.missing": "Ma setax jiġi ssejvjat il-fajl. Jista' jkun li ġie mċaqlaq jew imħassar, jew id-drive tiegħu mhux imqabbad."
 }

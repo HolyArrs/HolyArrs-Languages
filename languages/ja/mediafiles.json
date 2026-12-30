@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "ファイルを新しいアルバムに割り当てています",
 	"mediafiles.rename.soundMoves": "音声ファイル {from}：→ {to}",
 	"mediafiles.rename.soundStays": "音声ファイル {from}：そのまま、{why}",
-	"mediafiles.rename.soundFollows": "音声ファイル {from}：{to} として追従します"
+	"mediafiles.rename.soundFollows": "音声ファイル {from}：{to} として追従します",
+	"mediafiles.save.failed": "ファイルを保存できませんでした",
+	"mediafiles.save.missing": "ファイルを保存できませんでした。移動または削除されたか、保存先のドライブが接続されていない可能性があります。"
 }

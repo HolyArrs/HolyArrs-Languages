@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "Kunne ikkje starte nedlastinga",
 	"mediafiles.rename.soundMoves": "Lydfil {from}: → {to}",
 	"mediafiles.rename.soundStays": "Lydfil {from}: blir verande, {why}",
-	"mediafiles.rename.soundFollows": "Lydfil {from}: følgjer med som {to}"
+	"mediafiles.rename.soundFollows": "Lydfil {from}: følgjer med som {to}",
+	"mediafiles.save.failed": "Kunne ikkje lagre fila",
+	"mediafiles.save.missing": "Kunne ikkje lagre fila. Ho kan vere flytta eller sletta, eller stasjonen ho ligg på, er ikkje kopla til."
 }

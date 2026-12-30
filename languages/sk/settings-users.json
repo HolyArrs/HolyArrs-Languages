@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Hudba",
 	"settings.users.ownerServerChoice": "počíta sa vlastníkovi",
 	"settings.users.ownerServerYours": "{servers} má jeden profil a nie sú tam účty na výber. Čo prehráva, sa už počíta vám, takže prepojenie netreba.",
-	"settings.users.ownerServerOthers": "{servers} má jeden profil a to, čo prehráva, sa počíta vlastníkovi. Nedá sa prepojiť s nikým iným."
+	"settings.users.ownerServerOthers": "{servers} má jeden profil a to, čo prehráva, sa počíta vlastníkovi. Nedá sa prepojiť s nikým iným.",
+	"settings.users.email": "E-mail",
+	"settings.users.emailHint": "Len na správy, napríklad Pripravené na pozeranie. Daná osoba ho vidí v časti Môj účet a môže ho tam zmeniť.",
+	"settings.users.emailNotReady": "Zatiaľ sa nič neposiela: e-mailové Upozornenia nie sú nastavené. Adresu môžete pridať už teraz."
 }

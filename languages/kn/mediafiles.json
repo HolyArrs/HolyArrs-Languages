@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "ಅದರ ಫೈಲ್‌ಗಳನ್ನು ಹೊಸ ಆಲ್ಬಮ್‌ಗಳಲ್ಲಿ ಇಡಲಾಗುತ್ತಿದೆ",
 	"mediafiles.rename.soundMoves": "ಧ್ವನಿ ಫೈಲ್ {from}: → {to}",
 	"mediafiles.rename.soundStays": "ಧ್ವನಿ ಫೈಲ್ {from}: ಹಾಗೆಯೇ ಉಳಿಯುತ್ತದೆ, {why}",
-	"mediafiles.rename.soundFollows": "ಧ್ವನಿ ಫೈಲ್ {from}: {to} ಆಗಿ ಜೊತೆಗೆ ಬರುತ್ತದೆ"
+	"mediafiles.rename.soundFollows": "ಧ್ವನಿ ಫೈಲ್ {from}: {to} ಆಗಿ ಜೊತೆಗೆ ಬರುತ್ತದೆ",
+	"mediafiles.save.failed": "ಫೈಲ್ ಉಳಿಸಲಾಗಲಿಲ್ಲ",
+	"mediafiles.save.missing": "ಫೈಲ್ ಉಳಿಸಲಾಗಲಿಲ್ಲ. ಅದನ್ನು ಸ್ಥಳಾಂತರಿಸಿರಬಹುದು ಅಥವಾ ಅಳಿಸಿರಬಹುದು, ಅಥವಾ ಅದರ ಡ್ರೈವ್ ಸಂಪರ್ಕಗೊಂಡಿಲ್ಲ."
 }

@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "Raha atsahatra dia tsy hitan'ity olona ity mihitsy izany, na ao amin'ny Fitsidihana aza, ary tsy azony angatahina.",
 	"settings.users.accessMovies": "Sarimihetsika",
 	"settings.users.accessShows": "Andian-tantara",
-	"settings.users.accessMusic": "Mozika"
+	"settings.users.accessMusic": "Mozika",
+	"settings.users.email": "Mailaka",
+	"settings.users.emailHint": "Ho an'ny hafatra ihany, toy ny hoe vonona hojerena. Hitan'ilay olona ao amin'ny Kaontiko izany ary azony ovaina ao.",
+	"settings.users.emailNotReady": "Mbola tsy misy alefa: tsy voapetraka ny fampilazana amin'ny mailaka. Azonao ampidirina dieny izao ny adiresy."
 }

@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "正在把它的文件归到新专辑上",
 	"mediafiles.rename.soundMoves": "声音文件 {from}：→ {to}",
 	"mediafiles.rename.soundStays": "声音文件 {from}：保持不动，{why}",
-	"mediafiles.rename.soundFollows": "声音文件 {from}：跟随改为 {to}"
+	"mediafiles.rename.soundFollows": "声音文件 {from}：跟随改为 {to}",
+	"mediafiles.save.failed": "无法保存文件",
+	"mediafiles.save.missing": "无法保存文件。文件可能已被移动或删除，或者其所在的驱动器未连接。"
 }

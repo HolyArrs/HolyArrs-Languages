@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Tónlist",
 	"settings.users.ownerServerChoice": "telst fyrir eigandann",
 	"settings.users.ownerServerYours": "{servers} hefur einn prófíl og enga reikninga til að velja. Það sem hann spilar telst nú þegar fyrir þig, svo engin tenging þarf.",
-	"settings.users.ownerServerOthers": "{servers} hefur einn prófíl, og það sem hann spilar telst fyrir eigandann. Ekki er hægt að tengja hann við neinn annan."
+	"settings.users.ownerServerOthers": "{servers} hefur einn prófíl, og það sem hann spilar telst fyrir eigandann. Ekki er hægt að tengja hann við neinn annan.",
+	"settings.users.email": "Tölvupóstur",
+	"settings.users.emailHint": "Aðeins fyrir skilaboð, til dæmis tilbúið til áhorfs. Notandinn sér netfangið undir Minn aðgangur og getur breytt því þar.",
+	"settings.users.emailNotReady": "Ekkert er sent enn: Tilkynningar í tölvupósti hafa ekki verið settar upp. Þú getur strax bætt netfanginu við."
 }

@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Die lêers word op die nuwe albums geplaas",
 	"mediafiles.rename.soundMoves": "Klanklêer {from}: → {to}",
 	"mediafiles.rename.soundStays": "Klanklêer {from}: bly, {why}",
-	"mediafiles.rename.soundFollows": "Klanklêer {from}: volg as {to}"
+	"mediafiles.rename.soundFollows": "Klanklêer {from}: volg as {to}",
+	"mediafiles.save.failed": "Kon nie die lêer stoor nie",
+	"mediafiles.save.missing": "Kon nie die lêer stoor nie. Dit is dalk geskuif of uitgevee, of sy skyf is nie gekoppel nie."
 }

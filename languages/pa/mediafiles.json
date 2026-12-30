@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "ਇਸ ਦੀਆਂ ਫ਼ਾਈਲਾਂ ਨਵੀਆਂ ਐਲਬਮਾਂ ਵਿੱਚ ਰੱਖੀਆਂ ਜਾ ਰਹੀਆਂ ਹਨ",
 	"mediafiles.rename.soundMoves": "ਸਾਊਂਡ ਫ਼ਾਈਲ {from}: → {to}",
 	"mediafiles.rename.soundStays": "ਸਾਊਂਡ ਫ਼ਾਈਲ {from}: ਉੱਥੇ ਹੀ ਰਹੇਗੀ, {why}",
-	"mediafiles.rename.soundFollows": "ਸਾਊਂਡ ਫ਼ਾਈਲ {from}: {to} ਵਜੋਂ ਨਾਲ ਜਾਵੇਗੀ"
+	"mediafiles.rename.soundFollows": "ਸਾਊਂਡ ਫ਼ਾਈਲ {from}: {to} ਵਜੋਂ ਨਾਲ ਜਾਵੇਗੀ",
+	"mediafiles.save.failed": "ਫਾਈਲ ਸੇਵ ਨਹੀਂ ਹੋ ਸਕੀ",
+	"mediafiles.save.missing": "ਫਾਈਲ ਸੇਵ ਨਹੀਂ ਹੋ ਸਕੀ। ਸ਼ਾਇਦ ਇਸਨੂੰ ਕਿਤੇ ਹੋਰ ਭੇਜਿਆ ਜਾਂ ਮਿਟਾ ਦਿੱਤਾ ਗਿਆ ਹੈ, ਜਾਂ ਇਸਦੀ ਡਰਾਈਵ ਜੁੜੀ ਨਹੀਂ ਹੈ।"
 }

@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Musik",
 	"settings.users.ownerServerChoice": "zählt für den Besitzer",
 	"settings.users.ownerServerYours": "{servers} hat ein Profil und keine Konten zur Auswahl. Was es abspielt, zählt schon für dich, deshalb braucht es keine Verknüpfung.",
-	"settings.users.ownerServerOthers": "{servers} hat ein Profil, und was es abspielt, zählt für den Besitzer. Es lässt sich mit niemand anderem verknüpfen."
+	"settings.users.ownerServerOthers": "{servers} hat ein Profil, und was es abspielt, zählt für den Besitzer. Es lässt sich mit niemand anderem verknüpfen.",
+	"settings.users.email": "E-Mail",
+	"settings.users.emailHint": "Nur für Nachrichten, etwa Bereit zum Ansehen. Die Person sieht die Adresse unter Mein Konto und kann sie dort ändern.",
+	"settings.users.emailNotReady": "Noch wird nichts gesendet: E-Mail-Hinweise sind nicht eingerichtet. Du kannst die Adresse schon jetzt hinzufügen."
 }

@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "File-nya sedang ditempatkan di album yang baru",
 	"mediafiles.rename.soundMoves": "File suara {from}: → {to}",
 	"mediafiles.rename.soundStays": "File suara {from}: tetap, {why}",
-	"mediafiles.rename.soundFollows": "File suara {from}: ikut sebagai {to}"
+	"mediafiles.rename.soundFollows": "File suara {from}: ikut sebagai {to}",
+	"mediafiles.save.failed": "Tidak bisa menyimpan file",
+	"mediafiles.save.missing": "Tidak bisa menyimpan file. Mungkin file sudah dipindahkan atau dihapus, atau drive-nya tidak tersambung."
 }

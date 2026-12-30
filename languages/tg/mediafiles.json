@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "Боргирӣ оғоз нашуд",
 	"mediafiles.rename.soundMoves": "Файли садо {from}: → {to}",
 	"mediafiles.rename.soundStays": "Файли садо {from}: боқӣ мемонад, {why}",
-	"mediafiles.rename.soundFollows": "Файли садо {from}: бо номи {to} ҳамроҳ мегузарад"
+	"mediafiles.rename.soundFollows": "Файли садо {from}: бо номи {to} ҳамроҳ мегузарад",
+	"mediafiles.save.failed": "Файл нигоҳ дошта нашуд",
+	"mediafiles.save.missing": "Файл нигоҳ дошта нашуд. Шояд он кӯчонида ё нест карда шудааст, ё диски он пайваст нест."
 }

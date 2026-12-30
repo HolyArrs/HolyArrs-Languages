@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "کاتێک ناچالاک بێت، ئەم کەسە هەرگیز نایبینێت، تەنانەت لە پەڕەی «دۆزینەوە» نا، و ناتوانێت داوای بکات.",
 	"settings.users.accessMovies": "فیلمەکان",
 	"settings.users.accessShows": "زنجیرەکان",
-	"settings.users.accessMusic": "مۆسیقا"
+	"settings.users.accessMusic": "مۆسیقا",
+	"settings.users.email": "ئیمەیڵ",
+	"settings.users.emailHint": "تەنها بۆ نامەکان، وەک ئامادەیە بۆ سەیرکردن. کەسەکە لە هەژمارەکەم دەیبینێت و دەتوانێت لەوێ بیگۆڕێت.",
+	"settings.users.emailNotReady": "هێشتا هیچ نانێردرێت: ئاگادارکردنەوەکانی ئیمەیڵ ڕێک نەخراون. دەتوانیت هەر ئێستا ناونیشانەکە زیاد بکەیت."
 }

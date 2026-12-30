@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Τα αρχεία του τοποθετούνται στα νέα άλμπουμ",
 	"mediafiles.rename.soundMoves": "Αρχείο ήχου {from}: → {to}",
 	"mediafiles.rename.soundStays": "Αρχείο ήχου {from}: μένει ως έχει, {why}",
-	"mediafiles.rename.soundFollows": "Αρχείο ήχου {from}: ακολουθεί ως {to}"
+	"mediafiles.rename.soundFollows": "Αρχείο ήχου {from}: ακολουθεί ως {to}",
+	"mediafiles.save.failed": "Δεν ήταν δυνατή η αποθήκευση του αρχείου",
+	"mediafiles.save.missing": "Δεν ήταν δυνατή η αποθήκευση του αρχείου. Ίσως έχει μετακινηθεί ή διαγραφεί, ή η μονάδα δίσκου του δεν είναι συνδεδεμένη."
 }

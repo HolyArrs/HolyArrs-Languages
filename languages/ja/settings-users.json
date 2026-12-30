@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "音楽",
 	"settings.users.ownerServerChoice": "オーナーとして数えられます",
 	"settings.users.ownerServerYours": "{servers} にはプロフィールが 1 つだけで、選べるアカウントはありません。再生した内容はすでにあなたとして数えられるので、リンクは不要です。",
-	"settings.users.ownerServerOthers": "{servers} にはプロフィールが 1 つだけで、再生した内容はオーナーとして数えられます。ほかの人にはリンクできません。"
+	"settings.users.ownerServerOthers": "{servers} にはプロフィールが 1 つだけで、再生した内容はオーナーとして数えられます。ほかの人にはリンクできません。",
+	"settings.users.email": "メール",
+	"settings.users.emailHint": "「視聴できます」などのお知らせにのみ使います。本人は「マイアカウント」で確認でき、そこで変更できます。",
+	"settings.users.emailNotReady": "まだ何も送信されません。メールの通知が設定されていません。アドレスは今のうちに追加できます。"
 }

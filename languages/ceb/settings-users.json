@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "Kon naka-off, dili gayod kini makita niini nga tawo, bisan sa Explore, ug dili niya kini ma-request.",
 	"settings.users.accessMovies": "Mga pelikula",
 	"settings.users.accessShows": "Mga TV show",
-	"settings.users.accessMusic": "Musika"
+	"settings.users.accessMusic": "Musika",
+	"settings.users.email": "Email",
+	"settings.users.emailHint": "Para lang sa mga mensahe, sama sa andam na tan-awon. Makita kini sa tawo sa Akong account ug mausab niya didto.",
+	"settings.users.emailNotReady": "Wala pay ipadala: wala pa ma-set up ang mga Alerto sa email. Mahimo na nimong idugang ang adres."
 }

@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "Tó bá wà ní pípa, ẹni yìí kò ní rí i láé, kódà nínú Ṣàwárí, kò sì ní lè béèrè fún un.",
 	"settings.users.accessMovies": "Fíìmù",
 	"settings.users.accessShows": "Eré TV",
-	"settings.users.accessMusic": "Orin"
+	"settings.users.accessMusic": "Orin",
+	"settings.users.email": "Ímeèlì",
+	"settings.users.emailHint": "Fún àwọn ìfiránṣẹ́ nìkan, bíi ó ti ṣetán láti wò. Ẹni náà máa rí i nínú Àkáǹtì mi, ó sì lè yí i padà níbẹ̀.",
+	"settings.users.emailNotReady": "A kò tíì fi ohunkóhun ránṣẹ́: a kò tíì ṣètò àwọn Ìkìlọ̀ ímeèlì. O ti lè fi àdírẹ́sì náà kún un báyìí."
 }

@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Mūzika",
 	"settings.users.ownerServerChoice": "skaitās īpašniekam",
 	"settings.users.ownerServerYours": "{servers} ir viens profils un nav kontu, ko izvēlēties. Tas, ko tas atskaņo, jau skaitās jums, tāpēc saite nav vajadzīga.",
-	"settings.users.ownerServerOthers": "{servers} ir viens profils, un tas, ko tas atskaņo, skaitās īpašniekam. To nevar sasaistīt ar nevienu citu."
+	"settings.users.ownerServerOthers": "{servers} ir viens profils, un tas, ko tas atskaņo, skaitās īpašniekam. To nevar sasaistīt ar nevienu citu.",
+	"settings.users.email": "E-pasts",
+	"settings.users.emailHint": "Tikai ziņām, piemēram, gatavs skatīšanai. Cilvēks to redz sadaļā Mans konts un var tur mainīt.",
+	"settings.users.emailNotReady": "Pagaidām nekas netiek sūtīts: e-pasta paziņojumi nav iestatīti. Adresi var pievienot jau tagad."
 }

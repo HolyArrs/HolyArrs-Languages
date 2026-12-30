@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "正在把它的檔案歸到新專輯上",
 	"mediafiles.rename.soundMoves": "聲音檔案 {from}：→ {to}",
 	"mediafiles.rename.soundStays": "聲音檔案 {from}：維持不動，{why}",
-	"mediafiles.rename.soundFollows": "聲音檔案 {from}：跟著改為 {to}"
+	"mediafiles.rename.soundFollows": "聲音檔案 {from}：跟著改為 {to}",
+	"mediafiles.save.failed": "無法儲存檔案",
+	"mediafiles.save.missing": "無法儲存檔案。檔案可能已被移動或刪除，或是其所在的磁碟機未連接。"
 }

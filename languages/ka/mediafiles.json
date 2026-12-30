@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "მისი ფაილები ახალ ალბომებზე თავსდება",
 	"mediafiles.rename.soundMoves": "ხმის ფაილი {from}: → {to}",
 	"mediafiles.rename.soundStays": "ხმის ფაილი {from}: რჩება, {why}",
-	"mediafiles.rename.soundFollows": "ხმის ფაილი {from}: მიჰყვება სახელით {to}"
+	"mediafiles.rename.soundFollows": "ხმის ფაილი {from}: მიჰყვება სახელით {to}",
+	"mediafiles.save.failed": "ფაილის შენახვა ვერ მოხერხდა",
+	"mediafiles.save.missing": "ფაილის შენახვა ვერ მოხერხდა. შესაძლოა ის გადატანილი ან წაშლილია, ან მისი დისკი არ არის მიერთებული."
 }

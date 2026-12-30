@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Muziek",
 	"settings.users.ownerServerChoice": "telt voor de eigenaar",
 	"settings.users.ownerServerYours": "{servers} heeft één profiel en geen accounts om uit te kiezen. Wat het afspeelt telt al voor jou, dus een koppeling is niet nodig.",
-	"settings.users.ownerServerOthers": "{servers} heeft één profiel, en wat het afspeelt telt voor de eigenaar. Het kan niet aan iemand anders worden gekoppeld."
+	"settings.users.ownerServerOthers": "{servers} heeft één profiel, en wat het afspeelt telt voor de eigenaar. Het kan niet aan iemand anders worden gekoppeld.",
+	"settings.users.email": "E-mail",
+	"settings.users.emailHint": "Alleen voor berichten, zoals klaar om te kijken. De persoon ziet het in Mijn account en kan het daar wijzigen.",
+	"settings.users.emailNotReady": "Er wordt nog niets verzonden: Meldingen per e-mail zijn niet ingesteld. Je kunt het adres al toevoegen."
 }

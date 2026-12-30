@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Amafayela ayo abekwa kuma-albhamu amasha",
 	"mediafiles.rename.soundMoves": "Ifayela lomsindo {from}: → {to}",
 	"mediafiles.rename.soundStays": "Ifayela lomsindo {from}: liyasala, {why}",
-	"mediafiles.rename.soundFollows": "Ifayela lomsindo {from}: liyalandela njenge-{to}"
+	"mediafiles.rename.soundFollows": "Ifayela lomsindo {from}: liyalandela njenge-{to}",
+	"mediafiles.save.failed": "Akukwazanga ukulondoloza ifayela",
+	"mediafiles.save.missing": "Akukwazanga ukulondoloza ifayela. Kungenzeka lihanjisiwe noma lisusiwe, noma idrayivu yalo ayixhunyiwe."
 }

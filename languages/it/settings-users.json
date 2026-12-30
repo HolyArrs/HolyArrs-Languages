@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Musica",
 	"settings.users.ownerServerChoice": "conta per il proprietario",
 	"settings.users.ownerServerYours": "{servers} ha un solo profilo e nessun account da scegliere. Ciò che riproduce conta già per te, quindi non serve alcun collegamento.",
-	"settings.users.ownerServerOthers": "{servers} ha un solo profilo, e ciò che riproduce conta per il proprietario. Non può essere collegato a nessun altro."
+	"settings.users.ownerServerOthers": "{servers} ha un solo profilo, e ciò che riproduce conta per il proprietario. Non può essere collegato a nessun altro.",
+	"settings.users.email": "Email",
+	"settings.users.emailHint": "Solo per i messaggi, ad esempio pronto da guardare. La persona la vede in Il mio account e può modificarla lì.",
+	"settings.users.emailNotReady": "Non viene ancora inviato nulla: gli Avvisi via email non sono configurati. Puoi già aggiungere l'indirizzo."
 }

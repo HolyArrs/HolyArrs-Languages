@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Sen tiedostoja sijoitetaan uusille albumeille",
 	"mediafiles.rename.soundMoves": "Äänitiedosto {from}: → {to}",
 	"mediafiles.rename.soundStays": "Äänitiedosto {from}: pysyy paikallaan, {why}",
-	"mediafiles.rename.soundFollows": "Äänitiedosto {from}: seuraa mukana nimellä {to}"
+	"mediafiles.rename.soundFollows": "Äänitiedosto {from}: seuraa mukana nimellä {to}",
+	"mediafiles.save.failed": "Tiedostoa ei voitu tallentaa",
+	"mediafiles.save.missing": "Tiedostoa ei voitu tallentaa. Se on ehkä siirretty tai poistettu, tai sen asemaa ei ole yhdistetty."
 }

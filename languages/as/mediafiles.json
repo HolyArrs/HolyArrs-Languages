@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "ডাউনল’ড আৰম্ভ কৰিব পৰা নগ’ল",
 	"mediafiles.rename.soundMoves": "ছাউণ্ড ফাইল {from}: → {to}",
 	"mediafiles.rename.soundStays": "ছাউণ্ড ফাইল {from}: যেনেকৈ আছে তেনেকৈ থাকিব, {why}",
-	"mediafiles.rename.soundFollows": "ছাউণ্ড ফাইল {from}: {to} নামেৰে লগতে যাব"
+	"mediafiles.rename.soundFollows": "ছাউণ্ড ফাইল {from}: {to} নামেৰে লগতে যাব",
+	"mediafiles.save.failed": "ফাইলটো ছেভ কৰিব পৰা নগ’ল",
+	"mediafiles.save.missing": "ফাইলটো ছেভ কৰিব পৰা নগ’ল। হয়তো ইয়াক স্থানান্তৰ কৰা বা মচি পেলোৱা হৈছে, বা ইয়াৰ ড্ৰাইভটো সংযোজিত নহয়।"
 }

@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "සංගීතය",
 	"settings.users.ownerServerChoice": "හිමිකරුට ගණන් වේ",
 	"settings.users.ownerServerYours": "{servers} හි ඇත්තේ එක් පැතිකඩක් පමණි, තෝරන්න ගිණුම් නැත. එය වාදනය කරන දේ දැනටමත් ඔබට ගණන් වේ, එබැවින් සබැඳියක් අවශ්‍ය නැත.",
-	"settings.users.ownerServerOthers": "{servers} හි ඇත්තේ එක් පැතිකඩක් පමණි, එය වාදනය කරන දේ හිමිකරුට ගණන් වේ. එය වෙන කිසිවෙකුට සම්බන්ධ කළ නොහැක."
+	"settings.users.ownerServerOthers": "{servers} හි ඇත්තේ එක් පැතිකඩක් පමණි, එය වාදනය කරන දේ හිමිකරුට ගණන් වේ. එය වෙන කිසිවෙකුට සම්බන්ධ කළ නොහැක.",
+	"settings.users.email": "ඊමේල්",
+	"settings.users.emailHint": "නැරඹීමට සූදානම් වැනි පණිවිඩ සඳහා පමණි. එම පුද්ගලයා එය මගේ ගිණුම තුළ දකින අතර එහිදී වෙනස් කළ හැක.",
+	"settings.users.emailNotReady": "තවම කිසිවක් යවනු නොලැබේ: ඊමේල් ඇඟවීම් සකසා නැත. ඔබට දැනටමත් ලිපිනය එක් කළ හැක."
 }

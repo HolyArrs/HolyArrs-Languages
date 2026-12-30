@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Verið er að setja skrárnar á nýju plöturnar",
 	"mediafiles.rename.soundMoves": "Hljóðskrá {from}: → {to}",
 	"mediafiles.rename.soundStays": "Hljóðskrá {from}: helst óbreytt, {why}",
-	"mediafiles.rename.soundFollows": "Hljóðskrá {from}: fylgir með sem {to}"
+	"mediafiles.rename.soundFollows": "Hljóðskrá {from}: fylgir með sem {to}",
+	"mediafiles.save.failed": "Ekki tókst að vista skrána",
+	"mediafiles.save.missing": "Ekki tókst að vista skrána. Hún gæti hafa verið færð eða henni eytt, eða drifið sem hún er á er ekki tengt."
 }

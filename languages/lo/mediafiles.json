@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "ເລີ່ມດາວໂຫຼດບໍ່ສຳເລັດ",
 	"mediafiles.rename.soundMoves": "ໄຟລ໌ສຽງ {from}: → {to}",
 	"mediafiles.rename.soundStays": "ໄຟລ໌ສຽງ {from}: ຢູ່ບ່ອນເກົ່າ, {why}",
-	"mediafiles.rename.soundFollows": "ໄຟລ໌ສຽງ {from}: ຍ້າຍຕາມໄປເປັນ {to}"
+	"mediafiles.rename.soundFollows": "ໄຟລ໌ສຽງ {from}: ຍ້າຍຕາມໄປເປັນ {to}",
+	"mediafiles.save.failed": "ບັນທຶກໄຟລ໌ບໍ່ສຳເລັດ",
+	"mediafiles.save.missing": "ບັນທຶກໄຟລ໌ບໍ່ສຳເລັດ. ໄຟລ໌ອາດຖືກຍ້າຍ ຫຼື ລຶບໄປແລ້ວ, ຫຼື ໄດຣຟ໌ຂອງມັນບໍ່ໄດ້ເຊື່ອມຕໍ່."
 }

@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "Ora bisa miwiti undhuhan",
 	"mediafiles.rename.soundMoves": "Filé swara {from}: → {to}",
 	"mediafiles.rename.soundStays": "Filé swara {from}: tetep, {why}",
-	"mediafiles.rename.soundFollows": "Filé swara {from}: mèlu dadi {to}"
+	"mediafiles.rename.soundFollows": "Filé swara {from}: mèlu dadi {to}",
+	"mediafiles.save.failed": "Ora bisa nyimpen berkas",
+	"mediafiles.save.missing": "Ora bisa nyimpen berkas. Mbok menawa berkasé wis dipindhah utawa dibusak, utawa drive-é ora nyambung."
 }

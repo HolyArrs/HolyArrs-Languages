@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Musik",
 	"settings.users.ownerServerChoice": "räknas för ägaren",
 	"settings.users.ownerServerYours": "{servers} har en profil och inga konton att välja. Det som spelas räknas redan för dig, så ingen länk behövs.",
-	"settings.users.ownerServerOthers": "{servers} har en profil, och det som spelas räknas för ägaren. Den kan inte kopplas till någon annan."
+	"settings.users.ownerServerOthers": "{servers} har en profil, och det som spelas räknas för ägaren. Den kan inte kopplas till någon annan.",
+	"settings.users.email": "E-post",
+	"settings.users.emailHint": "Endast för meddelanden, till exempel redo att titta på. Personen ser adressen i Mitt konto och kan ändra den där.",
+	"settings.users.emailNotReady": "Inget skickas än: Aviseringar via e-post är inte inställda. Du kan redan lägga till adressen."
 }

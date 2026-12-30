@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "অফ কৰিলে এই লোকজনে ইয়াক কেতিয়াও নেদেখে, অন্বেষণ পৃষ্ঠাতো নহয়, আৰু অনুৰোধ কৰিবও নোৱাৰে।",
 	"settings.users.accessMovies": "চিনেমা",
 	"settings.users.accessShows": "টিভি শ্ব’",
-	"settings.users.accessMusic": "সংগীত"
+	"settings.users.accessMusic": "সংগীত",
+	"settings.users.email": "ইমেইল",
+	"settings.users.emailHint": "কেৱল বাৰ্তাৰ বাবে, যেনে চাবলৈ সাজু। ব্যক্তিজনে ইয়াক মোৰ একাউণ্টত দেখে আৰু তাতে সলনি কৰিব পাৰে।",
+	"settings.users.emailNotReady": "এতিয়াও একো পঠোৱা নহয়: ইমেইল সতৰ্কবাণী ছেট আপ কৰা হোৱা নাই। আপুনি এতিয়াই ঠিকনাটো যোগ কৰিব পাৰে।"
 }

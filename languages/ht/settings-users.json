@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "Si li pa aktif, moun sa a pa janm wè li, menm nan Eksplore, epi li pa ka mande li.",
 	"settings.users.accessMovies": "Fim",
 	"settings.users.accessShows": "Seri",
-	"settings.users.accessMusic": "Mizik"
+	"settings.users.accessMusic": "Mizik",
+	"settings.users.email": "Imel",
+	"settings.users.emailHint": "Pou mesaj sèlman, tankou pare pou gade. Moun nan wè li nan Kont mwen epi li ka chanje li la.",
+	"settings.users.emailNotReady": "Anyen poko ap voye: Alèt pa imel yo poko konfigire. Ou ka ajoute adrès la deja."
 }

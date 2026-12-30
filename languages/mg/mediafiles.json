@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "Tsy nanomboka ny fisintonana",
 	"mediafiles.rename.soundMoves": "Rakitra feo {from}: → {to}",
 	"mediafiles.rename.soundStays": "Rakitra feo {from}: tsy afindra, {why}",
-	"mediafiles.rename.soundFollows": "Rakitra feo {from}: manaraka ho {to}"
+	"mediafiles.rename.soundFollows": "Rakitra feo {from}: manaraka ho {to}",
+	"mediafiles.save.failed": "Tsy voatahiry ny rakitra",
+	"mediafiles.save.missing": "Tsy voatahiry ny rakitra. Mety nafindra na voafafa izy, na tsy mifandray ny kapila misy azy."
 }

@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Umculo",
 	"settings.users.ownerServerChoice": "kubalwa kumnikazi",
 	"settings.users.ownerServerYours": "{servers} inephrofayela eyodwa futhi ayinawo ama-akhawunti okukhetha. Lokho okudlalayo sekubalwa kuwe, ngakho akudingeki ixhumanisi.",
-	"settings.users.ownerServerOthers": "{servers} inephrofayela eyodwa, futhi lokho okudlalayo kubalwa kumnikazi. Ayikwazi ukuxhunyaniswa nomunye umuntu."
+	"settings.users.ownerServerOthers": "{servers} inephrofayela eyodwa, futhi lokho okudlalayo kubalwa kumnikazi. Ayikwazi ukuxhunyaniswa nomunye umuntu.",
+	"settings.users.email": "I-imeyili",
+	"settings.users.emailHint": "Eyemilayezo kuphela, njengokuthi sekulungele ukubukwa. Umuntu uyibona ku-akhawunti yami futhi angayishintsha lapho.",
+	"settings.users.emailNotReady": "Akukho okuthunyelwayo okwamanje: Izexwayiso ze-imeyili azikasethwa. Ungakwazi kakade ukungeza ikheli."
 }

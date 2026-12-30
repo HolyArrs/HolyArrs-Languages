@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "Nuair atá sé múchta, ní fheiceann an duine seo riamh é, fiú faoi “Taiscéal”, agus ní féidir leis é a iarraidh.",
 	"settings.users.accessMovies": "Scannáin",
 	"settings.users.accessShows": "Cláir theilifíse",
-	"settings.users.accessMusic": "Ceol"
+	"settings.users.accessMusic": "Ceol",
+	"settings.users.email": "Ríomhphost",
+	"settings.users.emailHint": "Do theachtaireachtaí amháin, mar shampla réidh le féachaint. Feiceann an duine é i Mo chuntas agus is féidir é a athrú ansin.",
+	"settings.users.emailNotReady": "Ní sheoltar aon rud fós: níl foláirimh ríomhphoist socraithe. Is féidir leat an seoladh a chur leis cheana féin."
 }

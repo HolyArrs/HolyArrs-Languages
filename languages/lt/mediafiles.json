@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Jo failai priskiriami naujiems albumams",
 	"mediafiles.rename.soundMoves": "Garso failas {from}: → {to}",
 	"mediafiles.rename.soundStays": "Garso failas {from}: lieka, {why}",
-	"mediafiles.rename.soundFollows": "Garso failas {from}: keliauja kartu kaip {to}"
+	"mediafiles.rename.soundFollows": "Garso failas {from}: keliauja kartu kaip {to}",
+	"mediafiles.save.failed": "Nepavyko išsaugoti failo",
+	"mediafiles.save.missing": "Nepavyko išsaugoti failo. Galbūt jis perkeltas ar ištrintas, arba neprijungtas jo diskas."
 }

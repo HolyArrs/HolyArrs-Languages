@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Muzik",
 	"settings.users.ownerServerChoice": "dikira untuk pemilik",
 	"settings.users.ownerServerYours": "{servers} mempunyai satu profil dan tiada akaun untuk dipilih. Apa yang dimainkannya sudah dikira untuk anda, jadi tiada pautan diperlukan.",
-	"settings.users.ownerServerOthers": "{servers} mempunyai satu profil, dan apa yang dimainkannya dikira untuk pemilik. Ia tidak boleh dipautkan kepada orang lain."
+	"settings.users.ownerServerOthers": "{servers} mempunyai satu profil, dan apa yang dimainkannya dikira untuk pemilik. Ia tidak boleh dipautkan kepada orang lain.",
+	"settings.users.email": "E-mel",
+	"settings.users.emailHint": "Untuk mesej sahaja, seperti sedia untuk ditonton. Orang itu melihatnya dalam Akaun saya dan boleh mengubahnya di situ.",
+	"settings.users.emailNotReady": "Belum ada apa-apa dihantar: Makluman e-mel belum disediakan. Anda sudah boleh menambah alamat itu."
 }

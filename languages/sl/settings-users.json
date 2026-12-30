@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Glasba",
 	"settings.users.ownerServerChoice": "šteje lastniku",
 	"settings.users.ownerServerYours": "{servers} ima en profil in ni računov za izbiro. Kar predvaja, se že šteje vam, zato povezava ni potrebna.",
-	"settings.users.ownerServerOthers": "{servers} ima en profil, kar predvaja, pa se šteje lastniku. Ni ga mogoče povezati z nikomer drugim."
+	"settings.users.ownerServerOthers": "{servers} ima en profil, kar predvaja, pa se šteje lastniku. Ni ga mogoče povezati z nikomer drugim.",
+	"settings.users.email": "E-pošta",
+	"settings.users.emailHint": "Samo za sporočila, na primer Pripravljeno za ogled. Oseba naslov vidi v razdelku Moj račun in ga lahko tam spremeni.",
+	"settings.users.emailNotReady": "Zaenkrat se nič ne pošilja: e-poštna Opozorila niso nastavljena. Naslov lahko dodate že zdaj."
 }

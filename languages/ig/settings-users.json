@@ -161,5 +161,8 @@
 	"settings.users.libraryAccessHint": "Ọ bụrụ na a gbanyụrụ ya, onye a anaghị ahụ ya ma ọlị, ọbụna na Chọgharịa, ọ gaghịkwa enwe ike ịrịọ ya.",
 	"settings.users.accessMovies": "Ihe nkiri",
 	"settings.users.accessShows": "Usoro TV",
-	"settings.users.accessMusic": "Egwu"
+	"settings.users.accessMusic": "Egwu",
+	"settings.users.email": "Email",
+	"settings.users.emailHint": "Maka ozi naanị, dịka ọ dịla njikere ikiri. Onye ahụ na-ahụ ya na Akaụntụ m ma nwee ike ịgbanwe ya ebe ahụ.",
+	"settings.users.emailNotReady": "Ọ dịbeghị ihe a na-eziga: ahazibeghị Ọkwa site na email. Ị nwere ike ịtinye adreesị ahụ ugbu a."
 }

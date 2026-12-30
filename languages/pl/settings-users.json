@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Muzyka",
 	"settings.users.ownerServerChoice": "liczy się dla właściciela",
 	"settings.users.ownerServerYours": "{servers} ma jeden profil i nie ma kont do wyboru. To, co odtwarza, już liczy się dla ciebie, więc połączenie nie jest potrzebne.",
-	"settings.users.ownerServerOthers": "{servers} ma jeden profil, a to, co odtwarza, liczy się dla właściciela. Nie można go połączyć z nikim innym."
+	"settings.users.ownerServerOthers": "{servers} ma jeden profil, a to, co odtwarza, liczy się dla właściciela. Nie można go połączyć z nikim innym.",
+	"settings.users.email": "E-mail",
+	"settings.users.emailHint": "Tylko do wiadomości, takich jak „Gotowe do oglądania”. Ta osoba widzi adres w sekcji Moje konto i może go tam zmienić.",
+	"settings.users.emailNotReady": "Na razie nic nie jest wysyłane: Powiadomienia e-mail nie są skonfigurowane. Możesz już dodać adres."
 }

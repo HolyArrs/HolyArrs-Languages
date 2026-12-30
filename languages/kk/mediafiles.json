@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Оның файлдары жаңа альбомдарға орналастырылуда",
 	"mediafiles.rename.soundMoves": "Дыбыс файлы {from}: → {to}",
 	"mediafiles.rename.soundStays": "Дыбыс файлы {from}: орнында қалады, {why}",
-	"mediafiles.rename.soundFollows": "Дыбыс файлы {from}: {to} болып бірге ауысады"
+	"mediafiles.rename.soundFollows": "Дыбыс файлы {from}: {to} болып бірге ауысады",
+	"mediafiles.save.failed": "Файлды сақтау мүмкін болмады",
+	"mediafiles.save.missing": "Файлды сақтау мүмкін болмады. Ол жылжытылған немесе жойылған болуы мүмкін, не оның дискісі қосылмаған."
 }

@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "၎င်း၏ဖိုင်များကို အယ်လ်ဘမ်အသစ်များတွင် ထားနေသည်",
 	"mediafiles.rename.soundMoves": "အသံဖိုင် {from}: → {to}",
 	"mediafiles.rename.soundStays": "အသံဖိုင် {from}: မပြောင်းဘဲ ရှိနေမည်၊ {why}",
-	"mediafiles.rename.soundFollows": "အသံဖိုင် {from}: {to} အဖြစ် လိုက်ပါပြောင်းမည်"
+	"mediafiles.rename.soundFollows": "အသံဖိုင် {from}: {to} အဖြစ် လိုက်ပါပြောင်းမည်",
+	"mediafiles.save.failed": "ဖိုင်ကို သိမ်း၍မရပါ",
+	"mediafiles.save.missing": "ဖိုင်ကို သိမ်း၍မရပါ။ ၎င်းကို ရွှေ့ထား သို့မဟုတ် ဖျက်ထားခြင်း ဖြစ်နိုင်သည်၊ သို့မဟုတ် ၎င်း၏ drive ကို ချိတ်ဆက်မထားပါ။"
 }

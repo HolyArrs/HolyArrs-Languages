@@ -161,5 +161,8 @@
 	"settings.users.accessMusic": "Zene",
 	"settings.users.ownerServerChoice": "a tulajdonosnak számít",
 	"settings.users.ownerServerYours": "A(z) {servers} egy profillal rendelkezik, és nincs kiválasztható fiók. Amit lejátszik, már most nektek számít, ezért nem kell kapcsolat.",
-	"settings.users.ownerServerOthers": "A(z) {servers} egy profillal rendelkezik, és amit lejátszik, az a tulajdonosnak számít. Nem köthető senki máshoz."
+	"settings.users.ownerServerOthers": "A(z) {servers} egy profillal rendelkezik, és amit lejátszik, az a tulajdonosnak számít. Nem köthető senki máshoz.",
+	"settings.users.email": "E-mail",
+	"settings.users.emailHint": "Csak üzenetekhez, például arról, hogy valami megnézhető. A felhasználó a Saját fiók oldalon látja, és ott módosíthatja.",
+	"settings.users.emailNotReady": "Még semmi sem kerül elküldésre: az e-mailes Értesítések nincsenek beállítva. A címet már most hozzáadhatod."
 }

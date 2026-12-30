@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "A kò lè bẹ̀rẹ̀ ìgbàsílẹ̀ náà",
 	"mediafiles.rename.soundMoves": "Fáìlì ohùn {from}: → {to}",
 	"mediafiles.rename.soundStays": "Fáìlì ohùn {from}: ó dúró sí ipò rẹ̀, {why}",
-	"mediafiles.rename.soundFollows": "Fáìlì ohùn {from}: ó tẹ̀lé e gẹ́gẹ́ bí {to}"
+	"mediafiles.rename.soundFollows": "Fáìlì ohùn {from}: ó tẹ̀lé e gẹ́gẹ́ bí {to}",
+	"mediafiles.save.failed": "A kò lè fi fáìlì náà pamọ́",
+	"mediafiles.save.missing": "A kò lè fi fáìlì náà pamọ́. Ó lè jẹ́ pé a ti gbé e kúrò tàbí paarẹ́, tàbí díráìfù rẹ̀ kò so pọ̀."
 }

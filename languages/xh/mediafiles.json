@@ -885,5 +885,7 @@
 	"mediafiles.trailer.couldNot": "Akukwazekanga ukuqalisa ukudawunlowuda",
 	"mediafiles.rename.soundMoves": "Ifayile yesandi {from}: → {to}",
 	"mediafiles.rename.soundStays": "Ifayile yesandi {from}: iyahlala, {why}",
-	"mediafiles.rename.soundFollows": "Ifayile yesandi {from}: iyalandela njenge-{to}"
+	"mediafiles.rename.soundFollows": "Ifayile yesandi {from}: iyalandela njenge-{to}",
+	"mediafiles.save.failed": "Akukwazekanga ukugcina ifayile",
+	"mediafiles.save.missing": "Akukwazekanga ukugcina ifayile. Isenokuba ishenxisiwe okanye icinyiwe, okanye idrayivu yayo ayiqhagamshelwanga."
 }

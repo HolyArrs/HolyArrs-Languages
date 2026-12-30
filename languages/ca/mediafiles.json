@@ -885,5 +885,7 @@
 	"mediafiles.match.doneBody.artist": "Els seus fitxers s'estan situant als àlbums nous",
 	"mediafiles.rename.soundMoves": "Fitxer de so {from}: → {to}",
 	"mediafiles.rename.soundStays": "Fitxer de so {from}: es queda, {why}",
-	"mediafiles.rename.soundFollows": "Fitxer de so {from}: el segueix com a {to}"
+	"mediafiles.rename.soundFollows": "Fitxer de so {from}: el segueix com a {to}",
+	"mediafiles.save.failed": "No s'ha pogut desar el fitxer",
+	"mediafiles.save.missing": "No s'ha pogut desar el fitxer. Potser s'ha mogut o suprimit, o la seva unitat no està connectada."
 }
